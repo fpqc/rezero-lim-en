@@ -1,0 +1,767 @@
+[
+  {
+    "id": "section/4514/line/1/msg_text",
+    "ja": "――ラインハルトの活躍でテロリストたちを\n倒し、計画の阻止にも成功した。だが、フェ\nルトは何故か浮かない顔で……",
+    "en": "Thanks to Reinhard, the gang is beaten and its plan foiled. But for some reason, Felt still looks troubled..."
+  },
+  {
+    "id": "section/4514/line/10/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/10/msg_text",
+    "ja": "フェルト様、おケガはありませんか？",
+    "en": "Lady Felt, are you hurt?"
+  },
+  {
+    "id": "section/4514/line/11/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/11/msg_text",
+    "ja": "ねーよ。\n……小言は言わねーのか？",
+    "en": "I’m fine. ...Aren’t you gonna lecture me?"
+  },
+  {
+    "id": "section/4514/line/12/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/12/msg_text",
+    "ja": "勝手に屋敷抜け出して、\n勝手に危ねーとこに首突っ込んで、\n助けだけは呼んだ調子のいいアタシをよ",
+    "en": "I left without permission, I stuck my nose in where it didn’t belong, and then I had the nerve to call you when I needed help."
+  },
+  {
+    "id": "section/4514/line/13/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/13/msg_text",
+    "ja": "フェルト様を叱るだなんて、\nとんでもありません",
+    "en": "It would never occur to me to scold you, Lady Felt."
+  },
+  {
+    "id": "section/4514/line/14/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/14/msg_text",
+    "ja": "フェルト様はただ、\n『ご友人と気晴らしに出かけられた』\nのでしょう？",
+    "en": "You simply went out to get some air with your friends, didn’t you?"
+  },
+  {
+    "id": "section/4514/line/15/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/15/msg_text",
+    "ja": "その過程で『不埒な輩を発見』し、\n『騎士へ通報した』ことは、\n王選候補にふさわしき行いかと思います",
+    "en": "You happened upon some lawbreakers and alerted a knight. That seems to me like conduct befitting a royal candidate."
+  },
+  {
+    "id": "section/4514/line/16/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/16/msg_text",
+    "ja": "……へっ、その分だと全部、\n筒抜けだったみてーだな。\nやる気なくすぜ",
+    "en": "...Heh. Sounds like you knew about the whole thing anyway. Takes the fun right out of it."
+  },
+  {
+    "id": "section/4514/line/17/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/17/msg_text",
+    "ja": "勝負で負けたわけではありませんので、\nそう気を落とさずに",
+    "en": "It doesn’t count as losing one of our contests. Please don’t be discouraged."
+  },
+  {
+    "id": "section/4514/line/18/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/18/msg_text",
+    "ja": "ただ、ドレス姿で飛んだり跳ねたりは、\nいかがなものかと……",
+    "en": "Though I’m not sure all that leaping about is advisable in a dress..."
+  },
+  {
+    "id": "section/4514/line/19/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/19/msg_text",
+    "ja": "うっせーよ！\nテメーが無理やり着せてんだろーが！",
+    "en": "Shut up! You’re the one who makes me wear the damn thing!"
+  },
+  {
+    "id": "section/4514/line/2/msg_text",
+    "ja": "――大通りの汚い倉庫・昼",
+    "en": "Run-Down Warehouse, Main Street — Day"
+  },
+  {
+    "id": "section/4514/line/20/msg_text",
+    "ja": "ラインハルトは微笑みを浮かべると、\n改めてスバルに向き合った。",
+    "en": "Reinhard smiled and turned back to Subaru."
+  },
+  {
+    "id": "section/4514/line/21/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/21/msg_text",
+    "ja": "スバル。僕がいない間、フェルト様を\n守ってくれてありがとう",
+    "en": "Subaru, thank you for protecting Lady Felt while I was away."
+  },
+  {
+    "id": "section/4514/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4514/line/22/msg_text",
+    "ja": "俺はなんもしてねぇって。\nただ巻き込まれただけで……って、あれ、\nホントに俺、今回、何もしてなくね？",
+    "en": "I didn’t do anything. They just dragged me into it... Wait, did I seriously do nothing this time?"
+  },
+  {
+    "id": "section/4514/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4514/line/23/msg_text",
+    "ja": "むしろ、街をテロリストから守った手柄、\nみすみす他の候補者に\n譲っちまってんじゃねぇか！？",
+    "en": "Did I just hand another candidate the credit for saving the city from terrorists?!"
+  },
+  {
+    "id": "section/4514/line/24/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/24/msg_text",
+    "ja": "ハッ！　こんなん手柄になんかしねーよ",
+    "en": "Ha! I don’t want credit for this."
+  },
+  {
+    "id": "section/4514/line/25/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/25/msg_text",
+    "ja": "そして、あなたも……\nロム殿、とお呼びしても？",
+    "en": "And you, sir... May I call you Mr. Rom?"
+  },
+  {
+    "id": "section/4514/line/26/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4514/line/26/msg_text",
+    "ja": "ふん、どうとでも好きに呼ぶがいいわ",
+    "en": "Hmph. Call me whatever you please."
+  },
+  {
+    "id": "section/4514/line/27/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/27/msg_text",
+    "ja": "ロム殿には親代わりとして、フェルト様が\n長年お世話になったご恩があります。\n心からお礼申し上げます",
+    "en": "You raised Lady Felt as your own and cared for her for many years, Mr. Rom. You have my deepest thanks."
+  },
+  {
+    "id": "section/4514/line/28/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4514/line/28/msg_text",
+    "ja": "ふん。アストレア家の者に\n礼など言ってほしくないわい",
+    "en": "Hmph. I don’t need thanks from a man of House Astrea."
+  },
+  {
+    "id": "section/4514/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4514/line/29/msg_text",
+    "ja": "ところで、このテロリストどもの黒幕……\n目星ついてんのかよ？",
+    "en": "By the way, do you have any idea who was behind these guys?"
+  },
+  {
+    "id": "section/4514/line/3/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/3/msg_text",
+    "ja": "終わったよ",
+    "en": "It’s over."
+  },
+  {
+    "id": "section/4514/line/30/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/30/msg_text",
+    "ja": "もちろんさ、スバル。\n――僕を会食に招き、フェルト様から\n遠ざけるよう画策した御仁だ",
+    "en": "Of course, Subaru. The gentleman who invited me to dine and arranged to keep me away from Lady Felt."
+  },
+  {
+    "id": "section/4514/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4514/line/31/msg_text",
+    "ja": "……あー、なるほど、そのパターンね。\n言われてみりゃ、タイミング良すぎだもんな。",
+    "en": "...Oh, right. That old trick. Now that you mention it, the timing was a little too good."
+  },
+  {
+    "id": "section/4514/line/32/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/32/msg_text",
+    "ja": "だがもう安心していい。\n丁重に話し合い、考え直していただいたよ",
+    "en": "You needn’t worry anymore. We discussed it civilly, and I persuaded him to reconsider."
+  },
+  {
+    "id": "section/4514/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4514/line/33/msg_text",
+    "ja": "なるほど……\nその相手に同情するぜ",
+    "en": "I see... I almost feel sorry for the guy."
+  },
+  {
+    "id": "section/4514/line/34/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/34/msg_text",
+    "ja": "それは少し心外な評価じゃないかな",
+    "en": "That’s a little unfair, don’t you think?"
+  },
+  {
+    "id": "section/4514/line/35/msg_text",
+    "ja": "ラインハルトがスバルと話している横で…",
+    "en": "While Reinhard was talking to Subaru..."
+  },
+  {
+    "id": "section/4514/line/36/msg_text",
+    "ja": "フェルトは、ラインハルトとロム爺が\n縛り上げたテロリストたちを見ながら、\n浮かない顔をしていた……",
+    "en": "...Felt was staring grimly at the men Reinhard and Old Man Rom had tied up."
+  },
+  {
+    "id": "section/4514/line/37/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/37/msg_text",
+    "ja": "――フェルト様？\nいかがいたしましたか？",
+    "en": "Lady Felt? Is something wrong?"
+  },
+  {
+    "id": "section/4514/line/38/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/38/msg_text",
+    "ja": "……ラインハルト",
+    "en": "...Reinhard."
+  },
+  {
+    "id": "section/4514/line/39/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/39/msg_text",
+    "ja": "アタシは、この野郎どもが大っ嫌いだ。\nお前にぶっ飛ばされても、まだアタシは\nイラついてるし、怒りも収まらねー",
+    "en": "I hate these bastards. You’ve already beaten them, and I’m still irritated. I’m still mad as hell."
+  },
+  {
+    "id": "section/4514/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4514/line/4/msg_text",
+    "ja": "……あの数を瞬殺かよ。\nやっぱおっかねぇな",
+    "en": "...That many guys, down in the blink of an eye. You really are scary."
+  },
+  {
+    "id": "section/4514/line/40/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/40/msg_text",
+    "ja": "いや、こいつらだけじゃねー。\n王都の、この国の奴らはみんなそうだ",
+    "en": "And it’s not just them. It’s everyone in this city, everyone in this country."
+  },
+  {
+    "id": "section/4514/line/41/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/41/msg_text",
+    "ja": "どいつもこいつも、目先のことしか\n考えてねー。同じヘマをくり返して、\nテメーの状況を悪くしやがるんだ",
+    "en": "Every single one of them can only see what’s right in front of them. They keep making the same stupid mistakes and making life worse for themselves."
+  },
+  {
+    "id": "section/4514/line/42/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/42/msg_text",
+    "ja": "なあ、ラインハルト、アタシは\nイライラすんだよ。こいつらを見てると\nイライラが止まらねー。けど――",
+    "en": "You know what, Reinhard? It pisses me off. I look at these guys and I can’t stop getting mad. But..."
+  },
+  {
+    "id": "section/4514/line/43/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/43/msg_text",
+    "ja": "どうすればいいのかわかんねー！\nアタシはいったいどうすればいいのか、\n全然わかんねーんだよ！！",
+    "en": "I don’t know what to do about it! I don’t have a damn clue what I’m supposed to do!"
+  },
+  {
+    "id": "section/4514/line/44/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/44/msg_text",
+    "ja": "イライラしてるアタシも、こいつらと\n似たりよったりだと気づいちまったからだ！",
+    "en": "Because I realized that no matter how mad I get, I’m not much different from them!"
+  },
+  {
+    "id": "section/4514/line/45/msg_text",
+    "ja": "頭を掻き毟り、フェルトは唸っている。\n彼女の胸中には、奇妙な焦りがあった。",
+    "en": "Felt clawed at her hair and let out a groan. An unfamiliar sense of urgency had taken hold of her."
+  },
+  {
+    "id": "section/4514/line/46/msg_text",
+    "ja": "言葉にならない感情を訴える彼女の赤い瞳が\nラインハルトを見つめていた。",
+    "en": "Her red eyes fixed on Reinhard, pleading with him in a way she couldn’t put into words."
+  },
+  {
+    "id": "section/4514/line/46005/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/46005/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/4514/line/47/msg_text",
+    "ja": "赤毛の騎士はその視線を受け止めつつも、\n考え込むように目を伏せる。",
+    "en": "The red-haired knight met her gaze, then lowered his eyes as if deep in thought."
+  },
+  {
+    "id": "section/4514/line/48/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/48/msg_text",
+    "ja": "フェルト様……",
+    "en": "Lady Felt..."
+  },
+  {
+    "id": "section/4514/line/49/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/49/msg_text",
+    "ja": "僕は、フェルト様をご満足させるような\n言葉は持ち合わせておりません",
+    "en": "I don’t have the words that would satisfy you."
+  },
+  {
+    "id": "section/4514/line/5/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/5/msg_text",
+    "ja": "それは買いかぶり過ぎだよ、スバル。\n街中で火の魔石を使われるわけには\nいかなかったからね。肝を冷やしたよ",
+    "en": "You give me too much credit, Subaru. I was afraid they would use the fire magic stones here in the city. It was a close thing."
+  },
+  {
+    "id": "section/4514/line/50/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/50/msg_text",
+    "ja": "故に、これは僕の願いや、\n祈りなのかもしれませんが……",
+    "en": "What I have, perhaps, is a wish. Or a prayer."
+  },
+  {
+    "id": "section/4514/line/51/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/51/msg_text",
+    "ja": "なんだよ？",
+    "en": "What is it?"
+  },
+  {
+    "id": "section/4514/line/52/msg_text",
+    "ja": "聞き返すフェルトに、ラインハルトは\nゆっくりと跪き、まっすぐに向かい合う。",
+    "en": "As she spoke, Reinhard slowly dropped to one knee and faced her directly."
+  },
+  {
+    "id": "section/4514/line/53/msg_text",
+    "ja": "身長差のある主従が正面から対峙し、\n赤と青の瞳……二人の視線が交差する。",
+    "en": "Knight and lady stood eye to eye despite the difference in height, blue meeting red."
+  },
+  {
+    "id": "section/4514/line/54/msg_text",
+    "ja": "だが、停滞は一瞬――\n手を差し出したのは、騎士の方であった。",
+    "en": "After only a moment’s stillness, the knight held out his hand."
+  },
+  {
+    "id": "section/4514/line/55/msg_text",
+    "ja": "そして――",
+    "en": "Then he asked..."
+  },
+  {
+    "id": "section/4514/line/56/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/56/msg_text",
+    "ja": "――一曲、僕と踊っていただけませんか",
+    "en": "Would you grant me one dance?"
+  },
+  {
+    "id": "section/4514/line/56469/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/56469/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/4514/line/57/msg_text",
+    "ja": "手を差し伸べるラインハルトを前に、\nフェルトは押し黙る。",
+    "en": "With Reinhard’s hand held out before her, Felt fell silent."
+  },
+  {
+    "id": "section/4514/line/58/msg_text",
+    "ja": "フェルトにもわかっていた。\n騎士が自分の手を取ることの意味を。\nただのダンスではないことを――",
+    "en": "She understood what it meant for the knight to take her hand. There was more to it than a dance."
+  },
+  {
+    "id": "section/4514/line/59/msg_text",
+    "ja": "そして、イライラしていた頭の中で\n一つの言葉が紡がれていく。",
+    "en": "Amid all the frustration in her head, a question took shape."
+  },
+  {
+    "id": "section/4514/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4514/line/6/msg_text",
+    "ja": "涼しい顔して言われても説得力がねぇ！",
+    "en": "That’s not very convincing when you say it with a face that calm!"
+  },
+  {
+    "id": "section/4514/line/60/msg_text",
+    "ja": "お前にその覚悟はあるか、と。",
+    "en": "Are you ready to do this?"
+  },
+  {
+    "id": "section/4514/line/61/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/61/msg_text",
+    "ja": "――わかってるよ。わかってんだよ……",
+    "en": "I know. I know what you’re asking..."
+  },
+  {
+    "id": "section/4514/line/62/msg_text",
+    "ja": "紡がれた言葉がフェルトの心を抉る。\nでも、彼女の返答は声にならない――",
+    "en": "The question cut deep. But she couldn’t give voice to her answer."
+  },
+  {
+    "id": "section/4514/line/63/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/63/msg_text",
+    "ja": "衛兵が駆けつけてくるまでには\n今しばらく時間があるでしょう――",
+    "en": "We have a little time, I think, before the guards get here."
+  },
+  {
+    "id": "section/4514/line/64/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/64/msg_text",
+    "ja": "王となるなら、ダンスの一つくらいは\n嗜んでおくべきかと",
+    "en": "And every future ruler ought to know at least one dance."
+  },
+  {
+    "id": "section/4514/line/65/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/65/msg_text",
+    "ja": "王となる、か……\nアタシが王になれば、\nこの腐った世の中を変えられんのか？",
+    "en": "A ruler, huh...? If I take the throne, can I change this rotten world?"
+  },
+  {
+    "id": "section/4514/line/66/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/66/msg_text",
+    "ja": "それはフェルト様次第かと",
+    "en": "I think that depends on you, Lady Felt."
+  },
+  {
+    "id": "section/4514/line/67/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/67/msg_text",
+    "ja": "フェルト様が願い求める『自由』を\n手に入れるためには、これより\n深い闇の中を歩いていかねばなりません",
+    "en": "If you want the freedom you’ve been looking for, you’ll have to walk into deeper darkness than you’ve known before."
+  },
+  {
+    "id": "section/4514/line/68/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/68/msg_text",
+    "ja": "ですが、騎士である僕もまた、\nそのための『武器』となりましょう――",
+    "en": "But as your knight, I shall be a weapon you can use to find your way."
+  },
+  {
+    "id": "section/4514/line/69/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/69/msg_text",
+    "ja": "ラインハルト……テメーが、\nアタシが歩いてく暗がりの道を\n照らす光になる、ってーのか？",
+    "en": "Reinhard... Are you saying you’re gonna be the light that shows me where to go in the dark?"
+  },
+  {
+    "id": "section/4514/line/69509/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/69509/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/4514/line/7/msg_text",
+    "ja": "ラインハルトは『友人』の無事を確認して\n笑みを浮かべると――",
+    "en": "Reinhard smiled when he saw his friend was safe."
+  },
+  {
+    "id": "section/4514/line/70/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/70/msg_text",
+    "ja": "ダンスのお相手が僕では不満でしょうか？\nこれでも、多少は囓っております",
+    "en": "Would you be unhappy to have me for a dance partner? I do have a little experience."
+  },
+  {
+    "id": "section/4514/line/71/msg_text",
+    "ja": "ラインハルトと踊る――それは、\n彼と手を組み、王を目指すということだ。",
+    "en": "A dance with Reinhard meant joining hands with him and setting her sights on the throne."
+  },
+  {
+    "id": "section/4514/line/72/msg_text",
+    "ja": "二人で暗がりの道を歩いていく――\n自分にその覚悟があるのか？",
+    "en": "They would walk that dark road together. Was she ready for that?"
+  },
+  {
+    "id": "section/4514/line/73/msg_text",
+    "ja": "フェルトはしばし黙したが……",
+    "en": "Felt was quiet a while longer..."
+  },
+  {
+    "id": "section/4514/line/74/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/74/msg_text",
+    "ja": "……いいぜ、一曲だけな",
+    "en": "...All right. Just the one, though."
+  },
+  {
+    "id": "section/4514/line/75/msg_text",
+    "ja": "彼女は、騎士の手を取った。",
+    "en": "She took her knight’s hand."
+  },
+  {
+    "id": "section/4514/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4514/line/76/msg_text",
+    "ja": "あーあ、ラインハルトだけでも\n強敵だってのに、フェルトまで\nやる気になっちまうのかよ",
+    "en": "Oh, great. Reinhard was enough of a rival on his own. Now Felt’s getting serious, too?"
+  },
+  {
+    "id": "section/4514/line/77/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4514/line/77/msg_text",
+    "ja": "文句言っておるくせに、\n妙に清々しい笑みを浮かべおるな？",
+    "en": "For all your complaining, that’s a mighty pleased smile you’re wearing."
+  },
+  {
+    "id": "section/4514/line/78/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4514/line/78/msg_text",
+    "ja": "儂にとっては頭の痛いことじゃ……。\nフェルトは、止めても聞かんじゃろうがな",
+    "en": "It’s a headache for me... Though she wouldn’t listen if I told her to stop."
+  },
+  {
+    "id": "section/4514/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4514/line/79/msg_text",
+    "ja": "ってわりには、いい顔してるぜ？",
+    "en": "Funny, you look pretty pleased yourself."
+  },
+  {
+    "id": "section/4514/line/8/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4514/line/8/msg_text",
+    "ja": "ぬ……",
+    "en": "Hmph..."
+  },
+  {
+    "id": "section/4514/line/80/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4514/line/80/msg_text",
+    "ja": "ふざけたこと言うでない、若僧が",
+    "en": "Don’t be smart with me, lad."
+  },
+  {
+    "id": "section/4514/line/81/msg_text",
+    "ja": "だが、そう言うロム爺の顔も\n何故か晴ればれとしたものだった。",
+    "en": "Even as he said it, Old Man Rom looked oddly at peace."
+  },
+  {
+    "id": "section/4514/line/82/msg_text",
+    "ja": "奏でられる音楽もなく、\n気絶したゴロツキたちが転がっている、\n場末の薄汚い倉庫で――",
+    "en": "There was no music in that dirty warehouse on the wrong side of town, with unconscious thugs lying all around them."
+  },
+  {
+    "id": "section/4514/line/83/msg_text",
+    "ja": "覚えたてのダンスを、ぎこちなく踊る少女は\nドレスも靴も汚れていたが……",
+    "en": "The girl danced the steps she’d only just learned, awkwardly, with her dress and shoes stained with dirt."
+  },
+  {
+    "id": "section/4514/line/84/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4514/line/84/msg_text",
+    "ja": "へっ！　どうだ！\n今のステップはうまくいっただろ！",
+    "en": "Heh! How about that?! I got that step right, didn’t I?"
+  },
+  {
+    "id": "section/4514/line/85/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4514/line/85/msg_text",
+    "ja": "さすがです、フェルト様",
+    "en": "Very fine work, Lady Felt."
+  },
+  {
+    "id": "section/4514/line/86/msg_text",
+    "ja": "ここにもまた一組、\n王選候補とその騎士が、\nしっかりと手を取り合っていた――",
+    "en": "Here, too, a candidate for the throne and her knight had taken each other’s hands."
+  },
+  {
+    "id": "section/4514/line/9/msg_text",
+    "ja": "ロム爺にも黙礼し、そして自らの主へと\n向き直る。",
+    "en": "He gave Old Man Rom a silent nod and turned to face the girl he served."
+  },
+  {
+    "id": "section/4514/scene/5050/name",
+    "ja": "フィナーレ",
+    "en": "Finale"
+  },
+  {
+    "id": "section/4514/scene/5050/route",
+    "ja": "IFルート：フェルト",
+    "en": "IF Route: Felt"
+  }
+]

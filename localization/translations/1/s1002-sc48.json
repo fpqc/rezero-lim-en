@@ -1,0 +1,282 @@
+[
+  {
+    "id": "section/1002/line/145/msg_text",
+    "ja": "――自分が無傷なことに困惑しつつ、サテラ\nの安否が気になるスバル。盗品蔵へ戻ろう\nと、裏通りを急ぐが……",
+    "en": "Subaru is baffled to find himself unhurt, but he’s more worried about Satella. He hurries through the back streets toward the loot house…"
+  },
+  {
+    "id": "section/1002/line/146/msg_text",
+    "ja": "――王都の裏通り・昼",
+    "en": "Royal Capital, Back Alley — Day"
+  },
+  {
+    "id": "section/1002/line/147/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/147/msg_text",
+    "ja": "考えるのは後回しだ！\nとにかく、今はあそこに……っ",
+    "en": "I can think about it later! Right now I’ve gotta get there…!"
+  },
+  {
+    "id": "section/1002/line/148/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/148/msg_text",
+    "ja": "おっと、危ない。\nこの道は狭い。急ぐなら気を付けたまえ",
+    "en": "Careful now. It’s a narrow street. If you must hurry, watch your step."
+  },
+  {
+    "id": "section/1002/line/149/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/149/msg_text",
+    "ja": "――っ！？\nあんたは、確か、騎士の……",
+    "en": "—?! You’re that knight from…"
+  },
+  {
+    "id": "section/1002/line/150/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/150/msg_text",
+    "ja": "いかにも、私は騎士だが……。\nどこかで会ったかな？",
+    "en": "I am indeed a knight… Have we met somewhere?"
+  },
+  {
+    "id": "section/1002/line/151/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/151/msg_text",
+    "ja": "ちょうどよかった！\n今、まさにあんたの手が必要だったんだ！",
+    "en": "Perfect timing! You’re exactly the person I needed!"
+  },
+  {
+    "id": "section/1002/line/152/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/152/msg_text",
+    "ja": "落ち着いてほしい。\n危急の事態のようだが、\nいったい何があったんだ？",
+    "en": "Please, calm yourself. This seems urgent. What exactly has happened?"
+  },
+  {
+    "id": "section/1002/line/152/option/0/msg_quote",
+    "ja": "騎士ってことは腕は立つんだろ？\n俺、これから貧民街にいくんだ。\n一緒についてきてくれないか？",
+    "en": "If you’re a knight, you know how to handle yourself, right? I’m headed to the slums. Could you come with me?"
+  },
+  {
+    "id": "section/1002/line/152/option/0/msg_quote_subject",
+    "ja": "騎士だから",
+    "en": "He’s a knight"
+  },
+  {
+    "id": "section/1002/line/152/option/1/msg_quote",
+    "ja": "今すぐ、貧民街にいかなきゃならないんだ。\nヤバい奴がいて、あんたみたいな\n戦える奴にいてほしいんだよ！",
+    "en": "I need to get to the slums right now. There’s someone dangerous down there, and I need someone like you who can fight!"
+  },
+  {
+    "id": "section/1002/line/152/option/1/msg_quote_subject",
+    "ja": "強そうだから",
+    "en": "He looks capable"
+  },
+  {
+    "id": "section/1002/line/153/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/153/msg_text",
+    "ja": "そういったことは\n私の職務とは言えないのだが……",
+    "en": "I wouldn’t ordinarily count such a thing among my duties…"
+  },
+  {
+    "id": "section/1002/line/154/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/154/msg_text",
+    "ja": "どうにか頼む。\n冗談でも悪戯でもねぇんだ",
+    "en": "Please, I’m begging you. It’s no joke or prank."
+  },
+  {
+    "id": "section/1002/line/155/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/155/msg_text",
+    "ja": "穏やかな話ではなさそうだ。\n何故、貧民街へ向かう必要があるんだい？",
+    "en": "It certainly doesn’t sound like a simple matter. Why do you need to go to the slums?"
+  },
+  {
+    "id": "section/1002/line/155/option/0/msg_quote",
+    "ja": "説明してる時間も惜しい！　頼む！\n人の命がかかってるんだ！",
+    "en": "There’s no time to explain! Please! A life’s at stake!"
+  },
+  {
+    "id": "section/1002/line/155/option/0/msg_quote_subject",
+    "ja": "人命救助",
+    "en": "A life is at stake"
+  },
+  {
+    "id": "section/1002/line/155/option/1/msg_quote",
+    "ja": "これから人を助けなきゃなんねぇ。\nけど俺だけじゃ力不足だ。\nだから、一緒にきてほしい！",
+    "en": "I need to help someone, but I’m not strong enough to do it alone. That’s why I need you to come with me!"
+  },
+  {
+    "id": "section/1002/line/155/option/1/msg_quote_subject",
+    "ja": "戦力不足",
+    "en": "You need backup"
+  },
+  {
+    "id": "section/1002/line/156/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/156/msg_text",
+    "ja": "……その表情。嘘ではなさそうだな",
+    "en": "…That look on your face. You seem to be telling the truth."
+  },
+  {
+    "id": "section/1002/line/157/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/157/msg_text",
+    "ja": "承知した。私で良ければ、\n君に力を貸そう",
+    "en": "Very well. If my assistance will suffice, I shall lend you my strength."
+  },
+  {
+    "id": "section/1002/line/158/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/158/msg_text",
+    "ja": "助かるぜ！\nあんたは……そう、ユリウスだったな。\n詳しい話は道すがらするから……",
+    "en": "That’s a huge help! You’re… right, Julius. I’ll explain on the way…"
+  },
+  {
+    "id": "section/1002/line/159/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/159/msg_text",
+    "ja": "待ってくれ。\n何故、私の名前を？　名乗った覚えはないが。",
+    "en": "One moment. How do you know my name? I don’t recall introducing myself."
+  },
+  {
+    "id": "section/1002/line/159/option/0/msg_quote",
+    "ja": "え？　さっき詰所で会ったはずだけど、\nこっちのこと、まるっきり憶えてねぇのか？",
+    "en": "Huh? We met at the guard station earlier. You seriously don’t remember me at all?"
+  },
+  {
+    "id": "section/1002/line/159/option/0/msg_quote_subject",
+    "ja": "会ったはず",
+    "en": "We’ve met before"
+  },
+  {
+    "id": "section/1002/line/159/option/1/msg_quote",
+    "ja": "名乗ってなかったっけ？\n他の衛兵から聞いたんだっけ？\nどっちでもいいや、それどころじゃねぇ！",
+    "en": "You didn’t tell me? Did I hear it from another guard? Whatever, this is more important!"
+  },
+  {
+    "id": "section/1002/line/159/option/1/msg_quote_subject",
+    "ja": "名乗ったはず",
+    "en": "You introduced yourself"
+  },
+  {
+    "id": "section/1002/line/160/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/160/msg_text",
+    "ja": "私語は慎むよう、衛兵に教育が\n必要なようだな……",
+    "en": "It seems the guards need a lesson in keeping personal chatter to a minimum…"
+  },
+  {
+    "id": "section/1002/line/161/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/161/msg_text",
+    "ja": "どうなってんだ……？",
+    "en": "What the hell’s going on…?"
+  },
+  {
+    "id": "section/1002/line/162/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/162/msg_text",
+    "ja": "いや、とにかく急ごう！\n俺はナツキ・スバルだ、頼りにしてるぜ！",
+    "en": "No, come on, we gotta hurry! I’m Subaru Natsuki. I’m counting on you!"
+  },
+  {
+    "id": "section/1002/line/245/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/245/msg_text",
+    "ja": "詰所で……全く覚えがないが",
+    "en": "At the guard station…? I have no recollection of that."
+  },
+  {
+    "id": "section/1002/line/246/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/246/msg_text",
+    "ja": "どうなってんだ……？",
+    "en": "What the hell’s going on…?"
+  },
+  {
+    "id": "section/1002/line/247/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/247/msg_text",
+    "ja": "初対面の私にこれほど真剣に頼むとは。\nよほどのことと見える",
+    "en": "You would ask someone you’ve only just met with such earnestness. It must be something quite serious."
+  },
+  {
+    "id": "section/1002/line/248/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/248/msg_text",
+    "ja": "私を見込んで、ということか",
+    "en": "So you’re asking because you have confidence in my abilities."
+  },
+  {
+    "id": "section/1002/scene/48/name",
+    "ja": "路地裏での邂逅",
+    "en": "Encounter in the Alley"
+  },
+  {
+    "id": "section/1002/scene/48/route",
+    "ja": "本編：ユリウスVer.",
+    "en": "Main Story: Julius Version"
+  }
+]

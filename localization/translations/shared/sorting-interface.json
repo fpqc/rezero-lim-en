@@ -1,0 +1,627 @@
+[
+  {
+    "id": "ui/text.json/sort_filter_advreadback_category0_0",
+    "ja": "未読",
+    "en": "Unread"
+  },
+  {
+    "id": "ui/text.json/sort_filter_advreadback_category0_1",
+    "ja": "既読",
+    "en": "Read"
+  },
+  {
+    "id": "ui/text.json/sort_filter_advreadback_category0_2",
+    "ja": "未開放",
+    "en": "Locked"
+  },
+  {
+    "id": "ui/text.json/sort_filter_advreadback_category0_3",
+    "ja": "開放済み",
+    "en": "Unlocked"
+  },
+  {
+    "id": "ui/text.json/sort_filter_advreadback_title",
+    "ja": "条件",
+    "en": "Requirements"
+  },
+  {
+    "id": "ui/text.json/sort_filter_attribute_title",
+    "ja": "属性",
+    "en": "Attribute"
+  },
+  {
+    "id": "ui/text.json/sort_filter_awake_title",
+    "ja": "覚醒段階",
+    "en": "Awakening Stage"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category0",
+    "ja": "パラメータ上昇",
+    "en": "Stat Increases"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category0_0",
+    "ja": "HP",
+    "en": "HP"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category0_1",
+    "ja": "攻撃",
+    "en": "Attack"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category0_2",
+    "ja": "防御",
+    "en": "Defense"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category0_3",
+    "ja": "素早さ",
+    "en": "Speed"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category0_4",
+    "ja": "クリティカル率",
+    "en": "Critical Rate"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category0_5",
+    "ja": "クリティカルダメージ",
+    "en": "Critical Damage"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category0_6",
+    "ja": "弱化成功力",
+    "en": "Debuff Accuracy"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category0_7",
+    "ja": "弱化耐性",
+    "en": "Debuff Resistance"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category1",
+    "ja": "強化効果",
+    "en": "Buffs"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category1_0",
+    "ja": "反撃",
+    "en": "Counterattack"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category1_1",
+    "ja": "抵抗",
+    "en": "Resist"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category1_2",
+    "ja": "自動回復",
+    "en": "Auto-Recovery"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category1_3",
+    "ja": "ターン獲得",
+    "en": "Extra Turn"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category2",
+    "ja": "弱化効果",
+    "en": "Debuffs"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category2_0",
+    "ja": "気絶",
+    "en": "Stun"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category3",
+    "ja": "発動条件",
+    "en": "Activation Conditions"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category3_0",
+    "ja": "被ダメージ時パッシブ",
+    "en": "Passive on Damage Taken"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category3_1",
+    "ja": "バトル開始時パッシブ",
+    "en": "Passive at Battle Start"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category3_2",
+    "ja": "攻撃時パッシブ",
+    "en": "Passive on Attack"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category3_3",
+    "ja": "被攻撃時パッシブ",
+    "en": "Passive When Attacked"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category4",
+    "ja": "ストーリー効果",
+    "en": "Story Effects"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category4_0",
+    "ja": "1章",
+    "en": "Chapter 1"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category4_1",
+    "ja": "2章",
+    "en": "Chapter 2"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category4_2",
+    "ja": "新章1",
+    "en": "New Chapter 1"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category4_3",
+    "ja": "3章前編",
+    "en": "Chapter 3, Part 1"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category4_4",
+    "ja": "3章後編",
+    "en": "Chapter 3, Part 2"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category4_5",
+    "ja": "新章2",
+    "en": "New Chapter 2"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category4_6",
+    "ja": "Memory Snow",
+    "en": "Memory Snow"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_category4_7",
+    "ja": "新章3",
+    "en": "New Chapter 3"
+  },
+  {
+    "id": "ui/text.json/sort_filter_bonusskill_title",
+    "ja": "ボーナス効果",
+    "en": "Bonus Effects"
+  },
+  {
+    "id": "ui/text.json/sort_filter_group_title",
+    "ja": "グループ",
+    "en": "Group"
+  },
+  {
+    "id": "ui/text.json/sort_filter_item_category0_0",
+    "ja": "消費アイテム",
+    "en": "Consumables"
+  },
+  {
+    "id": "ui/text.json/sort_filter_item_category0_1",
+    "ja": "ガチャチケット",
+    "en": "Gacha Tickets"
+  },
+  {
+    "id": "ui/text.json/sort_filter_item_category0_2",
+    "ja": "育成アイテム",
+    "en": "Upgrade Items"
+  },
+  {
+    "id": "ui/text.json/sort_filter_item_category0_3",
+    "ja": "キャラクターのかけら",
+    "en": "Character Fragments"
+  },
+  {
+    "id": "ui/text.json/sort_filter_item_title",
+    "ja": "アイテム",
+    "en": "Items"
+  },
+  {
+    "id": "ui/text.json/sort_filter_present_category0_0",
+    "ja": "記憶結晶",
+    "en": "Memory Crystals"
+  },
+  {
+    "id": "ui/text.json/sort_filter_present_category0_1",
+    "ja": "スタミナ",
+    "en": "Stamina"
+  },
+  {
+    "id": "ui/text.json/sort_filter_present_category0_2",
+    "ja": "その他",
+    "en": "Other"
+  },
+  {
+    "id": "ui/text.json/sort_filter_present_title",
+    "ja": "プレゼントの種類",
+    "en": "Gift Type"
+  },
+  {
+    "id": "ui/text.json/sort_filter_presenttype_0",
+    "ja": "すべて",
+    "en": "All"
+  },
+  {
+    "id": "ui/text.json/sort_filter_presenttype_1",
+    "ja": "記憶結晶",
+    "en": "Memory Crystals"
+  },
+  {
+    "id": "ui/text.json/sort_filter_presenttype_titile",
+    "ja": "プレゼントの種類",
+    "en": "Gift Type"
+  },
+  {
+    "id": "ui/text.json/sort_filter_rarity_title",
+    "ja": "レアリティ",
+    "en": "Rarity"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_reset",
+    "ja": "設定を初期化",
+    "en": "Reset Settings"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_advreadback_0",
+    "ja": "更新日が新しい",
+    "en": "Newest Updates"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_advreadback_1",
+    "ja": "更新日が古い",
+    "en": "Oldest Updates"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_chara_0",
+    "ja": "レアリティ",
+    "en": "Rarity"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_chara_1",
+    "ja": "Lv",
+    "en": "Level"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_chara_10",
+    "ja": "クリティカルダメージ",
+    "en": "Critical Damage"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_chara_11",
+    "ja": "弱化成功力",
+    "en": "Debuff Accuracy"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_chara_12",
+    "ja": "弱化耐性",
+    "en": "Debuff Resistance"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_chara_2",
+    "ja": "入手",
+    "en": "Acquired"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_chara_3",
+    "ja": "名前",
+    "en": "Name"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_chara_4",
+    "ja": "属性",
+    "en": "Attribute"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_chara_5",
+    "ja": "HP",
+    "en": "HP"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_chara_6",
+    "ja": "攻撃",
+    "en": "Attack"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_chara_7",
+    "ja": "防御",
+    "en": "Defense"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_chara_8",
+    "ja": "素早さ",
+    "en": "Speed"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_chara_9",
+    "ja": "クリティカル率",
+    "en": "Critical Rate"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_chara_0",
+    "ja": "レア",
+    "en": "Rarity"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_chara_1",
+    "ja": "Lv",
+    "en": "Level"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_chara_10",
+    "ja": "クリダメ",
+    "en": "Crit DMG"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_chara_11",
+    "ja": "弱成",
+    "en": "Debuff ACC"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_chara_12",
+    "ja": "弱耐",
+    "en": "Debuff RES"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_chara_2",
+    "ja": "入手",
+    "en": "Acquired"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_chara_3",
+    "ja": "名前",
+    "en": "Name"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_chara_4",
+    "ja": "属性",
+    "en": "Attribute"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_chara_5",
+    "ja": "HP",
+    "en": "HP"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_chara_6",
+    "ja": "攻撃",
+    "en": "Attack"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_chara_7",
+    "ja": "防御",
+    "en": "Defense"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_chara_8",
+    "ja": "素早さ",
+    "en": "Speed"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_chara_9",
+    "ja": "クリ率",
+    "en": "Crit Rate"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_item_0",
+    "ja": "入手",
+    "en": "Acquired"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_present_0",
+    "ja": "入手",
+    "en": "Acquired"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_support_0",
+    "ja": "レア",
+    "en": "Rarity"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_support_1",
+    "ja": "Lv",
+    "en": "Level"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_support_2",
+    "ja": "入手",
+    "en": "Acquired"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_support_3",
+    "ja": "HP",
+    "en": "HP"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_support_4",
+    "ja": "攻撃",
+    "en": "Attack"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_support_5",
+    "ja": "防御",
+    "en": "Defense"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_support_6",
+    "ja": "知識",
+    "en": "Knowledge"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_support_7",
+    "ja": "勇気",
+    "en": "Courage"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_support_8",
+    "ja": "ノリ",
+    "en": "Spirit"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_icon_support_9",
+    "ja": "魅力",
+    "en": "Charm"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_item_0",
+    "ja": "種類",
+    "en": "Type"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_item_1",
+    "ja": "レアリティ",
+    "en": "Rarity"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_item_2",
+    "ja": "所持数",
+    "en": "Owned"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_item_3",
+    "ja": "名前",
+    "en": "Name"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_present_0",
+    "ja": "入手",
+    "en": "Acquired"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_support_0",
+    "ja": "レアリティ",
+    "en": "Rarity"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_support_1",
+    "ja": "Lv",
+    "en": "Level"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_support_10",
+    "ja": "魅力",
+    "en": "Charm"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_support_2",
+    "ja": "入手",
+    "en": "Acquired"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_support_3",
+    "ja": "所持数",
+    "en": "Owned"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_support_4",
+    "ja": "HP",
+    "en": "HP"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_support_5",
+    "ja": "攻撃",
+    "en": "Attack"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_support_6",
+    "ja": "防御",
+    "en": "Defense"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_support_7",
+    "ja": "知識",
+    "en": "Knowledge"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_support_8",
+    "ja": "勇気",
+    "en": "Courage"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_sort_order_support_9",
+    "ja": "ノリ",
+    "en": "Spirit"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_tab_filter",
+    "ja": "絞り込み",
+    "en": "Filter"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_tab_sort",
+    "ja": "並び替え",
+    "en": "Sort"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_target_advreadback_num",
+    "ja": "対象ストーリー",
+    "en": "Matching Stories"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_target_chara_num",
+    "ja": "対象キャラ",
+    "en": "Matching Characters"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_target_item_num",
+    "ja": "対象アイテム",
+    "en": "Matching Items"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_target_present_num",
+    "ja": "対象プレゼント",
+    "en": "Matching Gifts"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_target_support_num",
+    "ja": "対象記憶結晶",
+    "en": "Matching Memory Crystals"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_title_advreadback",
+    "ja": "表示順設定",
+    "en": "Sort Order"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_title_chara",
+    "ja": "キャラクター表示順変更",
+    "en": "Sort Characters"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_title_item",
+    "ja": "アイテム表示順変更",
+    "en": "Sort Items"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_title_present",
+    "ja": "プレゼント表示変更",
+    "en": "Sort Gifts"
+  },
+  {
+    "id": "ui/text.json/sort_filter_root_title_support",
+    "ja": "記憶結晶表示順変更",
+    "en": "Sort Memory Crystals"
+  },
+  {
+    "id": "ui/text.json/sort_filter_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/sort_filter_sort_order_group_none",
+    "ja": "グループ条件なし",
+    "en": "No Group Filter"
+  },
+  {
+    "id": "ui/text.json/sort_filter_specialskill_1",
+    "ja": "効果あり",
+    "en": "Has Effect"
+  },
+  {
+    "id": "ui/text.json/sort_filter_specialskill_title",
+    "ja": "イベント特効",
+    "en": "Event Bonuses"
+  }
+]

@@ -1,0 +1,802 @@
+[
+  {
+    "id": "section/6061/line/1/msg_text",
+    "ja": "――『精霊殺し』こと『命剣』を手に入れた\nスバルたち。一行は今一度王都に戻る。",
+    "en": "With the Life Sword known as Spirit Slayer in their hands, Subaru and the others return to the capital once more."
+  },
+  {
+    "id": "section/6061/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/10/msg_text",
+    "ja": "頼まれても、介護なんてしてやんねぇぜ",
+    "en": "I’m not looking after you, even if you ask."
+  },
+  {
+    "id": "section/6061/line/11/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/11/msg_text",
+    "ja": "一番独り言の多い奴が、\n何を言うておる！",
+    "en": "That’s rich, coming from the man who talks to himself more than anyone!"
+  },
+  {
+    "id": "section/6061/line/12/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/12/msg_text",
+    "ja": "仮に耄碌したとしても、\nお前さんの厄介にだけはならんわ！",
+    "en": "Even if I went senile, you’re the last person I’d ask to look after me!"
+  },
+  {
+    "id": "section/6061/line/13/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/6061/line/13/msg_text",
+    "ja": "おおー！\nおじーさん、でかーっ！？",
+    "en": "Whoa! You’re huge, gramps!"
+  },
+  {
+    "id": "section/6061/line/14/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/14/msg_text",
+    "ja": "ん？　何じゃ、また新しいのを\n引っかけてきよったのか？",
+    "en": "Hmm? What’s this? You picked up someone new again?"
+  },
+  {
+    "id": "section/6061/line/14/option/0/msg_quote",
+    "ja": "人聞きの悪い言い方してんじゃねぇ",
+    "en": "Don’t make it sound so shady."
+  },
+  {
+    "id": "section/6061/line/14/option/0/msg_quote_subject",
+    "ja": "訂正する",
+    "en": "Correct him"
+  },
+  {
+    "id": "section/6061/line/14/option/1/msg_quote",
+    "ja": "ミミだ。『鉄の牙』って傭兵団の\n副団長だったんだってよ。\n実力も折り紙付きだ",
+    "en": "This is Mimi. She used to be vice-captain of a mercenary band called the Iron Fang. I can vouch for how well she fights."
+  },
+  {
+    "id": "section/6061/line/14/option/1/msg_quote_subject",
+    "ja": "紹介する",
+    "en": "Introduce her"
+  },
+  {
+    "id": "section/6061/line/15/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/6061/line/15/msg_text",
+    "ja": "ミミはダンチョーの次にえらかった！\n今はサイキョーのほーろーの傭兵！",
+    "en": "Mimi was next biggest boss after the Captain! Now she’s the strongest wanderin’ merc’nary!"
+  },
+  {
+    "id": "section/6061/line/16/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/16/msg_text",
+    "ja": "そうかそうか。\nミルクでも飲むか？",
+    "en": "Is that so? Would you like some milk?"
+  },
+  {
+    "id": "section/6061/line/17/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/6061/line/17/msg_text",
+    "ja": "のむーっ！",
+    "en": "Yes please!"
+  },
+  {
+    "id": "section/6061/line/18/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/18/msg_text",
+    "ja": "しかし、お前さんの周りも、\nずいぶん賑やかになってきたのぅ",
+    "en": "It’s got lively around you, hasn’t it?"
+  },
+  {
+    "id": "section/6061/line/19/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/6061/line/19/msg_text",
+    "ja": "ミルクうまー！",
+    "en": "Milk’s yummy!"
+  },
+  {
+    "id": "section/6061/line/2/msg_text",
+    "ja": "――盗品蔵・昼",
+    "en": "The Loot House — Day"
+  },
+  {
+    "id": "section/6061/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/20/msg_text",
+    "ja": "賑やかになったのは、\n主に新入り一名が原因だけどな",
+    "en": "Mostly thanks to one newcomer."
+  },
+  {
+    "id": "section/6061/line/21/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6061/line/21/msg_text",
+    "ja": "口の周りがベタベタよ",
+    "en": "You’re all sticky around the mouth."
+  },
+  {
+    "id": "section/6061/line/22/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/6061/line/22/msg_text",
+    "ja": "んーっ！\nおねーさんありがと！",
+    "en": "Mmm! Thank you, miss!"
+  },
+  {
+    "id": "section/6061/line/22564/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/22564/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6061/line/23/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/23/msg_text",
+    "ja": "おかしな一団に一層の磨きが\nかかったようじゃな……",
+    "en": "Quite the collection of oddballs you’ve got there…"
+  },
+  {
+    "id": "section/6061/line/24/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6061/line/24/msg_text",
+    "ja": "否定できないネ。私も一刻も早く\nこんな人たちとはバイバイしたいよ",
+    "en": "Can’t argue with that. I’d like to say bye to this lot as soon as humanly possible."
+  },
+  {
+    "id": "section/6061/line/24456/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/6061/line/24456/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6061/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/25/msg_text",
+    "ja": "もう少し、辛抱してくれ。\nあとちょっとで、ケリがつくはずだ",
+    "en": "Hang on a little longer. We should have it settled soon."
+  },
+  {
+    "id": "section/6061/line/26/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/26/msg_text",
+    "ja": "その様子を見る限り、\n収穫はあったようじゃな",
+    "en": "From the look of you, you found something."
+  },
+  {
+    "id": "section/6061/line/26300/msg_character",
+    "ja": "パトラッシュ",
+    "en": "Patrasche"
+  },
+  {
+    "id": "section/6061/line/26300/msg_text",
+    "ja": "――",
+    "en": "—"
+  },
+  {
+    "id": "section/6061/line/27/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/27/msg_text",
+    "ja": "『精霊殺し』は、手に入ったのか……",
+    "en": "Did you get Spirit Slayer…?"
+  },
+  {
+    "id": "section/6061/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/28/msg_text",
+    "ja": "ああ、おかげさまでな……",
+    "en": "Yeah. Thanks to you…"
+  },
+  {
+    "id": "section/6061/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/29/msg_text",
+    "ja": "ようやく、\nあいつに借りを返す準備が整った",
+    "en": "I’m finally ready to pay that bastard back."
+  },
+  {
+    "id": "section/6061/line/3/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/3/msg_text",
+    "ja": "まさか、気がつけば彼奴のことを\n案じるようになってしまうとはの",
+    "en": "Never thought I’d catch myself worrying about that one."
+  },
+  {
+    "id": "section/6061/line/30/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/30/msg_text",
+    "ja": "そうか……",
+    "en": "I see…"
+  },
+  {
+    "id": "section/6061/line/31/msg_text",
+    "ja": "歯切れの悪いロム爺に、\nスバルはもしやと詰め寄る。",
+    "en": "Rom seemed hesitant, and Subaru pressed him, wondering what he knew."
+  },
+  {
+    "id": "section/6061/line/31471/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/31471/msg_text",
+    "ja": "な――",
+    "en": "Wha—"
+  },
+  {
+    "id": "section/6061/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/32/msg_text",
+    "ja": "それで、魔女教徒の情報は？",
+    "en": "Have you heard anything about the Witch Cultists?"
+  },
+  {
+    "id": "section/6061/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/33/msg_text",
+    "ja": "――ロム爺、頼む",
+    "en": "—Rom, please."
+  },
+  {
+    "id": "section/6061/line/34/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/34/msg_text",
+    "ja": "何の因果かのぅ……",
+    "en": "It’s a strange turn of fate…"
+  },
+  {
+    "id": "section/6061/line/35/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/35/msg_text",
+    "ja": "お前さんに聞かされていた、痩身で\n深緑の髪の男を見かけたという情報じゃ",
+    "en": "Someone says they sighted that skinny man with dark green hair you told me about."
+  },
+  {
+    "id": "section/6061/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/36/msg_text",
+    "ja": "場所は？",
+    "en": "Where?"
+  },
+  {
+    "id": "section/6061/line/37/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/37/msg_text",
+    "ja": "場所は……かつてアーラムと\n呼ばれた村があった近くの森じゃな",
+    "en": "In the forest near where a village called Arlam used to be."
+  },
+  {
+    "id": "section/6061/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/38/msg_text",
+    "ja": "アーラム村の近く？　あそこは\n今は廃墟だぞ。どうしてそんな場所に……",
+    "en": "Near Arlam Village? It’s in ruins now. Why would he go there…?"
+  },
+  {
+    "id": "section/6061/line/387/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/387/msg_text",
+    "ja": "雇ったんだよ。\n『ほーろーの傭兵』だとさ",
+    "en": "I hired her. Says she’s a wanderin’ mercenary."
+  },
+  {
+    "id": "section/6061/line/388/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/6061/line/388/msg_text",
+    "ja": "そー！　ミミはほーろーの傭兵！\nおじーさんもお困りごとがあったら\nジンソクカイケツ！",
+    "en": "Yep! Mimi’s a wanderin’ merc’nary! If you got any problems, gramps, she’ll fix ’em right up!"
+  },
+  {
+    "id": "section/6061/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/39/msg_text",
+    "ja": "いや、そんなことは、どうでもいいな",
+    "en": "No. That doesn’t matter."
+  },
+  {
+    "id": "section/6061/line/39323/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/39323/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6061/line/39816/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/39816/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6061/line/4/msg_text",
+    "ja": "出会ってから、二十年。",
+    "en": "Twenty years had passed since they first met."
+  },
+  {
+    "id": "section/6061/line/40/msg_text",
+    "ja": "何の狙いがあって\nあの場所にいるのかはわからない。",
+    "en": "Subaru didn’t know what the man wanted with the place."
+  },
+  {
+    "id": "section/6061/line/41/msg_text",
+    "ja": "福音書の記述に従って動く魔女教徒の行動を\n論理的な推理で先回りすることは\n不可能に等しいことだった。",
+    "en": "The Witch Cultists followed what was written in their Gospels. Trying to work out what they’d do by ordinary reasoning was all but impossible."
+  },
+  {
+    "id": "section/6061/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/42/msg_text",
+    "ja": "なんでかは、問題じゃない……。\nそこにいるなら、出向いて殺す",
+    "en": "It doesn’t matter why. If he’s there, I’ll go there and kill him."
+  },
+  {
+    "id": "section/6061/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/43/msg_text",
+    "ja": "――それだけのことだ",
+    "en": "—That’s all there is to it."
+  },
+  {
+    "id": "section/6061/line/44/msg_text",
+    "ja": "拳を握りしめるスバルの唇からは、彼自身も\n予期せぬ引きつった笑いがこぼれた。",
+    "en": "Subaru clenched his fist. A strained laugh slipped out of him before he knew it."
+  },
+  {
+    "id": "section/6061/line/45/msg_text",
+    "ja": "いよいよだ。\nとうとう、この時がきた。",
+    "en": "At last. The time had finally come."
+  },
+  {
+    "id": "section/6061/line/46/msg_text",
+    "ja": "前回は力不足で取り逃がしてしまったが、\n命剣を手に入れた直後にやってきた情報は\n必然としか思えない。",
+    "en": "Subaru hadn’t been strong enough to stop Petelgeuse from escaping last time. The lead turning up just after he got the Life Sword felt like it had to happen."
+  },
+  {
+    "id": "section/6061/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/47/msg_text",
+    "ja": "運命ってヤツを呪い続けてきたけど、\n今日は感謝したい気分だよ",
+    "en": "I’ve spent all this time cursing fate. Today I feel like thanking it."
+  },
+  {
+    "id": "section/6061/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/48/msg_text",
+    "ja": "サンキューな、ロム爺。\nこいつは情報料とこれまでのツケだ",
+    "en": "Thanks, Rom. That’s for the information and everything on my tab."
+  },
+  {
+    "id": "section/6061/line/48466/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/6061/line/48466/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6061/line/49/msg_text",
+    "ja": "スバルはリバーク邸で手に入れた\n数多の魔石や、値段のつきそうな財宝を\nロム爺に渡した。",
+    "en": "Subaru handed him the magic stones and the few treasures that looked worth selling from the Ribark mansion."
+  },
+  {
+    "id": "section/6061/line/5/msg_text",
+    "ja": "あの頃からは全てが変わってしまったが\nロム爺にとってスバルは、当時の記憶を\n共有できる数少ない相手だ。",
+    "en": "Everything had changed since then. Subaru was one of the few people Rom could share his memories of those days with."
+  },
+  {
+    "id": "section/6061/line/50/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/50/msg_text",
+    "ja": "なんじゃこの魔石は……",
+    "en": "Where did these magic stones come from…?"
+  },
+  {
+    "id": "section/6061/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/51/msg_text",
+    "ja": "リバークの宝物庫で\nガラクタの中に埋まってたヤツだ",
+    "en": "They were buried in the junk in Ribark’s treasury."
+  },
+  {
+    "id": "section/6061/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/52/msg_text",
+    "ja": "そいつを金に換えれば、\nもう老後の心配もいらねぇだろ",
+    "en": "Sell them and you won’t have to worry about money in your old age."
+  },
+  {
+    "id": "section/6061/line/53/msg_text",
+    "ja": "突然、いまだかつてない大金を\n差し出してきたスバルに、\nロム爺の中で警鐘が鳴る。",
+    "en": "Seeing Subaru offer him more money than he ever had before set alarm bells ringing in Rom’s head."
+  },
+  {
+    "id": "section/6061/line/53408/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6061/line/53408/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6061/line/54/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/54/msg_text",
+    "ja": "――いや、これは受け取れん",
+    "en": "—No. I can’t take this."
+  },
+  {
+    "id": "section/6061/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/55/msg_text",
+    "ja": "何言ってんだよ。ツケを払えって\n口酸っぱく言い続けてたのは\nそっちじゃねぇか",
+    "en": "What are you talking about? You’ve been telling me to pay the tab till you’re blue in the face."
+  },
+  {
+    "id": "section/6061/line/55428/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/55428/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6061/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/56/msg_text",
+    "ja": "そいつはここに置いてく。\nこれっきりだ。世話になったな",
+    "en": "I’m leaving it here. That’s the last of it. Thanks for everything."
+  },
+  {
+    "id": "section/6061/line/57/msg_text",
+    "ja": "ロム爺に背を向けて\n盗品蔵を出ていこうとするスバル。",
+    "en": "Subaru turned his back on Rom and started out of the loot house."
+  },
+  {
+    "id": "section/6061/line/58/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/58/msg_text",
+    "ja": "また、ツケを作りにこい",
+    "en": "Come back and run up another tab."
+  },
+  {
+    "id": "section/6061/line/59/msg_text",
+    "ja": "ロム爺の最後の言葉に\nスバルは答えることはなく、\n振り返ることもしなかった。",
+    "en": "Subaru didn’t answer Rom’s last words. He didn’t look back, either."
+  },
+  {
+    "id": "section/6061/line/6/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/6/msg_text",
+    "ja": "とにかく、無事に帰ってこい……",
+    "en": "Just make it back in one piece…"
+  },
+  {
+    "id": "section/6061/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/60/msg_text",
+    "ja": "……じゃあな、ロム爺",
+    "en": "…See you, Rom."
+  },
+  {
+    "id": "section/6061/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/61/msg_text",
+    "ja": "もう俺みたいのに\nいいように使われんじゃねぇぞ",
+    "en": "Don’t let anyone like me take advantage of you again."
+  },
+  {
+    "id": "section/6061/line/62/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6061/line/62/msg_text",
+    "ja": "――それで、これからどうするのかしら？",
+    "en": "—What do we do now, then?"
+  },
+  {
+    "id": "section/6061/line/62942/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/62942/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6061/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/63/msg_text",
+    "ja": "すぐにでもあいつのところにいきたい……\nと、言いたいところだけどな",
+    "en": "I want to go after him right this minute… That’s what I’d like to say, at least."
+  },
+  {
+    "id": "section/6061/line/64/msg_text",
+    "ja": "一行はリバーク領から戻ってきて、\n直接盗品蔵を訪ねていた。",
+    "en": "They’d gone directly to the loot house on their return from the Ribark domain."
+  },
+  {
+    "id": "section/6061/line/65/msg_text",
+    "ja": "ずっとここまで竜車を引いてきた\nパトラッシュにも疲労の色が見え、\n食料や水も尽きてしまっている。",
+    "en": "Patrasche was visibly tired from pulling the carriage all the way back. They were also out of food and water."
+  },
+  {
+    "id": "section/6061/line/65213/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6061/line/65213/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6061/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/66/msg_text",
+    "ja": "それに――",
+    "en": "Besides…"
+  },
+  {
+    "id": "section/6061/line/67/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6061/line/67/msg_text",
+    "ja": "それに？",
+    "en": "Besides?"
+  },
+  {
+    "id": "section/6061/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/68/msg_text",
+    "ja": "いや、こっちの話だ。\n準備しなきゃいけないことがあるからな",
+    "en": "Nothing. Just something I need to get ready."
+  },
+  {
+    "id": "section/6061/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/69/msg_text",
+    "ja": "出発は明朝にしよう。\n今日は必要な物資を揃えるにとどめて、\nみんなはしっかり休んでくれ",
+    "en": "We’ll leave tomorrow morning. For today, we’ll pick up supplies, and everyone can get a good rest."
+  },
+  {
+    "id": "section/6061/line/69200/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/69200/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6061/line/7/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/7/msg_text",
+    "ja": "フェルトのことを話せるのは、\nもうお前さんくらいしかおらん",
+    "en": "You’re about the only one left I can talk to about Felt."
+  },
+  {
+    "id": "section/6061/line/78839/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6061/line/78839/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6061/line/8/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/8/msg_text",
+    "ja": "儂は――",
+    "en": "I—"
+  },
+  {
+    "id": "section/6061/line/80188/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6061/line/80188/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6061/line/9/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6061/line/9/msg_text",
+    "ja": "一人でぶつぶつ、何言ってるんだ？\nとうとう耄碌が始まったかよ",
+    "en": "What’re you muttering to yourself about? Finally going senile?"
+  },
+  {
+    "id": "section/6061/scene/10/name",
+    "ja": "ツケ",
+    "en": "The Tab"
+  },
+  {
+    "id": "section/6061/scene/10/route",
+    "ja": "本編：共通",
+    "en": "Main Story: Common"
+  }
+]

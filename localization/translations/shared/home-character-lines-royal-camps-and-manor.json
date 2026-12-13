@@ -1,0 +1,802 @@
+[
+  {
+    "id": "character/al01/greetLines/0",
+    "ja": "よっ、兄弟！無事で何よりだぜ",
+    "en": "Hey, bro! Good to see you're in one piece."
+  },
+  {
+    "id": "character/al01/greetLines/1",
+    "ja": "オッサンに何か用かい？",
+    "en": "Need something from this old guy?"
+  },
+  {
+    "id": "character/al01/greetLines/2",
+    "ja": "姫さんの機嫌を損ねねぇようにしねぇとな",
+    "en": "Better make sure we don't upset the princess."
+  },
+  {
+    "id": "character/al01/quote",
+    "ja": "隻腕の風来坊、アルだぜ",
+    "en": "I'm Al, the one-armed wanderer."
+  },
+  {
+    "id": "character/al01/tapLines/0",
+    "ja": "おっと、オッサンをつついても何も出ねぇぜ？",
+    "en": "Hey, prodding an old guy won't get you anything."
+  },
+  {
+    "id": "character/al01/tapLines/1",
+    "ja": "まあ気楽にいこうや、兄弟",
+    "en": "Let's take it easy, bro."
+  },
+  {
+    "id": "character/al01/tapLines/2",
+    "ja": "ヘルメット越しじゃ表情は見えねぇよな",
+    "en": "Can't see my expression through the helmet, can you?"
+  },
+  {
+    "id": "character/al01/tapLines/3",
+    "ja": "ヤレヤレ、人使いが荒いねぇ",
+    "en": "Sheesh. You work a guy hard."
+  },
+  {
+    "id": "character/anastasia01/greetLines/0",
+    "ja": "ウチはアナスタシア・ホーシン。よろしゅうな",
+    "en": "I'm Anastasia Hoshin. Pleased to meet ya."
+  },
+  {
+    "id": "character/anastasia01/greetLines/1",
+    "ja": "儲け話の匂いがプンプンするなぁ！",
+    "en": "I can practically smell the money in this deal!"
+  },
+  {
+    "id": "character/anastasia01/greetLines/2",
+    "ja": "おかえり！今日もがっぽり稼ごうな！",
+    "en": "Welcome back! Let's rake it in again today!"
+  },
+  {
+    "id": "character/anastasia01/quote",
+    "ja": "商会長の野心やで！",
+    "en": "A Company President's Ambition!"
+  },
+  {
+    "id": "character/anastasia01/tapLines/0",
+    "ja": "なになに？ウチに商談の持ち込みかいな？",
+    "en": "Well, well. Have you brought me a business proposition?"
+  },
+  {
+    "id": "character/anastasia01/tapLines/1",
+    "ja": "タダでウチに触ろうなんて、いい度胸やなぁ",
+    "en": "Touching me for free? You've got nerve."
+  },
+  {
+    "id": "character/anastasia01/tapLines/2",
+    "ja": "ウチは欲張りやから、欲しいもんは全部手に入れるで！",
+    "en": "I'm greedy, so I mean to get everything I want!"
+  },
+  {
+    "id": "character/anastasia01/tapLines/3",
+    "ja": "ふふっ、あんたと話すんは飽きひんなぁ",
+    "en": "Hehe, talking to you never gets old."
+  },
+  {
+    "id": "character/anastasia_2022swimsuit01/greetLines/0",
+    "ja": "海でも商機は見逃さへんで！",
+    "en": "I won't pass up a business opportunity just because I'm at the beach!"
+  },
+  {
+    "id": "character/anastasia_2022swimsuit01/greetLines/1",
+    "ja": "パラソルと冷たいジュースはいらんか？",
+    "en": "Fancy a parasol and some cold juice?"
+  },
+  {
+    "id": "character/anastasia_2022swimsuit01/quote",
+    "ja": "海でも商機は見逃さへん！",
+    "en": "Business Opportunities at the Beach"
+  },
+  {
+    "id": "character/anastasia_2022swimsuit01/tapLines/0",
+    "ja": "波の音聞きながらのんびりするんもええな",
+    "en": "It's nice to put your feet up and listen to the waves."
+  },
+  {
+    "id": "character/anastasia_2022swimsuit01/tapLines/1",
+    "ja": "ふふっ、水着姿に見惚れたか？",
+    "en": "Hehe, taken by how I look in a swimsuit, are you?"
+  },
+  {
+    "id": "character/anastasia_2022swimsuit01/tapLines/2",
+    "ja": "夏休みもがっぽり稼ぐで〜！",
+    "en": "Let's rake it in all summer long!"
+  },
+  {
+    "id": "character/anastasia_chocolatier01/greetLines/0",
+    "ja": "特製チョコレートの出来上がりや！",
+    "en": "The special chocolate is ready!"
+  },
+  {
+    "id": "character/anastasia_chocolatier01/greetLines/1",
+    "ja": "甘い商談でみんなハッピーやな！",
+    "en": "A sweet deal makes everybody happy!"
+  },
+  {
+    "id": "character/anastasia_chocolatier01/quote",
+    "ja": "甘い商談といこか！",
+    "en": "Let's make a sweet deal!"
+  },
+  {
+    "id": "character/anastasia_chocolatier01/tapLines/0",
+    "ja": "ひとくち食べたら虜になる味やで",
+    "en": "One bite of this and you'll be hooked."
+  },
+  {
+    "id": "character/anastasia_chocolatier01/tapLines/1",
+    "ja": "原価と利益率はバッチリ計算済みや！",
+    "en": "Costs and profit margins are all worked out!"
+  },
+  {
+    "id": "character/anastasia_chocolatier01/tapLines/2",
+    "ja": "あんたには特別におまけしたるわ",
+    "en": "I'll throw in a little extra, just for you."
+  },
+  {
+    "id": "character/anastasia_dress01/greetLines/0",
+    "ja": "パーティには贈り物をな。商人の基本やで",
+    "en": "Bring a gift when you go to a party. Any merchant knows that."
+  },
+  {
+    "id": "character/anastasia_dress01/greetLines/1",
+    "ja": "このドレス、なかなかええ仕立てやろ？",
+    "en": "Fine tailoring on this dress, isn't it?"
+  },
+  {
+    "id": "character/anastasia_dress01/quote",
+    "ja": "パーティには贈り物をな",
+    "en": "Bring a Present to the Party"
+  },
+  {
+    "id": "character/anastasia_dress01/tapLines/0",
+    "ja": "社交界も戦場や。気合入れていかんとな",
+    "en": "High society's a battlefield of its own. We'd better go in ready."
+  },
+  {
+    "id": "character/anastasia_dress01/tapLines/1",
+    "ja": "ウチのエスコート、頼りにしてるで？",
+    "en": "I'm counting on you to escort me, all right?"
+  },
+  {
+    "id": "character/anastasia_dress01/tapLines/2",
+    "ja": "ふふん、華やかさでも負けへんよ",
+    "en": "Hehe, I can hold my own when it comes to looking glamorous, too."
+  },
+  {
+    "id": "character/anastasia_kimono01/greetLines/0",
+    "ja": "カララギ風の着物や。雅で風情があるやろ？",
+    "en": "It's a Kararagi-style kimono. Refined and charming, isn't it?"
+  },
+  {
+    "id": "character/anastasia_kimono01/greetLines/1",
+    "ja": "商売繁盛の祈願にいこか！",
+    "en": "Let's go pray for good business!"
+  },
+  {
+    "id": "character/anastasia_kimono01/quote",
+    "ja": "カララギ風の雅な装いや",
+    "en": "Kararagi Elegance"
+  },
+  {
+    "id": "character/anastasia_kimono01/tapLines/0",
+    "ja": "袖の振りひとつで商談まとめたるわ",
+    "en": "I'll close the deal with one flutter of my sleeve."
+  },
+  {
+    "id": "character/anastasia_kimono01/tapLines/1",
+    "ja": "ふふっ、似合ってるやろ？",
+    "en": "Hehe, it suits me, doesn't it?"
+  },
+  {
+    "id": "character/anastasia_kimono01/tapLines/2",
+    "ja": "あんたとお茶でも飲みたい気分やね",
+    "en": "I feel like having a cup of tea with you."
+  },
+  {
+    "id": "character/julius01/greetLines/0",
+    "ja": "近衛騎士団所属、ユリウス・ユークリウスだ",
+    "en": "Julius Juukulius, of the Royal Guard."
+  },
+  {
+    "id": "character/julius01/greetLines/1",
+    "ja": "我が友よ、無事の帰還を歓迎しよう",
+    "en": "My friend, welcome back. I'm glad you returned safely."
+  },
+  {
+    "id": "character/julius01/greetLines/2",
+    "ja": "騎士としての誇りにかけて、君を守ろう",
+    "en": "On my honor as a knight, I shall protect you."
+  },
+  {
+    "id": "character/julius01/quote",
+    "ja": "最優の騎士、ユリウス・ユークリウス",
+    "en": "Julius Juukulius, the Finest Knight"
+  },
+  {
+    "id": "character/julius01/tapLines/0",
+    "ja": "失敬な、騎士に気安く触れるものではないよ",
+    "en": "How rude. You shouldn't touch a knight without permission."
+  },
+  {
+    "id": "character/julius01/tapLines/1",
+    "ja": "ふっ、君のそういう率直さは嫌いではないがね",
+    "en": "Hm. I rather like that frankness of yours, though."
+  },
+  {
+    "id": "character/julius01/tapLines/2",
+    "ja": "精霊たちも君に興味を示しているようだ",
+    "en": "The spirits seem interested in you, too."
+  },
+  {
+    "id": "character/julius01/tapLines/3",
+    "ja": "最優の騎士として、君の期待に応えよう",
+    "en": "As the Finest Knight, I'll live up to your expectations."
+  },
+  {
+    "id": "character/julius_chocolatier01/greetLines/0",
+    "ja": "ショコラティエのユリウスだ。甘美なひとときをお届けしよう",
+    "en": "Julius, chocolatier, at your service. Allow me to offer you a sweet moment."
+  },
+  {
+    "id": "character/julius_chocolatier01/greetLines/1",
+    "ja": "心を込めて創り上げたチョコレートだよ",
+    "en": "I put my heart into making this chocolate."
+  },
+  {
+    "id": "character/julius_chocolatier01/quote",
+    "ja": "心づくしの品をお届けしよう",
+    "en": "Permit me to offer you something made from the heart."
+  },
+  {
+    "id": "character/julius_chocolatier01/tapLines/0",
+    "ja": "君の口に合えば嬉しいのだが",
+    "en": "I hope it's to your taste."
+  },
+  {
+    "id": "character/julius_chocolatier01/tapLines/1",
+    "ja": "ふっ、甘い香りに包まれるのも悪くない",
+    "en": "Hm. There's something pleasant about being surrounded by such a sweet scent."
+  },
+  {
+    "id": "character/julius_chocolatier01/tapLines/2",
+    "ja": "一口どうぞ、我が友よ",
+    "en": "Have a taste, my friend."
+  },
+  {
+    "id": "character/julius_jersey01/greetLines/0",
+    "ja": "スバルから借りたジャージだ。意外と着心地が良いね",
+    "en": "I borrowed this tracksuit from Subaru. It's surprisingly comfortable."
+  },
+  {
+    "id": "character/julius_jersey01/greetLines/1",
+    "ja": "騎士の鎧を脱ぎ、息抜きといこう",
+    "en": "Let us take off our armor and have a little respite."
+  },
+  {
+    "id": "character/julius_jersey01/quote",
+    "ja": "異世界の装いを借りてみたよ",
+    "en": "I borrowed an outfit from another world."
+  },
+  {
+    "id": "character/julius_jersey01/tapLines/0",
+    "ja": "ふっ、私には似合わないかい？",
+    "en": "Hm. Doesn't it suit me?"
+  },
+  {
+    "id": "character/julius_jersey01/tapLines/1",
+    "ja": "運動着としての機能性は実に見事だ",
+    "en": "It's quite well designed for exercise."
+  },
+  {
+    "id": "character/julius_jersey01/tapLines/2",
+    "ja": "たまには肩肘を張らない時間も必要だね",
+    "en": "It's important to let yourself relax once in a while."
+  },
+  {
+    "id": "character/julius_kimono01/greetLines/0",
+    "ja": "おかえりなさい！ユリウスです",
+    "en": "Welcome back. It's Julius."
+  },
+  {
+    "id": "character/julius_kimono01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/julius_kimono01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/julius_kimono01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/julius_mantleoff01/greetLines/0",
+    "ja": "マントを外し、軽装で任務に当たるよ",
+    "en": "I'll leave the cloak behind and travel light for the mission."
+  },
+  {
+    "id": "character/julius_mantleoff01/greetLines/1",
+    "ja": "剣の冴えに曇りはない",
+    "en": "My swordsmanship is as sharp as ever."
+  },
+  {
+    "id": "character/julius_mantleoff01/quote",
+    "ja": "身軽な姿で任務に就く",
+    "en": "Travel Light on Duty"
+  },
+  {
+    "id": "character/julius_mantleoff01/tapLines/0",
+    "ja": "素早い剣技には身軽さが重要だ",
+    "en": "You need to move freely for quick swordplay."
+  },
+  {
+    "id": "character/julius_mantleoff01/tapLines/1",
+    "ja": "我が六属性の精霊たちよ、力を貸してくれ",
+    "en": "My spirits of the six elements, lend me your power."
+  },
+  {
+    "id": "character/julius_mantleoff01/tapLines/2",
+    "ja": "君と共に歩めることを誇りに思うよ",
+    "en": "I'm proud to walk beside you."
+  },
+  {
+    "id": "character/otto01/greetLines/0",
+    "ja": "オットー・スーウェンと申します！",
+    "en": "My name is Otto Suwen!"
+  },
+  {
+    "id": "character/otto01/greetLines/1",
+    "ja": "あ、おかえりなさい！無事でよかったです！",
+    "en": "Oh, welcome back! I'm glad you're safe."
+  },
+  {
+    "id": "character/otto01/greetLines/2",
+    "ja": "今日も良い商売ができるといいですね！",
+    "en": "I hope we do good business again today!"
+  },
+  {
+    "id": "character/otto01/quote",
+    "ja": "旅商人オットー・スーウェンです！",
+    "en": "I'm Otto Suwen, a traveling merchant!"
+  },
+  {
+    "id": "character/otto01/tapLines/0",
+    "ja": "わわっ！何ですか急に！",
+    "en": "Whoa! What was that for?"
+  },
+  {
+    "id": "character/otto01/tapLines/1",
+    "ja": "僕、内政官兼なんでも屋じゃないんですけど！？",
+    "en": "I'm a domestic affairs officer! That doesn't make me your handyman!"
+  },
+  {
+    "id": "character/otto01/tapLines/2",
+    "ja": "言っておきますけど、僕にツケは効きませんよ！",
+    "en": "Just so you know, I don't sell on credit!"
+  },
+  {
+    "id": "character/otto01/tapLines/3",
+    "ja": "またスバルさんに厄介事に巻き込まれそうな予感が…",
+    "en": "I have a feeling Mr. Natsuki is about to drag me into trouble again…"
+  },
+  {
+    "id": "character/pack01/greetLines/0",
+    "ja": "ボクの名前はパック。リアの父親代わりさ",
+    "en": "My name's Puck. I'm like a dad to Lia."
+  },
+  {
+    "id": "character/pack01/greetLines/1",
+    "ja": "やぁ！今日もリアをよろしくね",
+    "en": "Hi! Take good care of Lia again today, all right?"
+  },
+  {
+    "id": "character/pack01/greetLines/2",
+    "ja": "ボクは朝から夕方までしか活動できないからね〜",
+    "en": "I can only be out from morning till evening, y'know."
+  },
+  {
+    "id": "character/pack01/quote",
+    "ja": "ボクの名前はパック。大精霊さ",
+    "en": "My name is Puck. I'm a great spirit."
+  },
+  {
+    "id": "character/pack01/tapLines/0",
+    "ja": "ふふっ、ボクの毛並みは最高だろう？",
+    "en": "Hehe, my fur's the best, isn't it?"
+  },
+  {
+    "id": "character/pack01/tapLines/1",
+    "ja": "リアを泣かせたら、容赦しないからね？",
+    "en": "I'll show no mercy if you make Lia cry, all right?"
+  },
+  {
+    "id": "character/pack01/tapLines/2",
+    "ja": "肉球ぷにぷにするかい？",
+    "en": "Wanna squish my paw pads?"
+  },
+  {
+    "id": "character/pack01/tapLines/3",
+    "ja": "ん〜、そこそこ、気持ちいいかも",
+    "en": "Mmm, right there. That feels rather nice."
+  },
+  {
+    "id": "character/pack_costume01/greetLines/0",
+    "ja": "リアが選んでくれた衣装さ！可愛いだろう？",
+    "en": "Lia picked out this outfit for me! Cute, isn't it?"
+  },
+  {
+    "id": "character/pack_costume01/greetLines/1",
+    "ja": "オシャレな大精霊の登場だよ！",
+    "en": "Make way for a stylish great spirit!"
+  },
+  {
+    "id": "character/pack_costume01/quote",
+    "ja": "オシャレしてみたよ",
+    "en": "I thought I'd dress up."
+  },
+  {
+    "id": "character/pack_costume01/tapLines/0",
+    "ja": "蝶ネクタイが決まってるかい？",
+    "en": "How's the bow tie? Snazzy, right?"
+  },
+  {
+    "id": "character/pack_costume01/tapLines/1",
+    "ja": "ふふっ、撫でてくれてもいいよ",
+    "en": "Hehe, you can pet me if you like."
+  },
+  {
+    "id": "character/pack_costume01/tapLines/2",
+    "ja": "リアの笑顔がボクの幸せさ",
+    "en": "Lia's smile is what makes me happy."
+  },
+  {
+    "id": "character/pack_xmas01/greetLines/0",
+    "ja": "メリークリスマス！サンタパックだよ！",
+    "en": "Merry Christmas! It's Santa Puck!"
+  },
+  {
+    "id": "character/pack_xmas01/greetLines/1",
+    "ja": "良い子のみんなにプレゼントを届けよう",
+    "en": "Let's bring presents to all the good kids."
+  },
+  {
+    "id": "character/pack_xmas01/quote",
+    "ja": "メリークリスマス！",
+    "en": "Merry Christmas!"
+  },
+  {
+    "id": "character/pack_xmas01/tapLines/0",
+    "ja": "ソリを引くのはトナカイの役目だけどね",
+    "en": "Though pulling the sleigh is the reindeer's job."
+  },
+  {
+    "id": "character/pack_xmas01/tapLines/1",
+    "ja": "リアに素敵な贈り物をしなきゃ！",
+    "en": "I've gotta get Lia something wonderful!"
+  },
+  {
+    "id": "character/pack_xmas01/tapLines/2",
+    "ja": "ほらほら、ケーキを食べようよ！",
+    "en": "Come on, let's have some cake!"
+  },
+  {
+    "id": "character/priscilla01/greetLines/0",
+    "ja": "妾の名はプリシラ・バーリエル。平伏すがよい",
+    "en": "My name is Priscilla Barielle. Bow before me."
+  },
+  {
+    "id": "character/priscilla01/greetLines/1",
+    "ja": "妾を退屈させるでないぞ、凡愚め",
+    "en": "Do not bore me, fool."
+  },
+  {
+    "id": "character/priscilla01/greetLines/2",
+    "ja": "この世界は妾にとって都合の良いようにできておる",
+    "en": "This world is made to suit me."
+  },
+  {
+    "id": "character/priscilla01/quote",
+    "ja": "妾の名はプリシラ・バーリエル",
+    "en": "My name is Priscilla Barielle."
+  },
+  {
+    "id": "character/priscilla01/tapLines/0",
+    "ja": "無礼者が。妾に触れてよいと誰が許した？",
+    "en": "Insolent wretch. Who gave you leave to touch me?"
+  },
+  {
+    "id": "character/priscilla01/tapLines/1",
+    "ja": "ふん、妾の機嫌を損ねたいのか？",
+    "en": "Hmph. Do you wish to displease me?"
+  },
+  {
+    "id": "character/priscilla01/tapLines/2",
+    "ja": "妾を笑わせてみせよ、褒美を取らせてやる",
+    "en": "Make me laugh and I'll grant you a reward."
+  },
+  {
+    "id": "character/priscilla01/tapLines/3",
+    "ja": "妾の美しさに眩暈でも起こしたか？",
+    "en": "Has my beauty made you dizzy?"
+  },
+  {
+    "id": "character/priscilla_2022swimsuit01/greetLines/0",
+    "ja": "太陽の神すら妾を賛美しておるわ",
+    "en": "Even the sun god sings my praises."
+  },
+  {
+    "id": "character/priscilla_2022swimsuit01/greetLines/1",
+    "ja": "海原も妾の庭園にすぎん",
+    "en": "The sea is no more than my garden."
+  },
+  {
+    "id": "character/priscilla_2022swimsuit01/quote",
+    "ja": "太陽の光を浴びる妾に見惚れよ",
+    "en": "Admire me in the sunlight."
+  },
+  {
+    "id": "character/priscilla_2022swimsuit01/tapLines/0",
+    "ja": "陽光が妾の肌を焦がすことなどあり得ん",
+    "en": "The light of the sun could never scorch my skin."
+  },
+  {
+    "id": "character/priscilla_2022swimsuit01/tapLines/1",
+    "ja": "ふっ、見惚れて言葉も出ぬか",
+    "en": "Hmph. Has my beauty left you speechless?"
+  },
+  {
+    "id": "character/priscilla_2022swimsuit01/tapLines/2",
+    "ja": "良き風が吹いておるのう",
+    "en": "Such a pleasant breeze."
+  },
+  {
+    "id": "character/priscilla_dress01/greetLines/0",
+    "ja": "宴の始まりじゃ。美酒に酔いしれるがよい",
+    "en": "The feast begins. Lose yourself in the fine wine."
+  },
+  {
+    "id": "character/priscilla_dress01/greetLines/1",
+    "ja": "妾の輝きが全てを照らしておる",
+    "en": "My radiance illuminates everything."
+  },
+  {
+    "id": "character/priscilla_dress01/quote",
+    "ja": "優雅なる饗宴を楽しもうぞ",
+    "en": "Let us enjoy an elegant feast."
+  },
+  {
+    "id": "character/priscilla_dress01/tapLines/0",
+    "ja": "扇の陰から妾の視線を感じるか？",
+    "en": "Can you feel my gaze behind the fan?"
+  },
+  {
+    "id": "character/priscilla_dress01/tapLines/1",
+    "ja": "ふふっ、退屈しのぎにはなるのう",
+    "en": "Hehe. I suppose that will pass the time."
+  },
+  {
+    "id": "character/priscilla_dress01/tapLines/2",
+    "ja": "妾の手を取る名誉を与えよう",
+    "en": "I grant you the honor of taking my hand."
+  },
+  {
+    "id": "character/priscilla_halloween01/greetLines/0",
+    "ja": "夜の帳が下りたようじゃの",
+    "en": "It seems the curtain of night has fallen."
+  },
+  {
+    "id": "character/priscilla_halloween01/greetLines/1",
+    "ja": "魑魅魍魎など、妾の一瞥で灰燼に帰すわ",
+    "en": "A single glance from me will reduce those monsters to ashes."
+  },
+  {
+    "id": "character/priscilla_halloween01/quote",
+    "ja": "悪戯など興醒めよ",
+    "en": "Petty Tricks Bore Me"
+  },
+  {
+    "id": "character/priscilla_halloween01/tapLines/0",
+    "ja": "悪戯などしてみよ、首を刎ねてくれる",
+    "en": "Try playing a trick and I'll take your head."
+  },
+  {
+    "id": "character/priscilla_halloween01/tapLines/1",
+    "ja": "菓子などより、妾に忠誠を誓え",
+    "en": "Keep your sweets. Pledge your loyalty to me."
+  },
+  {
+    "id": "character/priscilla_halloween01/tapLines/2",
+    "ja": "ふふ、夜の月が妾を照らしておる",
+    "en": "Hehe. The moon lights me beautifully tonight."
+  },
+  {
+    "id": "character/priscilla_nemaki01/greetLines/0",
+    "ja": "おかえりなさい！プリシラです",
+    "en": "Welcome back. It's Priscilla."
+  },
+  {
+    "id": "character/priscilla_nemaki01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/priscilla_nemaki01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/priscilla_nemaki01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/priscilla_queen01/greetLines/0",
+    "ja": "王冠など、妾の美しさの添え物にすぎん",
+    "en": "The crown is merely an ornament to my beauty."
+  },
+  {
+    "id": "character/priscilla_queen01/greetLines/1",
+    "ja": "ルグニカを妾の色に染め上げてやろう",
+    "en": "I'll paint all of Lugunica in my colors."
+  },
+  {
+    "id": "character/priscilla_queen01/quote",
+    "ja": "妾が王となるは必然",
+    "en": "My Ascension Is Inevitable"
+  },
+  {
+    "id": "character/priscilla_queen01/tapLines/0",
+    "ja": "妾の臣民よ、励むがよい",
+    "en": "Apply yourselves, my subjects."
+  },
+  {
+    "id": "character/priscilla_queen01/tapLines/1",
+    "ja": "ふん、妾に傅くが幸福であるぞ",
+    "en": "Hmph. Serving me is happiness itself."
+  },
+  {
+    "id": "character/priscilla_queen01/tapLines/2",
+    "ja": "覇道を進む妾を崇めるがよい",
+    "en": "Revere me as I walk the path to supremacy."
+  },
+  {
+    "id": "character/priscilla_xmas01/greetLines/0",
+    "ja": "おかえりなさい！プリシラです",
+    "en": "Welcome back. It's Priscilla."
+  },
+  {
+    "id": "character/priscilla_xmas01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/priscilla_xmas01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/priscilla_xmas01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/roswaal01/greetLines/0",
+    "ja": "やぁ〜ぁやぁ〜ぁ、おかえりなさい〜い",
+    "en": "Weeell, well. Welcome baaack."
+  },
+  {
+    "id": "character/roswaal01/greetLines/1",
+    "ja": "メイザース辺境伯、ロズワール・L・メイザースだよ〜ぅ",
+    "en": "I'm Roswaal L. Mathers, the Margrave of Maaathers."
+  },
+  {
+    "id": "character/roswaal01/greetLines/2",
+    "ja": "き〜ぃみはどんな物語を紡ぐのか〜な？",
+    "en": "What kind of story will youuu weave, I wonder?"
+  },
+  {
+    "id": "character/roswaal01/quote",
+    "ja": "辺境伯ロズワール・L・メイザースだよ〜ぅ",
+    "en": "I am Maaaargrave Roswaal L. Mathers."
+  },
+  {
+    "id": "character/roswaal01/tapLines/0",
+    "ja": "おやお〜や、気安いことだね〜え",
+    "en": "Oh, myyy. Rather familiar, aren't we?"
+  },
+  {
+    "id": "character/roswaal01/tapLines/1",
+    "ja": "私を試そうというのかな〜ぁ？",
+    "en": "Are you trying to teeest me?"
+  },
+  {
+    "id": "character/roswaal01/tapLines/2",
+    "ja": "全ては〜ぁ、私の福音書の示すがままに〜ぃ",
+    "en": "Everything will go just as my Gospel foretells."
+  },
+  {
+    "id": "character/roswaal01/tapLines/3",
+    "ja": "くすぐったいこと〜ぉをするね〜え",
+    "en": "That tiiickles, you know."
+  },
+  {
+    "id": "character/roswaal_formal01/greetLines/0",
+    "ja": "式典用の礼装だよ〜ぅ。似合っているか〜な？",
+    "en": "It's formal wear for the ceremony. Does it suuuit me?"
+  },
+  {
+    "id": "character/roswaal_formal01/greetLines/1",
+    "ja": "さあ、会談を始めようじゃあない〜か",
+    "en": "Now, shall we begiiin our talks?"
+  },
+  {
+    "id": "character/roswaal_formal01/quote",
+    "ja": "たまには改まった格好もね〜ぇ",
+    "en": "It doesn't hurt to dress up on occaaasion."
+  },
+  {
+    "id": "character/roswaal_formal01/tapLines/0",
+    "ja": "ふふ〜ん、道化の化粧がないと新鮮か〜い？",
+    "en": "Hehe. Do I look different enough without my clown makeup?"
+  },
+  {
+    "id": "character/roswaal_formal01/tapLines/1",
+    "ja": "私の方針に揺らぎはないよ〜ぅ",
+    "en": "My course has not changed in the leeeast."
+  },
+  {
+    "id": "character/roswaal_formal01/tapLines/2",
+    "ja": "期待しているよ、我が友〜よ",
+    "en": "I'm counting on you, my dear frieeend."
+  },
+  {
+    "id": "character/roswaal_halloween01/greetLines/0",
+    "ja": "おかえりなさい！ロズワールです",
+    "en": "Welcome back. It's Roswaal."
+  },
+  {
+    "id": "character/roswaal_halloween01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/roswaal_halloween01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/roswaal_halloween01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/roswaal_quest01/greetLines/0",
+    "ja": "おかえりなさい！ロズワールです",
+    "en": "Welcome back. It's Roswaal."
+  },
+  {
+    "id": "character/roswaal_quest01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/roswaal_quest01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/roswaal_quest01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  }
+]

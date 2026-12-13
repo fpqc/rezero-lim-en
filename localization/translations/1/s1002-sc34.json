@@ -1,0 +1,437 @@
+[
+  {
+    "id": "section/1002/line/445/msg_text",
+    "ja": "盗品蔵への道がわからず、誰かに道を\n尋ねようとするスバル。しかしそれはなか\nなかうまくいかず……",
+    "en": "Subaru has lost his way to the loot house. He tries asking for directions, but it doesn’t go well…"
+  },
+  {
+    "id": "section/1002/line/446/msg_text",
+    "ja": "――王都の大通り・昼",
+    "en": "Royal Capital, Main Street — Day"
+  },
+  {
+    "id": "section/1002/line/447/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/447/msg_text",
+    "ja": "クソ、足踏みしてる暇がねぇ！\nとにかく、盗品蔵に急がねぇと……！",
+    "en": "Damn it! I can’t stand around here! I’ve gotta get to the loot house!"
+  },
+  {
+    "id": "section/1002/line/448/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/448/msg_text",
+    "ja": "ひとまず貧民街に戻って……。\nチクショウ！　道はどっちだ！？",
+    "en": "First, back to the slums… Damn it! Which way?!"
+  },
+  {
+    "id": "section/1002/line/449/msg_text",
+    "ja": "焦りと不安ばかりが肥大化して、\n思うように道は見つからない。",
+    "en": "The panic and dread only grow, and he still can’t find his way."
+  },
+  {
+    "id": "section/1002/line/450/msg_text",
+    "ja": "戻らなくちゃならない盗品蔵へ\n戻るどころか、道を誤り、ぶつかり、\n焦燥は募る一方で――。",
+    "en": "He needs to get back to the loot house, but he takes wrong turns and bumps into people. His desperation grows with every step…"
+  },
+  {
+    "id": "section/1002/line/451/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/451/msg_text",
+    "ja": "ダメだ。人に聞こうとしても、\n端から貧民街なんて誰もいきたがらねぇ。\nチクショウ、どうすりゃいい！",
+    "en": "It’s no use. Even if I ask, nobody wants anything to do with the slums. Damn it, what am I supposed to do?!"
+  },
+  {
+    "id": "section/1002/line/452/msg_text",
+    "ja": "苛立ちから、思わず持っていたビニール袋を\n壁に投げつける。そんなことをしても、意味\nなんて何もないのはわかっていても――。",
+    "en": "In a fit of frustration, he throws his plastic bag at the wall. He knows it won’t do him any good, but…"
+  },
+  {
+    "id": "section/1002/line/453/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/453/msg_text",
+    "ja": "ちっ、八つ当たりなんて情けねぇ。\n袋も……クソ、中身もこれかよ",
+    "en": "Tch. Taking it out on a bag. Pathetic. And now the bag’s… Damn, the stuff inside too?"
+  },
+  {
+    "id": "section/1002/line/454/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/1002/line/454/msg_text",
+    "ja": "すんすん、すんすんすん……",
+    "en": "Sniff, sniff. Sniff, sniff, sniff…"
+  },
+  {
+    "id": "section/1002/line/455/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1002/line/455/msg_text",
+    "ja": "おにーさん、それなにー？\nすごーいい匂いするー",
+    "en": "Mister, what’s that? It smells soooo good!"
+  },
+  {
+    "id": "section/1002/line/456/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/456/msg_text",
+    "ja": "あ？　誰かと思ったら……。\nお前、まだこんなとこにいたのか。\n確か、ミミって言ったっけ……",
+    "en": "Huh? Oh, it’s you… You’re still around here? It was Mimi, right…?"
+  },
+  {
+    "id": "section/1002/line/457/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1002/line/457/msg_text",
+    "ja": "んん〜？\nおにーさん、どっかで会った？\nミミのことしってるかんじ？",
+    "en": "Hmmm? Have we met, mister? You know Mimi?"
+  },
+  {
+    "id": "section/1002/line/458/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/458/msg_text",
+    "ja": "ああ？　知ってるも何も、\nついさっき会ったばっかじゃねぇか",
+    "en": "Huh? Of course I know you. We just met a little while ago."
+  },
+  {
+    "id": "section/1002/line/459/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1002/line/459/msg_text",
+    "ja": "さっき？\nさっきって、いつのさっき？\nんんー、記憶にございませんなー",
+    "en": "A little while ago? How long’s a little while? Hmmm. Mimi has no recollection of that whatsoever!"
+  },
+  {
+    "id": "section/1002/line/460/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/460/msg_text",
+    "ja": "俺のコンポタ、うまそうに食ってたろ？\n悪ぃけど冗談に付き合ってる暇は……",
+    "en": "You loved my corn potage snack, remember? Sorry, I don’t have time for jokes…"
+  },
+  {
+    "id": "section/1002/line/461/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1002/line/461/msg_text",
+    "ja": "ぽん、こた……？",
+    "en": "Pone… cortage…?"
+  },
+  {
+    "id": "section/1002/line/462/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/462/msg_text",
+    "ja": "……それも、二回目だぞ。\nこれだよ、この袋の中身",
+    "en": "…That’s the second time you’ve said that. Here. It’s what’s inside this bag."
+  },
+  {
+    "id": "section/1002/line/463/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1002/line/463/msg_text",
+    "ja": "おー？　やっぱ食べ物？\nおいしそーなにほひ！",
+    "en": "Oooh? It IS food? Smells yummy!"
+  },
+  {
+    "id": "section/1002/line/464/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/464/msg_text",
+    "ja": "はぁ……やるよ。\nぐずぐずの袋の中身でよけりゃな",
+    "en": "Sigh… You can have it. If you don’t mind a bagful of crumbs."
+  },
+  {
+    "id": "section/1002/line/465/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1002/line/465/msg_text",
+    "ja": "やたー！　はぐはぐ……うまー！\nすごーうまし！　うまし！",
+    "en": "Yaaay! Nom nom… Yum! Soooo tasty! Tasty!"
+  },
+  {
+    "id": "section/1002/line/466/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/466/msg_text",
+    "ja": "食いながらでいいから聞いてくれ。\n実は貧民街にいきたいんだが――、",
+    "en": "You can keep eating, but listen. I need to get to the slums—"
+  },
+  {
+    "id": "section/1002/line/467/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1002/line/467/msg_text",
+    "ja": "オイ、兄ちゃん。そこで何しとる？\nうちのミミになんか用なんか？",
+    "en": "Oi, lad. What’re ya doing over there? You want somethin’ with our Mimi?"
+  },
+  {
+    "id": "section/1002/line/467/option/0/msg_quote",
+    "ja": "……保護者のご登場か。\n目を離したらダメじゃねぇか",
+    "en": "…And here comes her guardian. You shouldn’t be taking your eyes off her."
+  },
+  {
+    "id": "section/1002/line/467/option/0/msg_quote_subject",
+    "ja": "保護者",
+    "en": "Call out her guardian"
+  },
+  {
+    "id": "section/1002/line/467/option/1/msg_quote",
+    "ja": "ああ、クソ！　用も何も、\nまた迷子になってたぞ、気を付けろよ",
+    "en": "Ah, damn it! Want something? She got lost AGAIN. Keep an eye on her!"
+  },
+  {
+    "id": "section/1002/line/467/option/1/msg_quote_subject",
+    "ja": "迷子",
+    "en": "Point out she’s lost"
+  },
+  {
+    "id": "section/1002/line/468/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1002/line/468/msg_text",
+    "ja": "あー、えらいすまんすまん……。\nって、なんやねん！\nなんでワイが謝らなならんのや！",
+    "en": "Ah, I’m awful sorry, sorry… Wait, what’s this?! Why am I the one apologizin’?!"
+  },
+  {
+    "id": "section/1002/line/469/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1002/line/469/msg_text",
+    "ja": "あ、ダンチョー！",
+    "en": "Oh! Captain!"
+  },
+  {
+    "id": "section/1002/line/470/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1002/line/470/msg_text",
+    "ja": "またて。あー、そういう知り合いか。\nなんや、面倒かけて悪いな、兄ちゃん。\nミミのことやから許したってくれや",
+    "en": "Again? Ah, so ya know her from before. Sorry for the trouble, lad. It’s Mimi, y’know. Go easy on her."
+  },
+  {
+    "id": "section/1002/line/471/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1002/line/471/msg_text",
+    "ja": "あ、ダンチョー！",
+    "en": "Oh! Captain!"
+  },
+  {
+    "id": "section/1002/line/472/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1002/line/472/msg_text",
+    "ja": "おう、ミミ！\n勝手に離れたらあかんやろ！\nで、この目つきの悪い兄ちゃんは……",
+    "en": "Oi, Mimi! You can’t just go wanderin’ off! Now, who’s this mean-eyed lad…?"
+  },
+  {
+    "id": "section/1002/line/473/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1002/line/473/msg_text",
+    "ja": "んん〜、まったく知らん！\nけど、チョーいいひと！\nすごーおいしいものくれた！　ゼンニン！",
+    "en": "Hmmm. Never seen him before! But he’s super nice! He gave Mimi something reeeally yummy! He’s a good guy!"
+  },
+  {
+    "id": "section/1002/line/474/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1002/line/474/msg_text",
+    "ja": "ほー、そうなんか。\nそれやったら、ミミが世話になってもうた\nみたいやし、なんや礼でもせんとな",
+    "en": "Oh, is that right? Sounds like ya took care of Mimi, then. I should do somethin’ to thank ya."
+  },
+  {
+    "id": "section/1002/line/475/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/475/msg_text",
+    "ja": "だったら、道が聞きたい。\n貧民街の、盗品蔵ってとこなんだが",
+    "en": "Then I need directions. To a place in the slums called the loot house."
+  },
+  {
+    "id": "section/1002/line/476/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1002/line/476/msg_text",
+    "ja": "貧民街、それも盗品蔵やと？\n……兄ちゃん、何の用があんねや",
+    "en": "The slums, and the loot house at that? …What business have ya got there, lad?"
+  },
+  {
+    "id": "section/1002/line/477/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/477/msg_text",
+    "ja": "そこで、俺の恩人が危ねぇんだよ！\n足踏みしてられねぇんだ！　だから――、",
+    "en": "Someone who saved me is in danger there! I can’t stand around here! So please—"
+  },
+  {
+    "id": "section/1002/line/478/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1002/line/478/msg_text",
+    "ja": "なるほどなぁ……。\n遊び気分やないのはわかった。\nそしたら、しゃあないわ",
+    "en": "I see… I can tell you’re takin’ this seriously. Well then, there’s nothin’ for it."
+  },
+  {
+    "id": "section/1002/line/479/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1002/line/479/msg_text",
+    "ja": "よし、わかった。\nここで会ったのも何かの縁や。\nその盗品蔵までワイが付き合ったる！",
+    "en": "All right, I’ve got it. There’s a reason we met here. I’ll go with ya to that loot house!"
+  },
+  {
+    "id": "section/1002/line/480/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/480/msg_text",
+    "ja": "――っ！　ホントか？\nすげぇ助かる！\n下手すると荒事になりかねなかったんだ",
+    "en": "—! Really?! That’d be a huge help! Things might get ugly down there."
+  },
+  {
+    "id": "section/1002/line/481/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1002/line/481/msg_text",
+    "ja": "ますます、兄ちゃん一人やったら\nあかんかったやないか！",
+    "en": "All the more reason you shouldn’t be headin’ there by yourself, lad!"
+  },
+  {
+    "id": "section/1002/line/482/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1002/line/482/msg_text",
+    "ja": "まぁ、ワイとミミが一緒なら、\nそうそうヤバいことにはならんやろ。\nなぁ、ミミ？",
+    "en": "Anyway, with me and Mimi along, things are hardly likely to get that bad. Right, Mimi?"
+  },
+  {
+    "id": "section/1002/line/483/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1002/line/483/msg_text",
+    "ja": "うみゅ？　話どうなった感じ？\nミミとダンチョー、どーするの？",
+    "en": "Hm-mew? What did we decide? What’re Mimi and the captain gonna do?"
+  },
+  {
+    "id": "section/1002/line/484/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1002/line/484/msg_text",
+    "ja": "この兄ちゃんと一緒に盗品蔵や。\nミミも、恩返しに気張らんとあかんぞ！",
+    "en": "To the loot house with this lad. You’d best put some effort into payin’ him back too, Mimi!"
+  },
+  {
+    "id": "section/1002/line/485/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1002/line/485/msg_text",
+    "ja": "おー、ミミにおまかせー！\nおにーさん、ちょーついてた！",
+    "en": "Oooh, leave it to Mimi! Mister, you’re super lucky!"
+  },
+  {
+    "id": "section/1002/line/486/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/486/msg_text",
+    "ja": "それがどこまで頼りになるか……。\nいや、言ってる場合じゃねぇ！",
+    "en": "I wonder how much I can count on that… No, no time for that now!"
+  },
+  {
+    "id": "section/1002/line/487/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/487/msg_text",
+    "ja": "とにかく、一分一秒が惜しい！\n盗品蔵まで急いでくれ！",
+    "en": "Every second counts! Please, hurry to the loot house!"
+  },
+  {
+    "id": "section/1002/scene/34/name",
+    "ja": "ミミ再び",
+    "en": "Mimi Again"
+  },
+  {
+    "id": "section/1002/scene/34/route",
+    "ja": "本編：ミミVer.",
+    "en": "Main Story: Mimi Version"
+  }
+]

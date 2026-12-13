@@ -1,0 +1,1622 @@
+{
+  "data/index.json": {
+    "3": {
+      "name": [
+        "新章１ 囚人番号459 ナツキ・スバル",
+        "New Chapter 1: Prisoner 459, Subaru Natsuki"
+      ],
+      "title": [
+        "新章１",
+        "New Chapter 1"
+      ],
+      "sections": {
+        "0": {
+          "name": [
+            "第1話[♪]",
+            "Episode 1[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "王都の夜[♪]",
+                "A Night in the Royal Capital[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "ギルモア監獄[♪]",
+                "Gilmore Prison[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "3": {
+              "name": [
+                "意外すぎる出会い[♪]",
+                "A Most Unexpected Reunion[♪]"
+              ],
+              "route": [
+                "IFルート：監獄王",
+                "IF Route: Prison King"
+              ]
+            },
+            "2": {
+              "name": [
+                "意外な出会い[♪]",
+                "An Unexpected Encounter[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "有名な劇団の興行を目当てに王都へきた\nスバル、エミリア、レム。観劇を満喫した\n三人は、王都の宿に泊まることになり……",
+            "Subaru, Emilia, and Rem come to the Royal Capital to see a celebrated troupe perform. After enjoying the play, they spend the night at an inn…"
+          ]
+        },
+        "1": {
+          "name": [
+            "第2話[♪]",
+            "Episode 2[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "初めての面会[♪]",
+                "The First Visit[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "焦れる気持ち",
+                "Patience Wearing Thin"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "懲罰房[♪]",
+                "Solitary Confinement[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "リカード、ティビー、ヘータローと意外\nな再会を果たしたスバルとオットー。監獄で\nの日々を無事に乗り切る決意をするが……",
+            "After an unexpected reunion with Ricardo, Tivey, and Hetaro, Subaru and Otto resolve to make it through their days in prison. Then…"
+          ]
+        },
+        "2": {
+          "name": [
+            "第3話[♪]",
+            "Episode 3[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "何者かの殺意[♪]",
+                "Someone Wants Him Dead[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "暗中模索",
+                "Groping in the Dark"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "慕われる牢名主",
+                "A Respected Cell Boss"
+              ],
+              "route": [
+                "本編：True",
+                "Main Story: True"
+              ]
+            },
+            "3": {
+              "name": [
+                "仲間を頼る",
+                "Turning to His Friends"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "4": {
+              "name": [
+                "囚人番号231番",
+                "Prisoner 231"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "5": {
+              "name": [
+                "怯えるスバル",
+                "Subaru’s Fear"
+              ],
+              "route": [
+                "本編：オットーver.",
+                "Main Story: Otto Version"
+              ]
+            },
+            "6": {
+              "name": [
+                "頼れる兄貴",
+                "A Reliable Big Brother"
+              ],
+              "route": [
+                "本編：リカードver.",
+                "Main Story: Ricardo Version"
+              ]
+            }
+          },
+          "summary": [
+            "七日目の夜に懲罰房で死んだスバル。\n気付くと彼は、面会室にいた。",
+            "Subaru dies in solitary on the seventh night. When he comes to, he’s back in the visiting room."
+          ]
+        },
+        "3": {
+          "name": [
+            "第4話[♪]",
+            "Episode 4[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ラムの面会[♪]",
+                "A Visit from Ram[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "言いがかり[♪]",
+                "A Pretext[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "牢名主を警戒するまま、時が過ぎていき\nスバルは前回死んだ七日目を迎える。",
+            "Subaru keeps his guard up around the cell boss as the days pass. Then comes the seventh day, when he died last time."
+          ]
+        },
+        "4": {
+          "name": [
+            "第5話",
+            "Episode 5"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "余計なこと",
+                "Saying Too Much"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "被害者の素姓",
+                "The Victim’s Identity"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "看守によって殺されたスバル。\n彼は改めて死の理由を探り始める。",
+            "The guard murdered Subaru. Once again, he starts looking for the reason he was killed."
+          ]
+        },
+        "5": {
+          "name": [
+            "第6話[♪]",
+            "Episode 6[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "甘党？[♪]",
+                "A Sweet Tooth?[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "息を殺して",
+                "Keeping His Head Down"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "政争に巻き込まれた可能性を示唆された\nスバルは、とにかく身を守ることを考える。",
+            "Subaru learns he may be caught in a political struggle. His first concern is how to keep himself safe."
+          ]
+        },
+        "6": {
+          "name": [
+            "第7話[♪]",
+            "Episode 7[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "悪趣味な催し[♪]",
+                "A Vile Spectacle[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "七日目の夜[♪]",
+                "The Seventh Night[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "息を殺して目立たないように努める\nスバルは、七日目の夜を迎える。",
+            "Subaru does all he can to keep his head down. Then the seventh night arrives."
+          ]
+        },
+        "7": {
+          "name": [
+            "第8話[♪]",
+            "Episode 8[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ゴドロフの狙い",
+                "What Godorov Wants"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "新たな方針",
+                "A New Plan"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "脱獄の相談相手は……",
+                "Who to Ask About Breaking Out"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "3": {
+              "name": [
+                "脱獄の相談相手は……",
+                "Who to Ask About Breaking Out"
+              ],
+              "route": [
+                "本編：True",
+                "Main Story: True"
+              ]
+            },
+            "4": {
+              "name": [
+                "オットーに相談[♪]",
+                "Consulting Otto[♪]"
+              ],
+              "route": [
+                "本編：オットーver.",
+                "Main Story: Otto Version"
+              ]
+            },
+            "5": {
+              "name": [
+                "リカードに相談",
+                "Consulting Ricardo"
+              ],
+              "route": [
+                "本編：リカードver.",
+                "Main Story: Ricardo Version"
+              ]
+            }
+          },
+          "summary": [
+            "突如行われた一方的な虐殺。\n混乱する思考を整理する間もなく、\n四度目のループが幕を開ける。",
+            "The slaughter came without warning. Before Subaru can make sense of it, his fourth loop begins."
+          ]
+        },
+        "8": {
+          "name": [
+            "第9話",
+            "Episode 9"
+          ],
+          "route": [
+            "本編：True",
+            "Main Story: True"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "イグレシア公",
+                "Duke Iglesia"
+              ],
+              "route": [
+                "本編：True",
+                "Main Story: True"
+              ]
+            },
+            "1": {
+              "name": [
+                "秘密を知る男",
+                "The Man Who Knows the Secret"
+              ],
+              "route": [
+                "本編：True",
+                "Main Story: True"
+              ]
+            },
+            "2": {
+              "name": [
+                "脱獄計画",
+                "The Escape Plan"
+              ],
+              "route": [
+                "本編：True",
+                "Main Story: True"
+              ]
+            },
+            "3": {
+              "name": [
+                "風の強い日",
+                "A Windy Day"
+              ],
+              "route": [
+                "本編：True",
+                "Main Story: True"
+              ]
+            }
+          },
+          "summary": [
+            "脱獄の方針を立てるものの、\n前途多難なスバル。そこへ有力な情報が\n舞い込んでくる。",
+            "Subaru decides to break out, but there’s no easy path ahead. Then a promising lead comes in."
+          ]
+        },
+        "9": {
+          "name": [
+            "第10話[♪]",
+            "Episode 10[♪]"
+          ],
+          "route": [
+            "本編：True",
+            "Main Story: True"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "脱獄準備[♪]",
+                "Preparing the Escape[♪]"
+              ],
+              "route": [
+                "本編：True",
+                "Main Story: True"
+              ]
+            },
+            "1": {
+              "name": [
+                "脱獄実行[♪]",
+                "The Escape Begins[♪]"
+              ],
+              "route": [
+                "本編：True",
+                "Main Story: True"
+              ]
+            }
+          },
+          "summary": [
+            "脱獄計画を推し進めるスバルたち。\nいよいよ、下水管までのトンネルが、\n完成する。",
+            "Subaru and the others press ahead with the escape. At last, the tunnel to the sewer is finished."
+          ]
+        },
+        "10": {
+          "name": [
+            "第9話",
+            "Episode 9"
+          ],
+          "route": [
+            "本編：オットーver.",
+            "Main Story: Otto Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "イグレシア公",
+                "Duke Iglesia"
+              ],
+              "route": [
+                "本編：オットーver.",
+                "Main Story: Otto Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "脱獄計画",
+                "The Escape Plan"
+              ],
+              "route": [
+                "本編：オットーver.",
+                "Main Story: Otto Version"
+              ]
+            },
+            "2": {
+              "name": [
+                "風の強い日",
+                "A Windy Day"
+              ],
+              "route": [
+                "本編：オットーver.",
+                "Main Story: Otto Version"
+              ]
+            }
+          },
+          "summary": [
+            "脱獄の件を、オットーに持ちかけたスバ\nル。だが、冤罪を晴らせないままでは意味が\nないため、新たな情報を得ようと動き出す。",
+            "Subaru has asked Otto about breaking out. It won’t mean much if he can’t clear his name, so he starts looking for more information."
+          ]
+        },
+        "11": {
+          "name": [
+            "第10話[♪]",
+            "Episode 10[♪]"
+          ],
+          "route": [
+            "本編：オットーver.",
+            "Main Story: Otto Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "脱獄準備[♪]",
+                "Preparing the Escape[♪]"
+              ],
+              "route": [
+                "本編：オットーver.",
+                "Main Story: Otto Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "脱獄実行[♪]",
+                "The Escape Begins[♪]"
+              ],
+              "route": [
+                "本編：オットーver.",
+                "Main Story: Otto Version"
+              ]
+            }
+          },
+          "summary": [
+            "脱獄計画を推し進めるスバルたち。\nいよいよ、下水管までのトンネルが\n完成する。",
+            "Subaru and the others press ahead with the escape. At last, the tunnel to the sewer is finished."
+          ]
+        },
+        "12": {
+          "name": [
+            "第9話[♪]",
+            "Episode 9[♪]"
+          ],
+          "route": [
+            "本編：リカードver.",
+            "Main Story: Ricardo Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "イグレシア公[♪]",
+                "Duke Iglesia[♪]"
+              ],
+              "route": [
+                "本編：リカードver.",
+                "Main Story: Ricardo Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "脱獄計画",
+                "The Escape Plan"
+              ],
+              "route": [
+                "本編：リカードver.",
+                "Main Story: Ricardo Version"
+              ]
+            },
+            "2": {
+              "name": [
+                "風の強い日",
+                "A Windy Day"
+              ],
+              "route": [
+                "本編：リカードver.",
+                "Main Story: Ricardo Version"
+              ]
+            }
+          },
+          "summary": [
+            "脱獄の件を、リカードに持ちかけたスバ\nル。だが、このままでは冤罪を晴らせないた\nめ、アナスタシアの協力を得ることに……",
+            "Subaru has asked Ricardo to help with the escape. With no way to clear his name yet, he turns to Anastasia…"
+          ]
+        },
+        "13": {
+          "name": [
+            "第10話[♪]",
+            "Episode 10[♪]"
+          ],
+          "route": [
+            "本編：リカードver.",
+            "Main Story: Ricardo Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "脱獄準備[♪]",
+                "Preparing the Escape[♪]"
+              ],
+              "route": [
+                "本編：リカードver.",
+                "Main Story: Ricardo Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "脱獄実行[♪]",
+                "The Escape Begins[♪]"
+              ],
+              "route": [
+                "本編：リカードver.",
+                "Main Story: Ricardo Version"
+              ]
+            }
+          },
+          "summary": [
+            "脱獄計画を推し進めるスバルたち。\nいよいよ、下水管までのトンネルが\n完成する。",
+            "Subaru and the others press ahead with their escape plan. At last, the tunnel to the sewer pipe is complete."
+          ]
+        },
+        "14": {
+          "name": [
+            "第11話[♪]",
+            "Episode 11[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ノックアウト[♪]",
+                "Knockout[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "脱獄の相談相手",
+                "Who to Ask About the Escape"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "相談[♪]",
+                "A Talk with the Cell Boss[♪]"
+              ],
+              "route": [
+                "本編：True",
+                "Main Story: True"
+              ]
+            },
+            "3": {
+              "name": [
+                "オットーと脱獄[♪]",
+                "Escaping with Otto[♪]"
+              ],
+              "route": [
+                "本編：オットーver.",
+                "Main Story: Otto Version"
+              ]
+            },
+            "4": {
+              "name": [
+                "リカードと脱獄",
+                "Breaking Out with Ricardo"
+              ],
+              "route": [
+                "本編：リカードver.",
+                "Main Story: Ricardo Version"
+              ]
+            }
+          },
+          "summary": [
+            "何とか塀を越えるも、監獄を囲う湖に阻\nまれ、脱獄に失敗したスバル。壮絶な死に心\nを囚われ、一度は膝を屈しかけるが……",
+            "Subaru gets past the walls, but his escape fails at the lake around the prison. His gruesome death nearly breaks him…"
+          ]
+        },
+        "15": {
+          "name": [
+            "第12話[♪]",
+            "Episode 12[♪]"
+          ],
+          "route": [
+            "本編：True",
+            "Main Story: True"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "計画始動[♪]",
+                "Putting the Plan in Motion[♪]"
+              ],
+              "route": [
+                "本編：True",
+                "Main Story: True"
+              ]
+            },
+            "1": {
+              "name": [
+                "陰謀",
+                "The Conspiracy"
+              ],
+              "route": [
+                "本編：True",
+                "Main Story: True"
+              ]
+            },
+            "2": {
+              "name": [
+                "脱獄計画[♪]",
+                "The Escape Plan[♪]"
+              ],
+              "route": [
+                "本編：True",
+                "Main Story: True"
+              ]
+            }
+          },
+          "summary": [
+            "ゼルガとの問答の夜を乗り越えた翌日、\nスバルは再び面会にきてくれたエミリアたち\nと向かい合い……",
+            "The day after his late-night argument with Zelga, Subaru sits down with Emilia and Rem, who have come to visit again…"
+          ]
+        },
+        "16": {
+          "name": [
+            "第13話[♪]",
+            "Episode 13[♪]"
+          ],
+          "route": [
+            "本編：True",
+            "Main Story: True"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "監獄攻略[♪]",
+                "Taking the Prison[♪]"
+              ],
+              "route": [
+                "本編：True",
+                "Main Story: True"
+              ]
+            },
+            "1": {
+              "name": [
+                "監獄脱出[♪]",
+                "Out of the Prison[♪]"
+              ],
+              "route": [
+                "本編：True",
+                "Main Story: True"
+              ]
+            }
+          },
+          "summary": [
+            "脱獄計画実行の当日、\n幾度も死したナツキ・スバルの布石\nが試される。",
+            "The day of the escape arrives. It’s time to put the plans Subaru Natsuki made after dying so many times to the test."
+          ]
+        },
+        "17": {
+          "name": [
+            "第14話[♪]",
+            "Episode 14[♪]"
+          ],
+          "route": [
+            "本編：True",
+            "Main Story: True"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "告発[♪]",
+                "The Accusation[♪]"
+              ],
+              "route": [
+                "本編：True",
+                "Main Story: True"
+              ]
+            }
+          },
+          "summary": [
+            "脱獄に成功したスバルたち。一行は黒幕\nであるルダール・イグレシアを告発するため\nに、王都の議会に乗り込む",
+            "Having escaped from prison, Subaru and the others burst into the council in the capital to expose Rudar Iglesia."
+          ]
+        },
+        "18": {
+          "name": [
+            "第12話[♪]",
+            "Episode 12[♪]"
+          ],
+          "route": [
+            "本編：オットーver.",
+            "Main Story: Otto Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "脱獄計画",
+                "The Escape Plan"
+              ],
+              "route": [
+                "本編：オットーver.",
+                "Main Story: Otto Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "脱獄準備中[♪]",
+                "Escape Preparations Underway[♪]"
+              ],
+              "route": [
+                "本編：オットーver.",
+                "Main Story: Otto Version"
+              ]
+            }
+          },
+          "summary": [
+            "牢名主の協力を取りつけたスバル。\nだが、脱獄するためには、まだ足りない。\n思考を巡らすスバルであったが……",
+            "Subaru has the cell boss’s help, but he still needs more if he’s going to escape. He searches for an answer…"
+          ]
+        },
+        "19": {
+          "name": [
+            "第13話[♪]",
+            "Episode 13[♪]"
+          ],
+          "route": [
+            "本編：オットーver.",
+            "Main Story: Otto Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "脱獄開始[♪]",
+                "Breaking Out[♪]"
+              ],
+              "route": [
+                "本編：オットーver.",
+                "Main Story: Otto Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "水竜とともに[♪]",
+                "With the Water Dragon[♪]"
+              ],
+              "route": [
+                "本編：オットーver.",
+                "Main Story: Otto Version"
+              ]
+            }
+          },
+          "summary": [
+            "収監から六日目の夜。準備が整い、\n脱獄決行の時がやってきた。",
+            "It’s the sixth night in prison. The preparations are complete, and the time has come to break out."
+          ]
+        },
+        "20": {
+          "name": [
+            "第12話",
+            "Episode 12"
+          ],
+          "route": [
+            "本編：リカードver.",
+            "Main Story: Ricardo Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "脱獄計画",
+                "The Escape Plan"
+              ],
+              "route": [
+                "本編：リカードver.",
+                "Main Story: Ricardo Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "脱獄準備中",
+                "Escape Preparations"
+              ],
+              "route": [
+                "本編：リカードver.",
+                "Main Story: Ricardo Version"
+              ]
+            }
+          },
+          "summary": [
+            "牢名主の協力を取りつけたスバル。\nだが、脱獄するためには、まだ足りない。\n思考を巡らすスバルであったが……",
+            "Subaru has secured the cell boss's help, but he still needs more to make the escape work. As he racks his brain..."
+          ]
+        },
+        "21": {
+          "name": [
+            "第13話[♪]",
+            "Episode 13[♪]"
+          ],
+          "route": [
+            "本編：リカードver.",
+            "Main Story: Ricardo Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "脱獄開始",
+                "The Escape Begins"
+              ],
+              "route": [
+                "本編：リカードver.",
+                "Main Story: Ricardo Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "大乱闘[♪]",
+                "All-Out Brawl[♪]"
+              ],
+              "route": [
+                "本編：リカードver.",
+                "Main Story: Ricardo Version"
+              ]
+            }
+          },
+          "summary": [
+            "脱獄決行当日の夜。しかし、スバルには\nギルモア監獄攻略のための重要なピースが\nまだひとつ欠けていた。",
+            "The night of the escape has come, but Subaru is still missing one vital piece of the plan to break out of Gilmore Prison."
+          ]
+        },
+        "22": {
+          "name": [
+            "第2話[♪]",
+            "Episode 2[♪]"
+          ],
+          "route": [
+            "IFルート：監獄王",
+            "IF Route: Prison King"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "初めての面会",
+                "The First Visit"
+              ],
+              "route": [
+                "IFルート：監獄王",
+                "IF Route: Prison King"
+              ]
+            },
+            "1": {
+              "name": [
+                "痩せぎすなチンピラ",
+                "The Skinny Thug"
+              ],
+              "route": [
+                "IFルート：監獄王",
+                "IF Route: Prison King"
+              ]
+            },
+            "2": {
+              "name": [
+                "勘違いすんじゃねえ[♪]",
+                "Don't Get the Wrong Idea[♪]"
+              ],
+              "route": [
+                "IFルート：監獄王",
+                "IF Route: Prison King"
+              ]
+            },
+            "3": {
+              "name": [
+                "お願い剣聖様[♪]",
+                "Help Me, Sir Sword Saint![♪]"
+              ],
+              "route": [
+                "IFルート：ラインハルト",
+                "IF Route: Reinhard"
+              ]
+            }
+          },
+          "summary": [
+            "リカードたちと意外な再会を果たしたス\nバルとオットー。一夜が明け、監獄での生活\nも二日目が始まろうとしていた。",
+            "After an unexpected reunion with Ricardo and his friends, Subaru and Otto wake to their second day in prison."
+          ]
+        },
+        "23": {
+          "name": [
+            "第3話[♪]",
+            "Episode 3[♪]"
+          ],
+          "route": [
+            "IFルート：監獄王",
+            "IF Route: Prison King"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "運命共同体[♪]",
+                "In This Together[♪]"
+              ],
+              "route": [
+                "IFルート：監獄王",
+                "IF Route: Prison King"
+              ]
+            },
+            "1": {
+              "name": [
+                "自由のための闘争[♪]",
+                "The Fight for Freedom[♪]"
+              ],
+              "route": [
+                "IFルート：監獄王",
+                "IF Route: Prison King"
+              ]
+            }
+          },
+          "summary": [
+            "ロム爺を介し、ラインハルトに調査依頼\nを出したスバル。これで解決したも同然と、\n安心して昼食の席へと向かうが……",
+            "Through Old Man Rom, Subaru has asked Reinhard to investigate. Certain it's as good as settled, he heads to lunch without a care..."
+          ]
+        }
+      }
+    }
+  },
+  "data/progression.json": {
+    "chapters": {
+      "3": {
+        "all": {
+          "0": {
+            "text": [
+              "メインクエスト「2-30 アルコル、再び」をクリアする",
+              "Complete Main Quest 2-30, “Alcor Again”"
+            ]
+          }
+        }
+      }
+    },
+    "keys": {
+      "100902": {
+        "challenge": {
+          "text": [
+            "オットーに頼る",
+            "Ask Otto for help"
+          ]
+        },
+        "how": [
+          "本編  第3話[♪] チャレンジ「オットーに頼る」をクリアで鍵入手",
+          "Earn the key by completing the “Ask Otto for Help” challenge in Episode 3[♪] on the Main Story route"
+        ],
+        "name": [
+          "新章１ 「オットーに相談[♪]」の鍵",
+          "New Chapter 1 “Consulting Otto[♪]” Key"
+        ]
+      },
+      "101002": {
+        "challenge": {
+          "text": [
+            "リカードたちに頼る",
+            "Ask Ricardo and the others for help"
+          ]
+        },
+        "how": [
+          "本編  第3話[♪] チャレンジ「リカードたちに頼る」をクリアで鍵入手",
+          "Earn the key by completing the “Ask Ricardo and the Others for Help” challenge in Episode 3[♪] on the Main Story route"
+        ],
+        "name": [
+          "新章１ 「リカードに相談」の鍵",
+          "New Chapter 1 “Consulting Ricardo” Key"
+        ]
+      },
+      "101101": {
+        "challenge": {
+          "text": [
+            "脱獄計画を実行する",
+            "Put the escape plan into action"
+          ]
+        },
+        "how": [
+          "本編：リカードver.  第10話[♪] チャレンジ「脱獄計画を実行する」をクリアで鍵入手",
+          "Earn the key by completing the “Put the Escape Plan into Action” challenge in Episode 10[♪] on Main Story: Ricardo Version"
+        ],
+        "name": [
+          "新章１ 「リカードと脱獄」の鍵",
+          "New Chapter 1 “Escaping with Ricardo” Key"
+        ]
+      },
+      "101201": {
+        "challenge": {
+          "text": [
+            "脱獄計画を実行する",
+            "Put the escape plan into action"
+          ]
+        },
+        "how": [
+          "本編：オットーver.  第10話[♪] チャレンジ「脱獄計画を実行する」をクリアで鍵入手",
+          "Earn the key by completing the “Put the Escape Plan into Action” challenge in Episode 10[♪] on Main Story: Otto Version"
+        ],
+        "name": [
+          "新章１ 「オットーと脱獄[♪]」の鍵",
+          "New Chapter 1 “Escaping with Otto[♪]” Key"
+        ]
+      },
+      "102001": {
+        "challenge": {
+          "text": [
+            "脱獄計画を完遂する",
+            "Carry Out the Escape Plan"
+          ]
+        },
+        "how": [
+          "本編：オットーver.  第13話[♪] チャレンジ「脱獄計画を完遂する」をクリアで鍵入手",
+          "Earn the key by completing the “Carry Out the Escape Plan” challenge in Episode 13[♪] on Main Story: Otto Version"
+        ],
+        "name": [
+          "新章１ 「脱獄の相談相手は……」の鍵",
+          "New Chapter 1 “Who to Ask About Breaking Out” Key"
+        ]
+      },
+      "102301": {
+        "challenge": {
+          "text": [
+            "脱獄計画を完遂する",
+            "Carry Out the Escape Plan"
+          ]
+        },
+        "how": [
+          "本編：True  第14話[♪] チャレンジ「脱獄計画を完遂する」をクリアで鍵入手",
+          "Earn the key by completing the “Carry Out the Escape Plan” challenge in Episode 14[♪] on Main Story: True"
+        ],
+        "name": [
+          "新章１ 「意外すぎる出会い[♪]」の鍵",
+          "New Chapter 1 “A Truly Unexpected Encounter[♪]” Key"
+        ]
+      },
+      "103501": {
+        "challenge": {
+          "text": [
+            "脱獄計画を完遂する",
+            "Carry Out the Escape Plan"
+          ]
+        },
+        "how": [
+          "本編：リカードver.  第13話[♪] チャレンジ「脱獄計画を完遂する」をクリアで鍵入手",
+          "Earn the key by completing the “Carry Out the Escape Plan” challenge in Episode 13[♪] on Main Story: Ricardo Version"
+        ],
+        "name": [
+          "新章１ 「慕われる牢名主」の鍵",
+          "New Chapter 1 “A Respected Cell Boss” Key"
+        ]
+      },
+      "105601": {
+        "how": [
+          "勇気 110以上で選択可能",
+          "Available with at least 110 Courage"
+        ]
+      },
+      "105901": {
+        "challenge": {
+          "text": [
+            "脱獄計画を実行する",
+            "Put the escape plan into action"
+          ]
+        },
+        "how": [
+          "本編：True  第10話[♪] チャレンジ「脱獄計画を実行する」をクリアで鍵入手",
+          "Earn the key by completing the “Put the Escape Plan into Action” challenge in Episode 10[♪] on Main Story: True"
+        ],
+        "name": [
+          "新章１ 「相談[♪]」の鍵",
+          "New Chapter 1 “A Talk with the Cell Boss[♪]” Key"
+        ]
+      }
+    },
+    "sections": {
+      "3011": {
+        "challenges": {
+          "0": {
+            "text": [
+              "ノリ35pt以上でクリアする",
+              "Clear with at least 35 Enthusiasm points"
+            ]
+          }
+        }
+      },
+      "3012": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第1話[♪]の本編ルートをクリアする",
+              "Clear Episode 1[♪] on the Main Story route"
+            ]
+          }
+        }
+      },
+      "3021": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第2話[♪]をクリアする",
+              "Clear Episode 2[♪] on the Main Story route"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "オットーに頼る",
+              "Ask Otto for help"
+            ]
+          },
+          "1": {
+            "text": [
+              "リカードたちに頼る",
+              "Ask Ricardo and the others for help"
+            ]
+          }
+        }
+      },
+      "3022": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第3話[♪]をクリアする",
+              "Clear Episode 3[♪] on the Main Story route"
+            ]
+          }
+        }
+      },
+      "3031": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第4話[♪]をクリアする",
+              "Clear Episode 4[♪] on the Main Story route"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "知識200pt以上でクリアする",
+              "Clear with at least 200 Knowledge points"
+            ]
+          }
+        }
+      },
+      "3032": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第5話をクリアする",
+              "Clear Episode 5 on the Main Story route"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "勇気200pt以上でクリアする",
+              "Clear with at least 200 Courage points"
+            ]
+          }
+        }
+      },
+      "3033": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第6話[♪]をクリアする",
+              "Clear Episode 6[♪] on the Main Story route"
+            ]
+          }
+        }
+      },
+      "3041": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第7話[♪]をクリアする",
+              "Clear Episode 7[♪] on the Main Story route"
+            ]
+          }
+        }
+      },
+      "3042": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第3話[♪]を「本編：True」でクリアする",
+              "Clear Episode 3[♪] on Main Story: True"
+            ]
+          },
+          "1": {
+            "text": [
+              "本編  第8話[♪]を「本編：True」でクリアする",
+              "Clear Episode 8[♪] on Main Story: True"
+            ]
+          }
+        }
+      },
+      "3043": {
+        "all": {
+          "0": {
+            "text": [
+              "本編：True  第9話をクリアする",
+              "Clear Episode 9 on Main Story: True"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "脱獄計画を実行する",
+              "Put the escape plan into action"
+            ]
+          }
+        }
+      },
+      "3046": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第8話[♪]を「本編：オットーver.」でクリアする",
+              "Clear Episode 8[♪] on Main Story: Otto Version"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "魅力140pt以上でクリアする",
+              "Clear with at least 140 Charm points"
+            ]
+          }
+        }
+      },
+      "3047": {
+        "all": {
+          "0": {
+            "text": [
+              "本編：オットーver.  第9話をクリアする",
+              "Clear Episode 9 on Main Story: Otto Version"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "脱獄計画を実行する",
+              "Put the escape plan into action"
+            ]
+          }
+        }
+      },
+      "3048": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第8話[♪]を「本編：リカードver.」でクリアする",
+              "Clear Episode 8[♪] on Main Story: Ricardo Version"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "ノリ300pt以上でクリアする",
+              "Clear with at least 300 Enthusiasm points"
+            ]
+          }
+        }
+      },
+      "3049": {
+        "all": {
+          "0": {
+            "text": [
+              "本編：リカードver.  第9話[♪]をクリアする",
+              "Complete Main Story: Ricardo Version Episode 9[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "脱獄計画を実行する",
+              "Put the escape plan into action"
+            ]
+          }
+        }
+      },
+      "3051": {
+        "all": {
+          "0": {
+            "text": [
+              "『本編  第10話[♪]「本編：True」』『本編  第10話[♪]「本編：オットーver.」』『本編  第10話[♪]「本編：リカードver.」』のいずれかをクリアする",
+              "Clear Episode 10[♪] on Main Story: True, Episode 10[♪] on Main Story: Otto Version, or Episode 10[♪] on Main Story: Ricardo Version"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "魅力pt450以上でクリアする ※記憶結晶が必要",
+              "Clear with at least 450 Charm points. Requires a Memory Crystal."
+            ]
+          }
+        }
+      },
+      "3052": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第11話[♪]を「本編：True」でクリアする",
+              "Clear Episode 11[♪] on Main Story: True"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "合計300pt以上でクリアする",
+              "Clear with at least 300 total points"
+            ]
+          }
+        }
+      },
+      "3053": {
+        "all": {
+          "0": {
+            "text": [
+              "本編：True  第12話[♪]をクリアする",
+              "Clear Episode 12[♪] on Main Story: True"
+            ]
+          }
+        }
+      },
+      "3054": {
+        "all": {
+          "0": {
+            "text": [
+              "本編：True  第13話[♪]をクリアする",
+              "Clear Episode 13[♪] on Main Story: True"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "脱獄計画を完遂する",
+              "Carry out the escape plan"
+            ]
+          }
+        }
+      },
+      "3056": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第11話[♪]を「本編：オットーver.」でクリアする",
+              "Clear Episode 11[♪] on Main Story: Otto Version"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "合計400pt以上でクリアする",
+              "Clear with at least 400 total points"
+            ]
+          }
+        }
+      },
+      "3057": {
+        "all": {
+          "0": {
+            "text": [
+              "本編：オットーver.  第12話[♪]をクリアする",
+              "Clear Episode 12[♪] on Main Story: Otto Version"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "脱獄計画を完遂する",
+              "Carry out the escape plan"
+            ]
+          }
+        }
+      },
+      "3058": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第11話[♪]を「本編：リカードver.」でクリアする",
+              "Complete Main Story Episode 11[♪] on the Ricardo Version route"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "ラムに「ハッ！」と言われる",
+              "Get Ram to say “Ha!”"
+            ]
+          }
+        }
+      },
+      "3059": {
+        "all": {
+          "0": {
+            "text": [
+              "本編：リカードver.  第12話をクリアする",
+              "Complete Main Story: Ricardo Version Episode 12"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "脱獄計画を完遂する",
+              "See the escape plan through"
+            ]
+          }
+        }
+      },
+      "3211": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第1話[♪]を「IFルート：監獄王」でクリアする",
+              "Complete Main Story Episode 1[♪] on the Prison King IF Route"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "勇気140pt以上でクリアする ※記憶結晶が必要",
+              "Complete with at least 140 Courage. Requires a Memory Crystal."
+            ]
+          }
+        }
+      },
+      "3212": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：監獄王  第2話[♪]を「IFルート：監獄王」でクリアする",
+              "Complete Episode 2[♪] on the Prison King IF Route"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

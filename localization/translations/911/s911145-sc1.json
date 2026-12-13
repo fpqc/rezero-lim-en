@@ -1,0 +1,897 @@
+[
+  {
+    "id": "section/911145/line/1/msg_text",
+    "ja": "――これは、ありえたかもしれない、\n可能性の一幕。その断片。",
+    "en": "A glimpse of something that might have happened. A fragment of a possibility."
+  },
+  {
+    "id": "section/911145/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/10/msg_text",
+    "ja": "そっか、ならよかった！",
+    "en": "Really? That's good!"
+  },
+  {
+    "id": "section/911145/line/11/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/11/msg_text",
+    "ja": "スバル、今日はゲートの治療のために、\nクルシュさんのところにいくんでしょ？",
+    "en": "You're going to see Crusch today to get your gate treated, aren't you, Subaru?"
+  },
+  {
+    "id": "section/911145/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/12/msg_text",
+    "ja": "ああ、そのつもりで準備してたとこだよ",
+    "en": "Yeah, I was just getting ready to go."
+  },
+  {
+    "id": "section/911145/line/13/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/13/msg_text",
+    "ja": "ちゃんと準備できてえらいわ。\nその調子で、クルシュさんのところでも\nお行儀良くしててね？",
+    "en": "Good for you, getting ready on your own. Now, keep up the good behavior while you're at Crusch's, all right?"
+  },
+  {
+    "id": "section/911145/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/14/msg_text",
+    "ja": "めっちゃ子ども扱いされてる感が\n拭えないけども……",
+    "en": "Can't shake the feeling I'm being treated like a little kid here..."
+  },
+  {
+    "id": "section/911145/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/15/msg_text",
+    "ja": "わかってるよ、エミリアたん。\nラブリーマイエンジェルのお顔に\n泥を塗らないためにも、大人しくしとく",
+    "en": "I know, Emilia-tan. I'll stay out of trouble. Can't have my lovely angel losing face over me."
+  },
+  {
+    "id": "section/911145/line/16/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/16/msg_text",
+    "ja": "今ので逆にちょっと心配になったけど……\n信じてあげる",
+    "en": "That's made me a little more worried, actually... But I'll trust you."
+  },
+  {
+    "id": "section/911145/line/17/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/17/msg_text",
+    "ja": "じゃあ、私は微精霊の子たちと\nお話してくるから、またあとでね",
+    "en": "I'm going to talk to the lesser spirits, then. See you later!"
+  },
+  {
+    "id": "section/911145/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/18/msg_text",
+    "ja": "おう、いってらっさい",
+    "en": "Yeah, see ya."
+  },
+  {
+    "id": "section/911145/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/19/msg_text",
+    "ja": "――ふぅ。昨日の今日だってのに、\n強いな、エミリアたん",
+    "en": "...Whew. After everything yesterday, she's already back on her feet. Emilia-tan is strong, huh?"
+  },
+  {
+    "id": "section/911145/line/2/msg_text",
+    "ja": "――王都の迎賓館・昼",
+    "en": "The royal capital's guesthouse, daytime."
+  },
+  {
+    "id": "section/911145/line/20/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/911145/line/20/msg_text",
+    "ja": "でしょ？\nさすがはボクの娘だよね",
+    "en": "Isn't she? That's my daughter, all right."
+  },
+  {
+    "id": "section/911145/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/21/msg_text",
+    "ja": "……仰る通りです、お父様",
+    "en": "...You are quite right, Father."
+  },
+  {
+    "id": "section/911145/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/22/msg_text",
+    "ja": "あ、そうだパック。\n一つ聞いてもいいか？",
+    "en": "Oh, hey, Puck. Can I ask you something?"
+  },
+  {
+    "id": "section/911145/line/23/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/911145/line/23/msg_text",
+    "ja": "リアの個人的な情報がお望みだったら、\nもう少し頑張ってからじゃないとダメかな",
+    "en": "If you want to know anything personal about Lia, you'll have to work a little harder first."
+  },
+  {
+    "id": "section/911145/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/24/msg_text",
+    "ja": "それならいくらでも頑張るぜ！\n……ってそれは一旦置いといて",
+    "en": "I'll work as hard as it takes! ...But let's put that aside for now."
+  },
+  {
+    "id": "section/911145/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/25/msg_text",
+    "ja": "パック、城の連中を脅してきたって\n言ってただろ？",
+    "en": "You said you threatened the people at the castle, right?"
+  },
+  {
+    "id": "section/911145/line/26/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/911145/line/26/msg_text",
+    "ja": "うん、言ったよ",
+    "en": "Mm-hmm, I did."
+  },
+  {
+    "id": "section/911145/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/27/msg_text",
+    "ja": "なら、肝心の場にいたってことだよな。\n昨日は結局、何のために城までいったんだ？",
+    "en": "So you were there for the important part. What did you end up going to the castle for yesterday?"
+  },
+  {
+    "id": "section/911145/line/28/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/911145/line/28/msg_text",
+    "ja": "いわゆる所信表明ってやつだね",
+    "en": "They were laying out their plans for the kingdom, you might say."
+  },
+  {
+    "id": "section/911145/line/29/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/911145/line/29/msg_text",
+    "ja": "それぞれの候補者が、\nどんな王様になりたいかってのを\n演説してたよ",
+    "en": "Each candidate gave a speech about what sort of king she wanted to be."
+  },
+  {
+    "id": "section/911145/line/3/msg_text",
+    "ja": "王城での所信表明を済ませたものの、\n意気消沈したまま帰ってきたエミリア。",
+    "en": "Emilia returned from giving her speech at the castle, still dejected."
+  },
+  {
+    "id": "section/911145/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/30/msg_text",
+    "ja": "どんな王様に、か……\nエミリアたんだったらどんな王様かな",
+    "en": "What sort of king, huh... What kind of king would Emilia-tan be?"
+  },
+  {
+    "id": "section/911145/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/31/msg_text",
+    "ja": "エミリアたんといえば――",
+    "en": "When I think of Emilia-tan..."
+  },
+  {
+    "id": "section/911145/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/32/msg_text",
+    "ja": "凛々しくて――",
+    "en": "She's gallant..."
+  },
+  {
+    "id": "section/911145/line/32396/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/32396/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/911145/line/33/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/33/msg_text",
+    "ja": "そこまでよ、悪党",
+    "en": "Stand back, villain."
+  },
+  {
+    "id": "section/911145/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/34/msg_text",
+    "ja": "勇敢で――",
+    "en": "She's brave..."
+  },
+  {
+    "id": "section/911145/line/35/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/35/msg_text",
+    "ja": "こっちの相手も、忘れないでよねっ！",
+    "en": "Don't forget you've got me to deal with, too!"
+  },
+  {
+    "id": "section/911145/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/36/msg_text",
+    "ja": "そいでもって神秘的だから――",
+    "en": "And she's mysterious..."
+  },
+  {
+    "id": "section/911145/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/37/msg_text",
+    "ja": "王様になったら、きっと――",
+    "en": "So when she becomes king, I'm sure she'll..."
+  },
+  {
+    "id": "section/911145/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/38/msg_text",
+    "ja": "みょんみょんみょんみょんみょん……",
+    "en": "Wibbly-wibbly-wibbly-wibbly..."
+  },
+  {
+    "id": "section/911145/line/39/msg_character",
+    "ja": "兵士",
+    "en": "Soldier"
+  },
+  {
+    "id": "section/911145/line/39/msg_text",
+    "ja": "伝令！　伝令！\n王都の郊外に、大型の魔獣が現れました！",
+    "en": "A message! A message! A giant mabeast has appeared outside the royal capital!"
+  },
+  {
+    "id": "section/911145/line/4/msg_text",
+    "ja": "スバルたちが何とか彼女を元気付けた、\nその翌朝――",
+    "en": "The morning after Subaru and the others managed to cheer her up..."
+  },
+  {
+    "id": "section/911145/line/40/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/40/msg_text",
+    "ja": "わかったわ、私に任せて",
+    "en": "I see. Leave it to me."
+  },
+  {
+    "id": "section/911145/line/41/msg_character",
+    "ja": "兵士",
+    "en": "Soldier"
+  },
+  {
+    "id": "section/911145/line/41/msg_text",
+    "ja": "し、しかし女王直々になど……あっ、女王！",
+    "en": "B-but Your Majesty needn't go in person... Ah, Your Majesty!"
+  },
+  {
+    "id": "section/911145/line/42/msg_character",
+    "ja": "巨大魔獣",
+    "en": "Giant Mabeast"
+  },
+  {
+    "id": "section/911145/line/42/msg_text",
+    "ja": "グルルルゥ……！",
+    "en": "Grrrrrr...!"
+  },
+  {
+    "id": "section/911145/line/43/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/43/msg_text",
+    "ja": "あの子ね……",
+    "en": "There you are..."
+  },
+  {
+    "id": "section/911145/line/44/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/44/msg_text",
+    "ja": "私はルグニカ王国の王、エミリアよ！",
+    "en": "I am Emilia, king of Lugunica!"
+  },
+  {
+    "id": "section/911145/line/45/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/45/msg_text",
+    "ja": "お願い、何もせず森に帰って。\nそうすれば、戦わずに済むわ",
+    "en": "Please go back to the forest without hurting anyone. Then we won't have to fight."
+  },
+  {
+    "id": "section/911145/line/46/msg_character",
+    "ja": "巨大魔獣",
+    "en": "Giant Mabeast"
+  },
+  {
+    "id": "section/911145/line/46/msg_text",
+    "ja": "グガァァアアアッ！！",
+    "en": "GRRAAAAH!!"
+  },
+  {
+    "id": "section/911145/line/47/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/47/msg_text",
+    "ja": "聞いてもらえないのね……",
+    "en": "You won't listen to me, will you...?"
+  },
+  {
+    "id": "section/911145/line/48/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/48/msg_text",
+    "ja": "それなら……",
+    "en": "In that case..."
+  },
+  {
+    "id": "section/911145/line/49/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/49/msg_text",
+    "ja": "微精霊のみんな、力を貸して。\n国と、国に暮らすみんなを守るための力を！",
+    "en": "Lesser spirits, lend me your power. Help me protect this country and all the people who live here!"
+  },
+  {
+    "id": "section/911145/line/5/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/5/msg_text",
+    "ja": "おはよう、スバル",
+    "en": "Good morning, Subaru."
+  },
+  {
+    "id": "section/911145/line/50/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/50/msg_text",
+    "ja": "はぁぁぁぁぁっ！",
+    "en": "Hyaaaaaah!"
+  },
+  {
+    "id": "section/911145/line/51/msg_character",
+    "ja": "巨大魔獣",
+    "en": "Giant Mabeast"
+  },
+  {
+    "id": "section/911145/line/51/msg_text",
+    "ja": "グル……",
+    "en": "Grr..."
+  },
+  {
+    "id": "section/911145/line/52/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/52/msg_text",
+    "ja": "もう一度だけ言うわ",
+    "en": "I'll only ask you one more time."
+  },
+  {
+    "id": "section/911145/line/53/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/53/msg_text",
+    "ja": "お願い、見逃してあげるから下がって。\nさあ、今すぐ森へ――",
+    "en": "Please, back away and I'll let you go. Now, back to the forest..."
+  },
+  {
+    "id": "section/911145/line/54/msg_character",
+    "ja": "巨大魔獣",
+    "en": "Giant Mabeast"
+  },
+  {
+    "id": "section/911145/line/54/msg_text",
+    "ja": "グゥオオッッ！",
+    "en": "GRAAAH!"
+  },
+  {
+    "id": "section/911145/line/55/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/55/msg_text",
+    "ja": "……わかったわ",
+    "en": "...I understand."
+  },
+  {
+    "id": "section/911145/line/56/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/56/msg_text",
+    "ja": "そっちがその気なら、\n私もこの国の王様として、\n務めを果たすだけよ！",
+    "en": "If that's what you've decided, all I can do is fulfill my duty as this country's king!"
+  },
+  {
+    "id": "section/911145/line/57/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/57/msg_text",
+    "ja": "はぁぁぁ……",
+    "en": "Hyaaaa..."
+  },
+  {
+    "id": "section/911145/line/58/msg_character",
+    "ja": "ウルガルム",
+    "en": "Wolgarm"
+  },
+  {
+    "id": "section/911145/line/58/msg_text",
+    "ja": "ガァアッッ！",
+    "en": "GRAAH!"
+  },
+  {
+    "id": "section/911145/line/59/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/59/msg_text",
+    "ja": "ッ、後ろ！？",
+    "en": "Ah! Behind me?!"
+  },
+  {
+    "id": "section/911145/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/6/msg_text",
+    "ja": "エミリアたん！　おはよう！",
+    "en": "Emilia-tan! Morning!"
+  },
+  {
+    "id": "section/911145/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/60/msg_text",
+    "ja": "危ないっ！",
+    "en": "Watch out!"
+  },
+  {
+    "id": "section/911145/line/61/msg_character",
+    "ja": "ウルガルム",
+    "en": "Wolgarm"
+  },
+  {
+    "id": "section/911145/line/61/msg_text",
+    "ja": "ギャウンッ！",
+    "en": "YELP!"
+  },
+  {
+    "id": "section/911145/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/62/msg_text",
+    "ja": "ふっ、間一髪だったな",
+    "en": "Whew. Just in time."
+  },
+  {
+    "id": "section/911145/line/63/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/63/msg_text",
+    "ja": "スバル！",
+    "en": "Subaru!"
+  },
+  {
+    "id": "section/911145/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/64/msg_text",
+    "ja": "後ろは任せてくれよ、エミリアたん！",
+    "en": "I've got your back, Emilia-tan!"
+  },
+  {
+    "id": "section/911145/line/65/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/65/msg_text",
+    "ja": "スバルったら、危ないのにまた……",
+    "en": "Oh, Subaru, putting yourself in danger again..."
+  },
+  {
+    "id": "section/911145/line/66/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/66/msg_text",
+    "ja": "それに『エミリアたん』はおしまいって、\n王様になったときに言ったでしょ？",
+    "en": "And didn't I tell you we were done with “Emilia-tan” when I became king?"
+  },
+  {
+    "id": "section/911145/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/67/msg_text",
+    "ja": "んなこと言ったって、\n王様になっても、俺にとっちゃ\nエミリアたんはエミリアたんだからな",
+    "en": "Come on. King or not, you'll always be Emilia-tan to me."
+  },
+  {
+    "id": "section/911145/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/68/msg_text",
+    "ja": "とにかく、背中は俺が必ず守る！\nだから前は頼んだぜ――",
+    "en": "Anyway, you can trust me to watch your back. I'll leave everything ahead of us to you..."
+  },
+  {
+    "id": "section/911145/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/69/msg_text",
+    "ja": "アルティメットフェアリーエンジェル\nクイーン、エミリアたん！",
+    "en": "...Ultimate Fairy Angel Queen Emilia-tan!"
+  },
+  {
+    "id": "section/911145/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/7/msg_text",
+    "ja": "えっと、その……もう大丈夫なの？",
+    "en": "Um, so... are you okay now?"
+  },
+  {
+    "id": "section/911145/line/70/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/70/msg_text",
+    "ja": "ごめん、ちょっと何言ってるのかわかんない",
+    "en": "Sorry, I'm not quite sure what you're saying."
+  },
+  {
+    "id": "section/911145/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/71/msg_text",
+    "ja": "あれ、いつもの格好に戻って――",
+    "en": "Huh? You're back in your usual clothes..."
+  },
+  {
+    "id": "section/911145/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/72/msg_text",
+    "ja": "って、え、えっ、エミリアたん！？",
+    "en": "Wait, huh? E-Emilia-tan?!"
+  },
+  {
+    "id": "section/911145/line/73/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/73/msg_text",
+    "ja": "私のことを呼んでたみたいだから\n戻ってきたんだけど",
+    "en": "I thought I heard you calling me, so I came back."
+  },
+  {
+    "id": "section/911145/line/74/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/74/msg_text",
+    "ja": "その『あるてぃめっと』？\n『ふぇありー』……って、何？",
+    "en": "What's that “ul-ti-mate” thing? “Fairy,” something...?"
+  },
+  {
+    "id": "section/911145/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/75/msg_text",
+    "ja": "あ、えっと、それは、\n妖精の美しさと天使の可愛さを兼ね備えた\n究極的な女王様――",
+    "en": "Oh, uh, that's a queen who's the ultimate in fairy beauty and angel cuteness..."
+  },
+  {
+    "id": "section/911145/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/76/msg_text",
+    "ja": "ってそうじゃなくて！",
+    "en": "Wait, that's beside the point!"
+  },
+  {
+    "id": "section/911145/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/77/msg_text",
+    "ja": "エミリアたんが戻ってきたんなら、\nすぐ現実に引き戻してくれよ、パック！",
+    "en": "When Emilia-tan came back, you could've snapped me out of it right away, Puck!"
+  },
+  {
+    "id": "section/911145/line/78/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/911145/line/78/msg_text",
+    "ja": "いやぁ、スバルがあまりにも壮絶な\n妄想を繰り広げてるみたいだったから、\nさすがのボクもかわいそうに思っちゃって",
+    "en": "Well, you seemed to be in the middle of such an epic daydream, I felt sorry for you."
+  },
+  {
+    "id": "section/911145/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/79/msg_text",
+    "ja": "それ、引き戻すのがかわいそうって意味で\nいいんだよね！？",
+    "en": "You mean you'd feel bad for interrupting it, right?!"
+  },
+  {
+    "id": "section/911145/line/8/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/8/msg_text",
+    "ja": "ええ！　もう大丈夫",
+    "en": "Yes! I'm all right now."
+  },
+  {
+    "id": "section/911145/line/80/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/80/msg_text",
+    "ja": "ふふっ、二人とも変なの",
+    "en": "Hehe. You're both so funny."
+  },
+  {
+    "id": "section/911145/line/81/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/81/msg_text",
+    "ja": "確かに王様を目指してはいるけど、\nまだその呼び方は早いわよ",
+    "en": "I am aiming to be king, but it's still a little early to call me that."
+  },
+  {
+    "id": "section/911145/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/82/msg_text",
+    "ja": "で、でもっ！",
+    "en": "B-but!"
+  },
+  {
+    "id": "section/911145/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/83/msg_text",
+    "ja": "エミリアたんのことをそう呼べるように、\n俺、ばっちりサポートするからさ！\nだから――",
+    "en": "I'll do everything I can to support you until I can call you that for real, Emilia-tan! So..."
+  },
+  {
+    "id": "section/911145/line/84/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/84/msg_text",
+    "ja": "……ええ、ありがと",
+    "en": "...Yes. Thank you."
+  },
+  {
+    "id": "section/911145/line/85/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/85/msg_text",
+    "ja": "私も、自分にできることを\n精一杯頑張らないと",
+    "en": "I have to do absolutely everything I can, too."
+  },
+  {
+    "id": "section/911145/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911145/line/86/msg_text",
+    "ja": "じ、じゃあ俺、準備も終わったし、\nそろそろいってくる！\nまたあとでね、エミリアたん！",
+    "en": "W-well, I'm all ready, so I'd better head out. See you later, Emilia-tan!"
+  },
+  {
+    "id": "section/911145/line/87/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/911145/line/87/msg_text",
+    "ja": "いってらーっしゃーい",
+    "en": "See ya laaater!"
+  },
+  {
+    "id": "section/911145/line/88/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/88/msg_text",
+    "ja": "いってらっしゃい",
+    "en": "See you later."
+  },
+  {
+    "id": "section/911145/line/89/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/89/msg_text",
+    "ja": "……本当に、ありがとう、スバル",
+    "en": "...Thank you, Subaru. Truly."
+  },
+  {
+    "id": "section/911145/line/9/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/911145/line/9/msg_text",
+    "ja": "スバルとパックに\nすごーく元気をもらったから、\nへっちゃらよ",
+    "en": "You and Puck cheered me up sooo much, I can handle anything."
+  },
+  {
+    "id": "section/911145/name",
+    "ja": "2022年12月　ガチャ登場　アルティメットフェアリーエンジェルクイーン",
+    "en": "December 2022 · Gacha Debut · Ultimate Fairy Angel Queen"
+  },
+  {
+    "id": "section/911145/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/911145/summary",
+    "ja": "2022年12月　ガチャ登場　アルティメットフェアリーエンジェルクイーン",
+    "en": "December 2022 · Gacha Debut · Ultimate Fairy Angel Queen"
+  }
+]

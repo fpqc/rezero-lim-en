@@ -1,0 +1,372 @@
+[
+  {
+    "id": "section/1009/line/1/msg_text",
+    "ja": "盗みの現場に戻ったスバルたちは、運よ\nく果物屋の店主から犯人が貧民街のフェルト\nだと教えてもらい、貧民街に向かったが………",
+    "en": "Back at the scene of the theft, Subaru and his companions get lucky. The fruit seller names the thief as Felt from the slums. They head there, but…"
+  },
+  {
+    "id": "section/1009/line/10/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1009/line/10/msg_text",
+    "ja": "耳が痛いね。でもそこは許してほしいな。\n精霊だって万能じゃないんだからさ",
+    "en": "Ouch. Still, I hope you’ll cut me some slack. Even spirits can’t do everything."
+  },
+  {
+    "id": "section/1009/line/11/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/11/msg_text",
+    "ja": "無理させてごめんね、パック。\nでも、徽章は諦められないから……\nここは、進むしかないと思う",
+    "en": "Sorry for pushing you, Puck. But I can’t give up on the insignia… I think we have to keep going."
+  },
+  {
+    "id": "section/1009/line/12/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1009/line/12/msg_text",
+    "ja": "だよね。でもごめん。\nボク、もう限界だ……",
+    "en": "Thought so. Sorry, though. That’s about all I’ve got in me…"
+  },
+  {
+    "id": "section/1009/line/12/option/0/msg_quote",
+    "ja": "なんか死にそうな消え方するんだな",
+    "en": "You’re fading away like you’re about to die or something."
+  },
+  {
+    "id": "section/1009/line/12/option/0/msg_quote_subject",
+    "ja": "心配する",
+    "en": "Show concern"
+  },
+  {
+    "id": "section/1009/line/12/option/1/msg_quote",
+    "ja": "パックがいなくなるのは、\nちょっと不安だな……",
+    "en": "Gotta say, I feel a little uneasy about losing you, Puck…"
+  },
+  {
+    "id": "section/1009/line/12/option/1/msg_quote_subject",
+    "ja": "本音を漏らす",
+    "en": "Admit how you feel"
+  },
+  {
+    "id": "section/1009/line/121/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1009/line/121/msg_text",
+    "ja": "そんな風に鼻息荒くされると、\nうちの娘と二人きりにするの、\nちょっと考えちゃうなぁ",
+    "en": "With you all hot and bothered like that, I have to think twice about leaving you alone with my daughter."
+  },
+  {
+    "id": "section/1009/line/122/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/122/msg_text",
+    "ja": "……？\nよくわからないけど、\n変なこと考えちゃダメだからね、スバル",
+    "en": "…Hm? I don’t quite follow, but don’t go getting any funny ideas, Subaru."
+  },
+  {
+    "id": "section/1009/line/123/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1009/line/123/msg_text",
+    "ja": "おいおい、女の子と二人きりなんて\n小学生以来のシチュエーションだ。\nとてもじゃねぇけど何もできねぇよ",
+    "en": "Hey, I haven’t been alone with a girl since grade school. No way could I actually do anything!"
+  },
+  {
+    "id": "section/1009/line/124/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/124/msg_text",
+    "ja": "なんかすごーくしょうもないのに\nすごーく説得力ある",
+    "en": "Somehow that’s reeeally pathetic and reeeally convincing at the same time."
+  },
+  {
+    "id": "section/1009/line/125/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1009/line/125/msg_text",
+    "ja": "そうだね、これなら大丈夫そうだ",
+    "en": "You’re right. Sounds like we’re safe."
+  },
+  {
+    "id": "section/1009/line/126/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1009/line/126/msg_text",
+    "ja": "そんな弱気じゃ困るなぁ",
+    "en": "I can’t have you losing your nerve already."
+  },
+  {
+    "id": "section/1009/line/127/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/127/msg_text",
+    "ja": "スバル、パックがいなくても大丈夫よ。\n私が魔法を使えるのは見てたでしょ",
+    "en": "Subaru, we’ll be fine even without Puck. You saw that I can use magic, didn’t you?"
+  },
+  {
+    "id": "section/1009/line/128/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1009/line/128/msg_text",
+    "ja": "ふふっ。精霊を気遣うなんて、\nスバルは本当に変わってるね",
+    "en": "Hehe. Showing concern for a spirit? You really are unusual, Subaru."
+  },
+  {
+    "id": "section/1009/line/13/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1009/line/13/msg_text",
+    "ja": "一人娘を目つきの悪い男から守るために、\n限界まで体を酷使しちゃったからね",
+    "en": "I’ve pushed my body to its very limit protecting my only daughter from a man with shifty eyes, you see."
+  },
+  {
+    "id": "section/1009/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1009/line/14/msg_text",
+    "ja": "よし、お前が消えたあとは俺に任せとけ。\n危ない男なんか近付かせねぇ",
+    "en": "Right, leave it to me once you’re gone. I won’t let any dangerous men get near her."
+  },
+  {
+    "id": "section/1009/line/15/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1009/line/15/msg_text",
+    "ja": "それ、ボクが消える前に、\n君を消していいってこと？",
+    "en": "Does that mean it’s okay if I make you disappear before I do?"
+  },
+  {
+    "id": "section/1009/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1009/line/16/msg_text",
+    "ja": "よくねぇよ！？",
+    "en": "It most certainly does not?!"
+  },
+  {
+    "id": "section/1009/line/17/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/17/msg_text",
+    "ja": "あとは私たちで頑張るから、\nパックはゆっくり休んで",
+    "en": "We’ll take it from here. Get some good rest, Puck."
+  },
+  {
+    "id": "section/1009/line/18/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1009/line/18/msg_text",
+    "ja": "くれぐれも無茶しないように。\nいざとなったら、オドを使ってでも\nボクを呼び出すんだよ",
+    "en": "Promise me you won’t do anything reckless. If it comes to it, use your od to call me, if that’s what it takes."
+  },
+  {
+    "id": "section/1009/line/19/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/19/msg_text",
+    "ja": "わかってます。子どもじゃないんだから、\n自分のことぐらいちゃんとできるもの",
+    "en": "I know. I’m not a child. I can look after myself."
+  },
+  {
+    "id": "section/1009/line/2/msg_text",
+    "ja": "――貧民街・夕刻",
+    "en": "The Slums — Dusk"
+  },
+  {
+    "id": "section/1009/line/20/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1009/line/20/msg_text",
+    "ja": "どうかなー。ボクの娘は\nその辺りちょっと怪しいからね",
+    "en": "Oh, I wonder. My daughter’s track record on that score is a little shaky."
+  },
+  {
+    "id": "section/1009/line/21/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1009/line/21/msg_text",
+    "ja": "……そういうことだから、\nあとは頼んだよ、スバル",
+    "en": "…So that’s how things stand. I’m counting on you from here on out, Subaru."
+  },
+  {
+    "id": "section/1009/line/21/option/0/msg_quote",
+    "ja": "オーライ、任せろ。俺のシックスセンスに\n期待してな。危険が危ないデンジャー！\nって判断したら即引き返すぜ",
+    "en": "All right, leave it to me. Trust my sixth sense. If it tells me, “Danger! Dangerously dangerous danger!” we’ll turn right back."
+  },
+  {
+    "id": "section/1009/line/21/option/0/msg_quote_subject",
+    "ja": "安請け合いする",
+    "en": "Make an easy promise"
+  },
+  {
+    "id": "section/1009/line/21/option/1/msg_quote",
+    "ja": "うっし、ここいらで一つ、\nそろそろいいとこ見せましょうかね",
+    "en": "All right! I’d say it’s about time I showed you what I can do."
+  },
+  {
+    "id": "section/1009/line/21/option/1/msg_quote_subject",
+    "ja": "決意を示す",
+    "en": "Show determination"
+  },
+  {
+    "id": "section/1009/line/22/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1009/line/22/msg_text",
+    "ja": "なんか半分くらい\n何言ってるのかわかんないけど、\nお願いね",
+    "en": "I’m not sure I understood half of that, but please do."
+  },
+  {
+    "id": "section/1009/line/23/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1009/line/23/msg_text",
+    "ja": "それじゃあ、おやすみなさい。\n気をつけて",
+    "en": "Well then, good night. Take care."
+  },
+  {
+    "id": "section/1009/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1009/line/3/msg_text",
+    "ja": "……ってなワケで、オッチャンに\n教えてもらった通りにきてみたけど、\nこの辺りから貧民街になるのか？",
+    "en": "…So here we are. We followed the old guy’s directions. Is this where the slums start?"
+  },
+  {
+    "id": "section/1009/line/4/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/4/msg_text",
+    "ja": "きっとそう。\n通りを一本外れただけで、\n表通りとずいぶん雰囲気が違うもの",
+    "en": "I think so. We’re only one street off the main road, and it already feels very different."
+  },
+  {
+    "id": "section/1009/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1009/line/5/msg_text",
+    "ja": "空気と雰囲気と、あとたぶん\n住んでる人間の性格も悪そう。\n本当にこんなとこにいるのか？",
+    "en": "Bad air, bad vibe, and probably some pretty bad attitudes among the locals, too. Is she really somewhere like this?"
+  },
+  {
+    "id": "section/1009/line/6/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1009/line/6/msg_text",
+    "ja": "進むにしても戻るにしても、\n決断は早めにね。\nボクはそろそろ時間切れだから",
+    "en": "Whether you go on or turn back, better make up your minds soon. I’m just about out of time."
+  },
+  {
+    "id": "section/1009/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1009/line/7/msg_text",
+    "ja": "何それ。時間切れ？",
+    "en": "What’s that supposed to mean? Out of time?"
+  },
+  {
+    "id": "section/1009/line/8/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1009/line/8/msg_text",
+    "ja": "ボクはこんな可愛い見た目だけど\n精霊だからね。表に出てるだけで、\n結構マナを使っちゃうんだ",
+    "en": "Cute as I am, I’m still a spirit. Just being out here uses up quite a bit of mana."
+  },
+  {
+    "id": "section/1009/line/9/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1009/line/9/msg_text",
+    "ja": "だから夜は依り代の結晶石に戻って、\nお天道様が出てる間に備えてるんだよ。\nまあ、平均的には9時から5時が理想かな",
+    "en": "So at night I go back into the crystal that houses me and rest up for when the sun’s out. On an average day, nine to five would be ideal."
+  },
+  {
+    "id": "section/1009/line/9/option/0/msg_quote",
+    "ja": "何でもできるようでいて、\n精霊も案外大変なんだな",
+    "en": "You make it look like you can do anything. Guess spirits have it rougher than I thought."
+  },
+  {
+    "id": "section/1009/line/9/option/0/msg_quote_subject",
+    "ja": "一緒にぼやく",
+    "en": "Commiserate"
+  },
+  {
+    "id": "section/1009/line/9/option/1/msg_quote",
+    "ja": "9時5時とか公務員みてぇだな。",
+    "en": "Nine to five? What are you, a civil servant?"
+  },
+  {
+    "id": "section/1009/line/9/option/1/msg_quote_subject",
+    "ja": "ツッコむ",
+    "en": "Crack a joke"
+  },
+  {
+    "id": "section/1009/scene/13/name",
+    "ja": "精霊の休息",
+    "en": "A Spirit’s Rest"
+  },
+  {
+    "id": "section/1009/scene/13/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

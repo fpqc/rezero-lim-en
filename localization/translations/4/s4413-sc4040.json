@@ -1,0 +1,962 @@
+[
+  {
+    "id": "section/4413/line/1/msg_text",
+    "ja": "――ラインハルトとペテルギウス、一対一の\n戦いは決着した。一方、スバルとレムを襲っ\nていた魔女教徒たちも……",
+    "en": "The duel between Reinhard and Petelgeuse is over. Meanwhile, the Witch Cultists attacking Subaru and Rem..."
+  },
+  {
+    "id": "section/4413/line/10/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/10/msg_text",
+    "ja": "ああ、死に際、大罪司教がスバルへ向けて、\n『何か』を飛ばしたような気がしてね",
+    "en": "As he died, I had the impression the Sin Archbishop sent something flying at you."
+  },
+  {
+    "id": "section/4413/line/11/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/11/msg_text",
+    "ja": "わからない。だが、斬ってよかったはずだ。\nそれだけは確信しているよ",
+    "en": "I don’t know what it was. I am sure I did the right thing by cutting it down."
+  },
+  {
+    "id": "section/4413/line/12/msg_text",
+    "ja": "瀕死の大罪司教からスバルへ飛び移ろうと\nした、不可視であるはずの『何か』を\n『剣聖』は見逃さなかった。",
+    "en": "Whatever tried to leap from the dying Sin Archbishop to Subaru should have been invisible. The Sword Saint had caught it all the same."
+  },
+  {
+    "id": "section/4413/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/13/msg_text",
+    "ja": "そうか……最後っ屁だったんなら、\nたぶん、俺はまた助けられたんだろうな",
+    "en": "I see... If that was his parting shot, I guess you saved me again."
+  },
+  {
+    "id": "section/4413/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/14/msg_text",
+    "ja": "じゃあ、ありがとな、ラインハルト！\n何が起ころうとしてたのかわからねぇけど、\nお前のおかげで助かったぜ！",
+    "en": "Thanks, Reinhard! I don’t know what was about to happen, but I’m still here because of you!"
+  },
+  {
+    "id": "section/4413/line/15/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/15/msg_text",
+    "ja": "どういたしまして。\nとはいえ、僕も何が起きようとしていたのか\nわかっていないんだけどね",
+    "en": "You’re welcome. Though I don’t actually know what was about to happen, either."
+  },
+  {
+    "id": "section/4413/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/16/msg_text",
+    "ja": "おいおい、それだと\n何の感謝の言葉だかわかんなくて\n俺もお前も馬鹿みたいじゃねぇか",
+    "en": "That makes both of us sound like idiots. I don’t even know what I’m thanking you for."
+  },
+  {
+    "id": "section/4413/line/17/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/17/msg_text",
+    "ja": "実際、ものすごく曖昧な話をしているのは\n間違いないからね。\nフェルト様にお叱りを受けそうだ",
+    "en": "We really are speaking in remarkably vague terms, aren’t we? Lady Felt would scold me for that."
+  },
+  {
+    "id": "section/4413/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/18/msg_text",
+    "ja": "ああ、違いねぇ……",
+    "en": "Yeah, I bet she would..."
+  },
+  {
+    "id": "section/4413/line/19/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4413/line/19/msg_text",
+    "ja": "スバルくん！　ラインハルト様！",
+    "en": "Subaru! Sir Reinhard!"
+  },
+  {
+    "id": "section/4413/line/2/msg_text",
+    "ja": "――森の中・夜",
+    "en": "Forest — Night"
+  },
+  {
+    "id": "section/4413/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/20/msg_text",
+    "ja": "レム！　戻ったか！",
+    "en": "Rem! You’re back!"
+  },
+  {
+    "id": "section/4413/line/21/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/21/msg_text",
+    "ja": "追撃が完了したようだね",
+    "en": "I take it you’ve finished pursuing them."
+  },
+  {
+    "id": "section/4413/line/22/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4413/line/22/msg_text",
+    "ja": "はい。ラインハルト様――\n主に代わってお礼を。\nおかげで、領内の者たちが助かりました",
+    "en": "Yes. Sir Reinhard, allow me to thank you on behalf of my master. Thanks to you, the people of the domain are safe."
+  },
+  {
+    "id": "section/4413/line/23/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4413/line/23/msg_text",
+    "ja": "よろしければ、主の屋敷に\nきていただけませんでしょうか。\nささやかではありますが、歓待いたします",
+    "en": "Would you care to visit my master’s manor? We can offer you some modest hospitality."
+  },
+  {
+    "id": "section/4413/line/24/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/24/msg_text",
+    "ja": "ありがとう。しかし、\nこの程度のことでお礼なんて――",
+    "en": "Thank you. But there’s no need to thank me for so small a thing..."
+  },
+  {
+    "id": "section/4413/line/25/msg_text",
+    "ja": "彼が断ろうとした、まさにそのとき――",
+    "en": "Just as he was about to decline..."
+  },
+  {
+    "id": "section/4413/line/26/msg_text",
+    "ja": "――カッ",
+    "en": "Flash!"
+  },
+  {
+    "id": "section/4413/line/27/msg_text",
+    "ja": "突然、空が明るくなった。",
+    "en": "The sky lit up without warning."
+  },
+  {
+    "id": "section/4413/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/28/msg_text",
+    "ja": "……もう朝？　なんてことは――",
+    "en": "...Morning already? That can’t be..."
+  },
+  {
+    "id": "section/4413/line/29/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/29/msg_text",
+    "ja": "ないと思うよ、スバル……",
+    "en": "I don’t think so, Subaru..."
+  },
+  {
+    "id": "section/4413/line/3/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/3/msg_text",
+    "ja": "終わったよ、スバル",
+    "en": "It’s over, Subaru."
+  },
+  {
+    "id": "section/4413/line/30/msg_text",
+    "ja": "違う。夜明けまでは時間があるはずだ。\nやがて閃光に遅れて、どんっ、という音が\n遠くから響き渡る。",
+    "en": "Dawn was still a long way off. A moment after the flash, a low boom echoed from far away."
+  },
+  {
+    "id": "section/4413/line/31/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/31/msg_text",
+    "ja": "これは、『夜払い』の魔石……？\nすまない、ちょっと上で見てくる",
+    "en": "Is that a Night Banisher magic stone...? Excuse me. I’ll take a look from above."
+  },
+  {
+    "id": "section/4413/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/32/msg_text",
+    "ja": "上で、見てくる？",
+    "en": "From above?"
+  },
+  {
+    "id": "section/4413/line/33/msg_text",
+    "ja": "ラインハルトは、その場で真上へ跳躍する\n彼の身体能力なら、\n森のどんな木よりも高く跳ぶことができる。",
+    "en": "Reinhard leaped straight up from where he stood. He could jump higher than any tree in the forest."
+  },
+  {
+    "id": "section/4413/line/34/msg_text",
+    "ja": "そして、音の方向へ目をやると……",
+    "en": "Then he looked in the direction of the sound..."
+  },
+  {
+    "id": "section/4413/line/35/msg_text",
+    "ja": "――リーファウス平原・夜",
+    "en": "Lifaus Plains — Night"
+  },
+  {
+    "id": "section/4413/line/36/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4413/line/36/msg_text",
+    "ja": "――『夜払い』暗いぞ！　もう一発用意！",
+    "en": "The Night Banisher is too dim! Ready another shot!"
+  },
+  {
+    "id": "section/4413/line/37/msg_character",
+    "ja": "兵士",
+    "en": "Soldier"
+  },
+  {
+    "id": "section/4413/line/37/msg_text",
+    "ja": "はっ！",
+    "en": "Yes, ma’am!"
+  },
+  {
+    "id": "section/4413/line/37558/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/4413/line/37558/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/4413/line/38/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4413/line/38/msg_text",
+    "ja": "平原各地に散らした15の小隊、\n全てこの地に集結させよ！　急げ！",
+    "en": "Recall all fifteen platoons posted across the plains! Have them rally here at once!"
+  },
+  {
+    "id": "section/4413/line/38073/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/38073/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/4413/line/39/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4413/line/39/msg_text",
+    "ja": "ふふ……平原のどこかに現れると\n予測してはいたが――\nまさか、本陣が『当たり』とはな",
+    "en": "Heh... I expected it to appear somewhere on the plains. To think it would find our main force first."
+  },
+  {
+    "id": "section/4413/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/4/msg_text",
+    "ja": "あ、ああ、みたいだな……。\nこっちもどうにか、しのいだみたいだ……",
+    "en": "Y-Yeah, looks that way... We managed to hold them off, too."
+  },
+  {
+    "id": "section/4413/line/40/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4413/line/40/msg_text",
+    "ja": "男児の本懐だと思わないか？\nヴィルヘルム……",
+    "en": "Any man would dream of this moment. Would you not agree, Wilhelm?"
+  },
+  {
+    "id": "section/4413/line/41/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/4413/line/41/msg_text",
+    "ja": "は……喜びにこの身が震えております。\nこれも、きっと亡き妻の引き合わせ……",
+    "en": "Yes... I am trembling with joy. My late wife must have brought me here..."
+  },
+  {
+    "id": "section/4413/line/42/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4413/line/42/msg_text",
+    "ja": "総員、抜刀！\n今宵、我らはこの地で――",
+    "en": "Everyone, draw swords! Here and now, we shall..."
+  },
+  {
+    "id": "section/4413/line/43/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4413/line/43/msg_text",
+    "ja": "白鯨を、討つ！！",
+    "en": "...slay the White Whale!"
+  },
+  {
+    "id": "section/4413/line/44/msg_character",
+    "ja": "討伐隊",
+    "en": "Expedition Force"
+  },
+  {
+    "id": "section/4413/line/44/msg_text",
+    "ja": "おお――！！",
+    "en": "Huzzah!"
+  },
+  {
+    "id": "section/4413/line/45/msg_text",
+    "ja": "遥か遠くの景色であったが――",
+    "en": "It was a scene unfolding far in the distance..."
+  },
+  {
+    "id": "section/4413/line/46/msg_text",
+    "ja": "ラインハルトには見えていた。\n白鯨に挑む、クルシュたち討伐隊の姿が。",
+    "en": "...yet Reinhard could see Crusch’s expedition force standing against the White Whale."
+  },
+  {
+    "id": "section/4413/line/47/msg_text",
+    "ja": "そして、その敗北も見えていた。\nどこに白鯨が出るかわからないため\n兵を散らして配置したのだろうが――",
+    "en": "He could see their defeat, too. They must have spread out their forces because they couldn’t predict where the White Whale would appear."
+  },
+  {
+    "id": "section/4413/line/48/msg_text",
+    "ja": "集まるまでの時間が足りない。\nいや、そもそも全員が集結したところで、\n白鯨を討ち取れる戦力とは言い難い。",
+    "en": "There wasn’t enough time to muster them. And even at full strength, they hardly looked capable of slaying the White Whale."
+  },
+  {
+    "id": "section/4413/line/49/msg_text",
+    "ja": "――メイザース領の森・夜",
+    "en": "Forest in the Mathers Domain — Night"
+  },
+  {
+    "id": "section/4413/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/5/msg_text",
+    "ja": "親分が負けたのを見て、\n他の連中も散り散りだ。レムが追撃したし、\n誰も屋敷までは辿り着けないと思う",
+    "en": "The others scattered when they saw their boss fall. Rem went after them, so I don’t think any of them will make it to the manor."
+  },
+  {
+    "id": "section/4413/line/50/msg_text",
+    "ja": "長い滞空時間を終え、\nラインハルトは着地する。",
+    "en": "Reinhard hung in the air for a long time before landing."
+  },
+  {
+    "id": "section/4413/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/51/msg_text",
+    "ja": "どうだった？",
+    "en": "What’d you see?"
+  },
+  {
+    "id": "section/4413/line/52/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/52/msg_text",
+    "ja": "……どうやら、\nいかなくちゃいけないみたいだ",
+    "en": "...It looks as though I’ll have to go."
+  },
+  {
+    "id": "section/4413/line/52215/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/52215/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/4413/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/53/msg_text",
+    "ja": "いくって、どこにだよ？",
+    "en": "Go where?"
+  },
+  {
+    "id": "section/4413/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/54/msg_text",
+    "ja": "いや……その面、何があった？　何を見た？",
+    "en": "Wait... What’s with that look? What happened? What did you see?"
+  },
+  {
+    "id": "section/4413/line/55/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/55/msg_text",
+    "ja": "白鯨だ",
+    "en": "The White Whale."
+  },
+  {
+    "id": "section/4413/line/55746/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/55746/msg_text",
+    "ja": "ま……",
+    "en": "Wa..."
+  },
+  {
+    "id": "section/4413/line/56/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4413/line/56/msg_text",
+    "ja": "――白鯨！？",
+    "en": "The White Whale?!"
+  },
+  {
+    "id": "section/4413/line/57/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/57/msg_text",
+    "ja": "リーファウス平原の方で\nクルシュ様たちが白鯨と戦っている。\n僕がいかなければ、おそらく全滅するだろう",
+    "en": "Lady Crusch and her forces are fighting it out on the Lifaus Plains. If I don’t go, I think they’ll all die."
+  },
+  {
+    "id": "section/4413/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/58/msg_text",
+    "ja": "なんだって！？",
+    "en": "What?!"
+  },
+  {
+    "id": "section/4413/line/59/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4413/line/59/msg_text",
+    "ja": "――もしかして、『少し気になることが』\nとおっしゃっていたのは、\n白鯨のことだったんですか……？",
+    "en": "When you said there was something you wanted to look into... Did you mean the White Whale?"
+  },
+  {
+    "id": "section/4413/line/6/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/6/msg_text",
+    "ja": "全滅は時間の問題か。\nスバルも、よく耐えてくれたね",
+    "en": "Then the rest should fall in time. You held up well yourself, Subaru."
+  },
+  {
+    "id": "section/4413/line/60/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/60/msg_text",
+    "ja": "ああ、僕の領地にも、不確定だけど\n不穏な気配が伝わっていたから\n予定より早く、王都へ戻ったんだが――",
+    "en": "Yes. There were troubling reports in my domain, though nothing certain. That’s why I returned to the capital early."
+  },
+  {
+    "id": "section/4413/line/61/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/61/msg_text",
+    "ja": "まさか、白鯨……しかも、\n大罪司教と同時に動いていたとはね……",
+    "en": "But I didn’t expect the White Whale to appear, much less when the Sin Archbishop was on the move as well..."
+  },
+  {
+    "id": "section/4413/line/62/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/62/msg_text",
+    "ja": "なので、すまないスバル。\n僕は今から別行動をとらせてもらう",
+    "en": "I’m sorry, Subaru. We’ll have to go our separate ways here."
+  },
+  {
+    "id": "section/4413/line/63/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/63/msg_text",
+    "ja": "僕には白鯨を討つ『理由』がある。\nでも、生きて帰れるかわからない戦いに、\n君たちまで巻き込むわけにはいかない",
+    "en": "I have my reasons for wanting to slay the White Whale. I can hardly drag you into a fight I’m unsure I’ll survive."
+  },
+  {
+    "id": "section/4413/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/64/msg_text",
+    "ja": "ラインハルト……",
+    "en": "Reinhard..."
+  },
+  {
+    "id": "section/4413/line/65/msg_text",
+    "ja": "――スバルは気づいた。\nラインハルトは、その白鯨とやらと\nただならぬ因縁があるのだ、と。",
+    "en": "Subaru realized then that Reinhard and the White Whale must have some history."
+  },
+  {
+    "id": "section/4413/line/66/msg_text",
+    "ja": "大罪司教との戦いですら見せなかった\n険しい面持ちが、彼の過去に根深く関わる\n『理由』を窺わせたからだ。",
+    "en": "Even against the Sin Archbishop, Reinhard hadn’t looked as grim as he did now. Whatever his reason, it went far back."
+  },
+  {
+    "id": "section/4413/line/67/msg_text",
+    "ja": "しかも、無敵の『剣聖』ですら\n生きて帰れぬほどの強敵なのか……？",
+    "en": "Could this thing really be so strong that even the invincible Sword Saint might not come back alive?"
+  },
+  {
+    "id": "section/4413/line/68/msg_text",
+    "ja": "いずれにせよ――",
+    "en": "Either way..."
+  },
+  {
+    "id": "section/4413/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/69/msg_text",
+    "ja": "待て、ラインハルト！　俺もいく！",
+    "en": "Wait, Reinhard! I’m coming with you!"
+  },
+  {
+    "id": "section/4413/line/69415/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/69415/msg_text",
+    "ja": "俺に？　『何か』って？",
+    "en": "At me? What do you mean, “something”?"
+  },
+  {
+    "id": "section/4413/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/7/msg_text",
+    "ja": "よせよ。俺じゃなくてレムの功績だ",
+    "en": "Come on. Rem deserves all the credit here."
+  },
+  {
+    "id": "section/4413/line/70/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/70/msg_text",
+    "ja": "スバル？",
+    "en": "Subaru?"
+  },
+  {
+    "id": "section/4413/line/71/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4413/line/71/msg_text",
+    "ja": "スバルくん？",
+    "en": "Subaru?"
+  },
+  {
+    "id": "section/4413/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/72/msg_text",
+    "ja": "役に立たないかもしれねぇが\n俺も一緒に連れてけよ",
+    "en": "I might not be much use, but take me with you."
+  },
+  {
+    "id": "section/4413/line/73/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/73/msg_text",
+    "ja": "危険だよ、スバル。\n――なぜ？",
+    "en": "It’ll be dangerous, Subaru. Why?"
+  },
+  {
+    "id": "section/4413/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/74/msg_text",
+    "ja": "なぜって、そりゃ決まってるだろ……",
+    "en": "Why? Isn’t it obvious?"
+  },
+  {
+    "id": "section/4413/line/74/option/0/msg_quote",
+    "ja": "お前のことが心配だからだ",
+    "en": "I’m worried about you."
+  },
+  {
+    "id": "section/4413/line/74/option/0/msg_quote_subject",
+    "ja": "心配だから",
+    "en": "I’m worried about you"
+  },
+  {
+    "id": "section/4413/line/74/option/1/msg_quote",
+    "ja": "さっそくだけど、今回の借りを返したい",
+    "en": "It’s a little soon, but I want to repay the favor."
+  },
+  {
+    "id": "section/4413/line/74/option/1/msg_quote_subject",
+    "ja": "借りを返したい",
+    "en": "I owe you one"
+  },
+  {
+    "id": "section/4413/line/75/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/75/msg_text",
+    "ja": "――？　僕を、心配……？",
+    "en": "You’re... worried about me?"
+  },
+  {
+    "id": "section/4413/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/76/msg_text",
+    "ja": "何かおかしいか？",
+    "en": "Is that so strange?"
+  },
+  {
+    "id": "section/4413/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/77/msg_text",
+    "ja": "友達を心配するのは普通のことだろ？",
+    "en": "Of course I worry about my friends."
+  },
+  {
+    "id": "section/4413/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/78/msg_text",
+    "ja": "水臭いことを言うんじゃねぇよ",
+    "en": "Don’t go acting like we’re strangers."
+  },
+  {
+    "id": "section/4413/line/79/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/79/msg_text",
+    "ja": "スバル……",
+    "en": "Subaru..."
+  },
+  {
+    "id": "section/4413/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/8/msg_text",
+    "ja": "あと――最後のはなんだ？\n羽虫を潰したにしては、\nずいぶんと嫌な音が響いたけど……",
+    "en": "By the way, what was that at the end? That was a pretty nasty sound if all you did was swat a bug..."
+  },
+  {
+    "id": "section/4413/line/80/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4413/line/80/msg_text",
+    "ja": "レ……レムも！　レムもいきます！\nスバルくんのご友人を、\nレムも捨ておけません！",
+    "en": "I-I’ll come, too! I can’t turn my back on one of Subaru’s friends!"
+  },
+  {
+    "id": "section/4413/line/80928/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4413/line/80928/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/4413/line/81/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/81/msg_text",
+    "ja": "二人とも――\nありがとう……",
+    "en": "Both of you... Thank you."
+  },
+  {
+    "id": "section/4413/line/82/msg_text",
+    "ja": "孤高の『剣聖』であるこの青年にとって、\n友に心配され、その優しさに触れることは\n稀有な経験であったに違いない。",
+    "en": "For this young man, the Sword Saint who stood alone, it must have been rare to know the kindness of friends who worried for him."
+  },
+  {
+    "id": "section/4413/line/82839/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/82839/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/4413/line/83/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/83/msg_text",
+    "ja": "では、お言葉に甘えさせてもらうよ。\n――掴まって",
+    "en": "Then I’ll take you up on your offer. Hold on tight."
+  },
+  {
+    "id": "section/4413/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/84/msg_text",
+    "ja": "おうっ！",
+    "en": "Yeah!"
+  },
+  {
+    "id": "section/4413/line/85/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4413/line/85/msg_text",
+    "ja": "はいっ！",
+    "en": "Right!"
+  },
+  {
+    "id": "section/4413/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/86/msg_text",
+    "ja": "こっちの乗り心地なんて気にすんな！\n全速力でぶっちぎれ！",
+    "en": "Don’t worry about how comfortable we are! Just go as fast as you can!"
+  },
+  {
+    "id": "section/4413/line/87/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/87/msg_text",
+    "ja": "ああ！",
+    "en": "I will!"
+  },
+  {
+    "id": "section/4413/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/88/msg_text",
+    "ja": "見てろよ、ラインハルト――",
+    "en": "Just you watch, Reinhard!"
+  },
+  {
+    "id": "section/4413/line/88945/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/88945/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/4413/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/89/msg_text",
+    "ja": "お前の『理由』は知らないが……",
+    "en": "I don’t know what your reasons are, but..."
+  },
+  {
+    "id": "section/4413/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/9/msg_text",
+    "ja": "耳に残るというか、脳に潜り込むような、\nすげぇ胸糞悪い音だったぜ……",
+    "en": "It didn’t just ring in my ears. It felt like it crawled into my brain. Made me sick."
+  },
+  {
+    "id": "section/4413/line/90/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/90/msg_text",
+    "ja": "今度は俺がお前の力になる番だ！",
+    "en": "...this time it’s my turn to help you!"
+  },
+  {
+    "id": "section/4413/line/91/msg_text",
+    "ja": "大罪司教を討ったスバルとラインハルトは\n互いに助け合う意思を確認すると、\n遠い平原へ向けて駆け出した。",
+    "en": "Having defeated the Sin Archbishop and pledged to help each other, Subaru and Reinhard set out for the distant plains."
+  },
+  {
+    "id": "section/4413/line/92/msg_text",
+    "ja": "白鯨退治――数百年もの間、数多の命を\n奪ってきた災厄……『霧の魔獣』を\n討伐すべく、長い夜を駆けていく。",
+    "en": "They raced through the long night to slay the White Whale, the Mabeast of the Mist, a scourge that had claimed countless lives over the centuries."
+  },
+  {
+    "id": "section/4413/line/93/msg_text",
+    "ja": "……そして事が成ったとき、\nルグニカの歴史にも、\n新たな一歩が刻まれるのかもしれない――",
+    "en": "And if they succeeded, perhaps Lugunica would take a new step in its history..."
+  },
+  {
+    "id": "section/4413/line/94/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4413/line/94/msg_text",
+    "ja": "――？　僕に、借りを返す？",
+    "en": "You want to... repay the favor?"
+  },
+  {
+    "id": "section/4413/line/95/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/95/msg_text",
+    "ja": "お前はどう思っているかわからないけどよ",
+    "en": "I don’t know how you see it, but..."
+  },
+  {
+    "id": "section/4413/line/96/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/96/msg_text",
+    "ja": "俺とお前は、対等な友達、だからな",
+    "en": "...we’re friends, and we’re equals."
+  },
+  {
+    "id": "section/4413/line/97/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4413/line/97/msg_text",
+    "ja": "だったら、借りたままってのはまずいだろ？",
+    "en": "So I can’t just leave it at owing you one, can I?"
+  },
+  {
+    "id": "section/4413/scene/4040/name",
+    "ja": "ラインハルトの勝利",
+    "en": "Reinhard’s Victory"
+  },
+  {
+    "id": "section/4413/scene/4040/route",
+    "ja": "IFルート：ラインハルト",
+    "en": "IF Route: Reinhard"
+  }
+]

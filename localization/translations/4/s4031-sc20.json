@@ -1,0 +1,642 @@
+[
+  {
+    "id": "section/4031/line/107/msg_text",
+    "ja": "――スバルとレム、町へ気晴らしにいくこと\nに。そこでスバルは、知りたくなかった事実\nに直面する。",
+    "en": "—Subaru and Rem go into town for a change of scenery. There, Subaru has to face something he would rather not have known."
+  },
+  {
+    "id": "section/4031/line/108/msg_text",
+    "ja": "――王都の商い通り・昼",
+    "en": "—The capital's merchant street, daytime"
+  },
+  {
+    "id": "section/4031/line/109/msg_text",
+    "ja": "嫌な記憶だとわかっていながら、気付けば\n思考はあの日の夕暮れに辿り着く。",
+    "en": "He knew it was a painful memory, yet his thoughts kept returning to that evening."
+  },
+  {
+    "id": "section/4031/line/110/msg_text",
+    "ja": "何が足りなかったのだろうと、スバル\nは閉まる扉の音が響くたびに考えてしまう。\n言葉が過ぎたことの自覚は彼にもあった。",
+    "en": "Every time he heard the door close in his mind, Subaru wondered what he could have done differently. He knew he'd said too much."
+  },
+  {
+    "id": "section/4031/line/111/msg_text",
+    "ja": "本当に口にしたかったこととは\n乖離した内容を叫んでいた。",
+    "en": "What he shouted had been far from what he actually wanted to say."
+  },
+  {
+    "id": "section/4031/line/112/msg_text",
+    "ja": "とはいえ――とっさに出てしまった言葉が、\nその場限りの出任せか、それとも心中に\nいつもたゆたっていた思いなのか。",
+    "en": "But had he said whatever came to mind in the moment, or had he given voice to feelings that had always been there?"
+  },
+  {
+    "id": "section/4031/line/113/msg_text",
+    "ja": "自分の本心があの場面でどこにあったのか、\nそれすらももうわからない。",
+    "en": "He couldn't even tell what he'd really felt at the time anymore."
+  },
+  {
+    "id": "section/4031/line/114/msg_text",
+    "ja": "いつもの商い通りを歩いていた。",
+    "en": "He was walking down the same merchant street as usual."
+  },
+  {
+    "id": "section/4031/line/115/msg_character",
+    "ja": "市民",
+    "en": "Citizen"
+  },
+  {
+    "id": "section/4031/line/115/msg_text",
+    "ja": "――王選、やっと始まったな",
+    "en": "—The Royal Selection finally started."
+  },
+  {
+    "id": "section/4031/line/116/msg_character",
+    "ja": "別の市民",
+    "en": "Another Citizen"
+  },
+  {
+    "id": "section/4031/line/116/msg_text",
+    "ja": "――お前、誰が勝つと思う？",
+    "en": "—Who do you think's going to win?"
+  },
+  {
+    "id": "section/4031/line/117/msg_character",
+    "ja": "獣人の市民",
+    "en": "Beastman Citizen"
+  },
+  {
+    "id": "section/4031/line/117/msg_text",
+    "ja": "――そうだな、俺は……",
+    "en": "—Let's see. My money's on..."
+  },
+  {
+    "id": "section/4031/line/118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4031/line/118/msg_text",
+    "ja": "町中、王選の話題一色だな",
+    "en": "The whole town's talking about the Royal Selection."
+  },
+  {
+    "id": "section/4031/line/119/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4031/line/119/msg_text",
+    "ja": "そうですね",
+    "en": "So it seems."
+  },
+  {
+    "id": "section/4031/line/120/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/120/msg_text",
+    "ja": "お前らも王選、興味があんのか？",
+    "en": "You two interested in the Royal Selection too?"
+  },
+  {
+    "id": "section/4031/line/121/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4031/line/121/msg_text",
+    "ja": "いきなりその顔で近付いてくるなよ……",
+    "en": "Don't sneak up on me with a face like that..."
+  },
+  {
+    "id": "section/4031/line/122/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/122/msg_text",
+    "ja": "どれ、俺にも見せてみろ。\n候補者は五人か",
+    "en": "Here, let me see. There are five candidates?"
+  },
+  {
+    "id": "section/4031/line/123/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/123/msg_text",
+    "ja": "カルステン公爵に、ホーシン商会の代表。\nあとは貴族のお嬢さん方だが……",
+    "en": "Duchess Karsten, the head of the Hoshin Company, and some young ladies of noble birth..."
+  },
+  {
+    "id": "section/4031/line/124/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/124/msg_text",
+    "ja": "……まぁ、ハーフエルフが\n入ってるってのは、\nイカれてるとしか思えねえが",
+    "en": "...Though letting a half-elf in strikes me as plain crazy."
+  },
+  {
+    "id": "section/4031/line/125/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4031/line/125/msg_text",
+    "ja": "ああ？",
+    "en": "What?"
+  },
+  {
+    "id": "section/4031/line/126/msg_text",
+    "ja": "気のいい傷顔の店主から、\n当たり前のように出た誹謗の言葉。\nスバルには意外でならなかった。",
+    "en": "It stunned Subaru to hear a good-natured man like the scar-faced shopkeeper speak with such casual contempt."
+  },
+  {
+    "id": "section/4031/line/127/msg_text",
+    "ja": "それも、スバルにとっては\n決して聞き逃せない形でだ。",
+    "en": "And it was the one kind of remark he couldn't simply let go by."
+  },
+  {
+    "id": "section/4031/line/128/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/128/msg_text",
+    "ja": "誰が王選で勝つか賭けてみるか？\nお前は誰が勝つと思う？",
+    "en": "Want to bet on who'll win the Royal Selection? Who do you think it's gonna be?"
+  },
+  {
+    "id": "section/4031/line/128/option/0/msg_quote",
+    "ja": "賭けるも何も、候補者のことは俺はよく\n知らねぇよ。誰が優勢なんだ？",
+    "en": "Bet or no bet, I barely know the candidates. Who's ahead?"
+  },
+  {
+    "id": "section/4031/line/128/option/0/msg_quote_subject",
+    "ja": "誰が勝つだろう",
+    "en": "Wonder who will win"
+  },
+  {
+    "id": "section/4031/line/128/option/1/msg_quote",
+    "ja": "え、エミリア、って子は……どうだよ",
+    "en": "Wh-what about that girl... Emilia?"
+  },
+  {
+    "id": "section/4031/line/128/option/1/msg_quote_subject",
+    "ja": "エミリアが勝つ",
+    "en": "Pick Emilia"
+  },
+  {
+    "id": "section/4031/line/129/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/129/msg_text",
+    "ja": "エミリア？\nこの半魔の娘のことか？",
+    "en": "Emilia? You mean this half-devil girl?"
+  },
+  {
+    "id": "section/4031/line/130/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/130/msg_text",
+    "ja": "何言ってんだお前。\n魔女の係累が王様になれるわけ\nねえだろうが",
+    "en": "What are you talking about? No relation of the Witch is ever going to take the throne."
+  },
+  {
+    "id": "section/4031/line/131/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/131/msg_text",
+    "ja": "冗談にしても悪趣味だぜ。\n馬鹿も休み休み言えってんだよ",
+    "en": "It's in poor taste even as a joke. Don't talk such nonsense."
+  },
+  {
+    "id": "section/4031/line/132/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4031/line/132/msg_text",
+    "ja": "みんながみんな、その魔女だかなんだかと\n関係があるってわけじゃねぇだろ？",
+    "en": "They can't all have something to do with this witch, can they?"
+  },
+  {
+    "id": "section/4031/line/133/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/133/msg_text",
+    "ja": "あん？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/4031/line/134/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4031/line/134/msg_text",
+    "ja": "は、ハーフエルフだからって一括りにして\n勝手に見切りつけるなよ！",
+    "en": "Y-you can't just lump every half-elf together and write her off because of it!"
+  },
+  {
+    "id": "section/4031/line/135/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/135/msg_text",
+    "ja": "おい――\nこんな往来で半魔を庇うようなことを\n言うのはよせ",
+    "en": "Hey. Don't go defending half-devils in the middle of the street."
+  },
+  {
+    "id": "section/4031/line/13579/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4031/line/13579/msg_text",
+    "ja": "ぐっ……！",
+    "en": "Ngh...!"
+  },
+  {
+    "id": "section/4031/line/136/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4031/line/136/msg_text",
+    "ja": "その、エミリアって子だって、\nすげぇ……こう、国のためとか\n思ってるかもしれないじゃねぇか",
+    "en": "This Emilia girl could care a whole lot about... well, about doing what's right for the country."
+  },
+  {
+    "id": "section/4031/line/137/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/137/msg_text",
+    "ja": "待てよ。何を必死になってんだ",
+    "en": "Hold on. Why are you getting so worked up?"
+  },
+  {
+    "id": "section/4031/line/138/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4031/line/138/msg_text",
+    "ja": "俺は――",
+    "en": "I..."
+  },
+  {
+    "id": "section/4031/line/139/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4031/line/139/msg_text",
+    "ja": "自分の、ためでしょう？",
+    "en": "It's for yourself, isn't it?"
+  },
+  {
+    "id": "section/4031/line/140/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4031/line/140/msg_text",
+    "ja": "なんでだ？　嫉妬の魔女が理由か？",
+    "en": "Why? Is it because of the Witch of Jealousy?"
+  },
+  {
+    "id": "section/4031/line/141/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4031/line/141/msg_text",
+    "ja": "その魔女様ってのがハーフエルフだったから\n他のハーフエルフも全部危ないってのかよ",
+    "en": "Just because your Witch was a half-elf, you think every other half-elf is dangerous?"
+  },
+  {
+    "id": "section/4031/line/142/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/142/msg_text",
+    "ja": "――そうだよ",
+    "en": "—That's right."
+  },
+  {
+    "id": "section/4031/line/143/msg_text",
+    "ja": "口論の再燃に苛立だつスバルにとって、\nその一声は存外に冷たく響く。\nカドモンの目には畏怖があった。",
+    "en": "Subaru's temper was already rising at the argument, but the answer sounded unexpectedly cold. There was fear in Kadomon's eyes."
+  },
+  {
+    "id": "section/4031/line/144/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/144/msg_text",
+    "ja": "魔女が怖い。それは当たり前で\n誰もが持ってる共通認識だ",
+    "en": "People are afraid of the Witch. It's natural. Everyone feels the same way."
+  },
+  {
+    "id": "section/4031/line/145/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/145/msg_text",
+    "ja": "そう思われてる以上、\n端から勝ち目なんかねえのさ",
+    "en": "As long as that's how they see her, she never had a chance."
+  },
+  {
+    "id": "section/4031/line/146/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/146/msg_text",
+    "ja": "誰が好き好んで担ぎ上げたのやら",
+    "en": "I'd like to know who thought it was a good idea to put her up for this."
+  },
+  {
+    "id": "section/4031/line/147/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4031/line/147/msg_text",
+    "ja": "そんな……",
+    "en": "That's..."
+  },
+  {
+    "id": "section/4031/line/148/msg_text",
+    "ja": "カドモンの怒りはエミリアでなく、\n神輿に乗せた黒幕へのもの。その姿勢は\n彼の善性を示していたが、とはいえ、",
+    "en": "Kadomon's anger was directed at whoever put Emilia forward, not at Emilia herself. It spoke to his decency, but..."
+  },
+  {
+    "id": "section/4031/line/149/msg_text",
+    "ja": "ハーフエルフという存在への悪印象が\n根付いている以上は慰めにもならない。",
+    "en": "...when prejudice against half-elves ran that deep, it was no comfort at all."
+  },
+  {
+    "id": "section/4031/line/150/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/150/msg_text",
+    "ja": "あんまり大っぴらに往来で\n魔女って単語を出すのはやめとけ\nどこで誰が聞いてるかわかったもんじゃねえ",
+    "en": "Don't say “Witch” so openly out in the street. You never know who's listening."
+  },
+  {
+    "id": "section/4031/line/151/msg_text",
+    "ja": "銀髪のハーフエルフ、\n『嫉妬の魔女』……\nまさか、そこまでの扱いだったとは。",
+    "en": "A silver-haired half-elf. The Witch of Jealousy... He'd never imagined people felt this strongly about it."
+  },
+  {
+    "id": "section/4031/line/152/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4031/line/152/msg_text",
+    "ja": "あの子が、そんなハンデを\n背負わなきゃいけない何をしたってんだ",
+    "en": "What did she ever do to deserve that kind of handicap?"
+  },
+  {
+    "id": "section/4031/line/153/msg_text",
+    "ja": "確かにスバルはこの世界の歴史に無知だ。\n魔女のこともハーフエルフのことも\n何も知らない。",
+    "en": "Subaru knew nothing of this world's history. He knew nothing about the Witch or half-elves."
+  },
+  {
+    "id": "section/4031/line/154/msg_text",
+    "ja": "だけど、エミリアのことは知っている。",
+    "en": "But he knew Emilia."
+  },
+  {
+    "id": "section/4031/line/155/msg_text",
+    "ja": "凛とした銀鈴の声は、痛みと屈辱に這いつく\nばっていたスバルを、確かに救ったのだ。",
+    "en": "That clear, steady voice had saved him when pain and humiliation had brought him to his knees."
+  },
+  {
+    "id": "section/4031/line/156/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4031/line/156/msg_text",
+    "ja": "――そこまでよ、悪党",
+    "en": "—That's far enough, you thugs."
+  },
+  {
+    "id": "section/4031/line/157/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4031/line/157/msg_text",
+    "ja": "――私の名前はエミリア。\nただのエミリアよ。ありがとう、スバル",
+    "en": "—My name is Emilia. Just Emilia. Thank you, Subaru."
+  },
+  {
+    "id": "section/4031/line/158/msg_text",
+    "ja": "決して自分に優しくない環境で生きてきた\n少女が、それでも他者に優しくできる\n心根の持ち主であることを知っている。",
+    "en": "He knew she had lived in a world that had shown her no kindness, and still had the heart to be kind to others."
+  },
+  {
+    "id": "section/4031/line/159/msg_text",
+    "ja": "たとえどれほど、\nこの世界が彼女に厳しかったとしても、\nスバルだけは彼女に――",
+    "en": "No matter how hard the world was on her, at least Subaru could..."
+  },
+  {
+    "id": "section/4031/line/160/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4031/line/160/msg_text",
+    "ja": "――自分の、ためでしょう？",
+    "en": "—It's for yourself, isn't it?"
+  },
+  {
+    "id": "section/4031/line/161/msg_text",
+    "ja": "思考と思い出に割り込んできた冷たい声に\n背筋が凍った。",
+    "en": "The cold voice interrupted his thoughts and memories, sending a chill down his spine."
+  },
+  {
+    "id": "section/4031/line/162/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4031/line/162/msg_text",
+    "ja": "――信じたいのに……\n信じさせてくれなかったのは、\nスバルの方じゃないっ！",
+    "en": "—I want to, but... You're the one who wouldn't let me trust you!"
+  },
+  {
+    "id": "section/4031/line/163/msg_text",
+    "ja": "信頼を踏みにじられた少女の悲痛な声が、\nスバルの狭い頭蓋の中に木霊している。",
+    "en": "The anguish of the girl whose trust he'd trampled echoed inside Subaru's head."
+  },
+  {
+    "id": "section/4031/line/164/msg_text",
+    "ja": "理解したつもりで、知ったような顔をして、\n軽い気持ちで約束を破り捨てた相手への\n糾弾が再び胸に突き刺さった。",
+    "en": "He'd acted as though he understood her and brushed their promises aside. Her accusation pierced him all over again."
+  },
+  {
+    "id": "section/4031/line/165/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4031/line/165/msg_text",
+    "ja": "言ってくれなきゃ、わからないよ、スバル",
+    "en": "I can't understand if you don't tell me, Subaru."
+  },
+  {
+    "id": "section/4031/line/166/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4031/line/166/msg_text",
+    "ja": "……俺だって、言われなきゃわかんねぇよ",
+    "en": "...Well, I can't understand if you don't tell me either."
+  },
+  {
+    "id": "section/4031/line/167/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/167/msg_text",
+    "ja": "そうだな、やっぱ下馬評で一番人気なのは\nクルシュ・カルステン公爵だろうな",
+    "en": "Let's see. In the betting, Duchess Crusch Karsten's the clear favorite."
+  },
+  {
+    "id": "section/4031/line/168/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/168/msg_text",
+    "ja": "まだ若いってのに家を継いだ女公爵で、\n王国史見渡しても傑出した才媛って話だ",
+    "en": "She inherited the house young, and they say she's one of the most gifted women in the history of the kingdom."
+  },
+  {
+    "id": "section/4031/line/169/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/169/msg_text",
+    "ja": "そしてホーシン商会の代表を務める娘、\nアナスタシア・ホーシン",
+    "en": "Then there's Anastasia Hoshin, the girl who runs the Hoshin Company."
+  },
+  {
+    "id": "section/4031/line/170/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/170/msg_text",
+    "ja": "伝説の商人『荒れ地のホーシン』の再来って\n言われる天才的な商人って聞いてるぜ",
+    "en": "I hear she's a genius of a merchant, the second coming of the legendary Hoshin of the Wastes."
+  },
+  {
+    "id": "section/4031/line/171/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/171/msg_text",
+    "ja": "本命はこの二人だな",
+    "en": "Those two are the favorites."
+  },
+  {
+    "id": "section/4031/line/172/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/172/msg_text",
+    "ja": "まぁ、他国出身のアナスタシアよりか\n王国の重鎮であるクルシュ様の方が\n有力だと思うぞ",
+    "en": "Anastasia's from another country, though. Lady Crusch is a pillar of the kingdom. She's got the better odds, if you ask me."
+  },
+  {
+    "id": "section/4031/line/173/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/173/msg_text",
+    "ja": "残りの三人は無名もいいとこだ",
+    "en": "The other three are practically nobodies."
+  },
+  {
+    "id": "section/4031/line/174/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4031/line/174/msg_text",
+    "ja": "特に、このエミリアなんざ\n銀髪のハーフエルフだぞ",
+    "en": "That Emilia in particular's a silver-haired half-elf."
+  },
+  {
+    "id": "section/4031/line/24195/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4031/line/24195/msg_text",
+    "ja": "ぐっ……！",
+    "en": "Ngh...!"
+  },
+  {
+    "id": "section/4031/line/56617/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4031/line/56617/msg_text",
+    "ja": "――な。",
+    "en": "—Wh..."
+  },
+  {
+    "id": "section/4031/line/75003/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4031/line/75003/msg_text",
+    "ja": "……クッ",
+    "en": "...Damn."
+  },
+  {
+    "id": "section/4031/scene/20/name",
+    "ja": "町での評判[♪]",
+    "en": "What the Town Is Saying[♪]"
+  },
+  {
+    "id": "section/4031/scene/20/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

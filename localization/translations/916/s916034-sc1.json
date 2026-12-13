@@ -1,0 +1,992 @@
+[
+  {
+    "id": "section/916034/line/1/msg_text",
+    "ja": "――通りすがりの子どもを笑顔にできた半面\n聞き込みは空振りに終わったスバル。とりあ\nえずエミリアたちと合流し……",
+    "en": "Subaru makes a passing child smile, but his inquiries have come to nothing. He rejoins Emilia and the others for now..."
+  },
+  {
+    "id": "section/916034/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/10/msg_text",
+    "ja": "めっちゃ気になる！",
+    "en": "Now I really want to know!"
+  },
+  {
+    "id": "section/916034/line/11/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916034/line/11/msg_text",
+    "ja": "お戻りになりましたか、エミリア様",
+    "en": "You've returned, Lady Emilia."
+  },
+  {
+    "id": "section/916034/line/12/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/12/msg_text",
+    "ja": "ラム、先に戻ってたんだ",
+    "en": "Ram, you made it back first."
+  },
+  {
+    "id": "section/916034/line/13/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916034/line/13/msg_text",
+    "ja": "はい。バルスが途中でいなくなったので\n一応捜しましたが、どこにも見つからず――",
+    "en": "Yes. Barusu wandered off. I did look for him, but he was nowhere to be found..."
+  },
+  {
+    "id": "section/916034/line/14/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916034/line/14/msg_text",
+    "ja": "ほっつき歩いた挙げ句、エミリア様と一緒に\n帰ってくるなんて、いいご身分ね",
+    "en": "How very nice for you, to spend the afternoon roaming about and come back with Lady Emilia."
+  },
+  {
+    "id": "section/916034/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/15/msg_text",
+    "ja": "いや、途中でどっかいったのラムだろ！？\n俺だってめっちゃ捜したよ",
+    "en": "You're the one who wandered off, Ram! I looked all over for you!"
+  },
+  {
+    "id": "section/916034/line/16/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916034/line/16/msg_text",
+    "ja": "それで、一人でうろついていただけの\n進展はあったの？",
+    "en": "And did you have anything to show for your time wandering about alone?"
+  },
+  {
+    "id": "section/916034/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/17/msg_text",
+    "ja": "特にないけど……女の子に石をもらったな",
+    "en": "Nothing in particular... A girl gave me a rock, though."
+  },
+  {
+    "id": "section/916034/line/18/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916034/line/18/msg_text",
+    "ja": "そう。遊んでいたわけね",
+    "en": "I see. You were playing."
+  },
+  {
+    "id": "section/916034/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/19/msg_text",
+    "ja": "確かに遊び人やってたけど！\nそれにほら、偶然手に入れたアイテムが何か\nの役に立つってのはRPGのお約束なんだよ",
+    "en": "I was doing my job as a Gadabout! And besides, an item you happen across turning out to be useful is an RPG staple."
+  },
+  {
+    "id": "section/916034/line/2/msg_text",
+    "ja": "――盗賊のアジト・夕刻",
+    "en": "Bandit Hideout, Evening"
+  },
+  {
+    "id": "section/916034/line/20/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916034/line/20/msg_text",
+    "ja": "その石が実はパフーパ結晶だったとかですね",
+    "en": "Like if that rock turned out to be the Pahupa Crystal."
+  },
+  {
+    "id": "section/916034/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/21/msg_text",
+    "ja": "まあ、それなら話も早いんだけどな……",
+    "en": "Well, that would save us a lot of time..."
+  },
+  {
+    "id": "section/916034/line/21167/msg_character",
+    "ja": "魔獣",
+    "en": "Mabeast"
+  },
+  {
+    "id": "section/916034/line/21167/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/916034/line/22/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/916034/line/22/msg_text",
+    "ja": "騒がしいと思ったら、\n姉ちゃんたち、戻ってきてたのか",
+    "en": "I thought it was noisy. So you guys are back."
+  },
+  {
+    "id": "section/916034/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/23/msg_text",
+    "ja": "お、フェルト！　いいところに",
+    "en": "Oh, Felt! Good timing."
+  },
+  {
+    "id": "section/916034/line/24/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/916034/line/24/msg_text",
+    "ja": "なんだ、結晶が見つかったのか？",
+    "en": "What is it? You found the crystal?"
+  },
+  {
+    "id": "section/916034/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/25/msg_text",
+    "ja": "見つかってはないんだけど、\nこの石、何かわかるか？",
+    "en": "We haven't found it, but can you tell what this stone is?"
+  },
+  {
+    "id": "section/916034/line/26/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/916034/line/26/msg_text",
+    "ja": "あん？　なんだそれ。\n別に何の変哲のない石――",
+    "en": "Huh? What's that? Doesn't look like anything special..."
+  },
+  {
+    "id": "section/916034/line/27/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/916034/line/27/msg_text",
+    "ja": "――！\n兄ちゃん、それ、ちょっと貸してみろ",
+    "en": "...! Hey, let me see that a second."
+  },
+  {
+    "id": "section/916034/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/28/msg_text",
+    "ja": "どうした？　いきなり磨き始めるとか",
+    "en": "What are you doing? Why are you polishing it?"
+  },
+  {
+    "id": "section/916034/line/29/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/916034/line/29/msg_text",
+    "ja": "汚れてたからパッとわかんなかったけど、\nこりゃ魔石だ",
+    "en": "It was too dirty to tell right away, but this is a magic stone."
+  },
+  {
+    "id": "section/916034/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/3/msg_text",
+    "ja": "すまねぇ、エミリアたん、\n近くまで迎えにきてもらっちゃって",
+    "en": "Sorry you had to come all the way out to meet me, Emilia-tan."
+  },
+  {
+    "id": "section/916034/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/30/msg_text",
+    "ja": "魔石？",
+    "en": "A magic stone?"
+  },
+  {
+    "id": "section/916034/line/31/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/916034/line/31/msg_text",
+    "ja": "マナが詰まってる石だよ。\nピカピカに光るから貴族が好む高級品だ",
+    "en": "It's a stone full of mana. Nobles like 'em because they shine. They're expensive."
+  },
+  {
+    "id": "section/916034/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/32/msg_text",
+    "ja": "なんだ、パフーパ結晶じゃねぇのか。\nもしかしてって思ったんだが",
+    "en": "So it isn't the Pahupa Crystal. I thought maybe it would be."
+  },
+  {
+    "id": "section/916034/line/33/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/33/msg_text",
+    "ja": "ねえ、スバル、\nそれ街の女の子からもらったのよね",
+    "en": "Subaru, you got it from a girl in town, right?"
+  },
+  {
+    "id": "section/916034/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/34/msg_text",
+    "ja": "ああ、そうだけど",
+    "en": "Yeah, that's right."
+  },
+  {
+    "id": "section/916034/line/35/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/35/msg_text",
+    "ja": "――その子は、どうして\nそんな貴重な石を持ってたの？",
+    "en": "How did she get hold of such a valuable stone?"
+  },
+  {
+    "id": "section/916034/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/36/msg_text",
+    "ja": "えっと、さっきの子が言ってたのは、\nこの街の近くで拾ってきたって――",
+    "en": "Um, the girl said she'd picked it up near town..."
+  },
+  {
+    "id": "section/916034/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/37/msg_text",
+    "ja": "――ッ！　そうか！",
+    "en": "...! That's it!"
+  },
+  {
+    "id": "section/916034/line/38/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916034/line/38/msg_text",
+    "ja": "そこがブロン伯爵が宝物を隠した場所という\nことですか？",
+    "en": "Then that's where Count Bron hid his treasures?"
+  },
+  {
+    "id": "section/916034/line/38573/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/38573/msg_text",
+    "ja": "――ッ！",
+    "en": "...!"
+  },
+  {
+    "id": "section/916034/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/39/msg_text",
+    "ja": "ああ、立入禁止になってたとこに\nあるって話だったしな",
+    "en": "Yeah. She said it was someplace people aren't allowed to go."
+  },
+  {
+    "id": "section/916034/line/4/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/4/msg_text",
+    "ja": "ううん、いいの。\nおかげですごーくいいものが見れたから",
+    "en": "Oh, it's fine. Thanks to that, I got to see something reeeally nice."
+  },
+  {
+    "id": "section/916034/line/40/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/916034/line/40/msg_text",
+    "ja": "おい兄ちゃん、その場所はどこにあるんだ？",
+    "en": "Hey, where exactly was it?"
+  },
+  {
+    "id": "section/916034/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/41/msg_text",
+    "ja": "街の近くの大岩って話だったな",
+    "en": "By a big rock near town, she said."
+  },
+  {
+    "id": "section/916034/line/42/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/916034/line/42/msg_text",
+    "ja": "北の大岩か！\nそんな場所に隠してやがったんだな",
+    "en": "The boulder to the north! So that's where he hid everything."
+  },
+  {
+    "id": "section/916034/line/43/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/916034/line/43/msg_text",
+    "ja": "へへ、これで街も食い物に困らなく――",
+    "en": "Hehe. Now we won't have to worry about feeding the town..."
+  },
+  {
+    "id": "section/916034/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/44/msg_text",
+    "ja": "うおっ、なんだ！？",
+    "en": "Whoa! What was that?!"
+  },
+  {
+    "id": "section/916034/line/45/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/45/msg_text",
+    "ja": "地面が揺れてる……？",
+    "en": "The ground's shaking...?"
+  },
+  {
+    "id": "section/916034/line/46/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916034/line/46/msg_text",
+    "ja": "……ッ！\n伏せてください――！",
+    "en": "...! Get down!"
+  },
+  {
+    "id": "section/916034/line/47/msg_text",
+    "ja": "突如、視界が強烈な光に包まれた。\n堅牢な石畳が粉々に吹き飛ぶ。",
+    "en": "Suddenly, a blinding light fills their vision. The solid stone floor blows to pieces."
+  },
+  {
+    "id": "section/916034/line/48/msg_text",
+    "ja": "屋敷が激震に見舞われ、爆風が屋内を蹂躙\nした。一瞬の静寂の後、悲鳴が響き渡る。",
+    "en": "The building shakes violently as the blast tears through the rooms. A moment of silence gives way to screams."
+  },
+  {
+    "id": "section/916034/line/49/msg_character",
+    "ja": "盗賊",
+    "en": "Bandit"
+  },
+  {
+    "id": "section/916034/line/49/msg_text",
+    "ja": "――爆発だ！",
+    "en": "An explosion!"
+  },
+  {
+    "id": "section/916034/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/5/msg_text",
+    "ja": "なに、いいものって。\nもしかして結晶見つかった？",
+    "en": "What do you mean, something nice? Did you find the crystal?"
+  },
+  {
+    "id": "section/916034/line/50/msg_character",
+    "ja": "別の盗賊",
+    "en": "Another Bandit"
+  },
+  {
+    "id": "section/916034/line/50/msg_text",
+    "ja": "敵襲か！？",
+    "en": "Are we under attack?!"
+  },
+  {
+    "id": "section/916034/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/51/msg_text",
+    "ja": "……ッ、くそ、何が",
+    "en": "...! Dammit, what happened?"
+  },
+  {
+    "id": "section/916034/line/52/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916034/line/52/msg_text",
+    "ja": "――スバルくん、大丈夫ですか！",
+    "en": "Subaru, are you all right?!"
+  },
+  {
+    "id": "section/916034/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/53/msg_text",
+    "ja": "ああ……俺は、平気だ。\nみんなは無事か！？",
+    "en": "Yeah... I'm okay. Is everyone else safe?!"
+  },
+  {
+    "id": "section/916034/line/54/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/54/msg_text",
+    "ja": "私も大丈夫。\nいったい何があったの？",
+    "en": "I'm fine too. What in the world happened?"
+  },
+  {
+    "id": "section/916034/line/55/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916034/line/55/msg_text",
+    "ja": "はい。この真下で爆発が起きたようです",
+    "en": "Yes. It looks like something exploded directly beneath us."
+  },
+  {
+    "id": "section/916034/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/56/msg_text",
+    "ja": "……まだ耳がキンキンしやがる。\n部屋ん中も瓦礫だらけで……\nおい、フェルト、大丈夫か――",
+    "en": "...My ears are still ringing. There's rubble all over... Hey, Felt, are you all right...?"
+  },
+  {
+    "id": "section/916034/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/57/msg_text",
+    "ja": "……フェルト？",
+    "en": "...Felt?"
+  },
+  {
+    "id": "section/916034/line/58/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/58/msg_text",
+    "ja": "――ッ、フェルトちゃんがいないわ！",
+    "en": "...! Felt's gone!"
+  },
+  {
+    "id": "section/916034/line/59/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/59/msg_text",
+    "ja": "まさか、この瓦礫の下敷きに……",
+    "en": "What if she's buried under the rubble...?"
+  },
+  {
+    "id": "section/916034/line/6/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/6/msg_text",
+    "ja": "結晶は見つかってないけど――\nあれはいいものだったわよね、レム",
+    "en": "We didn't find the crystal, but it was something nice, wasn't it, Rem?"
+  },
+  {
+    "id": "section/916034/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/60/msg_text",
+    "ja": "ラム！　頼めるか",
+    "en": "Ram! Can you check?"
+  },
+  {
+    "id": "section/916034/line/61/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916034/line/61/msg_text",
+    "ja": "わかったわ。――エル・フーラ！",
+    "en": "I can. El Fula!"
+  },
+  {
+    "id": "section/916034/line/61039/msg_character",
+    "ja": "魔獣",
+    "en": "Mabeast"
+  },
+  {
+    "id": "section/916034/line/61039/msg_text",
+    "ja": "――――ッ！",
+    "en": "...!"
+  },
+  {
+    "id": "section/916034/line/62/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916034/line/62/msg_text",
+    "ja": "――いないようね",
+    "en": "...She doesn't seem to be there."
+  },
+  {
+    "id": "section/916034/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/63/msg_text",
+    "ja": "下敷きになってねぇのはよかったけど、\nじゃあ、どこにいったんだ……？",
+    "en": "I'm glad she isn't buried, but then where'd she go...?"
+  },
+  {
+    "id": "section/916034/line/64/msg_character",
+    "ja": "盗賊",
+    "en": "Bandit"
+  },
+  {
+    "id": "section/916034/line/64/msg_text",
+    "ja": "フェルト様、大変です！\n街中で爆発が起こってて、\n牢の中にいたブロン伯爵が消えました！",
+    "en": "Lady Felt, it's bad! There have been explosions all over town, and Count Bron's gone from his cell!"
+  },
+  {
+    "id": "section/916034/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/65/msg_text",
+    "ja": "なんだって！？",
+    "en": "What?!"
+  },
+  {
+    "id": "section/916034/line/66/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/66/msg_text",
+    "ja": "じゃあ、もしかしてこの爆発も\nブロン伯爵の仕業？",
+    "en": "Then could Count Bron have caused this explosion too?"
+  },
+  {
+    "id": "section/916034/line/67/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916034/line/67/msg_text",
+    "ja": "おそらくはそうですね。\nとても偶然とは思えません",
+    "en": "Most likely. It hardly looks like a coincidence."
+  },
+  {
+    "id": "section/916034/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/68/msg_text",
+    "ja": "あの野郎、\n牢屋で言ってたのはこういうことかよ",
+    "en": "That bastard. So that's what he was talking about in his cell."
+  },
+  {
+    "id": "section/916034/line/69/msg_character",
+    "ja": "盗賊",
+    "en": "Bandit"
+  },
+  {
+    "id": "section/916034/line/69/msg_text",
+    "ja": "って……あれ、フェルト様はどこだ？",
+    "en": "Wait... Where's Lady Felt?"
+  },
+  {
+    "id": "section/916034/line/7/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916034/line/7/msg_text",
+    "ja": "はい、結晶と同じくらい――\nいえ、それ以上にいいものでした！",
+    "en": "Yes! As nice as the crystal... No, even nicer!"
+  },
+  {
+    "id": "section/916034/line/70/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/70/msg_text",
+    "ja": "それが、爆発が起きていなくなっちゃったの",
+    "en": "She disappeared when the explosion happened."
+  },
+  {
+    "id": "section/916034/line/71/msg_character",
+    "ja": "盗賊",
+    "en": "Bandit"
+  },
+  {
+    "id": "section/916034/line/71/msg_text",
+    "ja": "そんな……こんなときに……。\n爆発以上にやべえことが起きてんのに",
+    "en": "No... Of all the times... Something even worse than the explosions is going on."
+  },
+  {
+    "id": "section/916034/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/72/msg_text",
+    "ja": "まだ何かあるのか？",
+    "en": "There's more?"
+  },
+  {
+    "id": "section/916034/line/73/msg_character",
+    "ja": "盗賊",
+    "en": "Bandit"
+  },
+  {
+    "id": "section/916034/line/73/msg_text",
+    "ja": "実は、急に出てきた魔王軍に、\n街が包囲されちまってるんだ",
+    "en": "The Demon King's army turned up out of nowhere and surrounded the town."
+  },
+  {
+    "id": "section/916034/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/74/msg_text",
+    "ja": "な、なんだってー！？",
+    "en": "Th-they did what?!"
+  },
+  {
+    "id": "section/916034/line/75/msg_text",
+    "ja": "――砂漠・夕刻",
+    "en": "Desert, Evening"
+  },
+  {
+    "id": "section/916034/line/76/msg_text",
+    "ja": "街の城郭外は完全に包囲されていた。\n獰猛な魔獣が魔王城方面から\n雲霞の如く押し寄せてきている。",
+    "en": "The city walls are completely encircled. Ferocious mabeasts from the direction of the Demon King's Castle swarm toward them in a seething mass."
+  },
+  {
+    "id": "section/916034/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/77/msg_text",
+    "ja": "すげえ数だな……。\nずっと向こうまで魔獣だらけじゃねぇか",
+    "en": "There are so many... It's mabeasts as far as I can see."
+  },
+  {
+    "id": "section/916034/line/78/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916034/line/78/msg_text",
+    "ja": "盗賊の方たちが守っているようですが、\nこのままでは――",
+    "en": "The bandits seem to be holding them off, but at this rate..."
+  },
+  {
+    "id": "section/916034/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/79/msg_text",
+    "ja": "くそ、ラインハルトの奴はどうしたんだ",
+    "en": "Dammit, what happened to Reinhard?"
+  },
+  {
+    "id": "section/916034/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/8/msg_text",
+    "ja": "さすがに盛りすぎだろ！？\nいったい何見たんだよ",
+    "en": "You're overselling it now! What did you see?"
+  },
+  {
+    "id": "section/916034/line/80/msg_character",
+    "ja": "盗賊",
+    "en": "Bandit"
+  },
+  {
+    "id": "section/916034/line/80/msg_text",
+    "ja": "街の見回りをしていたはずなんだが、\nもしかしたら、爆発に巻き込まれて……",
+    "en": "He was making his rounds. He might've gotten caught in one of the explosions..."
+  },
+  {
+    "id": "section/916034/line/81/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916034/line/81/msg_text",
+    "ja": "門まで迫ってきているわね。\n街に入ってくるのも時間の問題よ",
+    "en": "They're coming right up to the gate. It's only a matter of time before they get in."
+  },
+  {
+    "id": "section/916034/line/82/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/82/msg_text",
+    "ja": "――私たちがいきましょう！",
+    "en": "Then we'll go!"
+  },
+  {
+    "id": "section/916034/line/83/msg_character",
+    "ja": "盗賊",
+    "en": "Bandit"
+  },
+  {
+    "id": "section/916034/line/83/msg_text",
+    "ja": "エミリアさん！？\nあんたらにそんな危険なことさせらんねえ！",
+    "en": "Emilia?! We can't ask you folks to do anything that dangerous!"
+  },
+  {
+    "id": "section/916034/line/84/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/84/msg_text",
+    "ja": "魔王軍が暴れているなら、\nそれを止めるのが勇者の仕事よ。\nあなたは街の中をお願い",
+    "en": "Stopping the Demon King's army is a Hero's job. Please look after the people inside the walls."
+  },
+  {
+    "id": "section/916034/line/85/msg_character",
+    "ja": "盗賊",
+    "en": "Bandit"
+  },
+  {
+    "id": "section/916034/line/85/msg_text",
+    "ja": "……ッ、わかりました。\nみなさん、お願いします！",
+    "en": "...! Understood. We're counting on you!"
+  },
+  {
+    "id": "section/916034/line/86/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/86/msg_text",
+    "ja": "みんな、いきましょう！",
+    "en": "Come on, everyone!"
+  },
+  {
+    "id": "section/916034/line/86119/msg_character",
+    "ja": "魔獣",
+    "en": "Mabeast"
+  },
+  {
+    "id": "section/916034/line/86119/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/916034/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916034/line/87/msg_text",
+    "ja": "おう！",
+    "en": "Yeah!"
+  },
+  {
+    "id": "section/916034/line/88/msg_character",
+    "ja": "ラム&レム",
+    "en": "Ram & Rem"
+  },
+  {
+    "id": "section/916034/line/88/msg_text",
+    "ja": "はい！",
+    "en": "Yes!"
+  },
+  {
+    "id": "section/916034/line/89/msg_character",
+    "ja": "盗賊",
+    "en": "Bandit"
+  },
+  {
+    "id": "section/916034/line/89/msg_text",
+    "ja": "――クソ、ダメだ！　守りきれねぇ！",
+    "en": "Damn it, no good! We can't hold them off!"
+  },
+  {
+    "id": "section/916034/line/9/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/9/msg_text",
+    "ja": "ふふ、秘密",
+    "en": "Hehe. It's a secret."
+  },
+  {
+    "id": "section/916034/line/90/msg_character",
+    "ja": "別の盗賊",
+    "en": "Another Bandit"
+  },
+  {
+    "id": "section/916034/line/90/msg_text",
+    "ja": "バカ言うな！\nここを突破されたらおしまいだぞ！",
+    "en": "Don't talk like that! They get through here and it's over!"
+  },
+  {
+    "id": "section/916034/line/91/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/91/msg_text",
+    "ja": "――はぁあああ！",
+    "en": "Hyaaaah!"
+  },
+  {
+    "id": "section/916034/line/92/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916034/line/92/msg_text",
+    "ja": "はッ！",
+    "en": "Hah!"
+  },
+  {
+    "id": "section/916034/line/93/msg_character",
+    "ja": "盗賊",
+    "en": "Bandit"
+  },
+  {
+    "id": "section/916034/line/93/msg_text",
+    "ja": "あんたらは勇者の！？",
+    "en": "You're with the Hero?!"
+  },
+  {
+    "id": "section/916034/line/94/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/94/msg_text",
+    "ja": "ここは私たちに任せて。\nこの門は絶対に通さないわ",
+    "en": "Leave this to us. We won't let them through this gate."
+  },
+  {
+    "id": "section/916034/line/95/msg_character",
+    "ja": "盗賊",
+    "en": "Bandit"
+  },
+  {
+    "id": "section/916034/line/95/msg_text",
+    "ja": "……すまねえ。力貸してくれ！",
+    "en": "...Sorry. We could use the help!"
+  },
+  {
+    "id": "section/916034/line/96/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916034/line/96/msg_text",
+    "ja": "いきましょう、みんな！",
+    "en": "Let's go, everyone!"
+  },
+  {
+    "id": "section/916034/line/97/msg_text",
+    "ja": "うるがるむ　の　むれ　が　あらわれた！！",
+    "en": "A pack of Wolgarms appeared!!"
+  },
+  {
+    "id": "section/916034/name",
+    "ja": "第19話　手がかり",
+    "en": "Episode 19: A Clue"
+  },
+  {
+    "id": "section/916034/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/916034/summary",
+    "ja": "第19話　手がかり",
+    "en": "Episode 19: A Clue"
+  }
+]

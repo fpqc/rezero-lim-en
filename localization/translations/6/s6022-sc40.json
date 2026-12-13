@@ -1,0 +1,362 @@
+[
+  {
+    "id": "section/6022/line/104/msg_text",
+    "ja": "――ベアトリスと再会し、力を貸してくれる\nよう懇願するも拒否されたスバル。当初の目\n的を果たすべく、盗品蔵に戻るが……",
+    "en": "Subaru finds Beatrice and begs for her help, but she refuses him. He returns to the loot house to finish what he set out to do."
+  },
+  {
+    "id": "section/6022/line/105/msg_text",
+    "ja": "――盗品蔵・昼",
+    "en": "The Loot House — Day"
+  },
+  {
+    "id": "section/6022/line/106/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/106/msg_text",
+    "ja": "ほほう、これはこれは、\nずいぶんな掘り出し物の山じゃのぅ",
+    "en": "Well, well. That’s quite a pile of finds you’ve got there."
+  },
+  {
+    "id": "section/6022/line/107/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/107/msg_text",
+    "ja": "状態も悪くない。よくもこれだけの上物を\n持ってこれたものじゃな。\nむ？　この家紋は――",
+    "en": "Good condition, too. I’m impressed you’ve brought in so much fine stock. Hmm? This crest—"
+  },
+  {
+    "id": "section/6022/line/107/option/0/msg_quote",
+    "ja": "どこの家紋でもいいだろ。\n詮索はやめてくれ",
+    "en": "What does it matter whose crest it is? Don’t pry."
+  },
+  {
+    "id": "section/6022/line/107/option/0/msg_quote_subject",
+    "ja": "詮索は……",
+    "en": "Tell him to stop prying"
+  },
+  {
+    "id": "section/6022/line/107/option/1/msg_quote",
+    "ja": "御託はいいから、とっとと金に換えてくれ",
+    "en": "Enough chit-chat. Hurry up and turn it into cash."
+  },
+  {
+    "id": "section/6022/line/107/option/1/msg_quote_subject",
+    "ja": "急かす",
+    "en": "Hurry him along"
+  },
+  {
+    "id": "section/6022/line/108/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/108/msg_text",
+    "ja": "わかっとる。そう急かすな！\n……まったく面倒な客じゃのう",
+    "en": "I know. Don’t rush me! Good grief, what a troublesome customer."
+  },
+  {
+    "id": "section/6022/line/109/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/109/msg_text",
+    "ja": "ふむ……",
+    "en": "Hmm…"
+  },
+  {
+    "id": "section/6022/line/110/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6022/line/110/msg_text",
+    "ja": "いくらくらいになりそうだ？",
+    "en": "How much do you think it’s worth?"
+  },
+  {
+    "id": "section/6022/line/111/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/111/msg_text",
+    "ja": "そうじゃな……この燭台ひとつで、\n貯まったツケの利息分には、\n十分じゃろうて。残りは――",
+    "en": "Let’s see… This candlestick alone should easily cover the interest on your tab. As for the rest—"
+  },
+  {
+    "id": "section/6022/line/112/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6022/line/112/msg_text",
+    "ja": "残りは、金に換えてこっちにくれ",
+    "en": "Pay me for the rest in cash."
+  },
+  {
+    "id": "section/6022/line/113/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/113/msg_text",
+    "ja": "はぁ？\nそりゃいったい、どういう意味じゃ？",
+    "en": "Huh? What’s that supposed to mean?"
+  },
+  {
+    "id": "section/6022/line/114/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6022/line/114/msg_text",
+    "ja": "今回は利息分だけで、勘弁してくれ",
+    "en": "Let me off with just the interest this time."
+  },
+  {
+    "id": "section/6022/line/115/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6022/line/115/msg_text",
+    "ja": "パトラッシュに無理させすぎたからな。\nしっかりと飯を食わせて、\nちゃんとした場所で眠らせてやりたい",
+    "en": "I’ve worked Patrasche too hard. I want to feed her properly and give her a decent place to sleep."
+  },
+  {
+    "id": "section/6022/line/116/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/116/msg_text",
+    "ja": "まったく、お前さんという男は……。\nこっちも慈善事業をやっとるわけでは\nないんじゃぞ",
+    "en": "Honestly, you’re something else… I’m not running a charity here, you know."
+  },
+  {
+    "id": "section/6022/line/117/msg_text",
+    "ja": "ロム爺はぶつぶつと文句を言いながらも、\nスバルの言う通り利息分を抜いただけの\n金貨の詰まった袋を彼に渡した。",
+    "en": "Old Man Rom went on grumbling, but he handed Subaru a bag full of gold coins and kept only the interest, as he’d asked."
+  },
+  {
+    "id": "section/6022/line/118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6022/line/118/msg_text",
+    "ja": "助かる。先立つものがねえと、\nいざというとき\n連中も追えなくなっちまうからな",
+    "en": "Thanks. If I don’t have money when the time comes, I won’t be able to go after them."
+  },
+  {
+    "id": "section/6022/line/119/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6022/line/119/msg_text",
+    "ja": "それで、魔女教徒に関する情報は\n入ってねぇか？",
+    "en": "So, have you heard anything about the Witch Cultists?"
+  },
+  {
+    "id": "section/6022/line/120/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6022/line/120/msg_text",
+    "ja": "おい",
+    "en": "Hey."
+  },
+  {
+    "id": "section/6022/line/121/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/121/msg_text",
+    "ja": "地竜をちゃんとした場所で\n休ませてやるんじゃろう？",
+    "en": "Weren’t you going to give your ground dragon a decent place to rest?"
+  },
+  {
+    "id": "section/6022/line/122/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6022/line/122/msg_text",
+    "ja": "――おい",
+    "en": "—Hey."
+  },
+  {
+    "id": "section/6022/line/123/msg_text",
+    "ja": "スバルの手がロム爺の胸ぐらに伸びた。",
+    "en": "Subaru reached for the front of Rom’s shirt."
+  },
+  {
+    "id": "section/6022/line/124/msg_text",
+    "ja": "義手に秘められた怪力は相手の巨体も\n無視して引きずり倒し、\nスバルはその上に馬乗りになった。",
+    "en": "The prosthesis was immensely strong. It dragged the giant to the floor, and Subaru straddled him."
+  },
+  {
+    "id": "section/6022/line/125/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6022/line/125/msg_text",
+    "ja": "情報料は、いくらだ？",
+    "en": "How much for the information?"
+  },
+  {
+    "id": "section/6022/line/126/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/126/msg_text",
+    "ja": "お前さんも、少し休んだ方がいい。\nひどい顔色じゃぞ",
+    "en": "You ought to rest yourself. You look terrible."
+  },
+  {
+    "id": "section/6022/line/127/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6022/line/127/msg_text",
+    "ja": "いくら払えばいい？",
+    "en": "How much do I have to pay?"
+  },
+  {
+    "id": "section/6022/line/128/msg_text",
+    "ja": "押さえつける力を強めて、\nスバルは尋ねる。",
+    "en": "Subaru pressed harder as he asked."
+  },
+  {
+    "id": "section/6022/line/129/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/129/msg_text",
+    "ja": "デギルタの交易路で、それらしい黒服を\n見たものがいるという話じゃ",
+    "en": "Someone claims to have seen people in black on the Degilta trade road. They fit the description."
+  },
+  {
+    "id": "section/6022/line/130/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6022/line/130/msg_text",
+    "ja": "デギルタか",
+    "en": "Degilta, huh."
+  },
+  {
+    "id": "section/6022/line/131/msg_text",
+    "ja": "パトラッシュの足なら、\n一日でいける距離だ。",
+    "en": "Patrasche could get there in a day."
+  },
+  {
+    "id": "section/6022/line/133/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6022/line/133/msg_text",
+    "ja": "情報料だ。\n迷惑料込みな",
+    "en": "For the information. And for the trouble."
+  },
+  {
+    "id": "section/6022/line/134/msg_text",
+    "ja": "スバルは三枚の金貨を置いて、\n盗品蔵を飛び出していった。",
+    "en": "Subaru left three gold coins and ran out of the loot house."
+  },
+  {
+    "id": "section/6022/line/135/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/135/msg_text",
+    "ja": "待て、一人で突っ走ったところで――",
+    "en": "Wait. Charging in alone won’t—"
+  },
+  {
+    "id": "section/6022/line/136/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/136/msg_text",
+    "ja": "――大馬鹿もんが",
+    "en": "—You damned fool."
+  },
+  {
+    "id": "section/6022/line/138/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/138/msg_text",
+    "ja": "――そうじゃな。\n見るものが見てわかればそれでよい",
+    "en": "—True enough. All that matters is whether the right people recognize it."
+  },
+  {
+    "id": "section/6022/line/18653/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/18653/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6022/line/31017/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/31017/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6022/line/35955/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/35955/msg_text",
+    "ja": "な――",
+    "en": "Wha—"
+  },
+  {
+    "id": "section/6022/line/79063/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/6022/line/79063/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6022/scene/40/name",
+    "ja": "手がかり",
+    "en": "A Lead"
+  },
+  {
+    "id": "section/6022/scene/40/route",
+    "ja": "本編：共通",
+    "en": "Main Story: Common"
+  }
+]

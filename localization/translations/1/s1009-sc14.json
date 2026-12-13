@@ -1,0 +1,367 @@
+[
+  {
+    "id": "section/1009/line/118/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/118/msg_text",
+    "ja": "少し時間も過ぎてたから不安だったけど、\n目的地が近いみたい。朗報ね",
+    "en": "I was worried since it’s been a while, but it sounds like we’re close. That’s good news."
+  },
+  {
+    "id": "section/1009/line/119/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/119/msg_text",
+    "ja": "ありがとう。\n集中しないといけないから……",
+    "en": "Thank you. I’ll need to concentrate…"
+  },
+  {
+    "id": "section/1009/line/120/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/120/msg_text",
+    "ja": "スバルって、すごーくものを知らないから\n勘違いしちゃうけど、実は頭いいわよね。\nそう。精霊と微精霊は、違う存在よ",
+    "en": "You know so very little, Subaru, it’s easy to get the wrong idea, but you’re actually quite clever. Yes. Spirits and lesser spirits are different beings."
+  },
+  {
+    "id": "section/1009/line/24/msg_text",
+    "ja": "――パックが眠ってしまったので、スバルと\nサテラはふたりでフェルトの捜索を続けてい\nたが、川沿いの道でサテラが立ち止まり……",
+    "en": "With Puck asleep, Subaru and Satella carry on looking for Felt on their own. On the road along the river, Satella comes to a stop…"
+  },
+  {
+    "id": "section/1009/line/25/msg_text",
+    "ja": "――貧民街・夕刻",
+    "en": "The Slums — Dusk"
+  },
+  {
+    "id": "section/1009/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1009/line/26/msg_text",
+    "ja": "ここからどうやってフェルトを\n見つけ出すかだけど……。\nん？　もしかして歩き疲れた？",
+    "en": "Now, how are we gonna find Felt from here…? Hm? Getting tired of walking?"
+  },
+  {
+    "id": "section/1009/line/27/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/27/msg_text",
+    "ja": "ううん。……そのフェルトって子のこと、\nこの辺りの微精霊に聞いてみようと思って",
+    "en": "No… I thought I’d ask the lesser spirits around here about this Felt girl."
+  },
+  {
+    "id": "section/1009/line/27/option/0/msg_quote",
+    "ja": "へぇ、さすが精霊使い。\nあちこちに精霊の友達がいるんだな！",
+    "en": "Huh, that’s a spirit arts user for you. You’ve got spirit friends all over the place!"
+  },
+  {
+    "id": "section/1009/line/27/option/0/msg_quote_subject",
+    "ja": "調子を合わせる",
+    "en": "Play along"
+  },
+  {
+    "id": "section/1009/line/27/option/1/msg_quote",
+    "ja": "微精霊?……ってことは、\n精霊とは違うってこと?",
+    "en": "Lesser spirits? …Does that mean they’re different from spirits?"
+  },
+  {
+    "id": "section/1009/line/27/option/1/msg_quote_subject",
+    "ja": "考えて話す",
+    "en": "Think it through"
+  },
+  {
+    "id": "section/1009/line/28/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/28/msg_text",
+    "ja": "うーん、友達とはちょっと違うの。\nこの子たちとは契約も交わしてないし、\n少しだけお話できるだけだから",
+    "en": "Hmm, “friends” isn’t quite right. I haven’t formed a contract with these little ones. I can only talk to them a little."
+  },
+  {
+    "id": "section/1009/line/29/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/29/msg_text",
+    "ja": "……微精霊っていうのは、\nまだ精霊になる前の存在のこと",
+    "en": "…A lesser spirit is a being that hasn’t become a spirit yet."
+  },
+  {
+    "id": "section/1009/line/30/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/30/msg_text",
+    "ja": "時間が経って成長して、\n力と自意識が芽生えると、\nパックみたいな立派な精霊になるの",
+    "en": "As they grow over time, they develop power and a sense of self. That’s when they become full-fledged spirits like Puck."
+  },
+  {
+    "id": "section/1009/line/31/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/31/msg_text",
+    "ja": "それじゃ……聞いてみるから、\nくれぐれも、静かにしててね",
+    "en": "Well then… I’ll ask them. Please be very, very quiet, all right?"
+  },
+  {
+    "id": "section/1009/line/31/option/0/msg_quote",
+    "ja": "わ、わかった",
+    "en": "G-got it."
+  },
+  {
+    "id": "section/1009/line/31/option/0/msg_quote_subject",
+    "ja": "物分かり良く",
+    "en": "Be understanding"
+  },
+  {
+    "id": "section/1009/line/31/option/1/msg_quote",
+    "ja": "俺も、そいつらと話せるかな？",
+    "en": "Think I could talk to them, too?"
+  },
+  {
+    "id": "section/1009/line/31/option/1/msg_quote_subject",
+    "ja": "茶目っ気を出す",
+    "en": "Be playful"
+  },
+  {
+    "id": "section/1009/line/32/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/32/msg_text",
+    "ja": "精霊と仲良くしたいの？\nそれは嬉しいけど、今は難しいかも。\nお願いだから、邪魔しないで待っててね",
+    "en": "You want to make friends with spirits? That makes me happy, but it might be a little difficult right now. Please wait here without interrupting."
+  },
+  {
+    "id": "section/1009/line/34/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/34/msg_text",
+    "ja": "…………。\n……そう。ありがとう",
+    "en": "…… I see. Thank you."
+  },
+  {
+    "id": "section/1009/line/35/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/35/msg_text",
+    "ja": "スバル、話が聞けたわ",
+    "en": "Subaru, I’ve spoken to them."
+  },
+  {
+    "id": "section/1009/line/35/option/0/msg_quote",
+    "ja": "……なんて言ってた？",
+    "en": "…What did they say?"
+  },
+  {
+    "id": "section/1009/line/35/option/0/msg_quote_subject",
+    "ja": "結果を問う",
+    "en": "Ask what she learned"
+  },
+  {
+    "id": "section/1009/line/35/option/1/msg_quote",
+    "ja": "すげぇな、今の！\nあのふわふわしてたの、みんな微精霊？\n感動した！",
+    "en": "That was incredible! Those things floating around you, were they all lesser spirits? I’m blown away!"
+  },
+  {
+    "id": "section/1009/line/35/option/1/msg_quote_subject",
+    "ja": "印象を伝える",
+    "en": "Tell her how it felt"
+  },
+  {
+    "id": "section/1009/line/36/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/36/msg_text",
+    "ja": "そ、そう？\nでも、静かに待っててくれてよかった\n話してる間にうるさくしてたら大変だもの",
+    "en": "Y-you think so? I’m glad you waited quietly, though. If you’d made a fuss while I was talking to them, we’d have been in trouble."
+  },
+  {
+    "id": "section/1009/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1009/line/37/msg_text",
+    "ja": "へ？　あんなきらきらしたのが危ないとか、\nそんなんあんの？",
+    "en": "Huh? Those sparkly little things can actually be dangerous?"
+  },
+  {
+    "id": "section/1009/line/38/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/38/msg_text",
+    "ja": "精霊術師の制御下にあるうちは大丈夫\nなんだけど、最悪の場合、\n精霊の暴走を招いて……ぼかん、よ",
+    "en": "They’re fine as long as a spirit arts user has them under control. In the worst case, though, the spirits could run wild and then… boom."
+  },
+  {
+    "id": "section/1009/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1009/line/39/msg_text",
+    "ja": "精霊恐ぇな！　って、悪ぃ脱線した。\nえー、で、その微精霊さんたちは\nなんておっしゃってたんでしょうか？",
+    "en": "Spirits are scary! Oh, sorry, got sidetracked. So, uh, what did our esteemed lesser spirits have to say?"
+  },
+  {
+    "id": "section/1009/line/40/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/40/msg_text",
+    "ja": "ふふっ、朗報よ",
+    "en": "Hehe. Good news."
+  },
+  {
+    "id": "section/1009/line/41/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/41/msg_text",
+    "ja": "あの路地の先に、\nフェルトって子と特徴の合う子が向かったって\n……きっと、追いつけるわ",
+    "en": "A girl who fits Felt’s description went down that alley. …I’m sure we can catch up with her."
+  },
+  {
+    "id": "section/1009/line/42/msg_text",
+    "ja": "――貧民街の奥・夜",
+    "en": "Deep in the Slums — Night"
+  },
+  {
+    "id": "section/1009/line/43/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/43/msg_text",
+    "ja": "どんどん寂しくなってくる……",
+    "en": "It just keeps getting more and more deserted…"
+  },
+  {
+    "id": "section/1009/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1009/line/44/msg_text",
+    "ja": "本当にこんなとこに住んでるのか？",
+    "en": "Does she really live somewhere like this?"
+  },
+  {
+    "id": "section/1009/line/45/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1009/line/45/msg_text",
+    "ja": "微精霊の話だと、\nこっちに向かったって言ってたけど……",
+    "en": "The lesser spirits said she came this way, but…"
+  },
+  {
+    "id": "section/1009/line/46/msg_character",
+    "ja": "質素な身なりの男性",
+    "en": "Plainly Dressed Man"
+  },
+  {
+    "id": "section/1009/line/46/msg_text",
+    "ja": "………………",
+    "en": "……"
+  },
+  {
+    "id": "section/1009/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1009/line/47/msg_text",
+    "ja": "よお、兄弟！\nこの先、フェルトって娘の家で合ってる？",
+    "en": "Hey, brother! We’re looking for a girl called Felt. Her house is up ahead, right?"
+  },
+  {
+    "id": "section/1009/line/48/msg_character",
+    "ja": "質素な身なりの男性",
+    "en": "Plainly Dressed Man"
+  },
+  {
+    "id": "section/1009/line/48/msg_text",
+    "ja": "あン？　フェルト？\nこの先にあるのはロム爺の盗品蔵だけだ",
+    "en": "Eh? Felt? Only thing up ahead is Old Man Rom’s loot house."
+  },
+  {
+    "id": "section/1009/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1009/line/49/msg_text",
+    "ja": "盗品蔵……？",
+    "en": "Loot house…?"
+  },
+  {
+    "id": "section/1009/line/50/msg_character",
+    "ja": "質素な身なりの男性",
+    "en": "Plainly Dressed Man"
+  },
+  {
+    "id": "section/1009/line/50/msg_text",
+    "ja": "盗品を扱う店のことだよ……。\nははーん。さては、兄ちゃんたち、\nフェルトに何か盗まれたか？",
+    "en": "A place that deals in stolen goods… Aha. Don’t tell me Felt nicked something off you two?"
+  },
+  {
+    "id": "section/1009/line/51/msg_character",
+    "ja": "質素な身なりの男性",
+    "en": "Plainly Dressed Man"
+  },
+  {
+    "id": "section/1009/line/51/msg_text",
+    "ja": "ま、上手く交渉して買い戻すんだな。\n強く生きろよ！",
+    "en": "Well, best strike a good bargain and buy it back. Hang in there!"
+  },
+  {
+    "id": "section/1009/line/52/msg_character",
+    "ja": "スバル・サテラ",
+    "en": "Subaru and Satella"
+  },
+  {
+    "id": "section/1009/line/52/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/1009/scene/14/name",
+    "ja": "サテラと微精霊",
+    "en": "Satella and the Lesser Spirits"
+  },
+  {
+    "id": "section/1009/scene/14/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

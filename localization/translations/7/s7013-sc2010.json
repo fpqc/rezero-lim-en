@@ -1,0 +1,1097 @@
+[
+  {
+    "id": "section/7013/line/252/msg_text",
+    "ja": "――ロズワールの書状を持って、ラインハル\nトの屋敷にやってきたスバルたち。そこには\n意外な人物が……",
+    "en": "With a letter from Roswaal in hand, Subaru and the others arrive at Reinhard’s mansion and find someone they hadn’t expected to see."
+  },
+  {
+    "id": "section/7013/line/253/msg_text",
+    "ja": "――王都のラインハルト邸前・昼",
+    "en": "—Outside Reinhard’s mansion in the capital. Day."
+  },
+  {
+    "id": "section/7013/line/254/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/254/msg_text",
+    "ja": "ラインハルト、いいとこに住んでんな。\nロズっちの屋敷といい勝負――って\nほどじゃないけど、結構でかい家だ",
+    "en": "Reinhard lives in a nice place. It gives Rozzy’s mansion a run for its… Well, not quite, but it’s still pretty big."
+  },
+  {
+    "id": "section/7013/line/255/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/255/msg_text",
+    "ja": "騎士って\nみんなこんな家で暮らしてんの？",
+    "en": "Do all knights live in places like this?"
+  },
+  {
+    "id": "section/7013/line/256/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7013/line/256/msg_text",
+    "ja": "私も詳しく知ってるわけじゃないけど、\nおうちの歴史とかにもよるみたい",
+    "en": "I don’t really know the details, but I think it depends on the history of their family and things like that."
+  },
+  {
+    "id": "section/7013/line/257/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/7013/line/257/msg_text",
+    "ja": "彼の家は、元々かなり\n有名なところみたいだからね〜",
+    "en": "His family’s been fairly well known for a long time, hasn’t it?"
+  },
+  {
+    "id": "section/7013/line/258/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/258/msg_text",
+    "ja": "家柄、ってやつか。\n親しみやすい奴だったから、\nあんまりそういうの考えなかったな",
+    "en": "A distinguished family, huh. He’s so easy to talk to, I never really gave it much thought."
+  },
+  {
+    "id": "section/7013/line/259/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/259/msg_text",
+    "ja": "ま、あいつの家がでかいからって、\nビビっちまう俺でもねぇ。\nここは先陣切らせてもらうとして――",
+    "en": "Well, a big house isn’t enough to intimidate me. I’ll take the lead here—"
+  },
+  {
+    "id": "section/7013/line/260/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/260/msg_text",
+    "ja": "――って、あれ？",
+    "en": "—Wait, huh?"
+  },
+  {
+    "id": "section/7013/line/261/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7013/line/261/msg_text",
+    "ja": "どうしたの、スバル？",
+    "en": "What is it, Subaru?"
+  },
+  {
+    "id": "section/7013/line/262/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/262/msg_text",
+    "ja": "エミリアたん、\nここ、ラインハルトの家だよね？",
+    "en": "Emilia-tan, this is Reinhard’s house, right?"
+  },
+  {
+    "id": "section/7013/line/263/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7013/line/263/msg_text",
+    "ja": "うん、そのはずだけど……",
+    "en": "Yes, it should be…"
+  },
+  {
+    "id": "section/7013/line/264/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/264/msg_text",
+    "ja": "騎士のお屋敷って、誰でも入園自由の\n自然公園みたいな扱いじゃないよね？",
+    "en": "A knight’s mansion isn’t like a public park, right? Anybody can’t just wander in."
+  },
+  {
+    "id": "section/7013/line/265/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7013/line/265/msg_text",
+    "ja": "しぜんこうえん……？\nっていうのが何なのかはわからないけど、\n普通はこういうお手紙が必要よ",
+    "en": "A public park…? I don’t know what that is, but usually you need a letter like this."
+  },
+  {
+    "id": "section/7013/line/266/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/266/msg_text",
+    "ja": "だよなぁ。んでもって、お屋敷の裏に\n貧民街があって迷い込んだってわけでも\nない……とすると、だ",
+    "en": "Right. And it’s not like there are slums behind the house that somebody could’ve wandered in from… Which means…"
+  },
+  {
+    "id": "section/7013/line/267/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/267/msg_text",
+    "ja": "よーし、ここまでくりゃ――",
+    "en": "Okay, now that I’ve made it this fa—"
+  },
+  {
+    "id": "section/7013/line/268/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/268/msg_text",
+    "ja": "何やってんだ、フェルト",
+    "en": "What are you doing, Felt?"
+  },
+  {
+    "id": "section/7013/line/269/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/269/msg_text",
+    "ja": "だわぁっ！",
+    "en": "Gwaaah!"
+  },
+  {
+    "id": "section/7013/line/270/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/270/msg_text",
+    "ja": "久しぶりな。\nこんなところでどうしたよ？",
+    "en": "It’s been a while. What brings you here?"
+  },
+  {
+    "id": "section/7013/line/271/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/271/msg_text",
+    "ja": "って、クソ！　兄ちゃんたちかよ！\nいいか？　大声出すなよ？\nラインハルトの奴に気付かれちまう",
+    "en": "Oh, shit! It’s you guys! Listen, keep your voice down, okay? Reinhard’ll hear you!"
+  },
+  {
+    "id": "section/7013/line/272/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/272/msg_text",
+    "ja": "出したのはお前だろ。\nっていうか、ここラインハルトの家だと\n知って盗みに入ってんのか？",
+    "en": "You’re the one who yelled. Wait, did you break in to steal something even though you knew it was Reinhard’s house?"
+  },
+  {
+    "id": "section/7013/line/273/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/273/msg_text",
+    "ja": "さすがにそいつは、\n命知らずにも程があるだろ",
+    "en": "That’s taking being reckless with your life a little far, even for you."
+  },
+  {
+    "id": "section/7013/line/274/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/274/msg_text",
+    "ja": "アタシも相手くらいは\nちゃんと見極めるっつーの！",
+    "en": "I know enough to pick my marks!"
+  },
+  {
+    "id": "section/7013/line/275/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/275/msg_text",
+    "ja": "悪いけど、のんきに挨拶してる暇はねー。\nあばよ、兄ちゃんたち！",
+    "en": "Sorry, I don’t have time to stand around catching up. See ya, big bro!"
+  },
+  {
+    "id": "section/7013/line/276/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7013/line/276/msg_text",
+    "ja": "待って！\nあなた、ラインハルトのところから\n何か盗んだの？",
+    "en": "Wait! Did you steal something from Reinhard?"
+  },
+  {
+    "id": "section/7013/line/277/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7013/line/277/msg_text",
+    "ja": "ダメよ、ちゃんと返して、\nごめんなさいしなくちゃ",
+    "en": "You mustn’t do that. Give it back and tell him you’re sorry."
+  },
+  {
+    "id": "section/7013/line/278/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/278/msg_text",
+    "ja": "だから盗みに入ったわけじゃねーよ！\n逆だ、逆！　閉じ込められてたから\n逃げ出そうとしてんだよ！",
+    "en": "I keep telling you I didn’t break in! It’s the other way around! They locked me in. I’m trying to get out!"
+  },
+  {
+    "id": "section/7013/line/279/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/279/msg_text",
+    "ja": "んん？\nつまり、どういうことだ？",
+    "en": "Huh? What exactly does that mean?"
+  },
+  {
+    "id": "section/7013/line/280/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/280/msg_text",
+    "ja": "それに関しては\n僕から説明するよ、スバル",
+    "en": "I can explain that myself, Subaru."
+  },
+  {
+    "id": "section/7013/line/281/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/281/msg_text",
+    "ja": "ぎゃあああ！\nで、出たああああ！",
+    "en": "Aaaaaah! Th-there he is!"
+  },
+  {
+    "id": "section/7013/line/282/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/282/msg_text",
+    "ja": "フェルト様、お待たせして申し訳ありません",
+    "en": "Forgive me for keeping you waiting, Lady Felt."
+  },
+  {
+    "id": "section/7013/line/283/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/283/msg_text",
+    "ja": "待ってねー！　これっぽっちも待ってねー！\nこなけりゃいいと思い続けてた顔だぜ！",
+    "en": "I wasn’t waiting! Not for a second! I was hoping I wouldn’t have to see that face at all!"
+  },
+  {
+    "id": "section/7013/line/284/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7013/line/284/msg_text",
+    "ja": "ラインハルト！",
+    "en": "Reinhard!"
+  },
+  {
+    "id": "section/7013/line/285/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/285/msg_text",
+    "ja": "ご無沙汰しております、エミリア様。\nご壮健でいらっしゃるようで何よりです",
+    "en": "It’s been a while, Lady Emilia. I’m glad to see you looking well."
+  },
+  {
+    "id": "section/7013/line/286/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/286/msg_text",
+    "ja": "よう、ラインハルト、しばらくぶりだ",
+    "en": "Hey, Reinhard. Long time no see."
+  },
+  {
+    "id": "section/7013/line/287/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/287/msg_text",
+    "ja": "ああ、久しぶりだね、スバル。\n君も元気そうで何よりだよ",
+    "en": "It has been a while, Subaru. I’m glad to see you looking well, too."
+  },
+  {
+    "id": "section/7013/line/288/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/288/msg_text",
+    "ja": "最後に見かけたとき、\n君はあまり元気な姿じゃなかったからね",
+    "en": "You looked anything but well the last time I saw you."
+  },
+  {
+    "id": "section/7013/line/289/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/289/msg_text",
+    "ja": "言われてみたら、お前が最後に見た俺って\n腹かっさばかれたところか……\nそりゃ心配かけて悪かったよ",
+    "en": "Come to think of it, last time you saw me I’d just had my belly sliced open… Sorry I worried you."
+  },
+  {
+    "id": "section/7013/line/290/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/290/msg_text",
+    "ja": "で、説明ってのは、お前がスッと現れて\n抱え上げたその金髪娘が、\nなんでここにいるのか、って説明だよな？",
+    "en": "Now, when you say you’ll explain, you mean why that blonde girl you just swooped in and picked up is here, right?"
+  },
+  {
+    "id": "section/7013/line/291/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/291/msg_text",
+    "ja": "そうだね、いずれ君たちには\n知られることにはなっていたと思うけど――\nいい機会だ、説明をさせてもらうよ",
+    "en": "Yes. I expect you would have found out eventually… This is as good a time as any to explain."
+  },
+  {
+    "id": "section/7013/line/292/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/292/msg_text",
+    "ja": "放せ、クソ！\n外で足止め食らってるところを\nとっ捕まえるのは反則だろ！",
+    "en": "Put me down, dammit! It’s cheating to grab me when somebody’s stopped me outside!"
+  },
+  {
+    "id": "section/7013/line/293/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/293/msg_text",
+    "ja": "残念ですが、フェルト様。\nここはまだ敷地の範囲内ですので",
+    "en": "I’m afraid we’re still on the grounds of the estate, Lady Felt."
+  },
+  {
+    "id": "section/7013/line/294/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/294/msg_text",
+    "ja": "外も急に冷えてきました。\nいったん中に入りましょうか",
+    "en": "It’s grown rather cold out here all of a sudden. Shall we go inside?"
+  },
+  {
+    "id": "section/7013/line/295/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/295/msg_text",
+    "ja": "ちっきしょーっ！！",
+    "en": "Damn it aaaall!"
+  },
+  {
+    "id": "section/7013/line/296/msg_text",
+    "ja": "――王都のラインハルト邸・昼",
+    "en": "—Reinhard’s mansion in the capital. Day."
+  },
+  {
+    "id": "section/7013/line/297/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7013/line/297/msg_text",
+    "ja": "――びっくりしちゃった",
+    "en": "—What a surprise."
+  },
+  {
+    "id": "section/7013/line/298/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7013/line/298/msg_text",
+    "ja": "つまり、その、フェルトちゃんが？",
+    "en": "You mean little Felt, here?"
+  },
+  {
+    "id": "section/7013/line/299/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/299/msg_text",
+    "ja": "はい",
+    "en": "Yes."
+  },
+  {
+    "id": "section/7013/line/300/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/300/msg_text",
+    "ja": "五人目の竜の巫女の資格者、\nこの自分が王候補として仰ぐお方です",
+    "en": "She’s the fifth person qualified to be a Dragon Maiden. I intend to support her as a candidate for the throne."
+  },
+  {
+    "id": "section/7013/line/301/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/301/msg_text",
+    "ja": "マジかよ……\nロズワールも人が悪ぃな……",
+    "en": "Seriously… Roswaal could’ve mentioned it…"
+  },
+  {
+    "id": "section/7013/line/302/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/302/msg_text",
+    "ja": "フェルトが未来の女王エミリアたんの\nライバルだってんなら\n言ってくれりゃよかったのに",
+    "en": "If Felt is a rival to our future queen, Emilia-tan, he could’ve told us."
+  },
+  {
+    "id": "section/7013/line/303/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7013/line/303/msg_text",
+    "ja": "ホントよね。\n私もすごーくびっくりしちゃった",
+    "en": "I know. I was reeeally surprised, too."
+  },
+  {
+    "id": "section/7013/line/304/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/304/msg_text",
+    "ja": "二度目のびっくりしちゃった、\nいただきましたー",
+    "en": "And that’s our second “surprised” out of you!"
+  },
+  {
+    "id": "section/7013/line/305/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/305/msg_text",
+    "ja": "それにしてもフェルト、\nお前も実はすごい奴だったんだな",
+    "en": "Still, Felt, turns out you’re pretty impressive yourself, huh?"
+  },
+  {
+    "id": "section/7013/line/306/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/306/msg_text",
+    "ja": "知・ら・ねー・よ！",
+    "en": "Not my prob-lem!"
+  },
+  {
+    "id": "section/7013/line/307/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/307/msg_text",
+    "ja": "言っとくがな、こちとら盗品蔵で\n全部終わったあと気絶させられて\n気が付きゃ屋敷で軟禁生活だぜ",
+    "en": "Lemme tell you what happened. After everything ended at the loot house, he knocked me out. I woke up under house arrest in this mansion."
+  },
+  {
+    "id": "section/7013/line/308/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/308/msg_text",
+    "ja": "そいつが騎士のすることかよ、なぁ？",
+    "en": "Is that what a knight ought to do? Huh?"
+  },
+  {
+    "id": "section/7013/line/309/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/309/msg_text",
+    "ja": "それが王国の未来のためならば",
+    "en": "If the future of the kingdom calls for it."
+  },
+  {
+    "id": "section/7013/line/310/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/310/msg_text",
+    "ja": "すげぇな、全然悪びれた様子がねぇ",
+    "en": "Wow. He doesn’t look even a little sorry."
+  },
+  {
+    "id": "section/7013/line/311/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/311/msg_text",
+    "ja": "メイザース辺境伯が\nエミリア様を推挙したように、\n僕もフェルト様を候補者として推戴する",
+    "en": "Just as Margrave Mathers nominated Lady Emilia, I will put Lady Felt forward as a candidate."
+  },
+  {
+    "id": "section/7013/line/312/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/312/msg_text",
+    "ja": "きたる王選の日には、\n僕たちは敵同士――になってしまうが、\nその際はお手柔らかに頼むよ",
+    "en": "When the day of the royal selection comes, we’ll be on opposite sides. I hope you’ll go easy on us when it does."
+  },
+  {
+    "id": "section/7013/line/313/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/313/msg_text",
+    "ja": "お前からお手柔らかにって言われると\n嫌味かよって思っちまうけどな",
+    "en": "Coming from you, “go easy” sounds like you’re making fun of me."
+  },
+  {
+    "id": "section/7013/line/314/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/314/msg_text",
+    "ja": "でもまぁ、フェルトの意思もちっとは\n確認した方が良いんじゃねぇか？",
+    "en": "Anyway, maybe you ought to ask Felt what she wants, too."
+  },
+  {
+    "id": "section/7013/line/315/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/315/msg_text",
+    "ja": "お、そーだそーだ！\nいいぞ、兄ちゃん！",
+    "en": "Yeah, that’s right! Get him, big bro!"
+  },
+  {
+    "id": "section/7013/line/316/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/316/msg_text",
+    "ja": "多少乱暴な手段だったのは自覚しているよ。\nだから、フェルト様が屋敷を抜け出したら\n僕は諦める、という約束もさせていただいた",
+    "en": "I know my methods were a little rough. That’s why I promised Lady Felt I would give up if she managed to escape the mansion."
+  },
+  {
+    "id": "section/7013/line/317/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/317/msg_text",
+    "ja": "僕は、フェルト様が\n王に相応しい気質をお持ちの方だと\n確信しているけどね",
+    "en": "Still, I’m certain Lady Felt has the qualities of a worthy ruler."
+  },
+  {
+    "id": "section/7013/line/317/option/0/msg_quote",
+    "ja": "なるほど、じゃあいいか",
+    "en": "I see. I suppose that’s all right, then."
+  },
+  {
+    "id": "section/7013/line/317/option/0/msg_quote_subject",
+    "ja": "納得する",
+    "en": "Accept his explanation"
+  },
+  {
+    "id": "section/7013/line/317/option/1/msg_quote",
+    "ja": "フェルトが？",
+    "en": "Felt does?"
+  },
+  {
+    "id": "section/7013/line/317/option/1/msg_quote_subject",
+    "ja": "質問する",
+    "en": "Question him"
+  },
+  {
+    "id": "section/7013/line/318/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/318/msg_text",
+    "ja": "フェルトが女王様、って、\n俺はあんまりピンとこないな。\nいや個人の感覚をどうこう言わないけどな？",
+    "en": "Felt as queen… I’m having a hard time picturing it. No offense to your personal opinion, of course."
+  },
+  {
+    "id": "section/7013/line/319/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/319/msg_text",
+    "ja": "フェルトも磨けば光るのかもだけど。\n可愛さという観点からも\nエミリアたんの圧勝だと思うし……",
+    "en": "Maybe Felt would shine with some polishing. But when it comes to cuteness, I think Emilia-tan wins by a landslide…"
+  },
+  {
+    "id": "section/7013/line/320/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/320/msg_text",
+    "ja": "王としての資質と可憐さは別の問題だよ、\nスバル",
+    "en": "The qualities of a ruler and how charming she looks are two different matters, Subaru."
+  },
+  {
+    "id": "section/7013/line/321/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/321/msg_text",
+    "ja": "もっとも、フェルト様がそこで\n他の候補者に後れを取っているとも\n思わないけどね",
+    "en": "Although I don’t think Lady Felt is behind the other candidates in that regard, either."
+  },
+  {
+    "id": "section/7013/line/322/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/322/msg_text",
+    "ja": "男二人で気色悪い話を\nしてんじゃねーよ！",
+    "en": "You two guys are creeping me out. Quit talking about me like that!"
+  },
+  {
+    "id": "section/7013/line/323/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/323/msg_text",
+    "ja": "でも、今日はフェルトの奴、\nギリギリのところまで出てたぞ？",
+    "en": "Still, Felt came pretty close to getting out today, you know."
+  },
+  {
+    "id": "section/7013/line/324/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/324/msg_text",
+    "ja": "もうちょっと注意した方が\nいいんじゃねぇか？",
+    "en": "Shouldn’t you be a little more careful?"
+  },
+  {
+    "id": "section/7013/line/325/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/325/msg_text",
+    "ja": "フェルト様が抜け出そうとされている時\nエミリア様とスバルが\nちょうどくるのがわかったからね",
+    "en": "I knew you and Lady Emilia would arrive just as Lady Felt was trying to slip out."
+  },
+  {
+    "id": "section/7013/line/326/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/326/msg_text",
+    "ja": "君たちを待たせるのもどうかと思って。\nフェルト様とご一緒にお迎えに上がろうと\n思ったんだ",
+    "en": "I didn’t want to keep you waiting. I thought I’d come and greet you with Lady Felt."
+  },
+  {
+    "id": "section/7013/line/327/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/327/msg_text",
+    "ja": "敗北感の追い打ちをかますんじゃねー！",
+    "en": "Quit making me feel worse about losing!"
+  },
+  {
+    "id": "section/7013/line/328/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/328/msg_text",
+    "ja": "クソ、いつかアタシはテメーの目を盗んで\nこの屋敷からおさらばしてやるかんな",
+    "en": "Shit. One of these days, I’ll slip right past you and say goodbye to this mansion for good."
+  },
+  {
+    "id": "section/7013/line/329/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/329/msg_text",
+    "ja": "ええ、ですから僕もこうして\n毎日気を抜かず、目を光らせているんですよ",
+    "en": "Yes. That’s why I remain vigilant every day, just as you see."
+  },
+  {
+    "id": "section/7013/line/330/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/330/msg_text",
+    "ja": "けっ！",
+    "en": "Pfft!"
+  },
+  {
+    "id": "section/7013/line/331/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/7013/line/331/msg_text",
+    "ja": "話が盛り上がってるところ悪いけど、\nボクは日が暮れる前に\n用事を済ませておきたいな〜",
+    "en": "Hate to interrupt when you’re all having so much fun, but I’d like to finish our business before sunset."
+  },
+  {
+    "id": "section/7013/line/332/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/7013/line/332/msg_text",
+    "ja": "夜になると雪が凍って、\n王都の人に迷惑がかかっちゃう――って\nロズワールも言ってたしね",
+    "en": "Roswaal said the snow would freeze once it got dark, and then we’d have caused trouble for the people of the capital."
+  },
+  {
+    "id": "section/7013/line/333/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/333/msg_text",
+    "ja": "確かに、そうですね。\n爺やに竜車の準備をさせましょう",
+    "en": "Indeed. I’ll ask my steward to ready a dragon carriage."
+  },
+  {
+    "id": "section/7013/line/334/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/334/msg_text",
+    "ja": "そういや\n兄ちゃんたちの用事ってなんなんだ？",
+    "en": "Come to think of it, what are you guys here for, anyway?"
+  },
+  {
+    "id": "section/7013/line/335/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/335/msg_text",
+    "ja": "ん？　ああ、簡単に言うと、\n王都が急に寒くなったのは\nうちのパックの発魔期が原因なんだよ",
+    "en": "Hmm? Oh, long story short, it got cold all of a sudden because our Puck is having his mana season."
+  },
+  {
+    "id": "section/7013/line/336/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/336/msg_text",
+    "ja": "で、そいつを解決するために、\nラインハルトと戦ってもらおうと思ってさ",
+    "en": "And we thought he could fight Reinhard to sort it out."
+  },
+  {
+    "id": "section/7013/line/337/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/337/msg_text",
+    "ja": "あー、なるほどな。\nそんならさっさと終わらせた方がいーな",
+    "en": "Oh, gotcha. Then you’d better get it over with, huh."
+  },
+  {
+    "id": "section/7013/line/338/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/338/msg_text",
+    "ja": "こんな寒いのがずっと続くんじゃ、\nロム爺たちが凍えちまうからな",
+    "en": "If it stays this cold, Old Man Rom and the others will freeze."
+  },
+  {
+    "id": "section/7013/line/339/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/339/msg_text",
+    "ja": "さすがに屋敷の中で戦うわけには\nいきませんので\n騎士団が使っている演習場に向かいます",
+    "en": "We can hardly fight in the mansion, so we’ll go to the knights’ training grounds."
+  },
+  {
+    "id": "section/7013/line/340/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/340/msg_text",
+    "ja": "フェルト様にもご同行いただきますので、\nよろしくお願いします",
+    "en": "Lady Felt, you’ll accompany us. Thank you for understanding."
+  },
+  {
+    "id": "section/7013/line/342/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/342/msg_text",
+    "ja": "あぁ？\nいいのかよ、外に出しちまって",
+    "en": "Huh? You’re fine with letting me out?"
+  },
+  {
+    "id": "section/7013/line/343/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/343/msg_text",
+    "ja": "演習場は少し遠いですし、\nフェルト様が屋敷を抜け出そうとしたときに\n大精霊様に背を向けるのは失礼ですからね",
+    "en": "The grounds are a ways off, and if you tried to leave while we were gone, I couldn’t very well turn my back on a great spirit to come after you."
+  },
+  {
+    "id": "section/7013/line/344/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/344/msg_text",
+    "ja": "……わかった、ついてってやる",
+    "en": "…Fine. I’ll go with you."
+  },
+  {
+    "id": "section/7013/line/345/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/345/msg_text",
+    "ja": "ありがとうございます",
+    "en": "Thank you."
+  },
+  {
+    "id": "section/7013/line/346/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7013/line/346/msg_text",
+    "ja": "少し冷えますので、\n上着などをご用意させます",
+    "en": "It’s rather cold. I’ll have a coat brought for you."
+  },
+  {
+    "id": "section/7013/line/347/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/347/msg_text",
+    "ja": "別にいらねーよ。\nお前が用意させる服って、\n変にヒラヒラしたやつばっかじゃねーか",
+    "en": "I don’t need one. Everything you have them bring me’s always weird and frilly."
+  },
+  {
+    "id": "section/7013/line/348/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7013/line/348/msg_text",
+    "ja": "ねえねえ、スバル。\nこの二人、すごーく仲良しさんみたい",
+    "en": "Hey, Subaru. Those two seem like reeeally good friends."
+  },
+  {
+    "id": "section/7013/line/349/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/349/msg_text",
+    "ja": "あ、エミリアたんもそう思う？",
+    "en": "Oh, you think so too, Emilia-tan?"
+  },
+  {
+    "id": "section/7013/line/350/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/350/msg_text",
+    "ja": "おいそこ、聞こえてんぞ！",
+    "en": "Hey, I can hear you over there!"
+  },
+  {
+    "id": "section/7013/line/351/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/351/msg_text",
+    "ja": "それから、そこの猫精霊！",
+    "en": "And you, cat spirit!"
+  },
+  {
+    "id": "section/7013/line/352/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/7013/line/352/msg_text",
+    "ja": "うん？　ボクかい？",
+    "en": "Hmm? Me?"
+  },
+  {
+    "id": "section/7013/line/353/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/353/msg_text",
+    "ja": "応援してるぜ！\n手加減はいらねー、全力でやれよな！",
+    "en": "I’m cheering for you! Don’t hold back on my account. Give him everything you’ve got!"
+  },
+  {
+    "id": "section/7013/line/354/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/354/msg_text",
+    "ja": "その方が、アタシが抜け出す機会も\n増えるってもんだからよ！",
+    "en": "That’ll give me more chances to slip away!"
+  },
+  {
+    "id": "section/7013/line/357/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/357/msg_text",
+    "ja": "おいっ！",
+    "en": "Hey!"
+  },
+  {
+    "id": "section/7013/line/358/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/358/msg_text",
+    "ja": "いやまぁ、ここでラインハルトを\n言い負かす自信も正直ねぇし、\n他の家の事情にあまり首を突っ込むのもな",
+    "en": "Well, I don’t really think I could win an argument with Reinhard anyway. And I probably shouldn’t poke around too much in other people’s business."
+  },
+  {
+    "id": "section/7013/line/359/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/359/msg_text",
+    "ja": "――まぁ、強く生きろよ、フェルト",
+    "en": "—Well, stay strong, Felt."
+  },
+  {
+    "id": "section/7013/line/360/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/360/msg_text",
+    "ja": "ぐっ、ぐぬぬ……",
+    "en": "Grrr…"
+  },
+  {
+    "id": "section/7013/line/57689/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7013/line/57689/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/7013/line/66894/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7013/line/66894/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/7013/scene/2010/name",
+    "ja": "最強の強敵（トモダチ）作戦",
+    "en": "Operation: Fight the Strongest"
+  },
+  {
+    "id": "section/7013/scene/2010/route",
+    "ja": "IFルート：ラインハルト",
+    "en": "IF Route: Reinhard"
+  }
+]

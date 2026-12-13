@@ -1,0 +1,2327 @@
+[
+  {
+    "id": "ui/prefabs/adv_appearance_branch.json/children/0/children/1/components/0/m_text",
+    "ja": "分岐発生",
+    "en": "Branch Unlocked"
+  },
+  {
+    "id": "ui/prefabs/adv_battle_tag.json/children/0/components/0/m_text",
+    "ja": "Battle",
+    "en": "Battle"
+  },
+  {
+    "id": "ui/prefabs/adv_btn.json/children/0/children/0/children/3/components/0/m_text",
+    "ja": "ストーリー",
+    "en": "Story"
+  },
+  {
+    "id": "ui/prefabs/adv_btn.json/children/0/children/0/children/4/components/0/m_text",
+    "ja": "story",
+    "en": "story"
+  },
+  {
+    "id": "ui/prefabs/adv_btn.json/children/0/children/0/children/5/children/1/components/0/m_text",
+    "ja": "新ストーリー公開",
+    "en": "New Story Available"
+  },
+  {
+    "id": "ui/prefabs/adv_btn.json/children/0/children/0/children/7/children/1/components/0/m_text",
+    "ja": "追憶郷クエスト\n1-3をクリア",
+    "en": "Clear Realm of Recollection\nQuest 1-3"
+  },
+  {
+    "id": "ui/prefabs/adv_challenge_cell.json/children/1/components/0/m_text",
+    "ja": "ノリ育成ptを500以上獲得してクリアする\n3行はいるよ\n3行目",
+    "en": "Clear with at least 500 Spirit training points\nSpace for three lines\nThird line"
+  },
+  {
+    "id": "ui/prefabs/adv_condition_list.json/children/1/components/0/m_text",
+    "ja": "条件11",
+    "en": "Condition 11"
+  },
+  {
+    "id": "ui/prefabs/adv_condition_list.json/children/2/components/0/m_text",
+    "ja": "未達成",
+    "en": "Incomplete"
+  },
+  {
+    "id": "ui/prefabs/adv_condition_list.json/children/3/components/0/m_text",
+    "ja": "未達成",
+    "en": "Incomplete"
+  },
+  {
+    "id": "ui/prefabs/adv_condition_list.json/children/4/components/0/m_text",
+    "ja": "「第一章 王都の一日編」の「IFルート:フェイト セクション6」を一回クリアする。\n3行目",
+    "en": "Clear Chapter 1: A Day in the Capital, What-If Route: Fate, Section 6 once.\nThird line"
+  },
+  {
+    "id": "ui/prefabs/adv_condition_ui.json/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "開放条件",
+    "en": "Unlock Requirements"
+  },
+  {
+    "id": "ui/prefabs/adv_condition_ui.json/children/0/children/1/children/0/children/2/children/0/components/0/m_text",
+    "ja": "解放条件を満たすと、ルートを選択することができます。とか色々説明が入るっぽいです。",
+    "en": "Meet the unlock requirements to select this route. Looks like more explanation goes here."
+  },
+  {
+    "id": "ui/prefabs/adv_condition_ui.json/children/0/children/1/children/0/children/4/children/0/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/prefabs/adv_condition_ui.json/children/0/children/1/children/0/children/5/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/prefabs/adv_condition_ui.json/children/0/children/1/children/0/children/5/children/1/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/prefabs/adv_drop_item_title_cell.json/children/1/components/0/m_text",
+    "ja": "イベントボーナス",
+    "en": "Event Bonus"
+  },
+  {
+    "id": "ui/prefabs/adv_get_challenge_cell.json/children/0/children/3/components/0/m_text",
+    "ja": "チャレンジ達成",
+    "en": "Challenge Complete"
+  },
+  {
+    "id": "ui/prefabs/adv_get_challenge_cell.json/children/0/children/4/components/0/m_text",
+    "ja": "うんちゃらの鍵を入手した",
+    "en": "You got the such-and-such key."
+  },
+  {
+    "id": "ui/prefabs/adv_get_new_root_cell.json/children/0/children/3/components/0/m_text",
+    "ja": "IFルート：うんちゃらかんちゃらに移行",
+    "en": "Entering What-If Route: Such-and-Such"
+  },
+  {
+    "id": "ui/prefabs/adv_get_point_cell.json/children/0/children/0/children/4/components/0/m_text",
+    "ja": "+123",
+    "en": "+123"
+  },
+  {
+    "id": "ui/prefabs/adv_get_point_cell.json/children/0/children/1/children/4/components/0/m_text",
+    "ja": "-123",
+    "en": "-123"
+  },
+  {
+    "id": "ui/prefabs/adv_get_point_cell.json/children/0/children/2/children/0/components/0/m_text",
+    "ja": "+123",
+    "en": "+123"
+  },
+  {
+    "id": "ui/prefabs/adv_get_point_cell.json/children/0/children/2/children/1/components/0/m_text",
+    "ja": "記憶結晶",
+    "en": "Memory Crystal"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/3/children/0/children/0/children/0/children/1/components/0/m_text",
+    "ja": "セリフ一行全角20文字サイズ40pt\n最大3行。それ以上入ると自動縮小します。\nスペースの関係で上揃えにしてます。。。。",
+    "en": "20 full-width characters per line at 40 pt.\nMaximum of three lines. Longer text shrinks automatically.\nTop-aligned to fit the space."
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/0/children/0/children/3/components/0/m_text",
+    "ja": "うんちゃらかんちゃらの人",
+    "en": "So-and-So"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/0/children/0/children/4/components/0/m_text",
+    "ja": "せりふがいちぎょうにじゅうもじあとごもじ\nこれが\n3行",
+    "en": "The sample dialogue goes here.\nThis makes\nthree lines."
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/1/children/0/children/2/components/0/m_text",
+    "ja": "情景描写などのメッセージ用ですあとごもじ\nこれが\n3行",
+    "en": "This space is for narration and scene descriptions.\nThis makes\nthree lines."
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/2/children/0/children/3/components/0/m_text",
+    "ja": "うんちゃらかんちゃらの人",
+    "en": "So-and-So"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/2/children/0/children/4/components/0/m_text",
+    "ja": "せりふがいちぎょうにじゅうもじあとごもじ\nこれが\n3行",
+    "en": "The sample dialogue goes here.\nThis makes\nthree lines."
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/3/children/0/children/3/components/0/m_text",
+    "ja": "うんちゃらかんちゃらの人",
+    "en": "So-and-So"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/3/children/0/children/4/components/0/m_text",
+    "ja": "ああああああああああ",
+    "en": "Aaaaaaaaaa"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/4/children/0/children/3/components/0/m_text",
+    "ja": "うんちゃらかんちゃらの人",
+    "en": "So-and-So"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/4/children/0/children/4/components/0/m_text",
+    "ja": "ああああああああああ",
+    "en": "Aaaaaaaaaa"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/0/children/0/children/0/children/0/components/0/m_text",
+    "ja": "20文字3行",
+    "en": "20 characters, 3 lines"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/0/children/0/children/0/children/1/children/2/components/0/m_text",
+    "ja": "うんちゃらかんちゃらの鍵",
+    "en": "Such-and-Such Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/2/children/0/children/1/components/0/m_text",
+    "ja": "if:1-1-5で該当する選択肢を選択する",
+    "en": "Select the corresponding choice in if:1-1-5"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/2/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/3/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/4/children/0/children/1/components/0/m_text",
+    "ja": "if:1-1-5で該当する選択肢を選択する",
+    "en": "Select the corresponding choice in if:1-1-5"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/4/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/4/children/1/children/1/components/0/m_text",
+    "ja": "if:1-1-5で該当する選択肢を選択する",
+    "en": "Select the corresponding choice in if:1-1-5"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/4/children/1/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/5/children/0/children/1/components/0/m_text",
+    "ja": "ここもこれくらいまで小さくなります。同様に14pt、以上に入れると表示しきれなくはなります。ご注意",
+    "en": "This text will shrink about this far, too. Be aware that it'll cut off if it doesn't fit at the 14 pt minimum."
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/5/children/0/components/0/m_text",
+    "ja": "こんなかんじで小っちゃくなっていきます。限界までいくとフォ",
+    "en": "The text gets smaller like this. Once it hits the limit, the fo"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/5/children/1/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/6/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/6/children/1/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/0/children/0/children/0/children/0/components/0/m_text",
+    "ja": "20文字3行\n20文字3行\n20文字3行",
+    "en": "20 characters, 3 lines\n20 characters, 3 lines\n20 characters, 3 lines"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/0/children/0/children/0/children/1/children/2/components/0/m_text",
+    "ja": "うんちゃらかんちゃらの鍵",
+    "en": "Such-and-Such Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/2/children/0/children/1/components/0/m_text",
+    "ja": "if:1-1-5で該当する選択肢を選択する",
+    "en": "Select the corresponding choice in if:1-1-5"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/2/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/3/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/4/children/0/children/1/components/0/m_text",
+    "ja": "if:1-1-5で該当する選択肢を選択する",
+    "en": "Select the corresponding choice in if:1-1-5"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/4/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/4/children/1/children/1/components/0/m_text",
+    "ja": "if:1-1-5で該当する選択肢を選択する",
+    "en": "Select the corresponding choice in if:1-1-5"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/4/children/1/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/5/children/0/children/1/components/0/m_text",
+    "ja": "if:1-1-5で該当する選択肢を選択する",
+    "en": "Select the corresponding choice in if:1-1-5"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/5/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/5/children/1/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/6/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/6/children/1/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/3/children/1/children/0/children/0/children/6/components/0/m_text",
+    "ja": "1234",
+    "en": "1234"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/3/children/2/children/0/children/0/children/6/components/0/m_text",
+    "ja": "1234",
+    "en": "1234"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/3/children/3/children/0/children/0/children/6/components/0/m_text",
+    "ja": "1234",
+    "en": "1234"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/3/children/4/children/0/children/0/children/6/components/0/m_text",
+    "ja": "1234",
+    "en": "1234"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/4/children/0/children/2/children/0/children/0/children/1/children/2/children/1/components/0/m_text",
+    "ja": "ななもじのこと",
+    "en": "Seven letters"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/4/children/0/children/3/children/0/children/0/children/1/children/2/children/1/components/0/m_text",
+    "ja": "ななもじのこと",
+    "en": "Seven letters"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/4/children/0/children/4/children/0/children/0/children/5/components/0/m_text",
+    "ja": "SWIPE",
+    "en": "SWIPE"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/5/children/0/children/1/children/2/components/0/m_text",
+    "ja": "MENU",
+    "en": "MENU"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/5/children/1/children/0/children/0/children/1/components/0/m_text",
+    "ja": "LOG",
+    "en": "LOG"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/5/children/2/children/0/children/0/children/1/components/0/m_text",
+    "ja": "SKIP",
+    "en": "SKIP"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/5/children/3/children/0/children/0/children/1/components/0/m_text",
+    "ja": "AUTO",
+    "en": "AUTO"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/5/children/3/children/0/children/1/children/1/components/0/m_text",
+    "ja": "AUTO",
+    "en": "AUTO"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/5/children/4/children/0/children/0/children/0/components/0/m_text",
+    "ja": "SPEED",
+    "en": "SPEED"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/5/children/4/children/0/children/0/children/1/components/0/m_text",
+    "ja": "×5.0",
+    "en": "×5.0"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/5/children/4/children/0/children/1/children/0/components/0/m_text",
+    "ja": "SPEED",
+    "en": "SPEED"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/5/children/4/children/0/children/1/children/1/components/0/m_text",
+    "ja": "×5.0",
+    "en": "×5.0"
+  },
+  {
+    "id": "ui/prefabs/adv_key_get_dialog_ui.json/children/0/children/1/children/0/children/1/children/0/components/0/m_text",
+    "ja": "鍵獲得",
+    "en": "Key Obtained"
+  },
+  {
+    "id": "ui/prefabs/adv_key_get_dialog_ui.json/children/0/children/1/children/0/children/2/children/0/components/0/m_text",
+    "ja": "以下のアイテムを入手したことで\n新しい選択肢ロックを\n解除できるようになりました",
+    "en": "With the following item, you can unlock a new choice."
+  },
+  {
+    "id": "ui/prefabs/adv_key_get_dialog_ui.json/children/0/children/1/children/0/children/3/components/0/m_text",
+    "ja": "・セクション2 ラム編の鍵",
+    "en": "• Key to Section 2: Ram Route"
+  },
+  {
+    "id": "ui/prefabs/adv_key_get_dialog_ui.json/children/0/children/1/children/0/children/5/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "OK",
+    "en": "OK"
+  },
+  {
+    "id": "ui/prefabs/adv_memory_card_list.json/children/0/children/0/components/0/m_text",
+    "ja": "本編ルート",
+    "en": "Main Route"
+  },
+  {
+    "id": "ui/prefabs/adv_memory_card_list.json/children/0/children/1/components/0/m_text",
+    "ja": "セクション1",
+    "en": "Section 1"
+  },
+  {
+    "id": "ui/prefabs/adv_memory_card_ui.json/children/0/children/1/children/0/children/2/components/0/m_text",
+    "ja": "効果発動",
+    "en": "Effect Activated"
+  },
+  {
+    "id": "ui/prefabs/adv_memory_card_ui.json/children/0/children/1/children/0/children/4/children/0/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/prefabs/adv_new_route_dialog_ui.json/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "新ストーリー公開",
+    "en": "New Story Available"
+  },
+  {
+    "id": "ui/prefabs/adv_new_route_dialog_ui.json/children/0/children/1/children/0/children/2/children/0/components/0/m_text",
+    "ja": "新しいストーリーが追加されました",
+    "en": "New Story Added"
+  },
+  {
+    "id": "ui/prefabs/adv_new_route_dialog_ui.json/children/0/children/1/children/0/children/2/children/1/components/0/m_text",
+    "ja": "３章Aあああああああああ\n王都の一日編ああああああ",
+    "en": "Chapter 3A Sample Text\nA Day in the Capital Sample Text"
+  },
+  {
+    "id": "ui/prefabs/adv_new_route_dialog_ui.json/children/0/children/1/children/0/children/2/children/2/components/0/m_text",
+    "ja": "他999件",
+    "en": "And 999 more"
+  },
+  {
+    "id": "ui/prefabs/adv_new_route_dialog_ui.json/children/0/children/1/children/0/children/3/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "OK",
+    "en": "OK"
+  },
+  {
+    "id": "ui/prefabs/adv_point_ui.json/children/0/children/5/components/0/m_text",
+    "ja": "知識",
+    "en": "Knowledge"
+  },
+  {
+    "id": "ui/prefabs/adv_point_ui.json/children/0/children/6/components/0/m_text",
+    "ja": "1234",
+    "en": "1234"
+  },
+  {
+    "id": "ui/prefabs/adv_progress_ui.json/children/1/children/3/children/0/children/0/components/0/m_text",
+    "ja": "プレイ進捗",
+    "en": "Play Progress"
+  },
+  {
+    "id": "ui/prefabs/adv_progress_ui.json/children/1/children/3/children/1/children/0/children/0/children/0/children/0/children/0/children/1/components/0/m_text",
+    "ja": "スタートへ",
+    "en": "Go to Start"
+  },
+  {
+    "id": "ui/prefabs/adv_progress_ui.json/children/1/children/3/children/1/children/0/children/0/children/0/children/0/children/0/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_progress_ui.json/children/1/children/3/children/1/children/0/children/1/children/0/children/0/children/0/children/1/components/0/m_text",
+    "ja": "現在地",
+    "en": "Current Position"
+  },
+  {
+    "id": "ui/prefabs/adv_progress_ui.json/children/1/children/3/children/1/children/0/children/1/children/0/children/0/children/0/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_progress_ui.json/children/1/children/3/children/1/children/0/children/2/children/0/children/0/children/0/children/1/components/0/m_text",
+    "ja": "開放可能シーン",
+    "en": "Scenes Available to Unlock"
+  },
+  {
+    "id": "ui/prefabs/adv_progress_ui.json/children/1/children/3/children/1/children/0/children/2/children/0/children/0/children/0/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_progress_ui.json/children/1/children/3/children/1/children/1/components/0/m_text",
+    "ja": "ゲームの進捗が保存されました。再開時は次のシーンから始まります。",
+    "en": "Progress saved. You'll start at the next scene when you resume."
+  },
+  {
+    "id": "ui/prefabs/adv_progress_ui.json/children/1/children/3/children/1/children/3/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "次に進む",
+    "en": "Continue"
+  },
+  {
+    "id": "ui/prefabs/adv_read.json/children/1/components/0/m_text",
+    "ja": "既読",
+    "en": "Read"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_bnr_cell.json/children/1/children/0/children/0/components/0/m_text",
+    "ja": "イベントタイトル",
+    "en": "Event Title"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_cell.json/children/1/children/0/components/0/m_text",
+    "ja": "2020年 クリスマス",
+    "en": "Christmas 2020"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_cell.json/children/1/children/1/components/0/m_text",
+    "ja": "とある日・特別ログインボーナス（ラム）\n\r一文は20文字以上で最大2行想定。これくらいまで入る",
+    "en": "One Day: Special Login Bonus (Ram)\nThis is about how much fits over two lines at 20 or more characters per sentence."
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_cell.json/children/2/children/1/components/0/m_text",
+    "ja": "必要アイテム",
+    "en": "Required Items"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_cell.json/children/2/children/2/children/0/components/0/m_text",
+    "ja": "20",
+    "en": "20"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_cell.json/children/3/children/0/components/0/m_text",
+    "ja": "開放済み",
+    "en": "Unlocked"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_cell.json/children/4/children/0/children/0/children/0/children/0/children/1/components/0/m_text",
+    "ja": "閲覧する",
+    "en": "View"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_cell.json/children/4/children/0/children/0/children/0/children/0/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_cell.json/children/4/children/1/children/0/children/0/children/0/children/1/components/0/m_text",
+    "ja": "開放する",
+    "en": "Unlock"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_cell.json/children/4/children/1/children/0/children/0/children/0/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_event_ui.json/children/0/children/0/children/2/children/1/children/0/components/0/m_text",
+    "ja": "ON",
+    "en": "ON"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_event_ui.json/children/0/children/0/children/2/children/1/components/0/m_text",
+    "ja": "フィルタ",
+    "en": "Filter"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_event_ui.json/children/0/children/0/children/2/children/2/children/0/components/0/m_text",
+    "ja": "OFF",
+    "en": "OFF"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_event_ui.json/children/0/children/0/children/2/children/2/components/0/m_text",
+    "ja": "フィルタ",
+    "en": "Filter"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_event_ui.json/children/0/children/0/children/2/children/3/components/0/m_text",
+    "ja": "〇〇〇〇〇〇〇〇順",
+    "en": "Sort by XXXXXXXX"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_event_ui.json/children/0/children/0/children/2/children/4/children/0/children/0/children/0/children/1/components/0/m_text",
+    "ja": "表示条件設定",
+    "en": "Display Filters"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_event_ui.json/children/0/children/0/children/2/children/4/children/0/children/0/children/0/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_event_ui.json/children/0/children/0/children/3/children/0/components/0/m_text",
+    "ja": "2021年 踏破イベント\r",
+    "en": "2021 Exploration Event"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/1/children/0/components/0/m_text",
+    "ja": "表示順変更",
+    "en": "Change Sort Order"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/2/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "ステータス",
+    "en": "Stats"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/2/children/0/children/0/children/0/children/0/children/3/components/0/m_text",
+    "ja": "ステータス",
+    "en": "Stats"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/2/children/0/children/0/children/0/children/0/children/6/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/2/children/0/children/0/children/0/children/1/children/2/components/0/m_text",
+    "ja": "スキル",
+    "en": "Skill"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/2/children/0/children/0/children/0/children/1/children/3/components/0/m_text",
+    "ja": "スキル",
+    "en": "Skill"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/2/children/0/children/0/children/0/children/1/children/6/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/2/children/0/children/0/children/0/children/2/children/2/components/0/m_text",
+    "ja": "スキル",
+    "en": "Skill"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/2/children/0/children/0/children/0/children/2/children/3/components/0/m_text",
+    "ja": "スキル",
+    "en": "Skill"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/2/children/0/children/0/children/0/children/2/children/6/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/2/children/0/children/0/children/0/children/3/children/2/components/0/m_text",
+    "ja": "詳細",
+    "en": "Details"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/2/children/0/children/0/children/0/children/3/children/3/components/0/m_text",
+    "ja": "詳細",
+    "en": "Details"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/2/children/0/children/0/children/0/children/3/children/6/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/3/children/0/children/0/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "選択してない時",
+    "en": "Unselected"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/3/children/0/children/0/children/0/children/0/children/0/children/0/children/3/components/0/m_text",
+    "ja": "選択された時",
+    "en": "Selected"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/3/children/0/children/0/children/1/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "選択してない時",
+    "en": "Unselected"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/3/children/0/children/0/children/1/children/0/children/0/children/0/children/3/components/0/m_text",
+    "ja": "選択された時",
+    "en": "Selected"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/4/children/0/children/0/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "選択してない時",
+    "en": "Unselected"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/4/children/0/children/0/children/0/children/0/children/0/children/0/children/3/components/0/m_text",
+    "ja": "選択された時",
+    "en": "Selected"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/4/children/0/children/0/children/1/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "選択してない時",
+    "en": "Unselected"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/4/children/0/children/0/children/1/children/0/children/0/children/0/children/3/components/0/m_text",
+    "ja": "選択された時",
+    "en": "Selected"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/5/children/0/children/2/children/0/children/0/children/0/children/0/children/1/components/0/m_text",
+    "ja": "設定を初期化",
+    "en": "Reset Settings"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/5/children/0/children/2/children/0/children/0/children/0/children/0/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/6/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_filter_dialog.json/children/0/children/1/children/0/children/6/children/1/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "決定",
+    "en": "Confirm"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_info_dialog_ui.json/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "開放確認",
+    "en": "Confirm Unlock"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_info_dialog_ui.json/children/0/children/1/children/0/children/2/children/0/components/0/m_text",
+    "ja": "以下のストーリーを開放しますか？",
+    "en": "Unlock the following story?"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_info_dialog_ui.json/children/0/children/1/children/0/children/3/children/1/components/0/m_text",
+    "ja": "2020年 クリスマス",
+    "en": "Christmas 2020"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_info_dialog_ui.json/children/0/children/1/children/0/children/3/children/3/components/0/m_text",
+    "ja": "とある日・特別ログインボーナス（ラム）\r\n一文は20文字以上で最大2行想定。これくらいまで入る",
+    "en": "One Day: Special Login Bonus (Ram)\nThis is about how much fits over two lines at 20 or more characters per sentence."
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_info_dialog_ui.json/children/0/children/1/children/0/children/4/children/1/components/0/m_text",
+    "ja": "あいうえおかきくけこさしすせそあいうえおかきくけこさしすせそ",
+    "en": "ABCDEFGHIJKLMNOPQRSTABCDEFGHIJKLMNOPQRST"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_info_dialog_ui.json/children/0/children/1/children/0/children/5/children/1/children/0/components/0/m_text",
+    "ja": "9999999",
+    "en": "9999999"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_info_dialog_ui.json/children/0/children/1/children/0/children/5/children/1/components/0/m_text",
+    "ja": "消費前",
+    "en": "Before"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_info_dialog_ui.json/children/0/children/1/children/0/children/5/children/2/children/0/components/0/m_text",
+    "ja": "9999999",
+    "en": "9999999"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_info_dialog_ui.json/children/0/children/1/children/0/children/5/children/2/components/0/m_text",
+    "ja": "消費後",
+    "en": "After"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_info_dialog_ui.json/children/0/children/1/children/0/children/6/children/0/components/0/m_text",
+    "ja": "魔法石がたりません。",
+    "en": "You don't have enough Magic Stones."
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_info_dialog_ui.json/children/0/children/1/children/0/children/7/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "キャンセル",
+    "en": "Cancel"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_info_dialog_ui.json/children/0/children/1/children/0/children/7/children/1/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "開放する",
+    "en": "Unlock"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_top_ui.json/children/0/children/0/children/1/children/0/components/0/m_text",
+    "ja": "イベント読み返し",
+    "en": "Event Replay"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_ui.json/children/0/children/0/children/1/children/1/children/0/components/0/m_text",
+    "ja": "ON",
+    "en": "ON"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_ui.json/children/0/children/0/children/1/children/1/components/0/m_text",
+    "ja": "フィルタ",
+    "en": "Filter"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_ui.json/children/0/children/0/children/1/children/2/children/0/components/0/m_text",
+    "ja": "OFF",
+    "en": "OFF"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_ui.json/children/0/children/0/children/1/children/2/components/0/m_text",
+    "ja": "フィルタ",
+    "en": "Filter"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_ui.json/children/0/children/0/children/1/children/3/components/0/m_text",
+    "ja": "〇〇〇〇〇〇〇〇順",
+    "en": "Sort by XXXXXXXX"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_ui.json/children/0/children/0/children/1/children/4/children/0/children/0/children/0/children/1/components/0/m_text",
+    "ja": "表示条件設定",
+    "en": "Display Filters"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_ui.json/children/0/children/0/children/1/children/4/children/0/children/0/children/0/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_read_back_ui.json/children/0/children/0/children/2/children/0/components/0/m_text",
+    "ja": "イベントシーン一覧",
+    "en": "Event Scenes"
+  },
+  {
+    "id": "ui/prefabs/adv_result_status_cell.json/children/0/children/1/components/0/m_text",
+    "ja": "魅力",
+    "en": "Charm"
+  },
+  {
+    "id": "ui/prefabs/adv_result_status_cell_02.json/children/0/children/1/components/0/m_text",
+    "ja": "ノリ",
+    "en": "Spirit"
+  },
+  {
+    "id": "ui/prefabs/adv_result_status_cell_03.json/children/0/children/1/components/0/m_text",
+    "ja": "魅力",
+    "en": "Charm"
+  },
+  {
+    "id": "ui/prefabs/adv_result_status_cell_04.json/children/0/children/1/components/0/m_text",
+    "ja": "知識",
+    "en": "Knowledge"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/0/children/0/components/0/m_text",
+    "ja": "リザルト",
+    "en": "Results"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/1/children/0/children/1/children/0/components/0/m_text",
+    "ja": "20",
+    "en": "20"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/1/children/0/children/1/components/0/m_text",
+    "ja": "RANK",
+    "en": "RANK"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/1/children/1/children/0/children/0/components/0/m_text",
+    "ja": "プレイヤー経験値",
+    "en": "Player XP"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/1/children/1/children/0/children/1/components/0/m_text",
+    "ja": "獲得",
+    "en": "Earned"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/1/children/1/children/0/children/2/components/0/m_text",
+    "ja": "次のランクまで",
+    "en": "+123456789"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/1/children/1/children/0/children/3/components/0/m_text",
+    "ja": "+123456789",
+    "en": "123456789"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/1/children/1/children/1/children/0/components/0/m_text",
+    "ja": "ゴールド",
+    "en": "Gold"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/1/children/1/children/1/children/1/components/0/m_text",
+    "ja": "獲得",
+    "en": "Earned"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/1/children/1/children/1/children/2/components/0/m_text",
+    "ja": "所持",
+    "en": "Owned"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/1/children/1/children/1/children/3/components/0/m_text",
+    "ja": "+123456789",
+    "en": "123456789"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/2/children/0/children/0/components/0/m_text",
+    "ja": "獲得ポイント",
+    "en": "Points Earned"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/2/children/0/children/1/children/0/children/0/children/1/components/0/m_text",
+    "ja": "知識",
+    "en": "Knowledge"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/2/children/0/children/1/children/1/children/0/children/1/components/0/m_text",
+    "ja": "勇気",
+    "en": "Courage"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/2/children/0/children/1/children/2/children/0/children/1/components/0/m_text",
+    "ja": "ノリ",
+    "en": "Spirit"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/2/children/0/children/1/children/3/children/0/children/1/components/0/m_text",
+    "ja": "魅力",
+    "en": "Charm"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/2/children/0/children/2/components/0/m_text",
+    "ja": "ドロップ報酬",
+    "en": "Drops"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/2/children/0/children/3/children/1/components/0/m_text",
+    "ja": "所持上限を超えた\n記憶結晶はプレゼントボックスへ送られました",
+    "en": "Memory Crystals above your inventory limit were sent to your Gift Box."
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/2/children/1/children/0/components/0/m_text",
+    "ja": "チャレンジ",
+    "en": "Challenge"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/3/children/0/children/0/children/1/children/2/components/0/m_text",
+    "ja": "チャート図",
+    "en": "Flowchart"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/3/children/0/children/0/children/1/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_result_ui.json/children/1/children/2/children/3/children/1/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "次へ",
+    "en": "Next"
+  },
+  {
+    "id": "ui/prefabs/adv_reward_list.json/children/0/children/0/components/0/m_text",
+    "ja": "初クリア報酬",
+    "en": "First-Clear Rewards"
+  },
+  {
+    "id": "ui/prefabs/adv_reward_list_title.json/children/0/components/0/m_text",
+    "ja": "本編ルート",
+    "en": "Main Route"
+  },
+  {
+    "id": "ui/prefabs/adv_reward_list_title.json/children/1/components/0/m_text",
+    "ja": "セクション1",
+    "en": "Section 1"
+  },
+  {
+    "id": "ui/prefabs/adv_reward_ui.json/children/0/children/1/children/0/children/2/components/0/m_text",
+    "ja": "報酬一覧",
+    "en": "Rewards"
+  },
+  {
+    "id": "ui/prefabs/adv_reward_ui.json/children/0/children/1/children/0/children/4/children/0/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_next.json/children/0/children/1/children/0/components/0/m_text",
+    "ja": "NEXT",
+    "en": "NEXT"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/3/components/0/m_text",
+    "ja": "if1-1-99",
+    "en": "if1-1-99"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/0/children/0/children/0/children/10/children/0/children/0/components/0/m_text",
+    "ja": "DROP",
+    "en": "DROP"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/0/children/0/children/0/children/3/children/1/children/0/components/0/m_text",
+    "ja": "24",
+    "en": "24"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/0/children/0/children/0/children/3/children/1/children/1/components/0/m_text",
+    "ja": "/9999",
+    "en": "/9999"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/0/children/0/children/0/children/4/children/1/children/0/components/0/m_text",
+    "ja": "×",
+    "en": "×"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/0/children/0/children/0/children/4/children/1/children/1/components/0/m_text",
+    "ja": "999",
+    "en": "999"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/0/children/0/children/0/children/7/children/0/children/0/components/0/m_text",
+    "ja": "有償",
+    "en": "Paid"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/0/children/0/children/0/children/7/children/1/children/0/components/0/m_text",
+    "ja": "無償",
+    "en": "Free"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/0/children/0/children/0/children/9/children/1/components/0/m_text",
+    "ja": "レア報酬",
+    "en": "Rare Rewards"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/0/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "22",
+    "en": "22"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/1/children/0/children/0/children/10/children/0/children/0/components/0/m_text",
+    "ja": "DROP",
+    "en": "DROP"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/1/children/0/children/0/children/3/children/1/children/0/components/0/m_text",
+    "ja": "24",
+    "en": "24"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/1/children/0/children/0/children/3/children/1/children/1/components/0/m_text",
+    "ja": "/9999",
+    "en": "/9999"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/1/children/0/children/0/children/4/children/1/children/0/components/0/m_text",
+    "ja": "×",
+    "en": "×"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/1/children/0/children/0/children/4/children/1/children/1/components/0/m_text",
+    "ja": "999",
+    "en": "999"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/1/children/0/children/0/children/7/children/0/children/0/components/0/m_text",
+    "ja": "有償",
+    "en": "Paid"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/1/children/0/children/0/children/7/children/1/children/0/components/0/m_text",
+    "ja": "無償",
+    "en": "Free"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/1/children/0/children/0/children/9/children/1/components/0/m_text",
+    "ja": "レア報酬",
+    "en": "Rare Rewards"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/0/children/1/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "22",
+    "en": "22"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/1/children/0/children/0/children/0/children/10/children/0/children/0/components/0/m_text",
+    "ja": "DROP",
+    "en": "DROP"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/1/children/0/children/0/children/0/children/3/children/1/children/0/components/0/m_text",
+    "ja": "24",
+    "en": "24"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/1/children/0/children/0/children/0/children/3/children/1/children/1/components/0/m_text",
+    "ja": "/9999",
+    "en": "/9999"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/1/children/0/children/0/children/0/children/4/children/1/children/0/components/0/m_text",
+    "ja": "×",
+    "en": "×"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/1/children/0/children/0/children/0/children/4/children/1/children/1/components/0/m_text",
+    "ja": "999",
+    "en": "999"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/1/children/0/children/0/children/0/children/7/children/0/children/0/components/0/m_text",
+    "ja": "有償",
+    "en": "Paid"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/1/children/0/children/0/children/0/children/7/children/1/children/0/components/0/m_text",
+    "ja": "無償",
+    "en": "Free"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/1/children/0/children/0/children/0/children/9/children/1/components/0/m_text",
+    "ja": "レア報酬",
+    "en": "Rare Rewards"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/8/children/1/children/0/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "22",
+    "en": "22"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/9/children/1/components/0/m_text",
+    "ja": "セクションEND",
+    "en": "Section End"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_01.json/children/0/children/9/children/2/components/0/m_text",
+    "ja": "本編ルート",
+    "en": "Main Route"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/3/components/0/m_text",
+    "ja": "if1-1-99",
+    "en": "if1-1-99"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/0/children/0/children/0/children/10/children/0/children/0/components/0/m_text",
+    "ja": "DROP",
+    "en": "DROP"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/0/children/0/children/0/children/3/children/1/children/0/components/0/m_text",
+    "ja": "24",
+    "en": "24"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/0/children/0/children/0/children/3/children/1/children/1/components/0/m_text",
+    "ja": "/9999",
+    "en": "/9999"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/0/children/0/children/0/children/4/children/1/children/0/components/0/m_text",
+    "ja": "×",
+    "en": "×"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/0/children/0/children/0/children/4/children/1/children/1/components/0/m_text",
+    "ja": "999",
+    "en": "999"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/0/children/0/children/0/children/7/children/0/children/0/components/0/m_text",
+    "ja": "有償",
+    "en": "Paid"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/0/children/0/children/0/children/7/children/1/children/0/components/0/m_text",
+    "ja": "無償",
+    "en": "Free"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/0/children/0/children/0/children/9/children/1/components/0/m_text",
+    "ja": "レア報酬",
+    "en": "Rare Rewards"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/0/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "22",
+    "en": "22"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/1/children/0/children/0/children/10/children/0/children/0/components/0/m_text",
+    "ja": "DROP",
+    "en": "DROP"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/1/children/0/children/0/children/3/children/1/children/0/components/0/m_text",
+    "ja": "24",
+    "en": "24"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/1/children/0/children/0/children/3/children/1/children/1/components/0/m_text",
+    "ja": "/9999",
+    "en": "/9999"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/1/children/0/children/0/children/4/children/1/children/0/components/0/m_text",
+    "ja": "×",
+    "en": "×"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/1/children/0/children/0/children/4/children/1/children/1/components/0/m_text",
+    "ja": "999",
+    "en": "999"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/1/children/0/children/0/children/7/children/0/children/0/components/0/m_text",
+    "ja": "有償",
+    "en": "Paid"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/1/children/0/children/0/children/7/children/1/children/0/components/0/m_text",
+    "ja": "無償",
+    "en": "Free"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/1/children/0/children/0/children/9/children/1/components/0/m_text",
+    "ja": "レア報酬",
+    "en": "Rare Rewards"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/0/children/1/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "22",
+    "en": "22"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/1/children/0/children/0/children/0/children/10/children/0/children/0/components/0/m_text",
+    "ja": "DROP",
+    "en": "DROP"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/1/children/0/children/0/children/0/children/3/children/1/children/0/components/0/m_text",
+    "ja": "24",
+    "en": "24"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/1/children/0/children/0/children/0/children/3/children/1/children/1/components/0/m_text",
+    "ja": "/9999",
+    "en": "/9999"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/1/children/0/children/0/children/0/children/4/children/1/children/0/components/0/m_text",
+    "ja": "×",
+    "en": "×"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/1/children/0/children/0/children/0/children/4/children/1/children/1/components/0/m_text",
+    "ja": "999",
+    "en": "999"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/1/children/0/children/0/children/0/children/7/children/0/children/0/components/0/m_text",
+    "ja": "有償",
+    "en": "Paid"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/1/children/0/children/0/children/0/children/7/children/1/children/0/components/0/m_text",
+    "ja": "無償",
+    "en": "Free"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/1/children/0/children/0/children/0/children/9/children/1/components/0/m_text",
+    "ja": "レア報酬",
+    "en": "Rare Rewards"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/8/children/1/children/0/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "22",
+    "en": "22"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/9/children/1/components/0/m_text",
+    "ja": "セクションEND",
+    "en": "Section End"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_part_ui_02.json/children/0/children/9/children/2/components/0/m_text",
+    "ja": "本編ルート",
+    "en": "Main Route"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_start_ui.json/children/0/children/2/components/0/m_text",
+    "ja": "記憶と改竄",
+    "en": "Memory and Alteration"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_start_ui.json/children/0/children/3/components/0/m_text",
+    "ja": "本編ルート：ヴィルヘルムver.",
+    "en": "Main Route: Wilhelm Version"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_start_ui.json/children/0/children/4/children/0/components/0/m_text",
+    "ja": "Scene",
+    "en": "Scene"
+  },
+  {
+    "id": "ui/prefabs/adv_scene_start_ui.json/children/0/children/4/children/1/components/0/m_text",
+    "ja": "10",
+    "en": "10"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/12/children/0/children/0/children/0/children/0/children/0/children/1/components/0/m_text",
+    "ja": "ああああああ",
+    "en": "Aaaaaa"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/12/children/0/children/0/children/0/children/0/children/0/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/12/children/1/children/0/children/0/children/0/children/0/children/1/components/0/m_text",
+    "ja": "ああああああ",
+    "en": "Aaaaaa"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/12/children/1/children/0/children/0/children/0/children/0/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/12/children/2/children/0/children/0/children/0/children/0/children/1/components/0/m_text",
+    "ja": "ああああああ",
+    "en": "Aaaaaa"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/12/children/2/children/0/children/0/children/0/children/0/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/13/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/14/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/14/children/1/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/2/components/0/m_text",
+    "ja": "チャート図のタイトル",
+    "en": "Flowchart Title"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/3/components/0/m_text",
+    "ja": "本編ルート セクション1",
+    "en": "Main Route: Section 1"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/4/components/0/m_text",
+    "ja": "サブタイトルの場所",
+    "en": "Subtitle Goes Here"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/5/components/0/m_text",
+    "ja": "セクションEND達成数",
+    "en": "Section Endings Reached"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/6/components/0/m_text",
+    "ja": "0/7",
+    "en": "0/7"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/7/components/0/m_text",
+    "ja": "Complete達成数",
+    "en": "Sections Completed"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/8/components/0/m_text",
+    "ja": "17/18",
+    "en": "17/18"
+  },
+  {
+    "id": "ui/prefabs/adv_section_chart_ui.json/children/0/children/1/children/0/children/9/components/0/m_text",
+    "ja": "99/99",
+    "en": "99/99"
+  },
+  {
+    "id": "ui/prefabs/adv_section_condition.json/children/1/components/0/m_text",
+    "ja": "開放条件",
+    "en": "Unlock Requirements"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/10/children/0/children/2/components/0/m_text",
+    "ja": "――盗品蔵にいたはずなのに、\n\r気づけば昼間話した果物屋の前に\n\r立っていたスバル。\r\nその場を離れて辺りを見回すが……",
+    "en": "Subaru should have been in the loot house,\nbut found himself standing in front of the fruit stall\nwhere he'd talked to the vendor that afternoon.\nHe left and looked around, but…"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/10/children/1/children/0/components/0/m_text",
+    "ja": "あらすじ",
+    "en": "Synopsis"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/10/children/2/children/0/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/11/children/0/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/11/children/1/children/0/children/0/components/0/m_text",
+    "ja": "消費AP 1",
+    "en": "AP Cost 1"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/11/children/1/children/1/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "決定",
+    "en": "Confirm"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/4/children/0/components/0/m_text",
+    "ja": "セクションENDクリア数",
+    "en": "Section Endings Cleared"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/4/children/1/components/0/m_text",
+    "ja": "シーンクリア数",
+    "en": "Scenes Cleared"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/4/children/2/components/0/m_text",
+    "ja": "99/99",
+    "en": "99/99"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/4/children/3/components/0/m_text",
+    "ja": "99/99",
+    "en": "99/99"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/5/components/0/m_text",
+    "ja": "本編ルート",
+    "en": "Main Route"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/6/components/0/m_text",
+    "ja": "セクション1 異世界召喚",
+    "en": "Section 1: Summoned to Another World"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/7/components/0/m_text",
+    "ja": "チャレンジ",
+    "en": "Challenge"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/9/children/0/children/0/children/1/children/2/components/0/m_text",
+    "ja": "報酬一覧",
+    "en": "Rewards"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/9/children/0/children/0/children/1/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/9/children/1/children/0/children/1/children/2/components/0/m_text",
+    "ja": "チャート図",
+    "en": "Flowchart"
+  },
+  {
+    "id": "ui/prefabs/adv_section_detail_ui.json/children/0/children/1/children/1/children/9/children/1/children/0/children/1/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_section_lock_cover_01.json/children/1/components/0/m_text",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "ui/prefabs/adv_section_lock_cover_01.json/children/2/children/1/components/0/m_text",
+    "ja": "開放条件",
+    "en": "Unlock Requirements"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_01.json/children/0/children/1/components/0/m_text",
+    "ja": "本編ルート",
+    "en": "Main Route"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_01.json/children/0/children/2/components/0/m_text",
+    "ja": "セクション1",
+    "en": "Section 1"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_01.json/children/0/children/4/children/1/components/0/m_text",
+    "ja": "SKIP可能",
+    "en": "Skip Available"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_01.json/children/0/children/6/children/0/children/1/children/1/components/0/m_text",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_01.json/children/0/children/6/children/0/children/1/children/2/children/1/components/0/m_text",
+    "ja": "開放条件",
+    "en": "Unlock Requirements"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_01.json/children/0/children/6/children/1/children/1/children/0/children/0/components/0/m_text",
+    "ja": "Clear",
+    "en": "Clear"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_01.json/children/0/children/6/children/1/children/2/children/0/children/0/components/0/m_text",
+    "ja": "Complete",
+    "en": "Complete"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_01.json/children/0/children/6/children/1/children/3/children/0/children/0/components/0/m_text",
+    "ja": "All Clear",
+    "en": "All Clear"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_01.json/children/0/children/8/children/0/children/0/children/1/children/2/components/0/m_text",
+    "ja": "チャート図",
+    "en": "Flowchart"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_01.json/children/0/children/8/children/0/children/0/children/1/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_01.json/children/0/children/8/children/3/components/0/m_text",
+    "ja": "0/3",
+    "en": "0/3"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_01.json/children/0/children/9/children/1/components/0/m_text",
+    "ja": "章END",
+    "en": "Chapter End"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_01.json/children/0/children/9/children/2/components/0/m_text",
+    "ja": "IFルート：ああああああああああ",
+    "en": "What-If Route: Aaaaaaaaaa"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_02.json/children/0/children/1/components/0/m_text",
+    "ja": "本編ルート",
+    "en": "Main Route"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_02.json/children/0/children/2/components/0/m_text",
+    "ja": "セクション1",
+    "en": "Section 1"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_02.json/children/0/children/5/children/1/components/0/m_text",
+    "ja": "SKIP可能",
+    "en": "Skip Available"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_02.json/children/0/children/6/children/0/children/1/children/1/components/0/m_text",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_02.json/children/0/children/6/children/0/children/1/children/2/children/1/components/0/m_text",
+    "ja": "開放条件",
+    "en": "Unlock Requirements"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_02.json/children/0/children/6/children/1/children/1/children/0/children/0/components/0/m_text",
+    "ja": "Clear",
+    "en": "Clear"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_02.json/children/0/children/6/children/1/children/2/children/0/children/0/components/0/m_text",
+    "ja": "Complete",
+    "en": "Complete"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_02.json/children/0/children/6/children/1/children/3/children/0/children/0/components/0/m_text",
+    "ja": "All Clear",
+    "en": "All Clear"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_02.json/children/0/children/8/children/0/children/0/children/1/children/2/components/0/m_text",
+    "ja": "チャート図",
+    "en": "Flowchart"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_02.json/children/0/children/8/children/0/children/0/children/1/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_02.json/children/0/children/8/children/3/components/0/m_text",
+    "ja": "0/3",
+    "en": "0/3"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_02.json/children/0/children/9/children/1/components/0/m_text",
+    "ja": "章END",
+    "en": "Chapter End"
+  },
+  {
+    "id": "ui/prefabs/adv_section_part_ui_02.json/children/0/children/9/children/2/components/0/m_text",
+    "ja": "IFルート：ああああああああああ",
+    "en": "What-If Route: Aaaaaaaaaa"
+  },
+  {
+    "id": "ui/prefabs/adv_section_select_ui.json/children/1/children/2/children/1/children/1/components/0/m_text",
+    "ja": "ああああああああああああああああああああ",
+    "en": "Aaaaaaaaaaaaaaaaaaaaaa"
+  },
+  {
+    "id": "ui/prefabs/adv_section_select_ui.json/children/1/children/2/children/1/children/2/components/0/m_text",
+    "ja": "章END達成数",
+    "en": "Chapter Endings Reached"
+  },
+  {
+    "id": "ui/prefabs/adv_section_select_ui.json/children/1/children/2/children/1/children/3/components/0/m_text",
+    "ja": "0/7",
+    "en": "0/7"
+  },
+  {
+    "id": "ui/prefabs/adv_section_select_ui.json/children/1/children/2/children/1/children/4/components/0/m_text",
+    "ja": "Complete達成数",
+    "en": "Sections Completed"
+  },
+  {
+    "id": "ui/prefabs/adv_section_select_ui.json/children/1/children/2/children/1/children/5/components/0/m_text",
+    "ja": "17/18",
+    "en": "17/18"
+  },
+  {
+    "id": "ui/prefabs/adv_section_select_ui.json/children/1/children/2/children/1/children/6/components/0/m_text",
+    "ja": "99/99",
+    "en": "99/99"
+  },
+  {
+    "id": "ui/prefabs/adv_section_select_ui.json/children/1/children/2/children/2/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "未読を確認",
+    "en": "Check Unread"
+  },
+  {
+    "id": "ui/prefabs/adv_section_select_ui.json/children/1/children/2/children/2/children/1/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_section_select_ui.json/children/1/children/2/children/3/children/0/children/0/children/1/children/2/components/0/m_text",
+    "ja": "効果発動",
+    "en": "Effect Activated"
+  },
+  {
+    "id": "ui/prefabs/adv_section_select_ui.json/children/1/children/2/children/3/children/0/children/0/children/1/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/adv_section_wrap_up_cell.json/children/0/components/0/m_text",
+    "ja": "エルザを足止めした",
+    "en": "Held Elsa Off"
+  },
+  {
+    "id": "ui/prefabs/adv_select_cell.json/children/0/children/0/children/10/children/0/children/1/components/0/m_text",
+    "ja": "新ストーリー公開",
+    "en": "New Story Available"
+  },
+  {
+    "id": "ui/prefabs/adv_select_cell.json/children/0/children/0/children/4/components/0/m_text",
+    "ja": "1章",
+    "en": "Chapter 1"
+  },
+  {
+    "id": "ui/prefabs/adv_select_cell.json/children/0/children/0/children/5/components/0/m_text",
+    "ja": "story",
+    "en": "story"
+  },
+  {
+    "id": "ui/prefabs/adv_select_cell.json/children/0/children/0/children/6/components/0/m_text",
+    "ja": "story",
+    "en": "story"
+  },
+  {
+    "id": "ui/prefabs/adv_select_cell.json/children/0/children/0/children/7/children/1/components/0/m_text",
+    "ja": "開放条件",
+    "en": "Unlock Requirements"
+  },
+  {
+    "id": "ui/prefabs/adv_select_cell.json/children/0/children/0/children/8/children/0/components/0/m_text",
+    "ja": "Complete",
+    "en": "Complete"
+  },
+  {
+    "id": "ui/prefabs/adv_select_cell.json/children/0/children/0/children/9/children/0/components/0/m_text",
+    "ja": "Clear",
+    "en": "Clear"
+  },
+  {
+    "id": "ui/prefabs/adv_select_ui.json/children/0/children/2/children/1/children/0/children/2/children/0/components/0/m_text",
+    "ja": "story",
+    "en": "story"
+  },
+  {
+    "id": "ui/prefabs/adv_select_ui.json/children/0/children/2/children/1/children/0/children/2/children/1/components/0/m_text",
+    "ja": "story",
+    "en": "story"
+  },
+  {
+    "id": "ui/prefabs/adv_select_ui.json/children/0/children/2/children/1/children/0/children/2/children/2/components/0/m_text",
+    "ja": "ゼロカラアガナウイセカイセイカツ",
+    "en": "Re:ZERO -Starting Life in Another World-"
+  },
+  {
+    "id": "ui/prefabs/adv_select_ui.json/children/0/children/2/children/1/children/0/children/2/children/3/components/0/m_text",
+    "ja": "この章のあらすじ的なものが\nここに入ってくれるようなイメージああああ\n最大で4行を想定しています。\nよろしくお願いします。",
+    "en": "This is where the chapter synopsis\ngoes, along with some sample text.\nIt has room for up to four lines.\nThank you."
+  },
+  {
+    "id": "ui/prefabs/adv_select_ui.json/children/0/children/2/children/1/children/0/children/2/children/4/components/0/m_text",
+    "ja": "クリアルート数\n",
+    "en": "Routes Cleared\n"
+  },
+  {
+    "id": "ui/prefabs/adv_select_ui.json/children/0/children/2/children/1/children/0/children/3/children/1/components/0/m_text",
+    "ja": "99/99",
+    "en": "99/99"
+  },
+  {
+    "id": "ui/prefabs/adv_select_ui.json/children/0/children/2/children/1/children/0/children/4/children/0/components/0/m_text",
+    "ja": "ストーリー追加",
+    "en": "Story Added"
+  },
+  {
+    "id": "ui/prefabs/adv_select_ui.json/children/0/children/2/children/3/children/0/components/0/m_text",
+    "ja": "記憶の扉",
+    "en": "Door of Memories"
+  },
+  {
+    "id": "ui/prefabs/adv_select_ui.json/children/0/children/2/children/4/children/0/children/0/children/1/children/0/components/0/m_text",
+    "ja": "イベント\n読み返し",
+    "en": "Event\nReplay"
+  },
+  {
+    "id": "ui/prefabs/adv_subaru_tell.json/children/0/children/1/children/2/children/1/components/0/m_text",
+    "ja": "ななもじのこと",
+    "en": "Seven letters"
+  },
+  {
+    "id": "ui/prefabs/adv_subaru_tell.json/children/0/children/1/children/4/children/0/children/1/components/0/m_text",
+    "ja": "既読",
+    "en": "Read"
+  },
+  {
+    "id": "ui/prefabs/adv_talk_log_cell.json/children/0/components/0/m_text",
+    "ja": "――ロム爺の立ち合いによる、スバルとエル\r",
+    "en": "With Old Man Rom mediating, Subaru and El"
+  },
+  {
+    "id": "ui/prefabs/adv_talk_log_cell.json/children/1/children/0/components/0/m_text",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "ui/prefabs/adv_talk_log_cell.json/children/1/children/1/components/0/m_text",
+    "ja": "やっぱり泥棒の一味だったのね！\r\n絶対逃さないんだからやっぱり泥棒の一味だ",
+    "en": "I knew you were with the thieves!\nI won't let you get away! I knew you were with the thieves."
+  },
+  {
+    "id": "ui/prefabs/adv_tell_chara.json/children/0/children/3/components/0/m_text",
+    "ja": "うんちゃらかんちゃらの人",
+    "en": "So-and-So"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_chara.json/children/0/children/4/components/0/m_text",
+    "ja": "せりふがいちぎょうにじゅうもじあとごもじ\nこれが\n3行",
+    "en": "The sample dialogue goes here.\nThis makes\nthree lines."
+  },
+  {
+    "id": "ui/prefabs/adv_tell_illiustration.json/children/0/children/3/components/0/m_text",
+    "ja": "うんちゃらかんちゃらの人",
+    "en": "So-and-So"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_illiustration.json/children/0/children/4/components/0/m_text",
+    "ja": "せりふがいちぎょうにじゅうもじあとごもじ\nこれが\n3行",
+    "en": "The sample dialogue goes here.\nThis makes\nthree lines."
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/0/children/0/children/0/children/0/components/0/m_text",
+    "ja": "20文字3行\n20文字3行\n20文字3行",
+    "en": "20 characters, 3 lines\n20 characters, 3 lines\n20 characters, 3 lines"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/0/children/0/children/0/children/1/children/1/components/0/m_text",
+    "ja": "選択報酬",
+    "en": "Choice Rewards"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/0/children/0/children/0/children/1/children/2/components/0/m_text",
+    "ja": "うんちゃらかんちゃらの鍵",
+    "en": "Such-and-Such Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "開放条件が未達成です",
+    "en": "Unlock requirements haven't been met."
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/2/children/0/children/0/components/0/m_text",
+    "ja": "入手方法",
+    "en": "How to Obtain"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/2/children/0/children/1/components/0/m_text",
+    "ja": "if:1-1-5で該当する選択肢を選択する",
+    "en": "Select the corresponding choice in if:1-1-5"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/2/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/3/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/4/children/0/children/0/components/0/m_text",
+    "ja": "入手方法",
+    "en": "How to Obtain"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/4/children/0/children/1/components/0/m_text",
+    "ja": "if:1-1-5で該当する選択肢を選択する",
+    "en": "Select the corresponding choice in if:1-1-5"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/4/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/4/children/1/children/0/components/0/m_text",
+    "ja": "入手方法",
+    "en": "How to Obtain"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/4/children/1/children/1/components/0/m_text",
+    "ja": "if:1-1-5で該当する選択肢を選択する",
+    "en": "Select the corresponding choice in if:1-1-5"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/4/children/1/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/5/children/0/children/0/components/0/m_text",
+    "ja": "入手方法",
+    "en": "How to Obtain"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/5/children/0/children/1/components/0/m_text",
+    "ja": "if:1-1-5で該当する選択肢を選択する",
+    "en": "Select the corresponding choice in if:1-1-5"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/5/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/5/children/1/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/6/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_l.json/children/0/children/1/children/0/children/6/children/1/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/0/children/0/children/0/children/0/components/0/m_text",
+    "ja": "20文字3行",
+    "en": "20 characters, 3 lines"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/0/children/0/children/0/children/1/children/1/components/0/m_text",
+    "ja": "選択報酬",
+    "en": "Choice Rewards"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/0/children/0/children/0/children/1/children/2/components/0/m_text",
+    "ja": "うんちゃらかんちゃらの鍵",
+    "en": "Such-and-Such Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "開放条件が未達成です",
+    "en": "Unlock requirements haven't been met."
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/2/children/0/children/0/components/0/m_text",
+    "ja": "入手方法",
+    "en": "How to Obtain"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/2/children/0/children/1/components/0/m_text",
+    "ja": "if:1-1-5で該当する選択肢を選択する",
+    "en": "Select the corresponding choice in if:1-1-5"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/2/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/3/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/4/children/0/children/0/components/0/m_text",
+    "ja": "入手方法",
+    "en": "How to Obtain"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/4/children/0/children/1/components/0/m_text",
+    "ja": "if:1-1-5で該当する選択肢を選択する",
+    "en": "Select the corresponding choice in if:1-1-5"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/4/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/4/children/1/children/0/components/0/m_text",
+    "ja": "入手方法",
+    "en": "How to Obtain"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/4/children/1/children/1/components/0/m_text",
+    "ja": "if:1-1-5で該当する選択肢を選択する",
+    "en": "Select the corresponding choice in if:1-1-5"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/4/children/1/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/5/children/0/children/0/components/0/m_text",
+    "ja": "入手方法",
+    "en": "How to Obtain"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/5/children/0/children/1/components/0/m_text",
+    "ja": "ここもこれくらいまで小さくなります。同様に14pt、以上に入れると表示しきれなくはなります。ご注意",
+    "en": "This text will shrink about this far, too. Be aware that it'll cut off if it doesn't fit at the 14 pt minimum."
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/5/children/0/components/0/m_text",
+    "ja": "こんなかんじで小っちゃくなっていきます。限界までいくとフォ",
+    "en": "The text gets smaller like this. Once it hits the limit, the fo"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/5/children/1/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/6/children/0/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_large_r.json/children/0/children/1/children/0/children/6/children/1/components/0/m_text",
+    "ja": "○○○○○の鍵を入手する",
+    "en": "Obtain the XXXXX Key"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_monster.json/children/0/children/3/components/0/m_text",
+    "ja": "うんちゃらかんちゃらの人",
+    "en": "So-and-So"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_monster.json/children/0/children/4/components/0/m_text",
+    "ja": "ああああああああああ",
+    "en": "Aaaaaaaaaa"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_monster_illiustration.json/children/0/children/3/components/0/m_text",
+    "ja": "うんちゃらかんちゃらの人",
+    "en": "So-and-So"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_monster_illiustration.json/children/0/children/4/components/0/m_text",
+    "ja": "ああああああああああ",
+    "en": "Aaaaaaaaaa"
+  },
+  {
+    "id": "ui/prefabs/adv_tell_system.json/children/0/children/2/components/0/m_text",
+    "ja": "情景描写などのメッセージ用ですあとごもじ\nこれが\n3行",
+    "en": "This space is for narration and scene descriptions.\nThis makes\nthree lines."
+  },
+  {
+    "id": "ui/prefabs/adv_unknown_cover_01.json/children/1/components/0/m_text",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "ui/prefabs/adv_unknown_cover_02.json/children/1/components/0/m_text",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "ui/prefabs/common_dialog.json/children/0/children/1/children/0/children/2/children/2/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/prefabs/common_dialog.json/children/0/children/1/children/0/children/2/children/2/children/1/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/prefabs/common_dialog.json/children/0/children/1/children/0/children/3/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/prefabs/home_main_btn_02.json/children/0/children/0/children/3/components/0/m_text",
+    "ja": "ストーリー",
+    "en": "Story"
+  },
+  {
+    "id": "ui/prefabs/home_main_btn_02.json/children/0/children/0/children/4/components/0/m_text",
+    "ja": "story",
+    "en": "story"
+  },
+  {
+    "id": "ui/prefabs/home_main_btn_02.json/children/0/children/0/children/5/children/1/components/0/m_text",
+    "ja": "新ストーリー公開",
+    "en": "New Story Available"
+  },
+  {
+    "id": "ui/prefabs/home_main_btn_02.json/children/0/children/0/children/7/children/1/components/0/m_text",
+    "ja": "追憶郷クエスト\n1-3をクリア",
+    "en": "Clear Realm of Recollection\nQuest 1-3"
+  },
+  {
+    "id": "ui/prefabs/home_main_btn_03.json/children/0/children/0/children/9/children/1/components/0/m_text",
+    "ja": "追憶郷クエスト\n1-3をクリア",
+    "en": "Clear Realm of Recollection\nQuest 1-3"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/0/children/0/children/0/children/0/children/0/children/9/children/1/components/0/m_text",
+    "ja": "追憶郷クエスト\n1-3をクリア",
+    "en": "Clear Realm of Recollection\nQuest 1-3"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/0/children/0/children/1/children/0/children/0/children/3/components/0/m_text",
+    "ja": "ストーリー",
+    "en": "Story"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/0/children/0/children/1/children/0/children/0/children/4/components/0/m_text",
+    "ja": "story",
+    "en": "story"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/0/children/0/children/1/children/0/children/0/children/5/children/1/components/0/m_text",
+    "ja": "新ストーリー公開",
+    "en": "New Story Available"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/0/children/0/children/1/children/0/children/0/children/7/children/1/components/0/m_text",
+    "ja": "追憶郷クエスト\n1-3をクリア",
+    "en": "Clear Realm of Recollection\nQuest 1-3"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/0/children/0/children/2/children/0/children/0/children/3/components/0/m_text",
+    "ja": "ストーリー",
+    "en": "Story"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/0/children/0/children/2/children/0/children/0/children/4/components/0/m_text",
+    "ja": "story",
+    "en": "story"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/0/children/0/children/2/children/0/children/0/children/5/children/1/components/0/m_text",
+    "ja": "新ストーリー公開",
+    "en": "New Story Available"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/0/children/0/children/2/children/0/children/0/children/7/children/1/components/0/m_text",
+    "ja": "追憶郷クエスト\n1-3をクリア",
+    "en": "Clear Realm of Recollection\nQuest 1-3"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/1/children/0/children/0/children/0/children/0/children/5/children/1/components/0/m_text",
+    "ja": "追憶郷クエスト\n1-3をクリア",
+    "en": "Clear Realm of Recollection\nQuest 1-3"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/1/children/0/children/1/children/0/children/0/children/5/children/1/components/0/m_text",
+    "ja": "追憶郷クエスト\n1-3をクリア",
+    "en": "Clear Realm of Recollection\nQuest 1-3"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/1/children/0/children/2/children/0/children/0/children/5/children/1/components/0/m_text",
+    "ja": "追憶郷クエスト\n1-3をクリア",
+    "en": "Clear Realm of Recollection\nQuest 1-3"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/2/children/0/children/0/children/0/children/1/children/0/children/0/children/0/children/0/children/6/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/2/children/0/children/0/children/0/children/1/children/0/children/0/children/0/children/1/children/2/components/0/m_text",
+    "ja": "スキル",
+    "en": "Skill"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/2/children/0/children/0/children/0/children/1/children/0/children/0/children/0/children/1/children/3/components/0/m_text",
+    "ja": "スキル",
+    "en": "Skill"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/2/children/0/children/0/children/0/children/1/children/0/children/0/children/0/children/1/children/6/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/2/children/0/children/0/children/0/children/1/children/0/children/0/children/0/children/2/children/2/components/0/m_text",
+    "ja": "スキル",
+    "en": "Skill"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/2/children/0/children/0/children/0/children/1/children/0/children/0/children/0/children/2/children/3/components/0/m_text",
+    "ja": "スキル",
+    "en": "Skill"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/2/children/0/children/0/children/0/children/1/children/0/children/0/children/0/children/2/children/6/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/2/children/0/children/0/children/0/children/1/children/0/children/0/children/0/children/3/children/6/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/3/children/0/children/0/children/0/children/4/children/0/children/0/children/0/children/0/children/6/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/3/children/0/children/0/children/0/children/4/children/0/children/0/children/0/children/1/children/2/components/0/m_text",
+    "ja": "スキル",
+    "en": "Skill"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/3/children/0/children/0/children/0/children/4/children/0/children/0/children/0/children/1/children/3/components/0/m_text",
+    "ja": "スキル",
+    "en": "Skill"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/3/children/0/children/0/children/0/children/4/children/0/children/0/children/0/children/1/children/6/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/3/children/0/children/0/children/0/children/4/children/0/children/0/children/0/children/2/children/2/components/0/m_text",
+    "ja": "スキル",
+    "en": "Skill"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/3/children/0/children/0/children/0/children/4/children/0/children/0/children/0/children/2/children/3/components/0/m_text",
+    "ja": "スキル",
+    "en": "Skill"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/3/children/0/children/0/children/0/children/4/children/0/children/0/children/0/children/2/children/6/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/3/children/0/children/0/children/0/children/4/children/0/children/0/children/0/children/3/children/2/components/0/m_text",
+    "ja": "詳細",
+    "en": "Details"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/3/children/0/children/0/children/0/children/4/children/0/children/0/children/0/children/3/children/3/components/0/m_text",
+    "ja": "詳細",
+    "en": "Details"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/3/children/0/children/0/children/0/children/4/children/0/children/0/children/0/children/3/children/6/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/4/children/1/children/0/children/1/children/1/children/2/children/0/components/0/m_text",
+    "ja": "9999999",
+    "en": "9999999"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/10/children/0/children/0/children/2/children/2/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/13/children/0/children/2/children/1/components/0/m_text",
+    "ja": "記憶の扉",
+    "en": "Door of Memories"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/13/children/0/children/3/children/1/components/0/m_text",
+    "ja": "記憶の扉",
+    "en": "Door of Memories"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/13/children/0/children/5/children/1/components/0/m_text",
+    "ja": "Clear",
+    "en": "Clear"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/7/children/0/children/1/children/2/components/0/m_text",
+    "ja": "MENU",
+    "en": "MENU"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/8/children/0/children/1/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/8/children/1/children/1/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/8/children/2/children/1/children/3/children/0/children/0/components/0/m_text",
+    "ja": "99",
+    "en": "99"
+  },
+  {
+    "id": "ui/prefabs/menu_btn.json/children/1/children/2/components/0/m_text",
+    "ja": "MENU",
+    "en": "MENU"
+  },
+  {
+    "id": "ui/prefabs/menu_dialog_ui.json/children/0/children/1/children/0/children/3/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/prefabs/menu_home_chara_cell.json/children/0/children/4/children/2/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "開放条件",
+    "en": "Unlock Requirements"
+  },
+  {
+    "id": "ui/prefabs/menu_option_drama_dialog_ui.json/children/0/children/1/children/0/children/2/children/2/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/0/children/0/children/1/children/10/components/0/m_text",
+    "ja": "10",
+    "en": "10"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/1/children/0/children/1/children/10/components/0/m_text",
+    "ja": "10",
+    "en": "10"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/2/children/0/children/1/children/10/components/0/m_text",
+    "ja": "10",
+    "en": "10"
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "id": "section/4011/line/109/msg_text",
+    "ja": "――王都いきと聞いて張り切るスバル。だ\nが、彼にとっては予想外のことに……",
+    "en": "—Subaru is raring to go when he hears about the trip to the capital. But he gets an unexpected answer..."
+  },
+  {
+    "id": "section/4011/line/110/msg_text",
+    "ja": "――ロズワール邸の廊下・昼",
+    "en": "—A corridor in Roswaal Manor, daytime"
+  },
+  {
+    "id": "section/4011/line/111/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/111/msg_text",
+    "ja": "エミリアたん、エミリアたん！",
+    "en": "Emilia-tan, Emilia-tan!"
+  },
+  {
+    "id": "section/4011/line/112/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/112/msg_text",
+    "ja": "エミリアたん！！",
+    "en": "Emilia-tan!!"
+  },
+  {
+    "id": "section/4011/line/113/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/113/msg_text",
+    "ja": "ど……どうしたの、スバル？\nそんなに慌てて……",
+    "en": "Wh-what is it, Subaru? What's the hurry?"
+  },
+  {
+    "id": "section/4011/line/113/option/0/msg_quote",
+    "ja": "王都にいくんだろ？\n俺もついていくから",
+    "en": "You're going to the capital, right? I'm coming too."
+  },
+  {
+    "id": "section/4011/line/113/option/0/msg_quote_subject",
+    "ja": "王都について",
+    "en": "Bring up the capital"
+  },
+  {
+    "id": "section/4011/line/113/option/1/msg_quote",
+    "ja": "聞いたぞ、王都にいくんだろ！\nだったら俺も一緒に！\nお願い！　連れてって！",
+    "en": "I heard you're going to the capital! I want to come too! Please take me with you!"
+  },
+  {
+    "id": "section/4011/line/113/option/1/msg_quote_subject",
+    "ja": "王都にいきたい",
+    "en": "Ask to come along"
+  },
+  {
+    "id": "section/4011/line/114/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/114/msg_text",
+    "ja": "あのね、遊びにいくわけじゃないの。\n大事な呼び出しがあって……",
+    "en": "Listen, this isn't a trip for fun. I've been summoned on important business..."
+  },
+  {
+    "id": "section/4011/line/115/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/115/msg_text",
+    "ja": "大事なことなら、なおさらだ。\n王選絡みなんだろ？",
+    "en": "All the more reason to take me if it's important. It's about the Royal Selection, right?"
+  },
+  {
+    "id": "section/4011/line/116/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/116/msg_text",
+    "ja": "俺はエミリアたんの助けになりてぇんだ。\n頼むっ！",
+    "en": "I want to help you, Emilia-tan. Please!"
+  },
+  {
+    "id": "section/4011/line/117/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/117/msg_text",
+    "ja": "でも……",
+    "en": "But..."
+  },
+  {
+    "id": "section/4011/line/118/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4011/line/118/msg_text",
+    "ja": "よろしいのではないでしょうか",
+    "en": "Would it be all right to let him come?"
+  },
+  {
+    "id": "section/4011/line/119/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4011/line/119/msg_text",
+    "ja": "王都にはスバルくんがお世話になった方々も\nいらっしゃるみたいですし",
+    "en": "It sounds like there are people in the capital who helped you before, Subaru."
+  },
+  {
+    "id": "section/4011/line/120/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4011/line/120/msg_text",
+    "ja": "この機会にお礼に伺うのも\nよいかと思いますが……",
+    "en": "This might be a good chance for you to go and thank them."
+  },
+  {
+    "id": "section/4011/line/121/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/121/msg_text",
+    "ja": "うし、ナイスアシスト、レム！",
+    "en": "Yes! Nice assist, Rem!"
+  },
+  {
+    "id": "section/4011/line/121/option/0/msg_quote",
+    "ja": "レム、レーム、こっちゃこい",
+    "en": "Rem, Ree-em, come here a second."
+  },
+  {
+    "id": "section/4011/line/121/option/0/msg_quote_subject",
+    "ja": "頭を撫でる",
+    "en": "Pat her head"
+  },
+  {
+    "id": "section/4011/line/121/option/1/msg_quote",
+    "ja": "さすがだレム！　お前は最高に\n頼れるメイドだぜ",
+    "en": "I knew I could count on you, Rem! You're the most dependable maid there is."
+  },
+  {
+    "id": "section/4011/line/121/option/1/msg_quote_subject",
+    "ja": "褒める",
+    "en": "Praise her"
+  },
+  {
+    "id": "section/4011/line/122/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4011/line/122/msg_text",
+    "ja": "えへへ……",
+    "en": "Heehee..."
+  },
+  {
+    "id": "section/4011/line/123/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/123/msg_text",
+    "ja": "そうなんだよ、王都には\n世話になった奴らがいっぱいいる。\n顔見せて安心させてやらねぇと",
+    "en": "That's right. Lots of people in the capital helped me out. I should show my face so they know I'm okay."
+  },
+  {
+    "id": "section/4011/line/124/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/124/msg_text",
+    "ja": "だけど、スバル……",
+    "en": "But, Subaru..."
+  },
+  {
+    "id": "section/4011/line/125/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4011/line/125/msg_text",
+    "ja": "いーぃんじゃないですか？\n王選云々というのとは別のお話で",
+    "en": "I don't see why not. Separate from the matter of the Royal Selection, of course."
+  },
+  {
+    "id": "section/4011/line/126/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4011/line/126/msg_text",
+    "ja": "スバルくんが王都に行くのは、お礼参りと\nそれに治療目的ってことでねーぇ",
+    "en": "Subaru can go to the capital to pay some thank-you visits. And to receive treatment."
+  },
+  {
+    "id": "section/4011/line/127/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/127/msg_text",
+    "ja": "は？　治療？\n俺の何を？",
+    "en": "Huh? Treatment? For what?"
+  },
+  {
+    "id": "section/4011/line/128/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4011/line/128/msg_text",
+    "ja": "魔獣との戦いで\n枯渇したゲートを酷使したかーぁらね。\nその傷の治療の話だよ",
+    "en": "You pushed your Gate beyond its limits when it ran dry fighting the mabeasts, you see. I'm talking about treating the damage."
+  },
+  {
+    "id": "section/4011/line/129/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4011/line/129/msg_text",
+    "ja": "スバルくんは\nさっきの使者には会ったかな？",
+    "en": "Did you meet the envoy earlier, Subaru?"
+  },
+  {
+    "id": "section/4011/line/130/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/130/msg_text",
+    "ja": "あのネコミミぶりっ子か？",
+    "en": "The one playing up the cute cat ears?"
+  },
+  {
+    "id": "section/4011/line/131/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4011/line/131/msg_text",
+    "ja": "ああ見えて、王都でもとびっきり優秀な\n水の魔法――治療魔法の使い手でねーぇ",
+    "en": "Believe it or not, that is one of the most talented practitioners of water magic in the capital. Healing magic, in particular."
+  },
+  {
+    "id": "section/4011/line/132/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4011/line/132/msg_text",
+    "ja": "癖のある子だから、\n協力を取り付けるのには\nエミリア様も苦労されたんだよーぉ？",
+    "en": "Quite a personality, too. Lady Emilia went to some trouble to secure that cooperation, you knooow."
+  },
+  {
+    "id": "section/4011/line/133/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/133/msg_text",
+    "ja": "ちょっとロズワール！　それは……",
+    "en": "Roswaal! That's..."
+  },
+  {
+    "id": "section/4011/line/134/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/134/msg_text",
+    "ja": "……エミリアたん、マジで？\n俺のために！？",
+    "en": "...Emilia-tan, really? You did that for me?!"
+  },
+  {
+    "id": "section/4011/line/135/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/135/msg_text",
+    "ja": "だ、だって、スバルの体が治らないのは\n私のせいでもあるもん",
+    "en": "W-well, it's partly my fault that you still haven't recovered, Subaru."
+  },
+  {
+    "id": "section/4011/line/136/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/136/msg_text",
+    "ja": "だから、これは恩返しっていうか\n損失に対する正当な補填なの！",
+    "en": "So it's a way to repay you. Fair compensation for your losses, that's all!"
+  },
+  {
+    "id": "section/4011/line/137/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/137/msg_text",
+    "ja": "なんか照れ隠しが一周回って、\nありがたみの減る表現になってね？",
+    "en": "Are you trying so hard to hide your embarrassment that you've come full circle and made it sound like a business deal?"
+  },
+  {
+    "id": "section/4011/line/138/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4011/line/138/msg_text",
+    "ja": "そーぉれじゃ、話はまとまったね",
+    "en": "Weeell, that's settled, then."
+  },
+  {
+    "id": "section/4011/line/139/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4011/line/139/msg_text",
+    "ja": "スバルくんも王都行きに同行。\n出発は明後日の朝。\nそれでいいかい？",
+    "en": "Subaru will join us for the trip to the capital. We'll leave the morning after tomorrow. Does that suit you?"
+  },
+  {
+    "id": "section/4011/line/140/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/140/msg_text",
+    "ja": "異議なーし！！",
+    "en": "No objections here!!"
+  },
+  {
+    "id": "section/4011/line/141/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/141/msg_text",
+    "ja": "スバル。あくまでも治療のため\nなんだからね。わかってる？",
+    "en": "Subaru, you're coming for treatment. You do understand that, right?"
+  },
+  {
+    "id": "section/4011/line/142/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/142/msg_text",
+    "ja": "わかってるわかってる！\n俺の活躍に期待しててくれ！",
+    "en": "I know, I know! Just wait till you see me in action!"
+  },
+  {
+    "id": "section/4011/line/143/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/143/msg_text",
+    "ja": "もう……わかってなさそう",
+    "en": "Oh, Subaru... I don't think you've understood at all."
+  },
+  {
+    "id": "section/4011/line/144/msg_text",
+    "ja": "――同時刻。",
+    "en": "—Meanwhile."
+  },
+  {
+    "id": "section/4011/line/145/msg_text",
+    "ja": "使者たちは、その任を果たし\n竜車にて、王都へと引き返していた。",
+    "en": "Having delivered the message, the envoys were on their way back to the capital by dragon carriage."
+  },
+  {
+    "id": "section/4011/line/146/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/4011/line/146/msg_text",
+    "ja": "でもでも、ヴィル爺があの子と\nお話してたのが意外だったかなーって",
+    "en": "Still, I didn't expect to find you chatting with that boy, Old Man Wil."
+  },
+  {
+    "id": "section/4011/line/147/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/4011/line/147/msg_text",
+    "ja": "人と話すより、\nぶった斬っちゃう方が好きなのに",
+    "en": "You usually like cutting people down better than talking to them."
+  },
+  {
+    "id": "section/4011/line/148/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/148/msg_text",
+    "ja": "ひどい誤解ですな",
+    "en": "That is a dreadful misunderstanding."
+  },
+  {
+    "id": "section/4011/line/149/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/149/msg_text",
+    "ja": "ただ、あの少年の目が、少しばかり\n気になっただけのことです",
+    "en": "It is simply that the boy's eyes caught my attention."
+  },
+  {
+    "id": "section/4011/line/150/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/4011/line/150/msg_text",
+    "ja": "――？　目がどうかしたの？",
+    "en": "—Hm? What's wrong with his eyes?"
+  },
+  {
+    "id": "section/4011/line/151/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/151/msg_text",
+    "ja": "あれは……\n何度か死域に踏み込んだものの目です",
+    "en": "Those are the eyes of someone who has come close to death several times."
+  },
+  {
+    "id": "section/4011/line/152/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/152/msg_text",
+    "ja": "ああした目をしたものは珍しい。\n如何なる経験をすれば、あんな目になるのか",
+    "en": "It is rare to see such eyes. I wonder what he must have gone through to get them."
+  },
+  {
+    "id": "section/4011/line/153/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/4011/line/153/msg_text",
+    "ja": "ふーん、よくわかんにゃい\nでも――",
+    "en": "Hmm, I don't really get it. Still..."
+  },
+  {
+    "id": "section/4011/line/154/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/4011/line/154/msg_text",
+    "ja": "『剣鬼』\nヴィルヘルム・ヴァン・アストレアが\nそこまで言うんだから",
+    "en": "If the Sword Demon himself, Wilhelm van Astrea, says that much..."
+  },
+  {
+    "id": "section/4011/line/155/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/4011/line/155/msg_text",
+    "ja": "きっと平坦な道は歩けないよね、\nあの子……",
+    "en": "I don't think that boy's got an easy road ahead of him..."
+  },
+  {
+    "id": "section/4011/line/156/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4011/line/156/msg_text",
+    "ja": "はい、今後も頼れる万能メイド、\nスバルくんのレムにお任せください",
+    "en": "Yes. Rem is your dependable, all-purpose maid, Subaru. You can always leave things to me."
+  },
+  {
+    "id": "section/4011/line/157/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/157/msg_text",
+    "ja": "そう、大事なことなの",
+    "en": "Yes, it's important."
+  },
+  {
+    "id": "section/4011/line/158/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/158/msg_text",
+    "ja": "わかってる。王選絡みなんだろ？\n国を揺るがす一大事なのは承知してるって",
+    "en": "I know. It's about the Royal Selection, right? I know this is the kind of thing that can shake the whole country."
+  },
+  {
+    "id": "section/4011/line/159/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/159/msg_text",
+    "ja": "でーも、その上でお願い！\n連れてって！",
+    "en": "Buuut, knowing all that, I'm asking anyway! Please take me with you!"
+  },
+  {
+    "id": "section/4011/line/160/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/160/msg_text",
+    "ja": "でも……",
+    "en": "But..."
+  },
+  {
+    "id": "section/4011/line/161/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4011/line/161/msg_text",
+    "ja": "あ、わーぁたしのことは気になさらず。\n御心のまま選ばれるのが\nよろしいかと",
+    "en": "Oh, don't mind me. I think you should decide as you see fit, my lady."
+  },
+  {
+    "id": "section/4011/line/162/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/162/msg_text",
+    "ja": "だけど……",
+    "en": "But even so..."
+  },
+  {
+    "id": "section/4011/line/163/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4011/line/163/msg_text",
+    "ja": "ほーぉらね？",
+    "en": "You see?"
+  },
+  {
+    "id": "section/4011/line/164/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/164/msg_text",
+    "ja": "そうね……",
+    "en": "I suppose so..."
+  },
+  {
+    "id": "section/4011/line/185/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/185/msg_text",
+    "ja": "あのね、スバル。\n遊びにいくわけじゃないの。\n大事な呼び出しがあって……",
+    "en": "Listen, Subaru, this isn't a trip for fun. I've been summoned on important business..."
+  },
+  {
+    "id": "section/4011/scene/30/name",
+    "ja": "王都にいこう",
+    "en": "Let's Go to the Capital"
+  },
+  {
+    "id": "section/4011/scene/30/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

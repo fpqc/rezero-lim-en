@@ -1,0 +1,942 @@
+[
+  {
+    "id": "section/913006/line/1/msg_text",
+    "ja": "――クルシュに振られたクラーラ。彼女の、\n想いのいき着く場所とは……",
+    "en": "Crusch has turned Clara down. Where will Clara's feelings take her now?"
+  },
+  {
+    "id": "section/913006/line/10/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913006/line/10/msg_text",
+    "ja": "クルシュ様しか、\n降りてこない……？",
+    "en": "Only Lady Crusch is getting off...?"
+  },
+  {
+    "id": "section/913006/line/11/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/913006/line/11/msg_text",
+    "ja": "それって、どういうことなの……？",
+    "en": "What does that mean...?"
+  },
+  {
+    "id": "section/913006/line/12/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/12/msg_text",
+    "ja": "すまない。このようなことを頼める立場では\nないことは重々承知の上で、\nクラーラ・マロンタールのことを頼めるか？",
+    "en": "Forgive me. I know full well I've no right to ask this, but will you look after Clara Marontale?"
+  },
+  {
+    "id": "section/913006/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913006/line/13/msg_text",
+    "ja": "クルシュさん……",
+    "en": "Crusch..."
+  },
+  {
+    "id": "section/913006/line/14/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/14/msg_text",
+    "ja": "私は、今日はもう帰った方がいいだろう。\n礼はまた後日にさせてくれ",
+    "en": "It would be best if I left for today. Allow me to thank you properly another time."
+  },
+  {
+    "id": "section/913006/line/15/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/913006/line/15/msg_text",
+    "ja": "クルシュさん……",
+    "en": "Crusch..."
+  },
+  {
+    "id": "section/913006/line/17/msg_text",
+    "ja": "クルシュは目配せをして、その場を去る。",
+    "en": "Crusch gave them a meaningful look and left."
+  },
+  {
+    "id": "section/913006/line/18/msg_text",
+    "ja": "観覧車は回っている。\nクラーラは、降りてこない。",
+    "en": "The Ferris wheel kept turning. Clara didn't get off."
+  },
+  {
+    "id": "section/913006/line/19/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913006/line/19/msg_text",
+    "ja": "ベティーがいくかしら",
+    "en": "Betty will go, I suppose."
+  },
+  {
+    "id": "section/913006/line/2/msg_text",
+    "ja": "――パックーランド・夕刻",
+    "en": "Puckoo Land, evening"
+  },
+  {
+    "id": "section/913006/line/20/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913006/line/20/msg_text",
+    "ja": "ベアトリス様……なら、レムも",
+    "en": "Lady Beatrice... Then Rem will come too."
+  },
+  {
+    "id": "section/913006/line/21/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/913006/line/21/msg_text",
+    "ja": "大人数でいってどうにかなるものでも\nないと思うわ。ここは、任せましょう",
+    "en": "I doubt sending a crowd will help. Let's leave this to her."
+  },
+  {
+    "id": "section/913006/line/22/msg_text",
+    "ja": "クラーラが乗ったゴンドラの扉が閉まる\n直前に、ベアトリスはその中に滑り込んだ。",
+    "en": "Just before the door of Clara's gondola closed, Beatrice slipped inside."
+  },
+  {
+    "id": "section/913006/line/23/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/913006/line/23/msg_text",
+    "ja": "ベアトリス、大丈夫かしら",
+    "en": "Will Beatrice be all right?"
+  },
+  {
+    "id": "section/913006/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913006/line/24/msg_text",
+    "ja": "ベア子……頼むぜ……！",
+    "en": "We're counting on you, Beako...!"
+  },
+  {
+    "id": "section/913006/line/25/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913006/line/25/msg_text",
+    "ja": "――ベアトリス、ちゃん",
+    "en": "Miss... Beatrice..."
+  },
+  {
+    "id": "section/913006/line/25946/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/25946/msg_text",
+    "ja": "――――。",
+    "en": "..."
+  },
+  {
+    "id": "section/913006/line/26/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913006/line/26/msg_text",
+    "ja": "約束通り、骨の一本くらい、\n拾いにきてやったのよ",
+    "en": "Betty came to pick up a bone, just like she promised, in fact."
+  },
+  {
+    "id": "section/913006/line/27/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913006/line/27/msg_text",
+    "ja": "わたくし……わたくし、\nクルシュ様に……",
+    "en": "I... Lady Crusch, she..."
+  },
+  {
+    "id": "section/913006/line/28/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913006/line/28/msg_text",
+    "ja": "皆まで言わなくても、\nわかっているかしら",
+    "en": "You don't have to say it all. Betty understands, I suppose."
+  },
+  {
+    "id": "section/913006/line/29/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913006/line/29/msg_text",
+    "ja": "でも……あんなに皆さまに、\nご迷惑をおかけして……",
+    "en": "But after all the trouble I put everyone through..."
+  },
+  {
+    "id": "section/913006/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913006/line/3/msg_text",
+    "ja": "二人が乗ったゴンドラが、\nそろそろ下りてくるな……",
+    "en": "Their gondola's about to come down..."
+  },
+  {
+    "id": "section/913006/line/30/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913006/line/30/msg_text",
+    "ja": "自分が、情けないですわ……",
+    "en": "I feel pathetic..."
+  },
+  {
+    "id": "section/913006/line/31/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913006/line/31/msg_text",
+    "ja": "情けない、なんてことはないのよ",
+    "en": "There is nothing pathetic about it, in fact."
+  },
+  {
+    "id": "section/913006/line/32/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913006/line/32/msg_text",
+    "ja": "お前は、ちゃんと自分の気持ちに向き合って\n伝えるべき言葉を、\n伝えるべき相手に言ったかしら",
+    "en": "You faced what you were feeling and said what you had to say to the person who needed to hear it, I suppose."
+  },
+  {
+    "id": "section/913006/line/33/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913006/line/33/msg_text",
+    "ja": "それだけで、ベティーには\n眩しく見えるくらい、立派なのよ",
+    "en": "That alone is so admirable Betty finds it dazzling, in fact."
+  },
+  {
+    "id": "section/913006/line/33542/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/33542/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/913006/line/34/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913006/line/34/msg_text",
+    "ja": "そんなお前を情けないなんて\n後ろ指差す奴がいたら、\nベティーが懲らしめてやるかしら",
+    "en": "If anyone points a finger and calls you pathetic for that, Betty will teach them a lesson, I suppose."
+  },
+  {
+    "id": "section/913006/line/35/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913006/line/35/msg_text",
+    "ja": "ベアトリスちゃん……",
+    "en": "Miss Beatrice..."
+  },
+  {
+    "id": "section/913006/line/36/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913006/line/36/msg_text",
+    "ja": "ベティーは、今のお前の悲しみを\nわかってはやれないのよ",
+    "en": "Betty can't truly understand how sad you are right now, in fact."
+  },
+  {
+    "id": "section/913006/line/37/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913006/line/37/msg_text",
+    "ja": "ホロゥ屋敷では\nお前を慰めてやれると言ったけど……\nベティーにはそんなこと、できないかしら",
+    "en": "In the Hollow Mansion, Betty said she could console you. But she can't do anything like that, I suppose."
+  },
+  {
+    "id": "section/913006/line/38/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913006/line/38/msg_text",
+    "ja": "だから、もしかして、ここにいるべきなのは\nべティーではないかもしれない。\n……そんな風にも、考えたのよ",
+    "en": "So Betty wondered... maybe she isn't the person who should be here, in fact."
+  },
+  {
+    "id": "section/913006/line/39/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913006/line/39/msg_text",
+    "ja": "でも……泣いているお前の傍に、\nいてやるくらいはできるかしら",
+    "en": "But Betty can at least sit beside you while you cry, I suppose."
+  },
+  {
+    "id": "section/913006/line/4/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913006/line/4/msg_text",
+    "ja": "クラーラ様は、\nうまく告白できたんでしょうか……",
+    "en": "I wonder if Lady Clara managed to tell her how she felt..."
+  },
+  {
+    "id": "section/913006/line/40/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913006/line/40/msg_text",
+    "ja": "ベアトリスちゃん……\nふえぇ、ベアトリスちゃぁん……！",
+    "en": "Miss Beatrice... Oh, Miss Beatrice!"
+  },
+  {
+    "id": "section/913006/line/41/msg_text",
+    "ja": "ベアトリスの胸に顔を押し付けて、\nクラーラは泣いた。",
+    "en": "Clara buried her face in Beatrice's chest and cried."
+  },
+  {
+    "id": "section/913006/line/42/msg_text",
+    "ja": "ベアトリスはクラーラを受け止めながら、\n窓の外に広がる\n夕暮れ時のパックーランドを見つめる。",
+    "en": "Holding Clara, Beatrice gazed out the window at Puckoo Land in the twilight."
+  },
+  {
+    "id": "section/913006/line/43/msg_text",
+    "ja": "ろくでもないアトラクションばかりだと\n思っていたけれど、\nこの観覧車は悪くない――そう思った。",
+    "en": "She'd thought every attraction here was awful, but the Ferris wheel, she decided, wasn't so bad."
+  },
+  {
+    "id": "section/913006/line/44/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913006/line/44/msg_text",
+    "ja": "泣きたいだけ、泣けばいいのよ",
+    "en": "Cry all you need to, in fact."
+  },
+  {
+    "id": "section/913006/line/45/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913006/line/45/msg_text",
+    "ja": "お前が泣き止むまで、\nこの観覧車は回っていてくれるかしら",
+    "en": "This Ferris wheel will keep turning until you're done, I suppose."
+  },
+  {
+    "id": "section/913006/line/46/msg_character",
+    "ja": "パックーニャンコ",
+    "en": "Puckoo Kitty"
+  },
+  {
+    "id": "section/913006/line/46/msg_text",
+    "ja": "モフ、モフ……！",
+    "en": "Fluff, fluff...!"
+  },
+  {
+    "id": "section/913006/line/47/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/47/msg_text",
+    "ja": "で、いつまでそうしているつもりだ？",
+    "en": "How long do you intend to keep that up?"
+  },
+  {
+    "id": "section/913006/line/48/msg_character",
+    "ja": "パックーニャンコ",
+    "en": "Puckoo Kitty"
+  },
+  {
+    "id": "section/913006/line/48/msg_text",
+    "ja": "モフ……！",
+    "en": "Fluff...!"
+  },
+  {
+    "id": "section/913006/line/49/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/49/msg_text",
+    "ja": "まさか、私の目を誤魔化せるとでも\n思っていたのか――フェリス？",
+    "en": "You didn't think you could fool me, did you, Ferris?"
+  },
+  {
+    "id": "section/913006/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913006/line/5/msg_text",
+    "ja": "祈るしかないな……人事を尽くした、\nとは……言えないかもしれないけど",
+    "en": "All we can do is hope... I can't exactly say we did everything we could."
+  },
+  {
+    "id": "section/913006/line/50/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/50/msg_text",
+    "ja": "ありゃりゃ。\n――どこの段階でわかっちゃいました？",
+    "en": "Uh-oh. When did you figure it out?"
+  },
+  {
+    "id": "section/913006/line/51/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/51/msg_text",
+    "ja": "最初からだ。チリューゴーラウンドで\nエミリアと一緒に乗るところから\n中に入っていただろう",
+    "en": "From the very start. You were already inside the costume when you rode the Dragon-Go-Round with Emilia."
+  },
+  {
+    "id": "section/913006/line/52/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/52/msg_text",
+    "ja": "う……ホントに全部お見通しって\nわけですネ",
+    "en": "Urgh... You really did see everything."
+  },
+  {
+    "id": "section/913006/line/52617/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913006/line/52617/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/913006/line/53/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/53/msg_text",
+    "ja": "わざわざ伝令まで雇って、\nクルシュ様に嘘をついたのに……",
+    "en": "Even after I went to the trouble of hiring a messenger to lie to you, Lady Crusch..."
+  },
+  {
+    "id": "section/913006/line/54/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/54/msg_text",
+    "ja": "その時点で何かあるのではないかと\n踏んではいたがな……",
+    "en": "I suspected then that you were up to something..."
+  },
+  {
+    "id": "section/913006/line/55/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/55/msg_text",
+    "ja": "何故、こんなことをしていたんだ？",
+    "en": "Why did you do all this?"
+  },
+  {
+    "id": "section/913006/line/56/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/56/msg_text",
+    "ja": "それは……あの子が本気で\nクルシュ様のことを好きにゃんだって\nわかっちゃってたから……ですかネ",
+    "en": "Well... I suppose it was because I could tell that girl really did love you, Lady Crusch. That's why, meow."
+  },
+  {
+    "id": "section/913006/line/57/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/57/msg_text",
+    "ja": "別にこそこそする必要はないだろう。\n私に嘘までついた理由はなんだ？",
+    "en": "There was no need to sneak about, surely. Why go to the trouble of lying to me?"
+  },
+  {
+    "id": "section/913006/line/59/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/59/msg_text",
+    "ja": "それは複雑な乙女心ってヤツですよぅ！",
+    "en": "Because a maiden's heart is complicated, that's why!"
+  },
+  {
+    "id": "section/913006/line/6/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913006/line/6/msg_text",
+    "ja": "大丈夫かしら。\nベティーはあれと約束したのよ",
+    "en": "It'll be all right, I suppose. Betty made her a promise."
+  },
+  {
+    "id": "section/913006/line/60/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/60/msg_text",
+    "ja": "エミリア様だけならともかく、スバルきゅん\nたちの目の前でフェリちゃんがクルシュ様を\n好きな女の子の応援にゃんてしてたら",
+    "en": "If Lady Emilia were the only one there, sure, but if Subaru and his friends saw Ferris helping a girl who loves you..."
+  },
+  {
+    "id": "section/913006/line/61/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/61/msg_text",
+    "ja": "にゃーんか変な勘繰りされるに\n決まってますし！",
+    "en": "...who knyows what weird ideas they'd get!"
+  },
+  {
+    "id": "section/913006/line/62/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/62/msg_text",
+    "ja": "――乙女心とは、難しいのだな",
+    "en": "A maiden's heart is a difficult thing, then."
+  },
+  {
+    "id": "section/913006/line/63/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/63/msg_text",
+    "ja": "そうです！\n乙女心は複雑にゃんです！",
+    "en": "Yes! A maiden's heart is very complicated, meow!"
+  },
+  {
+    "id": "section/913006/line/64/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/64/msg_text",
+    "ja": "なるほどな……ところで、私が\nクラーラ・マロンタールの告白を聞いて",
+    "en": "I see. Now, suppose that when I heard Clara Marontale's confession..."
+  },
+  {
+    "id": "section/913006/line/65/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/65/msg_text",
+    "ja": "少し気持ちが揺らぎそうになったと言ったら\nその複雑な乙女心はどうなる？",
+    "en": "...my resolve nearly wavered. What would that complicated maiden's heart of yours say?"
+  },
+  {
+    "id": "section/913006/line/66/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/66/msg_text",
+    "ja": "嫉妬します！",
+    "en": "I'd be jealous!"
+  },
+  {
+    "id": "section/913006/line/67/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/67/msg_text",
+    "ja": "――でも、そんなわけにゃいです",
+    "en": "But that's impawssible."
+  },
+  {
+    "id": "section/913006/line/68/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/68/msg_text",
+    "ja": "――。\nああ、そうだな。お前の言う通りだ",
+    "en": "Yes. You're right about that."
+  },
+  {
+    "id": "section/913006/line/69/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/69/msg_text",
+    "ja": "私は、止まるわけにはいかない。\n今日の日のことで\n心を揺り動かされてはならないんだ……",
+    "en": "I cannot stop here. I mustn't waver over what happened today..."
+  },
+  {
+    "id": "section/913006/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913006/line/7/msg_text",
+    "ja": "ベア子……",
+    "en": "Beako..."
+  },
+  {
+    "id": "section/913006/line/70/msg_text",
+    "ja": "クルシュとフェリスを乗せた竜車が、\nルグニカパックーランドを後にする。",
+    "en": "The dragon carriage bearing Crusch and Ferris left Lugunica Puckoo Land behind."
+  },
+  {
+    "id": "section/913006/line/71/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/71/msg_text",
+    "ja": "ルグニカパックーランド……\n悪くない休日ではあったな",
+    "en": "Lugunica Puckoo Land... It wasn't a bad way to spend a day off."
+  },
+  {
+    "id": "section/913006/line/72/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/72/msg_text",
+    "ja": "また機会があったら、きたいですか？",
+    "en": "Would you like to come back if you get the chance?"
+  },
+  {
+    "id": "section/913006/line/73/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/73/msg_text",
+    "ja": "もっと色々見てみたいという気はするが、\nしばらくは無理だろうな……",
+    "en": "I would like to see more of it, but I doubt I'll have the time for a while."
+  },
+  {
+    "id": "section/913006/line/74/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/74/msg_text",
+    "ja": "また、明日から忙しくなる……。\n領地の視察、領主たちとの謁見、\n夜は誰かの舞踏会があったな",
+    "en": "Things get busy again tomorrow. An inspection of the domain, audiences with the lords, and someone's ball in the evening."
+  },
+  {
+    "id": "section/913006/line/75/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/75/msg_text",
+    "ja": "サウェンジ侯爵主催の舞踏会ですネ",
+    "en": "The ball hosted by Marquess Sawenge."
+  },
+  {
+    "id": "section/913006/line/76/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/76/msg_text",
+    "ja": "そうだった……あまり気の進まぬ相手故、\n忘れてしまっていた",
+    "en": "That's right. I'd forgotten. I'm in no hurry to see him."
+  },
+  {
+    "id": "section/913006/line/77/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/77/msg_text",
+    "ja": "そういえばクルシュ様。\nサウェンジ侯爵について、\n一つお耳に入れておきたいことが",
+    "en": "On that subject, Lady Crusch, there's something about Marquess Sawenge you ought to know."
+  },
+  {
+    "id": "section/913006/line/78/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/78/msg_text",
+    "ja": "クラーラ・マロンタール様は\n近くサウェンジ侯爵のご子息と\n婚約を結ぶ予定です",
+    "en": "Lady Clara Marontale is expected to become engaged to his son soon."
+  },
+  {
+    "id": "section/913006/line/79/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/79/msg_text",
+    "ja": "そうか……今さら、私が何か口を出す\n筋合いではないように思うが……",
+    "en": "I see. I doubt it's any of my business at this point..."
+  },
+  {
+    "id": "section/913006/line/8/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/913006/line/8/msg_text",
+    "ja": "クルシュ様たちが乗ったゴンドラが\n着いたわ",
+    "en": "Lady Crusch's gondola is here."
+  },
+  {
+    "id": "section/913006/line/80/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/80/msg_text",
+    "ja": "いーえ、そのことがあったから、\nクルシュ様は今日ここにくることに\nにゃったんだと思いますよ",
+    "en": "Oh, but that engagement is why you ended up here today in the first place, Lady Crusch."
+  },
+  {
+    "id": "section/913006/line/81/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/81/msg_text",
+    "ja": "なるほどな……そういうことか",
+    "en": "I see. So that's what it was."
+  },
+  {
+    "id": "section/913006/line/82/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/82/msg_text",
+    "ja": "フェリちゃんとしては、これも何かの縁だし\nちょぴっとくらいお節介を焼いても\nいいんじゃにゃいかなって思うんですが",
+    "en": "Ferris thinks it's fate our paths crossed like this. Maybe it wouldn't hurt to meddle just a tiny bit, meow."
+  },
+  {
+    "id": "section/913006/line/83/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/83/msg_text",
+    "ja": "何かの縁なわけはあるまい。\nフェリス、わかっていて予定に入れたな？",
+    "en": "It was hardly fate. Ferris, you put that appointment on the schedule knowing full well, didn't you?"
+  },
+  {
+    "id": "section/913006/line/84/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/84/msg_text",
+    "ja": "さて、何のことでしょう？",
+    "en": "Now, whatever could you mean?"
+  },
+  {
+    "id": "section/913006/line/84329/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913006/line/84329/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/913006/line/85/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/85/msg_text",
+    "ja": "問題がある相手なのか？",
+    "en": "Is there something wrong with the man?"
+  },
+  {
+    "id": "section/913006/line/86/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/86/msg_text",
+    "ja": "確実に言えることはお父君の地位を継げる\n器ではにゃいこと、でしょうか",
+    "en": "Well, I can say with certainty that he's hardly fit to inherit his father's title."
+  },
+  {
+    "id": "section/913006/line/87/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/87/msg_text",
+    "ja": "――わかった。\n明日、少し探りを入れてみよう",
+    "en": "Very well. I'll make some discreet inquiries tomorrow."
+  },
+  {
+    "id": "section/913006/line/87492/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/87492/msg_text",
+    "ja": "――ふう",
+    "en": "Phew..."
+  },
+  {
+    "id": "section/913006/line/88/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/88/msg_text",
+    "ja": "クルシュ様ならそう言ってくれるって、\nフェリちゃんは信じてました",
+    "en": "Ferris knew you'd say that, Lady Crusch."
+  },
+  {
+    "id": "section/913006/line/89/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/89/msg_text",
+    "ja": "時にフェリス、私はお前にまだ、\n嘘をついた罰を与えていなかったな",
+    "en": "By the way, Ferris, I have yet to punish you for lying to me."
+  },
+  {
+    "id": "section/913006/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913006/line/9/msg_text",
+    "ja": "二人の様子は――",
+    "en": "How do they look...?"
+  },
+  {
+    "id": "section/913006/line/90/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/90/msg_text",
+    "ja": "へ？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/913006/line/91/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/91/msg_text",
+    "ja": "信頼していた騎士の不忠ぶりに\n少し頭が痛くなった。\n屋敷に帰るまでの間、肩を借りるぞ",
+    "en": "My trusted knight's disloyalty has given me a headache. Lend me your shoulder until we get home."
+  },
+  {
+    "id": "section/913006/line/92/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/92/msg_text",
+    "ja": "え、ええええ――っ！？",
+    "en": "Wh-wh-wh-what?!"
+  },
+  {
+    "id": "section/913006/line/93/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913006/line/93/msg_text",
+    "ja": "――静かにしろ。\n眠れないではないか",
+    "en": "Quiet. How am I supposed to sleep?"
+  },
+  {
+    "id": "section/913006/line/94/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/913006/line/94/msg_text",
+    "ja": "――ふふっ。\nごゆっくりお休みください、クルシュ様",
+    "en": "Hee hee. Rest well, Lady Crusch."
+  },
+  {
+    "id": "section/913006/name",
+    "ja": "第18話A　観覧車はまだ回る",
+    "en": "Episode 18A · The Ferris Wheel Keeps Turning"
+  },
+  {
+    "id": "section/913006/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/913006/summary",
+    "ja": "第18話A　観覧車はまだ回る",
+    "en": "Episode 18A · The Ferris Wheel Keeps Turning"
+  }
+]

@@ -1,0 +1,1072 @@
+[
+  {
+    "id": "section/8012/line/1/msg_text",
+    "ja": "禁書庫から姿を消してしまったレム。怪\nしげな黒い魔導書に、彼女を見付け出す手が\nかりはあるのか？",
+    "en": "Rem has vanished from the Forbidden Library. Does the mysterious black grimoire hold a clue to finding her?"
+  },
+  {
+    "id": "section/8012/line/10/msg_text",
+    "ja": "スバルを一喝したベアトリスは\n再び掌をかざして魔導書を検分していく。",
+    "en": "Having silenced Subaru, Beatrice held out her hand again and resumed examining the grimoire."
+  },
+  {
+    "id": "section/8012/line/11/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/11/msg_text",
+    "ja": "――まさか、本当に",
+    "en": "—It can’t really be…"
+  },
+  {
+    "id": "section/8012/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/12/msg_text",
+    "ja": "何か、わかったのか……？",
+    "en": "Did you figure something out…?"
+  },
+  {
+    "id": "section/8012/line/13/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/13/msg_text",
+    "ja": "この本はおそらく『夢幻写本』",
+    "en": "This book is probably the Dream Codex."
+  },
+  {
+    "id": "section/8012/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/14/msg_text",
+    "ja": "夢幻、写本……？",
+    "en": "The Dream… Codex?"
+  },
+  {
+    "id": "section/8012/line/15/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/15/msg_text",
+    "ja": "エルフの一族の中に夢に関する魔法を操る、\n夢幻術師と呼ばれる\n特別な魔法使いの一派がいるのよ",
+    "en": "Among the elves there’s a school of mages known as dream mages. They practice a special kind of magic to do with dreams, in fact."
+  },
+  {
+    "id": "section/8012/line/16/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/16/msg_text",
+    "ja": "その連中が一族の魔法の粋を集めて\n生み出したとされる魔導書が『夢幻写本』",
+    "en": "The Dream Codex is a grimoire they’re said to have created by bringing together the finest of their people’s magic."
+  },
+  {
+    "id": "section/8012/line/16085/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/16085/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8012/line/17/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/17/msg_text",
+    "ja": "まさか、本当に実在するとは、\n思っていなかったかしら",
+    "en": "I never thought it actually existed, I suppose."
+  },
+  {
+    "id": "section/8012/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/18/msg_text",
+    "ja": "御託はいいから！\nレムは無事なのか！？",
+    "en": "Spare me the lecture! Is Rem safe or not?!"
+  },
+  {
+    "id": "section/8012/line/19/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/19/msg_text",
+    "ja": "今話した通り、実在するかどうかも\n疑われていた魔導書なのよ。\n軽々しく断言できる材料はないかしら",
+    "en": "As I just said, people weren’t even sure the grimoire existed, in fact. There’s no basis for saying anything with certainty, I suppose."
+  },
+  {
+    "id": "section/8012/line/2/msg_text",
+    "ja": "――ロズワール邸の禁書庫・昼",
+    "en": "—Roswaal’s mansion, Forbidden Library. Day."
+  },
+  {
+    "id": "section/8012/line/20/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/20/msg_text",
+    "ja": "ただ、『夢幻写本』は使用者を\n夢の世界に誘う魔導書と伝わっている……",
+    "en": "That said, the Dream Codex is said to draw its user into a world of dreams…"
+  },
+  {
+    "id": "section/8012/line/205/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/205/msg_text",
+    "ja": "その言葉をお待ちしておりました",
+    "en": "I was waiting for you to ask."
+  },
+  {
+    "id": "section/8012/line/206/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/206/msg_text",
+    "ja": "白鯨討伐において共に轡を並べたレム殿の\n急事とあらば助太刀しない理由はありません",
+    "en": "Rem and I fought side by side against the White Whale. If she needs help now, I have every reason to give it."
+  },
+  {
+    "id": "section/8012/line/207/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/207/msg_text",
+    "ja": "この老骨、喜んで力をお貸ししましょう",
+    "en": "This old man will gladly lend what strength he has."
+  },
+  {
+    "id": "section/8012/line/208/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/208/msg_text",
+    "ja": "よっしゃ！　ヴィルヘルムさんが一緒なら、\n怖いもん無しだぜ",
+    "en": "All right! With you around, there’s nothing to be afraid of, Wilhelm."
+  },
+  {
+    "id": "section/8012/line/21/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/21/msg_text",
+    "ja": "それが事実なら、\nあれはどこかに飛ばされている可能性が",
+    "en": "If that’s true, she may have been sent somewhere."
+  },
+  {
+    "id": "section/8012/line/210/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/210/msg_text",
+    "ja": "――そうだ、ラインハルト！\n困ったときこそラインハルトだ！！",
+    "en": "—That’s it! Reinhard! There’s no better time to ask Reinhard for help than when you’re in trouble!"
+  },
+  {
+    "id": "section/8012/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/22/msg_text",
+    "ja": "ベアトリス、その本には俺も触った。\nけど、そのときは何も起こらなくて\nレムが表紙の埃を払ったときに――",
+    "en": "Beatrice, I touched that book too. Nothing happened then. It was only when Rem wiped the dust off the cover that…"
+  },
+  {
+    "id": "section/8012/line/23/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/23/msg_text",
+    "ja": "それは、ベティーも見ていたのよ",
+    "en": "Betty saw that too, in fact."
+  },
+  {
+    "id": "section/8012/line/24/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/24/msg_text",
+    "ja": "今お前にできることは何もないかしら。\nベティーがいいと言うまで\nあっちにいってるのよ",
+    "en": "There’s nothing you can do right now, I suppose. Stay over there until Betty tells you otherwise."
+  },
+  {
+    "id": "section/8012/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/25/msg_text",
+    "ja": "――わかった",
+    "en": "—All right."
+  },
+  {
+    "id": "section/8012/line/26/msg_text",
+    "ja": "スバルはベアトリスに指示された通り、\n少し離れたところで待つことにした。",
+    "en": "Subaru did as Beatrice asked and waited a little way off."
+  },
+  {
+    "id": "section/8012/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/27/msg_text",
+    "ja": "クソ、まさかこんなことになるなんて。\nあのときレムじゃなくて俺が拾ってれば……",
+    "en": "Damn it. How did it come to this? If I’d just picked it up instead of Rem…"
+  },
+  {
+    "id": "section/8012/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/28/msg_text",
+    "ja": "いや、過ぎたことを\n言ってる場合じゃねぇよな……",
+    "en": "No, this is no time to think about what I should’ve done…"
+  },
+  {
+    "id": "section/8012/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/29/msg_text",
+    "ja": "とにかく、冷静になれ\nロズワールは公務で外出中。\nラムもそれについていって不在",
+    "en": "Anyway, stay calm. Roswaal’s out on official business. Ram went with him, so she’s gone too."
+  },
+  {
+    "id": "section/8012/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/3/msg_text",
+    "ja": "ベア子",
+    "en": "Beako."
+  },
+  {
+    "id": "section/8012/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/30/msg_text",
+    "ja": "今この屋敷にいるのはエミリアたんと俺と\nベアトリスの三人のみ。だとすれば……",
+    "en": "That means there’s only Emilia-tan, Beatrice, and me at the mansion. In that case…"
+  },
+  {
+    "id": "section/8012/line/30/option/0/msg_quote",
+    "ja": "ひとまず、この状況をエミリアに\n伝えるのが使用人としての筋か……？",
+    "en": "As a servant, I guess the right thing to do is tell Emilia what happened first…?"
+  },
+  {
+    "id": "section/8012/line/30/option/0/msg_quote_subject",
+    "ja": "エミリアに",
+    "en": "Tell Emilia"
+  },
+  {
+    "id": "section/8012/line/30/option/1/msg_quote",
+    "ja": "いや、待てよ……。\nこういう純粋なアクシデントのときこそ、\n忘れちゃいけないことがあったような……",
+    "en": "Wait… When it’s an honest-to-goodness accident like this, I feel like there’s something I shouldn’t forget…"
+  },
+  {
+    "id": "section/8012/line/30/option/1/msg_quote_subject",
+    "ja": "いや、待てよ",
+    "en": "Think again"
+  },
+  {
+    "id": "section/8012/line/31/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/31/msg_text",
+    "ja": "あの娘に声をかけるために\n禁書庫の外に出るのはちょっと待つかしら",
+    "en": "Wait a moment before you leave the Forbidden Library to tell that girl, I suppose."
+  },
+  {
+    "id": "section/8012/line/31196/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/31196/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8012/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/32/msg_text",
+    "ja": "あ？　どうしてだよ",
+    "en": "Huh? Why?"
+  },
+  {
+    "id": "section/8012/line/33/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/33/msg_text",
+    "ja": "確信が持てたから、なのよ",
+    "en": "Because I’m sure now, in fact."
+  },
+  {
+    "id": "section/8012/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/34/msg_text",
+    "ja": "――何かわかったのか！",
+    "en": "—You figured it out?!"
+  },
+  {
+    "id": "section/8012/line/35/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/35/msg_text",
+    "ja": "あれが禁書庫の外に飛ばされた形跡はない。\n魔導書を発動させた者を消滅させるような\n危ない術式も施されてないかしら",
+    "en": "There’s no sign she was sent anywhere outside the Forbidden Library. And there’s no dangerous spellwork that would annihilate the person who activated it, I suppose."
+  },
+  {
+    "id": "section/8012/line/36/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/36/msg_text",
+    "ja": "残る可能性は、この『夢幻写本』の中に\n吸い込まれた――それくらいなのよ",
+    "en": "That leaves one possibility. She was pulled inside the Dream Codex, in fact."
+  },
+  {
+    "id": "section/8012/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/37/msg_text",
+    "ja": "本の、中に……？\nって、お前は大丈夫なのかよ！？",
+    "en": "Inside the book…? Wait, is it safe for you to touch it?!"
+  },
+  {
+    "id": "section/8012/line/37352/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/37352/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8012/line/38/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/38/msg_text",
+    "ja": "さっきお前が触ったときに\n何も起こらなかったのと一緒かしら",
+    "en": "It’s the same as when you touched it earlier and nothing happened, I suppose."
+  },
+  {
+    "id": "section/8012/line/39/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/39/msg_text",
+    "ja": "この魔導書には、\n発動するための条件がある――",
+    "en": "There’s a condition that has to be met for this grimoire to activate…"
+  },
+  {
+    "id": "section/8012/line/4/msg_text",
+    "ja": "スバルは、床の上の黒い本とベアトリスを\n交互に見ながら、彼女の言葉を待った。",
+    "en": "Subaru looked from the black book on the floor to Beatrice and back, waiting for her to speak."
+  },
+  {
+    "id": "section/8012/line/40/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/40/msg_text",
+    "ja": "――姉妹の妹は、期せずして\nそれに合致してしまったということなのよ",
+    "en": "—And the younger of the sisters happened to meet it by accident, in fact."
+  },
+  {
+    "id": "section/8012/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/41/msg_text",
+    "ja": "条件……？",
+    "en": "A condition…?"
+  },
+  {
+    "id": "section/8012/line/42/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/42/msg_text",
+    "ja": "まだはっきりとしたことは\nわからないかしら",
+    "en": "I don’t know for certain what it is yet, I suppose."
+  },
+  {
+    "id": "section/8012/line/43/msg_text",
+    "ja": "『夢幻写本』を警戒する手つきで開きながら\nベアトリスは目を走らせていく。",
+    "en": "Beatrice opened the Dream Codex with a wary hand and scanned its pages."
+  },
+  {
+    "id": "section/8012/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/44/msg_text",
+    "ja": "――読める、のか？",
+    "en": "—Can you… read it?"
+  },
+  {
+    "id": "section/8012/line/45/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/45/msg_text",
+    "ja": "この魔導書は膨大な術式の塊なのよ。\nお前が普通に本を読むように読めるか、\nという意味では否かしら",
+    "en": "This grimoire contains a vast tangle of spellwork, in fact. If you mean read it like an ordinary book, no, I suppose."
+  },
+  {
+    "id": "section/8012/line/46/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/46/msg_text",
+    "ja": "この本の内側に、どのような魔術で\n世界を作り出しているのか――",
+    "en": "What sort of magic creates a world inside this book…"
+  },
+  {
+    "id": "section/8012/line/47/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/47/msg_text",
+    "ja": "ベティーが解き明かそうと\nしているのはそこなのよ",
+    "en": "That’s what Betty’s trying to unravel, in fact."
+  },
+  {
+    "id": "section/8012/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/48/msg_text",
+    "ja": "――なるほど。\nニュアンスはわかった",
+    "en": "—I see. I think I get the gist."
+  },
+  {
+    "id": "section/8012/line/49/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/49/msg_text",
+    "ja": "わかったなら、\nベティーの邪魔をするんじゃないかしら。\n集中させるのよ",
+    "en": "Then don’t get in Betty’s way, I suppose. Let me concentrate, in fact."
+  },
+  {
+    "id": "section/8012/line/5/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/5/msg_text",
+    "ja": "わかっているのよ。お前は、\n決してその本に触れるんじゃないかしら",
+    "en": "I know, in fact. Whatever you do, don’t touch that book, I suppose."
+  },
+  {
+    "id": "section/8012/line/50/msg_text",
+    "ja": "スバルにとってもどかしい時間が、\n再び幕を開ける――。",
+    "en": "And so began another agonizing wait for Subaru."
+  },
+  {
+    "id": "section/8012/line/51/msg_text",
+    "ja": "――ロズワール邸の玄関・昼",
+    "en": "—Roswaal’s mansion, entrance. Day."
+  },
+  {
+    "id": "section/8012/line/51643/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/51643/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8012/line/52/msg_text",
+    "ja": "レムが『夢幻写本』の中に吸い込まれてから\n一時間が経過した頃、一人の老紳士が\nロズワール邸を訪ねてきていた。",
+    "en": "About an hour after the Dream Codex swallowed Rem, an elderly gentleman called at Roswaal’s mansion."
+  },
+  {
+    "id": "section/8012/line/53/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8012/line/53/msg_text",
+    "ja": "あれ？　ヴィルヘルムさん？",
+    "en": "Oh? Wilhelm?"
+  },
+  {
+    "id": "section/8012/line/54/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/54/msg_text",
+    "ja": "――これはエミリア様。\nご無沙汰しております",
+    "en": "—Lady Emilia. It’s been some time."
+  },
+  {
+    "id": "section/8012/line/55/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/55/msg_text",
+    "ja": "先日の祝勝会につきましては、\nお越しいただき誠にありがとうございました。",
+    "en": "Thank you very much for attending our recent victory celebration."
+  },
+  {
+    "id": "section/8012/line/55718/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/55718/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8012/line/57/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8012/line/57/msg_text",
+    "ja": "いえ、こちらこそ\n呼んでくれてすごーくありがとう",
+    "en": "Oh, thank you for inviting me. I’m reeeally grateful."
+  },
+  {
+    "id": "section/8012/line/58/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8012/line/58/msg_text",
+    "ja": "ああやってみんなで無事にお祝いできて、\nホントによかったもの",
+    "en": "I was so glad we could all be there to celebrate together safely."
+  },
+  {
+    "id": "section/8012/line/59/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/59/msg_text",
+    "ja": "――はい、おっしゃる通りです",
+    "en": "—Indeed. So was I."
+  },
+  {
+    "id": "section/8012/line/6/msg_text",
+    "ja": "いつものように脚立の上に座っていた\nベアトリスは、スバルの元までやってきて\n黒い魔導書に小さな掌をかざす。",
+    "en": "Beatrice climbed down from her usual seat atop the stepladder, walked over to Subaru, and held her small hand above the black grimoire."
+  },
+  {
+    "id": "section/8012/line/60/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/60/msg_text",
+    "ja": "本日は事前に連絡もなくお伺いしてしまい、\n大変申し訳ありません",
+    "en": "My apologies for dropping by unannounced today."
+  },
+  {
+    "id": "section/8012/line/61/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/61/msg_text",
+    "ja": "クルシュ様からお預かりしました\n書簡を届けに参りました",
+    "en": "I’ve come to deliver a letter entrusted to me by Lady Crusch."
+  },
+  {
+    "id": "section/8012/line/62/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8012/line/62/msg_text",
+    "ja": "ありがとう、確かに受け取りました。\nすぐに読んでお返事を書いた方が\nいいのかしら……",
+    "en": "Thank you. I’ve received it. Should I read it and write a reply right away, I wonder…?"
+  },
+  {
+    "id": "section/8012/line/62148/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/62148/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8012/line/63/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/63/msg_text",
+    "ja": "――いえ、それには及びません",
+    "en": "—No, that won’t be necessary."
+  },
+  {
+    "id": "section/8012/line/63498/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/63498/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8012/line/64/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/64/msg_text",
+    "ja": "時に、失礼を承知の上でお尋ねしますが\n今お屋敷には、エミリア様以外に\nどなたもいらっしゃらないのでしょうか？",
+    "en": "Forgive me for asking, but is there anyone else at the mansion right now, Lady Emilia?"
+  },
+  {
+    "id": "section/8012/line/65/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/65/msg_text",
+    "ja": "エミリア様が直接出迎えにこられるとは\n思っていませんでしたので",
+    "en": "I hadn’t expected you to answer the door in person."
+  },
+  {
+    "id": "section/8012/line/66/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8012/line/66/msg_text",
+    "ja": "ん……ロズワールとラムは一緒に\nお仕事にいってて、でもスバルとレムは\n屋敷のどこかにいるはずなんだけど……",
+    "en": "Hmm… Roswaal and Ram are out on business. Subaru and Rem should be somewhere in the mansion, though…"
+  },
+  {
+    "id": "section/8012/line/67/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8012/line/67/msg_text",
+    "ja": "もしかしたら、二人とも\nベアトリスのところにいるのかも",
+    "en": "Perhaps they’re both with Beatrice."
+  },
+  {
+    "id": "section/8012/line/68/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8012/line/68/msg_text",
+    "ja": "スバル、お昼ご飯を食べたときに\n午後はベアトリスの仕事の手伝いだって\n張り切ってたから",
+    "en": "At lunch Subaru was very excited about helping Beatrice with her work this afternoon."
+  },
+  {
+    "id": "section/8012/line/69/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/69/msg_text",
+    "ja": "仕事に熱心なのは結構ですが、\nこうしてエミリア様に\n応対をさせているのは感心しませんな",
+    "en": "It’s admirable to be so diligent, but I’m a little dismayed to find that you were left to answer the door, Lady Emilia."
+  },
+  {
+    "id": "section/8012/line/7/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/7/msg_text",
+    "ja": "――これは",
+    "en": "—This is…"
+  },
+  {
+    "id": "section/8012/line/70/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/70/msg_text",
+    "ja": "大恩あるスバル殿に挨拶するのを楽しみに\n参りましたが、恐縮ながら一言二言\n苦言を呈さねばならないかもしれません",
+    "en": "I owe Master Subaru a great deal and had looked forward to greeting him, but I’m afraid I may need to have a word or two with him."
+  },
+  {
+    "id": "section/8012/line/71/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8012/line/71/msg_text",
+    "ja": "ふふ、スバルとヴィルヘルムさんは、\nとっても仲良しさんなのね",
+    "en": "Hee-hee. You and Subaru really are good friends, aren’t you, Wilhelm?"
+  },
+  {
+    "id": "section/8012/line/72/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8012/line/72/msg_text",
+    "ja": "ヴィルヘルムさんのお説教なら、\nスバルもきっと真面目に聞いて\n反省すると思うわ",
+    "en": "I’m sure Subaru will take it seriously and think about what he’s done if you’re the one who tells him off."
+  },
+  {
+    "id": "section/8012/line/73/msg_character",
+    "ja": "スバルの声",
+    "en": "Subaru’s Voice"
+  },
+  {
+    "id": "section/8012/line/73/msg_text",
+    "ja": "エミリアたん！",
+    "en": "Emilia-tan!"
+  },
+  {
+    "id": "section/8012/line/74/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8012/line/74/msg_text",
+    "ja": "わ、噂をしたら……\n――スバル、こっちよ！",
+    "en": "Oh, speak of the… —Subaru, over here!"
+  },
+  {
+    "id": "section/8012/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/75/msg_text",
+    "ja": "――ああ、玄関の方か！\nもしかしてロズワールとラムが\n予定より早く帰ってきたり――",
+    "en": "—Oh, by the door? Did Roswaal and Ram get back ahead of schedule, or…"
+  },
+  {
+    "id": "section/8012/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/76/msg_text",
+    "ja": "――って、ヴィルヘルムさん！？",
+    "en": "—Wait, Wilhelm?!"
+  },
+  {
+    "id": "section/8012/line/77/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8012/line/77/msg_text",
+    "ja": "クルシュさんからのお手紙を\n届けにきてくれたのよ",
+    "en": "He came to deliver a letter from Crusch."
+  },
+  {
+    "id": "section/8012/line/78/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8012/line/78/msg_text",
+    "ja": "スバルにも挨拶したいって、\nちょうど話してたところだったの",
+    "en": "He was just saying he wanted to see you, too."
+  },
+  {
+    "id": "section/8012/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/79/msg_text",
+    "ja": "そりゃ光栄な話……なんだけど、\nちょっとそれどころじゃないんだよな",
+    "en": "Well, it’s an honor… but I’ve kind of got my hands full right now."
+  },
+  {
+    "id": "section/8012/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/8/msg_text",
+    "ja": "わかるのか？\nレムは、レムは無事なんだよな！？",
+    "en": "Can you tell what it is? Rem’s safe, right? She has to be!"
+  },
+  {
+    "id": "section/8012/line/80/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/80/msg_text",
+    "ja": "――何やら、慌ただしそうですな",
+    "en": "—Something does seem to have you in a hurry."
+  },
+  {
+    "id": "section/8012/line/81/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8012/line/81/msg_text",
+    "ja": "スバル、何かあったの？",
+    "en": "Subaru, what’s happened?"
+  },
+  {
+    "id": "section/8012/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/82/msg_text",
+    "ja": "そう、レムが大変なんだ。今ようやく\nベア子もおおよその見当がついたらしくて\nエミリアたんにも協力してほしいって――",
+    "en": "It’s Rem. She’s in trouble. Beako finally has some idea of what happened, and she wants your help, Emilia-tan…"
+  },
+  {
+    "id": "section/8012/line/83/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8012/line/83/msg_text",
+    "ja": "――よくわからないけど、\n只事じゃなさそうね",
+    "en": "—I don’t understand yet, but it sounds serious."
+  },
+  {
+    "id": "section/8012/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/84/msg_text",
+    "ja": "ああ。何があったのか説明する。\nだから、とにかく禁書庫にいこう",
+    "en": "Yeah. I’ll explain what happened. For now, let’s get to the Forbidden Library."
+  },
+  {
+    "id": "section/8012/line/85/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8012/line/85/msg_text",
+    "ja": "ええ。けど――",
+    "en": "Of course. But…"
+  },
+  {
+    "id": "section/8012/line/86/msg_text",
+    "ja": "エミリアの視線が、\n客人であるヴィルヘルムに向けられる。",
+    "en": "Emilia’s gaze fell on their guest, Wilhelm."
+  },
+  {
+    "id": "section/8012/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/87/msg_text",
+    "ja": "ヴィルヘルムさんには――",
+    "en": "As for Wilhelm…"
+  },
+  {
+    "id": "section/8012/line/87/option/0/msg_quote",
+    "ja": "ロズワール邸の問題なんだし、\n巻き込むべきじゃないか……？",
+    "en": "It’s a matter for Roswaal’s household. I probably shouldn’t drag him into it…"
+  },
+  {
+    "id": "section/8012/line/87/option/0/msg_quote_subject",
+    "ja": "帰ってもらう",
+    "en": "Let him go home"
+  },
+  {
+    "id": "section/8012/line/87/option/1/msg_quote",
+    "ja": "あの……もしよかったら、\nヴィルヘルムさんにも\nきてもらっていいですか？",
+    "en": "Um… if you’re willing, Wilhelm, would you come with us?"
+  },
+  {
+    "id": "section/8012/line/87/option/1/msg_quote_subject",
+    "ja": "協力してもらう",
+    "en": "Ask for his help"
+  },
+  {
+    "id": "section/8012/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/88/msg_text",
+    "ja": "（魔法関連の話題っぽいし……けど\n何かあったときヴィルヘルムさんが\nいてくれると心強いよな……）",
+    "en": "(It sounds like it’s something to do with magic… But if anything happened, it’d be good to have Wilhelm there…)"
+  },
+  {
+    "id": "section/8012/line/89/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/89/msg_text",
+    "ja": "――水臭いですな",
+    "en": "—You’re being terribly formal."
+  },
+  {
+    "id": "section/8012/line/9/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/8012/line/9/msg_text",
+    "ja": "やかましいのよ！\n隣で大声を出すんじゃないかしら",
+    "en": "Quiet, in fact! Don’t shout in my ear, I suppose!"
+  },
+  {
+    "id": "section/8012/line/90/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/90/msg_text",
+    "ja": "え？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/8012/line/91/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/91/msg_text",
+    "ja": "今は立場の違いを考慮する局面でも\nありますまい。聞けば\nレム殿の一大事というではありませんか",
+    "en": "This is hardly the time to worry about the difference in our positions. You say Rem is in serious trouble."
+  },
+  {
+    "id": "section/8012/line/92/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8012/line/92/msg_text",
+    "ja": "スバル殿が一言言ってくだされば、\nこの老骨めも諸肌を脱ぐ準備が整います",
+    "en": "You need only say the word, Master Subaru, and this old man will roll up his sleeves."
+  },
+  {
+    "id": "section/8012/line/93/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/93/msg_text",
+    "ja": "ヴィルヘルムさん……！",
+    "en": "Wilhelm…!"
+  },
+  {
+    "id": "section/8012/line/94/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/94/msg_text",
+    "ja": "ありがとうございます、協力してください。\nヴィルヘルムさんがいてくれたら百人力だ！",
+    "en": "Thank you. Please lend us a hand. Having you along is like having a hundred men at our back!"
+  },
+  {
+    "id": "section/8012/line/95/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8012/line/95/msg_text",
+    "ja": "急ぎましょう、スバル！",
+    "en": "Let’s hurry, Subaru!"
+  },
+  {
+    "id": "section/8012/line/96/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8012/line/96/msg_text",
+    "ja": "ああ！",
+    "en": "Right!"
+  },
+  {
+    "id": "section/8012/line/97/msg_text",
+    "ja": "スバルを先頭にエミリア、ヴィルヘルムの\n三人は急ぎ禁書庫へと向かった。",
+    "en": "With Subaru in the lead, Emilia and Wilhelm hurried to the Forbidden Library."
+  },
+  {
+    "id": "section/8012/scene/20/name",
+    "ja": "『夢幻写本』",
+    "en": "The Dream Codex"
+  },
+  {
+    "id": "section/8012/scene/20/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

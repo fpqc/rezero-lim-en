@@ -1,0 +1,822 @@
+[
+  {
+    "id": "section/4021/line/1/msg_text",
+    "ja": "――ついに王選は開始された。候補たちが集\nまる中、スバルは……",
+    "en": "—The Royal Selection had at last begun. As the candidates gathered, Subaru..."
+  },
+  {
+    "id": "section/4021/line/10/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4021/line/10/msg_text",
+    "ja": "全部まとめて何なんだよ！\nアタシもそろそろ我慢の限界だかんな！",
+    "en": "What the hell is all this?! I'm about out of patience here!"
+  },
+  {
+    "id": "section/4021/line/11/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4021/line/11/msg_text",
+    "ja": "ドレスがお気に召しませんでしたか？\nよく似合っておいでですよ",
+    "en": "Is the dress not to your liking? It suits you very well."
+  },
+  {
+    "id": "section/4021/line/12/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4021/line/12/msg_text",
+    "ja": "服の話してねーし、\n恥ずかしがってもいねー！！",
+    "en": "I'm not talking about the dress, and I'm not embarrassed!"
+  },
+  {
+    "id": "section/4021/line/13/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4021/line/13/msg_text",
+    "ja": "あの子……あのときの……？",
+    "en": "That girl... From back then...?"
+  },
+  {
+    "id": "section/4021/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4021/line/14/msg_text",
+    "ja": "すっかり変わっちまったと思ったら、\n見た目だけの話でやんの",
+    "en": "I thought she'd changed completely. Turns out it was just the clothes."
+  },
+  {
+    "id": "section/4021/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4021/line/15/msg_text",
+    "ja": "やっぱ人間ってそうそう\n根っこの部分は変わらねぇよな。\n俺だけじゃなく！",
+    "en": "I guess people don't change that easily deep down. Good to know it's not just me!"
+  },
+  {
+    "id": "section/4021/line/16/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4021/line/16/msg_text",
+    "ja": "――お！　あんときの兄ちゃん！\nなんでこんなとこにいんだよ",
+    "en": "—Hey! It's the guy from before! What're you doing here?"
+  },
+  {
+    "id": "section/4021/line/16/option/0/msg_quote",
+    "ja": "よぉ、久しぶりだな",
+    "en": "Hey. Long time no see."
+  },
+  {
+    "id": "section/4021/line/16/option/0/msg_quote_subject",
+    "ja": "まずは挨拶から",
+    "en": "Say hello first"
+  },
+  {
+    "id": "section/4021/line/16/option/1/msg_quote",
+    "ja": "お前の方こそ、なんでここに",
+    "en": "I could ask you the same thing. How come you're here?"
+  },
+  {
+    "id": "section/4021/line/16/option/1/msg_quote_subject",
+    "ja": "お前の方こそ",
+    "en": "Ask her the same thing"
+  },
+  {
+    "id": "section/4021/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4021/line/17/msg_text",
+    "ja": "元気にしてらんだばっ！？",
+    "en": "How have you bee—oof?!"
+  },
+  {
+    "id": "section/4021/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4021/line/18/msg_text",
+    "ja": "お……お前、なんでいきなり蹴る？",
+    "en": "Wh... Why'd you kick me out of nowhere?"
+  },
+  {
+    "id": "section/4021/line/19/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4021/line/19/msg_text",
+    "ja": "その感じだと腹の傷とか平気みてーだな",
+    "en": "Judging by that, the cut on your belly's healed up fine."
+  },
+  {
+    "id": "section/4021/line/2/msg_text",
+    "ja": "――玉座の間・昼",
+    "en": "—Throne room, daytime"
+  },
+  {
+    "id": "section/4021/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4021/line/20/msg_text",
+    "ja": "それ心配するならいたわれや！\n今の、挨拶のつもりだったのかよ！",
+    "en": "If you're worried about it, be gentle! Was that supposed to be a greeting?!"
+  },
+  {
+    "id": "section/4021/line/21/msg_character",
+    "ja": "マーコス騎士団長",
+    "en": "Captain Marcos"
+  },
+  {
+    "id": "section/4021/line/21/msg_text",
+    "ja": "フェルト様\n旧交を温められるのもよろしいですが、\nこちらへお願いします",
+    "en": "Lady Felt, by all means renew old acquaintances, but please come this way."
+  },
+  {
+    "id": "section/4021/line/22/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4021/line/22/msg_text",
+    "ja": "ちっ。それで？\nアタシに何をさせてーんだって？",
+    "en": "Tch. Well? What do you want me to do?"
+  },
+  {
+    "id": "section/4021/line/23/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4021/line/23/msg_text",
+    "ja": "淑女としての振舞いを\n――と言いたいところですが",
+    "en": "Conduct yourself like a lady... is what I'd like to say."
+  },
+  {
+    "id": "section/4021/line/233/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4021/line/233/msg_text",
+    "ja": "エミリアは何も悪いことしてねぇ！\n外見は自分の意思じゃ\nどうにもならねぇだろ！？",
+    "en": "Emilia hasn't done anything wrong! It's not like you get to choose how you're born, is it?!"
+  },
+  {
+    "id": "section/4021/line/234/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4021/line/234/msg_text",
+    "ja": "そりゃそうだが、\n場所とタイミングっつうもんがあんだろ",
+    "en": "Sure, but there's a time and a place."
+  },
+  {
+    "id": "section/4021/line/235/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4021/line/235/msg_text",
+    "ja": "アタシが聞きてーくれーだぜ",
+    "en": "I could ask you the same damn thing."
+  },
+  {
+    "id": "section/4021/line/236/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4021/line/236/msg_text",
+    "ja": "ラインハルトが五人目の候補者って\n言ってたけど……本当なのか？",
+    "en": "Reinhard said you're the fifth candidate... Is it true?"
+  },
+  {
+    "id": "section/4021/line/237/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4021/line/237/msg_text",
+    "ja": "だから知らねーよ。\n何がなんだか全然わかんねー",
+    "en": "Told you, I don't know. I haven't got a clue what's going on."
+  },
+  {
+    "id": "section/4021/line/24/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4021/line/24/msg_text",
+    "ja": "先にこれを……",
+    "en": "But first, please take this..."
+  },
+  {
+    "id": "section/4021/line/25/msg_character",
+    "ja": "一同",
+    "en": "Everyone"
+  },
+  {
+    "id": "section/4021/line/25/msg_text",
+    "ja": "おぉ……！！",
+    "en": "Oh...!"
+  },
+  {
+    "id": "section/4021/line/26/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4021/line/26/msg_text",
+    "ja": "この通り、竜珠は確かに\nフェルト様を巫女として認めました",
+    "en": "As you can see, the Dragon Jewel recognizes Lady Felt as a maiden."
+  },
+  {
+    "id": "section/4021/line/27/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4021/line/27/msg_text",
+    "ja": "彼女の参加を承認した上で、此度の王選が\n本当の意味で開始されることと思われます",
+    "en": "Once her candidacy is approved, I believe the Royal Selection can begin in earnest."
+  },
+  {
+    "id": "section/4021/line/28/msg_character",
+    "ja": "痩せた文官",
+    "en": "Thin Official"
+  },
+  {
+    "id": "section/4021/line/28/msg_text",
+    "ja": "ふむ……\nしかし、だ",
+    "en": "Hmm... Be that as it may..."
+  },
+  {
+    "id": "section/4021/line/29/msg_character",
+    "ja": "痩せた文官",
+    "en": "Thin Official"
+  },
+  {
+    "id": "section/4021/line/29/msg_text",
+    "ja": "竜歴石が認めたとはいえ\n少々人選に問題があるのでは？",
+    "en": "The Dragon History Stone may acknowledge her, but is there not some question over the choice of candidate?"
+  },
+  {
+    "id": "section/4021/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4021/line/3/msg_text",
+    "ja": "フェルト……？\nあいつが、五人目の候補者――？",
+    "en": "Felt...? She's the fifth candidate?"
+  },
+  {
+    "id": "section/4021/line/30/msg_character",
+    "ja": "マーコス騎士団長",
+    "en": "Captain Marcos"
+  },
+  {
+    "id": "section/4021/line/30/msg_text",
+    "ja": "……我々騎士団が人選を見誤ったと？",
+    "en": "...You suggest the knights chose poorly?"
+  },
+  {
+    "id": "section/4021/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4021/line/31/msg_text",
+    "ja": "おいおい、\nなんか不穏な空気になってきてるぜ？",
+    "en": "Whoa. Things are getting a little tense in here."
+  },
+  {
+    "id": "section/4021/line/32/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4021/line/32/msg_text",
+    "ja": "ま、オレは気にしねぇがな",
+    "en": "Doesn't bother me."
+  },
+  {
+    "id": "section/4021/line/33/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/4021/line/33/msg_text",
+    "ja": "フェリちゃんも別ににゃーんとも？",
+    "en": "Ferri couldn't care less, either."
+  },
+  {
+    "id": "section/4021/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4021/line/34/msg_text",
+    "ja": "いいのか？",
+    "en": "Really?"
+  },
+  {
+    "id": "section/4021/line/35/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/4021/line/35/msg_text",
+    "ja": "だって、フェリちゃんの忠誠はもう\nたった一人に捧げちゃってるわけだしぃ",
+    "en": "Ferri's already given his loyalty to one person and one person only."
+  },
+  {
+    "id": "section/4021/line/36/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/4021/line/36/msg_text",
+    "ja": "私も同じ気持ちだよ",
+    "en": "I feel the same."
+  },
+  {
+    "id": "section/4021/line/37/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/4021/line/37/msg_text",
+    "ja": "すでにアナスタシア様に剣は捧げている。\n今さら動じる理由など何一つない",
+    "en": "I've already pledged my sword to Lady Anastasia. I have no cause to be troubled now."
+  },
+  {
+    "id": "section/4021/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4021/line/38/msg_text",
+    "ja": "（こいつまで……）",
+    "en": "(Him too...?)"
+  },
+  {
+    "id": "section/4021/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4021/line/39/msg_text",
+    "ja": "（俺だってエミリアを……！\n　気持ちでは誰にも負けてねぇ！）",
+    "en": "(Well, I feel the same way about Emilia...! My feelings are just as strong as anyone's!)"
+  },
+  {
+    "id": "section/4021/line/4/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4021/line/4/msg_text",
+    "ja": "フェルト様\nご足労いただき、ありがとうございます",
+    "en": "Lady Felt, thank you for coming all this way."
+  },
+  {
+    "id": "section/4021/line/40/msg_character",
+    "ja": "文官席の誰か",
+    "en": "Voice from the Officials' Side"
+  },
+  {
+    "id": "section/4021/line/40/msg_text",
+    "ja": "そのものには\n『王になる』という自覚が足りん",
+    "en": "The girl has no understanding of what it means to be a ruler."
+  },
+  {
+    "id": "section/4021/line/41/msg_character",
+    "ja": "別の誰か",
+    "en": "Another Voice"
+  },
+  {
+    "id": "section/4021/line/41/msg_text",
+    "ja": "外見だけ着飾ったところで品位に欠ける\n教育も足りてはいまい",
+    "en": "A fine dress can't make up for a lack of dignity. I doubt she's had the proper education either."
+  },
+  {
+    "id": "section/4021/line/42/msg_character",
+    "ja": "賢人マイクロトフ",
+    "en": "Sage Miklotov"
+  },
+  {
+    "id": "section/4021/line/42/msg_text",
+    "ja": "静かに――",
+    "en": "Order, please."
+  },
+  {
+    "id": "section/4021/line/43/msg_character",
+    "ja": "賢人マイクロトフ",
+    "en": "Sage Miklotov"
+  },
+  {
+    "id": "section/4021/line/43/msg_text",
+    "ja": "騎士ラインハルト。\n御身がまず、彼女を見出した経緯を\n聞かせてもらえますかな？",
+    "en": "Sir Reinhard. Could you first tell us how you came to find her?"
+  },
+  {
+    "id": "section/4021/line/44/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4021/line/44/msg_text",
+    "ja": "は。フェルト様は今から約一月前、\n貧民街の一角で保護いたしました",
+    "en": "Yes, my lord. Some one month ago, I took Lady Felt into my care in the slums."
+  },
+  {
+    "id": "section/4021/line/45/msg_character",
+    "ja": "痩せた文官",
+    "en": "Thin Official"
+  },
+  {
+    "id": "section/4021/line/45/msg_text",
+    "ja": "貧民街の浮浪児だと！？",
+    "en": "A street urchin from the slums?!"
+  },
+  {
+    "id": "section/4021/line/46/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4021/line/46/msg_text",
+    "ja": "浮浪児で悪かったな！\n勝手に連れてきたのはテメーらだろーが！",
+    "en": "Sorry for being a street urchin! You're the ones who dragged me in here!"
+  },
+  {
+    "id": "section/4021/line/47/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4021/line/47/msg_text",
+    "ja": "――いつまでもうだうだと\nつまらんことこの上ない話じゃ",
+    "en": "—What endlessly tiresome babble."
+  },
+  {
+    "id": "section/4021/line/48/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4021/line/48/msg_text",
+    "ja": "まぁ、つまらん話しかできぬ故、貧民街で\n浮浪児などやっておったのじゃろうが",
+    "en": "Though I suppose one who speaks nothing but drivel would end up a street urchin in the slums."
+  },
+  {
+    "id": "section/4021/line/49/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4021/line/49/msg_text",
+    "ja": "ああ……？",
+    "en": "Huh...?"
+  },
+  {
+    "id": "section/4021/line/5/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4021/line/5/msg_text",
+    "ja": "ラインハルト……",
+    "en": "Reinhard..."
+  },
+  {
+    "id": "section/4021/line/50/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4021/line/50/msg_text",
+    "ja": "なんだ、お前\nケンカ売ってんなら買うぞ？",
+    "en": "What was that? If you want a fight, I'll give you one."
+  },
+  {
+    "id": "section/4021/line/51/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4021/line/51/msg_text",
+    "ja": "頭が高い",
+    "en": "Lower your head."
+  },
+  {
+    "id": "section/4021/line/52/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4021/line/52/msg_text",
+    "ja": "妾を誰と心得る……",
+    "en": "Who do you take me for...?"
+  },
+  {
+    "id": "section/4021/line/53/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4021/line/53/msg_text",
+    "ja": "いけねぇ！　姫さん、そいつは――",
+    "en": "Oh, no. Princess, don't—"
+  },
+  {
+    "id": "section/4021/line/54/msg_text",
+    "ja": "プリシラの目が、細められ――\n同時に、周囲の空気に変化が起きた。\n理解し難い、決定的な変化が。",
+    "en": "Priscilla's eyes narrowed. At the same moment, the air around her changed in a way Subaru couldn't explain, but couldn't mistake."
+  },
+  {
+    "id": "section/4021/line/55/msg_text",
+    "ja": "何かの魔法を使おうとしていたのだろうか？\n傍で見ていたスバルには、\nそれ以上は理解できなかったが――",
+    "en": "Was she about to use some kind of magic? From where Subaru stood, he could discern nothing more..."
+  },
+  {
+    "id": "section/4021/line/56/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4021/line/56/msg_text",
+    "ja": "――失礼します、プリシラ様",
+    "en": "—Pardon me, Lady Priscilla."
+  },
+  {
+    "id": "section/4021/line/57/msg_text",
+    "ja": "次の瞬間、\n不穏な空気を察知したラインハルトが\n二人の間に割って入った。",
+    "en": "The next instant, Reinhard sensed the danger and stepped between them."
+  },
+  {
+    "id": "section/4021/line/58/msg_text",
+    "ja": "エミリアもまた、\nフェルトを庇って前に出る。",
+    "en": "Emilia moved forward to shield Felt as well."
+  },
+  {
+    "id": "section/4021/line/59/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4021/line/59/msg_text",
+    "ja": "こんな大事な場所で\n何を考えてるの！？",
+    "en": "What are you thinking, doing this in a place like this?!"
+  },
+  {
+    "id": "section/4021/line/6/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4021/line/6/msg_text",
+    "ja": "テメー、何の説明もなしに連れてきて、\nこりゃ何のつもりなんだ！？",
+    "en": "You brought me here without explaining a thing, you jerk! What's this all about?!"
+  },
+  {
+    "id": "section/4021/line/60/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4021/line/60/msg_text",
+    "ja": "ふん。躾のなっていない雌犬に\n立場というものを\n教えてやろうとしただけじゃ",
+    "en": "Hmph. I was merely teaching an ill-trained bitch her place."
+  },
+  {
+    "id": "section/4021/line/61/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4021/line/61/msg_text",
+    "ja": "素直にごめんなさいって言えないの？",
+    "en": "Can't you just say you're sorry?"
+  },
+  {
+    "id": "section/4021/line/62/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4021/line/62/msg_text",
+    "ja": "ならばさながら、貴様の場合は\n『生まれてきてごめんなさい』\nとでも謝罪してみせるか？",
+    "en": "And would you, in turn, deign to apologize for ever being born?"
+  },
+  {
+    "id": "section/4021/line/63/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4021/line/63/msg_text",
+    "ja": "のう、銀色のハーフエルフよ",
+    "en": "Well, silver-haired half-elf?"
+  },
+  {
+    "id": "section/4021/line/64/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4021/line/64/msg_text",
+    "ja": "わ、私は……魔女と関係なんて……",
+    "en": "I-I have nothing to do with the Witch..."
+  },
+  {
+    "id": "section/4021/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4021/line/65/msg_text",
+    "ja": "――っ！\nあいつ、ふざけたことを――",
+    "en": "—! How dare she say something like that—"
+  },
+  {
+    "id": "section/4021/line/66/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4021/line/66/msg_text",
+    "ja": "おっと、血気盛んなのは結構だけどよ。\nここは出しゃばんねぇ方がいいぜ兄弟",
+    "en": "Whoa, easy, brother. Good to see you've got spirit, but this isn't the place to butt in."
+  },
+  {
+    "id": "section/4021/line/66/option/0/msg_quote",
+    "ja": "くっ、けどよぉ……",
+    "en": "Damn it, but..."
+  },
+  {
+    "id": "section/4021/line/66/option/0/msg_quote_subject",
+    "ja": "引き下がる",
+    "en": "Back down"
+  },
+  {
+    "id": "section/4021/line/66/option/1/msg_quote",
+    "ja": "あそこまで煽られて黙ってられっかよ！",
+    "en": "How can I keep quiet after she said all that?!"
+  },
+  {
+    "id": "section/4021/line/66/option/1/msg_quote_subject",
+    "ja": "我慢できない",
+    "en": "Refuse to let it go"
+  },
+  {
+    "id": "section/4021/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4021/line/67/msg_text",
+    "ja": "（悔しいけど、確かにアルの言う通り\n　ここで騒いでもエミリアに\n　迷惑かかるだけだ。けど……）",
+    "en": "(I hate it, but Al's right. Making a scene here would only make trouble for Emilia. But...)"
+  },
+  {
+    "id": "section/4021/line/67317/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4021/line/67317/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4021/line/68/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4021/line/68/msg_text",
+    "ja": "姫さんも、そこまでにしてくんね？\nあんまし敵増やされても困んだよ、マジ",
+    "en": "And can you leave it at that, Princess? Seriously, I don't need you making me any more enemies."
+  },
+  {
+    "id": "section/4021/line/69/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4021/line/69/msg_text",
+    "ja": "妾の道化が情けないことを言うでない。\n『剣聖』なぞ、妾のために退けてみせると\n言えんのか？",
+    "en": "What a pitiful thing for my jester to say. Can you not vow to drive off the Sword Saint for me?"
+  },
+  {
+    "id": "section/4021/line/7/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4021/line/7/msg_text",
+    "ja": "いきなり何をなさるんです。\n驚くではありませんか",
+    "en": "What are you doing, all of a sudden? You startled me."
+  },
+  {
+    "id": "section/4021/line/70/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4021/line/70/msg_text",
+    "ja": "十秒ともたねぇよ",
+    "en": "I wouldn't last ten seconds."
+  },
+  {
+    "id": "section/4021/line/71/msg_character",
+    "ja": "賢人マイクロトフ",
+    "en": "Sage Miklotov"
+  },
+  {
+    "id": "section/4021/line/71/msg_text",
+    "ja": "全員、お気は済みましたかな？",
+    "en": "Is everyone quite finished?"
+  },
+  {
+    "id": "section/4021/line/72/msg_character",
+    "ja": "マーコス騎士団長",
+    "en": "Captain Marcos"
+  },
+  {
+    "id": "section/4021/line/72/msg_text",
+    "ja": "では、王選候補の皆様、こちらへ",
+    "en": "Then, royal candidates, this way, please."
+  },
+  {
+    "id": "section/4021/line/78140/msg_character",
+    "ja": "文官たち",
+    "en": "Officials"
+  },
+  {
+    "id": "section/4021/line/78140/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4021/line/8/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4021/line/8/msg_text",
+    "ja": "どうしたもこうしたもねーだろ！？",
+    "en": "What am I doing? You're seriously asking me that?!"
+  },
+  {
+    "id": "section/4021/line/81659/msg_character",
+    "ja": "騎士団",
+    "en": "Knights"
+  },
+  {
+    "id": "section/4021/line/81659/msg_text",
+    "ja": "――――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4021/line/9/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4021/line/9/msg_text",
+    "ja": "ここ！　服！　こいつら！　お前！",
+    "en": "This place! This dress! These people! You!"
+  },
+  {
+    "id": "section/4021/scene/10/name",
+    "ja": "開幕式典[♪]",
+    "en": "The Opening Ceremony[♪]"
+  },
+  {
+    "id": "section/4021/scene/10/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

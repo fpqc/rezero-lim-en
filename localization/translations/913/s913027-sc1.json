@@ -1,0 +1,657 @@
+[
+  {
+    "id": "section/913027/line/1/msg_text",
+    "ja": "――一緒に遊園地を作って、すっかり仲良くなっていたスバルとラヴンキル侯爵。困惑するエミリアたちは……",
+    "en": "Building the amusement park has made Subaru and Marquess Love 'n' Kill fast friends, to Emilia's surprise."
+  },
+  {
+    "id": "section/913027/line/10/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/913027/line/10/msg_text",
+    "ja": "あれ、間違えちゃった？",
+    "en": "Oh, did I get it wrong?"
+  },
+  {
+    "id": "section/913027/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/11/msg_text",
+    "ja": "いや、可愛いし、エミリアたんは\n何も間違ってなんかいないよ",
+    "en": "No. You're adorable, Emilia-tan. You didn't do anything wrong."
+  },
+  {
+    "id": "section/913027/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/12/msg_text",
+    "ja": "そう、エミリアたんの間違いじゃない。\n間違ってるのは世界の方だ！",
+    "en": "That's right. Emilia-tan isn't wrong. The world is wrong!"
+  },
+  {
+    "id": "section/913027/line/13/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/913027/line/13/msg_text",
+    "ja": "ごめん、\nちょっと何言ってるのかわかんない",
+    "en": "Sorry, I don't quite understand what you're saying."
+  },
+  {
+    "id": "section/913027/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/14/msg_text",
+    "ja": "とほほ……",
+    "en": "Sigh..."
+  },
+  {
+    "id": "section/913027/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/15/msg_text",
+    "ja": "こっちの世界じゃ馴染みのない遊園地で\nいきなりサプライズをやろうってのは、\nさすがに情報量が多すぎたのかもな",
+    "en": "An amusement park doesn't even exist in this world yet. Maybe making one a surprise was too much information at once."
+  },
+  {
+    "id": "section/913027/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/16/msg_text",
+    "ja": "すげぇのを作っちまったからって、\nちょっと浮かれすぎてたわ……",
+    "en": "I got a little carried away because we built something so awesome..."
+  },
+  {
+    "id": "section/913027/line/17/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913027/line/17/msg_text",
+    "ja": "ごめんなさい。\nレムの反応が薄かったばかりに\nスバルくんを落ち込ませてしまいました",
+    "en": "Forgive me. If Rem had reacted more enthusiastically, you wouldn't be feeling down, Subaru."
+  },
+  {
+    "id": "section/913027/line/18/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913027/line/18/msg_text",
+    "ja": "もう一回、そのサプライズというのを\nやってください！　今度こそスバルくんの\nご期待通りの反応をしてみせます！",
+    "en": "Please do that “surprise” again! This time, I'll give you exactly the reaction you were hoping for!"
+  },
+  {
+    "id": "section/913027/line/19/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913027/line/19/msg_text",
+    "ja": "はぁ……ベティーはもう\n帰りたくてしょうがないかしら",
+    "en": "Sigh... Betty wants nothing more than to go home now, I suppose."
+  },
+  {
+    "id": "section/913027/line/2/msg_text",
+    "ja": "――パックーランド・昼",
+    "en": "Puckoo Land, daytime."
+  },
+  {
+    "id": "section/913027/line/20/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/913027/line/20/msg_text",
+    "ja": "まあまあ、そう言わないでよ。\nスバルも頑張ったしボクも色々協力したから\nちょっとくらいは楽しんでいってほしいな",
+    "en": "Come on, don't say that. Subaru worked hard and I pitched in. I'd like you to have a little fun before you go."
+  },
+  {
+    "id": "section/913027/line/21/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913027/line/21/msg_text",
+    "ja": "にーちゃがそう言うなら……",
+    "en": "If Bubby says so..."
+  },
+  {
+    "id": "section/913027/line/22/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/913027/line/22/msg_text",
+    "ja": "大精霊様はどのあたりに\nご協力されたのですか？",
+    "en": "What did you help with, Great Spirit?"
+  },
+  {
+    "id": "section/913027/line/23/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/913027/line/23/msg_text",
+    "ja": "ん？　それはもう、周りを見てみてよ。\nこの遊園地のいたるところに散りばめられた\nボクの意匠を！",
+    "en": "Hmm? Just take a look around. The whole amusement park is covered in designs based on me!"
+  },
+  {
+    "id": "section/913027/line/24/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/913027/line/24/msg_text",
+    "ja": "ホント……言われてみると\nここって色んなところに\nパックの似顔絵が飾ってあるのね",
+    "en": "You're right... Now that you've said it, there are pictures of Puck everywhere."
+  },
+  {
+    "id": "section/913027/line/25/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/913027/line/25/msg_text",
+    "ja": "どのボクも\nボクが細部にわたって監修してるからね。\n愛くるしさにかけては折り紙付きだよ",
+    "en": "I supervised every detail of every me, you know. I guarantee they're adorable."
+  },
+  {
+    "id": "section/913027/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/26/msg_text",
+    "ja": "神は細部に宿るってな……けど、\nそういう話になるなら、\nやっぱあいつを見てもらわなきゃな",
+    "en": "God is in the details, as they say... But while we're at it, you guys have gotta see HIM."
+  },
+  {
+    "id": "section/913027/line/27/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/913027/line/27/msg_text",
+    "ja": "ああ、アレだね――",
+    "en": "Oh, you mean him..."
+  },
+  {
+    "id": "section/913027/line/28/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913027/line/28/msg_text",
+    "ja": "スバルくんが、大精霊様と\n不敵な笑みを交わしています――\nいったい何が出てくるのでしょうか！？",
+    "en": "Subaru and the Great Spirit are grinning at each other so boldly... What could be about to appear?!"
+  },
+  {
+    "id": "section/913027/line/29/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913027/line/29/msg_text",
+    "ja": "たとえにーちゃが監修していたとしても\n本物のにーちゃと比べたら\n違いは歴然なのよ",
+    "en": "Even with Bubby supervising, there's bound to be an obvious difference between these things and the real Bubby."
+  },
+  {
+    "id": "section/913027/line/3/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/913027/line/3/msg_text",
+    "ja": "――ようするに、ラヴンキル侯爵の要望に\n応えて遊園地というものが完成したから、\nエミリア様を招待したということなのね",
+    "en": "...So you finished this amusement park at Marquess Love 'n' Kill's request, and then invited Lady Emilia. Is that it?"
+  },
+  {
+    "id": "section/913027/line/30/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913027/line/30/msg_text",
+    "ja": "こんなので、ベティーの心を\n動かすことはできないかしら",
+    "en": "This isn't enough to move Betty's heart, I suppose."
+  },
+  {
+    "id": "section/913027/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/31/msg_text",
+    "ja": "ふっふっふ……こいつを見ても\nまだそんな強がりを言ってられるかな？",
+    "en": "Hehehe... Think you can keep up that brave front once you've seen this guy?"
+  },
+  {
+    "id": "section/913027/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/32/msg_text",
+    "ja": "きてくれ、ルグニカパックーランドの\nマスコットキャラクター……",
+    "en": "Come on out! Lugunica Puckoo Land's mascot..."
+  },
+  {
+    "id": "section/913027/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/33/msg_text",
+    "ja": "パックーニャンコーッ！！",
+    "en": "Puckoo Kittyyyy!"
+  },
+  {
+    "id": "section/913027/line/34/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/913027/line/34/msg_text",
+    "ja": "モフ……！",
+    "en": "Fluff...!"
+  },
+  {
+    "id": "section/913027/line/35/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913027/line/35/msg_text",
+    "ja": "こ、これは――！？",
+    "en": "Th-this is...?!"
+  },
+  {
+    "id": "section/913027/line/36/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/913027/line/36/msg_text",
+    "ja": "パックがもう一人！？",
+    "en": "There's another Puck?!"
+  },
+  {
+    "id": "section/913027/line/37/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/913027/line/37/msg_text",
+    "ja": "ふっふっふ、娘の目には、\nどっちが本物のボクか見分けがつくかな？",
+    "en": "Hehehe. Can my daughter tell which one is the real me?"
+  },
+  {
+    "id": "section/913027/line/38/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/913027/line/38/msg_text",
+    "ja": "もう、パックってば、\nいたずらっ子なんだから。\nもちろんわかるに決まってるでしょ",
+    "en": "Oh, Puck. You're such a little rascal. Of course I can."
+  },
+  {
+    "id": "section/913027/line/39/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/913027/line/39/msg_text",
+    "ja": "えっと……こっちの大きい方よね。\nパックがもっともっとおっきくなれること。\n私ちゃんと知ってるんだから",
+    "en": "Um... It's this big one. I know you can get a whole lot bigger, Puck."
+  },
+  {
+    "id": "section/913027/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/4/msg_text",
+    "ja": "あの状況で的確に必要な情報だけ\n取捨選択できてるあたり、\nさすが姉様だな",
+    "en": "Picking out exactly what mattered from that whole mess. That's Sister for you."
+  },
+  {
+    "id": "section/913027/line/40/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/913027/line/40/msg_text",
+    "ja": "あれ……！？",
+    "en": "Huh...?!"
+  },
+  {
+    "id": "section/913027/line/41/msg_character",
+    "ja": "パックーニャンコ",
+    "en": "Puckoo Kitty"
+  },
+  {
+    "id": "section/913027/line/41/msg_text",
+    "ja": "モフー！",
+    "en": "Fluff!"
+  },
+  {
+    "id": "section/913027/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/42/msg_text",
+    "ja": "エミリアたんでも間違えるほどの\nこのハイクオリティ！　そして、\n万人を虜にする、このモフモフの手触り！",
+    "en": "Such high quality it can fool even Emilia-tan! And that fluffy coat is soft enough to win absolutely anybody over!"
+  },
+  {
+    "id": "section/913027/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/43/msg_text",
+    "ja": "どうだベア子！　我慢せずに抱きついて、\n思う存分モフっていいんだぜ！",
+    "en": "Well, Beako? Don't hold back! Give him a hug and get all the fluff you want!"
+  },
+  {
+    "id": "section/913027/line/44/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913027/line/44/msg_text",
+    "ja": "そんなことしないのよ！\n子ども扱いするんふぁふぁひふぁひら！",
+    "en": "Betty would do no such thing! Doan treaf me loik a chil', I suppofe!"
+  },
+  {
+    "id": "section/913027/line/45/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913027/line/45/msg_text",
+    "ja": "ベアトリス様、着ぐるみに顔を埋めたまま\n喋られても――",
+    "en": "Lady Beatrice, we can't quite hear you with your face buried in the costume..."
+  },
+  {
+    "id": "section/913027/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/46/msg_text",
+    "ja": "――ちなみに、\nパックーニャンコの中には誰もいません",
+    "en": "...Incidentally, there is nobody inside Puckoo Kitty."
+  },
+  {
+    "id": "section/913027/line/47/msg_character",
+    "ja": "パックーニャンコ",
+    "en": "Puckoo Kitty"
+  },
+  {
+    "id": "section/913027/line/47/msg_text",
+    "ja": "モフモフ……！",
+    "en": "Fluff fluff...!"
+  },
+  {
+    "id": "section/913027/line/47294/msg_character",
+    "ja": "パックーニャンコ",
+    "en": "Puckoo Kitty"
+  },
+  {
+    "id": "section/913027/line/47294/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/913027/line/48/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/913027/line/48/msg_text",
+    "ja": "あ、パックーニャンコ、いっちゃうの？",
+    "en": "Oh, Puckoo Kitty, are you leaving?"
+  },
+  {
+    "id": "section/913027/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/49/msg_text",
+    "ja": "パックーニャンコはこのパックーランドの\nアイドルだからな……みんなに\n愛を振りまきにいかなきゃならないんだ",
+    "en": "Puckoo Kitty is the star of Puckoo Land. He's gotta go spread the love to everybody."
+  },
+  {
+    "id": "section/913027/line/5/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/913027/line/5/msg_text",
+    "ja": "あの状況を作った張本人のくせに\nよくもそんな口が利けたものね",
+    "en": "You're the one who made it a mess. You've got some nerve saying that."
+  },
+  {
+    "id": "section/913027/line/50/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913027/line/50/msg_text",
+    "ja": "そんな……！",
+    "en": "Oh, no...!"
+  },
+  {
+    "id": "section/913027/line/51/msg_character",
+    "ja": "パックーニャンコ",
+    "en": "Puckoo Kitty"
+  },
+  {
+    "id": "section/913027/line/51/msg_text",
+    "ja": "モフー！",
+    "en": "Fluff!"
+  },
+  {
+    "id": "section/913027/line/52/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913027/line/52/msg_text",
+    "ja": "ああ……！",
+    "en": "Ahhh...!"
+  },
+  {
+    "id": "section/913027/line/53/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/913027/line/53/msg_text",
+    "ja": "よしよし……彼が作った心の隙間は\nボクをモフって慰めるといいよ",
+    "en": "There, there. If he's left a little hole in your heart, you can comfort yourself with my fluff."
+  },
+  {
+    "id": "section/913027/line/54/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913027/line/54/msg_text",
+    "ja": "にーちゃ……！",
+    "en": "Bubby...!"
+  },
+  {
+    "id": "section/913027/line/55/msg_character",
+    "ja": "ラヴンキル",
+    "en": "Love 'n' Kill"
+  },
+  {
+    "id": "section/913027/line/55/msg_text",
+    "ja": "なんだかよくわからないけど、愛ね",
+    "en": "I have no idea what's going on, but that's love."
+  },
+  {
+    "id": "section/913027/line/56/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913027/line/56/msg_text",
+    "ja": "よくわからないけど、愛ですね！",
+    "en": "I don't understand it either. But it's love!"
+  },
+  {
+    "id": "section/913027/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/57/msg_text",
+    "ja": "よくわからないもんが愛だからな……",
+    "en": "Nobody understands love. That's what makes it love..."
+  },
+  {
+    "id": "section/913027/line/58/msg_character",
+    "ja": "ラヴンキル",
+    "en": "Love 'n' Kill"
+  },
+  {
+    "id": "section/913027/line/58/msg_text",
+    "ja": "それはそれとして、お仕事があるから\nアタシはここで失礼することにするわ",
+    "en": "Anyway, I have work to do, so I'll leave you here."
+  },
+  {
+    "id": "section/913027/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/59/msg_text",
+    "ja": "おう、ラヴィちゃん！\nまたな！",
+    "en": "Sure, Lovey! See ya!"
+  },
+  {
+    "id": "section/913027/line/6/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/913027/line/6/msg_text",
+    "ja": "え、ええと……スバルも私たちを\n楽しませようと思ってしたことなのよね？",
+    "en": "Um... You did all this because you wanted us to have fun, didn't you, Subaru?"
+  },
+  {
+    "id": "section/913027/line/60/msg_character",
+    "ja": "ラヴンキル",
+    "en": "Love 'n' Kill"
+  },
+  {
+    "id": "section/913027/line/60/msg_text",
+    "ja": "エミリア様たちも、\n思いっきり楽しんでいってねえん！",
+    "en": "Lady Emilia, everyone, enjoy yourselves to the fuuullest!"
+  },
+  {
+    "id": "section/913027/line/61/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/913027/line/61/msg_text",
+    "ja": "ええ、ありがとう。\nラヴンキルさん",
+    "en": "We will. Thank you, Love 'n' Kill."
+  },
+  {
+    "id": "section/913027/line/62/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/913027/line/62/msg_text",
+    "ja": "――なんというか、想像を絶する\n魔境に迷い込んでしまった気分だわ",
+    "en": "...It feels as if we've wandered into a realm of horrors beyond our imagination."
+  },
+  {
+    "id": "section/913027/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/63/msg_text",
+    "ja": "はは……まあ心配はご無用。なにせ\nパックーランドを知り尽くしたこの俺が\nきっちりエスコートするんだからな！",
+    "en": "Haha... No need to worry. I know Puckoo Land inside and out, and I'll take very good care of you."
+  },
+  {
+    "id": "section/913027/line/64/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/913027/line/64/msg_text",
+    "ja": "それが一番心配なのが伝わらないようね",
+    "en": "That is precisely what worries me most. How have you failed to grasp that?"
+  },
+  {
+    "id": "section/913027/line/7/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/913027/line/7/msg_text",
+    "ja": "これが、すぱ……さぷ……ええっと。\nぱららいずってことなのね！",
+    "en": "So this is a spi... a sur... um. A “para-lyze”!"
+  },
+  {
+    "id": "section/913027/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913027/line/8/msg_text",
+    "ja": "なんか麻痺ってる！？",
+    "en": "Why's somebody getting paralyzed now?!"
+  },
+  {
+    "id": "section/913027/line/9/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/913027/line/9/msg_text",
+    "ja": "スパイスとサプライズが\nごっちゃになっちゃったみたいだね",
+    "en": "I think you got “spice” and “surprise” mixed up."
+  },
+  {
+    "id": "section/913027/name",
+    "ja": "第2話　恋と愛の王国",
+    "en": "Episode 2 · The Kingdom of Love and Romance"
+  },
+  {
+    "id": "section/913027/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/913027/summary",
+    "ja": "第2話　恋と愛の王国",
+    "en": "Episode 2 · The Kingdom of Love and Romance"
+  }
+]

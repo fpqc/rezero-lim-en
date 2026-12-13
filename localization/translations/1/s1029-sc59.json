@@ -1,0 +1,522 @@
+[
+  {
+    "id": "section/1029/line/222/msg_text",
+    "ja": "――少女に徽章を返し損ねて、途方に暮れる\nスバル。一夜が明けても変わらぬ様子に、見\nかねたフェルトが声を掛ける。",
+    "en": "After failing to return the insignia, Subaru doesn’t know what to do. By morning he’s still beside himself, and Felt can’t stand to watch him mope any longer."
+  },
+  {
+    "id": "section/1029/line/223/msg_text",
+    "ja": "――盗品蔵・昼",
+    "en": "The Loot House — Day"
+  },
+  {
+    "id": "section/1029/line/224/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/224/msg_text",
+    "ja": "は、話が最悪にこじれちまった……",
+    "en": "Th-that couldn’t have gone any worse…"
+  },
+  {
+    "id": "section/1029/line/225/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/225/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1029/line/226/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/226/msg_text",
+    "ja": "いったい、どうすりゃいいんだ……",
+    "en": "What the hell am I supposed to do now…?"
+  },
+  {
+    "id": "section/1029/line/227/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/227/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1029/line/228/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/228/msg_text",
+    "ja": "はああああ……",
+    "en": "Siiiigh…"
+  },
+  {
+    "id": "section/1029/line/229/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/229/msg_text",
+    "ja": "ええい、鬱陶しい！\nいつまでここに居座っとるつもりじゃ！",
+    "en": "For pity’s sake, you’re getting on my nerves! How long are you planning to sit there?!"
+  },
+  {
+    "id": "section/1029/line/230/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/230/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1029/line/231/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/231/msg_text",
+    "ja": "そんなしょぼくれた顔すんじゃねーよ。\nあっちの物分かりが悪いのが\nいけねーんだ",
+    "en": "Quit looking so miserable. It’s her fault she wouldn’t listen."
+  },
+  {
+    "id": "section/1029/line/232/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/232/msg_text",
+    "ja": "そう簡単に言うけどな、\n俺には大問題なんだよ……",
+    "en": "Easy for you to say. It’s a huge problem for me…"
+  },
+  {
+    "id": "section/1029/line/233/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/233/msg_text",
+    "ja": "人生の最大の目的を見失っちまったんだ。\nこれからいったいどうすりゃいいんだ……",
+    "en": "I’ve lost sight of my biggest goal in life. What the heck am I supposed to do now…?"
+  },
+  {
+    "id": "section/1029/line/234/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/234/msg_text",
+    "ja": "ったく、情けねーヤツ……",
+    "en": "Geez, you’re pathetic…"
+  },
+  {
+    "id": "section/1029/line/235/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/235/msg_text",
+    "ja": "フェルトの言う通りじゃな。\n若いもんが、一度や二度の失敗で\nうじうじするもんじゃないわい",
+    "en": "Felt’s right. A young man shouldn’t mope over a setback or two."
+  },
+  {
+    "id": "section/1029/line/235/option/0/msg_quote",
+    "ja": "目標は見失い、挙句に無一文。\nいく当てもねぇって状況で何ができる？",
+    "en": "I’ve lost my goal, I’m broke, and I’ve got nowhere to go. What can I do?"
+  },
+  {
+    "id": "section/1029/line/235/option/0/msg_quote_subject",
+    "ja": "目的喪失",
+    "en": "Feel aimless"
+  },
+  {
+    "id": "section/1029/line/235/option/1/msg_quote",
+    "ja": "右も左もわからねぇこんな場所で、\n俺はいったい何すりゃいいんだ……",
+    "en": "I don’t know left from right in this place. What the hell am I supposed to do here…?"
+  },
+  {
+    "id": "section/1029/line/235/option/1/msg_quote_subject",
+    "ja": "前後不覚",
+    "en": "Feel lost"
+  },
+  {
+    "id": "section/1029/line/236/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/236/msg_text",
+    "ja": "さあ？　アタシにゃ関係ねーし。\nま、強く生きろよ",
+    "en": "Beats me. Nothing to do with me, anyway. Stay strong, I guess."
+  },
+  {
+    "id": "section/1029/line/237/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/237/msg_text",
+    "ja": "そうじゃな。\nどうあれ、生きていかねばならん。\nさすれば、道も勝手に開けてくるじゃろうて",
+    "en": "That’s right. Whatever else happens, you have to keep living. Do that and a way forward will open up."
+  },
+  {
+    "id": "section/1029/line/238/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/238/msg_text",
+    "ja": "お前ら二人揃って言うのがそれ！？\n世間の風が冷たすぎやしねぇか？",
+    "en": "That’s all either of you’s got for me?! The world’s a little too cold, don’t you think?"
+  },
+  {
+    "id": "section/1029/line/239/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/239/msg_text",
+    "ja": "ま、このまま見捨てるのもなんじゃな。\nそれに、フェルトの依頼主の件もあるしのう",
+    "en": "Well, it wouldn’t sit right to just leave you to it. And there’s the matter of Felt’s client."
+  },
+  {
+    "id": "section/1029/line/240/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/240/msg_text",
+    "ja": "エルザさんのことか？",
+    "en": "You mean Miss Elsa?"
+  },
+  {
+    "id": "section/1029/line/241/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/241/msg_text",
+    "ja": "あれは妙な女じゃった。\nこの歳にして、背筋が冷たくなるわい",
+    "en": "A strange woman, that one. Even at my age, she gave me a chill down the spine."
+  },
+  {
+    "id": "section/1029/line/242/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/242/msg_text",
+    "ja": "なんだよロム爺、\n兄ちゃんに話しちまうのかよ",
+    "en": "What, Old Man Rom, you’re really gonna tell him?"
+  },
+  {
+    "id": "section/1029/line/243/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/243/msg_text",
+    "ja": "――？\n何言ってんだ？",
+    "en": "…? What are you talking about?"
+  },
+  {
+    "id": "section/1029/line/244/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/244/msg_text",
+    "ja": "いやなに、曖昧な予感の話じゃがな。\nお前さんがおらんかったら、あの女が\n何をしでかしていたかわからんという話よ",
+    "en": "Oh, nothing solid, just a hunch. If you hadn’t been there, there’s no telling what that woman might have done."
+  },
+  {
+    "id": "section/1029/line/245/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/245/msg_text",
+    "ja": "エルザさんに、\n何か違和感があったってことか？",
+    "en": "Something about Miss Elsa struck you as off?"
+  },
+  {
+    "id": "section/1029/line/246/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/246/msg_text",
+    "ja": "長年この商売をしとるとな……\n奴さんの儂らを見る目が、\nどうも尋常ではないように見えてのぅ",
+    "en": "You spend enough years in my line of work… There was something about the way she looked at us that didn’t seem quite right."
+  },
+  {
+    "id": "section/1029/line/247/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/247/msg_text",
+    "ja": "実力行使か、もっと別の手段か……\n荒事になっておったかもしれん",
+    "en": "Force, or some other means… Things could have turned ugly."
+  },
+  {
+    "id": "section/1029/line/248/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/248/msg_text",
+    "ja": "まぁ、ロム爺が言うんだから、\n実際、ヤバかったんだろーよ",
+    "en": "Well, if Old Man Rom says so, it probably WAS bad."
+  },
+  {
+    "id": "section/1029/line/249/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/249/msg_text",
+    "ja": "へえ、そうなのか……",
+    "en": "Huh. Is that so…?"
+  },
+  {
+    "id": "section/1029/line/250/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/250/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1029/line/251/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/251/msg_text",
+    "ja": "そ、そう、それ！\nそれを見越した提案だったわけだな、うん",
+    "en": "Y-yeah, exactly! I had all that in mind when I made my offer. Yep."
+  },
+  {
+    "id": "section/1029/line/252/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/252/msg_text",
+    "ja": "はあ？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/1029/line/253/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/253/msg_text",
+    "ja": "つまり、二人が無事だった功労者、\nナツキ・スバル！　そんな俺からの頼みを、\n聞いてもらえたらなーって……",
+    "en": "So, from Subaru Natsuki, the man who kept you both safe! I was thinking you might hear out a little favor…"
+  },
+  {
+    "id": "section/1029/line/254/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/254/msg_text",
+    "ja": "めちゃめちゃ図々しいな、兄ちゃん……",
+    "en": "You’ve got some nerve, big bro…"
+  },
+  {
+    "id": "section/1029/line/255/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/255/msg_text",
+    "ja": "まぁ、そのつもりでこの話をしたんじゃ。\n聞くだけ聞いてやるわい",
+    "en": "Well, that’s why I brought it up. I can at least hear you out."
+  },
+  {
+    "id": "section/1029/line/255/option/0/msg_quote",
+    "ja": "なら、俺をここに置いてくれないか？\nもちろん、タダでとは言わねぇ！",
+    "en": "Then could you let me stay here? I’m not asking you to put me up for free, of course!"
+  },
+  {
+    "id": "section/1029/line/255/option/0/msg_quote_subject",
+    "ja": "置いてくれ",
+    "en": "Ask to stay"
+  },
+  {
+    "id": "section/1029/line/255/option/1/msg_quote",
+    "ja": "ズバリ！　ここで働かせてほしい",
+    "en": "I’ll cut right to it! I want you to let me work here."
+  },
+  {
+    "id": "section/1029/line/255/option/1/msg_quote_subject",
+    "ja": "働かせてくれ",
+    "en": "Ask for work"
+  },
+  {
+    "id": "section/1029/line/256/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/256/msg_text",
+    "ja": "タダじゃねーったって、\n兄ちゃん無一文って話じゃねーか",
+    "en": "You say it won’t be for free, but aren’t you flat broke?"
+  },
+  {
+    "id": "section/1029/line/257/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/257/msg_text",
+    "ja": "おまけに、右も左もわからんときとる。\nその分だと読み書きなんかも怪しかろう？",
+    "en": "And you say you don’t know left from right. Am I right in guessing you can barely read or write, either?"
+  },
+  {
+    "id": "section/1029/line/258/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/258/msg_text",
+    "ja": "話はわかる！　が、聞いてくれ。\n情けねえ話、俺一人じゃ生きてくのは無理だ",
+    "en": "I get what you’re saying! But hear me out. It’s pathetic, but I can’t survive on my own."
+  },
+  {
+    "id": "section/1029/line/259/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/259/msg_text",
+    "ja": "掃除でも洗濯でも何でもやる！\n召使い扱いで、しばらく匿ってくれ！",
+    "en": "I’ll clean, do laundry, anything! Take me on as a servant and let me lay low here for a while!"
+  },
+  {
+    "id": "section/1029/line/260/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/260/msg_text",
+    "ja": "召使いとはへりくだったもんじゃな。\n確かに、小間使いがいれば便利じゃが……",
+    "en": "A servant? That’s awfully humble of you. A hand with the chores would come in handy, though…"
+  },
+  {
+    "id": "section/1029/line/261/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/261/msg_text",
+    "ja": "フェルト、お前さんはどう思う？",
+    "en": "What do you think, Felt?"
+  },
+  {
+    "id": "section/1029/line/262/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/262/msg_text",
+    "ja": "盗んだもんを持ち主に返す……\nそんな半端な話が通じる世界じゃねーぞ",
+    "en": "Giving stolen goods back to their owner… This line of work doesn’t take kindly to half measures like that."
+  },
+  {
+    "id": "section/1029/line/263/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/263/msg_text",
+    "ja": "それでも仲間になりてーってんなら、\n兄ちゃん、完璧に頭イカれてんな",
+    "en": "If you still want in, big bro, you’ve completely lost your mind."
+  },
+  {
+    "id": "section/1029/line/264/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/264/msg_text",
+    "ja": "は……はは……俺もそう思うわ",
+    "en": "Ha… ha ha… I think so too."
+  },
+  {
+    "id": "section/1029/line/265/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/265/msg_text",
+    "ja": "異世界にきたと思ったら、\nチート能力で無双どころか、無一文で\nその日暮らしとは……とほほのほ",
+    "en": "I come to another world, and instead of steamrolling everybody with cheat powers, I’m flat broke and living hand to mouth… Woe is me."
+  },
+  {
+    "id": "section/1029/line/266/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/266/msg_text",
+    "ja": "働くだぁ？\n兄ちゃん、何言ってるかわかってんのか？",
+    "en": "Work here? Big bro, do you know what you’re saying?"
+  },
+  {
+    "id": "section/1029/line/267/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/267/msg_text",
+    "ja": "ここは盗品蔵じゃぞ。働くとなれば、\nどんな形であれ犯罪と関わることになるぞ",
+    "en": "This is a loot house. Work here and you’ll wind up mixed up in crime one way or another."
+  },
+  {
+    "id": "section/1029/line/268/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/268/msg_text",
+    "ja": "右と左どころか、前も後ろもだろ？\n大変だな、兄ちゃん",
+    "en": "Left and right? You don’t know front from back either, do you? Tough break, big bro."
+  },
+  {
+    "id": "section/1029/line/269/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/269/msg_text",
+    "ja": "まぁ、強く生きることじゃな\n道なんぞ、いくらでも開けてくるわい",
+    "en": "Well, stay strong. There’ll be plenty of ways forward."
+  },
+  {
+    "id": "section/1029/scene/59/name",
+    "ja": "お世話になります[♪]",
+    "en": "I’m in Your Care[♪]"
+  },
+  {
+    "id": "section/1029/scene/59/route",
+    "ja": "IFルート：フェルト",
+    "en": "IF Route: Felt"
+  }
+]

@@ -1,0 +1,1292 @@
+[
+  {
+    "id": "ui/text.json/card_detail_root_size_title",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/text.json/card_detail_root_skill_title",
+    "ja": "スキル",
+    "en": "Skills"
+  },
+  {
+    "id": "ui/text.json/card_detail_root_skill_title_event",
+    "ja": "特効",
+    "en": "Event Bonuses"
+  },
+  {
+    "id": "ui/text.json/card_detail_root_status_title",
+    "ja": "ステータス",
+    "en": "Stats"
+  },
+  {
+    "id": "ui/text.json/card_detail_root_title_battlecard",
+    "ja": "キャラクター詳細",
+    "en": "Character Details"
+  },
+  {
+    "id": "ui/text.json/card_detail_root_title_battlecard_super_awake",
+    "ja": "超越再現後キャラクター詳細",
+    "en": "Character Details After Transcendent Re-enactment"
+  },
+  {
+    "id": "ui/text.json/card_detail_root_title_supportcard",
+    "ja": "記憶結晶詳細",
+    "en": "Memory Crystal Details"
+  },
+  {
+    "id": "ui/text.json/card_detail_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/card_detail_skill_bonus_skill_title",
+    "ja": "ボーナススキル",
+    "en": "Bonus Skill"
+  },
+  {
+    "id": "ui/text.json/card_detail_skill_leader_skill_title",
+    "ja": "リーダースキル",
+    "en": "Leader Skill"
+  },
+  {
+    "id": "ui/text.json/card_detail_skill_super_awake_title",
+    "ja": "超越再現",
+    "en": "Transcendent Re-enactment"
+  },
+  {
+    "id": "ui/text.json/card_detail_spskill_unlock_awake_level",
+    "ja": "覚醒{0}で開放",
+    "en": "Unlocks at Awakening {0}"
+  },
+  {
+    "id": "ui/text.json/card_get_card__conversion_both",
+    "ja": "かけらとシオンメダルに変換",
+    "en": "Convert to Fragments and Shion Medals"
+  },
+  {
+    "id": "ui/text.json/card_get_card__conversion_fragment",
+    "ja": "かけらに変換",
+    "en": "Convert to Fragments"
+  },
+  {
+    "id": "ui/text.json/card_get_card__conversion_ticket",
+    "ja": "シオンメダルに変換",
+    "en": "Convert to Shion Medals"
+  },
+  {
+    "id": "ui/text.json/card_get_card__new",
+    "ja": "New",
+    "en": "New"
+  },
+  {
+    "id": "ui/text.json/card_grow_account",
+    "ja": "ACCOUNT",
+    "en": "ACCOUNT"
+  },
+  {
+    "id": "ui/text.json/card_grow_anim_root_size_root_img_base_txt_title",
+    "ja": "メモリーボード",
+    "en": "Memory Board"
+  },
+  {
+    "id": "ui/text.json/card_grow_awake_maxlv",
+    "ja": "最大レベル",
+    "en": "Max Level"
+  },
+  {
+    "id": "ui/text.json/card_grow_awake_maxlv_plus",
+    "ja": "最大LV+{0}",
+    "en": "Max Lv. +{0}"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_skill_txt_title",
+    "ja": "バトルスキル",
+    "en": "Battle Skills"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_atk_m",
+    "ja": "攻撃2",
+    "en": "Attack 2"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_atk_s",
+    "ja": "攻撃1",
+    "en": "Attack 1"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_buff_m_other",
+    "ja": "支援3",
+    "en": "Support 3"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_buff_m_self",
+    "ja": "支援4",
+    "en": "Support 4"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_buff_s_other",
+    "ja": "支援1",
+    "en": "Support 1"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_buff_s_self",
+    "ja": "支援2",
+    "en": "Support 2"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_buff_sp01",
+    "ja": "支援5",
+    "en": "Support 5"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_cutin01a",
+    "ja": "スペシャル技1",
+    "en": "Special Move 1"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_cutin01b",
+    "ja": "スペシャル技2",
+    "en": "Special Move 2"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_cutin02a",
+    "ja": "スペシャル技3",
+    "en": "Special Move 3"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_cutin02b",
+    "ja": "スペシャル技4",
+    "en": "Special Move 4"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_dmg",
+    "ja": "被ダメージ",
+    "en": "Damage Taken"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_hp0",
+    "ja": "戦闘不能",
+    "en": "Knocked Out"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_lose",
+    "ja": "敗北",
+    "en": "Defeat"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_start_cmn",
+    "ja": "バトル開始",
+    "en": "Battle Start"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_start_sp01",
+    "ja": "バトル開始(スペシャル)",
+    "en": "Battle Start (Special)"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_win_big",
+    "ja": "勝利(スペシャル)",
+    "en": "Victory (Special)"
+  },
+  {
+    "id": "ui/text.json/card_grow_battle_voice_label_vo_win_nrm",
+    "ja": "勝利",
+    "en": "Victory"
+  },
+  {
+    "id": "ui/text.json/card_grow_bonus_skill_condition",
+    "ja": "(スキルLv合計{0}で開放　あと{1}Lv)",
+    "en": "(Unlocks at total skill level {0}, {1} levels to go)"
+  },
+  {
+    "id": "ui/text.json/card_grow_bonus_skill_condition_4th",
+    "ja": "覚醒段階{0}で開放",
+    "en": "Unlocks at Awakening Stage {0}"
+  },
+  {
+    "id": "ui/text.json/card_grow_bonus_skill_condition_super",
+    "ja": "超越再現で開放",
+    "en": "Unlocks with Transcendent Re-enactment"
+  },
+  {
+    "id": "ui/text.json/card_grow_bonus_skill_condition_title",
+    "ja": "開放条件",
+    "en": "Unlock Requirements"
+  },
+  {
+    "id": "ui/text.json/card_grow_bonus_skill_super_awake_power_up",
+    "ja": "超越再現でさらに効果が強力に！",
+    "en": "Transcendent Re-enactment makes the effect even stronger!"
+  },
+  {
+    "id": "ui/text.json/card_grow_bonus_skill_txt_title",
+    "ja": "ボーナススキル",
+    "en": "Bonus Skill"
+  },
+  {
+    "id": "ui/text.json/card_grow_bundle_btn",
+    "ja": "一括強化",
+    "en": "Batch Enhance"
+  },
+  {
+    "id": "ui/text.json/card_grow_bundle_close",
+    "ja": "キャンセル",
+    "en": "Cancel"
+  },
+  {
+    "id": "ui/text.json/card_grow_bundle_option_limitbreak",
+    "ja": "秘薬を使用する",
+    "en": "Use Elixirs"
+  },
+  {
+    "id": "ui/text.json/card_grow_bundle_option_memory_board",
+    "ja": "メモリーボードを強化する",
+    "en": "Enhance Memory Board"
+  },
+  {
+    "id": "ui/text.json/card_grow_bundle_option_skill",
+    "ja": "スキルを強化する",
+    "en": "Enhance Skills"
+  },
+  {
+    "id": "ui/text.json/card_grow_bundle_title",
+    "ja": "一括強化",
+    "en": "Batch Enhance"
+  },
+  {
+    "id": "ui/text.json/card_grow_bundle_txt_title",
+    "ja": "一括強化",
+    "en": "Batch Enhance"
+  },
+  {
+    "id": "ui/text.json/card_grow_center_01_txt_title",
+    "ja": "スキル",
+    "en": "Skills"
+  },
+  {
+    "id": "ui/text.json/card_grow_center_02_txt_title",
+    "ja": "特効",
+    "en": "Event Bonuses"
+  },
+  {
+    "id": "ui/text.json/card_grow_change_button_hummer",
+    "ja": "＋ハンマー増加値",
+    "en": "+ Hammer Bonuses"
+  },
+  {
+    "id": "ui/text.json/card_grow_change_button_status",
+    "ja": "ステータス",
+    "en": "Stats"
+  },
+  {
+    "id": "ui/text.json/card_grow_detail_voice_unlock",
+    "ja": "親愛度{0}で開放",
+    "en": "Unlocks at Affinity {0}"
+  },
+  {
+    "id": "ui/text.json/card_grow_event_tab_bonus_title",
+    "ja": "イベントボーナス",
+    "en": "Event Bonus"
+  },
+  {
+    "id": "ui/text.json/card_grow_event_tab_title",
+    "ja": "対象イベント",
+    "en": "Applicable Events"
+  },
+  {
+    "id": "ui/text.json/card_grow_evo_txt_consume",
+    "ja": "消費",
+    "en": "Cost"
+  },
+  {
+    "id": "ui/text.json/card_grow_evo_txt_evo_not_max",
+    "ja": "最大進化されていません",
+    "en": "Evolution isn't maxed out."
+  },
+  {
+    "id": "ui/text.json/card_grow_evo_txt_gold_lack",
+    "ja": "コインが不足しています",
+    "en": "Not enough coins."
+  },
+  {
+    "id": "ui/text.json/card_grow_evo_txt_lv_not_max",
+    "ja": "まだLv上限に達していません",
+    "en": "Level cap not yet reached."
+  },
+  {
+    "id": "ui/text.json/card_grow_evo_txt_main",
+    "ja": "以下のパネルが開放可能になります",
+    "en": "The following tiles will become unlockable."
+  },
+  {
+    "id": "ui/text.json/card_grow_evo_txt_resource_lack",
+    "ja": "必要素材が不足しています",
+    "en": "Not enough required materials."
+  },
+  {
+    "id": "ui/text.json/card_grow_evo_txt_resource_not_selected",
+    "ja": "素材が選択されていません",
+    "en": "No materials selected."
+  },
+  {
+    "id": "ui/text.json/card_grow_evo_txt_subtitle",
+    "ja": "消費アイテム",
+    "en": "Items Spent"
+  },
+  {
+    "id": "ui/text.json/card_grow_evodialog_button_awake",
+    "ja": "覚醒する",
+    "en": "Awaken"
+  },
+  {
+    "id": "ui/text.json/card_grow_evodialog_button_evo",
+    "ja": "進化する",
+    "en": "Evolve"
+  },
+  {
+    "id": "ui/text.json/card_grow_evodialog_button_limitbreak",
+    "ja": "限界突破する",
+    "en": "Limit Break"
+  },
+  {
+    "id": "ui/text.json/card_grow_evodialog_button_lvup",
+    "ja": "強化する",
+    "en": "Enhance"
+  },
+  {
+    "id": "ui/text.json/card_grow_evodialog_button_no_sympathy",
+    "ja": "通常状態",
+    "en": "Normal Form"
+  },
+  {
+    "id": "ui/text.json/card_grow_evodialog_button_sympathy",
+    "ja": "共鳴状態",
+    "en": "Resonant Form"
+  },
+  {
+    "id": "ui/text.json/card_grow_evodialog_confirm_awake",
+    "ja": "こちらの内容で覚醒しますか？",
+    "en": "Awaken with these materials?"
+  },
+  {
+    "id": "ui/text.json/card_grow_evodialog_confirm_evo",
+    "ja": "こちらの内容で進化しますか？",
+    "en": "Evolve with these materials?"
+  },
+  {
+    "id": "ui/text.json/card_grow_evodialog_confirm_limitbreak",
+    "ja": "こちらの内容で限界突破しますか？",
+    "en": "Perform a Limit Break with these materials?"
+  },
+  {
+    "id": "ui/text.json/card_grow_evodialog_confirm_lvup",
+    "ja": "こちらの内容で強化しますか？",
+    "en": "Enhance with these materials?"
+  },
+  {
+    "id": "ui/text.json/card_grow_evodialog_lvupconfirm_title",
+    "ja": "強化確認",
+    "en": "Confirm Enhancement"
+  },
+  {
+    "id": "ui/text.json/card_grow_gentotsu",
+    "ja": "限界突破",
+    "en": "Limit Break"
+  },
+  {
+    "id": "ui/text.json/card_grow_img_base_txt_title",
+    "ja": "進化",
+    "en": "Evolution"
+  },
+  {
+    "id": "ui/text.json/card_grow_leader_skill_txt_title",
+    "ja": "リーダースキル",
+    "en": "Leader Skill"
+  },
+  {
+    "id": "ui/text.json/card_grow_level_txt_level",
+    "ja": "Lv",
+    "en": "Lv."
+  },
+  {
+    "id": "ui/text.json/card_grow_level_txt_nextlevel",
+    "ja": "次のLvまで",
+    "en": "To Next Level"
+  },
+  {
+    "id": "ui/text.json/card_grow_level_up_item_cell_lack",
+    "ja": "素材が不足しています",
+    "en": "Not enough materials."
+  },
+  {
+    "id": "ui/text.json/card_grow_limit_break",
+    "ja": "上限開放",
+    "en": "Unlock Level Cap"
+  },
+  {
+    "id": "ui/text.json/card_grow_limit_break_confirm",
+    "ja": "上限突破の秘薬を使用して\nこのキャラクターのLv上限を\n開放してよろしいですか？\n\n上限突破の秘薬は入手機会が限られた\n貴重なアイテムです。",
+    "en": "Use a Limit Break Elixir to raise this character's level cap?\n\nLimit Break Elixirs are rare and can only be obtained on certain occasions."
+  },
+  {
+    "id": "ui/text.json/card_grow_lvupdialog_common_purple_01_size_title",
+    "ja": "強化する",
+    "en": "Enhance"
+  },
+  {
+    "id": "ui/text.json/card_grow_lvupdialog_title",
+    "ja": "Lv強化",
+    "en": "Level Up"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_all",
+    "ja": "一括開放",
+    "en": "Unlock All"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_awake_message",
+    "ja": "覚醒{0}段階で開放",
+    "en": "Unlocks at Awakening Stage {0}"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_param1",
+    "ja": "0 1 3 6 7",
+    "en": "0 1 3 6 7"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_param2",
+    "ja": "0 2 3 6 7",
+    "en": "0 2 3 6 7"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_param3",
+    "ja": "1 2 4 5 6 7",
+    "en": "1 2 4 5 6 7"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_param4",
+    "ja": "0 2 4 5 6 7",
+    "en": "0 2 4 5 6 7"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_param5",
+    "ja": "0 1 4 5 6 7",
+    "en": "0 1 4 5 6 7"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_param1",
+    "ja": "1 2 4 7 8",
+    "en": "1 2 4 7 8"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_param10",
+    "ja": "1 3 7 8 12",
+    "en": "1 3 7 8 12"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_param11",
+    "ja": "1 2 7 8 12 13",
+    "en": "1 2 7 8 12 13"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_param12",
+    "ja": "1 3 7 8 13",
+    "en": "1 3 7 8 13"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_param13",
+    "ja": "2 3 4 7 8 13",
+    "en": "2 3 4 7 8 13"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_param2",
+    "ja": "1 3 4 7 8",
+    "en": "1 3 4 7 8"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_param3",
+    "ja": "2 3 5 6 7 8",
+    "en": "2 3 5 6 7 8"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_param4",
+    "ja": "1 3 5 6 7 8",
+    "en": "1 3 5 6 7 8"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_param5",
+    "ja": "1 2 5 6 7 8",
+    "en": "1 2 5 6 7 8"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_param6",
+    "ja": "1 3 4 7 8 11",
+    "en": "1 3 4 7 8 11"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_param7",
+    "ja": "1 2 4 7 8 11",
+    "en": "1 2 4 7 8 11"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_param8",
+    "ja": "2 3 4 7 8 11",
+    "en": "2 3 4 7 8 11"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_param9",
+    "ja": "1 2 3 4 7 8 12",
+    "en": "1 2 3 4 7 8 12"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_title1",
+    "ja": "潜在ハンマー（1～5）",
+    "en": "Potential Hammer (1–5)"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_title10",
+    "ja": "潜在ハンマーSP緑2",
+    "en": "Green SP Potential Hammer 2"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_title11",
+    "ja": "潜在ハンマーSP緑3",
+    "en": "Green SP Potential Hammer 3"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_title12",
+    "ja": "潜在ハンマーSP緑4",
+    "en": "Green SP Potential Hammer 4"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_title13",
+    "ja": "潜在ハンマーSP緑5",
+    "en": "Green SP Potential Hammer 5"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_title2",
+    "ja": "潜在ハンマー（6～10）",
+    "en": "Potential Hammer (6–10)"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_title3",
+    "ja": "潜在ハンマーSP赤（1～2）",
+    "en": "Red SP Potential Hammer (1–2)"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_title4",
+    "ja": "潜在ハンマーSP赤（3～4）",
+    "en": "Red SP Potential Hammer (3–4)"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_title5",
+    "ja": "潜在ハンマーSP赤5",
+    "en": "Red SP Potential Hammer 5"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_title6",
+    "ja": "潜在ハンマーSP青（1～2）",
+    "en": "Blue SP Potential Hammer (1–2)"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_title7",
+    "ja": "潜在ハンマーSP青（3～4）",
+    "en": "Blue SP Potential Hammer (3–4)"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_title8",
+    "ja": "潜在ハンマーSP青5",
+    "en": "Blue SP Potential Hammer 5"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_potential_title9",
+    "ja": "潜在ハンマーSP緑1",
+    "en": "Green SP Potential Hammer 1"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_title1",
+    "ja": "潜在ハンマー（1～5）",
+    "en": "Potential Hammer (1–5)"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_title2",
+    "ja": "潜在ハンマー（6～10）",
+    "en": "Potential Hammer (6–10)"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_title3",
+    "ja": "潜在ハンマーSP（1～2）",
+    "en": "SP Potential Hammer (1–2)"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_title4",
+    "ja": "潜在ハンマーSP（3～4）",
+    "en": "SP Potential Hammer (3–4)"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_cell_title5",
+    "ja": "潜在ハンマーSP5",
+    "en": "SP Potential Hammer 5"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_confirm_after",
+    "ja": "上書きされるパラメーター",
+    "en": "Replacement Stats"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_confirm_before",
+    "ja": "現在のパラメーター",
+    "en": "Current Stats"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_confirm_button_no",
+    "ja": "上書きする",
+    "en": "Replace Stats"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_confirm_button_yes",
+    "ja": "上書きしない",
+    "en": "Keep Current Stats"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_confirm_max",
+    "ja": "(MAX)",
+    "en": "(MAX)"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_confirm_message1",
+    "ja": "こちらの内容で上書きしますか？",
+    "en": "Replace with these stats?"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_confirm_message2",
+    "ja": "※上書きをしない場合でも\n潜在ハンマーは消費されます",
+    "en": "The Potential Hammer will be spent even if you keep your current stats."
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_confirm_title",
+    "ja": "パラメーター上書き確認",
+    "en": "Confirm Stat Replacement"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_help_message",
+    "ja": "パネルの番号にあった「潜在ハンマー」とコインを消費して、\n能力パネルを設置させることができます。\n※詳しくは遊び方→育成→潜在ボードとはをご確認ください\n\n■ハンマーの設置能力一覧\n以下の能力からランダムで決定されます。\n初級ハンマーでは素早さは選択されません\n行動ゲージ増加は、バトル開始時に効果が発揮します。",
+    "en": "Use the Potential Hammer matching the tile number and spend coins to add a stat tile.\nSee How to Play > Training > Potential Boards for details.\n\nHammer Effects\nAn effect is selected at random from the list below.\nBeginner hammers cannot roll Speed.\nAction Gauge increases take effect at the start of battle."
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_help_title",
+    "ja": "能力上昇について",
+    "en": "About Stat Increases"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_result",
+    "ja": "パネル開放結果",
+    "en": "Tile Unlock Results"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_result_reopen",
+    "ja": "続けて開放",
+    "en": "Unlock Another"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_skil_boss",
+    "ja": "SP潜在領域",
+    "en": "SP Potential Area"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_skil_help_button",
+    "ja": "能力上昇について",
+    "en": "About Stat Increases"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_skil_normal",
+    "ja": "潜在領域",
+    "en": "Potential Area"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_skil_open_decide",
+    "ja": "強化する",
+    "en": "Enhance"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_skil_open_msg",
+    "ja": "こちらの内容で強化しますか？",
+    "en": "Enhance with these materials?"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_skil_open_msg2",
+    "ja": "消費する潜在ハンマーを１つ選択してください\nコインを消費して能力パネルを強化しますか？",
+    "en": "Select one Potential Hammer to spend.\nSpend coins to enhance the stat tile?"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_skil_open_none",
+    "ja": "潜在ハンマーを所持していません",
+    "en": "You don't have any Potential Hammers."
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_skil_open_title",
+    "ja": "潜在ハンマー選択",
+    "en": "Select a Potential Hammer"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_skil_open_warning",
+    "ja": "※既に開放されています\nアイテムを使用すると、上書きするかどうか確認できます",
+    "en": "Already unlocked.\nUsing the item will ask whether to overwrite the tile."
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_ex_total",
+    "ja": "(合計)",
+    "en": "(Total)"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_next",
+    "ja": "次ページ\n開放",
+    "en": "Unlock\nNext Page"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_next_complete",
+    "ja": "COMPLETE",
+    "en": "COMPLETE"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_number1",
+    "ja": "Ⅰ",
+    "en": "I"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_number2",
+    "ja": "Ⅱ",
+    "en": "II"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_number3",
+    "ja": "Ⅲ",
+    "en": "III"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_number4",
+    "ja": "Ⅳ",
+    "en": "IV"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_number5",
+    "ja": "Ⅴ",
+    "en": "V"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_number6",
+    "ja": "Ⅵ",
+    "en": "VI"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_number7",
+    "ja": "Ⅶ",
+    "en": "VII"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_number8",
+    "ja": "Ⅷ",
+    "en": "VIII"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_number_ex",
+    "ja": "P",
+    "en": "P"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_number_sp",
+    "ja": "S",
+    "en": "S"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_decide",
+    "ja": "開放する",
+    "en": "Unlock"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_etc",
+    "ja": "他{0}件",
+    "en": "And {0} more"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_explain",
+    "ja": "こちらの内容で開放しますか？",
+    "en": "Unlock using these materials?"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_explain_all",
+    "ja": "一括開放しますか？",
+    "en": "Unlock all?"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_explain_all_panel",
+    "ja": "現在のパネルを全て開放する必要があります",
+    "en": "Unlock all current tiles first."
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_explain_awake",
+    "ja": "覚醒{0}段階で開放できます",
+    "en": "You can unlock this at Awakening Stage {0}."
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_explain_before_panel",
+    "ja": "前段階のパネルが開放されていません",
+    "en": "The prerequisite tile is locked."
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_explain_board_enable",
+    "ja": "前段階のボードを全て開放する必要があります",
+    "en": "Unlock the entire previous board first."
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_explain_lack_all",
+    "ja": "素材、コインが不足しています",
+    "en": "Not enough materials and coins."
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_explain_lack_gold",
+    "ja": "コインが不足しています",
+    "en": "Not enough coins."
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_explain_lack_material",
+    "ja": "必要素材が不足しています",
+    "en": "Not enough required materials."
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_explain_next",
+    "ja": "次のランクのボードを開放しますか？",
+    "en": "Unlock the next board tier?"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_message",
+    "ja": "以下のパネルが開放されます",
+    "en": "The following tiles will unlock."
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_message_all",
+    "ja": "以下のパネルが開放されます",
+    "en": "The following tiles will unlock."
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_message_next",
+    "ja": "次のランクのボードを開放します",
+    "en": "The next board tier will unlock."
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_resources",
+    "ja": "消費アイテム",
+    "en": "Items Spent"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_title",
+    "ja": "パネル開放確認",
+    "en": "Confirm Tile Unlock"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_title_all",
+    "ja": "一括開放確認",
+    "en": "Confirm Batch Unlock"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_open_dialog_title_next",
+    "ja": "次ボード開放確認",
+    "en": "Confirm Next Board Unlock"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_potential_sp10",
+    "ja": "クリティカル時追加ダメージ",
+    "en": "Extra Damage on Critical Hit"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_potential_sp11",
+    "ja": "バトル開始時行動ゲージ増加",
+    "en": "Action Gauge Up at Battle Start"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_potential_sp12",
+    "ja": "被ダメージ時回復",
+    "en": "Heal When Hit"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_potential_sp13",
+    "ja": "ターン獲得時回復",
+    "en": "Heal When Taking a Turn"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_potential_sp9",
+    "ja": "クリティカル抵抗率UP",
+    "en": "Critical Resistance Up"
+  },
+  {
+    "id": "ui/text.json/card_grow_memory_board_tap_skip",
+    "ja": "画面タップで演出スキップ",
+    "en": "Tap the screen to skip the animation."
+  },
+  {
+    "id": "ui/text.json/card_grow_own_coin",
+    "ja": "所持",
+    "en": "Owned"
+  },
+  {
+    "id": "ui/text.json/card_grow_result_awake_finish",
+    "ja": "覚醒完了",
+    "en": "Awakening Complete"
+  },
+  {
+    "id": "ui/text.json/card_grow_result_evo_finish",
+    "ja": "進化完了",
+    "en": "Evolution Complete"
+  },
+  {
+    "id": "ui/text.json/card_grow_result_growbundle_finish",
+    "ja": "一括強化完了",
+    "en": "Batch Enhancement Complete"
+  },
+  {
+    "id": "ui/text.json/card_grow_result_limitbreak_finish",
+    "ja": "上限開放完了",
+    "en": "Level Cap Unlocked"
+  },
+  {
+    "id": "ui/text.json/card_grow_result_super_awake_finish",
+    "ja": "超越再現完了",
+    "en": "Transcendent Re-enactment Complete"
+  },
+  {
+    "id": "ui/text.json/card_grow_right_txt_title",
+    "ja": "詳細",
+    "en": "Details"
+  },
+  {
+    "id": "ui/text.json/card_grow_size_root_img_base_txt_title",
+    "ja": "覚醒",
+    "en": "Awakening"
+  },
+  {
+    "id": "ui/text.json/card_grow_skilllvup_add_effect",
+    "ja": "追加効果",
+    "en": "Additional Effect"
+  },
+  {
+    "id": "ui/text.json/card_grow_skilllvup_hint",
+    "ja": "スキルLv合計が{0}になると\n{1}が開放されます",
+    "en": "{1} unlocks at total skill level {0}."
+  },
+  {
+    "id": "ui/text.json/card_grow_skilllvup_subtitle_total",
+    "ja": "スキルLv合計値",
+    "en": "Total Skill Level"
+  },
+  {
+    "id": "ui/text.json/card_grow_skilllvup_title",
+    "ja": "スキルLv強化確認",
+    "en": "Confirm Skill Level Up"
+  },
+  {
+    "id": "ui/text.json/card_grow_status_awake_max",
+    "ja": "覚醒上限です",
+    "en": "Maximum awakening reached."
+  },
+  {
+    "id": "ui/text.json/card_grow_status_bundle_max",
+    "ja": "強化できる項目がありません",
+    "en": "Nothing can be enhanced."
+  },
+  {
+    "id": "ui/text.json/card_grow_status_cell_accuracy",
+    "ja": "弱化成功力",
+    "en": "Debuff Accuracy"
+  },
+  {
+    "id": "ui/text.json/card_grow_status_cell_attack",
+    "ja": "攻撃",
+    "en": "Attack"
+  },
+  {
+    "id": "ui/text.json/card_grow_status_cell_critical_damage",
+    "ja": "クリティカルダメージ",
+    "en": "Critical Damage"
+  },
+  {
+    "id": "ui/text.json/card_grow_status_cell_critical_rate",
+    "ja": "クリティカル率",
+    "en": "Critical Rate"
+  },
+  {
+    "id": "ui/text.json/card_grow_status_cell_defense",
+    "ja": "防御",
+    "en": "Defense"
+  },
+  {
+    "id": "ui/text.json/card_grow_status_cell_hp",
+    "ja": "HP",
+    "en": "HP"
+  },
+  {
+    "id": "ui/text.json/card_grow_status_cell_resistance",
+    "ja": "弱化耐性",
+    "en": "Debuff Resistance"
+  },
+  {
+    "id": "ui/text.json/card_grow_status_cell_speed",
+    "ja": "素早さ",
+    "en": "Speed"
+  },
+  {
+    "id": "ui/text.json/card_grow_status_evo_max",
+    "ja": "進化上限です",
+    "en": "Maximum evolution reached."
+  },
+  {
+    "id": "ui/text.json/card_grow_status_lv_max",
+    "ja": "Lv上限に達しているため\nこれ以上強化はできません",
+    "en": "At the level cap. No further enhancement possible."
+  },
+  {
+    "id": "ui/text.json/card_grow_status_super_awake_done",
+    "ja": "超越再現済みです",
+    "en": "Transcendent Re-enactment already completed."
+  },
+  {
+    "id": "ui/text.json/card_grow_status_sympaty_max",
+    "ja": "共鳴状態のスキルは強化できません",
+    "en": "Resonating skills cannot be enhanced."
+  },
+  {
+    "id": "ui/text.json/card_grow_status_ultimate_max",
+    "ja": "幻装状態のスキルは強化できません",
+    "en": "Illusion Gear skills cannot be enhanced."
+  },
+  {
+    "id": "ui/text.json/card_grow_super_awake_confirm",
+    "ja": "こちらの内容で超越再現しますか？",
+    "en": "Perform Transcendent Re-enactment with these materials?"
+  },
+  {
+    "id": "ui/text.json/card_grow_super_awake_decide_button",
+    "ja": "超越再現する",
+    "en": "Perform Re-enactment"
+  },
+  {
+    "id": "ui/text.json/card_grow_super_awake_detail",
+    "ja": "詳細確認",
+    "en": "View Details"
+  },
+  {
+    "id": "ui/text.json/card_grow_super_awake_effect",
+    "ja": "【超越効果】",
+    "en": "[Transcendent Effect]"
+  },
+  {
+    "id": "ui/text.json/card_grow_super_awake_resource",
+    "ja": "消費アイテム",
+    "en": "Items Spent"
+  },
+  {
+    "id": "ui/text.json/card_grow_super_awake_txt_title",
+    "ja": "超越再現",
+    "en": "Transcendent Re-enactment"
+  },
+  {
+    "id": "ui/text.json/card_grow_sympathy_txt_normal",
+    "ja": "通常状態",
+    "en": "Normal Form"
+  },
+  {
+    "id": "ui/text.json/card_grow_sympathy_txt_normal_hummer",
+    "ja": "通常＋ハンマー",
+    "en": "Normal + Hammer"
+  },
+  {
+    "id": "ui/text.json/card_grow_sympathy_txt_sympathy",
+    "ja": "共鳴状態",
+    "en": "Resonant Form"
+  },
+  {
+    "id": "ui/text.json/card_grow_sympathy_txt_sympathy_hummer",
+    "ja": "共鳴＋ハンマー",
+    "en": "Resonance + Hammer"
+  },
+  {
+    "id": "ui/text.json/card_grow_sympathy_txt_ultimate",
+    "ja": "幻装状態",
+    "en": "Illusion Gear Form"
+  },
+  {
+    "id": "ui/text.json/card_grow_sympathy_txt_ultimate_hummer",
+    "ja": "幻装＋ハンマー",
+    "en": "Illusion Gear + Hammer"
+  },
+  {
+    "id": "ui/text.json/card_grow_txt_ev_value",
+    "ja": "{0}／{1}",
+    "en": "{0}/{1}"
+  },
+  {
+    "id": "ui/text.json/card_grow_txt_level_value",
+    "ja": "Lv.{0}",
+    "en": "Lv. {0}"
+  },
+  {
+    "id": "ui/text.json/card_grow_txt_lv_max",
+    "ja": "MAX",
+    "en": "MAX"
+  },
+  {
+    "id": "ui/text.json/card_grow_txt_lv_title",
+    "ja": "Lv強化",
+    "en": "Level Up"
+  },
+  {
+    "id": "ui/text.json/card_grow_txt_title",
+    "ja": "ステータス",
+    "en": "Stats"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_cardline_alert_chara",
+    "ja": "条件に合う対象が見つかりません",
+    "en": "Nothing matches these requirements."
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_cardline_alert_item",
+    "ja": "条件に合う対象が見つかりません",
+    "en": "Nothing matches these requirements."
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_cardline_alert_support",
+    "ja": "条件に合う対象が見つかりません",
+    "en": "Nothing matches these requirements."
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_cardline_category_ng",
+    "ja": "参加不可",
+    "en": "Ineligible"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_cardline_category_ok",
+    "ja": "参加可能",
+    "en": "Eligible"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_filter",
+    "ja": "絞り込み",
+    "en": "Filter"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_group_filter_text",
+    "ja": "所属グループ絞り込み",
+    "en": "Filter by Group"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_icon_remove",
+    "ja": "はずす",
+    "en": "Remove"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_order",
+    "ja": "{0}順",
+    "en": "Sort by {0}"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_order_asc",
+    "ja": "昇順",
+    "en": "Ascending"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_order_desc",
+    "ja": "降順",
+    "en": "Descending"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_select",
+    "ja": "★2以下全選択",
+    "en": "Select All 2★ and Below"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_select_flytext",
+    "ja": "★2以下の記憶結晶を選択しました",
+    "en": "Selected Memory Crystals rated 2★ or below."
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_sell",
+    "ja": "売却する",
+    "en": "Sell"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_sell_amount",
+    "ja": "売却額",
+    "en": "Sale Price"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_sell_confirm",
+    "ja": "売却してよろしいですか？",
+    "en": "Sell the selected items?"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_sell_confirm_title",
+    "ja": "売却確認",
+    "en": "Confirm Sale"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_sell_done",
+    "ja": "売却しました",
+    "en": "Sold"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_sell_include_awake",
+    "ja": "覚醒済みの記憶結晶が含まれています",
+    "en": "Your selection includes awakened Memory Crystals."
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_sell_include_party",
+    "ja": "編成中の記憶結晶が含まれています",
+    "en": "Your selection includes Memory Crystals assigned to parties."
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_sell_include_rarity",
+    "ja": "★3の記憶結晶が含まれています",
+    "en": "Your selection includes 3★ Memory Crystals."
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_tab_favorite",
+    "ja": "お気に入り選択",
+    "en": "Favorites"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_tab_select",
+    "ja": "強化選択",
+    "en": "Enhance"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_tab_sell",
+    "ja": "売却選択",
+    "en": "Sell"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_title_battle",
+    "ja": "キャラクター選択",
+    "en": "Select Character"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_title_item",
+    "ja": "アイテム選択",
+    "en": "Select Item"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_title_support",
+    "ja": "記憶結晶選択",
+    "en": "Select Memory Crystal"
+  },
+  {
+    "id": "ui/text.json/card_select_dialog_to_sell",
+    "ja": "売却画面へ",
+    "en": "Go to Sell"
+  }
+]

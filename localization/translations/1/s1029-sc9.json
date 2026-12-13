@@ -1,0 +1,232 @@
+[
+  {
+    "id": "section/1029/line/22/msg_text",
+    "ja": "――交渉で聖金貨二十枚を出したエルザに勝\nち、徽章を買う権利を手に入れたスバル。そ\nんなスバルに、エルザは……",
+    "en": "Subaru wins the right to buy the insignia, beating Elsa’s bid of twenty holy gold coins. But Elsa still has something to ask him…"
+  },
+  {
+    "id": "section/1029/line/23/msg_text",
+    "ja": "――盗品蔵内・夕刻",
+    "en": "Inside the Loot House — Dusk"
+  },
+  {
+    "id": "section/1029/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/24/msg_text",
+    "ja": "そういえば、依頼主……ってことは、\nエルザさんも、頼まれただけってことか？",
+    "en": "Come to think of it, you said “client”… So you were just hired to do this, Miss Elsa?"
+  },
+  {
+    "id": "section/1029/line/25/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1029/line/25/msg_text",
+    "ja": "そうなるわね。\n欲しがってるのは、依頼主の方。\n……あなた、ひょっとしてご同業？",
+    "en": "That’s right. My client is the one who wants it. …Could we be in the same line of work, by any chance?"
+  },
+  {
+    "id": "section/1029/line/25/option/0/msg_quote",
+    "ja": "俺と同業ってことは、\n無職ってことになるぜ！",
+    "en": "If we’re in the same line of work, that makes you unemployed!"
+  },
+  {
+    "id": "section/1029/line/25/option/0/msg_quote_subject",
+    "ja": "おどける",
+    "en": "Make a joke"
+  },
+  {
+    "id": "section/1029/line/25/option/1/msg_quote",
+    "ja": "違うけど、悪いことは言わねぇ。\n人の物を盗ませる依頼主とは\n手を切った方がいいと思うぜ",
+    "en": "No, but take it from me. If a client asks you to steal from people, you’re better off cutting ties."
+  },
+  {
+    "id": "section/1029/line/25/option/1/msg_quote_subject",
+    "ja": "忠告する",
+    "en": "Give her some advice"
+  },
+  {
+    "id": "section/1029/line/26/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1029/line/26/msg_text",
+    "ja": "ふぅん、無職……。\nなのに、そんな高価な物を持ってるのは\n何故なのかしらね？",
+    "en": "Hm. Unemployed… And yet you have something so valuable. I wonder why."
+  },
+  {
+    "id": "section/1029/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/27/msg_text",
+    "ja": "お、俺の話は、\nどうだっていいだろ……",
+    "en": "W-who cares about me, anyway…?"
+  },
+  {
+    "id": "section/1029/line/28/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1029/line/28/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/1029/line/284/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/284/msg_text",
+    "ja": "話のわからん奴じゃな……。\n儂は疲れたと言っとるんじゃ",
+    "en": "You really can’t take a hint, boy… I’m saying I’m tired."
+  },
+  {
+    "id": "section/1029/line/285/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1029/line/285/msg_text",
+    "ja": "あなた、いい子なのね。\nこの世に本物の悪意があるなんて知らない。\nそんな顔だわ",
+    "en": "You’re a good boy, aren’t you? You have the face of someone who has no idea that true malice exists in this world."
+  },
+  {
+    "id": "section/1029/line/29/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/29/msg_text",
+    "ja": "ともかく、交渉は終わった。\n今日はこれで店じまいじゃ",
+    "en": "In any case, the deal’s done. I’m closing up for today."
+  },
+  {
+    "id": "section/1029/line/29/option/0/msg_quote",
+    "ja": "ああ！\n爺さん、仲介ありがとな！",
+    "en": "Right! Thanks for brokering the deal, old man!"
+  },
+  {
+    "id": "section/1029/line/29/option/0/msg_quote_subject",
+    "ja": "合わせる",
+    "en": "Go along with him"
+  },
+  {
+    "id": "section/1029/line/29/option/1/msg_quote",
+    "ja": "へ？\nさっき店開けたばっかだろ？",
+    "en": "Huh? Didn’t you just open?"
+  },
+  {
+    "id": "section/1029/line/29/option/1/msg_quote_subject",
+    "ja": "ツッコむ",
+    "en": "Call him on it"
+  },
+  {
+    "id": "section/1029/line/30/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/30/msg_text",
+    "ja": "礼などいらんわい。\nほれ、とっとと帰った帰った",
+    "en": "No need to thank me. Now, off you go. Out, out."
+  },
+  {
+    "id": "section/1029/line/31/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1029/line/31/msg_text",
+    "ja": "それじゃ、交渉は残念な結果だったけれど、\n私はこれで、失礼するわね",
+    "en": "Well, the negotiations didn’t go my way, so if you’ll excuse me, I’ll be leaving."
+  },
+  {
+    "id": "section/1029/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/32/msg_text",
+    "ja": "ホントに悪いな、エルザさん",
+    "en": "I really am sorry, Miss Elsa."
+  },
+  {
+    "id": "section/1029/line/33/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/33/msg_text",
+    "ja": "普通は聖金貨が二十枚もあれば、\n競り負けんもんなんじゃがのう……",
+    "en": "Normally, twenty holy gold coins would be more than enough to win a bid…"
+  },
+  {
+    "id": "section/1029/line/34/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/34/msg_text",
+    "ja": "ま、アタシの運気が絶好調すぎたんだな！\nこりゃアタシの時代が到来したか？",
+    "en": "Guess my luck’s just that good! Has the age of Felt finally arrived?"
+  },
+  {
+    "id": "section/1029/line/35/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1029/line/35/msg_text",
+    "ja": "……そういえば、あなたはその徽章を\n手に入れて、どうするの？",
+    "en": "…Come to think of it, what do you intend to do once you get your hands on that insignia?"
+  },
+  {
+    "id": "section/1029/line/35/option/0/msg_quote",
+    "ja": "ああ、元の持ち主探して返すんだよ",
+    "en": "Oh, I’m gonna find its rightful owner and give it back."
+  },
+  {
+    "id": "section/1029/line/35/option/0/msg_quote_subject",
+    "ja": "理由を言う",
+    "en": "Tell her why"
+  },
+  {
+    "id": "section/1029/line/35/option/1/msg_quote",
+    "ja": "盗品を買い取るのに真っ当な理由が\n必要なのか？あんただって、依頼主に\nついて聞かれても、何も言えねぇだろ？",
+    "en": "Do I need a good reason to buy stolen goods? I bet if I asked about your client, you couldn’t tell me anything either."
+  },
+  {
+    "id": "section/1029/line/35/option/1/msg_quote_subject",
+    "ja": "理由は言わない",
+    "en": "Keep it to yourself"
+  },
+  {
+    "id": "section/1029/line/36/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1029/line/36/msg_text",
+    "ja": "……そう。そうなのね",
+    "en": "…I see. Is that so?"
+  },
+  {
+    "id": "section/1029/scene/9/name",
+    "ja": "最悪の失言",
+    "en": "The Worst Thing to Say"
+  },
+  {
+    "id": "section/1029/scene/9/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

@@ -1,0 +1,667 @@
+[
+  {
+    "id": "data/home_voices.json/models/petra01/aprilfool/0/t",
+    "ja": "私、嘘なんかつかないもん！",
+    "en": "I don't tell lies!"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/aprilfool/1/t",
+    "ja": "私、嘘なんかつかないもん！",
+    "en": "I don't tell lies!"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/birthday/0/t",
+    "ja": "今日は私の誕生日なんだー！うふふっお菓子のお返しに、欲しいものお願いしてもいい？",
+    "en": "It's my birthday today! Hehe. Can I ask for what I want in return for the sweets?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/birthday/1/t",
+    "ja": "今日は私の誕生日なんだー！うふふっお菓子のお返しに、欲しいものお願いしてもいい？",
+    "en": "It's my birthday today! Hehe. Can I ask for what I want in return for the sweets?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/christmas/0/t",
+    "ja": "うーん、いい子が贈り物をもらえる日なんだ。楽しそうだね。",
+    "en": "Hmm, a day when good kids get presents. That sounds fun."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/christmas/1/t",
+    "ja": "うーん、いい子が贈り物をもらえる日なんだ。楽しそうだね。",
+    "en": "Hmm, a day when good kids get presents. That sounds fun."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/halloween/0/t",
+    "ja": "村のお家全部からお菓子もらう自信あるよ一緒に行く？",
+    "en": "I bet I can get sweets from every house in the village. Want to come with me?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/halloween/1/t",
+    "ja": "村のお家全部からお菓子もらう自信あるよ一緒に行く？",
+    "en": "I bet I can get sweets from every house in the village. Want to come with me?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/idle/0/t",
+    "ja": "えっと、何か御用？お手伝いとかいる？",
+    "en": "Um, did you need something? Do you want help?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/idle/1/t",
+    "ja": "そんなに暇そうにしてるとみんなに捕まって遊ばれちゃうよ。",
+    "en": "If you look that bored, everyone's going to catch you and make you play with them."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/idle/2/t",
+    "ja": "疲れてるならここで一休みしていけばいいよお屋敷の人には内緒にしといてあげる。",
+    "en": "If you're tired, take a little break here. I won't tell anyone at the mansion."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/idle/3/t",
+    "ja": "えっと、何か御用？お手伝いとかいる？",
+    "en": "Um, did you need something? Do you want help?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/idle/4/t",
+    "ja": "今日は暇なの？リュカたちがまた、ジャリガニ釣りに行きたいって！",
+    "en": "Are you free today? Luca and the others want to go catch crayfish again!"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/idle/5/t",
+    "ja": "ああ、また怠けてる。行けないんだ。お屋敷の人に言いつけちゃおうかな。",
+    "en": "Oh, you're slacking off again. That's not allowed. Maybe I'll tell someone at the mansion."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/morning/0/t",
+    "ja": "あ、おはよう。今日はみんなでジャリガニ釣りに行くんだよ。",
+    "en": "Oh, good morning. We're all going to catch crayfish today."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/morning/1/t",
+    "ja": "おはよう。朝からお買い物？お屋敷の仕事も大変なんだね。",
+    "en": "Morning! Shopping this early? You work pretty hard at the mansion, don't you?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/morning/2/t",
+    "ja": "あ、おはよう。今日はみんなでジャリガニ釣りに行くんだよ。",
+    "en": "Oh, good morning. We're all going to catch crayfish today."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/morning/3/t",
+    "ja": "おはよう。朝からお買い物？お屋敷の仕事も大変なんだね。",
+    "en": "Morning! Shopping this early? You work pretty hard at the mansion, don't you?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/newyear/0/t",
+    "ja": "新年のお祝いは、お母さんと一緒にごちそうを作るの！スバルも食べに来る？",
+    "en": "I'm making a feast with Mom to celebrate the new year! Want to come eat with us, Subaru?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/newyear/1/t",
+    "ja": "新年のお祝いは、お母さんと一緒にごちそうを作るの！スバルも食べに来る？",
+    "en": "I'm making a feast with Mom to celebrate the new year! Want to come eat with us, Subaru?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/newyeareve/0/t",
+    "ja": "今年いろいろあったけど来年は夢に一歩近づけるといいな。",
+    "en": "Lots happened this year, but I hope I can get a step closer to my dream next year."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/newyeareve/1/t",
+    "ja": "今年いろいろあったけど来年は夢に一歩近づけるといいな。",
+    "en": "Lots happened this year, but I hope I can get a step closer to my dream next year."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/night/0/t",
+    "ja": "え、もうこんな時間？早く寝ないと怒られちゃうかも。",
+    "en": "Huh? It's this late already? I'd better get to bed or I'll get told off."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/night/1/t",
+    "ja": "お屋敷だとこんな遅くまで仕事があるの？早く寝ないと体に良くないんじゃない？",
+    "en": "Do they have you working this late at the mansion? Isn't it bad for you if you don't get to bed early?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/night/2/t",
+    "ja": "え、もうこんな時間？早く寝ないと怒られちゃうかも。",
+    "en": "Huh? It's this late already? I'd better get to bed or I'll get told off."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/night/3/t",
+    "ja": "お屋敷だとこんな遅くまで仕事があるの？早く寝ないと体に良くないんじゃない？",
+    "en": "Do they have you working this late at the mansion? Isn't it bad for you if you don't get to bed early?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/noon/0/t",
+    "ja": "そろそろお昼だから帰らないとお父さんとお母さんが待ってるし。",
+    "en": "It's nearly lunchtime, so I have to get home. Mom and Dad are waiting for me."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/noon/1/t",
+    "ja": "昼間からみんなと遊んでて大丈夫なの？もしかして…あ、自由時間なんだね。",
+    "en": "Is it okay to be out playing with everyone in the middle of the day? Or are you… Oh, it's your free time."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/noon/2/t",
+    "ja": "そろそろお昼だから帰らないとお父さんとお母さんが待ってるし。",
+    "en": "It's nearly lunchtime, so I have to get home. Mom and Dad are waiting for me."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/noon/3/t",
+    "ja": "昼間からみんなと遊んでて大丈夫なの？もしかして…あ、自由時間なんだね。",
+    "en": "Is it okay to be out playing with everyone in the middle of the day? Or are you… Oh, it's your free time."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/present/0/t",
+    "ja": "何か荷物が届いたって私も一緒に見てもいい？",
+    "en": "They say a package came for you. Can I come see it with you?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/present/1/t",
+    "ja": "何か荷物が届いたって私も一緒に見てもいい？",
+    "en": "They say a package came for you. Can I come see it with you?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/setsubun/0/t",
+    "ja": "え？今日は村に豆を買いに来たの？そんなにいっぱい何に使うの？",
+    "en": "Huh? You came to the village to buy beans today? What do you need so many for?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/setsubun/1/t",
+    "ja": "え？今日は村に豆を買いに来たの？そんなにいっぱい何に使うの？",
+    "en": "Huh? You came to the village to buy beans today? What do you need so many for?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/tanabata/0/t",
+    "ja": "えーお願いを書くの？みんなに見られたら恥ずかしいから聞きたいなら特別に教えてあげる。",
+    "en": "What, I have to write my wish down? It's embarrassing if everybody sees it. If you want to know, I'll tell just you."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/tanabata/1/t",
+    "ja": "えーお願いを書くの？みんなに見られたら恥ずかしいから聞きたいなら特別に教えてあげる。",
+    "en": "What, I have to write my wish down? It's embarrassing if everybody sees it. If you want to know, I'll tell just you."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/touch/0/t",
+    "ja": "初めて会う人がこっちの名前を知ってたらちょっと怖いよねお父さんとお母さんに相談しちゃう。",
+    "en": "When someone I've never met knows my name, it's a little scary. I'd have to talk to Mom and Dad."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/touch/1/t",
+    "ja": "ね、イーナはオシャレすればもっともっと可愛くなると思う、色々教えてあげないと、私、お姉さんだから。",
+    "en": "Hey, I think Meina would look even cuter if she dressed up a little. I have to show her all sorts of things. I'm the big girl, after all."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/touch/10/t",
+    "ja": "村のみんなは子供っぽくってなかなか話が合わないの頼られるのは嫌いじゃないんだけどね。",
+    "en": "Everyone in the village is so childish it can be hard to talk to them. I don't mind them counting on me, though."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/touch/11/t",
+    "ja": "みんなが迷惑かけちゃってごめんね私ができることなら手伝ってあげるから。",
+    "en": "Sorry everyone caused you trouble. If there's anything I can do, I'll help."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/touch/12/t",
+    "ja": "村のみんなに将来の夢を話すと、そんなの無理ってみんな笑うけど、スバルは笑わなかったよね。",
+    "en": "When I told people in the village what I wanted to do someday, they all laughed and said it was impossible. You didn't laugh, though, Subaru."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/touch/13/t",
+    "ja": "私の将来の夢、今二つあってどっちにしようかなって迷ってるの。どっちも叶えられたらいいんだけど。",
+    "en": "I've got two dreams for when I grow up now. I can't decide which one to pick. It'd be nice if I could do both."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/touch/14/t",
+    "ja": "いつか王都で服を作る仕事がしたいなって応援してくれるよね。",
+    "en": "I want to work making clothes in the capital someday. You'll cheer me on, right?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/touch/15/t",
+    "ja": "服を作るのは大好き、それはこれからも変わらないけど今の夢はちょっと違うかも。",
+    "en": "I love making clothes, and that's never going to change. But I think my dream is a little different now."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/touch/2/t",
+    "ja": "村のみんなは子供っぽくってなかなか話が合わないの頼られるのは嫌いじゃないんだけどね。",
+    "en": "Everyone in the village is so childish it can be hard to talk to them. I don't mind them counting on me, though."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/touch/3/t",
+    "ja": "みんなが迷惑かけちゃってごめんね私ができることなら手伝ってあげるから。",
+    "en": "Sorry everyone caused you trouble. If there's anything I can do, I'll help."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/touch/4/t",
+    "ja": "村のみんなに将来の夢を話すと、そんなの無理ってみんな笑うけど、スバルは笑わなかったよね。",
+    "en": "When I told people in the village what I wanted to do someday, they all laughed and said it was impossible. You didn't laugh, though, Subaru."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/touch/5/t",
+    "ja": "私の将来の夢、今二つあってどっちにしようかなって迷ってるの。どっちも叶えられたらいいんだけど。",
+    "en": "I've got two dreams for when I grow up now. I can't decide which one to pick. It'd be nice if I could do both."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/touch/6/t",
+    "ja": "わたし、服を作るのが好きで…えへ、この服も自分で作ったんだよ？どう？かわいい？",
+    "en": "I like making clothes… Hehe. I made this outfit myself, you know. Well? Is it cute?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/touch/7/t",
+    "ja": "私、何も見えてなかったのかも。みんなに優しくされて、ずっとそれが当たり前だって思っちゃってたのかなって。",
+    "en": "Maybe I wasn't seeing things clearly at all. Everyone was so kind to me, and I guess I just thought it would always be that way."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/touch/8/t",
+    "ja": "初めて会う人がこっちの名前を知ってたらちょっと怖いよねお父さんとお母さんに相談しちゃう。",
+    "en": "When someone I've never met knows my name, it's a little scary. I'd have to talk to Mom and Dad."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/touch/9/t",
+    "ja": "ね、イーナはオシャレすればもっともっと可愛くなると思う、色々教えてあげないと、私、お姉さんだから。",
+    "en": "Hey, I think Meina would look even cuter if she dressed up a little. I have to show her all sorts of things. I'm the big girl, after all."
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/valentine/0/t",
+    "ja": "お菓子？えへへ、用意してるよ！ねえ、欲しい？欲しい？どうしよっかなー？",
+    "en": "Sweets? Hehe, I've got some ready! Do you want them? Do you, do you? Hmm, what should I do?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/valentine/1/t",
+    "ja": "お菓子？えへへ、用意してるよ！ねえ、欲しい？欲しい？どうしよっかなー？",
+    "en": "Sweets? Hehe, I've got some ready! Do you want them? Do you, do you? Hmm, what should I do?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/whiteday/0/t",
+    "ja": "あ！今後ろに隠したのって私へのお返しでしょ！やったー！嬉しい！",
+    "en": "Oh! What you just hid behind your back is my return gift, isn't it? I knew it! I'm so happy!"
+  },
+  {
+    "id": "data/home_voices.json/models/petra01/whiteday/1/t",
+    "ja": "あ！今後ろに隠したのって私へのお返しでしょ！やったー！嬉しい！",
+    "en": "Oh! What you just hid behind your back is my return gift, isn't it? I knew it! I'm so happy!"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/aprilfool/0/t",
+    "ja": "ラム姉さまが洗濯のとき、スバルの服破いちゃったみたい！ああ、嘘じゃないよ！",
+    "en": "I think Ram tore your clothes when she did the washing, Subaru! Hey, I'm not lying!"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/birthday/0/t",
+    "ja": "もう立派な大人です。ちゃんと大人として扱ってね。",
+    "en": "I'm a proper grown-up now. Treat me like one, okay?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/christmas/0/t",
+    "ja": "クリスマスのご馳走は作りがいがあるけど後片付けが大変そう。",
+    "en": "A Christmas feast is fun to make, but cleaning it up afterward sounds like a lot of work."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/halloween/0/t",
+    "ja": "私もついにハロウィーンでお菓子をあげる立場になったのかな。また大人に近づいちゃった。",
+    "en": "Am I finally one of the people who gives out sweets on Halloween? I just got a little more grown up."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/idle/0/t",
+    "ja": "どうしたの？ぼーっとしてタルーと焼いたけど食べる？",
+    "en": "What's wrong? You're staring into space. I baked a tart. Want some?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/idle/1/t",
+    "ja": "はい、冷やしたタオル。これで顔を拭いてシャキッとして。",
+    "en": "Here, I chilled a towel for you. Wipe your face with it and perk up."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/idle/2/t",
+    "ja": "別に私怒ってなんていません。少しくらい放っておかれたって平気です。",
+    "en": "No, I am not mad. I don't mind being left alone for a little while."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/morning/0/t",
+    "ja": "おはようございます。もうすぐ朝食なので、それまでに顔を洗ってくださいね。",
+    "en": "Good morning. Breakfast will be ready soon, so please wash your face before then."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/morning/1/t",
+    "ja": "まだ眠いけど冷たいお水で顔を洗って元気よくいこうっと。",
+    "en": "I'm still sleepy, but I'll wash my face with cold water and get going!"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/newyear/0/t",
+    "ja": "新年だね。今年も目一杯お世話しますので、よろしくお願いします。",
+    "en": "It's the new year. I'll do everything I can to look after you again this year!"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/newyeareve/0/t",
+    "ja": "大掃除、終わらせましたー！イヘヘー、褒めてくれていいよー！",
+    "en": "I finished all the cleaning! Hehe, I wouldn't mind a little praise!"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/night/0/t",
+    "ja": "お昼はお仕事が忙しい分、夜の空いた時間でお勉強もしなきゃ。",
+    "en": "My work keeps me busy during the day, so I have to study in my free time at night."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/night/1/t",
+    "ja": "今日も一日、あっという間だったなー。よし、明日からまた頑張ろう！",
+    "en": "The day went by in a flash again. All right! I'll work hard again tomorrow!"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/noon/0/t",
+    "ja": "いい天気ー！洗濯物も乾きそう！",
+    "en": "What a lovely day! The washing should dry nicely."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/noon/1/t",
+    "ja": "お昼ごはんが済んだら、村に買い出しに行かないとースバル様、一緒に行ってくれる？",
+    "en": "After lunch I have to go shopping in the village. Will you come with me, Master Subaru?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/present/0/t",
+    "ja": "お届け物が届いてます。中、開けてみてもいい？",
+    "en": "A delivery came for you. Can I open it and see what's inside?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/setsubun/0/t",
+    "ja": "え？豆をまいちゃうの？お料理に使ったほうがいいのに。",
+    "en": "What? You're going to throw the beans? They'd be better in the cooking."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/tanabata/0/t",
+    "ja": "掃除も洗濯もお料理ももっともっとうまくできるようになりますように。",
+    "en": "I wish to get much, much better at cleaning, washing clothes, and cooking."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/touch/0/t",
+    "ja": "お屋敷でメイドを募集してるって聞いたから、応募したら受かっちゃった。これからよろしくお願いします。",
+    "en": "I heard the mansion was looking for maids. I applied, and they took me! I look forward to working with you."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/touch/1/t",
+    "ja": "おかえりなさいませ。思ったよりずーっと早いおかえりでしたね。えっと、これでよかったかな。",
+    "en": "Welcome home. You're back much earlier than I expected. Um, did I say that right?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/touch/2/t",
+    "ja": "お姉ちゃんたちがちゃんと教えてくれるから掃除も洗濯も料理もどんどん上手になってるよ。",
+    "en": "The older maids teach me properly, so I'm getting better and better at cleaning, washing clothes, and cooking."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/touch/3/t",
+    "ja": "背も髪も少し伸びたんだだんだん大人に近づいているのかな。",
+    "en": "I'm a little taller and my hair's a little longer. I wonder if I'm getting closer to being grown up."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/touch/4/t",
+    "ja": "スバル様には洋服よりこの黒い変な服が似合ってるよねこっちの方が洗濯しやすいし。",
+    "en": "That strange black outfit suits you better than the other clothes, Master Subaru. It's easier to wash, too."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/touch/5/t",
+    "ja": "スバル様ハンカチ受け取ってくれるかな大事に持って帰ってくれるといいな。",
+    "en": "I wonder if Master Subaru will take my handkerchief. I hope he brings it home safe."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/touch/6/t",
+    "ja": "頭をクシャクシャーって撫でてもらえるの後で髪を整えるのが大変だけどでもとっても大好き。",
+    "en": "I love it when you ruffle my hair, even though it's hard to get it neat again afterward."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/touch/7/t",
+    "ja": "え？いつも迷惑をかけてるから埋め合わせがしたいの？じゃあ、一緒にお出かけ一回！それで満足してあげる！",
+    "en": "Huh? You always cause me trouble, so you want to make it up to me? Then take me out once! That'll make us even."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/valentine/0/t",
+    "ja": "特製の焼き菓子作ってみましたー！いーっぱい召し上がれ！",
+    "en": "I made my special baked sweets! Help yourself to loooots!"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_maid01/whiteday/0/t",
+    "ja": "スバル様って気にしてる人がいっぱいいてホワイトデーは大変そう。",
+    "en": "There are lots of people you care about, Master Subaru. White Day must be tough for you."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/aprilfool/0/t",
+    "ja": "私、嘘なんかつかないもん！",
+    "en": "I don't tell lies!"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/birthday/0/t",
+    "ja": "今日は私の誕生日なんだー！うふふっお菓子のお返しに、欲しいものお願いしてもいい？",
+    "en": "It's my birthday today! Hehe. Can I ask for what I want in return for the sweets?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/christmas/0/t",
+    "ja": "うーん、いい子が贈り物をもらえる日なんだ。楽しそうだね。",
+    "en": "Hmm, a day when good kids get presents. That sounds fun."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/halloween/0/t",
+    "ja": "村のお家全部からお菓子もらう自信あるよ一緒に行く？",
+    "en": "I bet I can get sweets from every house in the village. Want to come with me?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/idle/0/t",
+    "ja": "えっと、何か御用？お手伝いとかいる？",
+    "en": "Um, did you need something? Do you want help?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/idle/1/t",
+    "ja": "そんなに暇そうにしてるとみんなに捕まって遊ばれちゃうよ。",
+    "en": "If you look that bored, everyone's going to catch you and make you play with them."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/idle/2/t",
+    "ja": "疲れてるならここで一休みしていけばいいよお屋敷の人には内緒にしといてあげる。",
+    "en": "If you're tired, take a little break here. I won't tell anyone at the mansion."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/morning/0/t",
+    "ja": "あ、おはよう。今日はみんなでジャリガニ釣りに行くんだよ。",
+    "en": "Oh, good morning. We're all going to catch crayfish today."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/morning/1/t",
+    "ja": "おはよう。朝からお買い物？お屋敷の仕事も大変なんだね。",
+    "en": "Morning! Shopping this early? You work pretty hard at the mansion, don't you?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/newyear/0/t",
+    "ja": "新年のお祝いは、お母さんと一緒にごちそうを作るの！スバルも食べに来る？",
+    "en": "I'm making a feast with Mom to celebrate the new year! Want to come eat with us, Subaru?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/newyeareve/0/t",
+    "ja": "今年いろいろあったけど来年は夢に一歩近づけるといいな。",
+    "en": "Lots happened this year, but I hope I can get a step closer to my dream next year."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/night/0/t",
+    "ja": "え、もうこんな時間？早く寝ないと怒られちゃうかも。",
+    "en": "Huh? It's this late already? I'd better get to bed or I'll get told off."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/night/1/t",
+    "ja": "お屋敷だとこんな遅くまで仕事があるの？早く寝ないと体に良くないんじゃない？",
+    "en": "Do they have you working this late at the mansion? Isn't it bad for you if you don't get to bed early?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/noon/0/t",
+    "ja": "そろそろお昼だから帰らないとお父さんとお母さんが待ってるし。",
+    "en": "It's nearly lunchtime, so I have to get home. Mom and Dad are waiting for me."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/noon/1/t",
+    "ja": "昼間からみんなと遊んでて大丈夫なの？もしかして…あ、自由時間なんだね。",
+    "en": "Is it okay to be out playing with everyone in the middle of the day? Or are you… Oh, it's your free time."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/present/0/t",
+    "ja": "何か荷物が届いたって私も一緒に見てもいい？",
+    "en": "They say a package came for you. Can I come see it with you?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/setsubun/0/t",
+    "ja": "え？今日は村に豆を買いに来たの？そんなにいっぱい何に使うの？",
+    "en": "Huh? You came to the village to buy beans today? What do you need so many for?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/tanabata/0/t",
+    "ja": "えーお願いを書くの？みんなに見られたら恥ずかしいから聞きたいなら特別に教えてあげる。",
+    "en": "What, I have to write my wish down? It's embarrassing if everybody sees it. If you want to know, I'll tell just you."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/touch/0/t",
+    "ja": "いつもと同じ景色なのに、デートしてるとなんだか違って見えるね。ちょっと不思議な気分。",
+    "en": "It's the same view as always, but somehow it looks different on a date. It's a funny feeling."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/touch/1/t",
+    "ja": "今日は二人きりなんだから、村のみんなには見つからないようにしようね。えへへ、なんだかドキドキしちゃうね。",
+    "en": "It's just the two of us today, so let's make sure no one in the village sees us. Hehe, this is making my heart race."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/touch/2/t",
+    "ja": "あのね、今日はチョコを作ってきたんだ。後で食べてくれると嬉しいな。",
+    "en": "Hey, I made some chocolate today. I'd be happy if you ate it later."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/touch/3/t",
+    "ja": "みんなが迷惑かけちゃってごめんね私ができることなら手伝ってあげるから。",
+    "en": "Sorry everyone caused you trouble. If there's anything I can do, I'll help."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/touch/4/t",
+    "ja": "村のみんなに将来の夢を話すと、そんなの無理ってみんな笑うけど、スバルは笑わなかったよね。",
+    "en": "When I told people in the village what I wanted to do someday, they all laughed and said it was impossible. You didn't laugh, though, Subaru."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/touch/5/t",
+    "ja": "私の将来の夢、今二つあってどっちにしようかなって迷ってるの。どっちも叶えられたらいいんだけど。",
+    "en": "I've got two dreams for when I grow up now. I can't decide which one to pick. It'd be nice if I could do both."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/touch/6/t",
+    "ja": "わたし、服を作るのが好きで…えへ、この服も自分で作ったんだよ？どう？かわいい？",
+    "en": "I like making clothes… Hehe. I made this outfit myself, you know. Well? Is it cute?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/touch/7/t",
+    "ja": "私、何も見えてなかったのかも。みんなに優しくされて、ずっとそれが当たり前だって思っちゃってたのかなって。",
+    "en": "Maybe I wasn't seeing things clearly at all. Everyone was so kind to me, and I guess I just thought it would always be that way."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/valentine/0/t",
+    "ja": "お菓子？えへへ、用意してるよ！ねえ、欲しい？欲しい？どうしよっかなー？",
+    "en": "Sweets? Hehe, I've got some ready! Do you want them? Do you, do you? Hmm, what should I do?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_valentine01/whiteday/0/t",
+    "ja": "あ！今後ろに隠したのって私へのお返しでしょ！やったー！嬉しい！",
+    "en": "Oh! What you just hid behind your back is my return gift, isn't it? I knew it! I'm so happy!"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/birthday/0/t",
+    "ja": "今日は私の誕生日なんだー！うふふっお菓子のお返しに、欲しいものお願いしてもいい？",
+    "en": "It's my birthday today! Hehe. Can I ask for what I want in return for the sweets?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/christmas/0/t",
+    "ja": "うーん、いい子が贈り物をもらえる日なんだ。楽しそうだね。",
+    "en": "Hmm, a day when good kids get presents. That sounds fun."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/idle/0/t",
+    "ja": "えっと、何か御用？お手伝いとかいる？",
+    "en": "Um, did you need something? Do you want help?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/idle/1/t",
+    "ja": "そんなに暇そうにしてるとみんなに捕まって遊ばれちゃうよ。",
+    "en": "If you look that bored, everyone's going to catch you and make you play with them."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/idle/2/t",
+    "ja": "疲れてるならここで一休みしていけばいいよお屋敷の人には内緒にしといてあげる。",
+    "en": "If you're tired, take a little break here. I won't tell anyone at the mansion."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/morning/0/t",
+    "ja": "あ、おはよう。今日はみんなでジャリガニ釣りに行くんだよ。",
+    "en": "Oh, good morning. We're all going to catch crayfish today."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/morning/1/t",
+    "ja": "おはよう。朝からお買い物？お屋敷の仕事も大変なんだね。",
+    "en": "Morning! Shopping this early? You work pretty hard at the mansion, don't you?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/newyear/0/t",
+    "ja": "新年のお祝いは、お母さんと一緒にごちそうを作るの！スバルも食べに来る？",
+    "en": "I'm making a feast with Mom to celebrate the new year! Want to come eat with us, Subaru?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/night/0/t",
+    "ja": "え、もうこんな時間？早く寝ないと怒られちゃうかも。",
+    "en": "Huh? It's this late already? I'd better get to bed or I'll get told off."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/night/1/t",
+    "ja": "お屋敷だとこんな遅くまで仕事があるの？早く寝ないと体に良くないんじゃない？",
+    "en": "Do they have you working this late at the mansion? Isn't it bad for you if you don't get to bed early?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/noon/0/t",
+    "ja": "そろそろお昼だから帰らないとお父さんとお母さんが待ってるし。",
+    "en": "It's nearly lunchtime, so I have to get home. Mom and Dad are waiting for me."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/noon/1/t",
+    "ja": "昼間からみんなと遊んでて大丈夫なの？もしかして…あ、自由時間なんだね。",
+    "en": "Is it okay to be out playing with everyone in the middle of the day? Or are you… Oh, it's your free time."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/touch/0/t",
+    "ja": "ねえ、この楽器の音、綺麗でしょ？スバル様のリュリーレと合わせてみたいな。",
+    "en": "Listen, this instrument sounds pretty, doesn't it? I'd like to play it with your lyre, Master Subaru."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/touch/1/t",
+    "ja": "クリスマスのお祝いに、フレデリカ姉さまと一緒に、いーっぱいお料理作ったの。たくさん食べてね。",
+    "en": "Frederica and I made loooots of food for Christmas. Eat as much as you like!"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/touch/2/t",
+    "ja": "サンタクロースってわざわざ煙突からお家に入ってくるの？後でお掃除するのが大変そう。",
+    "en": "Does Santa really go out of his way to come in through the chimney? That sounds hard to clean afterward."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/touch/3/t",
+    "ja": "みんなが迷惑かけちゃってごめんね私ができることなら手伝ってあげるから。",
+    "en": "Sorry everyone caused you trouble. If there's anything I can do, I'll help."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/touch/4/t",
+    "ja": "村のみんなに将来の夢を話すと、そんなの無理ってみんな笑うけど、スバルは笑わなかったよね。",
+    "en": "When I told people in the village what I wanted to do someday, they all laughed and said it was impossible. You didn't laugh, though, Subaru."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/touch/5/t",
+    "ja": "私の将来の夢、今二つあってどっちにしようかなって迷ってるの。どっちも叶えられたらいいんだけど。",
+    "en": "I've got two dreams for when I grow up now. I can't decide which one to pick. It'd be nice if I could do both."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/touch/6/t",
+    "ja": "わたし、服を作るのが好きで…えへ、この服も自分で作ったんだよ？どう？かわいい？",
+    "en": "I like making clothes… Hehe. I made this outfit myself, you know. Well? Is it cute?"
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/touch/7/t",
+    "ja": "私、何も見えてなかったのかも。みんなに優しくされて、ずっとそれが当たり前だって思っちゃってたのかなって。",
+    "en": "Maybe I wasn't seeing things clearly at all. Everyone was so kind to me, and I guess I just thought it would always be that way."
+  },
+  {
+    "id": "data/home_voices.json/models/petra_xmas01/valentine/0/t",
+    "ja": "お菓子？えへへ、用意してるよ！ねえ、欲しい？欲しい？どうしよっかなー？",
+    "en": "Sweets? Hehe, I've got some ready! Do you want them? Do you, do you? Hmm, what should I do?"
+  }
+]

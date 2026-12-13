@@ -1,0 +1,832 @@
+[
+  {
+    "id": "section/2712/line/1/msg_text",
+    "ja": "――ロズワールの飛行魔法で体力を奪われる\nスバル。休憩を挟みながら、一人目の貴族ラ\nヴンキル侯爵の屋敷に到着する。",
+    "en": "Roswaal’s flight magic left Subaru exhausted. After a few stops, they arrived at the estate of the first noble on their list, Marquis Ravunkil."
+  },
+  {
+    "id": "section/2712/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/10/msg_text",
+    "ja": "ばっちりポイントを稼いで、是が非でも\nエミリアたんを応援したくさせてやるぜ！",
+    "en": "I’m gonna rack up so many points that she’ll be dying to back Emilia-tan!"
+  },
+  {
+    "id": "section/2712/line/11/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/2712/line/11/msg_text",
+    "ja": "あーら、お久しぶりじゃないの\nメイザース辺境伯――",
+    "en": "Oh, if it isn’t Margrave Mathers! It’s been ages—"
+  },
+  {
+    "id": "section/2712/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/12/msg_text",
+    "ja": "お、きたか……！",
+    "en": "Oh, here we go…!"
+  },
+  {
+    "id": "section/2712/line/13/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/2712/line/13/msg_text",
+    "ja": "――ううン、ロジィちゃん！",
+    "en": "Nooo, it’s my darling Rozzie!"
+  },
+  {
+    "id": "section/2712/line/14/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/14/msg_text",
+    "ja": "ご無沙汰をしておりまーぁした、\nラヴンキル侯爵",
+    "en": "It has indeed been some tiiime, Marquis Ravunkil."
+  },
+  {
+    "id": "section/2712/line/15/msg_character",
+    "ja": "ラヴンキル",
+    "en": "Ravunkil"
+  },
+  {
+    "id": "section/2712/line/15/msg_text",
+    "ja": "ヤダもう、アタシのことは\nラヴィと呼んでって、いっつも\n言ってるじゃないの！",
+    "en": "Oh, stop it. I always tell you to call me Ravi!"
+  },
+  {
+    "id": "section/2712/line/16/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/16/msg_text",
+    "ja": "こーぉれはこれは\n失礼をいたしましたラヴィちゃん",
+    "en": "Oh, dear, my sincerest apologies, darling Ravi."
+  },
+  {
+    "id": "section/2712/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/17/msg_text",
+    "ja": "ろ、ロジィにラヴィ……？\nやべぇ、このノリは予想の斜め上だったぜ",
+    "en": "R-Rozzie and Ravi…? Damn, I was not ready for this kind of energy."
+  },
+  {
+    "id": "section/2712/line/18/msg_character",
+    "ja": "ラヴンキル",
+    "en": "Ravunkil"
+  },
+  {
+    "id": "section/2712/line/18/msg_text",
+    "ja": "あらヤダ、どうしたの？\nこのかわいい男の子！\n初めてじゃない！？",
+    "en": "Oh my, what have we here? What a cute boy! I haven’t met him before, have I?"
+  },
+  {
+    "id": "section/2712/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/19/msg_text",
+    "ja": "あ、ど、どうも……",
+    "en": "Ah, h-hello…"
+  },
+  {
+    "id": "section/2712/line/2/msg_text",
+    "ja": "――ラヴンキル侯爵邸の玄関ホール・昼",
+    "en": "Marquis Ravunkil’s Estate, Entrance Hall — Day"
+  },
+  {
+    "id": "section/2712/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/20/msg_text",
+    "ja": "（む、むちゃくちゃ香水くせぇ……！\n　顔に出ないようにしねぇと！）",
+    "en": "(The perfume’s so strong…! Whatever you do, don’t let it show on your face!)"
+  },
+  {
+    "id": "section/2712/line/21/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/21/msg_text",
+    "ja": "ナツキ・スバルくんといって、\n先日雇ったんですよ",
+    "en": "This is Subaru Natsuki. I hired him a few days ago."
+  },
+  {
+    "id": "section/2712/line/22/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/22/msg_text",
+    "ja": "まだまだ教育している最中でねーぇ。\nなにか失礼があるかも知れませんが\nそのときはどうか大目に見ていただけますと",
+    "en": "He’s still very much in traaaining. If he causes any offense, I hope you’ll overlook it."
+  },
+  {
+    "id": "section/2712/line/222/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/222/msg_text",
+    "ja": "乙女なら誰だって一つや二つ、\nいや五つや六つくらいは\n秘密を抱えているものさーぁ",
+    "en": "Every maiden has a secret or two. Or five or six, perhaaaps."
+  },
+  {
+    "id": "section/2712/line/223/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/223/msg_text",
+    "ja": "あんまり深入りしないのーぉが、\n賢い男の立ち回り方だよ",
+    "en": "A clever man knows better than to pry too deeeply."
+  },
+  {
+    "id": "section/2712/line/224/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/224/msg_text",
+    "ja": "忠告、肝に銘じるぜ……！",
+    "en": "I’ll take that to heart…!"
+  },
+  {
+    "id": "section/2712/line/23/msg_character",
+    "ja": "ラヴンキル",
+    "en": "Ravunkil"
+  },
+  {
+    "id": "section/2712/line/23/msg_text",
+    "ja": "ンもぅ、しばらく顔を見せないと思ったら\nこんな男の子に手を出すなんて……",
+    "en": "Well, I never. You vanish for ages and the next thing I know, you’ve got your hands on a boy like this…"
+  },
+  {
+    "id": "section/2712/line/24/msg_character",
+    "ja": "ラヴンキル",
+    "en": "Ravunkil"
+  },
+  {
+    "id": "section/2712/line/24/msg_text",
+    "ja": "アタシというモノがありながら、\nロジィちゃんも隅に置けないわねえ",
+    "en": "And here I thought you had me. You’re quite the sly one, Rozzie."
+  },
+  {
+    "id": "section/2712/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/25/msg_text",
+    "ja": "あ、や、その……",
+    "en": "Ah, um, well…"
+  },
+  {
+    "id": "section/2712/line/26/msg_character",
+    "ja": "ラヴンキル",
+    "en": "Ravunkil"
+  },
+  {
+    "id": "section/2712/line/26/msg_text",
+    "ja": "あら、でもよく見ると\n結構可愛いじゃない。\nあの双子ちゃんたちよりアタシの好みかも！",
+    "en": "Oh, but up close he really is quite cute. He might be more my type than those twins!"
+  },
+  {
+    "id": "section/2712/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/27/msg_text",
+    "ja": "ひぃっ！？",
+    "en": "Eek?!"
+  },
+  {
+    "id": "section/2712/line/28/msg_text",
+    "ja": "ラヴンキル侯爵に肩を撫でられて、\nスバルの全身に怖気が走る。",
+    "en": "The marquis stroked Subaru’s shoulder. He shuddered from head to toe."
+  },
+  {
+    "id": "section/2712/line/29/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/29/msg_text",
+    "ja": "私の使用人に勝手に唾をつけられては\n困るねーぇ。\n今、スバルくんは私のものなのだから",
+    "en": "I can’t have anyone staking a claim to my servant. Subaru’s mine at the moment, you knooow."
+  },
+  {
+    "id": "section/2712/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/3/msg_text",
+    "ja": "よ、ようやく着いた……",
+    "en": "W-we finally made it…"
+  },
+  {
+    "id": "section/2712/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/30/msg_text",
+    "ja": "ろ、ロズっち……！",
+    "en": "R-Roz…!"
+  },
+  {
+    "id": "section/2712/line/31/msg_character",
+    "ja": "ラヴンキル",
+    "en": "Ravunkil"
+  },
+  {
+    "id": "section/2712/line/31/msg_text",
+    "ja": "残念、妬けちゃうわ。\nでも、そういうことなら手は\n出さないで、ア・ゲ・ル",
+    "en": "A shame. I’m jealous. But if that’s how it is, I’ll be very, very good and keep my hands to myself."
+  },
+  {
+    "id": "section/2712/line/32/msg_character",
+    "ja": "ラヴンキル",
+    "en": "Ravunkil"
+  },
+  {
+    "id": "section/2712/line/32/msg_text",
+    "ja": "よろしくね、スビィちゃん！",
+    "en": "Lovely to meet you, darling Subie!"
+  },
+  {
+    "id": "section/2712/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/33/msg_text",
+    "ja": "スビィ……！？\nいや、はい！　よろしくお願いします！",
+    "en": "Subie…?! I mean, yes! A pleasure to meet you!"
+  },
+  {
+    "id": "section/2712/line/34/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/34/msg_text",
+    "ja": "さーぁてと、それじゃあ挨拶は\nこれくらいにして、大人の話を\n始めるとしようか",
+    "en": "Now then, why don’t we leave the introductions there and let the grown-ups taaalk?"
+  },
+  {
+    "id": "section/2712/line/35/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/35/msg_text",
+    "ja": "込み入った内容になるし、\nスバルくんはちょっとお外で\n待っててもらえるかーぁな",
+    "en": "We have some complicated matters to discuss. Subaru, could you wait outside for a little whiiile?"
+  },
+  {
+    "id": "section/2712/line/36/msg_character",
+    "ja": "ラヴンキル",
+    "en": "Ravunkil"
+  },
+  {
+    "id": "section/2712/line/36/msg_text",
+    "ja": "ヤダ、せっかくきてくれたお客様を\n粗末に扱ったりはしないわ！",
+    "en": "Oh, no! I wouldn’t neglect a guest who went to the trouble of coming all this way!"
+  },
+  {
+    "id": "section/2712/line/37/msg_character",
+    "ja": "ラヴンキル",
+    "en": "Ravunkil"
+  },
+  {
+    "id": "section/2712/line/37/msg_text",
+    "ja": "客間でアタシの使用人たちに\n手取り足取り腰取りお世話させるわよ",
+    "en": "I’ll have my servants attend to you in the drawing room. Hands, feet, waist, the works."
+  },
+  {
+    "id": "section/2712/line/37/option/0/msg_quote",
+    "ja": "(こ、腰……!?な、何されるんだ?\n怖いけど、ここで断ったら\n失礼に当たるのか……!?)",
+    "en": "(M-my waist?! What are they gonna do to me? I’m scared, but would it be rude to refuse…?!)"
+  },
+  {
+    "id": "section/2712/line/37/option/0/msg_quote_subject",
+    "ja": "怯える",
+    "en": "Get nervous"
+  },
+  {
+    "id": "section/2712/line/37/option/1/msg_quote",
+    "ja": "い、いえいえ結構です！\n俺みたいな見習い使用人をお客様扱いなんて\n身に余る光栄でありますれば……・",
+    "en": "N-no, thank you! Treating an apprentice servant like me as an honored guest is far more than I could hope to deserve…"
+  },
+  {
+    "id": "section/2712/line/37/option/1/msg_quote_subject",
+    "ja": "断る",
+    "en": "Decline"
+  },
+  {
+    "id": "section/2712/line/38/msg_character",
+    "ja": "ラヴンキル",
+    "en": "Ravunkil"
+  },
+  {
+    "id": "section/2712/line/38/msg_text",
+    "ja": "ンもぅ、ちょっとした冗談よ。\nそんなに怯えないで。\n取って食べたりしないわ",
+    "en": "Oh, darling, I’m only joking. Don’t be frightened. I won’t gobble you up."
+  },
+  {
+    "id": "section/2712/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/39/msg_text",
+    "ja": "いや、でも、その……！",
+    "en": "No, but, um…!"
+  },
+  {
+    "id": "section/2712/line/4/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/4/msg_text",
+    "ja": "スバルくん、これからお目見えするのは\nラヴンキル侯爵だーぁよ",
+    "en": "The person we’re about to meet is Marquis Ravunkil, Subaru."
+  },
+  {
+    "id": "section/2712/line/40/msg_character",
+    "ja": "ラヴンキル",
+    "en": "Ravunkil"
+  },
+  {
+    "id": "section/2712/line/40/msg_text",
+    "ja": "あーら、そんな心配しなくて大丈夫よ",
+    "en": "Oh, you don’t have to worry about that."
+  },
+  {
+    "id": "section/2712/line/41/msg_character",
+    "ja": "ラヴンキル",
+    "en": "Ravunkil"
+  },
+  {
+    "id": "section/2712/line/41/msg_text",
+    "ja": "アタシとスビィちゃんの仲なんだから、\n畏まる必要はなんて全くないの！",
+    "en": "It’s just you and me, darling Subie. There’s absolutely no need to stand on ceremony!"
+  },
+  {
+    "id": "section/2712/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/42/msg_text",
+    "ja": "いや、でも、その……！",
+    "en": "No, but, um…!"
+  },
+  {
+    "id": "section/2712/line/43/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/43/msg_text",
+    "ja": "ラヴィちゃん、スバルくんはここまでの\n道中、私の飛行魔法で酔ってしまった\nようでねーぇ",
+    "en": "Darling Ravi, my flight magic seems to have made Subaru rather airsick on the way heeere."
+  },
+  {
+    "id": "section/2712/line/44/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/44/msg_text",
+    "ja": "初めてのお仕事で緊張しているみたい\nだーあから、外で休ませてあげられないかな",
+    "en": "It’s his first assignment and he’s a little nervous. Would you mind letting him get some air?"
+  },
+  {
+    "id": "section/2712/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/45/msg_text",
+    "ja": "ロズっち……！",
+    "en": "Roz…!"
+  },
+  {
+    "id": "section/2712/line/46/msg_character",
+    "ja": "ラヴンキル",
+    "en": "Ravunkil"
+  },
+  {
+    "id": "section/2712/line/46/msg_text",
+    "ja": "あーら、そうなの。\n残念だけど、仕方ないわねえ",
+    "en": "Oh, is that so? What a shame. Well, it can’t be helped."
+  },
+  {
+    "id": "section/2712/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/47/msg_text",
+    "ja": "お、お気遣いありがとうございます……。\nじゃ、じゃあ俺は外で待ってるからっ",
+    "en": "Th-thank you for understanding… I-I’ll be outside, then!"
+  },
+  {
+    "id": "section/2712/line/48/msg_text",
+    "ja": "――ラヴンキル侯爵邸の庭・昼",
+    "en": "Marquis Ravunkil’s Estate, Garden — Day"
+  },
+  {
+    "id": "section/2712/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/49/msg_text",
+    "ja": "ふぅ……あれが貴族か",
+    "en": "Whew… So that’s what nobles are like."
+  },
+  {
+    "id": "section/2712/line/5/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/5/msg_text",
+    "ja": "商才と財力で今の地位を得た\n変わり種でねーぇ",
+    "en": "An unusual sort. The marquis gained that rank through business acumen and wealth."
+  },
+  {
+    "id": "section/2712/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/50/msg_text",
+    "ja": "ロズっちにしろラヴンキル侯爵にしろ、\nキャラが濃くないと社交界で\n生き残れねぇのか……？",
+    "en": "First Roz, then Marquis Ravunkil. Do you have to be that much of a character to survive in high society?"
+  },
+  {
+    "id": "section/2712/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/51/msg_text",
+    "ja": "うまくやれた……とは、お世辞にも\n言えねぇけど、とにかく慣れていくしか\nないよな",
+    "en": "I wouldn’t say that went well, even if I was trying to flatter myself. Just gotta get used to it."
+  },
+  {
+    "id": "section/2712/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/52/msg_text",
+    "ja": "これも俺自身の……そして、\nエミリアたんのためだ",
+    "en": "I’m doing this for myself… and for Emilia-tan."
+  },
+  {
+    "id": "section/2712/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/53/msg_text",
+    "ja": "とはいえ、ひとまずは外の空気吸って、\nリフレッシュしよう……",
+    "en": "For now, I’m just gonna get some air and clear my head…"
+  },
+  {
+    "id": "section/2712/line/54/msg_text",
+    "ja": "スバルの感覚にして三十分ほどで\nロズワールは話を済ませて屋敷を出てきた。",
+    "en": "As far as Subaru could tell, about half an hour passed before Roswaal finished his business and came outside."
+  },
+  {
+    "id": "section/2712/line/55/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/55/msg_text",
+    "ja": "やぁ、スバルくん。待たせたねーぇ",
+    "en": "Hello, Subaru. Sorry to keep you waaaiting."
+  },
+  {
+    "id": "section/2712/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/56/msg_text",
+    "ja": "お、もう終わったのか。\n話はうまく進んでくれたか？",
+    "en": "Oh, done already? Did things go well?"
+  },
+  {
+    "id": "section/2712/line/57/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/57/msg_text",
+    "ja": "ああ、つつがなーぁくエミリア様の\n支持を取りつけることができたよ",
+    "en": "Yes, I secured her support for Lady Emilia without a hiiitch."
+  },
+  {
+    "id": "section/2712/line/58/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/58/msg_text",
+    "ja": "これもスバルくんが一緒にきてくれた、\nおかげだーぁね",
+    "en": "And I owe it to you for coming along, Subaru."
+  },
+  {
+    "id": "section/2712/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/59/msg_text",
+    "ja": "え？　俺、なんもしてないけど……",
+    "en": "Huh? But I didn’t do anything…"
+  },
+  {
+    "id": "section/2712/line/6/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/6/msg_text",
+    "ja": "マナーや礼儀といったことには\nあまり頓着しない、話のわかる方だから、",
+    "en": "She doesn’t put much stock in manners or etiquette, and she’s easy enough to talk to."
+  },
+  {
+    "id": "section/2712/line/60/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/60/msg_text",
+    "ja": "近いうちにラヴンキル侯爵から\nお呼び出しがくるから、そのときが\n男の見せどころじゃなーぁいかな？",
+    "en": "You’ll be receiving an invitation from Marquis Ravunkil before long. That’ll be your chance to show what you’re made of."
+  },
+  {
+    "id": "section/2712/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/61/msg_text",
+    "ja": "呼び出し！？　ちょ、どういうことだよ！\nなんか洒落になってねぇ気がするぞ！",
+    "en": "An invitation?! Wait, what do you mean?! I don’t think this is funny anymore!"
+  },
+  {
+    "id": "section/2712/line/62/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/62/msg_text",
+    "ja": "なーぁに、少し服のお着替えに\n付き合ったりする程度さ。\n優しくしてくれるはずだとーぉも",
+    "en": "Oh, just a little dress-up or something of the sort. I’m sure she’ll be geeentle."
+  },
+  {
+    "id": "section/2712/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/63/msg_text",
+    "ja": "一から十まで不安な要素しかねぇんだけど！\n俺はいったいどうなっちゃうの！？",
+    "en": "Every single thing you just said worries me! What’s gonna happen to me?!"
+  },
+  {
+    "id": "section/2712/line/64/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/64/msg_text",
+    "ja": "なーぁんちゃって、冗談さ",
+    "en": "Oh, I’m ooonly joking."
+  },
+  {
+    "id": "section/2712/line/65/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/65/msg_text",
+    "ja": "いくらラヴンキル侯爵が重要な支援者\nとはいえ、",
+    "en": "Marquis Ravunkil is an important patron, granted…"
+  },
+  {
+    "id": "section/2712/line/66/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/66/msg_text",
+    "ja": "かわいい使用人を彼女一人のために\n犠牲にするほど私も薄情じゃなーぁいさ",
+    "en": "But I’m not so heartless that I’d sacrifice my dear servant just for her."
+  },
+  {
+    "id": "section/2712/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/67/msg_text",
+    "ja": "た、助かった……。\nそれはそれとして――",
+    "en": "Th-thank goodness… Leaving that aside—"
+  },
+  {
+    "id": "section/2712/line/67/option/0/msg_quote",
+    "ja": "やっぱり犠牲なんだな……",
+    "en": "So you really would call it a sacrifice…"
+  },
+  {
+    "id": "section/2712/line/67/option/0/msg_quote_subject",
+    "ja": "「犠牲」？",
+    "en": "“Sacrifice”?"
+  },
+  {
+    "id": "section/2712/line/67/option/1/msg_quote",
+    "ja": "彼女、なんだな",
+    "en": "So it’s “her,” huh?"
+  },
+  {
+    "id": "section/2712/line/67/option/1/msg_quote_subject",
+    "ja": "「彼女」？",
+    "en": "“Her”?"
+  },
+  {
+    "id": "section/2712/line/68/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/68/msg_text",
+    "ja": "色々と逸話はあるけーぇど、\n知りたいかな？",
+    "en": "There are any number of stories I could tell you. Would you like to hear them?"
+  },
+  {
+    "id": "section/2712/line/69/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/69/msg_text",
+    "ja": "遠慮しときます",
+    "en": "I’d rather not."
+  },
+  {
+    "id": "section/2712/line/7/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/7/msg_text",
+    "ja": "君の初めての仕事には\nうってつけだーぁと思うよ",
+    "en": "I think she’s juuust right for your first assignment."
+  },
+  {
+    "id": "section/2712/line/70/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/70/msg_text",
+    "ja": "と、こーぉんなところで\n話し込んでいる場合じゃなかった",
+    "en": "Oh, but we shouldn’t be standing around taaalking here."
+  },
+  {
+    "id": "section/2712/line/71/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/71/msg_text",
+    "ja": "それでは次の支援者様の\nところへ向かうとしようかーぁ",
+    "en": "Let’s go and see our next prospective patrooon."
+  },
+  {
+    "id": "section/2712/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/72/msg_text",
+    "ja": "え、まだいくのか？",
+    "en": "Huh? We’re still going?"
+  },
+  {
+    "id": "section/2712/line/73/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/73/msg_text",
+    "ja": "のんびりして、他の陣営に後れを取る\nわけにはいかないかーぁらね",
+    "en": "We can’t sit idly by and let the other camps pull ahead."
+  },
+  {
+    "id": "section/2712/line/74/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/74/msg_text",
+    "ja": "最低でも今日中に、五件は回って\nおきたいところだーぁとも",
+    "en": "I’d like to make at least five calls todaaay."
+  },
+  {
+    "id": "section/2712/line/75/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/75/msg_text",
+    "ja": "さぁ、私の胸に飛び込んでおーぉいで",
+    "en": "Come, leap into my arms."
+  },
+  {
+    "id": "section/2712/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/76/msg_text",
+    "ja": "えっと……お手柔らかにお願いします",
+    "en": "Um… Please go easy on me."
+  },
+  {
+    "id": "section/2712/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/77/msg_text",
+    "ja": "んぐぐぐぐぐぐぐごごごごごこ\nががががああああああああーツ！",
+    "en": "Nggghhhh gh-gh-gh-gh… Gaaaaaaah!"
+  },
+  {
+    "id": "section/2712/line/78/msg_text",
+    "ja": "その後、スバルとロズワールはエミリアの\n支援者となり得る貴族たちへの挨拶回りを\nそれなりに順調にこなしていった……",
+    "en": "Subaru and Roswaal went on making the rounds of nobles who might support Emilia, with a fair measure of success…"
+  },
+  {
+    "id": "section/2712/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/8/msg_text",
+    "ja": "ホントか？　そりゃ助かる\n正直言って堅苦しいのは\n性に合わねぇし",
+    "en": "Really? That’s a relief. All that formal stuff really isn’t my thing."
+  },
+  {
+    "id": "section/2712/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/9/msg_text",
+    "ja": "ようし、そうと決まれば\nきやがれ、ラヴンキル侯爵！",
+    "en": "Well, that settles it. Bring it on, Marquis Ravunkil!"
+  },
+  {
+    "id": "section/2712/scene/7040/name",
+    "ja": "愛の支援者",
+    "en": "A Patron with Affection to Spare"
+  },
+  {
+    "id": "section/2712/scene/7040/route",
+    "ja": "IFルート：ロズワール",
+    "en": "IF Route: Roswaal"
+  }
+]

@@ -1,0 +1,502 @@
+[
+  {
+    "id": "section/2054/line/104/msg_text",
+    "ja": "――村に危機が迫る中、エミリアの想いを知\nっているスバルは、今村に起きていることを\nエミリアにも説明し……",
+    "en": "The village was in danger. Knowing how Emilia felt, Subaru told her what was happening there…"
+  },
+  {
+    "id": "section/2054/line/105/msg_text",
+    "ja": "――ロズワール邸の玄関ホール・夜",
+    "en": "Roswaal Manor, Entrance Hall — Night"
+  },
+  {
+    "id": "section/2054/line/106/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2054/line/106/msg_text",
+    "ja": "え？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/2054/line/107/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2054/line/107/msg_text",
+    "ja": "心配なんだろ？　村の人たちのことが",
+    "en": "You’re worried about the villagers, right?"
+  },
+  {
+    "id": "section/2054/line/108/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2054/line/108/msg_text",
+    "ja": "本当は危ないことはさせたくない。\nけど、ここで待ってるのもしんどいと思う。\nだから――、",
+    "en": "I don’t want to put you in danger. But sitting here and waiting would be hard on you too. So…"
+  },
+  {
+    "id": "section/2054/line/109/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2054/line/109/msg_text",
+    "ja": "――ええ！\n私も、連れてって",
+    "en": "Yes! Take me with you."
+  },
+  {
+    "id": "section/2054/line/110/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2054/line/110/msg_text",
+    "ja": "お待ちください、エミリア様。\nもし、これがエミリア様に害を為すための\n罠であれば、相手の思う壺です",
+    "en": "Please wait, Lady Emilia. If this is a trap to harm you, you’d be walking right into it."
+  },
+  {
+    "id": "section/2054/line/111/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2054/line/111/msg_text",
+    "ja": "姉様の言う通りです。\nここはレムにお任せください",
+    "en": "My sister is right. Please leave this to Rem."
+  },
+  {
+    "id": "section/2054/line/112/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2054/line/112/msg_text",
+    "ja": "でも、村が大変なんでしょう？\nロズワールがいない今、\nみんなで協力すべきだって、私は思うわ",
+    "en": "But the village is in trouble, isn’t it? With Roswaal away, I think we ought to work together."
+  },
+  {
+    "id": "section/2054/line/113/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2054/line/113/msg_text",
+    "ja": "ロズワール様が不在だからこそです。\nいざというときラムたちでは\nエミリア様をお守りできない可能性も……",
+    "en": "It’s precisely because Lord Roswaal is away. If it comes to it, we may not be able to protect you ourselves, Lady Emilia…"
+  },
+  {
+    "id": "section/2054/line/114/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2054/line/114/msg_text",
+    "ja": "ラム、レム、お願い！",
+    "en": "Ram, Rem, please!"
+  },
+  {
+    "id": "section/2054/line/114/option/0/msg_quote",
+    "ja": "俺からも頼むよ！\n状況次第じゃ、エミリアがいた方が\nいいこともあるだろう？",
+    "en": "I’m asking too. Depending on what happens, there might be things we can do only if Emilia’s with us."
+  },
+  {
+    "id": "section/2054/line/114/option/0/msg_quote_subject",
+    "ja": "一般論で",
+    "en": "Make a general case"
+  },
+  {
+    "id": "section/2054/line/114/option/1/msg_quote",
+    "ja": "ほら、例えば――あ\nそうだよ、呪い！　呪いを解くのに、\nエミリアがいた方がいいんじゃないのか？",
+    "en": "Take, for example… Oh, right! The curse! Wouldn’t it help to have Emilia there to lift a curse?"
+  },
+  {
+    "id": "section/2054/line/114/option/1/msg_quote_subject",
+    "ja": "具体的に",
+    "en": "Give an example"
+  },
+  {
+    "id": "section/2054/line/115/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2054/line/115/msg_text",
+    "ja": "エミリア様がいた方がいい状況……ですか",
+    "en": "A situation where Lady Emilia’s presence would help…?"
+  },
+  {
+    "id": "section/2054/line/116/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2054/line/116/msg_text",
+    "ja": "そうだよ、例えばほら――\nそう、呪いを解く必要があるとか",
+    "en": "Yeah, say… Right, if we needed to lift a curse."
+  },
+  {
+    "id": "section/2054/line/117/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2054/line/117/msg_text",
+    "ja": "呪い？",
+    "en": "A curse?"
+  },
+  {
+    "id": "section/2054/line/118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2054/line/118/msg_text",
+    "ja": "そう、呪いだ！\nそれが村で悪さしてて……",
+    "en": "Yeah, a curse! It’s been causing trouble in the village…"
+  },
+  {
+    "id": "section/2054/line/119/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2054/line/119/msg_text",
+    "ja": "そっか、\nそれで村の人たちが危ないのね？",
+    "en": "I see. And that’s why the villagers are in danger?"
+  },
+  {
+    "id": "section/2054/line/120/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2054/line/120/msg_text",
+    "ja": "ああ、だから\nエミリアがいてくれた方がいい！",
+    "en": "Yeah, that’s why we’d be better off with you there!"
+  },
+  {
+    "id": "section/2054/line/121/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2054/line/121/msg_text",
+    "ja": "どうだ、二人とも！\nこの意見なら……",
+    "en": "Well, you two? How about that for a reason?"
+  },
+  {
+    "id": "section/2054/line/122/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2054/line/122/msg_text",
+    "ja": "勝手に盛り上がっているけど、\nそれが理由なら意味がないわよ",
+    "en": "You’re getting carried away. If that’s your reason, it won’t help you at all."
+  },
+  {
+    "id": "section/2054/line/123/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2054/line/123/msg_text",
+    "ja": "え？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/2054/line/124/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2054/line/124/msg_text",
+    "ja": "スバル、ごめんね。\nすごーく期待してもらってるけど、\n私に解呪はできないの",
+    "en": "I’m sorry, Subaru. I know you were hoping I could, but I can’t lift curses."
+  },
+  {
+    "id": "section/2054/line/125/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2054/line/125/msg_text",
+    "ja": "ええっ！！",
+    "en": "What?!"
+  },
+  {
+    "id": "section/2054/line/126/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2054/line/126/msg_text",
+    "ja": "それじゃあ、万が一、解呪が必要な\n状況だったらどうすりゃいいんだ？",
+    "en": "Then what do we do if we get there and need to lift one?"
+  },
+  {
+    "id": "section/2054/line/127/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2054/line/127/msg_text",
+    "ja": "それは……",
+    "en": "Well…"
+  },
+  {
+    "id": "section/2054/line/128/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2054/line/128/msg_text",
+    "ja": "そこはボクが力を貸せば問題ないかな？",
+    "en": "I could lend a hand. Would that solve the problem?"
+  },
+  {
+    "id": "section/2054/line/129/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2054/line/129/msg_text",
+    "ja": "パック、いいの？",
+    "en": "Puck, you’d do that?"
+  },
+  {
+    "id": "section/2054/line/130/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2054/line/130/msg_text",
+    "ja": "もちろん。リアがそう望むのならね",
+    "en": "Of course, if that’s what you want, Lia."
+  },
+  {
+    "id": "section/2054/line/131/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2054/line/131/msg_text",
+    "ja": "ええ、お願い、パック！",
+    "en": "Yes. Please help us, Puck!"
+  },
+  {
+    "id": "section/2054/line/132/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2054/line/132/msg_text",
+    "ja": "おお！\nパックが力を貸してくれるなら百人力だぜ！",
+    "en": "Oh! With Puck on our side, it’s like having a hundred extra hands!"
+  },
+  {
+    "id": "section/2054/line/133/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2054/line/133/msg_text",
+    "ja": "な？\nこれならエミリアたんも心配ないだろ？",
+    "en": "See? Emilia-tan’s got nothing to worry about now, right?"
+  },
+  {
+    "id": "section/2054/line/134/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2054/line/134/msg_text",
+    "ja": "姉様、どうしますか？",
+    "en": "What do we do, Sister?"
+  },
+  {
+    "id": "section/2054/line/135/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2054/line/135/msg_text",
+    "ja": "わかりました。\n大精霊様、エミリア様のこと、\nどうかよろしくお願いいたします",
+    "en": "Very well. Great Spirit, please watch over Lady Emilia."
+  },
+  {
+    "id": "section/2054/line/136/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2054/line/136/msg_text",
+    "ja": "言われるまでもないよ。\nじゃあ、必要になったら呼んでね",
+    "en": "You don’t need to ask. Call me when you need me."
+  },
+  {
+    "id": "section/2054/line/137/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2054/line/137/msg_text",
+    "ja": "ありがとう、パック",
+    "en": "Thank you, Puck."
+  },
+  {
+    "id": "section/2054/line/138/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2054/line/138/msg_text",
+    "ja": "ただし、エミリア様、\n一つ約束してください",
+    "en": "However, Lady Emilia, I must ask you to promise me one thing."
+  },
+  {
+    "id": "section/2054/line/139/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2054/line/139/msg_text",
+    "ja": "決して、ご無理はなさらぬよう",
+    "en": "Please don’t push yourself under any circumstances."
+  },
+  {
+    "id": "section/2054/line/140/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2054/line/140/msg_text",
+    "ja": "ええ、わかったわ。\n約束する。無理はしないから",
+    "en": "Yes, I understand. I promise. I won’t do anything reckless."
+  },
+  {
+    "id": "section/2054/line/141/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2054/line/141/msg_text",
+    "ja": "レム、あなたも一緒にいってちょうだい",
+    "en": "Rem, go with them, please."
+  },
+  {
+    "id": "section/2054/line/142/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2054/line/142/msg_text",
+    "ja": "姉様！　本当にいいんですか？",
+    "en": "Sister! Are you certain this is wise?"
+  },
+  {
+    "id": "section/2054/line/143/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2054/line/143/msg_text",
+    "ja": "その不安を取り除くために、\nレムにもついていってもらうんでしょう？",
+    "en": "You’re going along to make sure nothing happens, aren’t you, Rem?"
+  },
+  {
+    "id": "section/2054/line/144/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2054/line/144/msg_text",
+    "ja": "それは……\nそう、ですね",
+    "en": "That’s… Yes, you’re right."
+  },
+  {
+    "id": "section/2054/line/145/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2054/line/145/msg_text",
+    "ja": "えーと、話はまとまった、のかな？",
+    "en": "Um, does that mean we’re all agreed?"
+  },
+  {
+    "id": "section/2054/line/146/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2054/line/146/msg_text",
+    "ja": "ええ、不本意ながらね。\nとにかく、この状況をロズワール様へ\nお伝えするわ",
+    "en": "Yes, against Ram’s better judgment. In any case, I’ll inform Lord Roswaal."
+  },
+  {
+    "id": "section/2054/line/147/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2054/line/147/msg_text",
+    "ja": "それと、ベアトリス様に確認をとって、\n状況に対応します",
+    "en": "I’ll also check with Lady Beatrice and deal with whatever happens here."
+  },
+  {
+    "id": "section/2054/line/148/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2054/line/148/msg_text",
+    "ja": "お願いね",
+    "en": "Please do."
+  },
+  {
+    "id": "section/2054/line/149/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2054/line/149/msg_text",
+    "ja": "よし、じゃあ急ごう！",
+    "en": "Great. Then let’s hurry!"
+  },
+  {
+    "id": "section/2054/line/150/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2054/line/150/msg_text",
+    "ja": "ええ！",
+    "en": "Yes!"
+  },
+  {
+    "id": "section/2054/line/25400/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2054/line/25400/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/2054/scene/9100/name",
+    "ja": "エミリアとともに",
+    "en": "With Emilia"
+  },
+  {
+    "id": "section/2054/scene/9100/route",
+    "ja": "本編：エミリアVer.",
+    "en": "Main Story: Emilia Version"
+  }
+]

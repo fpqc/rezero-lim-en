@@ -1,0 +1,103 @@
+import { english } from './locale.js';
+
+async function optional(path) {
+  try {
+    const r = await fetch(path, { cache: 'no-store' });
+    if (r.ok) return await r.json();
+  } catch { /* The HD pack is optional. */ }
+  return {};
+}
+
+export async function loadMovies() {
+  const [index, gameCaptions] = await Promise.all([
+    optional('/movie-hd/index.json'), english ? optional('/game-captions-en.json') : {},
+  ]);
+  return { index, gameCaptions };
+}
+
+export function captionAt(ms, preference, episode, game, supplemental) {
+  if (preference === 'off') return '';
+  const cues = preference === 'episode' && episode ? episode.cues : !game.length && supplemental;
+  if (cues) {
+    return cues.filter(([a, b]) => a <= ms && ms < b).map(c => c[2]).join('\n');
+  }
+  const c = game.findLast(c => c.timeline_ms <= ms);
+  return c ? (c.speaker ? '（' + c.speaker + '）\n' : '') + c.serif : '';
+}
+
+export function showVideo(stage, name, game, { settings, index, gameCaptions, setMovieLandscape }) {
+  const { movieQuality, movieDisplay, movieSubtitles } = settings;
+  const episode = index[name];
+  // A reused clip can have game commands in one section and none in another.
+  const supplemental = english && (gameCaptions[name] ?? episode?.cues);
+  const box = document.createElement('div');
+  box.className = 'movie-screen';
+  const video = document.createElement('video');
+  const text = document.createElement('div');
+  const hint = document.createElement('span');
+  hint.className = 'movie-skip-hint';
+  hint.setAttribute('role', 'status');
+  hint.hidden = true;
+  hint.textContent = english ? 'Click or tap again to skip' : 'もう一度クリックまたはタップでスキップ';
+  video.playsInline = true;
+  box.append(video, text, hint);
+  document.body.append(box);
+  stage.movie = video;
+  setMovieLandscape?.(movieDisplay === 'auto');
+  let hd = movieQuality === 'hd' && !!episode && !!video.canPlayType('video/mp4; codecs="avc1.640028"');
+  let attempt = 0;
+  let raf;
+  const stop = () => { if (stage.movie === video) stage.stopMovie(); };
+  const tick = () => {
+    const value = captionAt(video.currentTime * 1000, movieSubtitles, episode, game, supplemental);
+    if (text.textContent !== value) text.textContent = value;
+    raf = requestAnimationFrame(tick);
+  };
+  function keys(e) {
+    if (e.ctrlKey || e.altKey || e.key === 'F11') return;
+    e.stopImmediatePropagation();
+    if (['Escape', ' ', 'Enter'].includes(e.key) && !e.repeat) {
+      e.preventDefault();
+      stop();
+    }
+  }
+  function play() {
+    const id = ++attempt;
+    const fail = () => {
+      if (stage.movie !== video || id !== attempt) return;
+      if (!hd) return stop();
+      hd = false;
+      play();
+    };
+    video.onerror = fail;
+    video.onended = stop;
+    box.classList.toggle('crop', movieDisplay === 'crop');
+    video.src = hd ? '/movie-hd/' + name + '.mp4' : '/movie/' + name + '.webm';
+    video.play().catch(err => {
+      if (id !== attempt || stage.movie !== video) return;
+      if (err.name !== 'NotAllowedError') return fail();
+      const resume = document.createElement('button');
+      resume.textContent = '▶';
+      resume.onclick = e => { e.stopPropagation(); resume.remove(); video.play().catch(fail); };
+      box.append(resume);
+    });
+  }
+  // Both mouse clicks and taps produce a click. Count each gesture just once.
+  let hintTimer;
+  box.onclick = () => {
+    if (!hint.hidden) return stop();
+    hint.hidden = false;
+    hintTimer = setTimeout(() => { hint.hidden = true; }, 2000);
+  };
+  window.addEventListener('keydown', keys, true);
+  video.__release = () => {
+    clearTimeout(hintTimer);
+    cancelAnimationFrame(raf);
+    window.removeEventListener('keydown', keys, true);
+    box.remove();
+    setMovieLandscape?.(false);
+  };
+  tick();
+  play();
+  return video;
+}

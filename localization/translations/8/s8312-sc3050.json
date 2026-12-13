@@ -1,0 +1,1077 @@
+[
+  {
+    "id": "section/8312/line/100/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8312/line/100/msg_text",
+    "ja": "いったい、どうすればいいんだ？",
+    "en": "How do we do it?"
+  },
+  {
+    "id": "section/8312/line/101/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/101/msg_text",
+    "ja": "話すぞ、メリオ",
+    "en": "I'm telling them, Melio."
+  },
+  {
+    "id": "section/8312/line/102/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/102/msg_text",
+    "ja": "好きなようにしろよ",
+    "en": "Do what you want."
+  },
+  {
+    "id": "section/8312/line/104/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/104/msg_text",
+    "ja": "――俺たちの戦争の最終目的は、\nこの砦を守り切ることだ",
+    "en": "The final objective in our war is to hold this fort."
+  },
+  {
+    "id": "section/8312/line/105/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/105/msg_text",
+    "ja": "明朝、砦は王国軍に襲撃される。\n俺たちは、その攻撃に何度となく負け続けた。",
+    "en": "At dawn, the Royal Army will attack the fort. We've lost to that attack over and over."
+  },
+  {
+    "id": "section/8312/line/106/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8312/line/106/msg_text",
+    "ja": "タルコが、負け続けた……？",
+    "en": "You kept losing, Tarco…?"
+  },
+  {
+    "id": "section/8312/line/107/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8312/line/107/msg_text",
+    "ja": "いったい、何者が――",
+    "en": "To whom…?"
+  },
+  {
+    "id": "section/8312/line/108/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/108/msg_text",
+    "ja": "――あんただよ",
+    "en": "You."
+  },
+  {
+    "id": "section/8312/line/109/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/109/msg_text",
+    "ja": "『剣鬼』、ヴィルヘルム・トリアス――\nあの日、俺たちの援軍にこなかったお前だ",
+    "en": "The Sword Devil, Wilhelm Trias. The man who never came with reinforcements that day."
+  },
+  {
+    "id": "section/8312/line/110/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8312/line/110/msg_text",
+    "ja": "そういう、ことか……",
+    "en": "I see how it is now…"
+  },
+  {
+    "id": "section/8312/line/111/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8312/line/111/msg_text",
+    "ja": "え？　ヴィルヘルムさんがくるって、\nどういうことなの？",
+    "en": "Huh? What do you mean Wilhelm's coming?"
+  },
+  {
+    "id": "section/8312/line/112/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8312/line/112/msg_text",
+    "ja": "正確には、ヴィルヘルムさんの再現者って、\n意味だよな？　つまり、\n亜人戦争に参戦していた頃の……",
+    "en": "It's a recreation of Wilhelm, right? From back when he fought in the Demi-Human War…"
+  },
+  {
+    "id": "section/8312/line/113/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/113/msg_text",
+    "ja": "そういうことだ。あいつを退けなければ\nこの世界を終わらせられない",
+    "en": "That's right. This world can't end until we drive him off."
+  },
+  {
+    "id": "section/8312/line/114/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8312/line/114/msg_text",
+    "ja": "敵は若かりし頃のヴィルヘルムさんか……",
+    "en": "Our enemy is a young Wilhelm, then…"
+  },
+  {
+    "id": "section/8312/line/114/option/0/msg_quote",
+    "ja": "もしかしなくても、\nかなり洒落になってない展開……？",
+    "en": "Is it just me, or are we in some seriously deep trouble?"
+  },
+  {
+    "id": "section/8312/line/114/option/0/msg_quote_subject",
+    "ja": "不安になる",
+    "en": "Worry"
+  },
+  {
+    "id": "section/8312/line/114/option/1/msg_quote",
+    "ja": "だ、大丈夫大丈夫！　どうせ敵は偽物！\nこっちには本物がいるんだから！",
+    "en": "W-we'll be fine! The enemy's a fake. We've got the real thing on our side!"
+  },
+  {
+    "id": "section/8312/line/114/option/1/msg_quote_subject",
+    "ja": "楽観視する",
+    "en": "Stay optimistic"
+  },
+  {
+    "id": "section/8312/line/115/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/8312/line/115/msg_text",
+    "ja": "そうです！　スバルくんがいれば、\n誰が敵であろうと負けるはずがありません！",
+    "en": "Exactly! With you here, Subaru, there's no way we can lose, whoever we face!"
+  },
+  {
+    "id": "section/8312/line/116/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8312/line/116/msg_text",
+    "ja": "いや、さすがにこの場合は、\n俺を頭数に入れるのやめよう！？",
+    "en": "Okay, but can we please leave me out of the head count for this one?!"
+  },
+  {
+    "id": "section/8312/line/117/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8312/line/117/msg_text",
+    "ja": "ヴィルヘルムさん、どうしたんですか？",
+    "en": "What's wrong, Wilhelm?"
+  },
+  {
+    "id": "section/8312/line/118/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8312/line/118/msg_text",
+    "ja": "いえ、それなのですが――",
+    "en": "Well, about that…"
+  },
+  {
+    "id": "section/8312/line/119/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/119/msg_text",
+    "ja": "――右腕か",
+    "en": "Your right arm?"
+  },
+  {
+    "id": "section/8312/line/120/msg_text",
+    "ja": "言いよどんだヴィルヘルムにタルコが\n言葉を接ぐと、老兵は重々しく頷いた。",
+    "en": "Tarco finished for the hesitant Wilhelm. The old soldier nodded gravely."
+  },
+  {
+    "id": "section/8312/line/121/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8312/line/121/msg_text",
+    "ja": "右腕って……もしかして、\nさっきの戦いで？",
+    "en": "Your right arm… Was it from the duel just now?"
+  },
+  {
+    "id": "section/8312/line/122/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/122/msg_text",
+    "ja": "格好つけて俺と対等な条件で\n戦おうとなどするからだ",
+    "en": "That's what happens when you try to look good fighting me on equal terms."
+  },
+  {
+    "id": "section/8312/line/123/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8312/line/123/msg_text",
+    "ja": "いえ、先の勝負はああしなければ\n我が内にある胸の曇りで\n勝負にもならなかったでしょう",
+    "en": "Had I done anything else, my own doubts would have made it impossible to give you a real fight."
+  },
+  {
+    "id": "section/8312/line/124/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8312/line/124/msg_text",
+    "ja": "あれが、最善手です。そして、\nわずかでもタルコとわかり合えた今を\n私は後悔したくありません",
+    "en": "It was the best move I could make. I refuse to regret it when Tarco and I understand each other even a little better now."
+  },
+  {
+    "id": "section/8312/line/125/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/125/msg_text",
+    "ja": "ヴィルヘルム……！",
+    "en": "Wilhelm…!"
+  },
+  {
+    "id": "section/8312/line/126/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8312/line/126/msg_text",
+    "ja": "いやいや、カッコいいけど、\nんなやり取りしてる場合じゃないって！",
+    "en": "Okay, very cool, both of you, but we have bigger problems right now!"
+  },
+  {
+    "id": "section/8312/line/127/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8312/line/127/msg_text",
+    "ja": "エミリアたん、レム！\n治癒魔法でどうにかならないか？",
+    "en": "Emilia-tan, Rem! Can you do something with healing magic?"
+  },
+  {
+    "id": "section/8312/line/128/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/8312/line/128/msg_text",
+    "ja": "やってみていますが……！",
+    "en": "We're trying…!"
+  },
+  {
+    "id": "section/8312/line/129/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8312/line/129/msg_text",
+    "ja": "どう、ヴィルヘルムさん？",
+    "en": "How is it, Wilhelm?"
+  },
+  {
+    "id": "section/8312/line/130/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8312/line/130/msg_text",
+    "ja": "骨にひびが入っているのでしょう。\n痛みは引きましたが、\n戦闘に耐えられはしないかと",
+    "en": "I think the bone is cracked. The pain is gone, but I doubt it will hold up in a fight."
+  },
+  {
+    "id": "section/8312/line/131/msg_text",
+    "ja": "ヴィルヘルムは礼を言いながらも、\n自身の腕の具合を説明した。",
+    "en": "Wilhelm thanked them and explained the state of his arm."
+  },
+  {
+    "id": "section/8312/line/132/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/132/msg_text",
+    "ja": "二人とも一本ずつ、か……あんたと俺が\n揃えば五分五分でやり合えるかと思ったが、\nこれは厳しいな",
+    "en": "One arm apiece, then… I thought the two of us together had even odds. This makes it harder."
+  },
+  {
+    "id": "section/8312/line/133/msg_text",
+    "ja": "実際に若き日のヴィルヘルムの再現者と\n手合わせし続けてきたタルコが唸った。",
+    "en": "Tarco, who'd fought the recreation of the young Wilhelm time and again, groaned."
+  },
+  {
+    "id": "section/8312/line/134/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/134/msg_text",
+    "ja": "もう一個、手はあるぜ",
+    "en": "There's one other move we can make."
+  },
+  {
+    "id": "section/8312/line/135/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8312/line/135/msg_text",
+    "ja": "メリオ――",
+    "en": "Melio…"
+  },
+  {
+    "id": "section/8312/line/136/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/136/msg_text",
+    "ja": "俺を、殺せ。そしたら、あんな化け物と\nこれ以上戦う必要はねえよ",
+    "en": "Kill me. Then you won't have to fight that monster anymore."
+  },
+  {
+    "id": "section/8312/line/137/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8312/line/137/msg_text",
+    "ja": "お前、まだそんなこと――",
+    "en": "You're still going on about that?"
+  },
+  {
+    "id": "section/8312/line/138/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/138/msg_text",
+    "ja": "そんなことじゃねえっ！",
+    "en": "Don't brush it off like that!"
+  },
+  {
+    "id": "section/8312/line/139/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/139/msg_text",
+    "ja": "俺だって、ずっと死に場所を\n探してきたんだ！",
+    "en": "I've been looking for a place to die this whole time, too!"
+  },
+  {
+    "id": "section/8312/line/140/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/140/msg_text",
+    "ja": "そんな簡単に、はいそうですかって、\n手の平返すことなんかできねえだろ！",
+    "en": "I can't just say, oh, all right, and turn around like none of it happened!"
+  },
+  {
+    "id": "section/8312/line/141/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/141/msg_text",
+    "ja": "タルコ！　なんでだよ！\nどうして俺を殺さねえんだ！",
+    "en": "Tarco! Why?! Why won't you kill me?!"
+  },
+  {
+    "id": "section/8312/line/142/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/142/msg_text",
+    "ja": "もうお前は俺なんかいなくても大丈夫だろ！",
+    "en": "You can get by just fine without me now!"
+  },
+  {
+    "id": "section/8312/line/143/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/143/msg_text",
+    "ja": "だったら終わらせてくれよ！\nそこの爺さんみたいに。\n俺には贖罪の方法も残ってねえんだからよ！",
+    "en": "Then give me an ending! Like what that old man gave you. I've got no way left to atone!"
+  },
+  {
+    "id": "section/8312/line/144/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/144/msg_text",
+    "ja": "お前は、少なくとも俺には罪を償っただろう",
+    "en": "As far as I'm concerned, you've already atoned."
+  },
+  {
+    "id": "section/8312/line/14475/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/14475/msg_text",
+    "ja": "――ッ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/8312/line/145/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/145/msg_text",
+    "ja": "自分の死に場所を探しながら、\n俺への贖罪のためにこんな世界を作り出した。",
+    "en": "You were looking for a place to die, and still you made this whole world to make things right with me."
+  },
+  {
+    "id": "section/8312/line/146/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/146/msg_text",
+    "ja": "死を望みながら、\nお前は俺のために生きてくれていた",
+    "en": "You wanted to die, but you kept living for my sake."
+  },
+  {
+    "id": "section/8312/line/147/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/147/msg_text",
+    "ja": "――そんな奴を、殺せるわけねえだろ！",
+    "en": "How the hell could I kill you after that?!"
+  },
+  {
+    "id": "section/8312/line/148/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/148/msg_text",
+    "ja": "マダラ隊長のことは！？\nポーアやロット、中隊の皆は……！？",
+    "en": "What about Captain Madara?! Poa and Lott and the whole company…?!"
+  },
+  {
+    "id": "section/8312/line/149/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/149/msg_text",
+    "ja": "それは、俺も背負う！",
+    "en": "I'll carry that with you!"
+  },
+  {
+    "id": "section/8312/line/150/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/150/msg_text",
+    "ja": "そもそもマダラ隊長にお前が情報を流して\nいることを伝えたのは――俺なんだ",
+    "en": "I'm the one who told Captain Madara you were leaking information."
+  },
+  {
+    "id": "section/8312/line/151/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/151/msg_text",
+    "ja": "お前のことを上には報告しないで、\n丸く収めてくれって頭を下げて頼んだ",
+    "en": "I bowed my head and begged him to keep it from command and help sort it out quietly."
+  },
+  {
+    "id": "section/8312/line/152/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/152/msg_text",
+    "ja": "そしたら隊長は笑って引き受けてくれて\n――それで死んだんだ！",
+    "en": "And the captain smiled and said he'd take care of it… and then he died!"
+  },
+  {
+    "id": "section/8312/line/153/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/153/msg_text",
+    "ja": "俺だって、\n隊長を殺しちまった一人なんだよ！",
+    "en": "I'm one of the people who got him killed!"
+  },
+  {
+    "id": "section/8312/line/154/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/154/msg_text",
+    "ja": "なん、だと――",
+    "en": "You… what?"
+  },
+  {
+    "id": "section/8312/line/155/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/155/msg_text",
+    "ja": "待てよ……。\nそんなこと、なんで今まで……",
+    "en": "Wait… why didn't you ever tell me?"
+  },
+  {
+    "id": "section/8312/line/156/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/156/msg_text",
+    "ja": "言えば、\nお前が消えちまうと思った――",
+    "en": "I thought you'd disappear if I did…"
+  },
+  {
+    "id": "section/8312/line/157/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/157/msg_text",
+    "ja": "砦を奪う度、マダラ隊長のところに\n懺悔しにいくお前の背中を見ながら、\n何度も話そうと思った",
+    "en": "Every time we took the fort, I'd watch you go to confess to Captain Madara. So many times I thought I'd tell you."
+  },
+  {
+    "id": "section/8312/line/158/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/158/msg_text",
+    "ja": "けど――",
+    "en": "But…"
+  },
+  {
+    "id": "section/8312/line/159/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/159/msg_text",
+    "ja": "――――そりゃそうだよな。俺の性格だ。\n気まずさに耐え切れずに消えるに決まってる",
+    "en": "…Of course. You know me. I'd have been so ashamed I'd have disappeared for sure."
+  },
+  {
+    "id": "section/8312/line/160/msg_text",
+    "ja": "メリオはその場に膝をついて、\nうなだれる。",
+    "en": "Melio sank to his knees and hung his head."
+  },
+  {
+    "id": "section/8312/line/161/msg_text",
+    "ja": "タルコにこの戦場を与えているつもりで、\n自分はタルコから多くのものを\n与えられていた――。",
+    "en": "He thought he was giving Tarco this battlefield. Tarco had given him so much in return…"
+  },
+  {
+    "id": "section/8312/line/162/msg_text",
+    "ja": "それに、マダラも――。",
+    "en": "And so had Madara…"
+  },
+  {
+    "id": "section/8312/line/163/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/163/msg_text",
+    "ja": "――――待てよ。\nじゃあ、マダラ隊長は何を考えてたんだ？",
+    "en": "…Wait. What was Captain Madara thinking, then?"
+  },
+  {
+    "id": "section/8312/line/164/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/164/msg_text",
+    "ja": "俺が犯人だと知っていたなら、\nどうしてあんな回りくどい方法で――",
+    "en": "If he knew I was the one doing it, why go about it in such a roundabout way?"
+  },
+  {
+    "id": "section/8312/line/165/msg_text",
+    "ja": "メリオはタルコを見た。",
+    "en": "Melio looked at Tarco."
+  },
+  {
+    "id": "section/8312/line/166/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/166/msg_text",
+    "ja": "俺もマダラ隊長が何をやったのかは\n知らない。ただ、お前が逃げないで\n済ませられる方法を考えると言っていた。",
+    "en": "I don't know what the captain did, either. He only said he'd find a way to settle things without you having to run."
+  },
+  {
+    "id": "section/8312/line/167/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/167/msg_text",
+    "ja": "俺が、逃げないで済む方法――？",
+    "en": "A way I wouldn't have to run…?"
+  },
+  {
+    "id": "section/8312/line/168/msg_text",
+    "ja": "なにか……なにか、見落としているのか？",
+    "en": "Was there something… something he'd missed?"
+  },
+  {
+    "id": "section/8312/line/169/msg_text",
+    "ja": "あの夜、木箱の中に入っていたベスパル以外\nにマダラからの意思を伝えるものが――。",
+    "en": "Something besides the Vespal in the wooden box that night. Some way Madara had tried to tell him what he meant…"
+  },
+  {
+    "id": "section/8312/line/170/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/170/msg_text",
+    "ja": "――――手紙",
+    "en": "…The letter."
+  },
+  {
+    "id": "section/8312/line/171/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8312/line/171/msg_text",
+    "ja": "――え？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/8312/line/172/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/172/msg_text",
+    "ja": "手紙……手紙、どこにいった",
+    "en": "The letter… Where'd the letter go?"
+  },
+  {
+    "id": "section/8312/line/173/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8312/line/173/msg_text",
+    "ja": "手紙って、さっき、タルコが破いた？",
+    "en": "You mean the one Tarco just tore up?"
+  },
+  {
+    "id": "section/8312/line/174/msg_text",
+    "ja": "メリオは辺りを見渡して\n風に巻かれる紙片を発見した。",
+    "en": "Melio searched the area and spotted scraps of paper swirling in the wind."
+  },
+  {
+    "id": "section/8312/line/175/msg_text",
+    "ja": "彼は天啓とも呼ぶべき直感に衝き動かされ\n先ほどタルコが破り捨てた\nスパイ行為を証明する手紙を拾い上げる。",
+    "en": "Seized by a sudden hunch, almost like a revelation, he picked up the letter Tarco had torn up, the proof that he'd been spying."
+  },
+  {
+    "id": "section/8312/line/176/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/176/msg_text",
+    "ja": "――あった。本当に、ありやがった",
+    "en": "There it is. It's really there."
+  },
+  {
+    "id": "section/8312/line/177/msg_text",
+    "ja": "手紙の切れ端には、メリオには身に覚えの\nない、しかし見覚えのある筆跡による\n書き込みがあった。",
+    "en": "One scrap bore an addition in handwriting he recognized. He had no memory of ever seeing it there."
+  },
+  {
+    "id": "section/8312/line/178/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/178/msg_text",
+    "ja": "マダラ隊長……『3・8騎士』……？",
+    "en": "Captain Madara… “3·8 Knight”…?"
+  },
+  {
+    "id": "section/8312/line/179/msg_text",
+    "ja": "破れた手紙を握りしめるメリオは\n肩を震わせながら嗚咽を漏らした。",
+    "en": "Melio clutched the torn letter. His shoulders shook as he began to sob."
+  },
+  {
+    "id": "section/8312/line/180/msg_text",
+    "ja": "それは紛れもなく、あの日中断した対局の\nマダラによる返しの一手だった。",
+    "en": "It was unquestionably Madara's reply in the game they'd left unfinished that day."
+  },
+  {
+    "id": "section/8312/line/181/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/181/msg_text",
+    "ja": "なんだよ、ちくしょう……！　あんな脅し\nかけときながら、こんなとこにちょろっと\n書いただけじゃ伝わんねえよ……！",
+    "en": "What the hell, damn it…! You threatened me like that, then scribbled something here like I'd know what you meant?"
+  },
+  {
+    "id": "section/8312/line/182/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/182/msg_text",
+    "ja": "格好付けすぎなんだっての！\nだいたい、なんだよこの一手！",
+    "en": "Always had to make it look good! And what's this move supposed to be?!"
+  },
+  {
+    "id": "section/8312/line/183/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/183/msg_text",
+    "ja": "むちゃくちゃじゃねえか！\nもっと上手い手はなかったのか――",
+    "en": "It's ridiculous! Couldn't you find a better move…?"
+  },
+  {
+    "id": "section/8312/line/184/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/184/msg_text",
+    "ja": "……いや、待てよ？\nなんだ、これ……え？　もしかして……",
+    "en": "…Wait. What's this…? Huh? Could it be…?"
+  },
+  {
+    "id": "section/8312/line/185/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/185/msg_text",
+    "ja": "もしかして、俺が、詰むのか？",
+    "en": "Could it be me who's in checkmate?"
+  },
+  {
+    "id": "section/8312/line/186/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/186/msg_text",
+    "ja": "どうしたんだ、メリオ。そこに何か――",
+    "en": "What's wrong, Melio? Is there something there?"
+  },
+  {
+    "id": "section/8312/line/187/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/187/msg_text",
+    "ja": "――ははっ！\nハハハハハハハハッ！",
+    "en": "Ha! Hahahahahahaha!"
+  },
+  {
+    "id": "section/8312/line/188/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/188/msg_text",
+    "ja": "――タルコォ！\nやっぱり、マダラ隊長はすげえな……！",
+    "en": "Tarco! Captain Madara really was something!"
+  },
+  {
+    "id": "section/8312/line/189/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/189/msg_text",
+    "ja": "――ん？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/8312/line/190/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/190/msg_text",
+    "ja": "あの土壇場で、化け物じみた一手を\n残してやがった……\nああ、クソ……ちくしょう……！",
+    "en": "Right at the last moment, he left me a hell of a move… Ah, damn it… damn it!"
+  },
+  {
+    "id": "section/8312/line/191/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/191/msg_text",
+    "ja": "上手い手思いついて、\n他のこと、考えられなくなりやがって……！",
+    "en": "You thought up a brilliant move and then couldn't think about anything else, could you…?!"
+  },
+  {
+    "id": "section/8312/line/192/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/192/msg_text",
+    "ja": "メリオ……？",
+    "en": "Melio…?"
+  },
+  {
+    "id": "section/8312/line/193/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/193/msg_text",
+    "ja": "タルコ――俺、死ねねえみたいだ。\n死ぬわけには、いかなくなっちまった……！",
+    "en": "Tarco… I don't think I can die. I can't let myself die anymore!"
+  },
+  {
+    "id": "section/8312/line/194/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/194/msg_text",
+    "ja": "隊長の野郎が、笑ってやがるんだ……！\nこの一手に、返してこいって……！",
+    "en": "The captain's laughing at me! He's telling me to come back with my next move!"
+  },
+  {
+    "id": "section/8312/line/195/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/195/msg_text",
+    "ja": "俺に消えるなって、言ってるんだよ！",
+    "en": "He's telling me not to disappear!"
+  },
+  {
+    "id": "section/8312/line/196/msg_text",
+    "ja": "メリオは、破られた手紙を握りしめて、\n立ち上がる。",
+    "en": "Melio gripped the torn letter and stood up."
+  },
+  {
+    "id": "section/8312/line/197/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/197/msg_text",
+    "ja": "――状況を整理するぞ。\n次が、ロボス高地の最後の戦いだ",
+    "en": "Let's get our bearings. This is the last Battle of the Lobos Highlands."
+  },
+  {
+    "id": "section/8312/line/19824/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/19824/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/8312/line/201/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8312/line/201/msg_text",
+    "ja": "だ、大丈夫よ。こっちには本物の\nヴィルヘルムさんがいるんだし、\nそれにケガはしててもタルコさんだって――",
+    "en": "W-we'll be fine. We have the real Wilhelm here. And even if he's injured, we still have Tarco…"
+  },
+  {
+    "id": "section/8312/line/33959/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8312/line/33959/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/8312/line/41231/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8312/line/41231/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/8312/line/57872/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8312/line/57872/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/8312/line/61590/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8312/line/61590/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/8312/line/63154/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/63154/msg_text",
+    "ja": "――あ？",
+    "en": "…Huh?"
+  },
+  {
+    "id": "section/8312/line/64640/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8312/line/64640/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/8312/line/73433/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/73433/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/8312/line/78027/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8312/line/78027/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/8312/line/79047/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8312/line/79047/msg_text",
+    "ja": "――っ！！",
+    "en": "—!"
+  },
+  {
+    "id": "section/8312/line/80029/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8312/line/80029/msg_text",
+    "ja": "――ッ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/8312/line/97/msg_text",
+    "ja": "――和解したヴィルヘルムとタルコ。生きる\nための戦いが始まる……",
+    "en": "Wilhelm and Tarco had made peace. Now the fight to live was about to begin…"
+  },
+  {
+    "id": "section/8312/line/98/msg_text",
+    "ja": "――ロボス高地の頂上砦・夜",
+    "en": "The summit fort in the Lobos Highlands, nighttime."
+  },
+  {
+    "id": "section/8312/line/99/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8312/line/99/msg_text",
+    "ja": "教えてくれ、タルコ。俺は、この場にいる\n全員で生きて外の世界に帰りたい",
+    "en": "Tell me, Tarco. I want everyone here to make it back to the world outside alive."
+  },
+  {
+    "id": "section/8312/scene/3050/name",
+    "ja": "立ち上がれ",
+    "en": "Rise to Your Feet"
+  },
+  {
+    "id": "section/8312/scene/3050/route",
+    "ja": "本編：True",
+    "en": "Main Story: True"
+  }
+]

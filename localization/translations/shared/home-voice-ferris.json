@@ -1,0 +1,737 @@
+[
+  {
+    "id": "data/home_voices.json/models/ferris01/aprilfool/0/t",
+    "ja": "フェリちゃん、実は本当は女の子にゃのーぷぷぷぅ、期待した？",
+    "en": "The truth is, Ferri's really a girl, nya! Pfft, got your hopes up?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/aprilfool/1/t",
+    "ja": "フェリちゃん、実は本当は女の子にゃのーぷぷぷぅ、期待した？",
+    "en": "The truth is, Ferri's really a girl, nya! Pfft, got your hopes up?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/birthday/0/t",
+    "ja": "突然贈り物にゃんってどうしたの？え？誕生日のお祝いに？ふーん、フェリちゃんの可愛さにメロメロにゃんのかな？",
+    "en": "What's with the surprise gift, nya? Oh? For my birthday? Hmm. Have you fallen for how adorable Ferri is?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/birthday/1/t",
+    "ja": "突然贈り物にゃんってどうしたの？え？誕生日のお祝いに？ふーん、フェリちゃんの可愛さにメロメロにゃんのかな？",
+    "en": "What's with the surprise gift, nya? Oh? For my birthday? Hmm. Have you fallen for how adorable Ferri is?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/birthday/2/t",
+    "ja": "突然贈り物にゃんってどうしたの？あ、誕生日のお祝いに？ふーん、フェリちゃんの可愛さにメロメロにゃんのかな？",
+    "en": "What's with the surprise gift, nya? Ah, for my birthday? Hmm. Have you fallen for how adorable Ferri is?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/christmas/0/t",
+    "ja": "子供に贈り物？フェリちゃん小さい頃のことはあんまり思い出したくないかな。",
+    "en": "Presents for children? I'd rather not think too much about when I was little."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/christmas/1/t",
+    "ja": "子供に贈り物？フェリちゃん小さい頃のことはあんまり思い出したくないかな。",
+    "en": "Presents for children? I'd rather not think too much about when I was little."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/christmas/2/t",
+    "ja": "子供に贈り物？フェリちゃん小さい頃のことはあんまり思い出したくにゃいかな。",
+    "en": "Presents for children? I'd rather not think too much about when I was little, nya."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/halloween/0/t",
+    "ja": "お菓子の持ち合わせがないからって、いたずらされることを許しちゃうクルシュ様の寛大さに、フェリちゃんクラクラー！",
+    "en": "Lady Crusch was so gracious she let someone play a trick because she didn't have any sweets on her. Ferri's swooning!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/halloween/1/t",
+    "ja": "お菓子の持ち合わせがないからって、いたずらされることを許しちゃうクルシュ様の寛大さに、フェリちゃんクラクラー！",
+    "en": "Lady Crusch was so gracious she let someone play a trick because she didn't have any sweets on her. Ferri's swooning!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/idle/0/t",
+    "ja": "そんなに無防備なとこ見せられると、いたずら心ってものが芽生えちゃうのも仕方ないよね。",
+    "en": "If you let your guard down that much, you can't blame me for wanting to tease you."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/idle/1/t",
+    "ja": "急に黙りこくってどうしたの？変なものでも食べちゃった？ちゆる？",
+    "en": "Why'd you go all quiet? Did you eat something strange? Want Ferri to heal you?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/idle/2/t",
+    "ja": "ぼーっとしてたと思ったからいたずらしたらにゃんって嬉しい反応。",
+    "en": "You looked so lost in thought that I played a trick on you. And, nya, what a delightful reaction!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/idle/3/t",
+    "ja": "そんなに無防備なとこ見せられると、いたずら心ってものが芽生えちゃうのも仕方ないよね。",
+    "en": "If you let your guard down that much, you can't blame me for wanting to tease you."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/idle/4/t",
+    "ja": "ん？いつもの調子が出にゃいみたいだね治癒魔法をかけとこっか。",
+    "en": "Hmm? You don't seem quite yourself. Want a little healing spell?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/idle/5/t",
+    "ja": "あれれ？お疲れにゃのかな？ちゆっとく？",
+    "en": "Oh dear. Are you tired, nya? A little healing, maybe?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/idle/6/t",
+    "ja": "そんなに無防備なとこ見せられるといたずら心ってものが芽生えちゃうのも仕方ないよね。",
+    "en": "If you let your guard down that much, you can't blame me for wanting to tease you."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/idle/7/t",
+    "ja": "急に黙りこくってどうしたの？変なものでも食べちゃった？ちゆる？",
+    "en": "Why'd you go all quiet? Did you eat something strange? Want Ferri to heal you?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/idle/8/t",
+    "ja": "ぼーっとしてたと思ったからいたずらしたらにゃんって嬉しい反応。",
+    "en": "You looked so lost in thought that I played a trick on you. And, nya, what a delightful reaction!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/morning/0/t",
+    "ja": "やっほー！朝だねー！こんな早くからフェリちゃんに会えて、もっと喜んでもいいんだよー！",
+    "en": "Hiii! It's morning! You could stand to look a little happier about seeing Ferri so early!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/morning/1/t",
+    "ja": "はいはい、朝でーす。お寝坊さんは早く顔でも洗ってきてください。",
+    "en": "Yes, yes, it's morning! Time for sleepyheads to go wash their faces."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/morning/2/t",
+    "ja": "やっほー！朝だねー！こんな早くからフェリちゃんに会えて、もっと喜んでもいいんだよー！",
+    "en": "Hiii! It's morning! You could stand to look a little happier about seeing Ferri so early!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/morning/3/t",
+    "ja": "はいはい、朝でーす。お寝坊さんは早く顔でも洗ってきてください。",
+    "en": "Yes, yes, it's morning! Time for sleepyheads to go wash their faces."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/morning/4/t",
+    "ja": "やっほー！朝だねー！こんな早くからフェリちゃんに会えて、もっと喜んでもいいんだよー！",
+    "en": "Hiii! It's morning! You could stand to look a little happier about seeing Ferri so early!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/morning/5/t",
+    "ja": "はいはい、朝でーす。お寝坊さんは早く顔でも洗ってきてくださーい。",
+    "en": "Yes, yes, it's mor-ning! Come on, sleepyhead, go wash your face!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/newyear/0/t",
+    "ja": "年が変わっても、フェリちゃんはフェリちゃんだよ！今年も治癒術は通常営業でーす！",
+    "en": "New year, same Ferri! The healing business is open as usual this year!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/newyear/1/t",
+    "ja": "年が変わっても、フェリちゃんはフェリちゃんだよ！今年も治癒術は通常営業でーす！",
+    "en": "New year, same Ferri! The healing business is open as usual this year!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/newyear/2/t",
+    "ja": "年が変わっても、フェリちゃんはフェリちゃんだよ！今年も治癒術は通常営業でーす！",
+    "en": "New year, same Ferri! The healing business is open as usual this year!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/newyeareve/0/t",
+    "ja": "1年の終わり。今年もクルシュ様ったらとっても素敵だったから、来年のクルシュ様もとっても素敵に違いないよね。",
+    "en": "The end of a year. Lady Crusch was wonderful this year, so I'm sure she'll be wonderful next year, too."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/newyeareve/1/t",
+    "ja": "1年の終わり。今年もクルシュ様ったらとっても素敵だったから、来年のクルシュ様もとっても素敵に違いないよね。",
+    "en": "The end of a year. Lady Crusch was wonderful this year, so I'm sure she'll be wonderful next year, too."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/night/0/t",
+    "ja": "今日も遅くまで熱心だね。頑張り屋さんの疲れもフェリちゃんが癒してあげちゃおっかにゃー。",
+    "en": "Working late again? So diligent. Want Ferri to heal away all that tiredness, nya?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/night/1/t",
+    "ja": "へー、こんな遅くまで頑張っちゃってるんだ。ま、やりきるのも大事だしね。",
+    "en": "Wow, you're working at this hour? Well, seeing things through matters, too."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/night/2/t",
+    "ja": "今日も遅くまで熱心だね。頑張り屋さんの疲れもフェリちゃんが癒してあげちゃおっかにゃー。",
+    "en": "Working late again? So diligent. Want Ferri to heal away all that tiredness, nya?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/night/3/t",
+    "ja": "へー、こんな遅くまで頑張っちゃってるんだ。ま、やりきるのも大事だしね。",
+    "en": "Wow, you're working at this hour? Well, seeing things through matters, too."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/night/4/t",
+    "ja": "今日も遅くまで熱心だね。頑張り屋さんの疲れもフェリちゃんが癒してあげちゃおっかにゃー。",
+    "en": "Working late again? So diligent. Want Ferri to heal away all that tiredness, nya?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/night/5/t",
+    "ja": "へー、こんな遅くまで頑張っちゃってるんだ。ま、やりきるのも大事だしね。",
+    "en": "Wow, you're working at this hour? Well, seeing things through matters, too."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/noon/0/t",
+    "ja": "お昼にしにゃーい？フェリちゃんお腹ペコペコー",
+    "en": "Shall we have lunch, nya? Ferri's starving!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/noon/1/t",
+    "ja": "そろそろ一息入れてフェリちゃんとのんびりしにゃーい。",
+    "en": "How about a break? Come relax with Ferri, nya."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/noon/2/t",
+    "ja": "お昼にしにゃーい？フェリちゃんお腹ペコペコー",
+    "en": "Shall we have lunch, nya? Ferri's starving!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/noon/3/t",
+    "ja": "そろそろ一息入れてフェリちゃんとのんびりしにゃーい。",
+    "en": "How about a break? Come relax with Ferri, nya."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/noon/4/t",
+    "ja": "お昼にしにゃーい。フェリちゃんお腹ペコペコー。",
+    "en": "Shall we have lunch, nya? Ferri's starving!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/noon/5/t",
+    "ja": "そろそろ一息入れてフェリちゃんとのんびりしにゃーい。",
+    "en": "How about a break? Come relax with Ferri, nya."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/present/0/t",
+    "ja": "届け物だよ。早く開けなきゃフェリちゃんがもらっちゃうから。",
+    "en": "Something arrived for you. Open it soon or Ferri will claim it."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/present/1/t",
+    "ja": "届け物だよ。早く開けなきゃフェリちゃんがもらっちゃうから。",
+    "en": "Something arrived for you. Open it soon or Ferri will claim it."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/setsubun/0/t",
+    "ja": "鬼を追っ払うってだからフェリちゃんはそういう荒事に向かないのぽい。",
+    "en": "Chase off oni? Like I said, Ferri isn't cut out for rough stuff like that, nya."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/setsubun/1/t",
+    "ja": "鬼を追っ払うってだからフェリちゃんはそういう荒事に向かないのぽい。",
+    "en": "Chase off oni? Like I said, Ferri isn't cut out for rough stuff like that, nya."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/tanabata/0/t",
+    "ja": "お願い？それはもちろん！クルシュ様に王様に！ううん、これは願い事じゃない。クルシュ様と一緒に誓ったことだから。",
+    "en": "My wish? Isn't it obvious? Lady Crusch on the throne! No, that's more than a wish. It's a vow Lady Crusch and I made together."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/tanabata/1/t",
+    "ja": "お願い？それはもちろん！クルシュ様に王様に！ううん、これは願い事じゃない。クルシュ様と一緒に誓ったことだから。",
+    "en": "My wish? Isn't it obvious? Lady Crusch on the throne! No, that's more than a wish. It's a vow Lady Crusch and I made together."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/0/t",
+    "ja": "フェリちゃん剣の腕なんてからきしだよ素振りなんてしてたらおててに豆ができちゃうもん。",
+    "en": "Ferri's hopeless with a sword. Practice swings would put blisters on these little hands!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/1/t",
+    "ja": "ヴィル爺は何もかも捨てて、一人で白鯨に挑むことも考えたみたいだね。男って本当にバカ。",
+    "en": "It sounds like Grandpa Wil thought about giving up everything and taking on the White Whale alone. Men really are idiots."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/10/t",
+    "ja": "フェリックスなんて男臭い名前じゃなくてフェリスって呼んだよね。",
+    "en": "I told you to call me Ferris, remember? Felix is way too manly."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/11/t",
+    "ja": "フェリちゃんの取り柄は剣とは別のとこにあるもんね。だから騎士として役立たずでも全然気にしにゃいのです。",
+    "en": "Ferri's strengths have nothing to do with swords. That's why being useless as a knight doesn't bother me one bit, nya."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/12/t",
+    "ja": "本当にスバルきゅんってマシになったよねほうほめてにゃいもん悪かったのが普通になっただけ。",
+    "en": "You've really gotten better, Subaru sweetie. Oh, that wasn't praise. You went from awful to ordinary, that's all."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/13/t",
+    "ja": "フェリちゃん目の前で死に急がれるの大嫌い。結果を見てるだけしかできない歯がゆさ知ってるくせに。",
+    "en": "Ferri hates it when people rush to die right in front of me. You know how frustrating it is when all you can do is watch it happen."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/14/t",
+    "ja": "フェリちゃんは初めてクルシュ様にお会いしたあの日から、クルシュ様の永遠のしもべになったのです！",
+    "en": "From the first day I met Lady Crusch, I became her servant forever!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/15/t",
+    "ja": "すまんにゃ意地張ってないで、会いたい人には会えるときに会わなきゃ。後悔しても知らないから。",
+    "en": "Sorry, nya. Don't be stubborn. See the people you want to see while you still can. I won't hear it if you regret it later."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/16/t",
+    "ja": "フェリちゃん剣の腕なんてからきしだよ素振りなんてしてたらおててに豆ができちゃうもん。",
+    "en": "Ferri's hopeless with a sword. Practice swings would put blisters on these little hands!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/17/t",
+    "ja": "ヴィル爺は何もかも捨てて、一人で白鯨に挑むことも考えたみたいだね。男って本当にバカ。",
+    "en": "It sounds like Grandpa Wil thought about giving up everything and taking on the White Whale alone. Men really are idiots."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/18/t",
+    "ja": "フェリックスなんて男臭い名前じゃなくてフェリスって呼んだよね。",
+    "en": "I told you to call me Ferris, remember? Felix is way too manly."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/19/t",
+    "ja": "フェリちゃんの取り柄は剣とは別のとこにあるもんね。だから騎士として役立たずでも全然気にしにゃいのです。",
+    "en": "Ferri's strengths have nothing to do with swords. That's why being useless as a knight doesn't bother me one bit, nya."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/2/t",
+    "ja": "フェリックスなんて男臭い名前じゃなくてフェリスって呼んだよね。",
+    "en": "I told you to call me Ferris, remember? Felix is way too manly."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/20/t",
+    "ja": "本当にスバルきゅんってマシになったよねほうほめてにゃいもん悪かったのが普通になっただけ。",
+    "en": "You've really gotten better, Subaru sweetie. Oh, that wasn't praise. You went from awful to ordinary, that's all."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/21/t",
+    "ja": "フェリちゃん目の前で死に急がれるの大嫌い。結果を見てるだけしかできない歯がゆさ、知ってるくせに。",
+    "en": "Ferri hates it when people rush to die right in front of me. You know how frustrating it is when all you can do is watch it happen."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/22/t",
+    "ja": "自分に何ができるのか、やれるのか、それを費やして尽くすの。これはフェリちゃんが昔、クルシュ様の騎士になりたての頃、悩んで考えてたこと。",
+    "en": "What can I do? What am I capable of? How can I put it to use serving someone? That's what Ferri used to wrestle with when I first became Lady Crusch's knight."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/23/t",
+    "ja": "フェリちゃんも強くなりたいみたいな時期はあったけどねまあ今はそんなこと諦めちゃってるけどさ。",
+    "en": "There was a time when Ferri wanted to get stronger too. Well, I've given up on that by now."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/3/t",
+    "ja": "フェリちゃんの取り柄は剣とは別のとこにあるもんね。だから騎士として役立たずでも全然気にしにゃいのです。",
+    "en": "Ferri's strengths have nothing to do with swords. That's why being useless as a knight doesn't bother me one bit, nya."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/4/t",
+    "ja": "本当にスバルきゅんってマシになったよねほうほめてにゃいもん悪かったのが普通になっただけ。",
+    "en": "You've really gotten better, Subaru sweetie. Oh, that wasn't praise. You went from awful to ordinary, that's all."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/5/t",
+    "ja": "フェリちゃん目の前で死に急がれるの大嫌い。結果を見てるだけしかできない歯がゆさ知ってるくせに。",
+    "en": "Ferri hates it when people rush to die right in front of me. You know how frustrating it is when all you can do is watch it happen."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/6/t",
+    "ja": "自分に何ができるのかやれるのかそれを費やして尽くすのこれはフェリちゃんが昔クルシュ様の騎士になりたての頃悩んで考えてたこと。",
+    "en": "What can I do? What am I capable of? How can I put it to use serving someone? That's what Ferri used to wrestle with when I first became Lady Crusch's knight."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/7/t",
+    "ja": "フェリちゃんも強くなりたいみたいな時期はあったけどねまあ今はそんなこと諦めちゃってるけどさ。",
+    "en": "There was a time when Ferri wanted to get stronger too. Well, I've given up on that by now."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/8/t",
+    "ja": "フェリちゃん剣の腕なんてからきしだよ素振りなんてしてたらおててに豆ができちゃうもん。",
+    "en": "Ferri's hopeless with a sword. Practice swings would put blisters on these little hands!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/touch/9/t",
+    "ja": "ヴィル爺は何もかも捨てて、一人で白鯨に挑むことも考えたみたいだね。男って本当にバカ。",
+    "en": "It sounds like Grandpa Wil thought about giving up everything and taking on the White Whale alone. Men really are idiots."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/valentine/0/t",
+    "ja": "フェリちゃんの愛情をたっぷり込めて、クルシュ様のためにお届けしなくっちゃねー！",
+    "en": "I'll put heaps of Ferri's love into it and deliver it to Lady Crusch!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/valentine/1/t",
+    "ja": "フェリちゃんの愛情をたっぷり込めて、クルシュ様のためにお届けしなくっちゃねー！",
+    "en": "I'll put heaps of Ferri's love into it and deliver it to Lady Crusch!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/valentine/2/t",
+    "ja": "フェリちゃんの愛情をたっぷり込めて、クルシュ様のためにお届けしなくっちゃねー！",
+    "en": "I'll put heaps of Ferri's love into it and deliver it to Lady Crusch!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/whiteday/0/t",
+    "ja": "クルシュ様からいただいたお返しのお菓子、もったいなくて食べられにゃい。でも食べないほうがもったいにゃい。",
+    "en": "The sweets Lady Crusch gave me in return are too precious to eat, nya. But it'd be an even greater waste if I didn't eat them."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris01/whiteday/1/t",
+    "ja": "クルシュ様からいただいたお返しのお菓子、もったいなくて食べられにゃい。でも食べないほうがもったいにゃい。",
+    "en": "The sweets Lady Crusch gave me in return are too precious to eat, nya. But it'd be an even greater waste if I didn't eat them."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/birthday/0/t",
+    "ja": "ほう、今日が私の誕生日なのか。全然実感がないよ。祝ってほしい人は、きっと記憶の欠落の向こう側にいるんだと思うし。",
+    "en": "Oh, today's my birthday? It doesn't feel like it at all. Whoever I'd like to celebrate it with must be on the other side of that gap in my memory."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/christmas/0/t",
+    "ja": "良い子のところにサンタクロースが来るんだって。スバルきゅんは望み薄かな。あの最低差加減だけは私でも直せないからね。",
+    "en": "Santa Claus visits good children, apparently. There's not much hope for you, Subaru sweetie. Even I can't fix someone that awful."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/idle/0/t",
+    "ja": "好きにしろって言われても、特にやることもないんだよね。ここには私を訪ねてくれる患者さんもいないし。",
+    "en": "You tell me to do what I like, but there isn't much to do. I don't have any patients coming to see me here."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/idle/1/t",
+    "ja": "あれ？そこに傷があるよ。治してあげるからこっちに来て。大丈夫。痛いこととかしないからさ。ちょっとしかね。",
+    "en": "Oh? You're wounded there. Come here and I'll heal it. It's all right. I won't hurt you. Much."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/idle/2/t",
+    "ja": "できることがなくてイライラしてるか。イライラしててほしいな。スバルきゅんが満足そうだと、私がイライラしちゃうからさ。",
+    "en": "Are you frustrated that you can't do anything? I hope you are. Seeing you look satisfied would get on my nerves, Subaru sweetie."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/morning/0/t",
+    "ja": "朝ごはんはないかって聞かれたんだけど、スバルきゅんってほんと、たかれる相手にはどこまでもたかるクズ野郎だよね。感心しちゃうよ。",
+    "en": "You asked if there was breakfast. You really are a shameless leech, Subaru sweetie. You'll take all you can from anyone who'll give it. I'm impressed."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/morning/1/t",
+    "ja": "朝ごはん作ってるけど、一緒に食べる？え？毒なんて入ってないよ。心外だな。",
+    "en": "I'm making breakfast. Want some? Huh? I haven't poisoned it. What an insult."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/newyear/0/t",
+    "ja": "一年が過ぎたけど、記憶に空いた穴は埋まらないまま。私の中にあるはずのものは、一体何だったの？",
+    "en": "A whole year has passed, and the hole in my memory is still there. What on earth was I supposed to have inside me?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/night/0/t",
+    "ja": "スバルくんのそばだと気分が悪いから別のとこで寝るね。うっかり寝くびをかいちゃうかもしれないし。",
+    "en": "Being near you makes me sick, Subaru, so I'll sleep somewhere else. I might accidentally cut your throat in your sleep."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/night/1/t",
+    "ja": "スバルくんがブツブツ言ってて気持ち悪いから、先に寝るね。頭の中だけでも、話せる相手がいるなんて、羨ましいよ。",
+    "en": "You're creeping me out with all that muttering, Subaru. I'll go to bed first. I'm jealous you have someone to talk to, even if it's only in your head."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/noon/0/t",
+    "ja": "シリューまでご主人様に似て失礼だよね。私がお昼ご飯をあげようとしても知らんぷりなんだもん。",
+    "en": "Even your ground dragon is as rude as you are. I tried to give her lunch, and she pretended I wasn't there."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/noon/1/t",
+    "ja": "暖かい日差しを幸せに感じていた頃はあったの？私が失ったものは何？それとも、誰？",
+    "en": "Was there ever a time when warm sunlight made me happy? What did I lose? Or was it someone?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/touch/0/t",
+    "ja": "怪我なら治すけど、手荒になるかもね。私への仕打ちについて、もう少し自覚を持ってほしいしね。",
+    "en": "I'll heal your injuries, but I might be rough. I want you to think a little harder about what you've done to me."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/touch/1/t",
+    "ja": "治癒術師といっても、できることなんてたかが知れているよ。特に、命を粗末にする人なんて始末に追えない。",
+    "en": "Even a healer can only do so much. Especially for people who treat their lives as though they were worthless."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/touch/2/t",
+    "ja": "きっちり面倒は見るよ。だから診察中はおとなしくね。手足を間違って繋がれたら嫌でしょ？",
+    "en": "I'll take proper care of you. Sit still for the examination, then. You wouldn't want me to put your arms and legs back on wrong."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/touch/3/t",
+    "ja": "スバルきゅんは強くなんてないんだから、変な張り切り方しないでほしいよね。私との約束もまだ果たしてないんだし。",
+    "en": "You aren't strong, Subaru sweetie. I'd rather you didn't get carried away. You still owe me a promise, too."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/touch/4/t",
+    "ja": "治せるのは身体の傷だけ。自分の記憶すら元に戻せやしない。それでも私は、この力を、どこかで誇りに思ってる。",
+    "en": "I can only heal wounds to the body. I can't even restore my own memories. Even so, some part of me is proud of this power."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/touch/5/t",
+    "ja": "私の地獄をわかってもらおうっていうのが、そもそも無理なのかもね。自分のことだってわからないのに、人のことなんてわからないよ。",
+    "en": "Maybe it's impossible to expect you to understand my hell. I don't even understand myself. How could I understand anyone else?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/touch/6/t",
+    "ja": "傷つけるより治す方が何倍も難しいんだからもう少し自分の体を大事にって言うだけ無駄かもだけどね。",
+    "en": "Healing is many times harder than hurting. Take better care of your body. Although I may as well save my breath."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/touch/7/t",
+    "ja": "自分の手で捨て去ったものもたくさんあるのに、それで悲劇の主人公をぶるなんて、本当に滑稽だよね。",
+    "en": "I've thrown away plenty with my own hands. Playing the hero of some tragedy after that is genuinely ridiculous, isn't it?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_after20y01/valentine/0/t",
+    "ja": "好きな人にチョコレートを贈る日。私にもそういう相手がいたのかな。何も思い出せないんだ。何も。",
+    "en": "A day for giving chocolate to someone you love. I wonder if I ever had anyone like that. I can't remember a thing. Nothing at all."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/aprilfool/0/t",
+    "ja": "クルシュ様に嘘ついたことにゃんてないですよ。でも適当に教えたおまじないを信じてるクルシュ様ってばかわいい。",
+    "en": "I've never lied to Lady Crusch, nya. Although she's adorable when she believes some charm I just made up."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/birthday/0/t",
+    "ja": "私の人生が始まったのは生まれた時じゃないクルシュ様に出会った時から始まったの。",
+    "en": "My life didn't start when I was born. It started when I met Lady Crusch."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/christmas/0/t",
+    "ja": "贈り物をくれるヒゲのおじいさん？それってヴィル爺じゃ違うかヴィル爺そんなに気が利かないもんね。",
+    "en": "An old man with a beard who gives presents? That's Grandpa Wil! No, wait. Grandpa Wil isn't that thoughtful."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/halloween/0/t",
+    "ja": "今日はお菓子を食べてる人がたくさんいるけど、食べ過ぎは要注意！ユリウスも甘いもの好きだから言っておかないとね！",
+    "en": "Lots of people are eating sweets today, but don't overdo it! Julius has a sweet tooth, too. I'll have to tell him!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/idle/0/t",
+    "ja": "ぼーっとしてどうかしたの？気づいてにゃいならいたずらしちゃおっかにゃー",
+    "en": "What's with the blank stare? If you haven't noticed me, maybe I'll play a trick on you, nya."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/idle/1/t",
+    "ja": "にゃーにさーせっかくフェリちゃんがいるっていうのにほっぽらかすきにゃの？",
+    "en": "What's the matter, nya? Are you just going to leave poor Ferri here even though I came to see you?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/idle/2/t",
+    "ja": "こんなに放置されたらフェリちゃんもうおかんむり何があっても知らないからねほーんだ。",
+    "en": "You've ignored Ferri for so long that I'm furious. Whatever happens, I warned you! Hmph!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/morning/0/t",
+    "ja": "最後にリボンを結んでっとよしフェリちゃん今日もいい感じ。",
+    "en": "Tie the ribbon last, and… there. Ferri looks good again today."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/morning/1/t",
+    "ja": "おはー！今日もすっごい早起きだね！うんうん、健康的でいいと思うよ！",
+    "en": "Morning! You're up really early again. Mm-hmm, very healthy. I approve!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/newyear/0/t",
+    "ja": "ほーん、年始めに無病息災を祈るんだ。まあ、気休めにはなるんじゃにゃい。",
+    "en": "Hmm, praying for good health at the start of the year, are we? I suppose it's some comfort, nya."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/newyeareve/0/t",
+    "ja": "年越しには麺料理、細く長くってへーんにゃのー。ま、験担ぎも悪くないと思うけどね。",
+    "en": "Noodles at New Year to live long and lean? How strange, nya. Still, there's nothing wrong with a little luck."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/night/0/t",
+    "ja": "寝る前にゲートの治療しておく？そのまま寝ちゃってもちょっぴりいたずらするだけにしといてあげるね。",
+    "en": "Want me to treat your Gate before bed? If you fall asleep during it, I promise I'll only play a tiny trick."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/night/1/t",
+    "ja": "ああ、何してるのさ。二人きりでクルシュ様と晩酌なんて、フェリちゃん許さないからね。",
+    "en": "Hey! What are you doing? Having an evening drink alone with Lady Crusch? Ferri won't stand for it!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/noon/0/t",
+    "ja": "体が元気でも心が元気じゃなかったら人間ってくたびれちゃうからね。お願いだから心はくたびれないでよね。",
+    "en": "Even if your body's fine, you'll wear yourself out if your heart isn't well. Please don't let your heart get worn out, okay?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/noon/1/t",
+    "ja": "ほらほら、お昼にしようよ。フェリちゃんが腕を振るってあげたから、ね。",
+    "en": "Come on, let's have lunch. Ferri put a lot of skill into making it, you know."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/present/0/t",
+    "ja": "贈り物発見！誰から誰から？これでなかなか隅に置けないね。",
+    "en": "A present! Who's it from? You've got more admirers than I thought."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/setsubun/0/t",
+    "ja": "歳の数だけ豆を食べる？1個、2個…ああ、こっちの手元見ないの！油断も隙もにゃい！",
+    "en": "One bean for every year of your age? One, two… Hey, don't watch my hands! Can't let my guard down with you for a moment, nya!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/tanabata/0/t",
+    "ja": "一年に一度しか会えないなんて信じらんにゃいフェリちゃんは何があってもクルシュ様から離れません。",
+    "en": "Only meeting once a year? I can't imagine it, nya. No matter what happens, Ferri will never leave Lady Crusch's side."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/touch/0/t",
+    "ja": "動かないの今調べてるからほら背中つつーってねわっかわいい反応。",
+    "en": "Hold still. I'm examining you. Now, down your back like this… Oh, what a cute reaction!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/touch/1/t",
+    "ja": "はーい、ゲートの治療の時間だよ。ゆっくり、じっとり、ふんわり。あ、枝毛発見。あ、白髪もある。抜いとこ。",
+    "en": "All right, time to treat your Gate. Slowly, gently, nice and easy. Oh, a split end! And a gray hair. I'll pluck that one."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/touch/2/t",
+    "ja": "そんにゃにがっかりされてもフェリちゃん自分が女の子だなんて一言も言ってにゃいもーん。",
+    "en": "You can be as disappointed as you like. Ferri never once said I was a girl, nya!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/touch/3/t",
+    "ja": "レムちゃんのお叱りを受けちゃったから、今日の治療はここまで。次はもっとバレないように、あいびきしようね。",
+    "en": "Rem's told me off, so that's enough treatment for today. Next time, let's have a little rendezvous where she won't catch us."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/touch/4/t",
+    "ja": "フェリちゃんの生足、チラッ！ドキドキしちゃった？恋の病、治癒ちゃう？",
+    "en": "A little peek at Ferri's bare legs! Is your heart fluttering? Want me to heal that lovesickness?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/touch/5/t",
+    "ja": "スバルきゅん見てると、殿下をちょっとだけ思い出すかも。自分勝手で単純で、底抜けに明け透けで、独りよがりで、一生懸命で。",
+    "en": "Looking at you reminds me a tiny bit of His Highness, Subaru sweetie. Selfish, simple, impossibly blunt, wrapped up in yourself, and trying so hard."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/touch/6/t",
+    "ja": "スバルきゅんてば、フェリちゃんより間違いなく弱いから。弱弱だから、安心するの。",
+    "en": "You're definitely weaker than Ferri, Subaru sweetie. So, so weak. That's reassuring."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/touch/7/t",
+    "ja": "クルシュ様には指一本触れさせない。にゃーんって言わないよ。クルシュ様の方がお強いし。丸い虫なんて一刀両断だね。",
+    "en": "I won't let anyone lay a finger on Lady Crusch. I don't say that with a \"nya,\" either. She's stronger than I am, after all. A little round bug doesn't stand a chance against her sword."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/valentine/0/t",
+    "ja": "今日は好きな人にお菓子を渡す日なの？じゃあ、かわいいかわいいフェリちゃんがもらってあげる！",
+    "en": "Today's for giving sweets to someone you like? Then cute little Ferri will take them off your hands!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_dress01/whiteday/0/t",
+    "ja": "今日は前にもらったお菓子のお返しをする日？はいはい返してあげるって3倍返し？",
+    "en": "Today's when you give sweets in return for the ones you got? Okay, okay, I'll give you some. Wait, three times as much?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/birthday/0/t",
+    "ja": "突然贈り物にゃんってどうしたの？あ、誕生日のお祝いに？ふーん、フェリちゃんの可愛さにメロメロにゃんのかな？",
+    "en": "What's with the surprise gift, nya? Ah, for my birthday? Hmm. Have you fallen for how adorable Ferri is?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/christmas/0/t",
+    "ja": "子供に贈り物？フェリちゃん小さい頃のことはあんまり思い出したくにゃいかな。",
+    "en": "Presents for children? I'd rather not think too much about when I was little, nya."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/idle/0/t",
+    "ja": "そんなに無防備なとこ見せられるといたずら心ってものが芽生えちゃうのも仕方ないよね。",
+    "en": "If you let your guard down that much, you can't blame me for wanting to tease you."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/idle/1/t",
+    "ja": "急に黙りこくってどうしたの？変なものでも食べちゃった？ちゆる？",
+    "en": "Why'd you go all quiet? Did you eat something strange? Want Ferri to heal you?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/idle/2/t",
+    "ja": "ぼーっとしてたと思ったからいたずらしたらにゃんって嬉しい反応。",
+    "en": "You looked so lost in thought that I played a trick on you. And, nya, what a delightful reaction!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/morning/0/t",
+    "ja": "やっほー！朝だねー！こんな早くからフェリちゃんに会えて、もっと喜んでもいいんだよー！",
+    "en": "Hiii! It's morning! You could stand to look a little happier about seeing Ferri so early!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/morning/1/t",
+    "ja": "はいはい、朝でーす。お寝坊さんは早く顔でも洗ってきてくださーい。",
+    "en": "Yes, yes, it's mor-ning! Come on, sleepyhead, go wash your face!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/newyear/0/t",
+    "ja": "年が変わっても、フェリちゃんはフェリちゃんだよ！今年も治癒術は通常営業でーす！",
+    "en": "New year, same Ferri! The healing business is open as usual this year!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/night/0/t",
+    "ja": "今日も遅くまで熱心だね。頑張り屋さんの疲れもフェリちゃんが癒してあげちゃおっかにゃー。",
+    "en": "Working late again? So diligent. Want Ferri to heal away all that tiredness, nya?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/night/1/t",
+    "ja": "へー、こんな遅くまで頑張っちゃってるんだ。ま、やりきるのも大事だしね。",
+    "en": "Wow, you're working at this hour? Well, seeing things through matters, too."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/noon/0/t",
+    "ja": "お昼にしにゃーい。フェリちゃんお腹ペコペコー。",
+    "en": "Shall we have lunch, nya? Ferri's starving!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/noon/1/t",
+    "ja": "そろそろ一息入れてフェリちゃんとのんびりしにゃーい。",
+    "en": "How about a break? Come relax with Ferri, nya."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/touch/0/t",
+    "ja": "カララギの着物って艶やかだけど、戦いの場で着るにはちょっと派手かもね。でもでも、鎧よりずっと似合うでしょ？",
+    "en": "Kararagi kimono are gorgeous, though they might be a little flashy for a battlefield. But, but, it suits me better than armor, doesn't it?"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/touch/1/t",
+    "ja": "あわわ、クルシュ様のお着物姿、美々しくておこやかしくて、もうフェリちゃんいつも以上にメロメロー！",
+    "en": "Oh my! Lady Crusch in a kimono is so gorgeous and refined! Ferri's even more smitten than usual!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/touch/2/t",
+    "ja": "扇ひらひらー！着物ひらひらー！可愛いフェリちゃんの舞、これからも見逃さないようにちゃんと見ててよね！",
+    "en": "Fluttering fan! Fluttering kimono! Keep your eyes on cute little Ferri's dance. You don't want to miss it!"
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/touch/3/t",
+    "ja": "フェリちゃんの取り柄は剣とは別のとこにあるもんね。だから騎士として役立たずでも全然気にしにゃいのです。",
+    "en": "Ferri's strengths have nothing to do with swords. That's why being useless as a knight doesn't bother me one bit, nya."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/touch/4/t",
+    "ja": "本当にスバルきゅんってマシになったよねほうほめてにゃいもん悪かったのが普通になっただけ。",
+    "en": "You've really gotten better, Subaru sweetie. Oh, that wasn't praise. You went from awful to ordinary, that's all."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/touch/5/t",
+    "ja": "フェリちゃん目の前で死に急がれるの大嫌い。結果を見てるだけしかできない歯がゆさ、知ってるくせに。",
+    "en": "Ferri hates it when people rush to die right in front of me. You know how frustrating it is when all you can do is watch it happen."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/touch/6/t",
+    "ja": "自分に何ができるのか、やれるのか、それを費やして尽くすの。これはフェリちゃんが昔、クルシュ様の騎士になりたての頃、悩んで考えてたこと。",
+    "en": "What can I do? What am I capable of? How can I put it to use serving someone? That's what Ferri used to wrestle with when I first became Lady Crusch's knight."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/touch/7/t",
+    "ja": "フェリちゃんも強くなりたいみたいな時期はあったけどねまあ今はそんなこと諦めちゃってるけどさ。",
+    "en": "There was a time when Ferri wanted to get stronger too. Well, I've given up on that by now."
+  },
+  {
+    "id": "data/home_voices.json/models/ferris_kimono01/valentine/0/t",
+    "ja": "フェリちゃんの愛情をたっぷり込めて、クルシュ様のためにお届けしなくっちゃねー！",
+    "en": "I'll put heaps of Ferri's love into it and deliver it to Lady Crusch!"
+  }
+]

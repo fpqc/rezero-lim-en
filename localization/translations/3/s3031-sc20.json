@@ -1,0 +1,532 @@
+[
+  {
+    "id": "section/3031/line/40/msg_text",
+    "ja": "――投獄の発端となった殺人事件について、\n情報の調査をエミリアたちに依頼した翌\n日、彼女が面会室に現れる。",
+    "en": "The day after Subaru asks Emilia and the others to look into the murder that put him in prison, Rem comes to the visiting room."
+  },
+  {
+    "id": "section/3031/line/41/msg_text",
+    "ja": "――ギルモア監獄の面会室・昼",
+    "en": "—Gilmore Prison visiting room, daytime"
+  },
+  {
+    "id": "section/3031/line/42/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3031/line/42/msg_text",
+    "ja": "スバルくん、スバルくん！\n頼まれた情報を持ってきました！",
+    "en": "Subaru! Subaru! I brought the information you asked for!"
+  },
+  {
+    "id": "section/3031/line/43/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/43/msg_text",
+    "ja": "被害者について知りたいそうね",
+    "en": "I hear you want to know about the victim."
+  },
+  {
+    "id": "section/3031/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/44/msg_text",
+    "ja": "おお、レムだけじゃなくラムまで！\nきてくれるなんて思わなかったぜ",
+    "en": "Oh, you came too, Ram! I wasn’t expecting that."
+  },
+  {
+    "id": "section/3031/line/45/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/45/msg_text",
+    "ja": "そうね。もう二度と、\nバルスの顔を見ることもないと\n思っていたから拍子抜けだわ",
+    "en": "Neither was I. I thought I’d seen the last of your face, Barusu. How disappointing."
+  },
+  {
+    "id": "section/3031/line/46/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/46/msg_text",
+    "ja": "それにしても、囚人服が似合うじゃない。\nついに見つけたようね、天職を",
+    "en": "Still, prison clothes do suit you. It seems you’ve finally found your calling."
+  },
+  {
+    "id": "section/3031/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/47/msg_text",
+    "ja": "お褒めいただき恐悦至極……！\nそろそろ本題に入って\nいただけないでしょうか、姉様",
+    "en": "I’m deeply honored by your praise…! Might we get to the point, dear Sister?"
+  },
+  {
+    "id": "section/3031/line/48/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/48/msg_text",
+    "ja": "もう少しもったいぶりたいところだけど、\n監獄に長居するのも気が滅入るから、\n本題に入るとしましょうか",
+    "en": "I wouldn’t mind keeping you in suspense a little longer, but this prison is a dreary place to spend time. Let’s get to it."
+  },
+  {
+    "id": "section/3031/line/49/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3031/line/49/msg_text",
+    "ja": "えっと……あの日亡くなったのは\nケオール伯という保守派貴族の、\n穏健派の大物なんです",
+    "en": "Um… The man who died that day was Count Keor, an important moderate among the conservative nobility."
+  },
+  {
+    "id": "section/3031/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/50/msg_text",
+    "ja": "保守派で貴族で、穏健派……？",
+    "en": "A conservative, a noble, and a moderate…?"
+  },
+  {
+    "id": "section/3031/line/51/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/51/msg_text",
+    "ja": "そこから説明しないと駄目なの？",
+    "en": "Do we really have to start there?"
+  },
+  {
+    "id": "section/3031/line/51/option/0/msg_quote",
+    "ja": "すみません、お願いします！",
+    "en": "Sorry, but please do!"
+  },
+  {
+    "id": "section/3031/line/51/option/0/msg_quote_subject",
+    "ja": "お願いします",
+    "en": "Ask them to explain"
+  },
+  {
+    "id": "section/3031/line/51/option/1/msg_quote",
+    "ja": "ちょ、ちょっと待ってくれ！\n確か、竜との盟約に従うとか従わないとか、\nそんな感じで分かれてるんだったっけ？",
+    "en": "W-wait! If I remember right, it’s about whether they follow the covenant with the dragon or not, right?"
+  },
+  {
+    "id": "section/3031/line/51/option/1/msg_quote_subject",
+    "ja": "知ってる",
+    "en": "Say I know the basics"
+  },
+  {
+    "id": "section/3031/line/52/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3031/line/52/msg_text",
+    "ja": "保守派というのはこの場合、\n旧来的な親竜王国の復権を目指している、\n派閥のことです",
+    "en": "In this case, the conservatives are the faction that wants to restore the old Dragon Kingdom to its former standing."
+  },
+  {
+    "id": "section/3031/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/53/msg_text",
+    "ja": "ああ、何だっけ……竜と盟約を交わした、\n王族が全員病気で死んだから、\n今の王選が始まったんだっけ……？",
+    "en": "Right, what was it again… The royal family made a covenant with the dragon, then they all died of illness. That’s why the Royal Selection started, right?"
+  },
+  {
+    "id": "section/3031/line/54/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/54/msg_text",
+    "ja": "ざっくり言うと、これまで通り\n竜との盟約に従っていれば、\n国がよくなると考えている連中ね",
+    "en": "Broadly speaking, they think the kingdom will do well if we keep honoring the covenant with the dragon as we always have."
+  },
+  {
+    "id": "section/3031/line/55/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/55/msg_text",
+    "ja": "ハーフエルフであるエミリア様なんかは、\n連中に毛嫌いされているわ",
+    "en": "They can’t stand Lady Emilia, for one, because she’s a half-elf."
+  },
+  {
+    "id": "section/3031/line/56/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3031/line/56/msg_text",
+    "ja": "エミリア様ばかりでなく、\n竜との盟約の破棄を明言したクルシュ様",
+    "en": "Nor would they accept Lady Crusch, who has openly declared that she wants to dissolve the covenant with the dragon."
+  },
+  {
+    "id": "section/3031/line/57/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3031/line/57/msg_text",
+    "ja": "元々この国の人間ではない\nアナスタシア様やプリシラ様も\n相容れない候補と考えているはずです",
+    "en": "Lady Anastasia and Lady Priscilla weren’t born in this country, so the conservatives are unlikely to accept them either."
+  },
+  {
+    "id": "section/3031/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/58/msg_text",
+    "ja": "五分の四じゃねぇか……。\nあれ？　そうするとフェルトは？",
+    "en": "That’s four out of five… Wait, what about Felt?"
+  },
+  {
+    "id": "section/3031/line/59/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/59/msg_text",
+    "ja": "アストレア家が後見についていること以外は\n評価不可能……ってとこでしょうね",
+    "en": "Aside from the House of Astrea’s sponsorship, they don’t have much to judge her on."
+  },
+  {
+    "id": "section/3031/line/60/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3031/line/60/msg_text",
+    "ja": "本来なら、保守派貴族の大多数は、\nクルシュ様支持でまとまるはず\nだったのですが……",
+    "en": "Ordinarily, the great majority of conservative nobles would have rallied behind Lady Crusch, but…"
+  },
+  {
+    "id": "section/3031/line/61/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/61/msg_text",
+    "ja": "寄る辺がなく離合集散を繰り返して\nまとまりを欠いているのが今の保守派よ",
+    "en": "With nothing to rally around now, they keep breaking up and forming new alliances. They can’t agree on anything."
+  },
+  {
+    "id": "section/3031/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/62/msg_text",
+    "ja": "派閥の基盤が失われて、\n統制が取れなくなってるってことか",
+    "en": "So the faction lost its foundation, and nobody can keep it in line."
+  },
+  {
+    "id": "section/3031/line/63/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3031/line/63/msg_text",
+    "ja": "ケオール伯はそうした考え方の中でも、\n過激な強硬派を牽制する穏健派の\n一人として有名でした",
+    "en": "Count Keor was known as one of the moderates who kept the more extreme hardliners in check."
+  },
+  {
+    "id": "section/3031/line/64/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/64/msg_text",
+    "ja": "領民の評判は良かったけど、政界での\n影響力の強さから、敵は多かったようね",
+    "en": "He was popular with the people on his lands, but he seems to have made plenty of enemies by being so influential in politics."
+  },
+  {
+    "id": "section/3031/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/65/msg_text",
+    "ja": "大体わかってきた。\n要するに俺は、むちゃくちゃ\n面倒なことに巻き込まれてるんだな……",
+    "en": "I think I’m getting the picture. Basically, I’ve gotten tangled up in one hell of a mess…"
+  },
+  {
+    "id": "section/3031/line/66/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/66/msg_text",
+    "ja": "政争に巻き込まれたということであれば、\nこの監獄にその犬が潜んでいることも、\n十分にありえるわ",
+    "en": "If you’ve been caught in a political struggle, there could easily be someone working for one of the factions inside this prison."
+  },
+  {
+    "id": "section/3031/line/67/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/67/msg_text",
+    "ja": "目立つ行動は控えて、じっとしていなさい",
+    "en": "Keep your head down and don’t call attention to yourself."
+  },
+  {
+    "id": "section/3031/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/68/msg_text",
+    "ja": "確かに……話が大きすぎて、\n俺にできることはなさそうだな……",
+    "en": "Yeah… This is too big. I don’t think there’s anything I can do about it…"
+  },
+  {
+    "id": "section/3031/line/69/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3031/line/69/msg_text",
+    "ja": "あの日、レムが傍にいながら、\nこんなことになってしまうなんて……",
+    "en": "I was right there with you that day, Subaru. And even so, this happened…"
+  },
+  {
+    "id": "section/3031/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/70/msg_text",
+    "ja": "レムが責任感じるこたねぇよ。\nそれに、犯人はあのとき、衛兵を使って、\n殺人現場に俺を呼び出した",
+    "en": "You don’t have to blame yourself, Rem. Besides, the killer sent a guard to bring me to the murder scene."
+  },
+  {
+    "id": "section/3031/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/71/msg_text",
+    "ja": "俺を標的にしたんだ。そうすることで、\nエミリアたんが王選で不利になると、\n考えたのかもな……",
+    "en": "They picked me as their target. Maybe they thought it would hurt Emilia-tan’s chances in the Royal Selection…"
+  },
+  {
+    "id": "section/3031/line/72/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/72/msg_text",
+    "ja": "そう考えると、つじつまが合うわね",
+    "en": "That would explain it."
+  },
+  {
+    "id": "section/3031/line/73/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3031/line/73/msg_text",
+    "ja": "でも、だったらどうしてレムや\nエミリア様じゃなくて、スバルくんを……",
+    "en": "But why you, Subaru? Why not me, or Lady Emilia…?"
+  },
+  {
+    "id": "section/3031/line/74/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/74/msg_text",
+    "ja": "迂闊そうだからでしょう。\n現場で凶器を持っているところを\n衛兵に見られたそうね。馬鹿なの？",
+    "en": "Because he looks careless. I hear the guard found you holding the murder weapon right there. Are you an idiot?"
+  },
+  {
+    "id": "section/3031/line/74/option/0/msg_quote",
+    "ja": "返す言葉もございません！",
+    "en": "I have no defense whatsoever!"
+  },
+  {
+    "id": "section/3031/line/74/option/0/msg_quote_subject",
+    "ja": "非を認める",
+    "en": "Own up to it"
+  },
+  {
+    "id": "section/3031/line/74/option/1/msg_quote",
+    "ja": "路地裏で死体見つけたら、\n誰だって気が動転するって！",
+    "en": "Anybody would panic if they found a dead body in an alley!"
+  },
+  {
+    "id": "section/3031/line/74/option/1/msg_quote_subject",
+    "ja": "言い訳する",
+    "en": "Make an excuse"
+  },
+  {
+    "id": "section/3031/line/75/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/75/msg_text",
+    "ja": "まったく……本当に余計な仕事を\n増やしてくれたわ。\n屋敷に戻ったらわかっているでしょうね？",
+    "en": "Honestly… You’ve made so much extra work for us. You know what to expect when you get back to the manor, don’t you?"
+  },
+  {
+    "id": "section/3031/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/76/msg_text",
+    "ja": "買い出しから便所掃除まで、\n思う存分こき使ってやってください！",
+    "en": "Work me as hard as you want, from doing the shopping to scrubbing the toilets!"
+  },
+  {
+    "id": "section/3031/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/77/msg_text",
+    "ja": "……ったく、姉様は厳しいぜ",
+    "en": "…Man, big sis is strict."
+  },
+  {
+    "id": "section/3031/line/78/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3031/line/78/msg_text",
+    "ja": "ふふ、違いますよ、スバルくん。\n姉様は、必ずスバルくんが屋敷に\n戻ってこられると思っているんです",
+    "en": "Hee hee. That’s not it, Subaru. My sister is sure you’ll make it back to the manor."
+  },
+  {
+    "id": "section/3031/line/79/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3031/line/79/msg_text",
+    "ja": "だから、あんな風に励まそうと\nしていたんですよ。姉様は素敵です",
+    "en": "That was her way of cheering you up. Isn’t she wonderful?"
+  },
+  {
+    "id": "section/3031/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/80/msg_text",
+    "ja": "そう、か。そうなのかもな……",
+    "en": "Oh. You might be right…"
+  },
+  {
+    "id": "section/3031/line/81/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/81/msg_text",
+    "ja": "ハッ！",
+    "en": "Hah!"
+  },
+  {
+    "id": "section/3031/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/82/msg_text",
+    "ja": "いや、ホントにそうか！？",
+    "en": "Wait, are you sure about that?!"
+  },
+  {
+    "id": "section/3031/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/83/msg_text",
+    "ja": "っと、面会時間終わりか……。\nとにかく、ありがとな、二人とも。\n多少なりとも状況が見えただけでも収穫だ",
+    "en": "Oh, visiting time’s up… Thanks, both of you. Even understanding a little of what’s going on helps."
+  },
+  {
+    "id": "section/3031/line/84/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3031/line/84/msg_text",
+    "ja": "あ、これ差し入れにリンガのタルートを\n焼いてきました。食べてください",
+    "en": "Oh, I baked you an appa tart. Please have some."
+  },
+  {
+    "id": "section/3031/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/85/msg_text",
+    "ja": "おう、こういう甘いもんは、\nここじゃ絶対に出ねぇからな。\n大切に食わしてもらうぜ",
+    "en": "Yeah! They’d never give us anything sweet like this in here. I’ll make it last."
+  },
+  {
+    "id": "section/3031/line/86/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3031/line/86/msg_text",
+    "ja": "動転しても凶器を拾いはしないわ。\nその皺寄せをラムたちが受けるのも不満よ。\n屋敷に戻ったらわかっているでしょうね？",
+    "en": "Panicking doesn’t make you pick up the murder weapon. And I’m not thrilled that we have to deal with the fallout. You know what to expect when you get back to the manor, don’t you?"
+  },
+  {
+    "id": "section/3031/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3031/line/87/msg_text",
+    "ja": "今やってる王選も、竜と盟約を交わした\n王族が全員病気で死んじまったから、\n始まったんだよな",
+    "en": "The Royal Selection started because the royal family that made the covenant with the dragon all died of illness, right?"
+  },
+  {
+    "id": "section/3031/line/88/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3031/line/88/msg_text",
+    "ja": "はい。旧来的な親竜王国の復権を\n目指している派閥を保守派と呼びます",
+    "en": "Yes. The conservatives are the faction that wants to restore the old Dragon Kingdom to its former standing."
+  },
+  {
+    "id": "section/3031/scene/20/name",
+    "ja": "被害者の素姓",
+    "en": "The Victim’s Identity"
+  },
+  {
+    "id": "section/3031/scene/20/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

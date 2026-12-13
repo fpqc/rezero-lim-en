@@ -1,0 +1,482 @@
+[
+  {
+    "id": "character/alcor01/greetLines/0",
+    "ja": "おかえりなさい！アルコルです",
+    "en": "Welcome back. It's Alcor."
+  },
+  {
+    "id": "character/alcor01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What's up?"
+  },
+  {
+    "id": "character/alcor01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Heh, that tickles."
+  },
+  {
+    "id": "character/alcor01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/bordeaux01/greetLines/0",
+    "ja": "ルグニカ賢人会のボルドー・ゼルゲフである",
+    "en": "I am Bordeaux Zellgef of Lugunica's Council of Wise Men."
+  },
+  {
+    "id": "character/bordeaux01/greetLines/1",
+    "ja": "王選の行方を厳正に見守るのが我らの務め",
+    "en": "It is our duty to oversee the Royal Selection impartially."
+  },
+  {
+    "id": "character/bordeaux01/quote",
+    "ja": "賢人会のボルドー・ゼルゲフである",
+    "en": "I am Bordeaux Zellgef of the Council of Wise Men."
+  },
+  {
+    "id": "character/bordeaux01/tapLines/0",
+    "ja": "無礼者！身の程を弁えよ！",
+    "en": "Insolent wretch! Know your place!"
+  },
+  {
+    "id": "character/bordeaux01/tapLines/1",
+    "ja": "国の秩序を乱すことは断じて許さん！",
+    "en": "I shall never permit the nation's order to be disturbed!"
+  },
+  {
+    "id": "character/bordeaux01/tapLines/2",
+    "ja": "竜の盟約に基づき、正しき王を迎えねばならんのだ",
+    "en": "Under the covenant with the dragon, we must welcome the rightful king."
+  },
+  {
+    "id": "character/chin01/greetLines/0",
+    "ja": "危うい刃のチン様のお出ましだ！",
+    "en": "Make way for Chin and his dangerous blade!"
+  },
+  {
+    "id": "character/chin01/greetLines/1",
+    "ja": "ヘッ、いい獲物を見つけたぜ！",
+    "en": "Heh, I found myself some good prey!"
+  },
+  {
+    "id": "character/chin01/quote",
+    "ja": "ヘッ、いいカモが見つかったぜ！",
+    "en": "Heh, I've found a nice easy mark!"
+  },
+  {
+    "id": "character/chin01/tapLines/0",
+    "ja": "ナイフの腕前、見せてやろうか？",
+    "en": "Wanna see what I can do with a knife?"
+  },
+  {
+    "id": "character/chin01/tapLines/1",
+    "ja": "トンとカンの兄貴たちについていくぜ！",
+    "en": "I'm sticking with my big brothers Ton and Kan!"
+  },
+  {
+    "id": "character/chin01/tapLines/2",
+    "ja": "路地裏で待ち伏せすんのが得意なんだよ！",
+    "en": "I'm good at lying in wait in the back alleys!"
+  },
+  {
+    "id": "character/emiliarem_girl_festival01/greetLines/0",
+    "ja": "おかえりなさい！エミリア＆レムです",
+    "en": "Welcome back! It's Emilia and Rem."
+  },
+  {
+    "id": "character/emiliarem_girl_festival01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/emiliarem_girl_festival01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/emiliarem_girl_festival01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling us?"
+  },
+  {
+    "id": "character/green01/greetLines/0",
+    "ja": "おかえりなさい！プラムです",
+    "en": "Welcome back! It's Plum."
+  },
+  {
+    "id": "character/green01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/green01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/green01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/kadomon01/greetLines/0",
+    "ja": "へいらっしゃい！新鮮なリンガだよ！",
+    "en": "Step right up! Fresh appas!"
+  },
+  {
+    "id": "character/kadomon01/greetLines/1",
+    "ja": "冷やかしならお断りだぜ！",
+    "en": "No loitering if you ain't buying!"
+  },
+  {
+    "id": "character/kadomon01/quote",
+    "ja": "リンガ買ってかねえならあっち行きな！",
+    "en": "Buy an appa or get out of here!"
+  },
+  {
+    "id": "character/kadomon01/tapLines/0",
+    "ja": "リンガ買ってかねえならあっち行きな！",
+    "en": "Buy an appa or get out of here!"
+  },
+  {
+    "id": "character/kadomon01/tapLines/1",
+    "ja": "美味いリンガを食って元気出しな！",
+    "en": "Have a good appa. It'll cheer you up!"
+  },
+  {
+    "id": "character/kadomon01/tapLines/2",
+    "ja": "家族のために今日も商売繁盛だ！",
+    "en": "Here's to another good day of business for my family's sake!"
+  },
+  {
+    "id": "character/kan01/greetLines/0",
+    "ja": "小柄だからって舐めんなよ！カン様だ！",
+    "en": "Don't underestimate me just 'cause I'm small. I'm the great Kan!"
+  },
+  {
+    "id": "character/kan01/greetLines/1",
+    "ja": "子分募集中だ！お前も入るか？",
+    "en": "I'm looking for henchmen. Want in?"
+  },
+  {
+    "id": "character/kan01/quote",
+    "ja": "カン様を舐めんじゃねえぞ！",
+    "en": "Don't underestimate the great Kan!"
+  },
+  {
+    "id": "character/kan01/tapLines/0",
+    "ja": "すばしっこさならトンより上だぜ！",
+    "en": "I'm quicker on my feet than Ton!"
+  },
+  {
+    "id": "character/kan01/tapLines/1",
+    "ja": "へっ、度胸だけは誰にも負けねえよ！",
+    "en": "Heh, nobody's got more guts than me!"
+  },
+  {
+    "id": "character/kan01/tapLines/2",
+    "ja": "三人揃えば怖いもんなしよ！",
+    "en": "There's nothing to fear when the three of us are together!"
+  },
+  {
+    "id": "character/lilac01/greetLines/0",
+    "ja": "おかえりなさい！ライラです",
+    "en": "Welcome back. It's Lyra."
+  },
+  {
+    "id": "character/lilac01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/lilac01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/lilac01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/lilac_bunny01/greetLines/0",
+    "ja": "おかえりなさい！ライラです",
+    "en": "Welcome back. It's Lyra."
+  },
+  {
+    "id": "character/lilac_bunny01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/lilac_bunny01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/lilac_bunny01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/lilac_spa01/greetLines/0",
+    "ja": "おかえりなさい！ライラです",
+    "en": "Welcome back. It's Lyra."
+  },
+  {
+    "id": "character/lilac_spa01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/lilac_spa01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/lilac_spa01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/mary_magician01/greetLines/0",
+    "ja": "おかえりなさい！メィリィです",
+    "en": "Welcome back. It's Meili."
+  },
+  {
+    "id": "character/mary_magician01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/mary_magician01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/mary_magician01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/mary_robe01/greetLines/0",
+    "ja": "おかえりなさい！メィリィです",
+    "en": "Welcome back. It's Meili."
+  },
+  {
+    "id": "character/mary_robe01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/mary_robe01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/mary_robe01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/ramrem_idol01/greetLines/0",
+    "ja": "おかえりなさい！ラム&レムです",
+    "en": "Welcome back! It's Ram and Rem."
+  },
+  {
+    "id": "character/ramrem_idol01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/ramrem_idol01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/ramrem_idol01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling us?"
+  },
+  {
+    "id": "character/regulus01/greetLines/0",
+    "ja": "おかえりなさい！レグルスです",
+    "en": "Welcome back. It's Regulus."
+  },
+  {
+    "id": "character/regulus01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/regulus01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/regulus01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/rom01/greetLines/0",
+    "ja": "盗品蔵のロム爺だ。何か売りに来たか？",
+    "en": "Old Man Rom from the loot house. Come to sell something?"
+  },
+  {
+    "id": "character/rom01/greetLines/1",
+    "ja": "フェルトの奴がいつも世話になってるな",
+    "en": "Thanks for looking after Felt."
+  },
+  {
+    "id": "character/rom01/quote",
+    "ja": "盗品蔵のロム爺だ。何か売りに来たか？",
+    "en": "Old Man Rom from the loot house. Come to sell something?"
+  },
+  {
+    "id": "character/rom01/tapLines/0",
+    "ja": "巨人族の怪力、甘く見るなよ",
+    "en": "Never underestimate a giant's strength."
+  },
+  {
+    "id": "character/rom01/tapLines/1",
+    "ja": "酒でも一杯引っ掛けていくか？",
+    "en": "Fancy a drink before you go?"
+  },
+  {
+    "id": "character/rom01/tapLines/2",
+    "ja": "フェルトを泣かせたらタダじゃ置かんぞ",
+    "en": "If you make Felt cry, you'll answer to me."
+  },
+  {
+    "id": "character/subarubeatrice01/greetLines/0",
+    "ja": "おかえりなさい！スバル&ベアトリスです",
+    "en": "Welcome back! It's Subaru and Beatrice."
+  },
+  {
+    "id": "character/subarubeatrice01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/subarubeatrice01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/subarubeatrice01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling us?"
+  },
+  {
+    "id": "character/tarco01/greetLines/0",
+    "ja": "過去に足掻く犬鬼、タルコだ",
+    "en": "I'm Tarco, the Dog Devil wrestling with his past."
+  },
+  {
+    "id": "character/tarco01/greetLines/1",
+    "ja": "己の信念を曲げるつもりはない",
+    "en": "I've no intention of betraying my convictions."
+  },
+  {
+    "id": "character/tarco01/quote",
+    "ja": "過去に足掻く犬鬼",
+    "en": "The Dog Devil Wrestling with the Past"
+  },
+  {
+    "id": "character/tarco01/tapLines/0",
+    "ja": "俺の牙はまだ折れちゃいねえ",
+    "en": "My fangs haven't broken yet."
+  },
+  {
+    "id": "character/tarco01/tapLines/1",
+    "ja": "守るべきもののために戦うのみだ",
+    "en": "I fight only for what I must protect."
+  },
+  {
+    "id": "character/tarco01/tapLines/2",
+    "ja": "ふん、同情なら間に合ってるぜ",
+    "en": "Hmph. You can keep your sympathy."
+  },
+  {
+    "id": "character/tesera01/greetLines/0",
+    "ja": "おかえりなさい！ティセラです",
+    "en": "Welcome back. It's Tisera."
+  },
+  {
+    "id": "character/tesera01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/tesera01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/tesera01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/ton01/greetLines/0",
+    "ja": "オレたちゃ三人組のトン様だ！",
+    "en": "I'm the great Ton of the fearsome trio!"
+  },
+  {
+    "id": "character/ton01/greetLines/1",
+    "ja": "気は優しくて力持ち、それがオレよ！",
+    "en": "Big and strong with a good heart. That's me!"
+  },
+  {
+    "id": "character/ton01/quote",
+    "ja": "オレたちゃ三人組のトン様だ！",
+    "en": "I'm the great Ton of the fearsome trio!"
+  },
+  {
+    "id": "character/ton01/tapLines/0",
+    "ja": "カンとチンと一緒に王都を仕切ってんだ！",
+    "en": "Me, Kan, and Chin run this capital!"
+  },
+  {
+    "id": "character/ton01/tapLines/1",
+    "ja": "痛い目に遭いたくなかったら小遣い寄越しな！",
+    "en": "Hand over your pocket money if you don't want to get hurt!"
+  },
+  {
+    "id": "character/ton01/tapLines/2",
+    "ja": "…って、本当は乱暴なことしたくねえんだよな",
+    "en": "…Truth is, I don't like getting rough."
+  },
+  {
+    "id": "character/zelga01/greetLines/0",
+    "ja": "商人ゼルガだ。良き取引を期待しているよ",
+    "en": "I'm Zelga, a merchant. I look forward to doing good business with you."
+  },
+  {
+    "id": "character/zelga01/greetLines/1",
+    "ja": "旅の途中で良い品を仕入れてきたんだ",
+    "en": "I picked up some fine goods on my travels."
+  },
+  {
+    "id": "character/zelga01/quote",
+    "ja": "商人ゼルガだ。よろしく頼む",
+    "en": "I'm Zelga, a merchant. A pleasure to meet you."
+  },
+  {
+    "id": "character/zelga01/tapLines/0",
+    "ja": "誠実な商売をモットーにしているのさ",
+    "en": "Honest trade is my motto."
+  },
+  {
+    "id": "character/zelga01/tapLines/1",
+    "ja": "旅は危険も多いが、実りも大きいよ",
+    "en": "Travel has its dangers, but it also has its rewards."
+  },
+  {
+    "id": "character/zelga01/tapLines/2",
+    "ja": "君との縁に感謝しよう",
+    "en": "I'm grateful our paths crossed."
+  }
+]

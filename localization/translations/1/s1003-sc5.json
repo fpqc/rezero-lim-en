@@ -1,0 +1,362 @@
+[
+  {
+    "id": "section/1003/line/111/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1003/line/111/msg_text",
+    "ja": "それ褒めてるの？　ふざけてるの？\nよくわかんにゃいんだけど",
+    "en": "Are you complimenting me or fooling around? I really can’t tell."
+  },
+  {
+    "id": "section/1003/line/112/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/1003/line/112/msg_text",
+    "ja": "命拾いして目が覚めて、\n最初に気にするのがそれにゃわけ？\n変な子、見つけちゃったかな？",
+    "en": "You wake up after nearly dying and that’s your first concern? Did I rescue a weirdo?"
+  },
+  {
+    "id": "section/1003/line/60/msg_text",
+    "ja": "――路地裏でチンピラ三人に絡まれ、刺され\nてしまったスバル。意識を取り戻すと、そこ\nは見知らぬ邸宅のベッドの上だった……",
+    "en": "Three thugs corner Subaru in an alley and stab him. When he comes to, he’s lying in a bed in an unfamiliar mansion…"
+  },
+  {
+    "id": "section/1003/line/61/msg_text",
+    "ja": "――クルシュ邸の客室・昼",
+    "en": "Guest Room at Crusch’s Mansion — Day"
+  },
+  {
+    "id": "section/1003/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/62/msg_text",
+    "ja": "……知らない天井だ",
+    "en": "…An unfamiliar ceiling."
+  },
+  {
+    "id": "section/1003/line/63/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/1003/line/63/msg_text",
+    "ja": "あ、や〜っとお目覚め？",
+    "en": "Oh, are you finally awake?"
+  },
+  {
+    "id": "section/1003/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/64/msg_text",
+    "ja": "君は……って、うおおお！？",
+    "en": "You’re… Wait, WHOOOA?!"
+  },
+  {
+    "id": "section/1003/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/65/msg_text",
+    "ja": "すげぇ！　上から下まで猫耳美少女！\n夢の猫耳美少女だ、半端ねぇ！\nこれが異世界の真価ってヤツか！",
+    "en": "Amazing! A gorgeous catgirl, ears and all! A catgirl straight out of my dreams! Is THIS what another world really has to offer?!"
+  },
+  {
+    "id": "section/1003/line/66/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/1003/line/66/msg_text",
+    "ja": "あれれ、お上手。なーんか変な子だネ。\nま、悪い気はしにゃいけど〜",
+    "en": "Oh my, what a charmer. You’re a funny one. Not that I mind, mew know…"
+  },
+  {
+    "id": "section/1003/line/67/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/1003/line/67/msg_text",
+    "ja": "で、気分は？　どっか変なとこはにゃい？",
+    "en": "So, how do you feel? Anything out of the ordinary?"
+  },
+  {
+    "id": "section/1003/line/67/option/0/msg_quote",
+    "ja": "気分？　いや、すこぶる快調だけど……\nって、あれ？　ここどこだ？\n路地裏じゃねぇ……",
+    "en": "How do I feel? Pretty great, actually… Wait, where am I? This isn’t the alley…"
+  },
+  {
+    "id": "section/1003/line/67/option/0/msg_quote_subject",
+    "ja": "ここどこだ？",
+    "en": "Where am I?"
+  },
+  {
+    "id": "section/1003/line/67/option/1/msg_quote",
+    "ja": "おお……何度見直しても本物だ……。\n一流のモフリストの俺の目から見て、\n最上級のモフモフ具合……！",
+    "en": "Whoa… No matter how many times I look, they’re real… And in my expert opinion as a connoisseur of fluff, that’s top-grade fluffiness…!"
+  },
+  {
+    "id": "section/1003/line/67/option/1/msg_quote_subject",
+    "ja": "ネコミミだ」",
+    "en": "Those cat ears!"
+  },
+  {
+    "id": "section/1003/line/68/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/1003/line/68/msg_text",
+    "ja": "うんうん、状況は見えてるみたいだネ。\n悪くにゃいにゃい、いい感じだよ",
+    "en": "Uh-huh, you’ve got your bearings. Not bad, not bad at all. Looking good!"
+  },
+  {
+    "id": "section/1003/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/69/msg_text",
+    "ja": "そうだ！　俺、路地裏で刺されて……。\nでも、腹の傷はない……",
+    "en": "That’s right! I got stabbed in the alley… But there’s no wound on my stomach…"
+  },
+  {
+    "id": "section/1003/line/70/msg_character",
+    "ja": "男装の麗人",
+    "en": "Beauty in Men’s Clothes"
+  },
+  {
+    "id": "section/1003/line/70/msg_text",
+    "ja": "――目が覚めたようだな",
+    "en": "I see you’ve regained consciousness."
+  },
+  {
+    "id": "section/1003/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/71/msg_text",
+    "ja": "あ……",
+    "en": "Oh…"
+  },
+  {
+    "id": "section/1003/line/72/msg_character",
+    "ja": "男装の麗人",
+    "en": "Beauty in Men’s Clothes"
+  },
+  {
+    "id": "section/1003/line/72/msg_text",
+    "ja": "卿のことはフェリスが発見して治療した。\n傷が深く危険な状態だったそうだ。\nフェリスの治療なら問題ないと思うが……",
+    "en": "Ferris found you and treated your wound. It was deep, I’m told, and your condition was critical. Though with Ferris treating you, I expect you’ll be quite well…"
+  },
+  {
+    "id": "section/1003/line/73/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/1003/line/73/msg_text",
+    "ja": "やーん、クルシュ様ってば褒めすぎですよ。\nそんな真っ直ぐ凛々しく言われたら、\nもうフェリちゃんメロメロ〜",
+    "en": "Oh, Lady Crusch, you give me too much credit. When you say it so earnestly in that gallant voice of yours, Ferris just melts…"
+  },
+  {
+    "id": "section/1003/line/73/option/0/msg_quote",
+    "ja": "『様』ってことは……。\n君は、そっちの猫耳の子のご主人様？",
+    "en": "“Lady,” huh…? So you’re the one the kid with the cat ears works for?"
+  },
+  {
+    "id": "section/1003/line/73/option/0/msg_quote_subject",
+    "ja": "『様』に留意",
+    "en": "Ask about “Lady”"
+  },
+  {
+    "id": "section/1003/line/73/option/1/msg_quote",
+    "ja": "ええと、つまりそっちの猫耳の……。\nフェリス？　って子が俺を助けてくれた？",
+    "en": "Um, so the one with the cat ears… Ferris, was it? You saved me?"
+  },
+  {
+    "id": "section/1003/line/73/option/1/msg_quote_subject",
+    "ja": "猫耳に留意",
+    "en": "Ask about the cat ears"
+  },
+  {
+    "id": "section/1003/line/74/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/1003/line/74/msg_text",
+    "ja": "頭ははっきりしているようだな。\nそれにしても、『君』とはな。\n何とも新鮮な呼ばれ方だ",
+    "en": "Your mind seems clear enough. And “you’re the one,” indeed. How refreshing to be addressed so informally."
+  },
+  {
+    "id": "section/1003/line/75/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1003/line/75/msg_text",
+    "ja": "クルシュ様、クルシュ様、\n気にするところってそこですかぁ？",
+    "en": "Lady Crusch, Lady Crusch, is that really the part you want to focus on?"
+  },
+  {
+    "id": "section/1003/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/76/msg_text",
+    "ja": "ってことは……",
+    "en": "So that means…"
+  },
+  {
+    "id": "section/1003/line/77/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1003/line/77/msg_text",
+    "ja": "そそ。ま、ほーんの気紛れの偶然だし？\nフェリちゃんにかかれば軽い軽い♪",
+    "en": "Yep, yep. A little whim, a lucky coincidence, that’s all. Nothing to it when Ferris is on the job♪"
+  },
+  {
+    "id": "section/1003/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/78/msg_text",
+    "ja": "ってことは……",
+    "en": "So that means…"
+  },
+  {
+    "id": "section/1003/line/79/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1003/line/79/msg_text",
+    "ja": "お腹の傷はフェリちゃんが\n魔法で治したげたってわけ。\nで、あとは豪華なお屋敷で療養中ってとこ",
+    "en": "Ferris used magic to heal your belly wound. And now you’re recuperating in a fancy mansion. There you have it."
+  },
+  {
+    "id": "section/1003/line/79/option/0/msg_quote",
+    "ja": "つまり、猫耳で魔法使いってことか！\nすげぇな、属性山盛りどころじゃねぇぞ",
+    "en": "A mage AND a catgirl! Amazing! Talk about stacking character traits!"
+  },
+  {
+    "id": "section/1003/line/79/option/0/msg_quote_subject",
+    "ja": "フェリスに驚嘆",
+    "en": "Marvel at Ferris"
+  },
+  {
+    "id": "section/1003/line/79/option/1/msg_quote",
+    "ja": "そ、っか……あとで、屋敷の偉い人にも\n礼を言わなきゃな。\n助けてくれてありがとうって",
+    "en": "I-I see… I’d better thank whoever runs this place later. Tell them I appreciate them saving me."
+  },
+  {
+    "id": "section/1003/line/79/option/1/msg_quote_subject",
+    "ja": "偉い人に感謝",
+    "en": "Thank your host"
+  },
+  {
+    "id": "section/1003/line/80/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1003/line/80/msg_text",
+    "ja": "ん、そだネそだネ。\nじゃ、ほーらずずいっと",
+    "en": "Mm, yes indeed. Well then, step riiight up."
+  },
+  {
+    "id": "section/1003/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/81/msg_text",
+    "ja": "俺ちょっと状況見えてねぇんだけど\nそっちの美人のお姉さんは……？",
+    "en": "I’m still kinda lost here. Who’s the beautiful lady over there…?"
+  },
+  {
+    "id": "section/1003/line/82/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/1003/line/82/msg_text",
+    "ja": "挨拶が遅れたな。\n私はクルシュ・カルステン。\nカルステン家の当主にしてこの屋敷の主だ",
+    "en": "I should have introduced myself sooner. I am Crusch Karsten, head of House Karsten and mistress of this mansion."
+  },
+  {
+    "id": "section/1003/line/83/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/1003/line/83/msg_text",
+    "ja": "そして、これは私の騎士であるフェリス。\n治癒術師としては王国一の腕を持つ。\n卿の一時の安静と、当家への逗留を歓迎する",
+    "en": "And this is my knight, Ferris, the finest healer in the kingdom. You are welcome to rest and remain in our home for a time."
+  },
+  {
+    "id": "section/1003/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/84/msg_text",
+    "ja": "なんか、すげぇ話が一気に飛び出したな！？\nお姉さんがクルシュさんで\n公爵で当主で美人！？",
+    "en": "That’s a whole lot to take in at once! You’re Miss Crusch, and you’re a duchess and head of the family AND gorgeous?!"
+  },
+  {
+    "id": "section/1003/line/85/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1003/line/85/msg_text",
+    "ja": "あはは、混乱してる混乱してる。\nいいよいいよ、どんどん悩みにゃさい。\nで、そんにゃ君のお名前は？",
+    "en": "Ahaha, look at you, all confused. Go ahead, take your time puzzling it out. And what might your name be, mew?"
+  },
+  {
+    "id": "section/1003/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/86/msg_text",
+    "ja": "あ……俺の名前は、ナツキ・スバルだ。\n一気呵成の一文無し、かな？",
+    "en": "Ah… my name’s Subaru Natsuki. Full speed ahead and flat broke, I guess?"
+  },
+  {
+    "id": "section/1003/line/87/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1003/line/87/msg_text",
+    "ja": "別に、そんな不安がらなくても、\nお金取ったりしにゃいってば〜、もう",
+    "en": "Honestly, you don’t have to look so worried. Nobody’s gonna charge you, mew know."
+  },
+  {
+    "id": "section/1003/scene/5/name",
+    "ja": "……生きてる？[♪]",
+    "en": "…I’m Alive?[♪]"
+  },
+  {
+    "id": "section/1003/scene/5/route",
+    "ja": "IFルート：クルシュ",
+    "en": "IF Route: Crusch"
+  }
+]

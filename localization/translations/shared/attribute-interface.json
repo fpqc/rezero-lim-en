@@ -1,0 +1,227 @@
+[
+  {
+    "id": "ui/text.json/attribute_grow_board_all_open_button",
+    "ja": "一括開放",
+    "en": "Unlock All"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_all_open_skip",
+    "ja": "画面タップで演出スキップ",
+    "en": "Tap the screen to skip the animation."
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_bonus_all",
+    "ja": "全属性の",
+    "en": "All Attributes"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_bonus_disable",
+    "ja": "未発動",
+    "en": "Inactive"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_bonus_enable",
+    "ja": "発動中",
+    "en": "Active"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_bonus_title",
+    "ja": "ボードコンプリートボーナス",
+    "en": "Board Completion Bonus"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_change_status_all",
+    "ja": "属性の上昇パラメーター",
+    "en": "Attribute Stat Increases"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_change_status_current",
+    "ja": "このボードの上昇パラメーター",
+    "en": "Stat Increases from This Board"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_element1",
+    "ja": "赤",
+    "en": "Red"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_element2",
+    "ja": "青",
+    "en": "Blue"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_element3",
+    "ja": "緑",
+    "en": "Green"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_element4",
+    "ja": "黄",
+    "en": "Yellow"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_element5",
+    "ja": "紫",
+    "en": "Purple"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_number1",
+    "ja": "Ⅰ",
+    "en": "I"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_number2",
+    "ja": "Ⅱ",
+    "en": "II"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_number3",
+    "ja": "Ⅲ",
+    "en": "III"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_number4",
+    "ja": "Ⅳ",
+    "en": "IV"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_number5",
+    "ja": "Ⅴ",
+    "en": "V"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_number6",
+    "ja": "Ⅵ",
+    "en": "VI"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_open_enable_button",
+    "ja": "開放可能へ",
+    "en": "Go to Unlockable Tiles"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_board_title_base",
+    "ja": "属性ボード",
+    "en": "Attribute Board"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_button_title_howto",
+    "ja": "遊び方",
+    "en": "How to Play"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_button_title_reset",
+    "ja": "リセット",
+    "en": "Reset"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_complete_next_board_message",
+    "ja": "すべてのパネルを開放しました\n次のボードに移行します",
+    "en": "All tiles are unlocked. Moving to the next board."
+  },
+  {
+    "id": "ui/text.json/attribute_grow_ic_book_board_text",
+    "ja": "board",
+    "en": "board"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_point_title",
+    "ja": "属性強化ポイント",
+    "en": "Attribute Points"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_back_item",
+    "ja": "返還アイテム",
+    "en": "Items Returned"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_confirm_ex",
+    "ja": "属性強化のリセットを実行しますか？\r\n\r\nリセットすると、それまでに使用した属性強化ポイントは返還されます",
+    "en": "Reset attribute enhancement?\n\nAll attribute points used will be refunded."
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_confirm_title",
+    "ja": "リセット実行確認",
+    "en": "Confirm Reset"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_ex",
+    "ja": "アイテムを消費して属性強化を\r\nリセットできます\r\nリセットすると、それまでに使用した\r\n属性強化ポイントは返還されます",
+    "en": "Spend items to reset attribute enhancement.\nAll attribute points used will be refunded."
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_exec_button",
+    "ja": "実行",
+    "en": "Execute"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_exec_disable",
+    "ja": "リセットする属性にチェックを入れてください",
+    "en": "Select the attributes to reset."
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_induction",
+    "ja": "{0}時のその他の事項については\nMENU内の「特商法補足事項」をご確認ください",
+    "en": "For other terms applicable to {0}, see Supplementary Commerce Terms in the menu."
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_reset_element1",
+    "ja": "<color=#FF0003>赤属性</color>リセット",
+    "en": "Reset <color=#FF0003>Red Attribute</color>"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_reset_element2",
+    "ja": "<color=#0083FF>青属性</color>リセット",
+    "en": "Reset <color=#0083FF>Blue Attribute</color>"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_reset_element3",
+    "ja": "<color=#2BA200>緑属性</color>リセット",
+    "en": "Reset <color=#2BA200>Green Attribute</color>"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_reset_element4",
+    "ja": "<color=#C68000>黄属性</color>リセット",
+    "en": "Reset <color=#C68000>Yellow Attribute</color>"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_reset_element5",
+    "ja": "<color=#A644C6>紫属性</color>リセット",
+    "en": "Reset <color=#A644C6>Purple Attribute</color>"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_reset_fly_text_base1",
+    "ja": "{0}をリセットしました",
+    "en": "Reset {0}"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_reset_fly_text_base2",
+    "ja": "{0}を\nリセットしました",
+    "en": "Reset\n{0}"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_reset_fly_text_element",
+    "ja": "{0}属性",
+    "en": "{0} Attribute"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_resource",
+    "ja": "消費アイテム",
+    "en": "Items Spent"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_resource_lack",
+    "ja": "必要素材が足りません",
+    "en": "Not enough materials."
+  },
+  {
+    "id": "ui/text.json/attribute_grow_reset_dialog_title",
+    "ja": "属性強化リセット",
+    "en": "Reset Attribute Enhancement"
+  },
+  {
+    "id": "ui/text.json/attribute_grow_title",
+    "ja": "属性強化",
+    "en": "Attribute Enhancement"
+  }
+]

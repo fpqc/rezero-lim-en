@@ -1,0 +1,307 @@
+[
+  {
+    "id": "section/1002/line/250/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/250/msg_text",
+    "ja": "いっせーの……おらぁっ！",
+    "en": "One, two… HYA!"
+  },
+  {
+    "id": "section/1002/line/251/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1002/line/251/msg_text",
+    "ja": "ぐあっ！",
+    "en": "Gah!"
+  },
+  {
+    "id": "section/1002/line/252/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/252/msg_text",
+    "ja": "ラムに気を取られすぎだ！\n不意打ちすれば、お前らぐらい俺でも……",
+    "en": "Too busy watching Ram! Catch you off guard and even I can take the likes of—"
+  },
+  {
+    "id": "section/1002/line/253/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1002/line/253/msg_text",
+    "ja": "うぎゃあ！",
+    "en": "Gyaaah!"
+  },
+  {
+    "id": "section/1002/line/254/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/254/msg_text",
+    "ja": "って、なんだ！？\n別の奴がいきなり吹っ飛んだ！？",
+    "en": "Wait, what?! Another guy just went flying out of nowhere?!"
+  },
+  {
+    "id": "section/1002/line/255/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/255/msg_text",
+    "ja": "今の、ラムが何かしたのか？",
+    "en": "Ram, did you do something just now?"
+  },
+  {
+    "id": "section/1002/line/45/msg_text",
+    "ja": "――銀髪の少女を探している最中に再びチン\nピラに足止めされ、さらに桃色髪のメイド、\nラムと再会したスバルは……",
+    "en": "The thugs have waylaid Subaru again during his search for the silver-haired girl. Now he’s run into Ram, the pink-haired maid, as well…"
+  },
+  {
+    "id": "section/1002/line/46/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1002/line/46/msg_text",
+    "ja": "馬鹿にしてやがんのはわかった。\n女だろうと容赦しねえぞ！",
+    "en": "I know when I’m being made fun of. Don’t think I’ll go easy on you just ’cause you’re a woman!"
+  },
+  {
+    "id": "section/1002/line/47/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/47/msg_text",
+    "ja": "女と捨て犬相手に吠えるものね。\n消えなさい。あなたたちに用はないから",
+    "en": "Such barking, and all you’re up against is a woman and an abandoned puppy. Be gone. I have no business with you."
+  },
+  {
+    "id": "section/1002/line/48/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1002/line/48/msg_text",
+    "ja": "ああ！？\nそっちになくてもこっちにあんだよ！",
+    "en": "Huh?! Well, we’ve got business with YOU!"
+  },
+  {
+    "id": "section/1002/line/49/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1002/line/49/msg_text",
+    "ja": "いい加減、頭にきてんだ！\n出すもん出して、詫びも入れろや！",
+    "en": "I’ve just about had it! Hand over the goods and give us an apology while you’re at it!"
+  },
+  {
+    "id": "section/1002/line/50/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1002/line/50/msg_text",
+    "ja": "さもねえと、痛い目見るぞ！",
+    "en": "Or you’re in for a world of hurt!"
+  },
+  {
+    "id": "section/1002/line/50/option/0/msg_quote",
+    "ja": "相手は三人、こっちは女の子と俺。\nここは、俺がやるしかねぇか……！",
+    "en": "Three of them, and on our side it’s a girl and me. Guess it’s up to me…!"
+  },
+  {
+    "id": "section/1002/line/50/option/0/msg_quote_subject",
+    "ja": "戦う",
+    "en": "Fight"
+  },
+  {
+    "id": "section/1002/line/50/option/1/msg_quote",
+    "ja": "相手は三人、こっちは女の子と俺。\n分が悪い。ラム、逃げるぞ！",
+    "en": "Three of them, and on our side it’s a girl and me. I don’t like those odds. Ram, run!"
+  },
+  {
+    "id": "section/1002/line/50/option/1/msg_quote_subject",
+    "ja": "逃げる",
+    "en": "Run"
+  },
+  {
+    "id": "section/1002/line/51/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/51/msg_text",
+    "ja": "逃げるのも面倒だわ。\n急いでるって言ったでしょう",
+    "en": "Running would be a bother. I told you I was in a hurry."
+  },
+  {
+    "id": "section/1002/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/52/msg_text",
+    "ja": "そりゃ俺も急いでるけど、\n数的にこっちが不利だぜ？",
+    "en": "So am I, but we ARE outnumbered, you know?"
+  },
+  {
+    "id": "section/1002/line/53/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/53/msg_text",
+    "ja": "むしろ、ラム一人で十分よ",
+    "en": "Ram alone is more than sufficient."
+  },
+  {
+    "id": "section/1002/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/54/msg_text",
+    "ja": "なんだ！？\nラムの周りに……風？\nもしかして魔法か！？",
+    "en": "What the—?! All around Ram… Is that wind? Magic?!"
+  },
+  {
+    "id": "section/1002/line/55/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1002/line/55/msg_text",
+    "ja": "やってくれるじゃねえか。\n調子に乗るなよ！",
+    "en": "So that’s how you wanna play it. Don’t get cocky!"
+  },
+  {
+    "id": "section/1002/line/56/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1002/line/56/msg_text",
+    "ja": "囲んで、ぶっちめてやる！",
+    "en": "Get around her! We’ll beat her to a pulp!"
+  },
+  {
+    "id": "section/1002/line/57/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/57/msg_text",
+    "ja": "はぁっ！",
+    "en": "Hah!"
+  },
+  {
+    "id": "section/1002/line/58/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1002/line/58/msg_text",
+    "ja": "うあああああ",
+    "en": "Uaaaaagh!"
+  },
+  {
+    "id": "section/1002/line/59/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1002/line/59/msg_text",
+    "ja": "うがああああ",
+    "en": "Gaaaagh!"
+  },
+  {
+    "id": "section/1002/line/60/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1002/line/60/msg_text",
+    "ja": "うぎゃあああ",
+    "en": "Gyaaaah!"
+  },
+  {
+    "id": "section/1002/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/61/msg_text",
+    "ja": "つ、強ぇ……",
+    "en": "Sh-she’s strong…"
+  },
+  {
+    "id": "section/1002/line/62/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/62/msg_text",
+    "ja": "はぁ、無駄な労力だったわ。\nそれで？",
+    "en": "Ugh. What a waste of effort. Well?"
+  },
+  {
+    "id": "section/1002/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/63/msg_text",
+    "ja": "それで、ってのは……",
+    "en": "Well… what?"
+  },
+  {
+    "id": "section/1002/line/64/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/64/msg_text",
+    "ja": "鈍いわね。さっきの話の続きよ。\nサテラとパック、そう言っていたでしょう。\n二人を知っているの？",
+    "en": "Slow on the uptake, aren’t you? As we were saying. Satella and Puck, you said. Do you know them?"
+  },
+  {
+    "id": "section/1002/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/65/msg_text",
+    "ja": "――っ！　ああ、知ってる！\n知ってるし、急がなきゃならねぇんだ！\n君も、二人の知り合いならきてくれ！",
+    "en": "—! Yeah, I know them! And I’ve gotta hurry! If you know them too, please come with me!"
+  },
+  {
+    "id": "section/1002/line/66/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/66/msg_text",
+    "ja": "どうやら、只事じゃなさそうね。\n……本当に、困ったものだわ",
+    "en": "It seems something serious is afoot. …How very troublesome indeed."
+  },
+  {
+    "id": "section/1002/scene/12/name",
+    "ja": "ラムの思惑[♪]",
+    "en": "What Ram Has in Mind[♪]"
+  },
+  {
+    "id": "section/1002/scene/12/route",
+    "ja": "本編：ラムVer.",
+    "en": "Main Story: Ram Version"
+  }
+]

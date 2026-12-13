@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "section/5021/line/100/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/100/msg_text",
+    "ja": "それに数が減ると見つけるのに\n時間がかかる。自棄になられても困るしな",
+    "en": "The fewer there are, the longer they take to find. And we don’t need them doing anything desperate."
+  },
+  {
+    "id": "section/5021/line/101/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/101/msg_text",
+    "ja": "そのために、避難用の足を集めたと……\n屋敷で籠城は下策？",
+    "en": "So that’s why you found a way to evacuate everyone... Holding out at the manor would be unwise?"
+  },
+  {
+    "id": "section/5021/line/102/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/102/msg_text",
+    "ja": "火ぃ放つぐらいは当たり前にやるよ、\nあいつら。\nわかりやすく逃げた方がいいだろうな",
+    "en": "They’d set fire to it without a second thought. I think we’re better off just getting out."
+  },
+  {
+    "id": "section/5021/line/103/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/103/msg_text",
+    "ja": "勝手で悪ぃが、それが俺の判断だ。\n決定権は……\nロズワールは屋敷にいないんだろ？",
+    "en": "Sorry for deciding on my own, but that’s my judgment. As for who gets the final say... Roswaal isn’t at the manor, is he?"
+  },
+  {
+    "id": "section/5021/line/104/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/104/msg_text",
+    "ja": "――ええ。今、ロズワール様はガーフの\n……『聖域』へ出向いているから",
+    "en": "...No. Lord Roswaal went to Garf’s... to the Sanctuary."
+  },
+  {
+    "id": "section/5021/line/105/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/105/msg_text",
+    "ja": "今のラムはエミリア様の指示に従うように\n命じられているわ",
+    "en": "I have orders to follow Lady Emilia’s instructions in the meantime."
+  },
+  {
+    "id": "section/5021/line/106/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/106/msg_text",
+    "ja": "村に近付く奴を幻惑して潰せってのも\nエミリアが指示したのか？",
+    "en": "Was it Emilia’s idea to trap anyone near the village in an illusion and take them down?"
+  },
+  {
+    "id": "section/5021/line/107/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/107/msg_text",
+    "ja": "あれはラムの独断",
+    "en": "That was my decision."
+  },
+  {
+    "id": "section/5021/line/108/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/108/msg_text",
+    "ja": "だろうよ。\nお前には変な警戒させちまったが――",
+    "en": "Figured. I’m sorry I gave you reason to be so on edge, but..."
+  },
+  {
+    "id": "section/5021/line/109/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/109/msg_text",
+    "ja": "時間がねぇ。\nここにいるみんなのことは俺が保証する。\n納得してくれ、ラム",
+    "en": "We’re running out of time. I vouch for everyone here. Please take my word for it, Ram."
+  },
+  {
+    "id": "section/5021/line/110/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/110/msg_text",
+    "ja": "……疑問や不信感はまだ拭いきれないけれど\n信用するしかなさそうね",
+    "en": "...I still have doubts and suspicions. It seems I’ll have to trust you all the same."
+  },
+  {
+    "id": "section/5021/line/111/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/111/msg_text",
+    "ja": "よし、いこう。\nまずは村人たちの避難からだ――",
+    "en": "Right, let’s go. We’ll get the villagers out first."
+  },
+  {
+    "id": "section/5021/line/112/msg_text",
+    "ja": "――アーラム村・昼",
+    "en": "Arlam Village — Day"
+  },
+  {
+    "id": "section/5021/line/113/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5021/line/113/msg_text",
+    "ja": "スバル、どうやら彼らは不安がっている。\n配慮を忘れずに",
+    "en": "They seem frightened, Subaru. Remember to be considerate."
+  },
+  {
+    "id": "section/5021/line/113/option/0/msg_quote",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5021/line/113/option/0/msg_quote_subject",
+    "ja": "頷く",
+    "en": "Nod"
+  },
+  {
+    "id": "section/5021/line/113/option/1/msg_quote",
+    "ja": "わかってる……\nやっぱ俺から話すのが筋だよな",
+    "en": "I know... It ought to come from me, right?"
+  },
+  {
+    "id": "section/5021/line/113/option/1/msg_quote_subject",
+    "ja": "緊張する",
+    "en": "Get nervous"
+  },
+  {
+    "id": "section/5021/line/114/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/114/msg_text",
+    "ja": "ラム、村の人たちには\nどのぐらい話してある？",
+    "en": "Ram, how much have you told the people here?"
+  },
+  {
+    "id": "section/5021/line/116/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/116/msg_text",
+    "ja": "……無闇に出歩かないように注意勧告した\nのと、森に入るなと伝えただけよ。\n具体的なことには触れていないわ",
+    "en": "...Only that they shouldn’t wander and that they must stay out of the forest. I didn’t tell them anything specific."
+  },
+  {
+    "id": "section/5021/line/117/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/117/msg_text",
+    "ja": "よし、ナイス判断",
+    "en": "Good. You made the right call."
+  },
+  {
+    "id": "section/5021/line/118/msg_text",
+    "ja": "これで憶測でも魔女教の名前が出ていれば、\n村が混乱していたところだろう。",
+    "en": "Had she mentioned the Witch’s Cult, even as a guess, the village might already have been in a panic."
+  },
+  {
+    "id": "section/5021/line/119/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/119/msg_text",
+    "ja": "――はい、注目！\nみんな、久しぶりだけど元気してた？",
+    "en": "Okay, everyone, can I have your attention? It’s been a while. How’ve you all been?"
+  },
+  {
+    "id": "section/5021/line/120/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/120/msg_text",
+    "ja": "いきなりなんだけど、\n今日はみんなにお願いがあるんだ",
+    "en": "I know it’s sudden, but I have a favor to ask you today."
+  },
+  {
+    "id": "section/5021/line/121/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/121/msg_text",
+    "ja": "実はこのあたりの森で、\nまた魔獣が悪さしてるらしい",
+    "en": "Seems there are mabeasts making trouble in the forest around here again."
+  },
+  {
+    "id": "section/5021/line/122/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/122/msg_text",
+    "ja": "で、それを駆除するための\n業者を連れてきたんだけど……\nみんなには作業の間、村を離れててほしい",
+    "en": "I’ve brought some people to deal with them. I’d like all of you to leave the village while they work."
+  },
+  {
+    "id": "section/5021/line/123/msg_character",
+    "ja": "青年団長",
+    "en": "Youth Leader"
+  },
+  {
+    "id": "section/5021/line/123/msg_text",
+    "ja": "誤魔化さないでくださいよ！",
+    "en": "Please don’t lie to us!"
+  },
+  {
+    "id": "section/5021/line/124/msg_character",
+    "ja": "青年団長",
+    "en": "Youth Leader"
+  },
+  {
+    "id": "section/5021/line/124/msg_text",
+    "ja": "スバル様は、わざと明るく言いますけど……\n村のみんなは怯えてる！\n魔女教が何かするんじゃないかってずっと！",
+    "en": "You’re putting on a brave face, Master Subaru, but everyone here is scared! They’ve been afraid the Witch’s Cult would do something all this time!"
+  },
+  {
+    "id": "section/5021/line/125/msg_character",
+    "ja": "助っ人の行商人",
+    "en": "Traveling Merchant"
+  },
+  {
+    "id": "section/5021/line/125/msg_text",
+    "ja": "魔女教だって？　聞いてねえぞ？",
+    "en": "The Witch’s Cult? Nobody told me that."
+  },
+  {
+    "id": "section/5021/line/126/msg_character",
+    "ja": "青年団長",
+    "en": "Youth Leader"
+  },
+  {
+    "id": "section/5021/line/126/msg_text",
+    "ja": "否定してくれないんですね",
+    "en": "You’re not denying it, are you?"
+  },
+  {
+    "id": "section/5021/line/127/msg_character",
+    "ja": "村人たち",
+    "en": "Villagers"
+  },
+  {
+    "id": "section/5021/line/127/msg_text",
+    "ja": "やっぱり本当だったんだ……",
+    "en": "So it’s true after all..."
+  },
+  {
+    "id": "section/5021/line/128/msg_character",
+    "ja": "村人たち",
+    "en": "Villagers"
+  },
+  {
+    "id": "section/5021/line/128/msg_text",
+    "ja": "なんでこんな辺鄙な村に……！",
+    "en": "Why a village way out here...?!"
+  },
+  {
+    "id": "section/5021/line/129/msg_character",
+    "ja": "村人たち",
+    "en": "Villagers"
+  },
+  {
+    "id": "section/5021/line/129/msg_text",
+    "ja": "決まってるじゃないか！\nハーフエルフのせいだ！",
+    "en": "Isn’t it obvious? It’s the half-elf’s fault!"
+  },
+  {
+    "id": "section/5021/line/130/msg_character",
+    "ja": "村人たち",
+    "en": "Villagers"
+  },
+  {
+    "id": "section/5021/line/130/msg_text",
+    "ja": "領主様がハーフエルフを\n王様に推薦なんてことするから……",
+    "en": "Our lord had to go and put a half-elf forward for the throne..."
+  },
+  {
+    "id": "section/5021/line/131/msg_character",
+    "ja": "村人たち",
+    "en": "Villagers"
+  },
+  {
+    "id": "section/5021/line/131/msg_text",
+    "ja": "どうしてハーフエルフを……\n半魔なんかの支持を……",
+    "en": "Why did he have to back a half-elf... a half-devil...?"
+  },
+  {
+    "id": "section/5021/line/132/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/132/msg_text",
+    "ja": "なんでそうなるんだよ！\nハーフエルフは……\nエミリアは関係ないだろ？",
+    "en": "How do you figure that?! The half-elf... Emilia has nothing to do with it!"
+  },
+  {
+    "id": "section/5021/line/133/msg_character",
+    "ja": "青年団長",
+    "en": "Youth Leader"
+  },
+  {
+    "id": "section/5021/line/133/msg_text",
+    "ja": "関係ないわけないだろ！？　ハーフエルフに\n関わったら魔女教が暴れ出す。\nそんなの、村の子どもだって知ってるんだ！",
+    "en": "Of course she does! If you get mixed up with a half-elf, the Witch’s Cult will come after you. Even the children know that!"
+  },
+  {
+    "id": "section/5021/line/134/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/134/msg_text",
+    "ja": "みんな、本気でそう思ってるのか？\n全部、屋敷のハーフエルフのせいだって",
+    "en": "Do you all really believe that? That everything’s the fault of the half-elf at the manor?"
+  },
+  {
+    "id": "section/5021/line/135/msg_text",
+    "ja": "スバルの問いに返事はない。\nその沈黙が何より雄弁な答えだった。",
+    "en": "No one answered his question. The silence was more eloquent than anything they could have said."
+  },
+  {
+    "id": "section/5021/line/136/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/5021/line/136/msg_text",
+    "ja": "でも、私が一緒だと\nスバルの迷惑になるかもしれなくて……",
+    "en": "But if I come with you, I might be trouble for you, Subaru..."
+  },
+  {
+    "id": "section/5021/line/137/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/137/msg_text",
+    "ja": "これも俺の身勝手だって、\nそういうことなのか……？",
+    "en": "Am I just being selfish again? Is that what this is...?"
+  },
+  {
+    "id": "section/5021/line/138/msg_text",
+    "ja": "魔女教の恐怖――スバルが善性だと信じ\n切っていた人々ですら抗えない、歴史の負の\n爪痕。その根深さを見誤っていた。",
+    "en": "Fear of the Witch’s Cult was a scar history had left on people Subaru had been certain were good. Even they couldn’t escape it. He had misjudged how deep it ran."
+  },
+  {
+    "id": "section/5021/line/139/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5021/line/139/msg_text",
+    "ja": "顔、上げる。\n下を向くなって、\nクルシュ様なら絶対に言うから",
+    "en": "Head up. Don’t look at the ground. That’s exactly what Lady Crusch would tell you."
+  },
+  {
+    "id": "section/5021/line/140/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/140/msg_text",
+    "ja": "お前……",
+    "en": "Ferris..."
+  },
+  {
+    "id": "section/5021/line/141/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5021/line/141/msg_text",
+    "ja": "自分のしたこと、間違ってると思ったの？\n思ってないなら、うつむく必要なんてない",
+    "en": "Do you think what you did was wrong? If you don’t, you have no reason to hang your head."
+  },
+  {
+    "id": "section/5021/line/142/msg_text",
+    "ja": "隣に立ったフェリスの断言に、まさか彼に\n励まされると思わなかったスバルは驚く。\nそれと、彼の口にした内容にも。",
+    "en": "Ferris stood by him and spoke with conviction. Subaru had never expected encouragement from him, and his choice of words took him by surprise."
+  },
+  {
+    "id": "section/5021/line/143/msg_text",
+    "ja": "それは実際に、今とは違う周回でクルシュが\nスバルに掛けた言葉そのものだった。",
+    "en": "They were the very words Crusch had spoken to Subaru in another loop."
+  },
+  {
+    "id": "section/5021/line/144/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5021/line/144/msg_text",
+    "ja": "それとも、ここで顔を上げるのは\nお城で無謀な啖呵切るのよりも大変？",
+    "en": "Or is holding your head up here harder than shooting your mouth off at the castle?"
+  },
+  {
+    "id": "section/5021/line/145/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/145/msg_text",
+    "ja": "……あのな",
+    "en": "...Hey, now."
+  },
+  {
+    "id": "section/5021/line/146/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/146/msg_text",
+    "ja": "――そうだな。\nあのときに比べたら、屁でもねぇや",
+    "en": "...You’re right. Compared with that, this is nothing."
+  },
+  {
+    "id": "section/5021/line/147/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/147/msg_text",
+    "ja": "みんなの気持ちも、訴えもよくわかった。\n今すぐそれをどうこうしてくれなんて\n言ったりしない",
+    "en": "I hear what you’re saying, and I understand how you feel. I’m not asking you to change your minds right now."
+  },
+  {
+    "id": "section/5021/line/148/msg_character",
+    "ja": "青年団長",
+    "en": "Youth Leader"
+  },
+  {
+    "id": "section/5021/line/148/msg_text",
+    "ja": "スバル様……",
+    "en": "Master Subaru..."
+  },
+  {
+    "id": "section/5021/line/149/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/149/msg_text",
+    "ja": "だけど、今は呑み込んでくれ。\n今は従ってくれ。\n村にいるのは危ないんだ、本当に",
+    "en": "But I need you to swallow your objections for now and do what I’m asking. It’s dangerous to stay here. It really is."
+  },
+  {
+    "id": "section/5021/line/150/msg_text",
+    "ja": "スバルは真摯な目で伝えようとするが、\n村人たちは無言のままだ。\nだが、そんな停滞を打ち破ったのは――",
+    "en": "Subaru tried to convey how much he meant it with his gaze. The villagers were silent. Then someone broke the deadlock."
+  },
+  {
+    "id": "section/5021/line/151/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/151/msg_text",
+    "ja": "当家の使用人の言葉は、\n領主であるロズワール様のご命令そのものよ",
+    "en": "When a servant of our house speaks to you, it is with the authority of your lord, Lord Roswaal."
+  },
+  {
+    "id": "section/5021/line/152/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/152/msg_text",
+    "ja": "ラム……？",
+    "en": "Ram...?"
+  },
+  {
+    "id": "section/5021/line/153/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/153/msg_text",
+    "ja": "早々に指示に従いなさい",
+    "en": "Follow his instructions at once."
+  },
+  {
+    "id": "section/5021/line/154/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/154/msg_text",
+    "ja": "みんなにも考えがあって当然だ。\n痛いけど、それがわかったよ",
+    "en": "Of course you’ve all got your own opinions. It hurts, but I understand that now."
+  },
+  {
+    "id": "section/5021/line/155/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/155/msg_text",
+    "ja": "バルス……",
+    "en": "Barusu..."
+  },
+  {
+    "id": "section/5021/line/156/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/156/msg_text",
+    "ja": "俺から話す、ちょっと待ってろ",
+    "en": "I’ll talk to them myself. Give me a second."
+  },
+  {
+    "id": "section/5021/line/157/msg_text",
+    "ja": "スバルは深呼吸してから大きく手を叩いた。\n見知ったスバルのその行為に、\n村人が揃って何事かと目を丸くする。",
+    "en": "Subaru took a deep breath and clapped his hands loudly. The villagers knew him, and the sudden noise made them all look up in surprise."
+  },
+  {
+    "id": "section/5021/line/158/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/158/msg_text",
+    "ja": "犬は家族みたいなもんだし、\nエミリアのなら犬でもいい",
+    "en": "A dog’s practically family. I’d be happy to be Emilia’s dog."
+  },
+  {
+    "id": "section/5021/line/159/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/5021/line/159/msg_text",
+    "ja": "それはさすがに志が低くありませんかな",
+    "en": "Shouldn’t you set your sights a little higher than that?"
+  },
+  {
+    "id": "section/5021/line/160/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/160/msg_text",
+    "ja": "どういうつもりも何もないわ。\n恩知らずのバルスがよく言えたものね",
+    "en": "You know perfectly well what I mean. You have a lot of nerve, you ungrateful Barusu."
+  },
+  {
+    "id": "section/5021/line/161/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/161/msg_text",
+    "ja": "恩知らず……？",
+    "en": "Ungrateful...?"
+  },
+  {
+    "id": "section/5021/line/162/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/162/msg_text",
+    "ja": "だってそうでしょう？\nあれだけロズワール様に\n多大な恩を受けておきながら、",
+    "en": "Yes. You owe Lord Roswaal a great deal."
+  },
+  {
+    "id": "section/5021/line/163/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/163/msg_text",
+    "ja": "用済みと見るやすぐに別の主人に尻尾を振る",
+    "en": "And the moment you no longer needed him, you ran off to wag your tail for another master."
+  },
+  {
+    "id": "section/5021/line/165/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/165/msg_text",
+    "ja": "飼い犬に手を噛まれるとはこのことね",
+    "en": "This is what they mean by a dog biting the hand that feeds it."
+  },
+  {
+    "id": "section/5021/line/31890/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/31890/msg_text",
+    "ja": "う……",
+    "en": "Uh..."
+  },
+  {
+    "id": "section/5021/line/51805/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/51805/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5021/line/63/msg_text",
+    "ja": "――幻覚での攻撃は、なんとラムの仕業だっ\nた。何ゆえ彼女はこんなことをしたのか……",
+    "en": "To everyone’s surprise, Ram was behind the illusion. Why would she have done such a thing...?"
+  },
+  {
+    "id": "section/5021/line/64/msg_text",
+    "ja": "――街道・昼",
+    "en": "Highway — Day"
+  },
+  {
+    "id": "section/5021/line/65/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/65/msg_text",
+    "ja": "それで、これはどういうつもりなのか\n説明してくれるんでしょうね、バルス",
+    "en": "Well then, you’re going to explain what you meant by all this, aren’t you, Barusu?"
+  },
+  {
+    "id": "section/5021/line/65/option/0/msg_quote",
+    "ja": "そりゃこっちの台詞だろ。\nお前が先制攻撃仕掛けてきたんじゃねえか。\nどういうつもりだ",
+    "en": "I was about to ask you that. You struck first. What were you thinking?"
+  },
+  {
+    "id": "section/5021/line/65/option/0/msg_quote_subject",
+    "ja": "こっちの台詞だ",
+    "en": "I could ask you that"
+  },
+  {
+    "id": "section/5021/line/65/option/1/msg_quote",
+    "ja": "どういうつもりも何も、決まってんだろ、\nエミリアや村のみんなを守りにきたんだよ",
+    "en": "What was I thinking? Isn’t it obvious? I came to protect Emilia and everyone in the village."
+  },
+  {
+    "id": "section/5021/line/65/option/1/msg_quote_subject",
+    "ja": "決まってんだろ",
+    "en": "It’s obvious"
+  },
+  {
+    "id": "section/5021/line/66/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/66/msg_text",
+    "ja": "政敵の大部隊を引き連れて？",
+    "en": "With a rival candidate’s troops in tow?"
+  },
+  {
+    "id": "section/5021/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/67/msg_text",
+    "ja": "は？　なんでそうなる？",
+    "en": "Huh? How’d you arrive at that?"
+  },
+  {
+    "id": "section/5021/line/68/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/68/msg_text",
+    "ja": "今、屋敷周りは厳戒態勢にある。この状況で\n部外者を近付けるなんて以ての外よ。\nこの恩知らず",
+    "en": "The manor is on high alert. Letting outsiders come near us right now is out of the question, you ingrate."
+  },
+  {
+    "id": "section/5021/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/69/msg_text",
+    "ja": "恩知らず……？",
+    "en": "Ingrate...?"
+  },
+  {
+    "id": "section/5021/line/70/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/70/msg_text",
+    "ja": "それとも、最初からこちらに取り入るための\n演技だったのかしら。\nだとしたら一杯食わされたというわけだけど",
+    "en": "Or was it an act from the start, to get into our good graces? If so, I suppose you had me fooled."
+  },
+  {
+    "id": "section/5021/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/71/msg_text",
+    "ja": "待てよ。なんか話が食い違ってるぞ？",
+    "en": "Wait. We’re talking past each other here."
+  },
+  {
+    "id": "section/5021/line/71641/msg_character",
+    "ja": "村人たち",
+    "en": "Villagers"
+  },
+  {
+    "id": "section/5021/line/71641/msg_text",
+    "ja": "…………",
+    "en": "..."
+  },
+  {
+    "id": "section/5021/line/72/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/72/msg_text",
+    "ja": "飼い犬に手を噛まれるとはこのことね",
+    "en": "This is what they mean by a dog biting the hand that feeds it."
+  },
+  {
+    "id": "section/5021/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/73/msg_text",
+    "ja": "聞けよ！　親書だ！\nそのために手紙を書いたはずだ。\n屋敷に届いてないか？",
+    "en": "Listen to me! The letter! We wrote a letter explaining this. Didn’t it reach the manor?"
+  },
+  {
+    "id": "section/5021/line/74/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/74/msg_text",
+    "ja": "確かに王都から手紙は届いた。\nでも、白紙の親書だなんて、\nずいぶんと面白い趣向があったものだわ",
+    "en": "A letter arrived from the capital, yes. How amusing of you to send us a blank sheet of paper."
+  },
+  {
+    "id": "section/5021/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/75/msg_text",
+    "ja": "白紙の親書！？",
+    "en": "A blank letter?!"
+  },
+  {
+    "id": "section/5021/line/76/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/76/msg_text",
+    "ja": "ご丁寧に、蝋で閉じた封にはカルステン家の\n『牙を剥く獅子』の家印があったわ",
+    "en": "They even took the trouble to seal it in wax with House Karsten’s crest, the lion baring its fangs."
+  },
+  {
+    "id": "section/5021/line/77/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/77/msg_text",
+    "ja": "つまり対立候補である、\nクルシュ・カルステン公爵の宣戦布告……\nそう受け取ったけど",
+    "en": "I read that as a declaration of war from the opposing candidate, Duchess Crusch Karsten."
+  },
+  {
+    "id": "section/5021/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/78/msg_text",
+    "ja": "んな、馬鹿な！\nなんでそんな早まった結論に……",
+    "en": "That’s ridiculous! How do you jump straight to a conclusion like that?"
+  },
+  {
+    "id": "section/5021/line/79/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5021/line/79/msg_text",
+    "ja": "白紙の書状を送り付けることは、\n相手に『対話する意思がない』ことを報せる\n暗喩として用いられる",
+    "en": "Sending a blank letter is a recognized way of telling the recipient you have no intention of talking."
+  },
+  {
+    "id": "section/5021/line/80/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5021/line/80/msg_text",
+    "ja": "宣戦布告と受け取られても仕方あるまい",
+    "en": "It was quite reasonable to take it as a declaration of war."
+  },
+  {
+    "id": "section/5021/line/81/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/81/msg_text",
+    "ja": "ラムだって手紙一枚ですぐに敵対を確信した\nわけじゃないわ。でも、問題が重なったから、",
+    "en": "One letter hardly convinced me we were enemies. But several things happened at once."
+  },
+  {
+    "id": "section/5021/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/82/msg_text",
+    "ja": "問題が重なったって……他にも\nまだなんかあったのか！？",
+    "en": "Several things at once? What else happened?!"
+  },
+  {
+    "id": "section/5021/line/83/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/83/msg_text",
+    "ja": "一昨日から、屋敷周辺の森が\n不自然に静かなのよ。\nラムの眼でも何も捉えられないほどにね",
+    "en": "The forest around the manor has been strangely quiet since the day before yesterday. Even my eyes could find nothing."
+  },
+  {
+    "id": "section/5021/line/84/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/84/msg_text",
+    "ja": "その挙句、武装した集団が現れて、\nそれが白紙の書状で宣戦布告してきた\nカルステン家の手勢…",
+    "en": "Then an armed contingent approached, and it appeared to belong to House Karsten, which had declared war with a blank letter..."
+  },
+  {
+    "id": "section/5021/line/85/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/85/msg_text",
+    "ja": "ラムの小鳥の心臓が破裂寸前になるのも\n無理ないでしょう？",
+    "en": "Can you blame my poor little heart for nearly giving out?"
+  },
+  {
+    "id": "section/5021/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/86/msg_text",
+    "ja": "とんだ勘違いだ！　そもそも、\n俺がそんなに悪賢く見えるのか！？",
+    "en": "You’ve got the wrong idea! Do I even look that devious?!"
+  },
+  {
+    "id": "section/5021/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/87/msg_text",
+    "ja": "まだ言う！？",
+    "en": "You’re still going on about that?!"
+  },
+  {
+    "id": "section/5021/line/88/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/88/msg_text",
+    "ja": "言い足りないぐらいよ。\nでも、おおよそわかったわ",
+    "en": "I could go on for some time. But I think I understand the situation."
+  },
+  {
+    "id": "section/5021/line/89/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/89/msg_text",
+    "ja": "白紙の親書は何かの手違いで、\nバルスはまだエミリア様の犬……\nそれでいいのね？",
+    "en": "The blank letter was a mistake, and Barusu is still Lady Emilia’s dog. Is that right?"
+  },
+  {
+    "id": "section/5021/line/89/option/0/msg_quote",
+    "ja": "よくねぇけどいいよ",
+    "en": "I don’t like it, but fine."
+  },
+  {
+    "id": "section/5021/line/89/option/0/msg_quote_subject",
+    "ja": "いいよ",
+    "en": "Accept it"
+  },
+  {
+    "id": "section/5021/line/89/option/1/msg_quote",
+    "ja": "よくねぇよ",
+    "en": "No, that’s not right."
+  },
+  {
+    "id": "section/5021/line/89/option/1/msg_quote_subject",
+    "ja": "よくねぇ",
+    "en": "Push back"
+  },
+  {
+    "id": "section/5021/line/90/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/90/msg_text",
+    "ja": "駄犬の躾はラムの担当かしら。\n腕が鳴るわ",
+    "en": "Does training this mutt fall to me? I can hardly wait."
+  },
+  {
+    "id": "section/5021/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/91/msg_text",
+    "ja": "……頼むから人間扱いでお願いします",
+    "en": "...Could I interest you in treating me as a human being?"
+  },
+  {
+    "id": "section/5021/line/92/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/92/msg_text",
+    "ja": "とにかく、この人たちは援軍、味方だ。\n魔女教の奴らをぶっ飛ばすために\n集まってもらったんだよ",
+    "en": "Anyway, these people are reinforcements. They’re on our side. I asked them to come here to help take down the Witch’s Cult."
+  },
+  {
+    "id": "section/5021/line/93/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/93/msg_text",
+    "ja": "……森に潜んでいるのは、\nエミリア様狙いの不逞の輩というわけね",
+    "en": "...So the ones hiding in the forest are criminals out to get Lady Emilia."
+  },
+  {
+    "id": "section/5021/line/94/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/94/msg_text",
+    "ja": "そのあたりのことも、\nホントは親書に書いといたんだよ",
+    "en": "That was supposed to be in the letter, too."
+  },
+  {
+    "id": "section/5021/line/95/msg_text",
+    "ja": "しかし、親書が白紙で届いた事実は、\nそれ単体でまた\n別の問題を浮き彫りにしている。",
+    "en": "The fact that the letter arrived blank raised a problem of its own."
+  },
+  {
+    "id": "section/5021/line/96/msg_text",
+    "ja": "――親書をすり替え、\nエミリアとクルシュに仲違いさせる目的の\n何者かの存在だ。",
+    "en": "Someone had switched it to set Emilia and Crusch against each other."
+  },
+  {
+    "id": "section/5021/line/97/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/97/msg_text",
+    "ja": "それと、森に隠れてる敵のことは安心しろ。\n一応、連中の七割は潰してきた",
+    "en": "And don’t worry about the guys hiding in the forest. We already took down seventy percent of them."
+  },
+  {
+    "id": "section/5021/line/98/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/98/msg_text",
+    "ja": "……敵の七割を潰した？\nバルス、それは壊滅させたと言うのよ",
+    "en": "...Seventy percent of the enemy? Barusu, that’s called decimating them."
+  },
+  {
+    "id": "section/5021/line/99/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/99/msg_text",
+    "ja": "けど、奴らに関しちゃ最後の一人を潰すまで\n全滅させたことにはならねぇ",
+    "en": "With these people, we haven’t wiped them out until we get the very last one."
+  },
+  {
+    "id": "section/5021/scene/20/name",
+    "ja": "帰ってきた意味",
+    "en": "Why I Came Back"
+  },
+  {
+    "id": "section/5021/scene/20/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

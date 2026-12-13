@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "data/home_voices.json/models/felt01/aprilfool/0/t",
+    "ja": "嘘に騙される奴はそいつが間抜けなんだよちょっと待って嘘ついていいって話は嘘じゃねえだろうな。",
+    "en": "Anyone who falls for a lie is a sucker. Wait a minute. You weren't lying about me being allowed to lie, were you?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/aprilfool/1/t",
+    "ja": "嘘に騙される奴はそいつが間抜けなんだよちょっと待って嘘ついていいって話は嘘じゃねえだろうな。",
+    "en": "Anyone who falls for a lie is a sucker. Wait a minute. You weren't lying about me being allowed to lie, were you?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/birthday/0/t",
+    "ja": "あ、私の誕生日？女もんよく覚えてんな。",
+    "en": "Oh, my birthday? Wow, you actually remembered."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/birthday/1/t",
+    "ja": "あ、私の誕生日？女もんよく覚えてんな。",
+    "en": "Oh, my birthday? Wow, you actually remembered."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/christmas/0/t",
+    "ja": "へへへ、聞いてるぜ。今日は贈り物だのなんだのがもらえる日らしいじゃねえか。もったいぶらねえで出せよ。",
+    "en": "Hehehe, I heard all about it. Today's the day you get presents and stuff, right? Don't keep me waiting. Hand it over."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/christmas/1/t",
+    "ja": "へへへ、聞いてるぜ。今日は贈り物だのなんだのがもらえる日らしいじゃねえか。もったいぶらねえで出せよ。",
+    "en": "Hehehe, I heard all about it. Today's the day you get presents and stuff, right? Don't keep me waiting. Hand it over."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/halloween/0/t",
+    "ja": "菓子を出せ、さもなきゃイタズラするぞって、なかなかの脅し文句だよな。",
+    "en": "Hand over the candy or you'll get a trick. That's a pretty good threat, isn't it?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/halloween/1/t",
+    "ja": "菓子を出せ、さもなきゃイタズラするぞって、なかなかの脅し文句だよな。",
+    "en": "Hand over the candy or you'll get a trick. That's a pretty good threat, isn't it?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/idle/0/t",
+    "ja": "ぼーっとしてっけど大丈夫か？強く生きろよ。",
+    "en": "You're staring into space. You all right? Hang in there, okay?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/idle/1/t",
+    "ja": "おーい！あたしのこと忘れてねーか？自分で呼んどいて、そりゃねーだろ！",
+    "en": "Heeey! You forget about me? You're the one who called me over. Come on!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/idle/2/t",
+    "ja": "ま、焦らず行こうぜ。アクセクしても結果は大して変わんねえって。",
+    "en": "Eh, take it easy. Running yourself ragged won't change much in the end."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/idle/3/t",
+    "ja": "ぼーっとしてっけど大丈夫か？強く生きろよ。",
+    "en": "You're staring into space. You all right? Hang in there, okay?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/idle/4/t",
+    "ja": "なんか元気ねーの、心配事があるなら話してみろって。",
+    "en": "You seem kind of down. If something's bothering you, tell me about it."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/idle/5/t",
+    "ja": "疲れてる時には、だらーっと過ごすのもいいんじゃねーか？",
+    "en": "When you're tired, there's nothing wrong with lazing around a bit, is there?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/morning/0/t",
+    "ja": "なんだよ、やたら早起きじゃねえか。",
+    "en": "Whoa, you're up early."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/morning/1/t",
+    "ja": "お？なんでこんな早起きなんだ？怪しいなあ私に隠し事できると思うなよ。",
+    "en": "Oh? Why are you up this early? Sounds fishy. Don't think you can hide things from me."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/morning/2/t",
+    "ja": "なんだよ、やたら早起きじゃねえか。",
+    "en": "Whoa, you're up early."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/morning/3/t",
+    "ja": "お？なんでこんな早起きなんだ？怪しいなあ私に隠し事できると思うなよ。",
+    "en": "Oh? Why are you up this early? Sounds fishy. Don't think you can hide things from me."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/newyear/0/t",
+    "ja": "新年だとさとりあえずうまいもん食ってのんびりしようぜ。",
+    "en": "It's the new year, apparently. Let's eat something good and take it easy."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/newyear/1/t",
+    "ja": "新年だとさとりあえずうまいもん食ってのんびりしようぜ。",
+    "en": "It's the new year, apparently. Let's eat something good and take it easy."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/newyeareve/0/t",
+    "ja": "今年も今日で終わりか。来年こそ一山当てて、でっかく稼いでやるぜ。",
+    "en": "Another year over, huh? Next year I'm gonna hit it big and make a pile of money."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/newyeareve/1/t",
+    "ja": "今年も今日で終わりか。来年こそ一山当てて、でっかく稼いでやるぜ。",
+    "en": "Another year over, huh? Next year I'm gonna hit it big and make a pile of money."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/night/0/t",
+    "ja": "もうこんな時間か。夜道には気をつけろよ。",
+    "en": "It's that late already? Watch yourself out there after dark."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/night/1/t",
+    "ja": "えらく頑張ってな。ほどほどにしとけよ。明日がつらくなるぞ。",
+    "en": "You're really putting in the work. Don't overdo it or you'll pay for it tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/night/2/t",
+    "ja": "もうこんな時間か。夜道には気をつけろよ。",
+    "en": "It's that late already? Watch yourself out there after dark."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/night/3/t",
+    "ja": "えらく頑張ってな。ほどほどにしとけよ。明日がつらくなるぞ。",
+    "en": "You're really putting in the work. Don't overdo it or you'll pay for it tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/noon/0/t",
+    "ja": "昼飯か。とりあえず商業街の安い出店をぶらつこうぜ。",
+    "en": "Lunch, huh? Let's go check out the cheap stalls in the shopping district."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/noon/1/t",
+    "ja": "せめて飯はたらふく食えよ。食うに困ってからじゃ遅えんだから。",
+    "en": "At least eat your fill. By the time there's no food to be had, it's too late."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/noon/2/t",
+    "ja": "昼飯か。とりあえず商業街の安い出店をぶらつこうぜ。",
+    "en": "Lunch, huh? Let's go check out the cheap stalls in the shopping district."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/noon/3/t",
+    "ja": "せめて飯はたらふく食えよ。食うに困ってからじゃ遅えんだから。",
+    "en": "At least eat your fill. By the time there's no food to be had, it's too late."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/present/0/t",
+    "ja": "お、なんか届いたみてぇだぞ。見てきてやろうか？",
+    "en": "Oh, looks like something got delivered. Want me to go see?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/present/1/t",
+    "ja": "お、なんか届いたみてぇだぞ。見てきてやろうか？",
+    "en": "Oh, looks like something got delivered. Want me to go see?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/setsubun/0/t",
+    "ja": "豆でもどうせなら腹いっぱい食いたいもんだぜ年の数なんかじゃ足りねえよ。",
+    "en": "If we're eating beans, I want my fill. One for every year I've been alive isn't enough."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/setsubun/1/t",
+    "ja": "豆でもどうせなら腹いっぱい食いたいもんだぜ年の数なんかじゃ足りねえよ。",
+    "en": "If we're eating beans, I want my fill. One for every year I've been alive isn't enough."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/tanabata/0/t",
+    "ja": "紙に願い事書くのはいいんだが、ロム爺に見られるとバツが悪いんだけど。",
+    "en": "I don't mind writing a wish down, but it'll be embarrassing if Old Man Rom sees it."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/tanabata/1/t",
+    "ja": "紙に願い事書くのはいいんだが、ロム爺に見られるとバツが悪いんだけど。",
+    "en": "I don't mind writing a wish down, but it'll be embarrassing if Old Man Rom sees it."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/touch/0/t",
+    "ja": "なんか用か？盗みの依頼なら報酬次第だぜ。",
+    "en": "Need something? If you want me to steal it, depends what you're paying."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/touch/1/t",
+    "ja": "金にうるせえのは当たり前だろうが。こっちは生活がかかってるっつーの。",
+    "en": "Of course I'm fussy about money. It's how I make a living!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/touch/10/t",
+    "ja": "依頼人の顔に泥塗るような真似はできねえこの商売にも筋ってもんがあんだ。",
+    "en": "I can't do my client dirty. Even in this line of work, we've got standards."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/touch/11/t",
+    "ja": "とっととこんな生活とおさらばしてえけど、簡単に抜け出せるなら苦労しねえよ。",
+    "en": "I'd love to leave this life behind right now. If getting out were easy, I'd have done it already."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/touch/12/t",
+    "ja": "そんな稼いでどうすんのかって、私には私の計画があんだよ。",
+    "en": "What am I gonna do with all that money? I've got plans of my own."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/touch/13/t",
+    "ja": "頭なでんな！ガキ扱いしてんじゃねえっての！噛むぞ！",
+    "en": "Quit patting my head! I'm no kid! I'll bite you!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/touch/14/t",
+    "ja": "弱いやつが食いもんにされるってのが世の中の鉄則だろ？私はその枠組みも気に入らねえけどな。",
+    "en": "The strong eat the weak. That's how the world works, right? I don't like that setup either."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/touch/15/t",
+    "ja": "ロム爺はたった一人の家族。うん、爺ちゃんみたいなもんだ。",
+    "en": "Old Man Rom's the only family I've got. Yeah, he's pretty much my grandpa."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/touch/2/t",
+    "ja": "依頼人の顔に泥塗るような真似はできねえこの商売にも筋ってもんがあんだ。",
+    "en": "I can't do my client dirty. Even in this line of work, we've got standards."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/touch/3/t",
+    "ja": "とっととこんな生活とおさらばしてえけど、簡単に抜け出せるなら苦労しねえよ。",
+    "en": "I'd love to leave this life behind right now. If getting out were easy, I'd have done it already."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/touch/4/t",
+    "ja": "そんな稼いでどうすんのかって、私には私の計画があんだよ。",
+    "en": "What am I gonna do with all that money? I've got plans of my own."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/touch/5/t",
+    "ja": "頭なでんな！ガキ扱いしてんじゃねえっての！噛むぞ！",
+    "en": "Quit patting my head! I'm no kid! I'll bite you!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/touch/6/t",
+    "ja": "王都もたまに本気でやべえ奴が混じってるからな喧嘩売る相手も選ばねえと危ないぜ。",
+    "en": "There are some seriously dangerous people in the capital. Pick your fights or you'll get hurt."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/touch/7/t",
+    "ja": "私をここまで育ててくれたのはロム爺だからな。その恩返しはしねえとよ。",
+    "en": "Old Man Rom raised me. I've gotta pay him back for that."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/touch/8/t",
+    "ja": "なんか用か？盗みの依頼なら報酬次第だぜ。",
+    "en": "Need something? If you want me to steal it, depends what you're paying."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/touch/9/t",
+    "ja": "金にうるせえのは当たり前だろうが。こっちは生活がかかってるっつーの。",
+    "en": "Of course I'm fussy about money. It's how I make a living!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/valentine/0/t",
+    "ja": "バレンタイン？なんで私が菓子やらなきゃならねえんだよ逆ならともかく。",
+    "en": "Valentine's? Why do I have to give anybody sweets? It ought to be the other way around."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/valentine/1/t",
+    "ja": "バレンタイン？なんで私が菓子やらなきゃならねえんだよ逆ならともかく。",
+    "en": "Valentine's? Why do I have to give anybody sweets? It ought to be the other way around."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/whiteday/0/t",
+    "ja": "先月の菓子のお礼参りださあホワイトデーに従え菓子よこせ。",
+    "en": "I'm here to collect on the sweets I gave you last month. C'mon, it's White Day. Hand them over."
+  },
+  {
+    "id": "data/home_voices.json/models/felt01/whiteday/1/t",
+    "ja": "先月の菓子のお礼参りださあホワイトデーに従え菓子よこせ。",
+    "en": "I'm here to collect on the sweets I gave you last month. C'mon, it's White Day. Hand them over."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/birthday/0/t",
+    "ja": "あ、あたしの誕生日？女もんよく覚えてんな。",
+    "en": "Oh, my birthday? Wow, you actually remembered."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/christmas/0/t",
+    "ja": "へへへ、聞いてるぜ。今日は贈り物だの何だのがもらえる日らしいじゃねえか。もったいぶらねえで出せよ。",
+    "en": "Hehehe, I heard all about it. Today's when you get presents and stuff, right? Don't keep me waiting. Hand it over."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/idle/0/t",
+    "ja": "ぼーっとしてっけど大丈夫か？強く生きろよ。",
+    "en": "You're staring into space. You all right? Hang in there, okay?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/idle/1/t",
+    "ja": "なんだよ。黙ってねーでなんか言えって。あたしに用があんだろ？",
+    "en": "What? Quit standing there in silence. You wanted something from me, right?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/idle/2/t",
+    "ja": "こうやって何にもねえ時間ってのが私はしんどいんだよなせっかちなのかね。",
+    "en": "Times like this when nothing's happening are hard for me. Maybe I'm just impatient."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/morning/0/t",
+    "ja": "なんだよ、やたら早起きじゃねえか。",
+    "en": "Whoa, you're up early."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/morning/1/t",
+    "ja": "お、なんでこんな早起きなんだ？怪しいなあ、あたしに隠し事できると思うなよ。",
+    "en": "Oh, why are you up so early? Sounds fishy. Don't think you can hide things from me."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/newyear/0/t",
+    "ja": "新年だとさとりあえずうまいもん食ってのんびりしようぜ。",
+    "en": "It's the new year, apparently. Let's eat something good and take it easy."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/night/0/t",
+    "ja": "もうこんな時間か。夜道には気をつけろよ。",
+    "en": "It's that late already? Watch yourself out there after dark."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/night/1/t",
+    "ja": "えらく頑張ってな。ほどほどにしとけよ。明日が辛くなるぞ。",
+    "en": "You're really giving it your all. Take it easy or you'll pay for it tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/noon/0/t",
+    "ja": "昼飯か。とりあえず商業街の安い出店をぶらつこうぜ。",
+    "en": "Lunch, huh? Let's go check out the cheap stalls in the shopping district."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/noon/1/t",
+    "ja": "せめて飯はたらふく食えよ。食うに困ってからじゃ遅えんだから。",
+    "en": "At least eat your fill. By the time there's no food to be had, it's too late."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/touch/0/t",
+    "ja": "あんまジロジロ見てんじゃねーよ。屋敷の連中がよこした中じゃ、この格好が一番動きやすそうだったんだよ。",
+    "en": "Quit staring. Of all the outfits the mansion folks gave me, this one looked easiest to move in."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/touch/1/t",
+    "ja": "砂地なら、ラインハルトの野郎の足も鈍るかと思ったけど、ほぼ飛べるような奴には関係ねぇんだよなぁ。",
+    "en": "I thought the sand might slow Reinhard down, but I guess it doesn't matter when the guy can practically fly."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/touch/2/t",
+    "ja": "おい！あっちに美味そうなもん並べてる店があるぞ！ちょっと覗きに…いや、視察に行ってみようぜ！",
+    "en": "Hey! That stall over there has some good-looking food! Let's go take a peek… I mean, make an inspection!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/touch/3/t",
+    "ja": "とっととこんな生活とおさらばしてえけど、簡単に抜け出せるなら苦労しねえよ。",
+    "en": "I'd love to leave this life behind right now. If getting out were easy, I'd have done it already."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/touch/4/t",
+    "ja": "そんな稼いでどうすんのかって、私には私の計画があんだよ。",
+    "en": "What am I gonna do with all that money? I've got plans of my own."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/touch/5/t",
+    "ja": "頭なでんな！ガキ扱いしてんじゃねえっての！噛むぞ！",
+    "en": "Quit patting my head! I'm no kid! I'll bite you!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/touch/6/t",
+    "ja": "王都の路地裏は、あたしの庭みてぇなもんだ。日銭稼いでるだけのご同業と一緒にすんなよ。",
+    "en": "The back alleys of the capital are my backyard. Don't lump me in with every other thief scraping by."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/touch/7/t",
+    "ja": "貧民街を出るのが、あたし一人でいいんならそんなに難しくねえだろうよ。ま、それじゃ足りねえから大変なんだけど。",
+    "en": "Leaving the slums wouldn't be that hard if it was only me. But that wouldn't be enough, so here we are."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_2022swimsuit01/valentine/0/t",
+    "ja": "バレンタイン？なんで私が菓子やらなきゃならねえんだよ逆ならともかく。",
+    "en": "Valentine's? Why do I have to give anybody sweets? It ought to be the other way around."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/aprilfool/0/t",
+    "ja": "嘘に騙される奴はそいつが間抜けなんだよちょっと待って嘘ついていいって話は嘘じゃねえだろうな。",
+    "en": "Anyone who falls for a lie is a sucker. Wait a minute. You weren't lying about me being allowed to lie, were you?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/aprilfool/1/t",
+    "ja": "嘘に騙される奴はそいつが間抜けなんだよちょっと待って嘘ついていいって話は嘘じゃねえだろうな。",
+    "en": "Anyone who falls for a lie is a sucker. Wait a minute. You weren't lying about me being allowed to lie, were you?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/birthday/0/t",
+    "ja": "あ、私の誕生日？女もんよく覚えてんな。",
+    "en": "Oh, my birthday? Wow, you actually remembered."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/birthday/1/t",
+    "ja": "あ、私の誕生日？女もんよく覚えてんな。",
+    "en": "Oh, my birthday? Wow, you actually remembered."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/christmas/0/t",
+    "ja": "へへへ、聞いてるぜ。今日は贈り物だのなんだのがもらえる日らしいじゃねえか。もったいぶらねえで出せよ。",
+    "en": "Hehehe, I heard all about it. Today's the day you get presents and stuff, right? Don't keep me waiting. Hand it over."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/christmas/1/t",
+    "ja": "へへへ、聞いてるぜ。今日は贈り物だのなんだのがもらえる日らしいじゃねえか。もったいぶらねえで出せよ。",
+    "en": "Hehehe, I heard all about it. Today's the day you get presents and stuff, right? Don't keep me waiting. Hand it over."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/halloween/0/t",
+    "ja": "菓子を出せ、さもなきゃイタズラするぞって、なかなかの脅し文句だよな。",
+    "en": "Hand over the candy or you'll get a trick. That's a pretty good threat, isn't it?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/halloween/1/t",
+    "ja": "菓子を出せ、さもなきゃイタズラするぞって、なかなかの脅し文句だよな。",
+    "en": "Hand over the candy or you'll get a trick. That's a pretty good threat, isn't it?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/idle/0/t",
+    "ja": "ぼーっとしてっけど大丈夫か？強く生きろよ。",
+    "en": "You're staring into space. You all right? Hang in there, okay?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/idle/1/t",
+    "ja": "おーい！あたしのこと忘れてねーか？自分で呼んどいて、そりゃねーだろ！",
+    "en": "Heeey! You forget about me? You're the one who called me over. Come on!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/idle/2/t",
+    "ja": "ま、焦らず行こうぜ。アクセクしても結果は大して変わんねえって。",
+    "en": "Eh, take it easy. Running yourself ragged won't change much in the end."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/idle/3/t",
+    "ja": "ぼーっとしてっけど大丈夫か？強く生きろよ。",
+    "en": "You're staring into space. You all right? Hang in there, okay?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/idle/4/t",
+    "ja": "なんか元気ねーの、心配事があるなら話してみろって。",
+    "en": "You seem kind of down. If something's bothering you, tell me about it."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/idle/5/t",
+    "ja": "疲れてる時には、だらーっと過ごすのもいいんじゃねーか？",
+    "en": "When you're tired, there's nothing wrong with lazing around a bit, is there?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/morning/0/t",
+    "ja": "なんだよ、やたら早起きじゃねえか。",
+    "en": "Whoa, you're up early."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/morning/1/t",
+    "ja": "お？なんでこんな早起きなんだ？怪しいなあ私に隠し事できると思うなよ。",
+    "en": "Oh? Why are you up this early? Sounds fishy. Don't think you can hide things from me."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/morning/2/t",
+    "ja": "なんだよ、やたら早起きじゃねえか。",
+    "en": "Whoa, you're up early."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/morning/3/t",
+    "ja": "お？なんでこんな早起きなんだ？怪しいなあ私に隠し事できると思うなよ。",
+    "en": "Oh? Why are you up this early? Sounds fishy. Don't think you can hide things from me."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/newyear/0/t",
+    "ja": "新年だとさとりあえずうまいもん食ってのんびりしようぜ。",
+    "en": "It's the new year, apparently. Let's eat something good and take it easy."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/newyear/1/t",
+    "ja": "新年だとさとりあえずうまいもん食ってのんびりしようぜ。",
+    "en": "It's the new year, apparently. Let's eat something good and take it easy."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/newyeareve/0/t",
+    "ja": "今年も今日で終わりか。来年こそ一山当てて、でっかく稼いでやるぜ。",
+    "en": "Another year over, huh? Next year I'm gonna hit it big and make a pile of money."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/newyeareve/1/t",
+    "ja": "今年も今日で終わりか。来年こそ一山当てて、でっかく稼いでやるぜ。",
+    "en": "Another year over, huh? Next year I'm gonna hit it big and make a pile of money."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/night/0/t",
+    "ja": "もうこんな時間か。夜道には気をつけろよ。",
+    "en": "It's that late already? Watch yourself out there after dark."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/night/1/t",
+    "ja": "えらく頑張ってな。ほどほどにしとけよ。明日がつらくなるぞ。",
+    "en": "You're really putting in the work. Don't overdo it or you'll pay for it tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/night/2/t",
+    "ja": "もうこんな時間か。夜道には気をつけろよ。",
+    "en": "It's that late already? Watch yourself out there after dark."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/night/3/t",
+    "ja": "えらく頑張ってな。ほどほどにしとけよ。明日がつらくなるぞ。",
+    "en": "You're really putting in the work. Don't overdo it or you'll pay for it tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/noon/0/t",
+    "ja": "昼飯か。とりあえず商業街の安い出店をぶらつこうぜ。",
+    "en": "Lunch, huh? Let's go check out the cheap stalls in the shopping district."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/noon/1/t",
+    "ja": "せめて飯はたらふく食えよ。食うに困ってからじゃ遅えんだから。",
+    "en": "At least eat your fill. By the time there's no food to be had, it's too late."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/noon/2/t",
+    "ja": "昼飯か。とりあえず商業街の安い出店をぶらつこうぜ。",
+    "en": "Lunch, huh? Let's go check out the cheap stalls in the shopping district."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/noon/3/t",
+    "ja": "せめて飯はたらふく食えよ。食うに困ってからじゃ遅えんだから。",
+    "en": "At least eat your fill. By the time there's no food to be had, it's too late."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/present/0/t",
+    "ja": "お、なんか届いたみてぇだぞ。見てきてやろうか？",
+    "en": "Oh, looks like something got delivered. Want me to go see?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/present/1/t",
+    "ja": "お、なんか届いたみてぇだぞ。見てきてやろうか？",
+    "en": "Oh, looks like something got delivered. Want me to go see?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/setsubun/0/t",
+    "ja": "豆でもどうせなら腹いっぱい食いたいもんだぜ年の数なんかじゃ足りねえよ。",
+    "en": "If we're eating beans, I want my fill. One for every year I've been alive isn't enough."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/setsubun/1/t",
+    "ja": "豆でもどうせなら腹いっぱい食いたいもんだぜ年の数なんかじゃ足りねえよ。",
+    "en": "If we're eating beans, I want my fill. One for every year I've been alive isn't enough."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/tanabata/0/t",
+    "ja": "紙に願い事書くのはいいんだが、ロム爺に見られるとバツが悪いんだけど。",
+    "en": "I don't mind writing a wish down, but it'll be embarrassing if Old Man Rom sees it."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/tanabata/1/t",
+    "ja": "紙に願い事書くのはいいんだが、ロム爺に見られるとバツが悪いんだけど。",
+    "en": "I don't mind writing a wish down, but it'll be embarrassing if Old Man Rom sees it."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/touch/0/t",
+    "ja": "なんか用か？盗みの依頼なら報酬次第だぜ。",
+    "en": "Need something? If you want me to steal it, depends what you're paying."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/touch/1/t",
+    "ja": "金にうるせえのは当たり前だろうが。こっちは生活がかかってるっつーの。",
+    "en": "Of course I'm fussy about money. It's how I make a living!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/touch/10/t",
+    "ja": "依頼人の顔に泥塗るような真似はできねえこの商売にも筋ってもんがあんだ。",
+    "en": "I can't do my client dirty. Even in this line of work, we've got standards."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/touch/11/t",
+    "ja": "とっととこんな生活とおさらばしてえけど、簡単に抜け出せるなら苦労しねえよ。",
+    "en": "I'd love to leave this life behind right now. If getting out were easy, I'd have done it already."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/touch/12/t",
+    "ja": "そんな稼いでどうすんのかって、私には私の計画があんだよ。",
+    "en": "What am I gonna do with all that money? I've got plans of my own."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/touch/13/t",
+    "ja": "頭なでんな！ガキ扱いしてんじゃねえっての！噛むぞ！",
+    "en": "Quit patting my head! I'm no kid! I'll bite you!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/touch/14/t",
+    "ja": "弱いやつが食いもんにされるってのが世の中の鉄則だろ？私はその枠組みも気に入らねえけどな。",
+    "en": "The strong eat the weak. That's how the world works, right? I don't like that setup either."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/touch/15/t",
+    "ja": "ロム爺はたった一人の家族。うん、爺ちゃんみたいなもんだ。",
+    "en": "Old Man Rom's the only family I've got. Yeah, he's pretty much my grandpa."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/touch/2/t",
+    "ja": "依頼人の顔に泥塗るような真似はできねえこの商売にも筋ってもんがあんだ。",
+    "en": "I can't do my client dirty. Even in this line of work, we've got standards."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/touch/3/t",
+    "ja": "とっととこんな生活とおさらばしてえけど、簡単に抜け出せるなら苦労しねえよ。",
+    "en": "I'd love to leave this life behind right now. If getting out were easy, I'd have done it already."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/touch/4/t",
+    "ja": "そんな稼いでどうすんのかって、私には私の計画があんだよ。",
+    "en": "What am I gonna do with all that money? I've got plans of my own."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/touch/5/t",
+    "ja": "頭なでんな！ガキ扱いしてんじゃねえっての！噛むぞ！",
+    "en": "Quit patting my head! I'm no kid! I'll bite you!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/touch/6/t",
+    "ja": "王都もたまに本気でやべえ奴が混じってるからな喧嘩売る相手も選ばねえと危ないぜ。",
+    "en": "There are some seriously dangerous people in the capital. Pick your fights or you'll get hurt."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/touch/7/t",
+    "ja": "私をここまで育ててくれたのはロム爺だからな。その恩返しはしねえとよ。",
+    "en": "Old Man Rom raised me. I've gotta pay him back for that."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/touch/8/t",
+    "ja": "なんか用か？盗みの依頼なら報酬次第だぜ。",
+    "en": "Need something? If you want me to steal it, depends what you're paying."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/touch/9/t",
+    "ja": "金にうるせえのは当たり前だろうが。こっちは生活がかかってるっつーの。",
+    "en": "Of course I'm fussy about money. It's how I make a living!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/valentine/0/t",
+    "ja": "バレンタイン？なんで私が菓子やらなきゃならねえんだよ逆ならともかく。",
+    "en": "Valentine's? Why do I have to give anybody sweets? It ought to be the other way around."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/valentine/1/t",
+    "ja": "バレンタイン？なんで私が菓子やらなきゃならねえんだよ逆ならともかく。",
+    "en": "Valentine's? Why do I have to give anybody sweets? It ought to be the other way around."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/whiteday/0/t",
+    "ja": "先月の菓子のお礼参りださあホワイトデーに従え菓子よこせ。",
+    "en": "I'm here to collect on the sweets I gave you last month. C'mon, it's White Day. Hand them over."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_beast01/whiteday/1/t",
+    "ja": "先月の菓子のお礼参りださあホワイトデーに従え菓子よこせ。",
+    "en": "I'm here to collect on the sweets I gave you last month. C'mon, it's White Day. Hand them over."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/aprilfool/0/t",
+    "ja": "実はこの服、意外と気に入ってんだよな。嘘に決まってんだろ！",
+    "en": "You know, I actually kind of like this outfit. Of course I'm lying!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/birthday/0/t",
+    "ja": "あたしの誕生日？ああ、通りでラインハルトの野郎が生き生きしてやがったわけだ。",
+    "en": "My birthday? Oh, so that's why Reinhard's been so chipper."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/christmas/0/t",
+    "ja": "ラインハルトの野郎、妙に張り切ってやがって、何しでかすつもりなんだか。",
+    "en": "Reinhard's way more fired up than usual. What's that guy planning?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/halloween/0/t",
+    "ja": "ま、この格好自体仮装みたいなもんだよな。貴族のお姫様の仮装。どうだ？",
+    "en": "Well, this outfit's basically a costume already. I'm dressed as a noble princess. How's that?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/idle/0/t",
+    "ja": "もうちょいシャキッとしてろよ。私に尻蹴っ飛ばされたくなけりゃな。",
+    "en": "Straighten up a little unless you want me to kick your ass."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/idle/1/t",
+    "ja": "暇してんなら私となんか面白いことでもやりに行こうぜ。",
+    "en": "If you've got time to kill, let's go do something fun."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/idle/2/t",
+    "ja": "わー、なんか面白い話してくれよ。ほら何でもいいから。3、2、1。",
+    "en": "Gah, tell me something interesting. Come on, anything. Three, two, one…"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/morning/0/t",
+    "ja": "早起きなんて柄じゃねーけど、こんな時間に起こされちまってさぁ。",
+    "en": "Getting up early isn't my thing, but they went and woke me at this hour."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/morning/1/t",
+    "ja": "よう、早起きじゃねえか。なんでそんな張り切ってんのか、あたしに教えてみろよ。",
+    "en": "Hey, you're up early. Tell me what's got you so fired up."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/newyear/0/t",
+    "ja": "新年だからって堅苦しい挨拶なんかしねーぞラインハルトの野郎は誕生日らしいけどな。",
+    "en": "Just because it's New Year, don't expect some stiff greeting. Apparently it's Reinhard's birthday, though."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/newyeareve/0/t",
+    "ja": "なんかやけに慌ただしい一年だったのは間違いねーな来年もおとなしい一年にはならねーだろうよ。",
+    "en": "It's sure been a hectic year. I doubt the next one's going to be quiet, either."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/night/0/t",
+    "ja": "もうこんな時間かよとっとと寝ろ明日だ明日。",
+    "en": "It's this late? Get to bed already. There's always tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/night/1/t",
+    "ja": "やけに遅くまで頑張るじゃねえか。ま、根詰めすぎて潰れねえようにしろよ。",
+    "en": "Working pretty late, aren't you? Just don't push it until you break."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/noon/0/t",
+    "ja": "お、もう昼か。ばあちゃんの作る飯はうめえから、とっとと行こうぜ。",
+    "en": "Oh, it's noon? Grandma makes great food. Let's get going already."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/noon/1/t",
+    "ja": "休めるときに休んどけよ。ラインハルトじゃねーんだから、ぶっ倒れても知らねーぞ。",
+    "en": "Get some rest while you can. You're no Reinhard. Don't expect me to pick you up if you hit the floor."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/present/0/t",
+    "ja": "じいちゃんが呼んでるな、届け物だってよ。",
+    "en": "Grandpa's calling. He says there's a delivery."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/setsubun/0/t",
+    "ja": "ふーん、豆で鬼を追い払える？怖いんだか怖くねーんだか、よくわかんねーなー。",
+    "en": "Huh. You drive off oni with beans? Hard to tell if I'm supposed to be scared of them."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/tanabata/0/t",
+    "ja": "誰かに祈って願いを叶えてもらおうなんて思わねえよ。王選には自力で勝つ。私の願いは余計なことすんなだ！",
+    "en": "I'm not praying for somebody else to grant my wish. I'll win the Royal Selection myself. My wish is for everyone to stay out of it!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/touch/0/t",
+    "ja": "慣れねえお屋敷暮らしでこっちは調子狂いっぱなしだっつの。",
+    "en": "I'm not used to living in a mansion. It's got me off balance all the time."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/touch/1/t",
+    "ja": "いきなりドレス、いきなり白だ。正直気に入らねえって言葉しか浮かんでこねえよ。",
+    "en": "A dress out of nowhere, and a white one at that. Honestly, all I can say is I don't like it."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/touch/2/t",
+    "ja": "ラインハルトの野郎がよくお似合いですよとか言いやがるすぐにでも脱ぎてんだが人目があるとこじゃやめろとよ。",
+    "en": "That damn Reinhard goes, \"It suits you perfectly.\" I'd take it off right here, but he says I can't do that in front of people."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/touch/3/t",
+    "ja": "やるって決めたんなら、あとは勝つ気でやるしかねーよ。負け犬気分なんざ、あたしはごめんだ。",
+    "en": "Once you've decided to do it, go in to win. I'm not going around feeling like a loser."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/touch/4/t",
+    "ja": "ひとまず気合い入れてやってこうぜ、何やるにせよまずは根性を入れていくのが大事だからな。",
+    "en": "All right, let's get fired up. Whatever you're doing, you've got to start with a little guts."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/touch/5/t",
+    "ja": "ちょっと気晴らしに付き合ってくれよ読め読めって言われてる本が多すぎてうんざりしてんだ。",
+    "en": "Come help me take my mind off things. I've had it with all the books they're telling me to read."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/touch/6/t",
+    "ja": "ラインハルトのやつ、人の話聞かねえくせに人のことはよく見てやがる。抜け出す隙も見つからねえぜ、ったく。",
+    "en": "Reinhard never listens, but he sure watches me like a hawk. I can't find a single chance to slip away. The nerve."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/touch/7/t",
+    "ja": "私は今の王国が嫌いだ。だからちょうどいいぜ。こんな盤面、一切合切ひっくり返してやら。",
+    "en": "I hate this kingdom the way it is. So this is perfect. I'll flip the whole board, every last piece."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/valentine/0/t",
+    "ja": "バレンタインだ？妙な期待してんじゃねーよ私が人様にやるために食い物用意してるような女に見えんのか？",
+    "en": "Valentine's, huh? Don't get any funny ideas. Do I look like the kind of girl who makes food to give away?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_dress01/whiteday/0/t",
+    "ja": "ホワイトデーってのは、日頃の恩返しにお菓子くれる日なんだろ？ほら、準備してんのはわかってんだ。早くよこせよ。",
+    "en": "White Day's when you give me sweets to repay me for everything, right? Come on, I know you got some ready. Hand them over already."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/birthday/0/t",
+    "ja": "あ、あたしの誕生日？女もんよく覚えてんな。",
+    "en": "Oh, my birthday? Wow, you actually remembered."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/christmas/0/t",
+    "ja": "へへへ、聞いてるぜ。今日は贈り物だの何だのがもらえる日らしいじゃねえか。もったいぶらねえで出せよ。",
+    "en": "Hehehe, I heard all about it. Today's when you get presents and stuff, right? Don't keep me waiting. Hand it over."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/idle/0/t",
+    "ja": "ぼーっとしてっけど大丈夫か？強く生きろよ。",
+    "en": "You're staring into space. You all right? Hang in there, okay?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/idle/1/t",
+    "ja": "なんだよ。黙ってねーでなんか言えって。あたしに用があんだろ？",
+    "en": "What? Quit standing there in silence. You wanted something from me, right?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/idle/2/t",
+    "ja": "こうやって何にもねえ時間ってのが私はしんどいんだよなせっかちなのかね。",
+    "en": "Times like this when nothing's happening are hard for me. Maybe I'm just impatient."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/morning/0/t",
+    "ja": "なんだよ、やたら早起きじゃねえか。",
+    "en": "Whoa, you're up early."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/morning/1/t",
+    "ja": "お、なんでこんな早起きなんだ？怪しいなあ、あたしに隠し事できると思うなよ。",
+    "en": "Oh, why are you up so early? Sounds fishy. Don't think you can hide things from me."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/newyear/0/t",
+    "ja": "新年だとさとりあえずうまいもん食ってのんびりしようぜ。",
+    "en": "It's the new year, apparently. Let's eat something good and take it easy."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/night/0/t",
+    "ja": "もうこんな時間か。夜道には気をつけろよ。",
+    "en": "It's that late already? Watch yourself out there after dark."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/night/1/t",
+    "ja": "えらく頑張ってな。ほどほどにしとけよ。明日が辛くなるぞ。",
+    "en": "You're really giving it your all. Take it easy or you'll pay for it tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/noon/0/t",
+    "ja": "昼飯か。とりあえず商業街の安い出店をぶらつこうぜ。",
+    "en": "Lunch, huh? Let's go check out the cheap stalls in the shopping district."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/noon/1/t",
+    "ja": "せめて飯はたらふく食えよ。食うに困ってからじゃ遅えんだから。",
+    "en": "At least eat your fill. By the time there's no food to be had, it's too late."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/touch/0/t",
+    "ja": "我ながらロム爺の頼みに弱ぇよなぁ、私は。くっそ、服何枚も重ね着してるせいで重くてしょうがねぇよ！なんだこの服！",
+    "en": "I really can't say no to Old Man Rom. Damn it, all these layers are heavy! What even is this outfit?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/touch/1/t",
+    "ja": "服は重てーけど、頭の飾りはかっけーな。でっかい桜の木も堂々としてていいじゃねーか。おい、その葉っぱにくるんだ餅、あたしにもよこせよ。",
+    "en": "The clothes weigh a ton, but the hair ornament's pretty cool. That big cherry tree looks proud, too. Hey, gimme one of those rice cakes wrapped in a leaf."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/touch/2/t",
+    "ja": "なんかロム爺の顔赤くねーか？は？あの白く濁ってるのって酒なのかよ！おいおいロム爺！ちょっとは控えろって！",
+    "en": "Does Old Man Rom's face look red to you? Huh? That cloudy white stuff is booze? Hey, Old Man Rom! Slow down a little!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/touch/3/t",
+    "ja": "とっととこんな生活とおさらばしてえけど、簡単に抜け出せるなら苦労しねえよ。",
+    "en": "I'd love to leave this life behind right now. If getting out were easy, I'd have done it already."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/touch/4/t",
+    "ja": "そんな稼いでどうすんのかって、私には私の計画があんだよ。",
+    "en": "What am I gonna do with all that money? I've got plans of my own."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/touch/5/t",
+    "ja": "頭なでんな！ガキ扱いしてんじゃねえっての！噛むぞ！",
+    "en": "Quit patting my head! I'm no kid! I'll bite you!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/touch/6/t",
+    "ja": "王都の路地裏は、あたしの庭みてぇなもんだ。日銭稼いでるだけのご同業と一緒にすんなよ。",
+    "en": "The back alleys of the capital are my backyard. Don't lump me in with every other thief scraping by."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/touch/7/t",
+    "ja": "貧民街を出るのが、あたし一人でいいんならそんなに難しくねえだろうよ。ま、それじゃ足りねえから大変なんだけど。",
+    "en": "Leaving the slums wouldn't be that hard if it was only me. But that wouldn't be enough, so here we are."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_girl_festival01/valentine/0/t",
+    "ja": "バレンタイン？なんで私が菓子やらなきゃならねえんだよ逆ならともかく。",
+    "en": "Valentine's? Why do I have to give anybody sweets? It ought to be the other way around."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/aprilfool/0/t",
+    "ja": "嘘に騙される奴はそいつが間抜けなんだよちょっと待って嘘ついていいって話は嘘じゃねえだろうな。",
+    "en": "Anyone who falls for a lie is a sucker. Wait a minute. You weren't lying about me being allowed to lie, were you?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/birthday/0/t",
+    "ja": "あ、あたしの誕生日？女もんよく覚えてんな。",
+    "en": "Oh, my birthday? Wow, you actually remembered."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/christmas/0/t",
+    "ja": "へへへ、聞いてるぜ。今日は贈り物だの何だのがもらえる日らしいじゃねえか。もったいぶらねえで出せよ。",
+    "en": "Hehehe, I heard all about it. Today's when you get presents and stuff, right? Don't keep me waiting. Hand it over."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/halloween/0/t",
+    "ja": "菓子を出せ、さもなきゃイタズラするぞって、なかなかの脅し文句だよな。",
+    "en": "Hand over the candy or you'll get a trick. That's a pretty good threat, isn't it?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/idle/0/t",
+    "ja": "ぼーっとしてっけど大丈夫か？強く生きろよ。",
+    "en": "You're staring into space. You all right? Hang in there, okay?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/idle/1/t",
+    "ja": "なんだよ。黙ってねーでなんか言えって。あたしに用があんだろ？",
+    "en": "What? Quit standing there in silence. You wanted something from me, right?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/idle/2/t",
+    "ja": "こうやって何にもねえ時間ってのが私はしんどいんだよなせっかちなのかね。",
+    "en": "Times like this when nothing's happening are hard for me. Maybe I'm just impatient."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/morning/0/t",
+    "ja": "なんだよ、やたら早起きじゃねえか。",
+    "en": "Whoa, you're up early."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/morning/1/t",
+    "ja": "お、なんでこんな早起きなんだ？怪しいなあ、あたしに隠し事できると思うなよ。",
+    "en": "Oh, why are you up so early? Sounds fishy. Don't think you can hide things from me."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/newyear/0/t",
+    "ja": "新年だとさとりあえずうまいもん食ってのんびりしようぜ。",
+    "en": "It's the new year, apparently. Let's eat something good and take it easy."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/newyeareve/0/t",
+    "ja": "今年も今日で終わりか。来年こそ一山当てて、でっかく稼いでやるぜ。",
+    "en": "Another year over, huh? Next year I'm gonna hit it big and make a pile of money."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/night/0/t",
+    "ja": "もうこんな時間か。夜道には気をつけろよ。",
+    "en": "It's that late already? Watch yourself out there after dark."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/night/1/t",
+    "ja": "えらく頑張ってな。ほどほどにしとけよ。明日が辛くなるぞ。",
+    "en": "You're really giving it your all. Take it easy or you'll pay for it tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/noon/0/t",
+    "ja": "昼飯か。とりあえず商業街の安い出店をぶらつこうぜ。",
+    "en": "Lunch, huh? Let's go check out the cheap stalls in the shopping district."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/noon/1/t",
+    "ja": "せめて飯はたらふく食えよ。食うに困ってからじゃ遅えんだから。",
+    "en": "At least eat your fill. By the time there's no food to be had, it's too late."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/present/0/t",
+    "ja": "お、なんか届いたみてえだぞ。見てきてやろうか？",
+    "en": "Oh, looks like something came. Want me to go see?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/setsubun/0/t",
+    "ja": "豆でもどうせなら腹いっぱい食いたいもんだぜ年の数なんかじゃ足りねえよ。",
+    "en": "If we're eating beans, I want my fill. One for every year I've been alive isn't enough."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/tanabata/0/t",
+    "ja": "紙に願い事書くのはいいんだが、ロム爺に見られるとバツが悪いんだけど。",
+    "en": "I don't mind writing a wish down, but it'll be embarrassing if Old Man Rom sees it."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/touch/0/t",
+    "ja": "任せた相手に落書きしていいって笑える遊びだな気に入った。",
+    "en": "You get to draw on whoever loses? That's hilarious. I like this game."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/touch/1/t",
+    "ja": "へー、袖のひらひらは紐でそう縛っちまうのか。あたしのもやってくれよ。自分じゃうまくできねえんだ。",
+    "en": "Oh, so that's how you tie those loose sleeves back. Do mine, too. I can't get it right myself."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/touch/2/t",
+    "ja": "負けた方が一杯飲むって、それ、ロム爺相手じゃただのご褒美だろ！",
+    "en": "The loser has to drink a cup? For Old Man Rom that's just a reward!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/touch/3/t",
+    "ja": "とっととこんな生活とおさらばしてえけど、簡単に抜け出せるなら苦労しねえよ。",
+    "en": "I'd love to leave this life behind right now. If getting out were easy, I'd have done it already."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/touch/4/t",
+    "ja": "そんな稼いでどうすんのかって、私には私の計画があんだよ。",
+    "en": "What am I gonna do with all that money? I've got plans of my own."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/touch/5/t",
+    "ja": "頭なでんな！ガキ扱いしてんじゃねえっての！噛むぞ！",
+    "en": "Quit patting my head! I'm no kid! I'll bite you!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/touch/6/t",
+    "ja": "王都の路地裏は、あたしの庭みてぇなもんだ。日銭稼いでるだけのご同業と一緒にすんなよ。",
+    "en": "The back alleys of the capital are my backyard. Don't lump me in with every other thief scraping by."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/touch/7/t",
+    "ja": "貧民街を出るのが、あたし一人でいいんならそんなに難しくねえだろうよ。ま、それじゃ足りねえから大変なんだけど。",
+    "en": "Leaving the slums wouldn't be that hard if it was only me. But that wouldn't be enough, so here we are."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/valentine/0/t",
+    "ja": "バレンタイン？なんで私が菓子やらなきゃならねえんだよ逆ならともかく。",
+    "en": "Valentine's? Why do I have to give anybody sweets? It ought to be the other way around."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_newyear01/whiteday/0/t",
+    "ja": "先月の菓子のお礼参りださあホワイトデーに従え菓子よこせ。",
+    "en": "I'm here to collect on the sweets I gave you last month. C'mon, it's White Day. Hand them over."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/birthday/0/t",
+    "ja": "あ、あたしの誕生日？女もんよく覚えてんな。",
+    "en": "Oh, my birthday? Wow, you actually remembered."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/christmas/0/t",
+    "ja": "へへへ、聞いてるぜ。今日は贈り物だの何だのがもらえる日らしいじゃねえか。もったいぶらねえで出せよ。",
+    "en": "Hehehe, I heard all about it. Today's when you get presents and stuff, right? Don't keep me waiting. Hand it over."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/idle/0/t",
+    "ja": "ぼーっとしてっけど大丈夫か？強く生きろよ。",
+    "en": "You're staring into space. You all right? Hang in there, okay?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/idle/1/t",
+    "ja": "なんだよ。黙ってねーでなんか言えって。あたしに用があんだろ？",
+    "en": "What? Quit standing there in silence. You wanted something from me, right?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/idle/2/t",
+    "ja": "こうやって何にもねえ時間ってのが私はしんどいんだよなせっかちなのかね。",
+    "en": "Times like this when nothing's happening are hard for me. Maybe I'm just impatient."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/morning/0/t",
+    "ja": "なんだよ、やたら早起きじゃねえか。",
+    "en": "Whoa, you're up early."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/morning/1/t",
+    "ja": "お、なんでこんな早起きなんだ？怪しいなあ、あたしに隠し事できると思うなよ。",
+    "en": "Oh, why are you up so early? Sounds fishy. Don't think you can hide things from me."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/newyear/0/t",
+    "ja": "新年だとさとりあえずうまいもん食ってのんびりしようぜ。",
+    "en": "It's the new year, apparently. Let's eat something good and take it easy."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/night/0/t",
+    "ja": "もうこんな時間か。夜道には気をつけろよ。",
+    "en": "It's that late already? Watch yourself out there after dark."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/night/1/t",
+    "ja": "えらく頑張ってな。ほどほどにしとけよ。明日が辛くなるぞ。",
+    "en": "You're really giving it your all. Take it easy or you'll pay for it tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/noon/0/t",
+    "ja": "昼飯か。とりあえず商業街の安い出店をぶらつこうぜ。",
+    "en": "Lunch, huh? Let's go check out the cheap stalls in the shopping district."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/noon/1/t",
+    "ja": "せめて飯はたらふく食えよ。食うに困ってからじゃ遅えんだから。",
+    "en": "At least eat your fill. By the time there's no food to be had, it's too late."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/touch/0/t",
+    "ja": "野球の練習は楽じゃねーけど、めきめき上手くなってく面白さはあんな。こうなりゃ鍛えまくった必殺の球で、ラインハルトに吠え面かかしてやるよ！",
+    "en": "Baseball practice isn't easy, but getting better this fast is fun. I'll keep working on my killer pitch until I wipe that grin off Reinhard's face!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/touch/1/t",
+    "ja": "最初は呆れたけど、この勝負服、気分が引き締まって悪くねーな。見た目に気持ちを乗っけて、ボロ勝ちしてやろうぜ！",
+    "en": "I rolled my eyes at first, but this uniform actually gets me fired up. Let's look like we mean it and beat them by a mile!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/touch/2/t",
+    "ja": "野球をするには、まず仲間集めからか。私のツテはロム爺と、あとロム爺だな。悪いかよ！知り合いがいねえんだ！",
+    "en": "To play baseball, I need to get a team together first. My contacts are Old Man Rom and, uh, Old Man Rom. So what? I don't know anybody else!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/touch/3/t",
+    "ja": "とっととこんな生活とおさらばしてえけど、簡単に抜け出せるなら苦労しねえよ。",
+    "en": "I'd love to leave this life behind right now. If getting out were easy, I'd have done it already."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/touch/4/t",
+    "ja": "そんな稼いでどうすんのかって、私には私の計画があんだよ。",
+    "en": "What am I gonna do with all that money? I've got plans of my own."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/touch/5/t",
+    "ja": "頭なでんな！ガキ扱いしてんじゃねえっての！噛むぞ！",
+    "en": "Quit patting my head! I'm no kid! I'll bite you!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/touch/6/t",
+    "ja": "王都の路地裏は、あたしの庭みてぇなもんだ。日銭稼いでるだけのご同業と一緒にすんなよ。",
+    "en": "The back alleys of the capital are my backyard. Don't lump me in with every other thief scraping by."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/touch/7/t",
+    "ja": "貧民街を出るのが、あたし一人でいいんならそんなに難しくねえだろうよ。ま、それじゃ足りねえから大変なんだけど。",
+    "en": "Leaving the slums wouldn't be that hard if it was only me. But that wouldn't be enough, so here we are."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_sports01/valentine/0/t",
+    "ja": "バレンタイン？なんで私が菓子やらなきゃならねえんだよ逆ならともかく。",
+    "en": "Valentine's? Why do I have to give anybody sweets? It ought to be the other way around."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/birthday/0/t",
+    "ja": "あ、あたしの誕生日？女もんよく覚えてんな。",
+    "en": "Oh, my birthday? Wow, you actually remembered."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/christmas/0/t",
+    "ja": "へへへ、聞いてるぜ。今日は贈り物だの何だのがもらえる日らしいじゃねえか。もったいぶらねえで出せよ。",
+    "en": "Hehehe, I heard all about it. Today's when you get presents and stuff, right? Don't keep me waiting. Hand it over."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/idle/0/t",
+    "ja": "ぼーっとしてっけど大丈夫か？強く生きろよ。",
+    "en": "You're staring into space. You all right? Hang in there, okay?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/idle/1/t",
+    "ja": "なんだよ。黙ってねーでなんか言えって。あたしに用があんだろ？",
+    "en": "What? Quit standing there in silence. You wanted something from me, right?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/idle/2/t",
+    "ja": "こうやって何にもねえ時間ってのが私はしんどいんだよなせっかちなのかね。",
+    "en": "Times like this when nothing's happening are hard for me. Maybe I'm just impatient."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/morning/0/t",
+    "ja": "なんだよ、やたら早起きじゃねえか。",
+    "en": "Whoa, you're up early."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/morning/1/t",
+    "ja": "お、なんでこんな早起きなんだ？怪しいなあ、あたしに隠し事できると思うなよ。",
+    "en": "Oh, why are you up so early? Sounds fishy. Don't think you can hide things from me."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/newyear/0/t",
+    "ja": "新年だとさとりあえずうまいもん食ってのんびりしようぜ。",
+    "en": "It's the new year, apparently. Let's eat something good and take it easy."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/night/0/t",
+    "ja": "もうこんな時間か。夜道には気をつけろよ。",
+    "en": "It's that late already? Watch yourself out there after dark."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/night/1/t",
+    "ja": "えらく頑張ってな。ほどほどにしとけよ。明日が辛くなるぞ。",
+    "en": "You're really giving it your all. Take it easy or you'll pay for it tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/noon/0/t",
+    "ja": "昼飯か。とりあえず商業街の安い出店をぶらつこうぜ。",
+    "en": "Lunch, huh? Let's go check out the cheap stalls in the shopping district."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/noon/1/t",
+    "ja": "せめて飯はたらふく食えよ。食うに困ってからじゃ遅えんだから。",
+    "en": "At least eat your fill. By the time there's no food to be had, it's too late."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/touch/0/t",
+    "ja": "なんて言っていいのかわかんねえ服だな。勇ましいっつうわけでもねえし。かわいいのか？これが。",
+    "en": "I'm not sure what to make of these clothes. They don't exactly look fierce. Are they supposed to be cute?"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/touch/1/t",
+    "ja": "なんだよその目！あたしが可愛い子猫にでも見えんのか？噛むぞ！",
+    "en": "What's with that look? You think I look like some cute little kitten? I'll bite you!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/touch/2/t",
+    "ja": "ラインハルトの野郎、執事服がやけに似合ってんの。堅苦しい騎士なんてやめて、転職したほうがいいんじゃねえのか？",
+    "en": "That butler outfit suits Reinhard way too well. Maybe he ought to quit being a stuffy knight and go into a different line of work."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/touch/3/t",
+    "ja": "とっととこんな生活とおさらばしてえけど、簡単に抜け出せるなら苦労しねえよ。",
+    "en": "I'd love to leave this life behind right now. If getting out were easy, I'd have done it already."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/touch/4/t",
+    "ja": "そんな稼いでどうすんのかって、私には私の計画があんだよ。",
+    "en": "What am I gonna do with all that money? I've got plans of my own."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/touch/5/t",
+    "ja": "頭なでんな！ガキ扱いしてんじゃねえっての！噛むぞ！",
+    "en": "Quit patting my head! I'm no kid! I'll bite you!"
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/touch/6/t",
+    "ja": "王都の路地裏は、あたしの庭みてぇなもんだ。日銭稼いでるだけのご同業と一緒にすんなよ。",
+    "en": "The back alleys of the capital are my backyard. Don't lump me in with every other thief scraping by."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/touch/7/t",
+    "ja": "貧民街を出るのが、あたし一人でいいんならそんなに難しくねえだろうよ。ま、それじゃ足りねえから大変なんだけど。",
+    "en": "Leaving the slums wouldn't be that hard if it was only me. But that wouldn't be enough, so here we are."
+  },
+  {
+    "id": "data/home_voices.json/models/felt_tigeryear01/valentine/0/t",
+    "ja": "バレンタイン？なんで私が菓子やらなきゃならねえんだよ逆ならともかく。",
+    "en": "Valentine's? Why do I have to give anybody sweets? It ought to be the other way around."
+  }
+]

@@ -1,0 +1,857 @@
+[
+  {
+    "id": "section/914018/line/1/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914018/line/1/msg_text",
+    "ja": "はぁっ――",
+    "en": "Hah!"
+  },
+  {
+    "id": "section/914018/line/10/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914018/line/10/msg_text",
+    "ja": "申し訳ありません、アナスタシア様。\n舵をお任せしてもよろしいでしょうか？",
+    "en": "Forgive me, Lady Anastasia. May I leave you at the helm?"
+  },
+  {
+    "id": "section/914018/line/11/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914018/line/11/msg_text",
+    "ja": "今のまま、動かないように\n持っていていただければ大丈夫ですので",
+    "en": "Simply hold it steady as it is, and we'll be fine."
+  },
+  {
+    "id": "section/914018/line/12/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914018/line/12/msg_text",
+    "ja": "ええよ。ウチの騎士の力、\n存分に見せてや",
+    "en": "Of course. Show them what my knight can do."
+  },
+  {
+    "id": "section/914018/line/13/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914018/line/13/msg_text",
+    "ja": "仰せのままに",
+    "en": "As you wish."
+  },
+  {
+    "id": "section/914018/line/14/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914018/line/14/msg_text",
+    "ja": "――イア、クア、イク！",
+    "en": "Ia, Qua, Ik!"
+  },
+  {
+    "id": "section/914018/line/15/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914018/line/15/msg_text",
+    "ja": "――アロ、イン、ネス！",
+    "en": "Aro, In, Ness!"
+  },
+  {
+    "id": "section/914018/line/16/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914018/line/16/msg_text",
+    "ja": "虹の極光を見るがいい",
+    "en": "Behold the aurora of the rainbow."
+  },
+  {
+    "id": "section/914018/line/17/msg_text",
+    "ja": "使役する六つの準精霊の輝きが、\nユリウスの剣に集まり、夜陰を払った。",
+    "en": "The light of the six quasi spirits gathered in Julius's sword and swept away the night's darkness."
+  },
+  {
+    "id": "section/914018/line/18/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914018/line/18/msg_text",
+    "ja": "――アル・クラウゼリア！",
+    "en": "Al Clauseria!"
+  },
+  {
+    "id": "section/914018/line/19/msg_text",
+    "ja": "剣閃に乗って飛翔する虹色の光の渦が、\n迫りくるホロゥたちを一掃する！",
+    "en": "A whirl of rainbow light flew from his blade in a flash, sweeping away the approaching Hollows!"
+  },
+  {
+    "id": "section/914018/line/2/msg_text",
+    "ja": "エミリアとパックの氷魔法が、\nホロゥたちを打ち倒していく。",
+    "en": "Emilia and Puck cut down one Hollow after another with ice magic."
+  },
+  {
+    "id": "section/914018/line/20/msg_character",
+    "ja": "ホロゥたち",
+    "en": "Hollows"
+  },
+  {
+    "id": "section/914018/line/20/msg_text",
+    "ja": "ああああああーっ！",
+    "en": "AaaaaaAAAH!"
+  },
+  {
+    "id": "section/914018/line/21/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914018/line/21/msg_text",
+    "ja": "お見事。剣の振りが、\n前にも増して鋭くなったんやない？",
+    "en": "Beautifully done. That swing's even sharper than it used to be, isn't it?"
+  },
+  {
+    "id": "section/914018/line/22/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914018/line/22/msg_text",
+    "ja": "お褒めにあずかり光栄です。\nしかし、まだ安心するのは早いかと――",
+    "en": "I'm honored by your praise. But I think it is too soon to relax..."
+  },
+  {
+    "id": "section/914018/line/23/msg_text",
+    "ja": "一行の前方に並んだホロゥ船団から、\n一斉に魔石砲が放たれる。",
+    "en": "The Hollow ships arrayed before the group fired their magic stone cannons in unison."
+  },
+  {
+    "id": "section/914018/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/24/msg_text",
+    "ja": "うおおおお、マジかよ！",
+    "en": "Whoa! Are you serious?!"
+  },
+  {
+    "id": "section/914018/line/25/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914018/line/25/msg_text",
+    "ja": "かなり旧式の魔石砲だな。おそらく\n『亜人戦争』よりもはるか以前のものだろう。",
+    "en": "Those cannons are of an old design. They probably date to well before the Demi-Human War."
+  },
+  {
+    "id": "section/914018/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/26/msg_text",
+    "ja": "そんな冷静な分析をしている状況か！？",
+    "en": "Is this really the time for a calm analysis?!"
+  },
+  {
+    "id": "section/914018/line/27/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914018/line/27/msg_text",
+    "ja": "私の目に映る以上、\nこの程度ならば問題ない――！",
+    "en": "As long as I can see them, this much is no trouble!"
+  },
+  {
+    "id": "section/914018/line/28/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914018/line/28/msg_text",
+    "ja": "はぁっ――！",
+    "en": "Hah!"
+  },
+  {
+    "id": "section/914018/line/29/msg_text",
+    "ja": "徒手のクルシュが腕を振るった瞬間\n船に迫っていた無数の砲弾は\n風の刃によって両断され、宙空で爆散した。",
+    "en": "Crusch swept her bare arm. Blades of wind split the barrage of cannonballs in two before they could reach the ship, and they burst in the air."
+  },
+  {
+    "id": "section/914018/line/3/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914018/line/3/msg_text",
+    "ja": "これなら、ラムたちでも対処は可能ね。\n――エル・フーラ",
+    "en": "Ram can handle them if that's all it takes. El Fura!"
+  },
+  {
+    "id": "section/914018/line/30/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914018/line/30/msg_text",
+    "ja": "出たー、百人一太刀！　きゃーん、\nクルシュ様ってばカッコよすぎますぅ〜！",
+    "en": "There it is, the One Blow, One Hundred Felled! Eee! Lady Crusch, you're just too cool!"
+  },
+  {
+    "id": "section/914018/line/31/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914018/line/31/msg_text",
+    "ja": "ひ、姫さん！\nこっちにもきてるぜ！",
+    "en": "P-Princess! They're heading for us too!"
+  },
+  {
+    "id": "section/914018/line/32/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914018/line/32/msg_text",
+    "ja": "あの程度でやいやい騒ぐでない",
+    "en": "Don't make a racket over that trifling thing."
+  },
+  {
+    "id": "section/914018/line/33/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914018/line/33/msg_text",
+    "ja": "妾の炎は焼きたいものを焼き、\n燃やしたいものを燃やし尽くす",
+    "en": "My flames burn what I wish to burn and consume what I wish to see consumed."
+  },
+  {
+    "id": "section/914018/line/34/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914018/line/34/msg_text",
+    "ja": "当然、ホロゥとて例外ではない――",
+    "en": "Hollows are no exception, of course."
+  },
+  {
+    "id": "section/914018/line/35/msg_text",
+    "ja": "プリシラたちの乗る船に迫っていた\n無数の砲弾は突如発火し、\n目標に到達する前に全て燃え尽きる。",
+    "en": "The cannonballs bearing down on Priscilla's ship abruptly caught fire and burned away before they reached their target."
+  },
+  {
+    "id": "section/914018/line/36/msg_text",
+    "ja": "すると、大瀑布には再び、くぐもった\nホロゥたちの呻き声が響き渡った。",
+    "en": "The muffled groans of the Hollows once more echoed across the Great Waterfall."
+  },
+  {
+    "id": "section/914018/line/37/msg_character",
+    "ja": "ホロゥたちの声",
+    "en": "Hollows' Voices"
+  },
+  {
+    "id": "section/914018/line/37/msg_text",
+    "ja": "おおおおおおーっ！",
+    "en": "OoooooOOOHH!"
+  },
+  {
+    "id": "section/914018/line/38/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914018/line/38/msg_text",
+    "ja": "なんだか、怒ってるみてーだな……",
+    "en": "They sound kinda mad..."
+  },
+  {
+    "id": "section/914018/line/39/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914018/line/39/msg_text",
+    "ja": "って、やべーぞ！　あいつら、\n今度は船ごと突っ込んでくる気だ！",
+    "en": "Oh crap! This time they're coming at us ships and all!"
+  },
+  {
+    "id": "section/914018/line/4/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914018/line/4/msg_text",
+    "ja": "はい、メイドとしてエミリア様ばかりに\n任せるわけにはいきません\n――エル・ヒューマ！",
+    "en": "Indeed. As her maids, we can't leave everything to Lady Emilia. El Huma!"
+  },
+  {
+    "id": "section/914018/line/40/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914018/line/40/msg_text",
+    "ja": "フェルト様、少し下がっていただいて\nよろしいでしょうか？",
+    "en": "Lady Felt, would you step back a little?"
+  },
+  {
+    "id": "section/914018/line/41/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914018/line/41/msg_text",
+    "ja": "どうすんだよ――",
+    "en": "What are you gonna do...?"
+  },
+  {
+    "id": "section/914018/line/42/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914018/line/42/msg_text",
+    "ja": "ちょうど、先ほど集めた平たい石が\n残っていましたので――",
+    "en": "I happen to have a flat stone left from those I picked up earlier."
+  },
+  {
+    "id": "section/914018/line/43/msg_text",
+    "ja": "そして、スバルたちは目撃した。",
+    "en": "Then Subaru and his friends saw it."
+  },
+  {
+    "id": "section/914018/line/44/msg_text",
+    "ja": "プリシラたちの船を飛び出した\nたった一つの石が、光を纏いながら",
+    "en": "A single stone flew from Priscilla's ship, wreathed in light."
+  },
+  {
+    "id": "section/914018/line/45/msg_text",
+    "ja": "水面を跳ねて、向かいくるホロゥ船団を\n次々に貫いていく様を。",
+    "en": "It skipped across the water and tore through one oncoming Hollow ship after another."
+  },
+  {
+    "id": "section/914018/line/46/msg_character",
+    "ja": "ホロゥたちの声",
+    "en": "Hollows' Voices"
+  },
+  {
+    "id": "section/914018/line/46/msg_text",
+    "ja": "ああああああーっ！",
+    "en": "AaaaaaAAAH!"
+  },
+  {
+    "id": "section/914018/line/47/msg_text",
+    "ja": "船腹に風穴を開けられたホロゥ船は\n沈没していくが、水面を跳ねる\n石の勢いはとどまることを知らない。",
+    "en": "The Hollow ships sank with holes in their hulls, but the skipping stone showed no sign of slowing down."
+  },
+  {
+    "id": "section/914018/line/48/msg_text",
+    "ja": "まるでそれ自体が\n意思を持っているかのごとく蛇行し、\nホロゥ船団を壊滅へと追い込んでいく。",
+    "en": "It zigzagged as if it had a will of its own, laying waste to the Hollow fleet."
+  },
+  {
+    "id": "section/914018/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/49/msg_text",
+    "ja": "な、何だ……何が起こってるんだ……！？",
+    "en": "Wh-what...?! What's going on?!"
+  },
+  {
+    "id": "section/914018/line/5/msg_character",
+    "ja": "ホロゥたち",
+    "en": "Hollows"
+  },
+  {
+    "id": "section/914018/line/5/msg_text",
+    "ja": "ああああああーっ！",
+    "en": "AaaaaaAAAH!"
+  },
+  {
+    "id": "section/914018/line/50/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914018/line/50/msg_text",
+    "ja": "何が起こってるかはわからにゃいけど、\n誰がやったのかだけは\n確認するまでもなさそうだよネ……",
+    "en": "I don't know what's happening, but I think we can guess who did it, meow."
+  },
+  {
+    "id": "section/914018/line/51/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/914018/line/51/msg_text",
+    "ja": "あの水面を跳ねている光の正体だけど、\nたぶんただの石みたいだよー",
+    "en": "As for that light skipping across the water, I think it's just a stone."
+  },
+  {
+    "id": "section/914018/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/52/msg_text",
+    "ja": "石！？　じゃあ、あの水面の跳ね方は\nもしかして……水切りってこと！？",
+    "en": "A stone?! That bouncing... Are you telling me he's skipping stones?!"
+  },
+  {
+    "id": "section/914018/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/53/msg_text",
+    "ja": "物理攻撃は効かないんじゃないのかよ！？",
+    "en": "I thought physical attacks didn't work?!"
+  },
+  {
+    "id": "section/914018/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/54/msg_text",
+    "ja": "ってか、なんで水切りの石が\n急旋回して敵の船を追尾してんの！？\nおかしいだろ！？",
+    "en": "And why is a skipping stone making sharp turns to chase enemy ships?! That's not how it works!"
+  },
+  {
+    "id": "section/914018/line/55/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914018/line/55/msg_text",
+    "ja": "どうやら、ラインハルトの投げた石に微精霊\nが宿り、魔法と同じ効果を生んでいるようだ\nまったく、彼らしい手法だよ",
+    "en": "It seems lesser spirits have taken up residence in the stone Reinhard threw, giving it the same effect as magic. A very Reinhard solution."
+  },
+  {
+    "id": "section/914018/line/56/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914018/line/56/msg_text",
+    "ja": "まぁ、ラインハルトのやることだし？\nスバルきゅんの尺度でいちいち\n突っ込んでたら、きりがないと思うよ？",
+    "en": "It's Reinhard, after all. If you question everything he does by your standards, Subaru, you'll be here all night."
+  },
+  {
+    "id": "section/914018/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/57/msg_text",
+    "ja": "おかしいのはあっち！！\n俺の尺度はたぶん正常だよ！",
+    "en": "He's the one who's weird! My standards are probably normal!"
+  },
+  {
+    "id": "section/914018/line/58/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914018/line/58/msg_text",
+    "ja": "なーんて、兄弟が喚いてる声が\n聞こえてきそうだぜ",
+    "en": "I can almost hear Bro shouting something like that right now."
+  },
+  {
+    "id": "section/914018/line/59/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914018/line/59/msg_text",
+    "ja": "なるほどな……水切りも極めれば\nかような有様になるのか",
+    "en": "I see. So that's what skipping stones looks like when you master it."
+  },
+  {
+    "id": "section/914018/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/6/msg_text",
+    "ja": "よっしゃ！　こいつら魔法耐性は低いぞ。\nこれなら――",
+    "en": "All right! These guys have low magic resistance. At this rate—"
+  },
+  {
+    "id": "section/914018/line/60/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914018/line/60/msg_text",
+    "ja": "『剣聖』よ、なかなかに\n痛快な見世物であったぞ",
+    "en": "Sword Saint, that was quite an entertaining spectacle."
+  },
+  {
+    "id": "section/914018/line/61/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914018/line/61/msg_text",
+    "ja": "けど、一隻だけ残ってるぜ。\nあれはどういうことだ？",
+    "en": "Still one ship left, though. What's the deal with that?"
+  },
+  {
+    "id": "section/914018/line/62/msg_text",
+    "ja": "アルの言葉通り、ラインハルトの攻撃を\n免れたホロゥ船が、一隻だけあった。",
+    "en": "As Al said, a single Hollow ship had escaped Reinhard's attack."
+  },
+  {
+    "id": "section/914018/line/63/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914018/line/63/msg_text",
+    "ja": "アルよ。妾の道化を自称するならば、\nもう少しそのない頭を使ってから\n囁ることとせよ",
+    "en": "Al, if you call yourself my jester, put that empty head of yours to a little more use before you speak."
+  },
+  {
+    "id": "section/914018/line/64/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914018/line/64/msg_text",
+    "ja": "あの船だけは攻撃に参加しておらず、\n他の船に守られるように隠れていた",
+    "en": "That ship alone took no part in the attack. It hid behind the others as though they were shielding it."
+  },
+  {
+    "id": "section/914018/line/65/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914018/line/65/msg_text",
+    "ja": "つまり、あそこにいるのが親玉よ。\n大方、このホロゥ船騒ぎを起こした\n元凶であろうな",
+    "en": "That means whoever's in charge is over there. Most likely the one who started this whole Hollow ship business."
+  },
+  {
+    "id": "section/914018/line/66/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914018/line/66/msg_text",
+    "ja": "目的は調査だもんな。倒しただけだと\nまた出てくるかもしれねーわけだし",
+    "en": "We're here to investigate, anyway. If we only take them down, they might just come back."
+  },
+  {
+    "id": "section/914018/line/67/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914018/line/67/msg_text",
+    "ja": "アル、あの船の横に着けよ。\n無粋な歓迎の礼をせねばなるまい？",
+    "en": "Al, bring us alongside that vessel. We owe them thanks for that boorish welcome, do we not?"
+  },
+  {
+    "id": "section/914018/line/68/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914018/line/68/msg_text",
+    "ja": "あいあいさー！",
+    "en": "Aye aye, ma'am!"
+  },
+  {
+    "id": "section/914018/line/69/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914018/line/69/msg_text",
+    "ja": "バーリエル家の船が前に出ました。\nあの船に乗り込むようです",
+    "en": "The Barielle ship has moved ahead. They seem to be boarding that vessel."
+  },
+  {
+    "id": "section/914018/line/7/msg_character",
+    "ja": "ホロゥたち",
+    "en": "Hollows"
+  },
+  {
+    "id": "section/914018/line/7/msg_text",
+    "ja": "おおおおおおーっ！",
+    "en": "OoooooOOOHH!"
+  },
+  {
+    "id": "section/914018/line/70/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914018/line/70/msg_text",
+    "ja": "よし、我々もいこう。ここで後れを取っては\nカルステン家の名が廃るというものだ",
+    "en": "Very well. We go too. House Karsten can't afford to fall behind here."
+  },
+  {
+    "id": "section/914018/line/71/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914018/line/71/msg_text",
+    "ja": "あのホロゥ船に、乗るの……？",
+    "en": "We're going aboard that Hollow ship?"
+  },
+  {
+    "id": "section/914018/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/72/msg_text",
+    "ja": "大丈夫だよ、エミリアたん！\nエミリアたんだってホロゥを倒せるって\nわかったんだし、ビビることないって！",
+    "en": "It's all right, Emilia-tan! You know you can beat the Hollows yourself now. Nothing to be scared of!"
+  },
+  {
+    "id": "section/914018/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/73/msg_text",
+    "ja": "まぁ、もし仮に怖いことがあれば、\nいつでも――",
+    "en": "Well, if you do happen to get scared, you can always..."
+  },
+  {
+    "id": "section/914018/line/74/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/914018/line/74/msg_text",
+    "ja": "いつでもボクの肉球を\nふにふにしていいからね",
+    "en": "You can always squeeze my paw pads."
+  },
+  {
+    "id": "section/914018/line/75/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914018/line/75/msg_text",
+    "ja": "ふふ、ありがとう、パック",
+    "en": "Hee hee. Thank you, Puck."
+  },
+  {
+    "id": "section/914018/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/76/msg_text",
+    "ja": "ぬああああっ！",
+    "en": "Gaaaaah!"
+  },
+  {
+    "id": "section/914018/line/77/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914018/line/77/msg_text",
+    "ja": "スバルもありがとう。怖がってばっかり\nいちゃダメよね。私、頑張る！",
+    "en": "Thank you too, Subaru. I can't just be afraid all the time. I'll do my best!"
+  },
+  {
+    "id": "section/914018/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/78/msg_text",
+    "ja": "エミリアたん……！",
+    "en": "Emilia-tan...!"
+  },
+  {
+    "id": "section/914018/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/79/msg_text",
+    "ja": "よっしゃあ！　ホロゥ共が、\nいくらでもこいやぁっ！",
+    "en": "All right! Come at me, Hollows! All of you!"
+  },
+  {
+    "id": "section/914018/line/8/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914018/line/8/msg_text",
+    "ja": "でも、きりがないわね",
+    "en": "But there's no end to them."
+  },
+  {
+    "id": "section/914018/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/80/msg_text",
+    "ja": "この地獄執事スバルが、\n強制成仏させてやるぜ！",
+    "en": "Subaru the Hell Butler is gonna make you rest in peace whether you like it or not!"
+  },
+  {
+    "id": "section/914018/line/81/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914018/line/81/msg_text",
+    "ja": "うーん、ちょっと\n何を言ってるのかわからない……",
+    "en": "Um, I don't quite know what you're talking about..."
+  },
+  {
+    "id": "section/914018/line/81476/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/81476/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/914018/line/82/msg_text",
+    "ja": "――ホロゥ船団を退けた\n五つの王選候補陣営。",
+    "en": "The five Royal Selection camps drove the Hollow fleet back."
+  },
+  {
+    "id": "section/914018/line/83/msg_text",
+    "ja": "しかし、大瀑布に現れたホロゥ船団の正体は\n未だ定かでない――。",
+    "en": "And yet no one had discovered the true nature of the fleet that appeared at the Great Waterfall."
+  },
+  {
+    "id": "section/914018/line/84/msg_text",
+    "ja": "風雲急を告げる夏のバカンス！\n後半へ続く！",
+    "en": "Summer vacation has taken a sudden turn! To be continued in the second half!"
+  },
+  {
+    "id": "section/914018/line/85/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914018/line/85/msg_text",
+    "ja": "あ、ナツキくん、\n盛り上がってるところ悪いんやけど",
+    "en": "Oh, Mr. Natsuki. Sorry to interrupt the excitement..."
+  },
+  {
+    "id": "section/914018/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/86/msg_text",
+    "ja": "あ、何でしょうか",
+    "en": "Oh, yes? What is it?"
+  },
+  {
+    "id": "section/914018/line/87/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914018/line/87/msg_text",
+    "ja": "いや、これ。\n忘れんうちに渡しとこ思ってな",
+    "en": "Here. I'd better give you this before I forget."
+  },
+  {
+    "id": "section/914018/line/88/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914018/line/88/msg_text",
+    "ja": "――請　求　書",
+    "en": "The bill."
+  },
+  {
+    "id": "section/914018/line/89/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914018/line/89/msg_text",
+    "ja": "さっき、レムさんの鉄球が、\nウチの船の甲板にめり込んだ分の修繕費用や、",
+    "en": "It's for repairing the deck where Rem's iron ball got stuck earlier."
+  },
+  {
+    "id": "section/914018/line/9/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914018/line/9/msg_text",
+    "ja": "すごい数です……！",
+    "en": "There are so many...!"
+  },
+  {
+    "id": "section/914018/line/90/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914018/line/90/msg_text",
+    "ja": "――よろしゅうな",
+    "en": "Much obliged."
+  },
+  {
+    "id": "section/914018/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914018/line/91/msg_text",
+    "ja": "は、はい……",
+    "en": "Y-yes, ma'am..."
+  },
+  {
+    "id": "section/914018/name",
+    "ja": "第8話-2　ホロゥバスターズ・2",
+    "en": "Episode 8-2 · Hollow Busters, Part 2"
+  },
+  {
+    "id": "section/914018/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/914018/summary",
+    "ja": "第8話-2　ホロゥバスターズ・2",
+    "en": "Episode 8-2 · Hollow Busters, Part 2"
+  }
+]

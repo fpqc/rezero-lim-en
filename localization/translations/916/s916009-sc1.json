@@ -1,0 +1,612 @@
+[
+  {
+    "id": "section/916009/line/1/msg_text",
+    "ja": "――旅路の果て、魔王城に辿り着いたエミリ\nア一行は、パフーパ結晶を手に魔王城へ乗り\n込もうとするが……",
+    "en": "At the end of their journey, Emilia and her party reach the Demon King's Castle. They prepare to storm it with the Pahupa Crystal in hand, but..."
+  },
+  {
+    "id": "section/916009/line/10/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916009/line/10/msg_text",
+    "ja": "バルス、忘れていないでしょうね。\n魔王城に何がいるのか",
+    "en": "You haven't forgotten what's at the Demon King's Castle, Barusu."
+  },
+  {
+    "id": "section/916009/line/100007/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916009/line/100007/msg_text",
+    "ja": "魔王様はそんな油断はしないわ。\n口を慎みなさい、バルス",
+    "en": "The Demon King would never be so careless. Watch what you say, Barusu."
+  },
+  {
+    "id": "section/916009/line/100008/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/100008/msg_text",
+    "ja": "心が魔王陣営にいってねぇか！？",
+    "en": "Whose side are you on, anyway?!"
+  },
+  {
+    "id": "section/916009/line/100009/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916009/line/100009/msg_text",
+    "ja": "気をつけなさいと言っているのよ",
+    "en": "I'm telling you to be careful."
+  },
+  {
+    "id": "section/916009/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/11/msg_text",
+    "ja": "白鯨、だろ",
+    "en": "The White Whale, right?"
+  },
+  {
+    "id": "section/916009/line/12/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916009/line/12/msg_text",
+    "ja": "そう。かつて魔王に挑んだ勇者たちは、\n白鯨を越えられずに倒れていったの",
+    "en": "Correct. Heroes who challenged the Demon King in the past fell because they couldn't get past it."
+  },
+  {
+    "id": "section/916009/line/13/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916009/line/13/msg_text",
+    "ja": "霧の魔獣だってクルシュさんは言ってたわね",
+    "en": "Lady Crusch said it was the Mabeast of the Mist, didn't she?"
+  },
+  {
+    "id": "section/916009/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/14/msg_text",
+    "ja": "ああ。霧が出てきたら気をつけてくれ。\n絶対に皆から離れちゃダメだ",
+    "en": "Yeah. Be careful if it gets foggy. Don't get separated from the others, no matter what."
+  },
+  {
+    "id": "section/916009/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/15/msg_text",
+    "ja": "あと、障壁を越えたとしても、どこから\n入ればいいんだ？　城門閉まってるぞ",
+    "en": "Also, even if we get past the barrier, where do we get in? The main gate's shut."
+  },
+  {
+    "id": "section/916009/line/16/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916009/line/16/msg_text",
+    "ja": "その横に小さい勝手口があるわ。\n四天王なら出入り自由よ",
+    "en": "There's a small side door next to it. The Four Generals come and go as they please."
+  },
+  {
+    "id": "section/916009/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/17/msg_text",
+    "ja": "思ったより利便性重視してんな！？",
+    "en": "That's a surprisingly convenient layout!"
+  },
+  {
+    "id": "section/916009/line/18/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916009/line/18/msg_text",
+    "ja": "つまり、障壁さえ越えれば\n魔王城の中には入れるわけね",
+    "en": "So if we get through the barrier, we can get into the Demon King's Castle."
+  },
+  {
+    "id": "section/916009/line/19/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916009/line/19/msg_text",
+    "ja": "はい",
+    "en": "Yes."
+  },
+  {
+    "id": "section/916009/line/2/msg_text",
+    "ja": "――荒野・夜",
+    "en": "Wasteland, Night"
+  },
+  {
+    "id": "section/916009/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/20/msg_text",
+    "ja": "じゃ、ルグニカシティのときみたいに、\nこっそりいこうぜ",
+    "en": "Then let's sneak in, like we did at Lugunica City."
+  },
+  {
+    "id": "section/916009/line/21/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916009/line/21/msg_text",
+    "ja": "そうね、接近に気づかれたら\n何をされるかわからないもの",
+    "en": "That's right. Who knows what they'll do if they notice us coming?"
+  },
+  {
+    "id": "section/916009/line/22/msg_character",
+    "ja": "魔王",
+    "en": "Demon King"
+  },
+  {
+    "id": "section/916009/line/22/msg_text",
+    "ja": "――いえいえ。すでに気づいているので、\n堂々とお挑みください",
+    "en": "Oh, no need. I've already noticed you, so feel free to challenge me openly."
+  },
+  {
+    "id": "section/916009/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/23/msg_text",
+    "ja": "なっ！？",
+    "en": "What?!"
+  },
+  {
+    "id": "section/916009/line/24/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916009/line/24/msg_text",
+    "ja": "この声は――",
+    "en": "That voice..."
+  },
+  {
+    "id": "section/916009/line/25/msg_character",
+    "ja": "魔王",
+    "en": "Demon King"
+  },
+  {
+    "id": "section/916009/line/25/msg_text",
+    "ja": "よくぞここまで辿り着きましたね。\n勇者エミリア様",
+    "en": "Well done making it this far, Lady Emilia, our illustrious Hero."
+  },
+  {
+    "id": "section/916009/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/26/msg_text",
+    "ja": "魔王！",
+    "en": "The Demon King!"
+  },
+  {
+    "id": "section/916009/line/27/msg_character",
+    "ja": "魔王",
+    "en": "Demon King"
+  },
+  {
+    "id": "section/916009/line/27/msg_text",
+    "ja": "各地で暴れる四天王を止め、\nこの魔王城まで辿り着くとは",
+    "en": "You've stopped the Four Generals in their rampages and come all the way to my castle."
+  },
+  {
+    "id": "section/916009/line/28/msg_character",
+    "ja": "魔王",
+    "en": "Demon King"
+  },
+  {
+    "id": "section/916009/line/28/msg_text",
+    "ja": "称賛に値します。\nずいぶんと力を付けたようですね",
+    "en": "You deserve to be commended. It seems you've grown quite strong."
+  },
+  {
+    "id": "section/916009/line/29/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916009/line/29/msg_text",
+    "ja": "――ええ、あなたを倒すために、\n皆でここまで頑張ってきたの",
+    "en": "That's right. We've all worked hard to get this far and defeat you."
+  },
+  {
+    "id": "section/916009/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/3/msg_text",
+    "ja": "あれが魔王城か。\n周りをドームみたいに囲ってるのが障壁だな",
+    "en": "That's the Demon King's Castle. The thing going around it like a dome is the barrier."
+  },
+  {
+    "id": "section/916009/line/30/msg_character",
+    "ja": "魔王",
+    "en": "Demon King"
+  },
+  {
+    "id": "section/916009/line/30/msg_text",
+    "ja": "なるほど。しかし悲しいですね。\nその頑張りが、ここで潰えてしまうのだから、",
+    "en": "I see. How sad, then, that all that effort comes to nothing here."
+  },
+  {
+    "id": "section/916009/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/31/msg_text",
+    "ja": "余裕ぶってられんのも今のうちだ！",
+    "en": "You won't be so smug for long!"
+  },
+  {
+    "id": "section/916009/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/32/msg_text",
+    "ja": "俺たちが城の中に入れねぇって思うなら\n大間違いだからな！",
+    "en": "If you think we can't get into your castle, you've got another thing coming!"
+  },
+  {
+    "id": "section/916009/line/33/msg_character",
+    "ja": "魔王",
+    "en": "Demon King"
+  },
+  {
+    "id": "section/916009/line/33/msg_text",
+    "ja": "報告は受けているよ、ナツキ・スバル。\nよもや君がまた。\nこの地を踏むことになろうとはね",
+    "en": "I've had reports, Subaru Natsuki. I never imagined you'd set foot here again."
+  },
+  {
+    "id": "section/916009/line/34/msg_character",
+    "ja": "魔王",
+    "en": "Demon King"
+  },
+  {
+    "id": "section/916009/line/34/msg_text",
+    "ja": "四天王を倒し、\nパフーパ結晶を手に入れたようだね",
+    "en": "It seems you've defeated the Four Generals and acquired the Pahupa Crystal."
+  },
+  {
+    "id": "section/916009/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/35/msg_text",
+    "ja": "知ってやがったのか。\nそのわりにはずいぶん平然としてんな",
+    "en": "So you knew. You're taking it awfully calmly."
+  },
+  {
+    "id": "section/916009/line/36/msg_character",
+    "ja": "魔王",
+    "en": "Demon King"
+  },
+  {
+    "id": "section/916009/line/36/msg_text",
+    "ja": "もちろんだとも。なにせ魔王軍には\nとっておきの守護者がいるからね",
+    "en": "Of course. The Demon King's army has a very special guardian, you see."
+  },
+  {
+    "id": "section/916009/line/37/msg_character",
+    "ja": "魔王",
+    "en": "Demon King"
+  },
+  {
+    "id": "section/916009/line/37/msg_text",
+    "ja": "おっと、頃合いだね。\n食いしん坊はもう我慢ができないようだ",
+    "en": "Oh, right on time. It seems our little glutton can't wait any longer."
+  },
+  {
+    "id": "section/916009/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/38/msg_text",
+    "ja": "――なんだこれ",
+    "en": "What's this?"
+  },
+  {
+    "id": "section/916009/line/39/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916009/line/39/msg_text",
+    "ja": "魔法陣！？",
+    "en": "A magic circle?!"
+  },
+  {
+    "id": "section/916009/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/4/msg_text",
+    "ja": "見た感じ、周囲に魔獣はいなさそうだ",
+    "en": "I don't see any mabeasts around it."
+  },
+  {
+    "id": "section/916009/line/40/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916009/line/40/msg_text",
+    "ja": "転移の魔法です！\nここから離れ――",
+    "en": "It's teleportation magic! Get away from..."
+  },
+  {
+    "id": "section/916009/line/41/msg_character",
+    "ja": "魔王",
+    "en": "Demon King"
+  },
+  {
+    "id": "section/916009/line/41/msg_text",
+    "ja": "さあ、勇者エミリアたちよ。\nこれを乗り越えられるかな",
+    "en": "Come, Hero Emilia and friends. Can you overcome this?"
+  },
+  {
+    "id": "section/916009/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/42/msg_text",
+    "ja": "つつつ……どこだ、ここは",
+    "en": "Ow, ow, ow... Where are we?"
+  },
+  {
+    "id": "section/916009/line/43/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916009/line/43/msg_text",
+    "ja": "魔王城の近く、みたいね",
+    "en": "Near the Demon King's Castle, I think."
+  },
+  {
+    "id": "section/916009/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/44/msg_text",
+    "ja": "なんでわざわざこんな場所に――",
+    "en": "Why go out of his way to bring us here...?"
+  },
+  {
+    "id": "section/916009/line/44638/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/44638/msg_text",
+    "ja": "――――",
+    "en": "...!"
+  },
+  {
+    "id": "section/916009/line/45/msg_character",
+    "ja": "猫の魔獣",
+    "en": "Cat Mabeast"
+  },
+  {
+    "id": "section/916009/line/45/msg_text",
+    "ja": "もふぁー！",
+    "en": "Mrrrow!"
+  },
+  {
+    "id": "section/916009/line/46/msg_text",
+    "ja": "まじゅうの　たいぐん　が　あらわれた！！",
+    "en": "A horde of mabeasts appeared!!"
+  },
+  {
+    "id": "section/916009/line/47/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916009/line/47/msg_text",
+    "ja": "ウルガルム、猫の魔獣、木の魔獣、\nいっぱいいます！",
+    "en": "Wolgarms, cat mabeasts, tree mabeasts... There are so many!"
+  },
+  {
+    "id": "section/916009/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/48/msg_text",
+    "ja": "モンスターハウスじゃねえか。\n数の暴力ぶつけてきやがって！",
+    "en": "It's a monster house! They're trying to drown us in numbers!"
+  },
+  {
+    "id": "section/916009/line/49/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916009/line/49/msg_text",
+    "ja": "罠の中に飛ばされたということね",
+    "en": "So he sent us straight into a trap."
+  },
+  {
+    "id": "section/916009/line/5/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916009/line/5/msg_text",
+    "ja": "ラインハルトが倒したのが\n全部だったのかしら",
+    "en": "Could Reinhard have beaten all of them?"
+  },
+  {
+    "id": "section/916009/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/50/msg_text",
+    "ja": "けど、今まで倒してきた魔獣たちだ。\nぶっ飛ばして、奥にある障壁を破るぞ！",
+    "en": "We've beaten these mabeasts before. Let's knock them down and break the barrier behind them!"
+  },
+  {
+    "id": "section/916009/line/51/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916009/line/51/msg_text",
+    "ja": "ええ、こんなところで\n足止めなんて受けていられないわ！",
+    "en": "Yes! We can't let them hold us up here!"
+  },
+  {
+    "id": "section/916009/line/52/msg_character",
+    "ja": "ラムレム",
+    "en": "Ram & Rem"
+  },
+  {
+    "id": "section/916009/line/52/msg_text",
+    "ja": "はい！",
+    "en": "Yes!"
+  },
+  {
+    "id": "section/916009/line/58298/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/58298/msg_text",
+    "ja": "――――ッ！",
+    "en": "...!"
+  },
+  {
+    "id": "section/916009/line/6/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916009/line/6/msg_text",
+    "ja": "いえ、城には魔獣が無尽蔵にいるはずです。\nこんなに見張りが少ないわけはないのですが、",
+    "en": "No, there should be an endless supply of mabeasts at the castle. There ought to be more guards than this..."
+  },
+  {
+    "id": "section/916009/line/6/option/0/msg_quote",
+    "ja": "罠が仕掛けられててもおかしくないな",
+    "en": "It wouldn't surprise me if they set a trap."
+  },
+  {
+    "id": "section/916009/line/6/option/0/msg_quote_subject",
+    "ja": "罠か",
+    "en": "A trap?"
+  },
+  {
+    "id": "section/916009/line/6/option/1/msg_quote",
+    "ja": "結界があるから城に入れないって\nタカをくくってるのかもな",
+    "en": "Maybe they're so sure the barrier will keep us out that they aren't worried about us."
+  },
+  {
+    "id": "section/916009/line/6/option/1/msg_quote_subject",
+    "ja": "油断か",
+    "en": "Overconfidence?"
+  },
+  {
+    "id": "section/916009/line/62120/msg_character",
+    "ja": "木の魔獣",
+    "en": "Tree Mabeast"
+  },
+  {
+    "id": "section/916009/line/62120/msg_text",
+    "ja": "――――ッ！",
+    "en": "...!"
+  },
+  {
+    "id": "section/916009/line/7/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916009/line/7/msg_text",
+    "ja": "そうですね、どこかに\n魔獣が伏せているかもしれません",
+    "en": "That's true. Mabeasts might be lying in wait somewhere."
+  },
+  {
+    "id": "section/916009/line/78525/msg_character",
+    "ja": "ウルガルム",
+    "en": "Wolgarm"
+  },
+  {
+    "id": "section/916009/line/78525/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/916009/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916009/line/8/msg_text",
+    "ja": "なんにせよ、用心するに越したことはねぇな",
+    "en": "Whatever it is, it can't hurt to be careful."
+  },
+  {
+    "id": "section/916009/line/9/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916009/line/9/msg_text",
+    "ja": "ええ、心がけておきなさい。それと――",
+    "en": "Yes. Keep that in mind. And..."
+  },
+  {
+    "id": "section/916009/name",
+    "ja": "第22話 魔王城を護る者",
+    "en": "Episode 22: Guardian of the Demon King's Castle"
+  },
+  {
+    "id": "section/916009/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/916009/summary",
+    "ja": "第22話 魔王城を護る者",
+    "en": "Episode 22: Guardian of the Demon King's Castle"
+  }
+]

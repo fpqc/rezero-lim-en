@@ -1,0 +1,807 @@
+[
+  {
+    "id": "data/home_voices.json/models/wilhelm01/aprilfool/0/t",
+    "ja": "憎き仇を打ち果たすため、この身はすでに投げ打っている。と申し上げたら、冗談に聞こえますかな？",
+    "en": "I have already cast my life aside to bring down the enemy I despise. Would it sound like a joke if I told you so?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/aprilfool/1/t",
+    "ja": "憎き仇を打ち果たすため、この身はすでに投げ打っている。と申し上げたら、冗談に聞こえますかな？",
+    "en": "I have already cast my life aside to bring down the enemy I despise. Would it sound like a joke if I told you so?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/birthday/0/t",
+    "ja": "誕生日。重ねた月日を思い、決意を新たにするばかりと申し上げるほかありますまい。",
+    "en": "My birthday. I can only reflect on the years I have lived and renew my resolve."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/birthday/1/t",
+    "ja": "誕生日。重ねた月日を思い、決意を新たにするばかりと申し上げるほかありますまい。",
+    "en": "My birthday. I can only reflect on the years I have lived and renew my resolve."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/christmas/0/t",
+    "ja": "誰かを思い、その誰かのために贈り物を思案するのは良いことです。",
+    "en": "It is a good thing to think of someone and consider what gift would bring them joy."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/christmas/1/t",
+    "ja": "誰かを思い、その誰かのために贈り物を思案するのは良いことです。",
+    "en": "It is a good thing to think of someone and consider what gift would bring them joy."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/halloween/0/t",
+    "ja": "お菓子で退散してくれるなら、それはずいぶんと可愛らしいホローでしょうな。",
+    "en": "If sweets are enough to send them away, they must be quite adorable Hollows."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/halloween/1/t",
+    "ja": "お菓子で退散してくれるなら、それはずいぶんと可愛らしいホローでしょうな。",
+    "en": "If sweets are enough to send them away, they must be quite adorable Hollows."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/idle/0/t",
+    "ja": "いささかお疲れの様子ですな。今日はここまでとしますか。",
+    "en": "You look a little tired. Shall we end here for today?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/idle/1/t",
+    "ja": "敵を目の前にして、逡巡するのは感心できません。戦え！",
+    "en": "I can't commend hesitation with an enemy before you. Fight!"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/idle/2/t",
+    "ja": "迷っておられるなら、しばし立ち止まって考えてみるのもよいかと。若者には未来があるのですから。",
+    "en": "If you are uncertain, you might do well to stop and think a while. The young have a future ahead of them."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/idle/3/t",
+    "ja": "いささかお疲れの様子ですな。今日はここまでとしますか。",
+    "en": "You look a little tired. Shall we end here for today?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/idle/4/t",
+    "ja": "そろそろ終わりにいたしますかな先ほどより身が入らぬご様子。",
+    "en": "Shall we finish soon? You don't seem as absorbed as you were earlier."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/idle/5/t",
+    "ja": "見たところ、いささかお疲れのようですな。戦いに備え、ゆっくりとお休みになってください。",
+    "en": "You appear a little tired. Please rest well, so you are ready for the next fight."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/morning/0/t",
+    "ja": "おはようございます。何、格別早起きというわけではありません。長年の習慣のようなものです。",
+    "en": "Good morning. I wouldn't call myself an especially early riser. It is more a habit of many years."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/morning/1/t",
+    "ja": "朝早くから熱心ですな。じっとしていられない、そんなところでしょうか。",
+    "en": "So diligent, so early in the day. I suppose you can't bear to sit still."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/morning/2/t",
+    "ja": "おはようございます。何、格別早起きというわけではありません。長年の習慣のようなものです。",
+    "en": "Good morning. I wouldn't call myself an especially early riser. It is more a habit of many years."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/morning/3/t",
+    "ja": "朝早くから熱心ですな。じっとしていられない、そんなところでしょうか。",
+    "en": "So diligent, so early in the day. I suppose you can't bear to sit still."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/newyear/0/t",
+    "ja": "無為のうちにまた一つ年を迎えてしまったようですな。",
+    "en": "It would seem another year has come around while I stood idle."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/newyear/1/t",
+    "ja": "無為のうちにまた一つ年を迎えてしまったようですな。",
+    "en": "It would seem another year has come around while I stood idle."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/newyeareve/0/t",
+    "ja": "今年は実り多い年だったと思い返しております来年こそ本懐を遂げんものと。",
+    "en": "Looking back, I believe it was a fruitful year. Next year, I mean to accomplish what I've long sought."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/newyeareve/1/t",
+    "ja": "今年は実り多い年だったと思い返しております来年こそ本懐を遂げんものと。",
+    "en": "Looking back, I believe it was a fruitful year. Next year, I mean to accomplish what I've long sought."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/night/0/t",
+    "ja": "夜も更けた頃ですな。ふと、月を見ると思い出します。月を切ると、そう意気込んでいた馬鹿な時代があっただと。",
+    "en": "It is late. The moon reminds me that there was a foolish time when I meant to cut it in two."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/night/1/t",
+    "ja": "夜遅くまで熱心なことです。その足掻く姿勢が最後の一手を分ける。まだ私も学ばせていただくことが多いですな。",
+    "en": "Working so diligently this late. It is that determination to struggle on that decides the final move. I still have much to learn from you."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/night/2/t",
+    "ja": "夜も更けた頃ですな。ふと、月を見ると思い出します。月を切ると、そう意気込んでいた馬鹿な時代があっただと。",
+    "en": "It is late. The moon reminds me that there was a foolish time when I meant to cut it in two."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/night/3/t",
+    "ja": "夜遅くまで熱心なことです。その足掻く姿勢が最後の一手を分ける。まだ私も学ばせていただくことが多いですな。",
+    "en": "Working so diligently this late. It is that determination to struggle on that decides the final move. I still have much to learn from you."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/noon/0/t",
+    "ja": "いつの間にかこんな時間ですか時間の流れは早いものです食事にしましょう。",
+    "en": "It's this late already? Time goes by quickly. Shall we eat?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/noon/1/t",
+    "ja": "焦ったところで何かを掴んで急に強くなるということもありますまい適度に休まれるが肝要かと。",
+    "en": "Hurrying will not make a lesson sink in or bring strength all at once. I would advise you to rest from time to time."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/noon/2/t",
+    "ja": "いつの間にかこんな時間ですか時間の流れは早いものです食事にしましょう。",
+    "en": "It's this late already? Time goes by quickly. Shall we eat?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/noon/3/t",
+    "ja": "焦ったところで何かを掴んで急に強くなるということもありますまい適度に休まれるが肝要かと。",
+    "en": "Hurrying will not make a lesson sink in or bring strength all at once. I would advise you to rest from time to time."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/present/0/t",
+    "ja": "あなたに何か届いているようですな。",
+    "en": "Something appears to have arrived for you."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/present/1/t",
+    "ja": "あなたに何か届いているようですな。",
+    "en": "Something appears to have arrived for you."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/setsubun/0/t",
+    "ja": "鬼を相手に斬り合った経験はありません亜人戦争の頃も鬼は内戦に加わらなかったいたならさぞ手強かったことでしょう。",
+    "en": "I've never crossed swords with an oni. Even in the Demi-Human War, they did not join the civil strife. They would have been formidable if they had."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/setsubun/1/t",
+    "ja": "鬼を相手に斬り合った経験はありません亜人戦争の頃も鬼は内戦に加わらなかったいたならさぞ手強かったことでしょう。",
+    "en": "I've never crossed swords with an oni. Even in the Demi-Human War, they did not join the civil strife. They would have been formidable if they had."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/tanabata/0/t",
+    "ja": "引き離された恋人同士が再会する日、ですか？いかなる残酷な運命が二人を分かつのか、考えただけで身が凍る。",
+    "en": "A day for parted lovers to meet again? The mere thought of what cruel fate would separate them chills me."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/tanabata/1/t",
+    "ja": "引き離された恋人同士が再会する日、ですか？いかなる残酷な運命が二人を分かつのか、考えただけで身が凍る。",
+    "en": "A day for parted lovers to meet again? The mere thought of what cruel fate would separate them chills me."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/touch/0/t",
+    "ja": "剣を振り続けるそれ以外何一つできない司祭の身なれば。",
+    "en": "I shall keep wielding my sword. It's all a man of my small talents knows how to do."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/touch/1/t",
+    "ja": "このような格好ですが、お茶を入れることもままなりません。どうにも期待に沿えず申し訳ない。",
+    "en": "Though I may be dressed this way, I can scarcely brew a cup of tea. I am sorry to disappoint you."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/touch/10/t",
+    "ja": "妻は花をめでるのが好きな女性でしたそうして花をめでる妻を横から眺めているのが私は好きだった。",
+    "en": "My wife loved to admire flowers. I loved standing to one side and watching her do it."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/touch/11/t",
+    "ja": "私の妻が世界で一番美しい。それは誰にも否定できない事実ですよ。",
+    "en": "My wife is the most beautiful woman in the world. No one can deny that fact."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/touch/12/t",
+    "ja": "戦うと決めたのであれば、全身全霊で戦いなさい。敗北に至る能書など忘れ、生きている限り戦え！戦え！戦え！",
+    "en": "If you have chosen to fight, then fight with all your heart and soul. Forget every excuse that leads to defeat. As long as you live, fight! Fight! Fight!"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/touch/13/t",
+    "ja": "剣を振り始めた頃は、剣のことなどあまり考えておりませんでした。ただ、ひたすらに妻のことを考えて。",
+    "en": "When I first took up the sword, I thought very little about the sword itself. I thought only of my wife."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/touch/14/t",
+    "ja": "ええ、妻を愛しております。何よりも、誰よりも。どれほど時間が過ぎようとも。",
+    "en": "Yes, I love my wife. More than anything and anyone, however much time passes."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/touch/15/t",
+    "ja": "無心でいようと、雑念まみれであろうと、最後に相手を斬った者が勝ちである点は動きますまい。",
+    "en": "Whether your mind is empty or full of distractions, the last person to cut down the other is the victor. That much will not change."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/touch/2/t",
+    "ja": "妻は花をめでるのが好きな女性でしたそうして花をめでる妻を横から眺めているのが私は好きだった。",
+    "en": "My wife loved to admire flowers. I loved standing to one side and watching her do it."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/touch/3/t",
+    "ja": "私の妻が世界で一番美しい。それは誰にも否定できない事実ですよ。",
+    "en": "My wife is the most beautiful woman in the world. No one can deny that fact."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/touch/4/t",
+    "ja": "戦うと決めたのであれば、全身全霊で戦いなさい。敗北に至る能書など忘れ、生きている限り戦え！戦え！戦え！",
+    "en": "If you have chosen to fight, then fight with all your heart and soul. Forget every excuse that leads to defeat. As long as you live, fight! Fight! Fight!"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/touch/5/t",
+    "ja": "剣を振り始めた頃は、剣のことなどあまり考えておりませんでした。ただ、ひたすらに妻のことを考えて。",
+    "en": "When I first took up the sword, I thought very little about the sword itself. I thought only of my wife."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/touch/6/t",
+    "ja": "以前までのあなたと比べれば、今のあなたの方がずっと私には転がしく思えます。",
+    "en": "Compared to who you were before, I find the person you are now much more heartening."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/touch/7/t",
+    "ja": "感謝をこの身が今日まで生きながらえてきた意味を果たせたのはあなたのおかげです故に感謝を。",
+    "en": "My thanks. It is because of you that I was able to fulfill the purpose for which I've lived this long. For that, I thank you."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/touch/8/t",
+    "ja": "剣を振り続けるそれ以外何一つできない司祭の身なれば。",
+    "en": "I shall keep wielding my sword. It's all a man of my small talents knows how to do."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/touch/9/t",
+    "ja": "このような格好ですが、お茶を入れることもままなりません。どうにも期待に沿えず申し訳ない。",
+    "en": "Though I may be dressed this way, I can scarcely brew a cup of tea. I am sorry to disappoint you."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/valentine/0/t",
+    "ja": "婦女子から男子へ贈り物を？ふむ。妻なら喜んで加わりそうな催しですな。",
+    "en": "Women give gifts to men? Hmm. It sounds like an occasion my wife would gladly join."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/valentine/1/t",
+    "ja": "婦女子から男子へ贈り物を？ふむ。妻なら喜んで加わりそうな催しですな。",
+    "en": "Women give gifts to men? Hmm. It sounds like an occasion my wife would gladly join."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/whiteday/0/t",
+    "ja": "改めて、妻へ花を贈るのも悪くないかもしれませんな。",
+    "en": "Perhaps it would be good to bring my wife flowers again."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm01/whiteday/1/t",
+    "ja": "改めて、妻へ花を贈るのも悪くないかもしれませんな。",
+    "en": "Perhaps it would be good to bring my wife flowers again."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/birthday/0/t",
+    "ja": "この年になっても、生まれた日を祝ってくれる者がいるというのは、それだけで嬉しいものでありますな。",
+    "en": "Even at my age, simply having someone celebrate the day I was born is a joy."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/christmas/0/t",
+    "ja": "良き行いをした者に良き報いがある日と伺いましたであればきっと良き報いが訪れることでしょう。",
+    "en": "I hear this is a day when those who have done good are rewarded. If so, I'm sure a reward will find you."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/idle/0/t",
+    "ja": "今は休まれるのがよろしいかと。見張りの任は私が受けたまわりますゆえ。",
+    "en": "You would do well to rest now. I shall take the watch."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/idle/1/t",
+    "ja": "そうして静かに状況を俯瞰されるのも、今は賢明な策ですな。",
+    "en": "It may be wise at present to stay quiet and take stock of the situation in full."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/idle/2/t",
+    "ja": "ここは安全です。肩の力を抜いて、心身を休めるのがよろしいかと。",
+    "en": "We are safe here. I suggest you ease your shoulders and let your mind and body rest."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/morning/0/t",
+    "ja": "おはようございます。早速ですが、本日の行動指針を決めるといたしましょう。",
+    "en": "Good morning. Without delay, shall we decide what course to take today?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/morning/1/t",
+    "ja": "朝早くからの見回り、頭が下がりますな。体だなしに、この老骨とぼっけんなど交えてみますか。",
+    "en": "Patrolling so early is admirable. Would you cross wooden swords with these old bones to warm up?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/newyear/0/t",
+    "ja": "新たな年が、あなたにとって昨年よりも良きものでありますよう、僭越ながらお祈り申し上げております。",
+    "en": "If I may, I pray the new year will be better for you than the last."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/night/0/t",
+    "ja": "そろそろ日が沈みます。我々も休憩といたしましょう。兵士には休息も必要です。",
+    "en": "The sun will set soon. Let us rest. Soldiers need rest as well."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/night/1/t",
+    "ja": "夜の間の警戒はお任せくださいなに、私は片目を開けたままでも眠れますので、ご心配なく。",
+    "en": "Leave the night's watch to me. I can sleep with one eye open, so you needn't worry."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/noon/0/t",
+    "ja": "戦場で食事を抜くのは勧められませんな。昼食は以降の活動の糧となりますゆえ。",
+    "en": "I cannot recommend skipping meals on a battlefield. Lunch is the fuel for whatever we do next."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/noon/1/t",
+    "ja": "昼食は私が用意するといたしましょう。ただ何分、タイの者たちに不評でしたので、あまり腕には期待なさらず。",
+    "en": "I shall prepare lunch, then. My company's men never thought much of my cooking, so please temper your expectations."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/touch/0/t",
+    "ja": "剣鬼などという過ぎた呼び名で呼ばれたこともありましたが、それは若かりし頃の無謀な証にすぎません。",
+    "en": "I've been called the Sword Devil, a name grander than I deserved. It was nothing more than a sign of my recklessness in my youth."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/touch/1/t",
+    "ja": "これからを生きる者のための糧となり、石杖となるのが、今も生き恥をさらす私の責務かもしれませんな。",
+    "en": "Perhaps the duty of an old man still alive to bear his shame is to offer sustenance and lay foundations for those whose lives lie ahead."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/touch/2/t",
+    "ja": "かつての私であれば、償いのため首の一つも差し出せたでしょう。ですがこの命、すでに私一人のものではないのです。",
+    "en": "Once, I could have offered my head in atonement. This life is no longer mine alone."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/touch/3/t",
+    "ja": "とっさのこととはいえ、私が偽名として名乗ったのを知ったら、彼は、グリムはどんな顔をするやら。",
+    "en": "I wonder what Grimm's face would look like if he learned I'd used his name, even if it came to me on the spur of the moment."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/touch/4/t",
+    "ja": "確かに。かつての私は、戦友や民衆を捨て、一人の少女を選んだ。悔やむことはあれど、私はたとえ過去に戻れても、同じ選択をするでしょう。",
+    "en": "It's true. Once I abandoned my comrades and the people and chose one young woman. As much as I regret, if I could go back, I would choose the same."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/touch/5/t",
+    "ja": "たとえその戦功を公にできないとしても、犬鬼タルコは間違いなく、亜人戦争における英雄でした。",
+    "en": "Though his deeds may never be made public, Tarco the Dog Devil was unquestionably a hero of the Demi-Human War."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/touch/6/t",
+    "ja": "無茶をし、迷惑をかけ続けてきた私です。年長の者となった席くらい果たさねば、かつての仲間に顔向けできますまい。",
+    "en": "I've acted recklessly and made trouble time and again. I could not look my old comrades in the eye if I shirked my duty now that I am the elder."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/touch/7/t",
+    "ja": "この命ある限り、戦い続けるだけのことです。もちろん、いたずらに命を投げ捨てるということではありません。",
+    "en": "For as long as I live, I shall fight on. Of course, that is no reason to throw my life away idly."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_kenkibanka01/valentine/0/t",
+    "ja": "妻からの贈り物を思い出す日ですな。果たして私は彼女に少しでも何かを返せていたのでしょうか。",
+    "en": "This day brings to mind the gifts my wife gave me. I wonder whether I ever managed to give her anything in return."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/aprilfool/0/t",
+    "ja": "憎き仇を打ち果たすため、この身はすでに投げ打っている。と申し上げたら、冗談に聞こえますかな？",
+    "en": "I have already cast my life aside to bring down the enemy I despise. Would it sound like a joke if I told you so?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/aprilfool/1/t",
+    "ja": "憎き仇を打ち果たすため、この身はすでに投げ打っている。と申し上げたら、冗談に聞こえますかな？",
+    "en": "I have already cast my life aside to bring down the enemy I despise. Would it sound like a joke if I told you so?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/birthday/0/t",
+    "ja": "誕生日。重ねた月日を思い、決意を新たにするばかりと申し上げるほかありますまい。",
+    "en": "My birthday. I can only reflect on the years I have lived and renew my resolve."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/birthday/1/t",
+    "ja": "誕生日。重ねた月日を思い、決意を新たにするばかりと申し上げるほかありますまい。",
+    "en": "My birthday. I can only reflect on the years I have lived and renew my resolve."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/christmas/0/t",
+    "ja": "誰かを思い、その誰かのために贈り物を思案するのは良いことです。",
+    "en": "It is a good thing to think of someone and consider what gift would bring them joy."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/christmas/1/t",
+    "ja": "誰かを思い、その誰かのために贈り物を思案するのは良いことです。",
+    "en": "It is a good thing to think of someone and consider what gift would bring them joy."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/halloween/0/t",
+    "ja": "お菓子で退散してくれるなら、それはずいぶんと可愛らしいホローでしょうな。",
+    "en": "If sweets are enough to send them away, they must be quite adorable Hollows."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/halloween/1/t",
+    "ja": "お菓子で退散してくれるなら、それはずいぶんと可愛らしいホローでしょうな。",
+    "en": "If sweets are enough to send them away, they must be quite adorable Hollows."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/idle/0/t",
+    "ja": "いささかお疲れの様子ですな。今日はここまでとしますか。",
+    "en": "You look a little tired. Shall we end here for today?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/idle/1/t",
+    "ja": "敵を目の前にして、逡巡するのは感心できません。戦え！",
+    "en": "I can't commend hesitation with an enemy before you. Fight!"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/idle/2/t",
+    "ja": "迷っておられるなら、しばし立ち止まって考えてみるのもよいかと。若者には未来があるのですから。",
+    "en": "If you are uncertain, you might do well to stop and think a while. The young have a future ahead of them."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/idle/3/t",
+    "ja": "いささかお疲れの様子ですな。今日はここまでとしますか。",
+    "en": "You look a little tired. Shall we end here for today?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/idle/4/t",
+    "ja": "そろそろ終わりにいたしますかな先ほどより身が入らぬご様子。",
+    "en": "Shall we finish soon? You don't seem as absorbed as you were earlier."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/idle/5/t",
+    "ja": "見たところ、いささかお疲れのようですな。戦いに備え、ゆっくりとお休みになってください。",
+    "en": "You appear a little tired. Please rest well, so you are ready for the next fight."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/morning/0/t",
+    "ja": "おはようございます。何、格別早起きというわけではありません。長年の習慣のようなものです。",
+    "en": "Good morning. I wouldn't call myself an especially early riser. It is more a habit of many years."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/morning/1/t",
+    "ja": "朝早くから熱心ですな。じっとしていられない、そんなところでしょうか。",
+    "en": "So diligent, so early in the day. I suppose you can't bear to sit still."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/morning/2/t",
+    "ja": "おはようございます。何、格別早起きというわけではありません。長年の習慣のようなものです。",
+    "en": "Good morning. I wouldn't call myself an especially early riser. It is more a habit of many years."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/morning/3/t",
+    "ja": "朝早くから熱心ですな。じっとしていられない、そんなところでしょうか。",
+    "en": "So diligent, so early in the day. I suppose you can't bear to sit still."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/newyear/0/t",
+    "ja": "無為のうちにまた一つ年を迎えてしまったようですな。",
+    "en": "It would seem another year has come around while I stood idle."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/newyear/1/t",
+    "ja": "無為のうちにまた一つ年を迎えてしまったようですな。",
+    "en": "It would seem another year has come around while I stood idle."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/newyeareve/0/t",
+    "ja": "今年は実り多い年だったと思い返しております来年こそ本懐を遂げんものと。",
+    "en": "Looking back, I believe it was a fruitful year. Next year, I mean to accomplish what I've long sought."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/newyeareve/1/t",
+    "ja": "今年は実り多い年だったと思い返しております来年こそ本懐を遂げんものと。",
+    "en": "Looking back, I believe it was a fruitful year. Next year, I mean to accomplish what I've long sought."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/night/0/t",
+    "ja": "夜も更けた頃ですな。ふと、月を見ると思い出します。月を切ると、そう意気込んでいた馬鹿な時代があっただと。",
+    "en": "It is late. The moon reminds me that there was a foolish time when I meant to cut it in two."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/night/1/t",
+    "ja": "夜遅くまで熱心なことです。その足掻く姿勢が最後の一手を分ける。まだ私も学ばせていただくことが多いですな。",
+    "en": "Working so diligently this late. It is that determination to struggle on that decides the final move. I still have much to learn from you."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/night/2/t",
+    "ja": "夜も更けた頃ですな。ふと、月を見ると思い出します。月を切ると、そう意気込んでいた馬鹿な時代があっただと。",
+    "en": "It is late. The moon reminds me that there was a foolish time when I meant to cut it in two."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/night/3/t",
+    "ja": "夜遅くまで熱心なことです。その足掻く姿勢が最後の一手を分ける。まだ私も学ばせていただくことが多いですな。",
+    "en": "Working so diligently this late. It is that determination to struggle on that decides the final move. I still have much to learn from you."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/noon/0/t",
+    "ja": "いつの間にかこんな時間ですか時間の流れは早いものです食事にしましょう。",
+    "en": "It's this late already? Time goes by quickly. Shall we eat?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/noon/1/t",
+    "ja": "焦ったところで何かを掴んで急に強くなるということもありますまい適度に休まれるが肝要かと。",
+    "en": "Hurrying will not make a lesson sink in or bring strength all at once. I would advise you to rest from time to time."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/noon/2/t",
+    "ja": "いつの間にかこんな時間ですか時間の流れは早いものです食事にしましょう。",
+    "en": "It's this late already? Time goes by quickly. Shall we eat?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/noon/3/t",
+    "ja": "焦ったところで何かを掴んで急に強くなるということもありますまい適度に休まれるが肝要かと。",
+    "en": "Hurrying will not make a lesson sink in or bring strength all at once. I would advise you to rest from time to time."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/present/0/t",
+    "ja": "あなたに何か届いているようですな。",
+    "en": "Something appears to have arrived for you."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/present/1/t",
+    "ja": "あなたに何か届いているようですな。",
+    "en": "Something appears to have arrived for you."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/setsubun/0/t",
+    "ja": "鬼を相手に斬り合った経験はありません亜人戦争の頃も鬼は内戦に加わらなかったいたならさぞ手強かったことでしょう。",
+    "en": "I've never crossed swords with an oni. Even in the Demi-Human War, they did not join the civil strife. They would have been formidable if they had."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/setsubun/1/t",
+    "ja": "鬼を相手に斬り合った経験はありません亜人戦争の頃も鬼は内戦に加わらなかったいたならさぞ手強かったことでしょう。",
+    "en": "I've never crossed swords with an oni. Even in the Demi-Human War, they did not join the civil strife. They would have been formidable if they had."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/tanabata/0/t",
+    "ja": "引き離された恋人同士が再会する日、ですか？いかなる残酷な運命が二人を分かつのか、考えただけで身が凍る。",
+    "en": "A day for parted lovers to meet again? The mere thought of what cruel fate would separate them chills me."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/tanabata/1/t",
+    "ja": "引き離された恋人同士が再会する日、ですか？いかなる残酷な運命が二人を分かつのか、考えただけで身が凍る。",
+    "en": "A day for parted lovers to meet again? The mere thought of what cruel fate would separate them chills me."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/touch/0/t",
+    "ja": "剣を振り続けるそれ以外何一つできない司祭の身なれば。",
+    "en": "I shall keep wielding my sword. It's all a man of my small talents knows how to do."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/touch/1/t",
+    "ja": "このような格好ですが、お茶を入れることもままなりません。どうにも期待に沿えず申し訳ない。",
+    "en": "Though I may be dressed this way, I can scarcely brew a cup of tea. I am sorry to disappoint you."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/touch/10/t",
+    "ja": "妻は花をめでるのが好きな女性でしたそうして花をめでる妻を横から眺めているのが私は好きだった。",
+    "en": "My wife loved to admire flowers. I loved standing to one side and watching her do it."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/touch/11/t",
+    "ja": "私の妻が世界で一番美しい。それは誰にも否定できない事実ですよ。",
+    "en": "My wife is the most beautiful woman in the world. No one can deny that fact."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/touch/12/t",
+    "ja": "戦うと決めたのであれば、全身全霊で戦いなさい。敗北に至る能書など忘れ、生きている限り戦え！戦え！戦え！",
+    "en": "If you have chosen to fight, then fight with all your heart and soul. Forget every excuse that leads to defeat. As long as you live, fight! Fight! Fight!"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/touch/13/t",
+    "ja": "剣を振り始めた頃は、剣のことなどあまり考えておりませんでした。ただ、ひたすらに妻のことを考えて。",
+    "en": "When I first took up the sword, I thought very little about the sword itself. I thought only of my wife."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/touch/14/t",
+    "ja": "ええ、妻を愛しております。何よりも、誰よりも。どれほど時間が過ぎようとも。",
+    "en": "Yes, I love my wife. More than anything and anyone, however much time passes."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/touch/15/t",
+    "ja": "無心でいようと、雑念まみれであろうと、最後に相手を斬った者が勝ちである点は動きますまい。",
+    "en": "Whether your mind is empty or full of distractions, the last person to cut down the other is the victor. That much will not change."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/touch/2/t",
+    "ja": "妻は花をめでるのが好きな女性でしたそうして花をめでる妻を横から眺めているのが私は好きだった。",
+    "en": "My wife loved to admire flowers. I loved standing to one side and watching her do it."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/touch/3/t",
+    "ja": "私の妻が世界で一番美しい。それは誰にも否定できない事実ですよ。",
+    "en": "My wife is the most beautiful woman in the world. No one can deny that fact."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/touch/4/t",
+    "ja": "戦うと決めたのであれば、全身全霊で戦いなさい。敗北に至る能書など忘れ、生きている限り戦え！戦え！戦え！",
+    "en": "If you have chosen to fight, then fight with all your heart and soul. Forget every excuse that leads to defeat. As long as you live, fight! Fight! Fight!"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/touch/5/t",
+    "ja": "剣を振り始めた頃は、剣のことなどあまり考えておりませんでした。ただ、ひたすらに妻のことを考えて。",
+    "en": "When I first took up the sword, I thought very little about the sword itself. I thought only of my wife."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/touch/6/t",
+    "ja": "以前までのあなたと比べれば、今のあなたの方がずっと私には転がしく思えます。",
+    "en": "Compared to who you were before, I find the person you are now much more heartening."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/touch/7/t",
+    "ja": "感謝をこの身が今日まで生きながらえてきた意味を果たせたのはあなたのおかげです故に感謝を。",
+    "en": "My thanks. It is because of you that I was able to fulfill the purpose for which I've lived this long. For that, I thank you."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/touch/8/t",
+    "ja": "剣を振り続けるそれ以外何一つできない司祭の身なれば。",
+    "en": "I shall keep wielding my sword. It's all a man of my small talents knows how to do."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/touch/9/t",
+    "ja": "このような格好ですが、お茶を入れることもままなりません。どうにも期待に沿えず申し訳ない。",
+    "en": "Though I may be dressed this way, I can scarcely brew a cup of tea. I am sorry to disappoint you."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/valentine/0/t",
+    "ja": "婦女子から男子へ贈り物を？ふむ。妻なら喜んで加わりそうな催しですな。",
+    "en": "Women give gifts to men? Hmm. It sounds like an occasion my wife would gladly join."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/valentine/1/t",
+    "ja": "婦女子から男子へ贈り物を？ふむ。妻なら喜んで加わりそうな催しですな。",
+    "en": "Women give gifts to men? Hmm. It sounds like an occasion my wife would gladly join."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/whiteday/0/t",
+    "ja": "改めて、妻へ花を贈るのも悪くないかもしれませんな。",
+    "en": "Perhaps it would be good to bring my wife flowers again."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_weapon02/whiteday/1/t",
+    "ja": "改めて、妻へ花を贈るのも悪くないかもしれませんな。",
+    "en": "Perhaps it would be good to bring my wife flowers again."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/aprilfool/0/t",
+    "ja": "誰かを守るために剣を振るなんて、体のいい嘘っぱちじゃなけりゃ、ただの思い込みだろうと思ってたかな。",
+    "en": "I used to think wielding a sword to protect someone was either a pretty little lie or a fancy people had put in their own heads."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/birthday/0/t",
+    "ja": "俺の誕生日、か。前にあの女に年齢を言い当てられた時は驚いたが。",
+    "en": "My birthday, huh. I was surprised when that woman guessed my age once."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/christmas/0/t",
+    "ja": "雪の季節に咲いてる花を探すのは難しそうだな。他のもので手を打ってもらえると思うか。",
+    "en": "It'll be hard to find flowers blooming in the snow. Do you think she'll settle for something else?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/halloween/0/t",
+    "ja": "本当に国中が化け物だらけになるなら、俺も剣の振るいがいがあったろうにな。",
+    "en": "If the whole country really filled up with monsters, I'd have something worthwhile to swing my sword at."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/idle/0/t",
+    "ja": "ボサッとしてても意味がない。走って剣を振って、結果を出すしかないだろうが。",
+    "en": "Standing around won't get you anywhere. Run, swing your sword, and get results. What else is there?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/idle/1/t",
+    "ja": "できないと、人に言うための理由を考えてるならやめておけ。どう取り繕っても言い訳は言い訳でしかない。",
+    "en": "If you're thinking up reasons to tell people you can't do it, don't bother. Dress it up all you like, an excuse is an excuse."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/idle/2/t",
+    "ja": "お前も花とか育てて、それをぼんやり見てる口か？まあ、前ほどそれをおかしいとは思わなくなったが。",
+    "en": "Do you grow flowers and just sit there looking at them, too? It doesn't seem as strange to me as it used to."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/morning/0/t",
+    "ja": "早朝は鍛錬に都合がいい。面倒な相手と顔を合わせることもない。",
+    "en": "Early morning is a good time to train. You don't have to see anyone troublesome."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/morning/1/t",
+    "ja": "あの女、今朝も俺より早く来ていたな。深夜よりマシだが、早朝だって危なくないわけじゃない。治安の悪い場所って、何度注意しても聞き上がらないぞ。",
+    "en": "That woman beat me here again this morning. Early morning's better than midnight, but it still isn't safe. No matter how often I tell her what kind of place this is, she won't listen."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/newyear/0/t",
+    "ja": "新しい年の目標。テレシアに聞かれたが何も思いつかん。剣を振って前へ進む。これまでと同じことだろう。",
+    "en": "A goal for the new year. Theresia asked me and I couldn't think of one. Swing my sword and keep moving forward. Same as always."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/newyeareve/0/t",
+    "ja": "年の終わりだが、過ぎたことを振り返るのはあまり気が乗らない。全ては、今この瞬間に何ができるか、だろう。",
+    "en": "It's the end of the year, but I don't feel like looking back. It all comes down to what you can do right now, doesn't it?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/night/0/t",
+    "ja": "明日も早いんだ。そろそろ休め。兵舎のベッドは安物だが、固い床で寝るよりよっぽどマシだからな。",
+    "en": "Tomorrow's another early start. Get some rest soon. The bunks in the barracks are cheap, but they're a sight better than the hard floor."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/night/1/t",
+    "ja": "夜一人になると、いろいろ思い返すことがある。戦場に咲いてたあの黄色い花を、俺はどうして踏まずに避けたんだ、とかな。",
+    "en": "When I'm alone at night, I think about all sorts of things. Like why I stepped around that yellow flower on the battlefield instead of treading on it."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/noon/0/t",
+    "ja": "昼は手早く済ませて、鍛錬に戻るつもりだ。サボることにいいことなど一つもない。",
+    "en": "I'll eat lunch quickly and get back to training. No good comes of slacking off."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/noon/1/t",
+    "ja": "日がな一日花を見て、風に吹かれて過ごすってのは、どういう酔狂なんだろうな。いや、あの女のことなんだが。",
+    "en": "What kind of eccentric spends the whole day watching flowers and letting the wind blow over her? Yes, I mean that woman."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/present/0/t",
+    "ja": "届け物だ。俺が戻るまでに見ておけ。",
+    "en": "A delivery. Check it before I get back."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/setsubun/0/t",
+    "ja": "鬼だろうが魔獣だろうが、それが敵ならば斬る。ただそれだけだ。",
+    "en": "Oni or mabeast, if it is my enemy, I cut it down. That's all."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/tanabata/0/t",
+    "ja": "男と女の年に一度の逢瀬か。それを邪魔する輩がいるなら、切り捨てるのもやぶさかじゃない。無粋は俺も気に食わん。",
+    "en": "A man and a woman get to meet only once a year? If someone gets in their way, I wouldn't mind cutting them down. I don't like a spoilsport either."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/touch/0/t",
+    "ja": "どこへ行くのかって？決まってるだろ。剣を振る。一日さぼれば取り返すのに三日かかる。",
+    "en": "Where am I going? What do you think? To swing my sword. Skip a day and it takes three to make it up."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/touch/1/t",
+    "ja": "剣を振ることと、剣を手入れすること、俺が毎日続けているのはそんなものだ。だが、それでいい。それだけでいい。",
+    "en": "Swing the sword, take care of the sword. That's about all I do every day. And that's fine. It's all I need."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/touch/2/t",
+    "ja": "俺は人が斬りたいわけじゃない。ただ、斬り合う価値のある相手と斬り結びたいだけだ。そのために、俺は剣を振り続けている。",
+    "en": "I don't want to go around cutting people down. I want to cross swords with an opponent worth facing. That's why I keep swinging."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/touch/3/t",
+    "ja": "一生懸命できない理由探しをする暇があったら、剣でぶった切った方がずっと早い。そう思うだろ。",
+    "en": "If you have time to look for all the reasons you can't give it your all, it'd be quicker to cut straight through with a sword. Don't you think?"
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/touch/4/t",
+    "ja": "なあ、女ってのはみんな花が好きなのか。いや、気になっただけだ。俺の知ってる女はやけに花にご執心なんでな。",
+    "en": "Hey, do all women like flowers? No, I was just wondering. A woman I know is awfully taken with them."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/touch/5/t",
+    "ja": "花女？違う、テレシアだ。あいつに言われてな、名前ぐらい覚えろと。別にわざと聞かなかったわけじゃないんだが。",
+    "en": "Flower Girl? No, Theresia. She told me to at least remember her name. It's not like I'd ignored it on purpose."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/touch/6/t",
+    "ja": "二人の兄貴はどっちも軟弱者でな、剣には疎い。その分賢かったから、いつも迷惑ばっかりかけてたよ。",
+    "en": "Both my older brothers are soft. They don't know much about swords. They're smart, though, which meant I was always causing them trouble."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/touch/7/t",
+    "ja": "グリムやらボルドーやら、隊の連中は鬱陶しい奴らばかりだ。俺みたいのに構うなんて、暇人ぞろいだな。",
+    "en": "Grimm, Bordeaux, the whole company's an annoying lot. Anyone who takes an interest in a man like me must have time on his hands."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/valentine/0/t",
+    "ja": "女が男に菓子を？いや、なんでもない。少し思い出したことがあるだけだ。",
+    "en": "Women give sweets to men? No, forget it. I just remembered something."
+  },
+  {
+    "id": "data/home_voices.json/models/wilhelm_young01/whiteday/0/t",
+    "ja": "女へ贈り物なんて柄じゃない。だから、摘んだ花を渡しておいた。野花の割には目を引いたからな。",
+    "en": "Giving a woman a present isn't like me. So I gave her a flower I'd picked. It caught my eye, even for a wildflower."
+  }
+]

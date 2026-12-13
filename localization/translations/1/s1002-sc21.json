@@ -1,0 +1,512 @@
+[
+  {
+    "id": "section/1002/line/342/msg_text",
+    "ja": "盗品蔵に急ぎたいスバルだが、位置につ\nいての記憶は曖昧だった。人通りの多い場所\nで、道を尋ねながら進んでいたところ……",
+    "en": "Subaru wants to hurry to the loot house, but his memory of its location is hazy. He’s making his way along a busy street, asking for directions, when…"
+  },
+  {
+    "id": "section/1002/line/343/msg_text",
+    "ja": "――王都の大通り・昼",
+    "en": "Royal Capital, Main Street — Day"
+  },
+  {
+    "id": "section/1002/line/344/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/344/msg_text",
+    "ja": "よし！\n道は大体わかった、あとは急ぐだけだ",
+    "en": "Okay! I’ve got a pretty good idea of the way. Now I just need to hurry."
+  },
+  {
+    "id": "section/1002/line/345/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/345/msg_text",
+    "ja": "待ってろよ、サテラ！",
+    "en": "Hang on, Satella!"
+  },
+  {
+    "id": "section/1002/line/346/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/1002/line/346/msg_text",
+    "ja": "きゃーっ！？",
+    "en": "Eek?!"
+  },
+  {
+    "id": "section/1002/line/347/msg_character",
+    "ja": "フェリちゃん",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1002/line/347/msg_text",
+    "ja": "いたた……も〜、なんなの！\nちゃんと前見て走らなきゃダメでしょ！",
+    "en": "Ow, ow… Heeey, what gives?! You have to look where you’re going when you run!"
+  },
+  {
+    "id": "section/1002/line/348/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/348/msg_text",
+    "ja": "悪ぃ！　急いでたもんで……痛っ。\nあー、クソ、今ので擦りむいちまったか……？",
+    "en": "Sorry! I was in a hurry… Ow. Ah, damn, did I scrape myself when I fell…?"
+  },
+  {
+    "id": "section/1002/line/349/msg_character",
+    "ja": "老紳士",
+    "en": "Elderly Gentleman"
+  },
+  {
+    "id": "section/1002/line/349/msg_text",
+    "ja": "勢いよく転ばれましたからな。\n大丈夫ですか？",
+    "en": "You did take quite a tumble. Are you all right?"
+  },
+  {
+    "id": "section/1002/line/350/msg_character",
+    "ja": "フェリちゃん",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1002/line/350/msg_text",
+    "ja": "ありゃ、ヴィル爺の言う通り、\n結構派手にやっちゃってるね",
+    "en": "Whoops. Old Man Wil’s right, you’ve really done a number on yourself."
+  },
+  {
+    "id": "section/1002/line/351/msg_character",
+    "ja": "ヴィル爺",
+    "en": "Old Man Wil"
+  },
+  {
+    "id": "section/1002/line/351/msg_text",
+    "ja": "……フェリス、治して差し上げては？",
+    "en": "…Ferris, might you heal him?"
+  },
+  {
+    "id": "section/1002/line/352/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1002/line/352/msg_text",
+    "ja": "ぶつかってきたのはこの子なのに……。\nもう、しょうがにゃいんだから。\nフェリちゃんが治したげるから見せて",
+    "en": "He’s the one who ran into me… Oh, all right, if I must. Let Ferris see, and I’ll fix you up."
+  },
+  {
+    "id": "section/1002/line/352/option/0/msg_quote",
+    "ja": "別にいいって。\nこんなの大したケガじゃねぇし",
+    "en": "Nah, it’s fine. It’s just a little scrape."
+  },
+  {
+    "id": "section/1002/line/352/option/0/msg_quote_subject",
+    "ja": "問題ない",
+    "en": "It’s nothing"
+  },
+  {
+    "id": "section/1002/line/352/option/1/msg_quote",
+    "ja": "大丈夫だって。\nそれに俺、本当に急いでるからさ",
+    "en": "I’m okay, really. Besides, I’m in a serious hurry."
+  },
+  {
+    "id": "section/1002/line/352/option/1/msg_quote_subject",
+    "ja": "時間がない",
+    "en": "There’s no time"
+  },
+  {
+    "id": "section/1002/line/353/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1002/line/353/msg_text",
+    "ja": "小さいケガでも甘く見にゃいの！\nほら、さっさと傷見せて",
+    "en": "Even little scrapes are nyothing to sneeze at! Now hurry up and show me."
+  },
+  {
+    "id": "section/1002/line/354/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/354/msg_text",
+    "ja": "おお……治癒魔法ってやつか！\nすげぇな、一瞬で治っちまった",
+    "en": "Whoa… So that’s healing magic! Amazing. It healed in a flash."
+  },
+  {
+    "id": "section/1002/line/355/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1002/line/355/msg_text",
+    "ja": "ふふ〜ん、まあね",
+    "en": "Hehe. Well, naturally."
+  },
+  {
+    "id": "section/1002/line/356/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/356/msg_text",
+    "ja": "って、あれ？　君、さっきの子じゃねぇか。\nちょうどよかった！\n貧民街って、こっちの方向で合ってるか？",
+    "en": "Wait, huh? You’re the kid from earlier. Perfect timing! Am I going the right way for the slums?"
+  },
+  {
+    "id": "section/1002/line/357/msg_character",
+    "ja": "ヴィル爺",
+    "en": "Old Man Wil"
+  },
+  {
+    "id": "section/1002/line/357/msg_text",
+    "ja": "おや、お知り合いでしたか",
+    "en": "Oh? You two are acquainted?"
+  },
+  {
+    "id": "section/1002/line/358/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1002/line/358/msg_text",
+    "ja": "んん〜？　どこかで会ったっけ？\nこんな目つきが悪いうえに変な服装の子、\n一度会ったら忘れにゃいと思うけど……",
+    "en": "Hmmm? Have we met somewhere? Mean eyes AND such strange clothes… I don’t think I’d furget meeting you."
+  },
+  {
+    "id": "section/1002/line/359/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/359/msg_text",
+    "ja": "え？　俺のこと覚えてない？\nまさか、人違い……は、俺の方こそしねぇよ\nな。こんだけ目立つ子相手に",
+    "en": "Huh? You don’t remember me? Maybe I’ve got the wrong… No, there’s no way I’d mix you up with anyone. You kinda stand out."
+  },
+  {
+    "id": "section/1002/line/360/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/360/msg_text",
+    "ja": "っと、いっけね！\nこんなことしてる場合じゃねぇ！",
+    "en": "Crap, what am I doing?! I don’t have time for this!"
+  },
+  {
+    "id": "section/1002/line/361/msg_character",
+    "ja": "ヴィル爺",
+    "en": "Old Man Wil"
+  },
+  {
+    "id": "section/1002/line/361/msg_text",
+    "ja": "貧民街へ向かわれるのであれば\nこの方角で間違ってはおりませんが……",
+    "en": "If you are bound for the slums, you are indeed heading in the right direction…"
+  },
+  {
+    "id": "section/1002/line/362/msg_character",
+    "ja": "ヴィル爺",
+    "en": "Old Man Wil"
+  },
+  {
+    "id": "section/1002/line/362/msg_text",
+    "ja": "しかし……",
+    "en": "However…"
+  },
+  {
+    "id": "section/1002/line/363/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1002/line/363/msg_text",
+    "ja": "その見た目に加えて、訳ありっぽい目的地。\nにゃんだか、怪しいネ",
+    "en": "Looking the way you do, and headed somewhere that sounds like trouble… Seems a little fishy to me."
+  },
+  {
+    "id": "section/1002/line/364/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1002/line/364/msg_text",
+    "ja": "おまけに、ずいぶん慌ててるみたいだけど、\n貧民街によほど大事な用でもあるのかな？",
+    "en": "You seem awfully flustered, too. Do you have some terribly important business in the slums?"
+  },
+  {
+    "id": "section/1002/line/364/option/0/msg_quote",
+    "ja": "ああ、そうなんだ！\n早くいかねぇとヤバいことになっちまう！",
+    "en": "Yeah, exactly! If I don’t get there fast, things are gonna get really bad!"
+  },
+  {
+    "id": "section/1002/line/364/option/0/msg_quote_subject",
+    "ja": "焦る",
+    "en": "Show your urgency"
+  },
+  {
+    "id": "section/1002/line/364/option/1/msg_quote",
+    "ja": "急がねぇとあの子の命が……",
+    "en": "If I don’t hurry, her life could be…"
+  },
+  {
+    "id": "section/1002/line/364/option/1/msg_quote_subject",
+    "ja": "危惧する",
+    "en": "Voice your fears"
+  },
+  {
+    "id": "section/1002/line/365/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1002/line/365/msg_text",
+    "ja": "えっ、ちょっと？　ホントにどしたの？",
+    "en": "Huh? Hold on. What’s really going on?"
+  },
+  {
+    "id": "section/1002/line/366/msg_character",
+    "ja": "ヴィル爺",
+    "en": "Old Man Wil"
+  },
+  {
+    "id": "section/1002/line/366/msg_text",
+    "ja": "ふむ、何やら深い事情がおありの様子。\n詳しく聞かせてはいただけませんかな？",
+    "en": "Hmm. There appears to be more to this than meets the eye. Would you be willing to tell us a little more?"
+  },
+  {
+    "id": "section/1002/line/367/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/367/msg_text",
+    "ja": "いやそれが、悠長に話してる余裕は\nないんですよ。急いで盗品蔵にいかないと、\n女の子が危ない目に遭ってるんだ！",
+    "en": "The thing is, I don’t have time to stand around talking. I’ve gotta get to the loot house fast. There’s a girl in danger!"
+  },
+  {
+    "id": "section/1002/line/368/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1002/line/368/msg_text",
+    "ja": "女の子が危ない目にって……ええ？\nまさか、君が助けにいく気にゃの？",
+    "en": "A girl’s in danger…? Huh? Don’t tell me YOU’RE going to save her?"
+  },
+  {
+    "id": "section/1002/line/369/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/369/msg_text",
+    "ja": "疑わしい気持ちになるのはわかるけど、\n本当のことなんだから仕方ねぇ。\nとにかく、それで急いでるんだよ！",
+    "en": "I get why you’re skeptical, but it’s the truth. Anyway, that’s why I’m in such a hurry!"
+  },
+  {
+    "id": "section/1002/line/370/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1002/line/370/msg_text",
+    "ja": "にゃんだか只事じゃない感じ？",
+    "en": "Sounds like something pretty serious, huh?"
+  },
+  {
+    "id": "section/1002/line/371/msg_character",
+    "ja": "ヴィル爺",
+    "en": "Old Man Wil"
+  },
+  {
+    "id": "section/1002/line/371/msg_text",
+    "ja": "急いでいると言われましたが、\n貧民街への道程もままならぬご様子。\nその盗品蔵の所在はご存知なのですか？",
+    "en": "You say you are in a hurry, but you seem uncertain even of the way to the slums. Do you know the location of this loot house?"
+  },
+  {
+    "id": "section/1002/line/372/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/372/msg_text",
+    "ja": "う……それは、記憶を頼りに……。\n貧民街の奥までいけば、\nそこに目的の場所があるはずなんだ！",
+    "en": "Uh… I’m going off my memory… If I go far enough into the slums, the place I’m looking for should be there!"
+  },
+  {
+    "id": "section/1002/line/373/msg_character",
+    "ja": "ヴィル爺",
+    "en": "Old Man Wil"
+  },
+  {
+    "id": "section/1002/line/373/msg_text",
+    "ja": "……ふむ",
+    "en": "…I see."
+  },
+  {
+    "id": "section/1002/line/374/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1002/line/374/msg_text",
+    "ja": "これまたずいぶんと大雑把だネ。\n時間がなくて正確な場所もわからないとか、\n頼りにゃいにもほどがあるよ",
+    "en": "That’s rather vague. No time to spare and you don’t even know exactly where you’re going? Doesn’t exactly inspire confidence, mew know."
+  },
+  {
+    "id": "section/1002/line/375/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/375/msg_text",
+    "ja": "わかっただろ？\nだからこそ、急がなくちゃならねぇ！",
+    "en": "You get it now, right? That’s exactly why I need to hurry!"
+  },
+  {
+    "id": "section/1002/line/376/msg_character",
+    "ja": "ヴィル爺",
+    "en": "Old Man Wil"
+  },
+  {
+    "id": "section/1002/line/376/msg_text",
+    "ja": "ですが話を聞く限り、お一人で向かうには\nいささか危険な状況にあると\n判断せざるを得ませんな",
+    "en": "And yet, from what you have told us, I can only conclude that it would be somewhat dangerous for you to go alone."
+  },
+  {
+    "id": "section/1002/line/377/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1002/line/377/msg_text",
+    "ja": "どう考えてもそうだよネ。\nどうする？　ヴィル爺",
+    "en": "Sure sounds that way to me. What do you think, Old Man Wil?"
+  },
+  {
+    "id": "section/1002/line/378/msg_character",
+    "ja": "ヴィル爺",
+    "en": "Old Man Wil"
+  },
+  {
+    "id": "section/1002/line/378/msg_text",
+    "ja": "――では、その貧民街への道行き、\n私も同道させていただくというのは\nいかがですかな？",
+    "en": "…Then might I suggest that I accompany you on your journey to the slums?"
+  },
+  {
+    "id": "section/1002/line/379/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/379/msg_text",
+    "ja": "――っ、いや、それは助かるけど、\nなんでそんな風に？",
+    "en": "—! I mean, that’d be a huge help, but… why would you do that for me?"
+  },
+  {
+    "id": "section/1002/line/380/msg_character",
+    "ja": "ヴィル爺",
+    "en": "Old Man Wil"
+  },
+  {
+    "id": "section/1002/line/380/msg_text",
+    "ja": "あなたのお話が事実なら、一人の女性が\n危険な目に遭っているのでしょう。それを\n見過ごせば、我々の主に顔向けできません",
+    "en": "If what you say is true, a young woman is in danger. If we looked the other way, we could scarcely face our lady."
+  },
+  {
+    "id": "section/1002/line/381/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1002/line/381/msg_text",
+    "ja": "フェリちゃんも同意見。\nヴィル爺、お願いしていい？",
+    "en": "Ferris agrees. Old Man Wil, can I leave it to you?"
+  },
+  {
+    "id": "section/1002/line/382/msg_character",
+    "ja": "ヴィル爺",
+    "en": "Old Man Wil"
+  },
+  {
+    "id": "section/1002/line/382/msg_text",
+    "ja": "ええ、もちろんです。\nそれで、いかがされますか？",
+    "en": "Yes, of course. Well, what do you say?"
+  },
+  {
+    "id": "section/1002/line/383/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/383/msg_text",
+    "ja": "……ここで断れるほど、俺も状況を勘違い\nできてないですよ。正直、一人でどうしよう\nって思ってたとこですしね",
+    "en": "…I know enough about the mess I’m in to know I can’t turn you down. Honestly, I was just wondering how I’d manage alone."
+  },
+  {
+    "id": "section/1002/line/384/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/384/msg_text",
+    "ja": "お願いします！\n俺に力を貸してください！",
+    "en": "Please! I’d really appreciate your help!"
+  },
+  {
+    "id": "section/1002/line/385/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1002/line/385/msg_text",
+    "ja": "承知しました。\n私のことはヴィルヘルムとお呼びください",
+    "en": "Consider it done. You may call me Wilhelm."
+  },
+  {
+    "id": "section/1002/line/386/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/386/msg_text",
+    "ja": "俺はナツキ・スバルです。\nじゃあ、目指すは貧民街の、盗品蔵へ！",
+    "en": "I’m Subaru Natsuki. All right, to the loot house in the slums!"
+  },
+  {
+    "id": "section/1002/line/553/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1002/line/553/msg_text",
+    "ja": "えっ？　ちょっとそれ大丈夫なの……？",
+    "en": "Huh? Wait a second, is she going to be okay…?"
+  },
+  {
+    "id": "section/1002/line/554/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1002/line/554/msg_text",
+    "ja": "時間は取らせないから、\n素直に治療させること。\nいいネ？",
+    "en": "It won’t take long. Be good and let me treat you. Okay?"
+  },
+  {
+    "id": "section/1002/scene/21/name",
+    "ja": "飛び出し危険[♪]",
+    "en": "Look Before You Run[♪]"
+  },
+  {
+    "id": "section/1002/scene/21/route",
+    "ja": "本編：ヴィルヘルムVer.",
+    "en": "Main Story: Wilhelm Version"
+  }
+]

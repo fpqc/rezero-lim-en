@@ -1,0 +1,782 @@
+[
+  {
+    "id": "ui/text.json/adv_lock_condition_title_txt",
+    "ja": "開放条件が未達成です",
+    "en": "Unlock requirements unmet"
+  },
+  {
+    "id": "ui/text.json/adv_how_to_get_txt",
+    "ja": "入手方法",
+    "en": "How to obtain"
+  },
+  {
+    "id": "ui/text.json/adv_get_new_root",
+    "ja": "{0}へ移行",
+    "en": "Switch to {0}"
+  },
+  {
+    "id": "ui/text.json/adv_resume_decide_btn",
+    "ja": "再開する",
+    "en": "Resume"
+  },
+  {
+    "id": "ui/text.json/adv_menu_title",
+    "ja": "メニュー",
+    "en": "Menu"
+  },
+  {
+    "id": "ui/text.json/adv_menu_resume",
+    "ja": "保存してホームへ",
+    "en": "Save and return home"
+  },
+  {
+    "id": "ui/text.json/adv_menu_hide_ui",
+    "ja": "UI非表示",
+    "en": "Hide UI"
+  },
+  {
+    "id": "ui/text.json/adv_menu_setting",
+    "ja": "設定",
+    "en": "Settings"
+  },
+  {
+    "id": "ui/text.json/adv_condition__title",
+    "ja": "開放条件",
+    "en": "Unlock requirements"
+  },
+  {
+    "id": "ui/text.json/adv_condition__ex_Section",
+    "ja": "条件をクリアすると、この物語が開放されます",
+    "en": "Meet the requirements to unlock this story."
+  },
+  {
+    "id": "ui/text.json/adv_condition__ex_Battle",
+    "ja": "条件をクリアすると開放されます",
+    "en": "Meet the requirements to unlock."
+  },
+  {
+    "id": "ui/text.json/adv_condition__achieved",
+    "ja": "達成",
+    "en": "Met"
+  },
+  {
+    "id": "ui/text.json/adv_condition__not_achieved",
+    "ja": "未達成",
+    "en": "Unmet"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_title",
+    "ja": "フローチャート",
+    "en": "Flowchart"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_scene_clear",
+    "ja": "既読シーン",
+    "en": "Scenes read"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_openable_scene",
+    "ja": "開放可能シーン",
+    "en": "Unlockable scenes"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_location_btn",
+    "ja": "現在地",
+    "en": "Current scene"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_to_start_btn",
+    "ja": "スタートへ",
+    "en": "Go to start"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_lock",
+    "ja": "条件未達成",
+    "en": "Requirements unmet"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_go_next_btn",
+    "ja": "次に進む",
+    "en": "Continue"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_chapter_end",
+    "ja": "章END到達ルート",
+    "en": "Chapter endings reached"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_complete_num",
+    "ja": "コンプ済み話数",
+    "en": "Episodes completed"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_open_condition",
+    "ja": "開放条件",
+    "en": "Unlock requirements"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_chapter_end_route",
+    "ja": "章：END",
+    "en": "Chapter end"
+  },
+  {
+    "id": "ui/text.json/adv_section_detail_btn_root_txt_title",
+    "ja": "チャート",
+    "en": "Chart"
+  },
+  {
+    "id": "ui/text.json/adv_section_detail_synopsis",
+    "ja": "あらすじ",
+    "en": "Synopsis"
+  },
+  {
+    "id": "ui/text.json/adv_select_root_title",
+    "ja": "ストーリー",
+    "en": "Story"
+  },
+  {
+    "id": "ui/text.json/adv_select_cell_title",
+    "ja": "第{0}章",
+    "en": "Chapter {0}"
+  },
+  {
+    "id": "ui/text.json/adv_select_cell_lock_condition",
+    "ja": "開放条件",
+    "en": "Unlock requirements"
+  },
+  {
+    "id": "ui/text.json/adv_select_root_locked",
+    "ja": "開放されていません",
+    "en": "Locked"
+  },
+  {
+    "id": "ui/text.json/gallery_title_label",
+    "ja": "ギャラリー",
+    "en": "Gallery"
+  },
+  {
+    "id": "ui/text.json/gallery_tab_character",
+    "ja": "キャラクター",
+    "en": "Characters"
+  },
+  {
+    "id": "ui/text.json/gallery_tab_support",
+    "ja": "記憶結晶",
+    "en": "Memory Crystals"
+  },
+  {
+    "id": "ui/text.json/gallery_bg_select_title",
+    "ja": "背景選択",
+    "en": "Choose background"
+  },
+  {
+    "id": "ui/text.json/gallery_bg_select_close",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/text.json/prize_name_adv_branch_key",
+    "ja": "{0}の鍵",
+    "en": "Key to {0}"
+  },
+  {
+    "id": "ui/text.json/menu_title",
+    "ja": "メニュー",
+    "en": "Menu"
+  },
+  {
+    "id": "ui/text.json/menu_home_character_title",
+    "ja": "ホームキャラ設定",
+    "en": "Choose home character"
+  },
+  {
+    "id": "ui/text.json/menu_option_sound_voice",
+    "ja": "ボイス",
+    "en": "Voice"
+  },
+  {
+    "id": "ui/text.json/menu_home_character_set",
+    "ja": "設定する",
+    "en": "Select"
+  },
+  {
+    "id": "ui/text.json/menu_home_character_setting",
+    "ja": "設定中",
+    "en": "Selected"
+  },
+  {
+    "id": "ui/text.json/menu_home_character_set_title",
+    "ja": "ホームキャラ",
+    "en": "Home character"
+  },
+  {
+    "id": "ui/text.json/menu_home_character_set_msg",
+    "ja": "{0}を設定しました",
+    "en": "Selected {0}"
+  },
+  {
+    "id": "ui/text.json/menu_adv_text_speed_title",
+    "ja": "文字送り速度",
+    "en": "Text speed"
+  },
+  {
+    "id": "ui/text.json/menu_adv_text_speed_middle",
+    "ja": "ふつう",
+    "en": "Normal"
+  },
+  {
+    "id": "ui/text.json/menu_adv_text_speed_high",
+    "ja": "はやい",
+    "en": "Fast"
+  },
+  {
+    "id": "ui/text.json/menu_adv_text_speed_all",
+    "ja": "一括表示",
+    "en": "Instant"
+  },
+  {
+    "id": "ui/prefabs/adv_get_new_root_cell.json/children/0/children/2/components/0/m_text",
+    "ja": "ルートが変化した",
+    "en": "Route changed"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/0/children/0/children/0/children/1/children/1/components/0/m_text",
+    "ja": "選択報酬",
+    "en": "Choice reward"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "開放条件が未達成です",
+    "en": "Unlock requirements unmet"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/2/children/0/children/0/components/0/m_text",
+    "ja": "入手方法",
+    "en": "How to obtain"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/4/children/0/children/0/components/0/m_text",
+    "ja": "入手方法",
+    "en": "How to obtain"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/4/children/1/children/0/components/0/m_text",
+    "ja": "入手方法",
+    "en": "How to obtain"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/5/children/0/children/1/children/0/children/5/children/0/children/0/components/0/m_text",
+    "ja": "入手方法",
+    "en": "How to obtain"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/0/children/0/children/0/children/1/children/1/components/0/m_text",
+    "ja": "選択報酬",
+    "en": "Choice reward"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "開放条件が未達成です",
+    "en": "Unlock requirements unmet"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/2/children/0/children/0/components/0/m_text",
+    "ja": "入手方法",
+    "en": "How to obtain"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/4/children/0/children/0/components/0/m_text",
+    "ja": "入手方法",
+    "en": "How to obtain"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/4/children/1/children/0/components/0/m_text",
+    "ja": "入手方法",
+    "en": "How to obtain"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/1/children/6/children/0/children/1/children/0/children/5/children/0/children/0/components/0/m_text",
+    "ja": "入手方法",
+    "en": "How to obtain"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/3/children/1/children/0/children/0/children/5/components/0/m_text",
+    "ja": "知識",
+    "en": "Knowledge"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/3/children/2/children/0/children/0/children/5/components/0/m_text",
+    "ja": "知識",
+    "en": "Knowledge"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/3/children/3/children/0/children/0/children/5/components/0/m_text",
+    "ja": "知識",
+    "en": "Knowledge"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/3/children/4/children/0/children/0/children/5/components/0/m_text",
+    "ja": "知識",
+    "en": "Knowledge"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/4/children/0/children/2/children/0/children/0/children/1/children/4/children/0/children/1/components/0/m_text",
+    "ja": "既読",
+    "en": "Read"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/4/children/0/children/3/children/0/children/0/children/1/children/4/children/0/children/1/components/0/m_text",
+    "ja": "既読",
+    "en": "Read"
+  },
+  {
+    "id": "ui/prefabs/adv_in_game_ui.json/children/4/children/3/children/6/children/0/children/0/children/1/components/0/m_text",
+    "ja": "分岐発生",
+    "en": "New branch"
+  },
+  {
+    "id": "ui/prefabs/adv_talk_log_ui.json/children/0/children/1/children/1/children/0/children/0/children/0/children/1/components/0/m_text",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "label/プロローグ",
+    "ja": "プロローグ",
+    "en": "Prologue"
+  },
+  {
+    "id": "label/スバル",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "label/もう一度プレイ",
+    "ja": "もう一度プレイ",
+    "en": "Play again"
+  },
+  {
+    "id": "label/ホームへ",
+    "ja": "ホームへ",
+    "en": "Home"
+  },
+  {
+    "id": "label/セクション選択へ",
+    "ja": "セクション選択へ",
+    "en": "Section select"
+  },
+  {
+    "id": "label/ここから先は未収録です",
+    "ja": "ここから先は未収録です",
+    "en": "Recording ends here"
+  },
+  {
+    "id": "label/この分岐の先を記録した映像がないため、ストーリーはここで途切れます。",
+    "ja": "この分岐の先を記録した映像がないため、ストーリーはここで途切れます。",
+    "en": "The story stops here because no recording survives for the rest of this branch."
+  },
+  {
+    "id": "label/最後の選択肢に戻る",
+    "ja": "最後の選択肢に戻る",
+    "en": "Back to last choice"
+  },
+  {
+    "id": "label/{0}へ進む",
+    "ja": "{0}へ進む",
+    "en": "Continue to {0}"
+  },
+  {
+    "id": "label/セクションクリア",
+    "ja": "セクションクリア",
+    "en": "Section complete"
+  },
+  {
+    "id": "label/次は {0}",
+    "ja": "次は {0}",
+    "en": "Next up: {0}"
+  },
+  {
+    "id": "label/つづきへ",
+    "ja": "つづきへ",
+    "en": "Continue"
+  },
+  {
+    "id": "label/どのルートに進みますか？",
+    "ja": "どのルートに進みますか？",
+    "en": "Which route will you take?"
+  },
+  {
+    "id": "label/このIFルートはここで終わりです。",
+    "ja": "このIFルートはここで終わりです。",
+    "en": "This IF route ends here."
+  },
+  {
+    "id": "label/このルートはここで終わりです。",
+    "ja": "このルートはここで終わりです。",
+    "en": "This route ends here."
+  },
+  {
+    "id": "label/この章はここで終わりです。",
+    "ja": "この章はここで終わりです。",
+    "en": "This chapter ends here."
+  },
+  {
+    "id": "label/知識",
+    "ja": "知識",
+    "en": "Knowledge"
+  },
+  {
+    "id": "label/勇気",
+    "ja": "勇気",
+    "en": "Courage"
+  },
+  {
+    "id": "label/ノリ",
+    "ja": "ノリ",
+    "en": "Spirit"
+  },
+  {
+    "id": "label/魅力",
+    "ja": "魅力",
+    "en": "Charm"
+  },
+  {
+    "id": "label/開放条件が未達成です",
+    "ja": "開放条件が未達成です",
+    "en": "Unlock requirements unmet"
+  },
+  {
+    "id": "label/{0}を入手する",
+    "ja": "{0}を入手する",
+    "en": "Obtain {0}"
+  },
+  {
+    "id": "label/入手方法",
+    "ja": "入手方法",
+    "en": "How to obtain"
+  },
+  {
+    "id": "label/{0}に移行",
+    "ja": "{0}に移行",
+    "en": "Switch to {0}"
+  },
+  {
+    "id": "label/ルートが変化した",
+    "ja": "ルートが変化した",
+    "en": "Route changed"
+  },
+  {
+    "id": "label/本編",
+    "ja": "本編",
+    "en": "Main story"
+  },
+  {
+    "id": "label/または「{0}」を入手する",
+    "ja": "または「{0}」を入手する",
+    "en": "Or obtain \"{0}\""
+  },
+  {
+    "id": "label/設定",
+    "ja": "設定",
+    "en": "Settings"
+  },
+  {
+    "id": "label/ロード",
+    "ja": "ロード",
+    "en": "Load"
+  },
+  {
+    "id": "label/つづきはありません",
+    "ja": "つづきはありません",
+    "en": "No game to resume"
+  },
+  {
+    "id": "label/ストーリーの続きから遊べます",
+    "ja": "ストーリーの続きから遊べます",
+    "en": "Resume where you left off"
+  },
+  {
+    "id": "label/序章",
+    "ja": "序章",
+    "en": "Prologue"
+  },
+  {
+    "id": "label/未収録：このチャプターのストーリーデータはまだ復元されていません。",
+    "ja": "未収録：このチャプターのストーリーデータはまだ復元されていません。",
+    "en": "Unavailable. This chapter's story data has yet to be restored."
+  },
+  {
+    "id": "label/章END到達ルート数",
+    "ja": "章END到達ルート数",
+    "en": "Chapter endings reached"
+  },
+  {
+    "id": "label/クリア済みセクション　{0}/{1}",
+    "ja": "クリア済みセクション　{0}/{1}",
+    "en": "Sections cleared: {0}/{1}"
+  },
+  {
+    "id": "label/未収録",
+    "ja": "未収録",
+    "en": "Unavailable"
+  },
+  {
+    "id": "label/未収録：このセクションはまだ復元されていません",
+    "ja": "未収録：このセクションはまだ復元されていません",
+    "en": "Unavailable. This section has yet to be restored."
+  },
+  {
+    "id": "label/前回",
+    "ja": "前回",
+    "en": "Last played"
+  },
+  {
+    "id": "label/本編ルート",
+    "ja": "本編ルート",
+    "en": "Main route"
+  },
+  {
+    "id": "label/開始",
+    "ja": "開始",
+    "en": "Start"
+  },
+  {
+    "id": "label/「{0}」を入手する",
+    "ja": "「{0}」を入手する",
+    "en": "Obtain \"{0}\""
+  },
+  {
+    "id": "label/または　",
+    "ja": "または　",
+    "en": "Or "
+  },
+  {
+    "id": "label/シーン",
+    "ja": "シーン",
+    "en": "Scene"
+  },
+  {
+    "id": "label/シーンから始める",
+    "ja": "シーンから始める",
+    "en": "Start from a scene"
+  },
+  {
+    "id": "label/はじめから",
+    "ja": "はじめから",
+    "en": "From the beginning"
+  },
+  {
+    "id": "label/タップでプレビュー",
+    "ja": "タップでプレビュー",
+    "en": "Tap to preview"
+  },
+  {
+    "id": "label/非公開カード",
+    "ja": "非公開カード",
+    "en": "Unreleased cards"
+  },
+  {
+    "id": "label/ギャラリーのデータがありません（viewer/tools/extract_gallery.py）",
+    "ja": "ギャラリーのデータがありません（viewer/tools/extract_gallery.py）",
+    "en": "Gallery data is missing (viewer/tools/extract_gallery.py)."
+  },
+  {
+    "id": "label/非公開",
+    "ja": "非公開",
+    "en": "Unreleased"
+  },
+  {
+    "id": "label/バトル",
+    "ja": "バトル",
+    "en": "Battle"
+  },
+  {
+    "id": "label/通常",
+    "ja": "通常",
+    "en": "Normal"
+  },
+  {
+    "id": "label/覚醒",
+    "ja": "覚醒",
+    "en": "Awakened"
+  },
+  {
+    "id": "label/基本",
+    "ja": "基本",
+    "en": "General"
+  },
+  {
+    "id": "label/ストーリー",
+    "ja": "ストーリー",
+    "en": "Story"
+  },
+  {
+    "id": "label/プレイ",
+    "ja": "プレイ",
+    "en": "Gameplay"
+  },
+  {
+    "id": "label/オートモードで始める",
+    "ja": "オートモードで始める",
+    "en": "Start in Auto mode"
+  },
+  {
+    "id": "label/×5 速度モードで始める",
+    "ja": "×5 速度モードで始める",
+    "en": "Start at 5× speed"
+  },
+  {
+    "id": "label/全画面表示",
+    "ja": "全画面表示",
+    "en": "Full screen"
+  },
+  {
+    "id": "label/サウンド",
+    "ja": "サウンド",
+    "en": "Sound"
+  },
+  {
+    "id": "label/ボイス",
+    "ja": "ボイス",
+    "en": "Voice"
+  },
+  {
+    "id": "label/ホームBGM",
+    "ja": "ホームBGM",
+    "en": "Home music"
+  },
+  {
+    "id": "label/（標準）",
+    "ja": "（標準）",
+    "en": " (default)"
+  },
+  {
+    "id": "label/誕生日",
+    "ja": "誕生日",
+    "en": "Birthday"
+  },
+  {
+    "id": "label/{0}月",
+    "ja": "{0}月",
+    "en": "Month {0}"
+  },
+  {
+    "id": "label/{0}日",
+    "ja": "{0}日",
+    "en": "Day {0}"
+  },
+  {
+    "id": "label/開放条件",
+    "ja": "開放条件",
+    "en": "Unlock requirements"
+  },
+  {
+    "id": "label/ストーリーの開放条件",
+    "ja": "ストーリーの開放条件",
+    "en": "Story locks"
+  },
+  {
+    "id": "label/ON：ゲームと同じく、話は開放条件を満たすと、鍵の要る選択肢は鍵を入手すると選べます。",
+    "ja": "ON：ゲームと同じく、話は開放条件を満たすと、鍵の要る選択肢は鍵を入手すると選べます。",
+    "en": "When on, episodes unlock as you meet their requirements. Locked choices open once you obtain their keys, as in the original game."
+  },
+  {
+    "id": "label/章の開放条件",
+    "ja": "章の開放条件",
+    "en": "Chapter locks"
+  },
+  {
+    "id": "label/ON：前の章でENDに到達すると次の章が開放されます（ゲームではメインクエストのクリアが条件でした）。",
+    "ja": "ON：前の章でENDに到達すると次の章が開放されます（ゲームではメインクエストのクリアが条件でした）。",
+    "en": "When on, reach an ending in one chapter to unlock the next. The original game required clearing the main quest."
+  },
+  {
+    "id": "label/プレイ状況",
+    "ja": "プレイ状況",
+    "en": "Game progress"
+  },
+  {
+    "id": "label/クリア済みセクション {0}　鍵 {1}",
+    "ja": "クリア済みセクション {0}　鍵 {1}",
+    "en": "Sections cleared: {0}   Keys: {1}"
+  },
+  {
+    "id": "label/プレイ状況をリセット",
+    "ja": "プレイ状況をリセット",
+    "en": "Reset progress"
+  },
+  {
+    "id": "label/プレイ状況のリセット",
+    "ja": "プレイ状況のリセット",
+    "en": "Reset game progress?"
+  },
+  {
+    "id": "label/クリア状況・入手した鍵・オートセーブを消去します。\nセーブスロットと設定はそのままです。\nこの操作は取り消せません。",
+    "ja": "クリア状況・入手した鍵・オートセーブを消去します。\nセーブスロットと設定はそのままです。\nこの操作は取り消せません。",
+    "en": "This erases your clears, keys, and autosave.\nYour save slots and settings will be kept.\nThis cannot be undone."
+  },
+  {
+    "id": "label/リセットする",
+    "ja": "リセットする",
+    "en": "Reset"
+  },
+  {
+    "id": "label/プレイ状況をリセットしました",
+    "ja": "プレイ状況をリセットしました",
+    "en": "Game progress reset"
+  },
+  {
+    "id": "label/キャンセル",
+    "ja": "キャンセル",
+    "en": "Cancel"
+  },
+  {
+    "id": "label/セーブ",
+    "ja": "セーブ",
+    "en": "Save"
+  },
+  {
+    "id": "label/ログ",
+    "ja": "ログ",
+    "en": "Backlog"
+  },
+  {
+    "id": "label/{0}を入手しました",
+    "ja": "{0}を入手しました",
+    "en": "Obtained {0}"
+  },
+  {
+    "id": "label/{0}をロードしますか？",
+    "ja": "{0}をロードしますか？",
+    "en": "Load {0}?"
+  },
+  {
+    "id": "label/ロードする",
+    "ja": "ロードする",
+    "en": "Load"
+  },
+  {
+    "id": "label/セーブしました",
+    "ja": "セーブしました",
+    "en": "Game saved"
+  },
+  {
+    "id": "label/{0}に上書きしますか？",
+    "ja": "{0}に上書きしますか？",
+    "en": "Overwrite {0}?"
+  },
+  {
+    "id": "label/上書きする",
+    "ja": "上書きする",
+    "en": "Overwrite"
+  },
+  {
+    "id": "label/オートセーブ",
+    "ja": "オートセーブ",
+    "en": "Autosave"
+  },
+  {
+    "id": "label/このセーブのセクションは見つかりません",
+    "ja": "このセーブのセクションは見つかりません",
+    "en": "The section in this save could not be found."
+  }
+]

@@ -1,0 +1,732 @@
+[
+  {
+    "id": "character/carmilla01/greetLines/0",
+    "ja": "あ、あの…カーミラです…『色欲の魔女』です…",
+    "en": "U-Um… I'm Carmilla… The Witch of Lust…"
+  },
+  {
+    "id": "character/carmilla01/greetLines/1",
+    "ja": "ひ、人前に出るのは苦手なのです…",
+    "en": "I-I'm not very good at being in front of people…"
+  },
+  {
+    "id": "character/carmilla01/quote",
+    "ja": "あ、あの…見ないでください…",
+    "en": "U-Um… Please don't look at me…"
+  },
+  {
+    "id": "character/carmilla01/tapLines/0",
+    "ja": "ひゃっ！さ、触らないでください〜！",
+    "en": "Eek! P-Please don't touch me!"
+  },
+  {
+    "id": "character/carmilla01/tapLines/1",
+    "ja": "わ、私を見つめると息ができなくなっちゃいますよ…？",
+    "en": "I-If you stare at me, you won't be able to breathe…"
+  },
+  {
+    "id": "character/carmilla01/tapLines/2",
+    "ja": "愛されたいだけなのです…",
+    "en": "I just want to be loved…"
+  },
+  {
+    "id": "character/daphne01/greetLines/0",
+    "ja": "ダフネなのです…『暴食の魔女』なのです…",
+    "en": "I'm Daphne… The Witch of Gluttony…"
+  },
+  {
+    "id": "character/daphne01/greetLines/1",
+    "ja": "お腹が空いて、死にそうなのです…",
+    "en": "I'm hungry enough to die…"
+  },
+  {
+    "id": "character/daphne01/quote",
+    "ja": "お腹が空いたのです…",
+    "en": "Daphne's so hungry…"
+  },
+  {
+    "id": "character/daphne01/tapLines/0",
+    "ja": "食べてもいいのですか…？がぶっ！",
+    "en": "Can I eat this…? Chomp!"
+  },
+  {
+    "id": "character/daphne01/tapLines/1",
+    "ja": "百足棺桶の中でじっとしているのです…",
+    "en": "I'll sit still in my centipede coffin…"
+  },
+  {
+    "id": "character/daphne01/tapLines/2",
+    "ja": "いっぱい美味しいものが食べたいのです…",
+    "en": "I want to eat lots of delicious things…"
+  },
+  {
+    "id": "character/echidna01/greetLines/0",
+    "ja": "ボクの名前はエキドナ。『強欲の魔女』と名乗った方が通りが良いかな？",
+    "en": "My name is Echidna. Perhaps you'd know me better as the Witch of Greed."
+  },
+  {
+    "id": "character/echidna01/greetLines/1",
+    "ja": "やあ、ボクのお茶会へようこそ",
+    "en": "Hello, and welcome to my tea party."
+  },
+  {
+    "id": "character/echidna01/greetLines/2",
+    "ja": "ボクは知識を愛している。キミのことも、もっと知りたいな",
+    "en": "I love knowledge. I'd like to know more about you, too."
+  },
+  {
+    "id": "character/echidna01/quote",
+    "ja": "ボクの名前はエキドナ。強欲の魔女さ",
+    "en": "My name is Echidna. I'm the Witch of Greed."
+  },
+  {
+    "id": "character/echidna01/tapLines/0",
+    "ja": "ふふっ、ボクに触れるなんて、知的好奇心が旺盛だね",
+    "en": "Hehe, touching me so boldly. Your intellectual curiosity is impressive."
+  },
+  {
+    "id": "character/echidna01/tapLines/1",
+    "ja": "ボクの体液で淹れたお茶でも飲むかい？",
+    "en": "Would you care for some tea brewed from my bodily fluids?"
+  },
+  {
+    "id": "character/echidna01/tapLines/2",
+    "ja": "キミという存在は、ボクの知識欲を大いに刺激してくれるよ",
+    "en": "Your very existence stirs my thirst for knowledge."
+  },
+  {
+    "id": "character/echidna01/tapLines/3",
+    "ja": "照れくさいな…ボクは人付き合いが得意じゃないんだ",
+    "en": "This is embarrassing… I'm not particularly good with people."
+  },
+  {
+    "id": "character/echidna_magical01/greetLines/0",
+    "ja": "おかえりなさい！エキドナです",
+    "en": "Welcome back. It's Echidna."
+  },
+  {
+    "id": "character/echidna_magical01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/echidna_magical01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/echidna_magical01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/echidna_summer01/greetLines/0",
+    "ja": "おかえりなさい！エキドナです",
+    "en": "Welcome back. It's Echidna."
+  },
+  {
+    "id": "character/echidna_summer01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/echidna_summer01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/echidna_summer01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/echidna_valentine01/greetLines/0",
+    "ja": "バレンタインという儀礼について、ボクなりの解釈を形にしてみたよ",
+    "en": "I've given the ritual of Valentine's Day a form based on my own interpretation."
+  },
+  {
+    "id": "character/echidna_valentine01/greetLines/1",
+    "ja": "キミへの特別な贈り物さ。受け取ってくれるかい？",
+    "en": "A special gift for you. Will you take it?"
+  },
+  {
+    "id": "character/echidna_valentine01/quote",
+    "ja": "ボクの知識を込めた贈り物さ",
+    "en": "A Gift Made with All My Knowledge"
+  },
+  {
+    "id": "character/echidna_valentine01/tapLines/0",
+    "ja": "成分を分析してみるかい？愛情も含まれているはずだよ",
+    "en": "Will you analyze the ingredients? There should be some affection in there."
+  },
+  {
+    "id": "character/echidna_valentine01/tapLines/1",
+    "ja": "ふふっ、キミの反応を観察するのは実に興味深い",
+    "en": "Hehe, watching your reaction is fascinating."
+  },
+  {
+    "id": "character/echidna_valentine01/tapLines/2",
+    "ja": "甘いひとときを堪能しようじゃないか",
+    "en": "Let's enjoy this sweet moment."
+  },
+  {
+    "id": "character/echidna_xmas01/greetLines/0",
+    "ja": "聖夜のお茶会へようこそ。特別な知識をお裾分けしよう",
+    "en": "Welcome to my Christmas Eve tea party. I'll share a little special knowledge with you."
+  },
+  {
+    "id": "character/echidna_xmas01/greetLines/1",
+    "ja": "ボクへのプレゼントかい？知的好奇心がそそられるね",
+    "en": "A present for me? You've piqued my intellectual curiosity."
+  },
+  {
+    "id": "character/echidna_xmas01/quote",
+    "ja": "聖夜のお茶会も悪くないね",
+    "en": "A tea party on Christmas Eve sounds quite pleasant."
+  },
+  {
+    "id": "character/echidna_xmas01/tapLines/0",
+    "ja": "雪景色を見ながらの対話も風情があるよ",
+    "en": "There is a certain charm to talking with a view of the snow."
+  },
+  {
+    "id": "character/echidna_xmas01/tapLines/1",
+    "ja": "ふふっ、ボクと過ごす聖夜は退屈させないさ",
+    "en": "Hehe. I won't let you get bored on Christmas Eve with me."
+  },
+  {
+    "id": "character/echidna_xmas01/tapLines/2",
+    "ja": "もっとボクにいろんなことを教えておくれよ",
+    "en": "Won't you tell me more about all sorts of things?"
+  },
+  {
+    "id": "character/elsa01/greetLines/0",
+    "ja": "あら…私の名前はエルザ。エルザ・グランヒルテよ",
+    "en": "Well… My name is Elsa. Elsa Granhiert."
+  },
+  {
+    "id": "character/elsa01/greetLines/1",
+    "ja": "いいわね…あなたの温もり、感じられるかしら",
+    "en": "How lovely… Do you think I could feel your warmth?"
+  },
+  {
+    "id": "character/elsa01/greetLines/2",
+    "ja": "今日も素敵な臓物が拝めるかしら…",
+    "en": "I wonder if I'll see some lovely entrails today…"
+  },
+  {
+    "id": "character/elsa01/quote",
+    "ja": "月下の暗殺者、エルザよ",
+    "en": "I'm Elsa, the assassin in the moonlight."
+  },
+  {
+    "id": "character/elsa01/tapLines/0",
+    "ja": "ふふっ…そんなに私の腸を開いてほしいのかしら？",
+    "en": "Hehe… Are you so eager for me to cut open my belly?"
+  },
+  {
+    "id": "character/elsa01/tapLines/1",
+    "ja": "急に触れるなんて、いけない人ね…",
+    "en": "Touching me without warning. How naughty…"
+  },
+  {
+    "id": "character/elsa01/tapLines/2",
+    "ja": "あなたのその綺麗なはらわた、見せてくれない？",
+    "en": "Won't you show me those lovely guts of yours?"
+  },
+  {
+    "id": "character/elsa01/tapLines/3",
+    "ja": "くすぐったいわ…私のククリ刀が疼いてしまうわね",
+    "en": "That tickles… It'll make my kukri itch for a taste."
+  },
+  {
+    "id": "character/elsa_after20y01/greetLines/0",
+    "ja": "二十年の歳月など、私には関係ないわ",
+    "en": "Twenty years mean nothing to me."
+  },
+  {
+    "id": "character/elsa_after20y01/greetLines/1",
+    "ja": "今日も誰かの温もりが私を呼んでいるの",
+    "en": "Someone's warmth is calling to me again today."
+  },
+  {
+    "id": "character/elsa_after20y01/quote",
+    "ja": "時を経ても、私の渇きは消えないわ",
+    "en": "Time hasn't dulled my thirst."
+  },
+  {
+    "id": "character/elsa_after20y01/tapLines/0",
+    "ja": "成熟した私の刃、味わってみる？",
+    "en": "Care to taste my blade after all these years?"
+  },
+  {
+    "id": "character/elsa_after20y01/tapLines/1",
+    "ja": "ふふっ…逃げられると思わないことね",
+    "en": "Hehe… Don't think you can get away."
+  },
+  {
+    "id": "character/elsa_after20y01/tapLines/2",
+    "ja": "美しい臓物への愛は変わらないわ",
+    "en": "My love of lovely entrails hasn't changed."
+  },
+  {
+    "id": "character/elsa_magician01/greetLines/0",
+    "ja": "おかえりなさい！エルザです",
+    "en": "Welcome back. It's Elsa."
+  },
+  {
+    "id": "character/elsa_magician01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/elsa_magician01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/elsa_magician01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/elsa_nomantle01/greetLines/0",
+    "ja": "身軽な格好の方が、獲物に近づきやすいの",
+    "en": "Traveling light makes it easier to get close to my prey."
+  },
+  {
+    "id": "character/elsa_nomantle01/greetLines/1",
+    "ja": "ふふっ、私の素肌に見惚れているのかしら？",
+    "en": "Hehe, does the sight of my bare skin enchant you?"
+  },
+  {
+    "id": "character/elsa_nomantle01/quote",
+    "ja": "軽装の方が動きやすいわね",
+    "en": "It's easier to move in light clothing."
+  },
+  {
+    "id": "character/elsa_nomantle01/tapLines/0",
+    "ja": "無防備に見えるかしら？試してみる？",
+    "en": "Do I look defenseless? Care to test that?"
+  },
+  {
+    "id": "character/elsa_nomantle01/tapLines/1",
+    "ja": "あなたの温かい血潮、感じてみたいわ",
+    "en": "I'd like to feel your warm blood."
+  },
+  {
+    "id": "character/elsa_nomantle01/tapLines/2",
+    "ja": "ふふっ、ゾクゾクするわね",
+    "en": "Hehe. It makes me shiver."
+  },
+  {
+    "id": "character/elsa_wedding01/greetLines/0",
+    "ja": "純白のドレス…血の色で染めたら素敵かしら",
+    "en": "A pure white dress… I wonder how lovely it would look dyed the color of blood."
+  },
+  {
+    "id": "character/elsa_wedding01/greetLines/1",
+    "ja": "花嫁の私に、命を捧げてくれる？",
+    "en": "Will you give your life to me, your bride?"
+  },
+  {
+    "id": "character/elsa_wedding01/quote",
+    "ja": "純白の花嫁装束よ…素敵でしょう？",
+    "en": "Pure white bridal wear. Lovely, isn't it?"
+  },
+  {
+    "id": "character/elsa_wedding01/tapLines/0",
+    "ja": "永遠の誓い…あなたのはらわたと共に",
+    "en": "A vow for eternity… With your entrails beside me."
+  },
+  {
+    "id": "character/elsa_wedding01/tapLines/1",
+    "ja": "ふふっ、愛を誓うナイフを受け取って",
+    "en": "Hehe. Take this knife as a pledge of love."
+  },
+  {
+    "id": "character/elsa_wedding01/tapLines/2",
+    "ja": "美しい夜を始めましょう…",
+    "en": "Let us begin a beautiful night…"
+  },
+  {
+    "id": "character/elsa_xmas01/greetLines/0",
+    "ja": "おかえりなさい！エルザです",
+    "en": "Welcome back. It's Elsa."
+  },
+  {
+    "id": "character/elsa_xmas01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/elsa_xmas01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/elsa_xmas01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/frederica01/greetLines/0",
+    "ja": "ロズワール邸のメイド長を務めております、フレデリカ・バウマンです",
+    "en": "I'm Frederica Baumann. I serve as head maid of Roswaal Manor."
+  },
+  {
+    "id": "character/frederica01/greetLines/1",
+    "ja": "お帰りをお待ちしておりました",
+    "en": "I've been awaiting your return."
+  },
+  {
+    "id": "character/frederica01/quote",
+    "ja": "ロズワール邸のメイド長、フレデリカです",
+    "en": "I'm Frederica, head maid of Roswaal Manor."
+  },
+  {
+    "id": "character/frederica01/tapLines/0",
+    "ja": "牙を隠す礼儀は心得ております",
+    "en": "I know the courtesy of keeping my fangs covered."
+  },
+  {
+    "id": "character/frederica01/tapLines/1",
+    "ja": "ふふっ、お屋敷の規律はお任せください",
+    "en": "Hehe, leave keeping order in the mansion to me."
+  },
+  {
+    "id": "character/frederica01/tapLines/2",
+    "ja": "弟のガーフィールがお騒がせしていませんか？",
+    "en": "I hope my brother Garfiel hasn't been making trouble."
+  },
+  {
+    "id": "character/frederica_tigeryear01/greetLines/0",
+    "ja": "おかえりなさい！フレデリカです",
+    "en": "Welcome back. It's Frederica."
+  },
+  {
+    "id": "character/frederica_tigeryear01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/frederica_tigeryear01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/frederica_tigeryear01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling for me?"
+  },
+  {
+    "id": "character/garfiel01/greetLines/0",
+    "ja": "『聖域』の盾、ガーフィール・ティンゼル様だ！",
+    "en": "Garfiel Tinsel, the Shield of the Sanctuary, is here!"
+  },
+  {
+    "id": "character/garfiel01/greetLines/1",
+    "ja": "最強の俺様が来たからには百人力だぜ！",
+    "en": "With the strongest guy around here now, you're a hundred times stronger!"
+  },
+  {
+    "id": "character/garfiel01/quote",
+    "ja": "『聖域』の盾、ガーフィール様だ！",
+    "en": "I'm Garfiel, the Shield of the Sanctuary!"
+  },
+  {
+    "id": "character/garfiel01/tapLines/0",
+    "ja": "つんつんすんなって！牙で噛み砕くぞ！",
+    "en": "Quit pokin' me! I'll bite right through you!"
+  },
+  {
+    "id": "character/garfiel01/tapLines/1",
+    "ja": "へっ、鍛え方が違うんだよ！",
+    "en": "Heh, I don't train the way you do!"
+  },
+  {
+    "id": "character/garfiel01/tapLines/2",
+    "ja": "ラムの姐さんのためなら何だってやってやるぜ！",
+    "en": "I'll do anything for Ram!"
+  },
+  {
+    "id": "character/garfiel_tigeryear01/greetLines/0",
+    "ja": "おかえりなさい！ガーフィールです",
+    "en": "Welcome back! It's Garfiel."
+  },
+  {
+    "id": "character/garfiel_tigeryear01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What's up?"
+  },
+  {
+    "id": "character/garfiel_tigeryear01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Heh, that tickles."
+  },
+  {
+    "id": "character/garfiel_tigeryear01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "You call me?"
+  },
+  {
+    "id": "character/minerva01/greetLines/0",
+    "ja": "私はミネルヴァ！『憤怒の魔女』よ！",
+    "en": "I'm Minerva, the Witch of Wrath!"
+  },
+  {
+    "id": "character/minerva01/greetLines/1",
+    "ja": "誰かが泣いてるの見過ごせるわけないでしょ！",
+    "en": "How could I ignore somebody who's crying?!"
+  },
+  {
+    "id": "character/minerva01/quote",
+    "ja": "傷つく者を見過ごすわけにはいかないわ！",
+    "en": "I can't walk past someone who's hurt!"
+  },
+  {
+    "id": "character/minerva01/tapLines/0",
+    "ja": "殴って治す！これが私のやり方よ！",
+    "en": "Punch to heal! That's how I do it!"
+  },
+  {
+    "id": "character/minerva01/tapLines/1",
+    "ja": "あんた、怪我はない！？大丈夫！？",
+    "en": "Hey, are you hurt?! Are you all right?!"
+  },
+  {
+    "id": "character/minerva01/tapLines/2",
+    "ja": "理不尽な悲しみなんて、私が全部ぶっ飛ばしてやるわ！",
+    "en": "I'll knock every unjust sorrow flying!"
+  },
+  {
+    "id": "character/minerva_xmas01/greetLines/0",
+    "ja": "おかえりなさい！ミネルヴァです",
+    "en": "Welcome back! It's Minerva."
+  },
+  {
+    "id": "character/minerva_xmas01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/minerva_xmas01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/minerva_xmas01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/petelgeuse01/greetLines/0",
+    "ja": "魔女教大罪司教『怠惰』担当、ペテルギウス・ロマネコンティ…デス！",
+    "en": "I am Petelgeuse Romanee-Conti, the Witch Cult's Sin Archbishop of Sloth… Indeed I am!"
+  },
+  {
+    "id": "character/petelgeuse01/greetLines/1",
+    "ja": "アナタ、勤勉デスねぇ！実に、実に素晴らしい！",
+    "en": "You are so diligent! Truly, truly wonderful!"
+  },
+  {
+    "id": "character/petelgeuse01/greetLines/2",
+    "ja": "我が脳が、震えるゥゥゥゥッ！",
+    "en": "My brain… trembles!"
+  },
+  {
+    "id": "character/petelgeuse01/quote",
+    "ja": "怠惰担当ペテルギウス・ロマネコンティ…デス！",
+    "en": "Petelgeuse Romanee-Conti, representing Sloth… Yes, indeed!"
+  },
+  {
+    "id": "character/petelgeuse01/tapLines/0",
+    "ja": "アナタ！愛に、愛に報いてイマスカッ！？",
+    "en": "You! Are you repaying her love? Her love?!"
+  },
+  {
+    "id": "character/petelgeuse01/tapLines/1",
+    "ja": "怠惰デス！怠惰怠惰怠惰怠惰ァッ！",
+    "en": "Slothful! Slothful, slothful, slothful, slothful!"
+  },
+  {
+    "id": "character/petelgeuse01/tapLines/2",
+    "ja": "あぁ…見えざる手が、アナタを求めてイマス…！",
+    "en": "Ah… The Unseen Hand seeks you!"
+  },
+  {
+    "id": "character/petelgeuse01/tapLines/3",
+    "ja": "アナタの勤勉さ、魔女の寵愛に値しマス！",
+    "en": "Your diligence is worthy of the Witch's favor!"
+  },
+  {
+    "id": "character/sekhmet01/greetLines/0",
+    "ja": "はぁ…セクメトだよ…『怠惰の魔女』さね…",
+    "en": "Haaah… I'm Sekhmet… The Witch of Sloth…"
+  },
+  {
+    "id": "character/sekhmet01/greetLines/1",
+    "ja": "立っているのも億劫だよ…ふぅ…",
+    "en": "Standing up is tiring enough… Haaah…"
+  },
+  {
+    "id": "character/sekhmet01/quote",
+    "ja": "ふぅ…息をするのも面倒だねえ…",
+    "en": "Sigh… Even breathing is such a nuisance…"
+  },
+  {
+    "id": "character/sekhmet01/tapLines/0",
+    "ja": "つんつんする力すら惜しいねえ…",
+    "en": "I wouldn't even spare the strength to poke somebody…"
+  },
+  {
+    "id": "character/sekhmet01/tapLines/1",
+    "ja": "寝転がらせておくれよ…はぁ…",
+    "en": "Let me lie down… Sigh…"
+  },
+  {
+    "id": "character/sekhmet01/tapLines/2",
+    "ja": "面倒なことは全部後回しさね…",
+    "en": "Anything troublesome can wait…"
+  },
+  {
+    "id": "character/shion01/greetLines/0",
+    "ja": "シオンだよ！リゼロスのナビゲーターはお任せあれ！",
+    "en": "I'm Shion! You can count on me as your Lost in Memories guide!"
+  },
+  {
+    "id": "character/shion01/greetLines/1",
+    "ja": "おかえりなさい！追憶郷へようこそ！",
+    "en": "Welcome back! Welcome to the Realm of Recollection!"
+  },
+  {
+    "id": "character/shion01/greetLines/2",
+    "ja": "失われた記憶を取り戻しにいこう！",
+    "en": "Let's go recover those lost memories!"
+  },
+  {
+    "id": "character/shion01/quote",
+    "ja": "追憶郷の案内人、シオンだよ！",
+    "en": "I'm Shion, your guide to the Realm of Recollection!"
+  },
+  {
+    "id": "character/shion01/tapLines/0",
+    "ja": "わわっ！急に突っつかないで〜！",
+    "en": "Whoa! Don't poke me out of nowhere!"
+  },
+  {
+    "id": "character/shion01/tapLines/1",
+    "ja": "えへへ、シオンのこと頼りにしてる？",
+    "en": "Hehe, are you relying on Shion?"
+  },
+  {
+    "id": "character/shion01/tapLines/2",
+    "ja": "記憶の改変には気をつけてね！",
+    "en": "Look out for altered memories!"
+  },
+  {
+    "id": "character/shion01/tapLines/3",
+    "ja": "シオンがばっちりサポートしちゃうよ！",
+    "en": "I'll give you all the support you need!"
+  },
+  {
+    "id": "character/shion_bunny01/greetLines/0",
+    "ja": "おかえりなさい！シオンです",
+    "en": "Welcome back! It's Shion."
+  },
+  {
+    "id": "character/shion_bunny01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/shion_bunny01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/shion_bunny01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/shion_previous01/greetLines/0",
+    "ja": "昔の私の姿だよ…少し照れくさいな",
+    "en": "This is how I used to look. It's a little embarrassing."
+  },
+  {
+    "id": "character/shion_previous01/greetLines/1",
+    "ja": "追憶郷が作られる前の記憶だよ",
+    "en": "That's a memory from before the Realm of Recollection was made."
+  },
+  {
+    "id": "character/shion_previous01/quote",
+    "ja": "昔の私の姿だよ…",
+    "en": "What I used to look like…"
+  },
+  {
+    "id": "character/shion_previous01/tapLines/0",
+    "ja": "この頃の私、どんな風に見えるかな？",
+    "en": "I wonder what I look like to you back then."
+  },
+  {
+    "id": "character/shion_previous01/tapLines/1",
+    "ja": "大切な人たちを守りたかったんだ",
+    "en": "I wanted to protect the people close to me."
+  },
+  {
+    "id": "character/shion_previous01/tapLines/2",
+    "ja": "今のあなたに出会えて、本当によかった",
+    "en": "I'm really glad I met you as you are now."
+  },
+  {
+    "id": "character/shion_spa01/greetLines/0",
+    "ja": "おかえりなさい！シオンです",
+    "en": "Welcome back! It's Shion."
+  },
+  {
+    "id": "character/shion_spa01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/shion_spa01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/shion_spa01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/typhon01/greetLines/0",
+    "ja": "ボクはテュフォン！『傲慢の魔女』なのだ！",
+    "en": "I'm Typhon! The Witch of Pride!"
+  },
+  {
+    "id": "character/typhon01/greetLines/1",
+    "ja": "お前は悪人か？善人か？キリキリ白状するのだ！",
+    "en": "Are you good or bad? Hurry up and confess!"
+  },
+  {
+    "id": "character/typhon01/quote",
+    "ja": "キリキリ罪を白状するのだ！",
+    "en": "Out with your sins, right now!"
+  },
+  {
+    "id": "character/typhon01/tapLines/0",
+    "ja": "ぎゅーって握手するのだ！痛くないなら悪人じゃないのだ！",
+    "en": "Gimme your hand and squeeze tight! If it doesn't hurt, you're not a bad guy!"
+  },
+  {
+    "id": "character/typhon01/tapLines/1",
+    "ja": "ふふん、ボクに悪戯したら裁きを下すのだ！",
+    "en": "Hmph! Play a trick on me and Typhon will pass judgment!"
+  },
+  {
+    "id": "character/typhon01/tapLines/2",
+    "ja": "お腹撫でてくれるのか？えへへ〜！",
+    "en": "Are you gonna rub my tummy? Hehehe!"
+  }
+]

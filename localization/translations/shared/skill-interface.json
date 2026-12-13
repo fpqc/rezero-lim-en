@@ -1,0 +1,722 @@
+[
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_0_rate",
+    "ja": "ダメージ{0}%上昇",
+    "en": "Damage increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_0_time",
+    "ja": "ダメージ{0}%上昇(効果ターン)",
+    "en": "Damage increased by {0}% (effect duration)"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_0_val",
+    "ja": "ダメージ{0}%上昇",
+    "en": "Damage increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_10_rate",
+    "ja": "弱化発動率{0}%上昇",
+    "en": "Debuff activation rate increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_10_time",
+    "ja": "弱化効果ターン{0}%上昇",
+    "en": "Debuff duration increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_10_val",
+    "ja": "弱化効果{0}%上昇",
+    "en": "Debuff potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_11_rate",
+    "ja": "連携攻撃発生率{0}%上昇",
+    "en": "Combo attack chance increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_11_time",
+    "ja": "連携攻撃発生率{0}%上昇",
+    "en": "Combo attack chance increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_11_val",
+    "ja": "連携攻撃発生率{0}%上昇",
+    "en": "Combo attack chance increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_1_rate",
+    "ja": "回復成功率{0}%上昇",
+    "en": "Healing success rate increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_1_time",
+    "ja": "回復{0}%上昇(効果ターン)",
+    "en": "Healing increased by {0}% (effect duration)"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_1_val",
+    "ja": "回復{0}%上昇",
+    "en": "Healing increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1000_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1001_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1002_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1003_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1004_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1005_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1006_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1007_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1008_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1009_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1010_time",
+    "ja": "フィールドの効果{0}ターン上昇",
+    "en": "Field effect duration increased by {0} turns"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1011_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1012_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1013_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1014_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1015_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1016_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1017_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1018_time",
+    "ja": "フィールドの効果{0}ターン上昇",
+    "en": "Field effect duration increased by {0} turns"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1019_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1020_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1021_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1022_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1023_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1024_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1025_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_1026_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2000_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2001_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2002_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2003_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2004_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2005_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2006_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2007_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2008_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2009_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2010_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2011_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2012_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2013_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2014_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2015_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2016_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2017_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2018_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2019_time",
+    "ja": "フィールドの効果{0}ターン上昇",
+    "en": "Field effect duration increased by {0} turns"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2020_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2021_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2031_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2032_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2033_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2035_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_2036_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_3000_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_3001_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_3002_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_3003_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_3004_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_3005_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_3006_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_3007_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_3008_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_3009_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_3010_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_3011_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_4000_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_4001_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_4002_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_4003_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_4004_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_5000_val",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_5001_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_5002_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_5003_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_5004_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_5005_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_5006_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_5007_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_5008_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_5009_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_5010_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_5011_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_5012_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_5013_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_5014_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_6000_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_7000_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_7001_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_7002_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_7003_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_7004_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_7005_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_7006_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_7007_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_7008_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_7009_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_7010_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_7011_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_7012_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_8000_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_8001_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_8002_rate",
+    "ja": "フィールドの効果{0}%上昇",
+    "en": "Field effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_24_rate",
+    "ja": "フィールド効果の発生率{0}%上昇",
+    "en": "Field effect activation rate increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_2_rate",
+    "ja": "強化成功率{0}%上昇",
+    "en": "Buff success rate increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_2_time",
+    "ja": "強化効果ターン{0}上昇",
+    "en": "Buff duration increased by {0} turns"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_2_val",
+    "ja": "強化効果{0}%上昇",
+    "en": "Buff potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_3_rate",
+    "ja": "弱化発動率{0}%上昇",
+    "en": "Debuff activation rate increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_3_time",
+    "ja": "弱化効果ターン{0}上昇",
+    "en": "Debuff duration increased by {0} turns"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_3_val",
+    "ja": "弱化効果{0}%上昇",
+    "en": "Debuff potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_4_rate",
+    "ja": "パッシブ効果成功率{0}%上昇",
+    "en": "Passive effect success rate increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_4_time",
+    "ja": "パッシブ効果{0}上昇(効果ターン)",
+    "en": "Passive effect increased by {0} (effect duration)"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_4_val",
+    "ja": "パッシブ効果{0}%上昇",
+    "en": "Passive effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_5_rate",
+    "ja": "反撃ダメージ成功率{0}%上昇",
+    "en": "Counterattack damage success rate increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_5_time",
+    "ja": "反撃ダメージ{0}%上昇(効果ターン)",
+    "en": "Counterattack damage increased by {0}% (effect duration)"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_5_val",
+    "ja": "反撃ダメージ{0}%上昇",
+    "en": "Counterattack damage increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_6_rate",
+    "ja": "スキル2効果成功率{0}%上昇",
+    "en": "Skill 2 effect success rate increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_6_time",
+    "ja": "スキル2効果{0}%上昇(効果ターン)",
+    "en": "Skill 2 potency increased by {0}% (effect duration)"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_6_val",
+    "ja": "スキル2効果{0}%上昇",
+    "en": "Skill 2 potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_7_rate",
+    "ja": "スキル3効果成功率{0}%上昇",
+    "en": "Skill 3 effect success rate increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_7_time",
+    "ja": "スキル3効果{0}%上昇(効果ターン)",
+    "en": "Skill 3 potency increased by {0}% (effect duration)"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_7_val",
+    "ja": "スキル3効果{0}%上昇",
+    "en": "Skill 3 potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_8_rate",
+    "ja": "復活効果成功率{0}%上昇",
+    "en": "Revival effect success rate increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_8_time",
+    "ja": "復活効果{0}%上昇(効果ターン)",
+    "en": "Revival effect potency increased by {0}% (effect duration)"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_8_val",
+    "ja": "復活効果{0}%上昇",
+    "en": "Revival effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_9_rate",
+    "ja": "召喚効果成功率{0}%上昇",
+    "en": "Summon effect success rate increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_9_time",
+    "ja": "召喚効果{0}%上昇(効果ターン)",
+    "en": "Summon effect potency increased by {0}% (effect duration)"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_9_val",
+    "ja": "召喚効果{0}%上昇",
+    "en": "Summon effect potency increased by {0}%"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_func_type_cooltime",
+    "ja": "クールタイム{0}ターン減少",
+    "en": "Cooldown reduced by {0} turns"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_root_subtitle",
+    "ja": "Lvアップ効果",
+    "en": "Level-Up Effects"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_root_title",
+    "ja": "スキル詳細",
+    "en": "Skill Details"
+  },
+  {
+    "id": "ui/text.json/skill_detail_dialog_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  }
+]

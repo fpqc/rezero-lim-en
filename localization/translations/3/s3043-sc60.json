@@ -1,0 +1,1177 @@
+[
+  {
+    "id": "section/3043/line/100/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/100/msg_text",
+    "ja": "この状況でおだててもらっても、\n出るのは夕食だったものぐらいですよ",
+    "en": "Flatter me all you want. The only thing I’m likely to bring up down here is my dinner."
+  },
+  {
+    "id": "section/3043/line/100/option/0/msg_quote",
+    "ja": "今そういう冗談は勘弁しろ。\nこっちまで気持ち悪くなる",
+    "en": "Spare me the jokes like that right now. You’re making me sick too."
+  },
+  {
+    "id": "section/3043/line/100/option/0/msg_quote_subject",
+    "ja": "指摘する",
+    "en": "Tell him to stop"
+  },
+  {
+    "id": "section/3043/line/100/option/1/msg_quote",
+    "ja": "お前が、こんな状況でそんな冗談を\n言える奴とは知らなかったぜ",
+    "en": "I didn’t know you could crack a joke in a situation like this."
+  },
+  {
+    "id": "section/3043/line/100/option/1/msg_quote_subject",
+    "ja": "感心する",
+    "en": "Be impressed"
+  },
+  {
+    "id": "section/3043/line/101/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/101/msg_text",
+    "ja": "冗談でも言ってないと、\nやってられないんですよ……",
+    "en": "If I didn’t joke about it, I couldn’t stand it…"
+  },
+  {
+    "id": "section/3043/line/102/msg_text",
+    "ja": "汚物と悪臭が充満する狭い管を、\n一同は吐き気をこらえながら\n身体を押し込むように這い進んでいく。",
+    "en": "They inched along the narrow pipe, squeezing through the filth and fighting the urge to vomit."
+  },
+  {
+    "id": "section/3043/line/103/msg_text",
+    "ja": "汚物に塗れ、悪臭に朦朧としながら、\n頭の中を掠めるのは「何故」という疑問。",
+    "en": "Covered in filth and dazed by the stench, they could think only one thing. Why?"
+  },
+  {
+    "id": "section/3043/line/104/msg_text",
+    "ja": "何故、こんな目に遭わなくてはならない。\n何故、こんな辛い思いをさせられる。",
+    "en": "Why did they have to go through this? Why did it have to be so miserable?"
+  },
+  {
+    "id": "section/3043/line/105/msg_text",
+    "ja": "思考は不服のオンパレードとなり、\n全員が多かれ少なかれ、似通った絶望感と\n戦いながら、真っ直ぐに外を目指した。",
+    "en": "The grievances went on and on. Each of them fought the same creeping despair as they crawled straight for the way out."
+  },
+  {
+    "id": "section/3043/line/106/msg_text",
+    "ja": "やがて――、",
+    "en": "Then, at last—"
+  },
+  {
+    "id": "section/3043/line/107/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3043/line/107/msg_text",
+    "ja": "あ、雨の匂いがします",
+    "en": "Oh, I smell rain."
+  },
+  {
+    "id": "section/3043/line/108/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/108/msg_text",
+    "ja": "外は、降ってるのか？\nいや、それよりも――、",
+    "en": "Is it raining out there? No, wait, that means—"
+  },
+  {
+    "id": "section/3043/line/109/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3043/line/109/msg_text",
+    "ja": "――見えた！　光や！！",
+    "en": "—I see it! Light!"
+  },
+  {
+    "id": "section/3043/line/110/msg_text",
+    "ja": "一瞬、強い光に目を焼かれる。\nしかし、すぐに光に視力が戻り、スバルたち\nは目の前の光景を目の当たりにした。",
+    "en": "The light blinded them for an instant. As their eyes adjusted, they saw what lay ahead."
+  },
+  {
+    "id": "section/3043/line/111/msg_text",
+    "ja": "それは――、\nそれは",
+    "en": "It was… It was—"
+  },
+  {
+    "id": "section/3043/line/112/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/112/msg_text",
+    "ja": "出た……外だ！！",
+    "en": "We made it… We’re outside!"
+  },
+  {
+    "id": "section/3043/line/113/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3043/line/113/msg_text",
+    "ja": "お姉ちゃん、お姉ちゃん……！\nボク、やりました……！",
+    "en": "Sis, Sis…! I did it…!"
+  },
+  {
+    "id": "section/3043/line/114/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3043/line/114/msg_text",
+    "ja": "全員、無事に出られましたですです！",
+    "en": "We all got out safe! Yes, we did!"
+  },
+  {
+    "id": "section/3043/line/115/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/115/msg_text",
+    "ja": "や、やった……やったぞ！\n俺たちは、勝ったんだ……！",
+    "en": "W-we did it… We did it! We won…!"
+  },
+  {
+    "id": "section/3043/line/116/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3043/line/116/msg_text",
+    "ja": "こんなん、もう二度と御免やで！",
+    "en": "I’m never doin’ that again!"
+  },
+  {
+    "id": "section/3043/line/117/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/117/msg_text",
+    "ja": "ああ……！\n見てくださいナツキさん！\n雨が、上がりますよ……！",
+    "en": "Ah…! Look, Mr. Natsuki! The rain’s letting up…!"
+  },
+  {
+    "id": "section/3043/line/118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/118/msg_text",
+    "ja": "本当だ……雲が晴れて……見ろよ！\n青い空と、青い湖が\n俺たちを祝福して――え？",
+    "en": "It is. The clouds are clearing… Look! The blue sky, the blue lake, like they’re welcoming us—huh?"
+  },
+  {
+    "id": "section/3043/line/119/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/119/msg_text",
+    "ja": "え……？",
+    "en": "Huh…?"
+  },
+  {
+    "id": "section/3043/line/120/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3043/line/120/msg_text",
+    "ja": "あ……？",
+    "en": "Eh…?"
+  },
+  {
+    "id": "section/3043/line/121/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/121/msg_text",
+    "ja": "な、な、な……",
+    "en": "Wh-wh-wh…"
+  },
+  {
+    "id": "section/3043/line/122/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/122/msg_text",
+    "ja": "なんじゃ、そりゃああああっ！",
+    "en": "What the hell is thaaat?!"
+  },
+  {
+    "id": "section/3043/line/123/msg_text",
+    "ja": "雨に体を濡らし、汚物と悪臭を流して、\n感動を分け合っていたスバルたちは\n遅れてその事実に気付いてしまう。",
+    "en": "They’d let the rain wash away the filth and the stink, thrilled to be standing out in the open. Only now did Subaru and the others realize the truth."
+  },
+  {
+    "id": "section/3043/line/124/msg_text",
+    "ja": "散々苦労して抜け出した監獄。\nその高い塀の外側に、大きな大きな湖が\n広がっている絶望的な事実に。",
+    "en": "They’d gone through hell to get past the high walls of the prison. On the other side stretched an enormous lake."
+  },
+  {
+    "id": "section/3043/line/125/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/125/msg_text",
+    "ja": "そ、そんな……監獄が\n湖に囲まれてたなんて……！",
+    "en": "N-no… The prison was surrounded by a lake…?!"
+  },
+  {
+    "id": "section/3043/line/126/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3043/line/126/msg_text",
+    "ja": "――ッ！\nまさか、窓のない竜車で監獄に運ばれてきた\nんは、これを隠すためやったんか！",
+    "en": "—! Is that why they brought us here in a dragon carriage with no windows? So we wouldn’t see it?!"
+  },
+  {
+    "id": "section/3043/line/127/msg_text",
+    "ja": "悔しげにリカードが地面を殴り、\nオットーがへなへなとその場に崩れ落ちる。",
+    "en": "Ricardo punched the ground in frustration. Otto’s legs gave way beneath him."
+  },
+  {
+    "id": "section/3043/line/128/msg_text",
+    "ja": "ヘータローとティビーも抱き合い、\n落胆を隠せない顔でへたり込んでしまった。",
+    "en": "Hetaro and Tivey clung to each other and slumped to the ground, their faces falling."
+  },
+  {
+    "id": "section/3043/line/129/msg_text",
+    "ja": "当然、脱獄計画がふいになったスバルも、\n彼らと心境は同じだ。\n怒りと失望が心中を渦巻いている。",
+    "en": "Subaru felt the same way. Anger and disappointment churned inside him as he watched the plan fall apart."
+  },
+  {
+    "id": "section/3043/line/130/msg_text",
+    "ja": "だが、ここでスバルが膝を屈すれば、\nそれこそ計画は完全に失敗に終わる――！",
+    "en": "But if he gave up now, their plan really would be finished."
+  },
+  {
+    "id": "section/3043/line/131/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/131/msg_text",
+    "ja": "まだだ！　まだ終わっちゃいない！\n周りを湖に囲まれてるってんなら、\n湖を渡るか、そうでなきゃ……",
+    "en": "No! It’s not over yet! If there’s a lake all around us, we’ll cross the lake, or else…"
+  },
+  {
+    "id": "section/3043/line/132/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/132/msg_text",
+    "ja": "――！　あれだ！　橋がある！\nあの橋を渡れば外に出られるはずだ！\nまだ諦めるには早い……",
+    "en": "—! There! A bridge! If we cross it, we can get out of here! It’s too soon to give up—"
+  },
+  {
+    "id": "section/3043/line/133/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/3043/line/133/msg_text",
+    "ja": "――いいや、ここまでだ。",
+    "en": "—No. This is as far as you go."
+  },
+  {
+    "id": "section/3043/line/134/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/134/msg_text",
+    "ja": "な……っ！？",
+    "en": "Wh—?!"
+  },
+  {
+    "id": "section/3043/line/135/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/135/msg_text",
+    "ja": "お前たちの脱獄劇は終わりだよ。\nまったく、手間取らせてくれたものだ",
+    "en": "Your little prison break is over. You’ve caused me quite a bit of trouble."
+  },
+  {
+    "id": "section/3043/line/136/msg_text",
+    "ja": "その言葉と共に姿を見せるゴドロフ。\nそして、ゴドロフの従える看守たち――。",
+    "en": "Godorov stepped into view as he spoke, the guards under his command with him."
+  },
+  {
+    "id": "section/3043/line/137/msg_text",
+    "ja": "スバルたちは完全に取り囲まれていた。",
+    "en": "Subaru and the others were surrounded."
+  },
+  {
+    "id": "section/3043/line/138/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/138/msg_text",
+    "ja": "ご、ゴドロフ……！",
+    "en": "G-Godorov…!"
+  },
+  {
+    "id": "section/3043/line/139/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/139/msg_text",
+    "ja": "ゴドロフ所長、だ。\nまぁ、お前たちのような低俗な犯罪者に\nモノの道理を説くだけ無駄だろうが",
+    "en": "That’s Warden Godorov. Though I doubt there’s any point explaining basic manners to low criminals like you."
+  },
+  {
+    "id": "section/3043/line/140/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/140/msg_text",
+    "ja": "犯罪者だと……？\nお前は俺たちが冤罪って知ってるだろ！\nそれをいけしゃあしゃあと……",
+    "en": "Criminals…? You know we were framed! How can you stand there saying that…?"
+  },
+  {
+    "id": "section/3043/line/141/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/141/msg_text",
+    "ja": "何を言ったところで負け犬の遠吠えだ。\n世の中にはな、絶対に逆らってはならない\n相手がいるんだ。権力者というな",
+    "en": "Nothing you say means a thing. There are people in this world you must never defy. They’re called people with power."
+  },
+  {
+    "id": "section/3043/line/142/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/142/msg_text",
+    "ja": "さあ、奴らを捕らえろ！",
+    "en": "Now, seize them!"
+  },
+  {
+    "id": "section/3043/line/143/msg_character",
+    "ja": "看守たち",
+    "en": "Guards"
+  },
+  {
+    "id": "section/3043/line/143/msg_text",
+    "ja": "――おおおお！！",
+    "en": "—Yaaah!"
+  },
+  {
+    "id": "section/3043/line/144/msg_text",
+    "ja": "ゴドロフの命令に従い、\n看守たちが一斉に襲い掛かってくる。とっさ\nにスバルたちも逃れようとするが――、",
+    "en": "At Godorov’s order, the guards charged as one. Subaru and the others turned to flee, but—"
+  },
+  {
+    "id": "section/3043/line/145/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3043/line/145/msg_text",
+    "ja": "大人しくしろ！",
+    "en": "Hold still!"
+  },
+  {
+    "id": "section/3043/line/146/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/146/msg_text",
+    "ja": "うわああああっ！！",
+    "en": "Aaaaah!"
+  },
+  {
+    "id": "section/3043/line/147/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/147/msg_text",
+    "ja": "オットーっ！！",
+    "en": "Otto!"
+  },
+  {
+    "id": "section/3043/line/148/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3043/line/148/msg_text",
+    "ja": "あかんぞ、兄ちゃん！\nあの兄ちゃんはワイに任せえ！",
+    "en": "Don’t, lad! Leave him to me!"
+  },
+  {
+    "id": "section/3043/line/149/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3043/line/149/msg_text",
+    "ja": "せめて、ナツキさんだけでも……",
+    "en": "At least you can get away, Mr. Natsuki…"
+  },
+  {
+    "id": "section/3043/line/150/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3043/line/150/msg_text",
+    "ja": "皆さんの相手は僕たちですです！",
+    "en": "You’re dealing with us now! Yes, you are!"
+  },
+  {
+    "id": "section/3043/line/151/msg_text",
+    "ja": "オットーが首輪の電流に倒れ、\nリカードたちが看守を牽制し、\nスバルの逃げ道を作ろうとしてくれる。",
+    "en": "Otto collapsed under the shock from his collar. Ricardo and the others held off the guards to give Subaru an opening."
+  },
+  {
+    "id": "section/3043/line/152/msg_text",
+    "ja": "しかし、首輪の電流の前に、\n一人、また一人と打ち倒されていき――、",
+    "en": "But the collars brought them down one by one…"
+  },
+  {
+    "id": "section/3043/line/153/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3043/line/153/msg_text",
+    "ja": "がぁぁぁッ！\n……この、クソだらぁ",
+    "en": "Gaaagh! …You damn bastards."
+  },
+  {
+    "id": "section/3043/line/154/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/154/msg_text",
+    "ja": "リカード！　ぐあっ！？",
+    "en": "Ricardo! Gah?!"
+  },
+  {
+    "id": "section/3043/line/155/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/155/msg_text",
+    "ja": "やれやれ、本当にてこずらせてくれる。\nだが、それもここまでだ",
+    "en": "Good grief. You really made me work for this. But that’s over now."
+  },
+  {
+    "id": "section/3043/line/156/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/156/msg_text",
+    "ja": "ぐ……ゴドロフ……ごあっ！",
+    "en": "Ngh… Godorov… Gah!"
+  },
+  {
+    "id": "section/3043/line/157/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/157/msg_text",
+    "ja": "何度も言わせるな。\nゴドロフ所長、だ。無能な首謀者め",
+    "en": "Don’t make me say it again. Warden Godorov. You’re a sorry excuse for a ringleader."
+  },
+  {
+    "id": "section/3043/line/158/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/158/msg_text",
+    "ja": "何をしでかすかと思ったが、\n情報統制があまりにお粗末だったな",
+    "en": "I wondered what you were up to, but you did a miserable job keeping it secret."
+  },
+  {
+    "id": "section/3043/line/159/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/159/msg_text",
+    "ja": "少し痛めつけてやったら、他の囚人はすぐに\nお前たちに協力していたことを吐いたぞ",
+    "en": "A little rough treatment and the other prisoners told us right away that they’d been helping you."
+  },
+  {
+    "id": "section/3043/line/160/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/160/msg_text",
+    "ja": "詳しいことは知らないが、\nお前たちの踊りに付き合っていたとな",
+    "en": "They didn’t know the finer points, but they told us they’d been going along with that dance of yours."
+  },
+  {
+    "id": "section/3043/line/161/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/161/msg_text",
+    "ja": "それで計画がバレたのか……。\nクソ、汚い真似しやがって",
+    "en": "So that’s how you found out… Damn it. You fight dirty."
+  },
+  {
+    "id": "section/3043/line/162/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/162/msg_text",
+    "ja": "下水を抜けたお前たちほど汚れられんよ。\n頑張りは認めるが、ここまでだ",
+    "en": "About the only ones dirtier than me would be the men who just crawled through a sewer. I’ll give you credit for trying, but you’re done."
+  },
+  {
+    "id": "section/3043/line/163/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/163/msg_text",
+    "ja": "大人しく牢に戻れ。\nそうすれば……",
+    "en": "Go back to your cells without a fuss. If you do…"
+  },
+  {
+    "id": "section/3043/line/164/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/164/msg_text",
+    "ja": "他の囚人たちと一緒に、\nまとめて皆殺しにしてやる、か？",
+    "en": "You’ll kill us all along with the other prisoners, is that it?"
+  },
+  {
+    "id": "section/3043/line/165/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/165/msg_text",
+    "ja": "イグレシア公の言いなりのくせに、\n所長なんて偉そうに名乗るなよ。\nわかりやすく、お山の大将って名乗れ",
+    "en": "You do whatever Duke Iglesia tells you and still put on airs about being the warden. How about calling yourself king of the scrap heap instead?"
+  },
+  {
+    "id": "section/3043/line/166/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/166/msg_text",
+    "ja": "貴様、どこまで知っている！？\nまさか、クーデター計画まで……",
+    "en": "How much do you know?! Don’t tell me you know about the coup—"
+  },
+  {
+    "id": "section/3043/line/167/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/167/msg_text",
+    "ja": "さあて、な――！",
+    "en": "Wouldn’t you like to know—!"
+  },
+  {
+    "id": "section/3043/line/168/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/168/msg_text",
+    "ja": "なに――！？",
+    "en": "What—?!"
+  },
+  {
+    "id": "section/3043/line/169/msg_text",
+    "ja": "狼狽するゴドロフの隙をつき、\nスバルはとっさに湖へと身を投げた。",
+    "en": "In the instant Godorov faltered, Subaru threw himself into the lake."
+  },
+  {
+    "id": "section/3043/line/170/msg_text",
+    "ja": "水音、全身が冷たい水に浸かり、\n暗い水中の中で懸命に足掻く――。",
+    "en": "There was a splash, then cold water all around him. He thrashed in the darkness beneath the surface."
+  },
+  {
+    "id": "section/3043/line/171/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/171/msg_text",
+    "ja": "馬鹿め！　逃がすと思うか！",
+    "en": "You fool! Did you think I’d let you get away?!"
+  },
+  {
+    "id": "section/3043/line/172/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/172/msg_text",
+    "ja": "が、ぐばぁっ！",
+    "en": "G-gblargh!"
+  },
+  {
+    "id": "section/3043/line/173/msg_text",
+    "ja": "ゴドロフの声が頭上から降り、\n次の瞬間、首を起点に電撃が全身を襲う。\n首輪だ。この距離でも、電流は有効――。",
+    "en": "Godorov’s voice came from above. A shock shot from Subaru’s neck through his whole body. The collar still worked at this range."
+  },
+  {
+    "id": "section/3043/line/174/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/174/msg_text",
+    "ja": "（チクショウ、水中でもお構いなしか……！\n　けど、水で電流の効果は散ってる……）",
+    "en": "(Damn it. It even works underwater…! But the water’s taking some of the sting out of it…)"
+  },
+  {
+    "id": "section/3043/line/175/msg_text",
+    "ja": "かろうじて、手足は動く。\n動くなら泳げる。足掻ける。抗える。\nここで諦めたら、何のために――、",
+    "en": "He could just about move his arms and legs. If he could move, he could swim. He could fight. If he gave up here, what had any of it been for—?"
+  },
+  {
+    "id": "section/3043/line/176/msg_text",
+    "ja": "このことを、誰かに伝えなくては――、",
+    "en": "He had to tell somebody what had happened—"
+  },
+  {
+    "id": "section/3043/line/177/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/177/msg_text",
+    "ja": "（いける……いけ、少しでも、前に、\n　水をかいて……逃げれば、みんなも……）",
+    "en": "(I can do it… Come on… A little farther… Keep swimming… If I get away, everyone else can…)"
+  },
+  {
+    "id": "section/3043/line/178/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/178/msg_text",
+    "ja": "（……さみぃ……氷の中にいるみたいだ……\n　それに……息も……）",
+    "en": "(…So cold… It’s like I’m inside a block of ice… And I can’t… breathe…)"
+  },
+  {
+    "id": "section/3043/line/179/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/179/msg_text",
+    "ja": "（負け、るな……こんだけ泳いだなら……\n　一度、息継ぎしても……！）",
+    "en": "(Don’t… give up… I’ve swum this far… I can come up for air once…!)"
+  },
+  {
+    "id": "section/3043/line/180/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/180/msg_text",
+    "ja": "え――？",
+    "en": "Huh—?"
+  },
+  {
+    "id": "section/3043/line/181/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/3043/line/181/msg_text",
+    "ja": "オオオオオオオオオオ\nオッッ！",
+    "en": "ROOOOOOOAR!"
+  },
+  {
+    "id": "section/3043/line/182/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/182/msg_text",
+    "ja": "は？",
+    "en": "What?"
+  },
+  {
+    "id": "section/3043/line/183/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/183/msg_text",
+    "ja": "ちょ――",
+    "en": "Wai—"
+  },
+  {
+    "id": "section/3043/line/184/msg_text",
+    "ja": "明けたはずの夜が、スバルの周りにだけ\n再び到来した。とても生臭い夜。ざらつく\n赤黒い肉の皿の上に、彼は載っている。",
+    "en": "Dawn had broken, yet night fell again around Subaru alone. It stank of raw flesh. He was lying on a rough slab of dark red meat."
+  },
+  {
+    "id": "section/3043/line/185/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/185/msg_text",
+    "ja": "嘘だろ……！\nや、やだ……それは、それだけは……！",
+    "en": "No way…! N-no… Not this. Anything but this…!"
+  },
+  {
+    "id": "section/3043/line/186/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/186/msg_text",
+    "ja": "ま――ッ。",
+    "en": "Wai—!"
+  },
+  {
+    "id": "section/3043/line/187/msg_text",
+    "ja": "無数の鋭い牙がスバルの体を引き裂き、\nかち割り、砕き、かみ潰す。飛び散る\n血潮と肉汁をその主はゆっくり味わった。",
+    "en": "Countless sharp fangs tore into Subaru, breaking and crushing him. The creature took its time savoring the blood and juices."
+  },
+  {
+    "id": "section/3043/line/188/msg_text",
+    "ja": "動かなくなった肉片は、\n真っ暗な喉の奥へと滑りこんでいく――。",
+    "en": "The motionless scraps of flesh slid down into the black throat—"
+  },
+  {
+    "id": "section/3043/line/189/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/189/msg_text",
+    "ja": "気持ちはわかるが、今、\nその冗談はシャレにならねぇからやめろ",
+    "en": "I get it, but that joke isn’t funny right now. Please stop."
+  },
+  {
+    "id": "section/3043/line/190/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/3043/line/190/msg_text",
+    "ja": "オオオオオオオオオオオオ\nオッ！",
+    "en": "ROOOOOOOOAR!"
+  },
+  {
+    "id": "section/3043/line/191/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/191/msg_text",
+    "ja": "冗談でも言ってないと、\nやってられない状況なんですよ",
+    "en": "This is exactly the sort of situation I can’t get through without a joke."
+  },
+  {
+    "id": "section/3043/line/61/msg_text",
+    "ja": "――準備は整った。いよいよスバルたちの脱\n獄計画が開始される。",
+    "en": "All the preparations are in place. At last, Subaru and the others put their escape plan into action."
+  },
+  {
+    "id": "section/3043/line/62/msg_text",
+    "ja": "――スバルの監房・夜",
+    "en": "—Subaru’s cell, night"
+  },
+  {
+    "id": "section/3043/line/63/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3043/line/63/msg_text",
+    "ja": "――いよいよか。\n準備に抜かりはないな？",
+    "en": "—Is it time? You haven’t missed anything?"
+  },
+  {
+    "id": "section/3043/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/64/msg_text",
+    "ja": "牢の鍵に、脱出用の穴掘り。\nここ数日、見張りのスケジュールも\n確認したから、人事は尽くした",
+    "en": "We’ve got the cell keys, the tunnel, and the guards’ schedule from the last few days. We’ve done everything we can."
+  },
+  {
+    "id": "section/3043/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/65/msg_text",
+    "ja": "あとは、天が微笑むのを待つだけだ",
+    "en": "Now we just have to hope heaven smiles on us."
+  },
+  {
+    "id": "section/3043/line/66/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3043/line/66/msg_text",
+    "ja": "天が微笑む、か。\n確かに、天が微笑むとしたら、自分の\nやるべきに万全を尽くした相手にこそだ",
+    "en": "Heaven smiles, hm? I suppose if it smiles on anyone, it’ll be the ones who’ve done all they can."
+  },
+  {
+    "id": "section/3043/line/67/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3043/line/67/msg_text",
+    "ja": "お前たちがそうなるよう、\nこの監房から祈っておくこととする",
+    "en": "I’ll be praying from this cell that it smiles on you."
+  },
+  {
+    "id": "section/3043/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/68/msg_text",
+    "ja": "……なぁ、本当にこないのか？\nあんた一人ぐらいなら一緒にこれるぞ",
+    "en": "…Hey, are you really not coming? We can make room for one more."
+  },
+  {
+    "id": "section/3043/line/69/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3043/line/69/msg_text",
+    "ja": "計画を曲げるのはよせ。\nそれに何度も言ったはずだ。\n俺は、俺の罪を償う。それが責務だ",
+    "en": "Don’t change the plan. And I’ve told you more than once. I’ll pay for what I did. That’s my responsibility."
+  },
+  {
+    "id": "section/3043/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/70/msg_text",
+    "ja": "……わかった。いずれにせよ、この監獄で\n起こる虐殺計画は食い止めてみせる。\nそれだけは約束するよ",
+    "en": "…All right. One way or another, I’m going to stop the massacre they’re planning. I promise you that much."
+  },
+  {
+    "id": "section/3043/line/71/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3043/line/71/msg_text",
+    "ja": "ああ。――もういけ",
+    "en": "I know. —Go on."
+  },
+  {
+    "id": "section/3043/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/72/msg_text",
+    "ja": "おうよ。……うし、鍵が開いた",
+    "en": "Right. …Yes, it’s unlocked."
+  },
+  {
+    "id": "section/3043/line/73/msg_text",
+    "ja": "小さな音を立て、牢の扉が開く。\n石鹸で作った複製の鍵は壊れたが、\nこの一回限りの役目を十分に果たした。",
+    "en": "The cell door clicked open. The copy made of soap broke, but it had done the one job it was made for."
+  },
+  {
+    "id": "section/3043/line/74/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3043/line/74/msg_text",
+    "ja": "達者でな。上手くやれよ。\n幸運を祈ってるぞ",
+    "en": "Take care of yourself. Get it done. I’m wishing you luck."
+  },
+  {
+    "id": "section/3043/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/75/msg_text",
+    "ja": "ああ……短い間だったけど、\n世話んなった。また会えたら、\nリンガのタルートでも食おうぜ",
+    "en": "Yeah… We weren’t together long, but you did a lot for me. If we meet again, let’s have an appa tart or something."
+  },
+  {
+    "id": "section/3043/line/76/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3043/line/76/msg_text",
+    "ja": "ふ、タルートか。それはいい。\nだが、タルートにするなら、\nオラージュが一番美味いぞ",
+    "en": "Heh. A tart, hm? Sounds good. But orages make the best tarts."
+  },
+  {
+    "id": "section/3043/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/77/msg_text",
+    "ja": "覚えておくよ",
+    "en": "I’ll remember that."
+  },
+  {
+    "id": "section/3043/line/78/msg_text",
+    "ja": "――ギルモア監獄の運動場・夜",
+    "en": "—Gilmore Prison yard, night"
+  },
+  {
+    "id": "section/3043/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/79/msg_text",
+    "ja": "――よし、全員いるな？",
+    "en": "—All right. Everybody here?"
+  },
+  {
+    "id": "section/3043/line/80/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3043/line/80/msg_text",
+    "ja": "はい、ナツキさんの鍵のおかげです。\nすごい手先が器用なんですね",
+    "en": "Yes, thanks to your keys, Mr. Natsuki. You’re really good with your hands."
+  },
+  {
+    "id": "section/3043/line/81/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3043/line/81/msg_text",
+    "ja": "使い方次第で大悪党にもなれるですです。\nナツキさんは将来、\nまたここに戻ってくるかもですよ",
+    "en": "You could be a master criminal if you used that talent the right way. Yes, you could. We might see you back here someday, Mr. Natsuki."
+  },
+  {
+    "id": "section/3043/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/82/msg_text",
+    "ja": "褒めるなら最後まで褒め切ろうよ！",
+    "en": "If you’re gonna compliment me, stick with it to the end!"
+  },
+  {
+    "id": "section/3043/line/83/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3043/line/83/msg_text",
+    "ja": "こらこら、でかい声出すんやない。\nこれから脱獄するんがわかってへんのかい",
+    "en": "Now, now. Keep your voice down. You do know we’re about to break out, don’t you?"
+  },
+  {
+    "id": "section/3043/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/84/msg_text",
+    "ja": "ぐ……っ。\nリカードに言われるとは……！",
+    "en": "Ngh… I can’t believe I’m getting that from you, Ricardo…!"
+  },
+  {
+    "id": "section/3043/line/85/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/85/msg_text",
+    "ja": "はいはい、そこまでですよ。\nともあれ、最初の一歩にはこぎつけました。\nあとは……",
+    "en": "All right, that’s enough. We’ve made it this far. Now…"
+  },
+  {
+    "id": "section/3043/line/86/msg_text",
+    "ja": "全員で頷き合い、土を被せてカモフラージュ\nしてあった下水への穴を掘り出す。\n深々と、奥へ続いている脱獄用の穴――、",
+    "en": "They all nodded and cleared away the dirt hiding the opening to the sewer. The tunnel stretched into the dark."
+  },
+  {
+    "id": "section/3043/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/87/msg_text",
+    "ja": "こうして夜に見ると、かなり怖いな。\nこれ、ちゃんと出入りできるか？",
+    "en": "It’s pretty scary looking at it at night. Can we really fit through there?"
+  },
+  {
+    "id": "section/3043/line/88/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/88/msg_text",
+    "ja": "一応、繋がっていることは\nネズミに頼んで確認してありますよ。\n問題があるとすれば……",
+    "en": "I asked the rat to make sure it goes all the way through. If there’s a problem, it’ll be…"
+  },
+  {
+    "id": "section/3043/line/89/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3043/line/89/msg_text",
+    "ja": "ワイの図体やな！\nまぁ、何とかなるやろ。いくとしようや",
+    "en": "The size of me, right? I’ll manage somehow. Let’s go."
+  },
+  {
+    "id": "section/3043/line/90/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/90/msg_text",
+    "ja": "リカードが詰まって脱獄失敗、\nは展開として情けなさすぎるからな。\nそうならないと信じて、いこう！",
+    "en": "If Ricardo gets stuck and that’s the end of our jailbreak, it’d be too embarrassing for words. So let’s hope that doesn’t happen. Come on!"
+  },
+  {
+    "id": "section/3043/line/91/msg_character",
+    "ja": "全員",
+    "en": "Everyone"
+  },
+  {
+    "id": "section/3043/line/91/msg_text",
+    "ja": "――おう！",
+    "en": "—Yeah!"
+  },
+  {
+    "id": "section/3043/line/92/msg_text",
+    "ja": "――ギルモア監獄の下水管・夜",
+    "en": "—Gilmore Prison sewer, night"
+  },
+  {
+    "id": "section/3043/line/93/msg_text",
+    "ja": "最も、道幅が危ぶまれたリカードを先頭に、\n一同は穴を抜け、下水管へ入る。",
+    "en": "Ricardo, the one they were most worried about fitting through, went first. The rest followed him down into the sewer."
+  },
+  {
+    "id": "section/3043/line/94/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/94/msg_text",
+    "ja": "ぐおお……！\n想像はしてたが、鼻が曲がる……！",
+    "en": "Guh…! I knew it’d stink, but this is turning my nose inside out!"
+  },
+  {
+    "id": "section/3043/line/95/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3043/line/95/msg_text",
+    "ja": "穴の道幅の次は、この悪臭かいな……。\n正直、こっちの方がワイらみたいな獣人は\nずっと応えるわ……",
+    "en": "First the tight squeeze, now this stench… Honestly, the smell’s a lot worse for beastfolk like us…"
+  },
+  {
+    "id": "section/3043/line/96/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3043/line/96/msg_text",
+    "ja": "うきゅーっ！\n臭い臭い臭いです……！",
+    "en": "Eeegh! It stinks, it stinks, it stinks!"
+  },
+  {
+    "id": "section/3043/line/97/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3043/line/97/msg_text",
+    "ja": "うう……もうやだよぉ……。\nお姉ちゃぁん……っ",
+    "en": "Ugh… I wanna go home… Sis…"
+  },
+  {
+    "id": "section/3043/line/98/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/98/msg_text",
+    "ja": "しかし、この状況でもまだマシなんだよな。\nオットーがいなけりゃ、臭いだけじゃなく、\nネズミさんたちの大歓迎を受けてたとこだ",
+    "en": "Believe it or not, it could be worse. Without Otto, we’d have the smell and a warm welcome from the sewer rats."
+  },
+  {
+    "id": "section/3043/line/99/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/99/msg_text",
+    "ja": "それがないだけでもだいぶマシだぜ",
+    "en": "At least we don’t have to deal with that."
+  },
+  {
+    "id": "section/3043/scene/60/name",
+    "ja": "脱獄実行[♪]",
+    "en": "The Escape Begins[♪]"
+  },
+  {
+    "id": "section/3043/scene/60/route",
+    "ja": "本編：True",
+    "en": "Main Story: True"
+  }
+]

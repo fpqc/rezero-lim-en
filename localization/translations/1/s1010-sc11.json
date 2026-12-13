@@ -1,0 +1,672 @@
+[
+  {
+    "id": "section/1010/line/114/msg_text",
+    "ja": "迷子を助けて時間をロスするなど、難航\nする聞き込みの途中、歩き疲れたスバルとサ\nテラは、少しだけ公園で休憩することに……",
+    "en": "Helping the lost girl cost them time, and their search has been slow going. Footsore, Subaru and Satella stop for a short rest in the park…"
+  },
+  {
+    "id": "section/1010/line/115/msg_text",
+    "ja": "――王都の公園・昼",
+    "en": "Royal Capital, Park — Day"
+  },
+  {
+    "id": "section/1010/line/116/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/116/msg_text",
+    "ja": "で、迷子問題を解決したはいいですが、\nだいぶ遠回りになった件について、\nお姉さんはどう釈明をなさるんでしょーか",
+    "en": "So, the lost kid situation is resolved, which is great. Now, miss, how do you account for the considerable detour we took?"
+  },
+  {
+    "id": "section/1010/line/117/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/117/msg_text",
+    "ja": "簡単よ。これで私たちは気持ちよく、\n探し物の続きができるでしょ？",
+    "en": "Easy. Now we can get back to our search with a clear conscience, can’t we?"
+  },
+  {
+    "id": "section/1010/line/118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/118/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/1010/line/119/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/119/msg_text",
+    "ja": "徽章を取り戻せてたって、あの子を放り出し\nてたらきっと後悔したもの",
+    "en": "Even if I’d gotten my insignia back, I know I’d have regretted leaving that girl there."
+  },
+  {
+    "id": "section/1010/line/120/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/120/msg_text",
+    "ja": "あの子も助けてあげて、\n捜し物も無事取り戻せる……ね？\nそれが一番いいでしょ？",
+    "en": "We can help the girl AND get back what I lost. See? Isn’t that the best outcome?"
+  },
+  {
+    "id": "section/1010/line/120/option/0/msg_quote",
+    "ja": "まいったな、考えを改めねぇと。\n君はとんでもなく欲張りだったんだな",
+    "en": "You got me. I’ve gotta revise my opinion of you. Turns out you’re incredibly greedy."
+  },
+  {
+    "id": "section/1010/line/120/option/0/msg_quote_subject",
+    "ja": "理解する",
+    "en": "See her point"
+  },
+  {
+    "id": "section/1010/line/120/option/1/msg_quote",
+    "ja": "確かに、これで『迷子の女の子を見捨てて\nきたけど、徽章は無事に取り戻して万事\nめでたしだぜ！』って言わずに済むもんな！",
+    "en": "True! Now I won’t have to say, “Sure, we abandoned a lost little girl, but we got the insignia back, so all’s well that ends well!”"
+  },
+  {
+    "id": "section/1010/line/120/option/1/msg_quote_subject",
+    "ja": "自虐する",
+    "en": "Poke fun at yourself"
+  },
+  {
+    "id": "section/1010/line/121/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/121/msg_text",
+    "ja": "それより……どうして、手伝ってくれたの？\nスバル、反対してたのに",
+    "en": "Anyway… why did you help, Subaru? You were against it."
+  },
+  {
+    "id": "section/1010/line/122/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/122/msg_text",
+    "ja": "特に深い理由なんてないよ。\n言ったろ？　一日一善",
+    "en": "No deep reason. I told you, right? One good deed a day."
+  },
+  {
+    "id": "section/1010/line/123/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/123/msg_text",
+    "ja": "じゃあ、女の子を助けてあげられたから、\nもう今日の一善は済んだんじゃない？",
+    "en": "Then since you helped that little girl, doesn’t that mean you’ve done your good deed for today?"
+  },
+  {
+    "id": "section/1010/line/123/option/0/msg_quote",
+    "ja": "正論すぎる切り返し！　いやいや、\nそうやってまた俺が徽章探しを手伝うの、\n遠慮しようとか思ってませんか？",
+    "en": "That comeback’s a little TOO reasonable! Hang on, is this another attempt to politely turn down my help finding the insignia?"
+  },
+  {
+    "id": "section/1010/line/123/option/0/msg_quote_subject",
+    "ja": "言葉の裏を読む",
+    "en": "Read between the lines"
+  },
+  {
+    "id": "section/1010/line/123/option/1/msg_quote",
+    "ja": "いや、ほら、いいことは一日に\n何回やってもいいじゃん。\nそっちは明日の分の前倒しだよ！",
+    "en": "Hey, there’s no limit on good deeds per day. I’m just getting a head start on tomorrow’s!"
+  },
+  {
+    "id": "section/1010/line/123/option/1/msg_quote_subject",
+    "ja": "屁理屈をこねる",
+    "en": "Twist the logic"
+  },
+  {
+    "id": "section/1010/line/124/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/124/msg_text",
+    "ja": "それって、一番初めの目的からどんどん\nズレちゃってるんじゃ……",
+    "en": "Isn’t that getting further and further away from what you set out to do…?"
+  },
+  {
+    "id": "section/1010/line/125/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/125/msg_text",
+    "ja": "辻褄は合ってるからいいの！",
+    "en": "My story holds together, and that’s what counts!"
+  },
+  {
+    "id": "section/1010/line/126/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/126/msg_text",
+    "ja": "わかったわ。\nスバルって……すごーく、\n損する性格してるのね",
+    "en": "All right. Subaru… you’re the sort of person who reeeally gets the short end of the stick, aren’t you?"
+  },
+  {
+    "id": "section/1010/line/127/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/127/msg_text",
+    "ja": "他の誰でもなく\n君にだけは言われたくねぇな！",
+    "en": "You’re the last person in the world I want to hear that from!"
+  },
+  {
+    "id": "section/1010/line/128/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/128/msg_text",
+    "ja": "悪い子じゃ、ないのよね……",
+    "en": "You’re not a bad boy, are you…"
+  },
+  {
+    "id": "section/1010/line/129/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/129/msg_text",
+    "ja": "だからなんで年下扱い？\n俺と君ってそこまで歳の差ないと思うぜ？",
+    "en": "Again with treating me like I’m younger! I don’t think we’re all that far apart in age, you know?"
+  },
+  {
+    "id": "section/1010/line/130/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/130/msg_text",
+    "ja": "その予想、当てにならないと思う。\n……私、ハーフエルフだから",
+    "en": "I wouldn’t put much faith in that guess. …I’m a half-elf."
+  },
+  {
+    "id": "section/1010/line/131/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/131/msg_text",
+    "ja": "――！",
+    "en": "—!"
+  },
+  {
+    "id": "section/1010/line/132/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/132/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/1010/line/133/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/133/msg_text",
+    "ja": "……なるほどな。\nどうりで可愛いと思った。\nエルフが美人ってのはお約束だもんな",
+    "en": "…Oh, that explains it. No wonder you’re cute. Elves are always beautiful. It’s practically a rule."
+  },
+  {
+    "id": "section/1010/line/134/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/134/msg_text",
+    "ja": "え…",
+    "en": "Huh…?"
+  },
+  {
+    "id": "section/1010/line/135/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/135/msg_text",
+    "ja": "……ん？　どったの？",
+    "en": "…Hm? What’s up?"
+  },
+  {
+    "id": "section/1010/line/136/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/136/msg_text",
+    "ja": "どうしたのっていうか……\nあの、ほら、私、ハーフエルフ……",
+    "en": "What’s up…? Um, you know, I’m a half-elf…"
+  },
+  {
+    "id": "section/1010/line/137/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/137/msg_text",
+    "ja": "聞いたよ？",
+    "en": "Yeah, I heard you."
+  },
+  {
+    "id": "section/1010/line/138/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/138/msg_text",
+    "ja": "――ぁ",
+    "en": "…Ah."
+  },
+  {
+    "id": "section/1010/line/140/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/140/msg_text",
+    "ja": "痛っ……くはねぇけど、\n急になにすんの！？",
+    "en": "Ow… Actually, that didn’t hurt, but what was that for?!"
+  },
+  {
+    "id": "section/1010/line/141/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1010/line/141/msg_text",
+    "ja": "何となく、堪え難いむずむず感を\n形にしたくて",
+    "en": "I just had this unbearable itch to do something, and that’s how it came out."
+  },
+  {
+    "id": "section/1010/line/142/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/142/msg_text",
+    "ja": "そんな理由じゃ殴られた側は\n納得いかねぇよ。\nプニプニだったから許すけど",
+    "en": "Speaking as the guy who got smacked, I don’t find that very convincing. But your paw was all squishy, so I forgive you."
+  },
+  {
+    "id": "section/1010/line/143/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1010/line/143/msg_text",
+    "ja": "ボクも別に怒って叩いたわけじゃないよ。\nどっちかっていうと、逆だね",
+    "en": "It’s not like I hit you because I was mad. If anything, quite the opposite."
+  },
+  {
+    "id": "section/1010/line/144/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/144/msg_text",
+    "ja": "……もうっ！\nスバルのオタンコナス！",
+    "en": "…Oh! Subaru, you nincompoop!"
+  },
+  {
+    "id": "section/1010/line/145/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/145/msg_text",
+    "ja": "オタンコナスって、きょうび聞かねぇな。\nそして何故に俺は罵倒されてるの？",
+    "en": "“Nincompoop”? There’s a word you don’t hear these days. Also, why am I getting called names?"
+  },
+  {
+    "id": "section/1010/line/146/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/146/msg_text",
+    "ja": "ふんだ、知らない。\nそれより探し物の続き、始めなきゃ",
+    "en": "Hmph. Wouldn’t you like to know. Anyway, we’d better get back to the search."
+  },
+  {
+    "id": "section/1010/line/147/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/147/msg_text",
+    "ja": "あ、ちょっと待って。ノープランで\n動き回っても、いい結果はついてこないぜ",
+    "en": "Hang on a sec. Wandering around without a plan isn’t gonna get us anywhere."
+  },
+  {
+    "id": "section/1010/line/148/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/148/msg_text",
+    "ja": "現場って、徽章が盗まれた場所ってこと？\n百回もいってる時間はないんだけど……",
+    "en": "By “the scene,” you mean the place where my insignia was stolen? I don’t have time to go there a hundred times…"
+  },
+  {
+    "id": "section/1010/line/149/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/149/msg_text",
+    "ja": "百回ってのはそんだけ大事って意味だよ。\n必要なら何度もいけって意味もあるけど……\nとにかく、今は少しでも情報が欲しいだろ？",
+    "en": "The “hundred times” part just means it’s that important. Though it does mean go back as often as you need to… Anyway, we need any scrap of info we can get, right?"
+  },
+  {
+    "id": "section/1010/line/150/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/150/msg_text",
+    "ja": "それはわかったけど……。\n現場に戻って、どうするの？",
+    "en": "I understand, but… what will we do when we get back to the scene?"
+  },
+  {
+    "id": "section/1010/line/150/option/0/msg_quote",
+    "ja": "目撃者がなかなか見つからないのは、犯人の\n逃走ルートがはっきりしてねぇからだ。\nけど、盗まれた場所で聞き込みをすれば……",
+    "en": "We can’t find witnesses because we don’t know which way the thief ran. But if we ask around where it actually happened…"
+  },
+  {
+    "id": "section/1010/line/150/option/0/msg_quote_subject",
+    "ja": "聞き込み",
+    "en": "Ask around"
+  },
+  {
+    "id": "section/1010/line/150/option/1/msg_quote",
+    "ja": "それは、それこそ現場を見てみないと、\n何とも言えねぇな。犯人が何か手掛かりを\n残してくれてればいいんだけど",
+    "en": "Hard to say till I’ve actually looked at the scene. I’m hoping the thief left us some kind of clue."
+  },
+  {
+    "id": "section/1010/line/150/option/1/msg_quote_subject",
+    "ja": "痕跡探し",
+    "en": "Look for traces"
+  },
+  {
+    "id": "section/1010/line/151/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/151/msg_text",
+    "ja": "手掛かりとは言えないけど……\nこのままじゃ手詰まりなのは一緒だもんね。\nうん、一度現場に戻ってみましょう",
+    "en": "It’s hardly a lead… but we’re at a dead end here anyway. All right, let’s go back to the scene."
+  },
+  {
+    "id": "section/1010/line/152/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/152/msg_text",
+    "ja": "あ、ちょっと待って。ノープランで\n動き回っても、いい結果はついてこないぜ",
+    "en": "Hang on a sec. Wandering around without a plan isn’t gonna get us anywhere."
+  },
+  {
+    "id": "section/1010/line/153/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/153/msg_text",
+    "ja": "ダメなの。ごめんなさい。……そもそも、\n衛兵には頼れない事情があるから。\n理由は言えないけど……",
+    "en": "I can’t. I’m sorry. …I have my reasons for not going to the guards in the first place. I can’t tell you why, though…"
+  },
+  {
+    "id": "section/1010/line/154/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/154/msg_text",
+    "ja": "そっか……。あー、けど、君のことは\n言わずに俺が一人で、犯人の情報だけ\n聞いてくるぐらいなら、大丈夫じゃね？",
+    "en": "Gotcha… Ah, but what if I go on my own and just ask about the thief, without mentioning you? That should be okay, right?"
+  },
+  {
+    "id": "section/1010/line/155/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/155/msg_text",
+    "ja": "よし、じゃあ俺、ちょっと衛兵の\n詰め所的なところにいってくるから、\n君はここで待っててくれ",
+    "en": "Okay, I’m gonna see if I can find a guard station or something. Wait here for me."
+  },
+  {
+    "id": "section/1010/line/156/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/156/msg_text",
+    "ja": "え！？　ちょ、ちょっと待って、スバル！",
+    "en": "What?! W-wait a minute, Subaru!"
+  },
+  {
+    "id": "section/1010/line/222/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/222/msg_text",
+    "ja": "だって、こんなことに\n巻き込んだりしたら……",
+    "en": "But if I get you mixed up in something like this…"
+  },
+  {
+    "id": "section/1010/line/223/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/223/msg_text",
+    "ja": "その話は終わったって思ってたんだけど！？\nあー、じゃあ、そうだ、徽章探しを\n手伝うのは、明日の分の前倒しだよ！",
+    "en": "I thought we’d settled that already?! Ah, I know! Helping you find your insignia is getting a head start on tomorrow’s good deed!"
+  },
+  {
+    "id": "section/1010/line/224/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/224/msg_text",
+    "ja": "それって、褒めてくれてるの？",
+    "en": "Is that supposed to be a compliment?"
+  },
+  {
+    "id": "section/1010/line/225/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/225/msg_text",
+    "ja": "なんだかそれ、すごーく嫌な言い方",
+    "en": "There’s something reeeally unpleasant about the way you put that."
+  },
+  {
+    "id": "section/1010/line/232/msg_character",
+    "ja": "緑の髪の女の子",
+    "en": "Little Green-Haired Girl"
+  },
+  {
+    "id": "section/1010/line/232/msg_text",
+    "ja": "これ、なに……？\nへんてこで、見たことない……",
+    "en": "What’s this…? It looks funny. I’ve never seen it before…"
+  },
+  {
+    "id": "section/1010/line/233/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/233/msg_text",
+    "ja": "そんじょそこらじゃ売ってない、\n珍しい食い物だ！　うまいぞ？",
+    "en": "It’s a rare treat. You won’t find it in just any old store! Tastes good, too."
+  },
+  {
+    "id": "section/1010/line/234/msg_character",
+    "ja": "緑の髪の女の子",
+    "en": "Little Green-Haired Girl"
+  },
+  {
+    "id": "section/1010/line/234/msg_text",
+    "ja": "……なんか、不思議な味……\nでも、おいしい！",
+    "en": "…It tastes kinda funny… But I like it!"
+  },
+  {
+    "id": "section/1010/line/235/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/235/msg_text",
+    "ja": "泣き止んでくれた……！",
+    "en": "She’s stopped crying…!"
+  },
+  {
+    "id": "section/1010/line/236/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/236/msg_text",
+    "ja": "よしよし、子供にお菓子は鉄板だな",
+    "en": "There we go. Can’t go wrong with candy when it comes to kids."
+  },
+  {
+    "id": "section/1010/line/237/msg_character",
+    "ja": "緑の髪の女の子",
+    "en": "Little Green-Haired Girl"
+  },
+  {
+    "id": "section/1010/line/237/msg_text",
+    "ja": "あっ！　お母さーん！",
+    "en": "Ah! Mommy!"
+  },
+  {
+    "id": "section/1010/line/238/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/238/msg_text",
+    "ja": "……見つかったみたいだな",
+    "en": "…Looks like she found her."
+  },
+  {
+    "id": "section/1010/line/239/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/239/msg_text",
+    "ja": "うん。よかった……",
+    "en": "Yes. Thank goodness…"
+  },
+  {
+    "id": "section/1010/line/240/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/240/msg_text",
+    "ja": "じゃ、改めて聞き込みを再開しますか。\n俺はあっちの方にいってくるから、\n君はこの辺りを頼む",
+    "en": "Okay, let’s try asking around again. I’ll go over there. Can you cover this area?"
+  },
+  {
+    "id": "section/1010/line/241/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/241/msg_text",
+    "ja": "わかったわ。\nねえ、スバル……",
+    "en": "All right. Oh, Subaru…"
+  },
+  {
+    "id": "section/1010/line/242/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/242/msg_text",
+    "ja": "ん？",
+    "en": "Hm?"
+  },
+  {
+    "id": "section/1010/line/243/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/243/msg_text",
+    "ja": "あの子のために、ありがとう。\nすごーく助かっちゃった",
+    "en": "Thank you for what you did for her. You were such a big help."
+  },
+  {
+    "id": "section/1010/line/244/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/244/msg_text",
+    "ja": "た、大したことは、してないから……",
+    "en": "I-it was nothing, really…"
+  },
+  {
+    "id": "section/1010/line/245/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1010/line/245/msg_text",
+    "ja": "それでも、ありがとう。\nじゃあ、気をつけてね、スバル",
+    "en": "Still, thank you. Take care, Subaru."
+  },
+  {
+    "id": "section/1010/line/70042/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/70042/msg_text",
+    "ja": "――？",
+    "en": "…?"
+  },
+  {
+    "id": "section/1010/scene/11/name",
+    "ja": "ハーフエルフ",
+    "en": "Half-Elf"
+  },
+  {
+    "id": "section/1010/scene/11/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

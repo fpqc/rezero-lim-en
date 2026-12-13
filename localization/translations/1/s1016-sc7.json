@@ -1,0 +1,442 @@
+[
+  {
+    "id": "section/1016/line/1/msg_text",
+    "ja": "――植えた種は順調に育ち、花壇作りも一段\n落ついたスバルは、食料の買い出しを頼ま\nれ、引き受けることとなった。",
+    "en": "The seeds were growing nicely, and the flower bed was coming along. When Subaru was asked to do the grocery shopping, he agreed."
+  },
+  {
+    "id": "section/1016/line/10/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1016/line/10/msg_text",
+    "ja": "でっしょ〜？",
+    "en": "Riiight?"
+  },
+  {
+    "id": "section/1016/line/11/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1016/line/11/msg_text",
+    "ja": "わかりました。スバル殿がよろしければ、\n私も同行しましょう",
+    "en": "Very well. If you have no objections, Master Subaru, I shall come with you."
+  },
+  {
+    "id": "section/1016/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/12/msg_text",
+    "ja": "え、いいんですか？\nそりゃ、すげぇ助かりますけど……",
+    "en": "Huh, are you sure? That’d be a huge help, but…"
+  },
+  {
+    "id": "section/1016/line/13/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1016/line/13/msg_text",
+    "ja": "ええ。スバル殿には、\n花壇のことでも世話になっていますからな",
+    "en": "Of course. You have done a great deal for me in the flower bed, after all."
+  },
+  {
+    "id": "section/1016/line/13/option/0/msg_quote",
+    "ja": "それこそ大げさって話ですが、\n助かります！　ありがたく！",
+    "en": "Now who’s making a big deal out of things? But it’d be a huge help! I’ll gladly take you up on it!"
+  },
+  {
+    "id": "section/1016/line/13/option/0/msg_quote_subject",
+    "ja": "助かる",
+    "en": "That would help"
+  },
+  {
+    "id": "section/1016/line/13/option/1/msg_quote",
+    "ja": "情けない話、ちょい困ってたんで、\nヴィルヘルムさんが一緒なら百人力だ！",
+    "en": "Bit embarrassing, but I was kinda stuck. With you along, it’s like having a hundred people helping!"
+  },
+  {
+    "id": "section/1016/line/13/option/1/msg_quote_subject",
+    "ja": "百人力",
+    "en": "A hundred strong"
+  },
+  {
+    "id": "section/1016/line/14/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1016/line/14/msg_text",
+    "ja": "それじゃ、ヴィル爺。\nスバルきゅんと一緒にお願いネ",
+    "en": "All right, Old Man Wil. I’ll leave it to you and Subaru sweetie."
+  },
+  {
+    "id": "section/1016/line/15/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1016/line/15/msg_text",
+    "ja": "はい。\nでは、スバル殿、参りましょう",
+    "en": "Of course. Well then, Master Subaru, shall we?"
+  },
+  {
+    "id": "section/1016/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/16/msg_text",
+    "ja": "わっかりました。\nんじゃ、いってくるぜ、フェリス",
+    "en": "You got it. See you later, Ferris."
+  },
+  {
+    "id": "section/1016/line/17/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1016/line/17/msg_text",
+    "ja": "はいは〜い\n気を付けていってらっしゃ〜い",
+    "en": "Okayyy! Take care out there!"
+  },
+  {
+    "id": "section/1016/line/18/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1016/line/18/msg_text",
+    "ja": "……それにしても、ヴィル爺がね〜。\n自分からあんな風に言い出すなんて、\nわりとスバルきゅんを気に入ったのかな？",
+    "en": "…Still, who’d have thought Old Man Wil would offer like that? Maybe Subaru sweetie’s really grown on him."
+  },
+  {
+    "id": "section/1016/line/19/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1016/line/19/msg_text",
+    "ja": "『剣鬼』ヴィルヘルム・ヴァン・アストレア",
+    "en": "Wilhelm van Astrea, the Sword Devil…"
+  },
+  {
+    "id": "section/1016/line/2/msg_text",
+    "ja": "――クルシュ邸の広間・昼",
+    "en": "Crusch’s Mansion, Hall — Day"
+  },
+  {
+    "id": "section/1016/line/20/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1016/line/20/msg_text",
+    "ja": "それに見込まれるにゃんて、\nスバルきゅんも色々大変な子なのかも、ネ",
+    "en": "To catch his eye like that, Subaru sweetie might have quite a lot going on himself."
+  },
+  {
+    "id": "section/1016/line/21/msg_text",
+    "ja": "――商業街・昼",
+    "en": "Shopping District — Day"
+  },
+  {
+    "id": "section/1016/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/22/msg_text",
+    "ja": "これとこれと、これ買って……。\nよし、これで最後ですね",
+    "en": "We got this, this, and this… All right, that’s the last of it."
+  },
+  {
+    "id": "section/1016/line/23/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1016/line/23/msg_text",
+    "ja": "ええ。\n思いの外、早く片付きましたな",
+    "en": "Indeed. We finished sooner than I expected."
+  },
+  {
+    "id": "section/1016/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/24/msg_text",
+    "ja": "それもヴィルヘルムさんのおかげですって。\n俺一人だったら、\nもっとあちこちぐるぐるしてたろうし",
+    "en": "That’s thanks to you. On my own, I’d still be going in circles."
+  },
+  {
+    "id": "section/1016/line/25/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1016/line/25/msg_text",
+    "ja": "お役に立てたなら何よりです。\nそれでは戻るとしましょうか",
+    "en": "I am glad I could help. Shall we head back, then?"
+  },
+  {
+    "id": "section/1016/line/26/msg_text",
+    "ja": "――街のはずれ・昼",
+    "en": "Outskirts of Town — Day"
+  },
+  {
+    "id": "section/1016/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/27/msg_text",
+    "ja": "うん？　何となく、\n街の雰囲気が変わったような……",
+    "en": "Huh? Feels like the whole neighborhood just changed…"
+  },
+  {
+    "id": "section/1016/line/28/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1016/line/28/msg_text",
+    "ja": "ああ、そうでしょうな。\n通りを一つ挟んだ先は貧民街……。\n半ば、違う街とも言えましょう",
+    "en": "Ah, yes. The slums are one street over… You could almost call it a different town."
+  },
+  {
+    "id": "section/1016/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/29/msg_text",
+    "ja": "貧民街……",
+    "en": "The slums…"
+  },
+  {
+    "id": "section/1016/line/3/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1016/line/3/msg_text",
+    "ja": "ってわけにゃんだけど。\nこれぐらい頼んでも大丈夫？",
+    "en": "So that’s the deal. Think you can handle all that?"
+  },
+  {
+    "id": "section/1016/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/30/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1016/line/31/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1016/line/31/msg_text",
+    "ja": "スバル殿？\nどうかされましたか？",
+    "en": "Master Subaru? Is something the matter?"
+  },
+  {
+    "id": "section/1016/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/32/msg_text",
+    "ja": "あ、いえ、別に……",
+    "en": "Oh, no, it’s nothing…"
+  },
+  {
+    "id": "section/1016/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/33/msg_text",
+    "ja": "（貧民街……盗品蔵がある場所だ。\n　いや、あったんじゃないかって場所。\n　だって、俺が過ごした時間は――）",
+    "en": "(The slums… That’s where the loot house is. Or at least where I think it was. Because the time I spent there—)"
+  },
+  {
+    "id": "section/1016/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/34/msg_text",
+    "ja": "（こんなはっきり覚えてるのに、\n　辻褄だけがどうしても合わない……。\n　俺が過ごした時間の、辻褄が）",
+    "en": "(I remember it so clearly, but I can’t make the pieces fit… All that time I lived through just doesn’t add up.)"
+  },
+  {
+    "id": "section/1016/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/35/msg_text",
+    "ja": "（だって、そうじゃなかったら、\n　俺は、死んで――）",
+    "en": "(Because if it did, then I died—)"
+  },
+  {
+    "id": "section/1016/line/36/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1016/line/36/msg_text",
+    "ja": "――スバル殿？",
+    "en": "Master Subaru?"
+  },
+  {
+    "id": "section/1016/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/37/msg_text",
+    "ja": "……ヴィルヘルムさん、すみません。\nちょっと寄りたいところがあるんで、\n貧民街に入ってもいいですかね？",
+    "en": "…Sorry, Wilhelm. There’s somewhere I’d like to stop. Would it be all right if I went into the slums?"
+  },
+  {
+    "id": "section/1016/line/38/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1016/line/38/msg_text",
+    "ja": "貧民街に、ですか？\n少し迷うところですが……",
+    "en": "The slums? I am somewhat reluctant to let you go there…"
+  },
+  {
+    "id": "section/1016/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/39/msg_text",
+    "ja": "――お願い、します",
+    "en": "…Please."
+  },
+  {
+    "id": "section/1016/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/4/msg_text",
+    "ja": "ふむふむ……まぁ、ちょっとした量だな。\nでも、何とかしてくらぁ",
+    "en": "Lemme see… Well, it’s quite a list. I’ll manage somehow."
+  },
+  {
+    "id": "section/1016/line/40/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1016/line/40/msg_text",
+    "ja": "……わかりました。\n私は、ご一緒しても？",
+    "en": "…Very well. May I come with you?"
+  },
+  {
+    "id": "section/1016/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/41/msg_text",
+    "ja": "それは……その、すみません",
+    "en": "That’s… Um, sorry."
+  },
+  {
+    "id": "section/1016/line/42/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1016/line/42/msg_text",
+    "ja": "――。では、半時後、ここで。まだ\n明るい時間ですので大丈夫と思いますが、\nくれぐれも気を付けてください",
+    "en": "…Then we shall meet here in half an hour. I expect you’ll be fine while it is still light out, but please be very careful."
+  },
+  {
+    "id": "section/1016/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/43/msg_text",
+    "ja": "わ、かりました。\nちょっと、いってきます",
+    "en": "A-all right. I’ll be back soon."
+  },
+  {
+    "id": "section/1016/line/5/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1016/line/5/msg_text",
+    "ja": "フェリス、それにスバル殿。\nお二人でどうされましたかな？",
+    "en": "Ferris. Master Subaru. What are the two of you up to?"
+  },
+  {
+    "id": "section/1016/line/6/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1016/line/6/msg_text",
+    "ja": "あ、ヴィル爺。\n今、スバルきゅんに買い出しのお願いした\nんだけど、ちょっと量が多いかもねーって",
+    "en": "Oh, Old Man Wil. I just asked Subaru sweetie to go shopping, but the list might be a teensy bit long."
+  },
+  {
+    "id": "section/1016/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1016/line/7/msg_text",
+    "ja": "いやいや、これぐらい大丈夫だって。\nちょっと運び方工夫すれば平気平気",
+    "en": "Come on, I can handle this much. I just have to get a little creative about how I carry it all."
+  },
+  {
+    "id": "section/1016/line/8/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1016/line/8/msg_text",
+    "ja": "なるほど。\nスバル殿、覚書を拝見",
+    "en": "I see. May I see the list, Master Subaru?"
+  },
+  {
+    "id": "section/1016/line/9/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1016/line/9/msg_text",
+    "ja": "……確かに。\nお一人でこの量は大変でしょう",
+    "en": "…Indeed. This would be a great deal to carry on your own."
+  },
+  {
+    "id": "section/1016/scene/7/name",
+    "ja": "貧民街の記憶",
+    "en": "Memories of the Slums"
+  },
+  {
+    "id": "section/1016/scene/7/route",
+    "ja": "IFルート：クルシュ",
+    "en": "IF Route: Crusch"
+  }
+]

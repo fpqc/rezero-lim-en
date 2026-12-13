@@ -1,0 +1,703 @@
+{
+  "revision": "5810098921118e21dc15d13cf8ea0ff382316eb4",
+  "release": "v1.2",
+  "order": [
+    0,
+    919,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    910,
+    911,
+    912,
+    913,
+    914,
+    915,
+    916,
+    917,
+    918,
+    920
+  ],
+  "excluded": {
+    "chapter_0_unplayable_sections": 41,
+    "developer_calibration_sections": 10
+  },
+  "release_url": "https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2",
+  "totals": {
+    "entries": 152395,
+    "codepoints": 2346886,
+    "japanese": 2027844,
+    "unique": 71055,
+    "spoken": 60998,
+    "narration": 10144,
+    "words_est": 1056099,
+    "tokens_est": 1408132
+  },
+  "bodies": {
+    "entries": 71142,
+    "codepoints": 1762714,
+    "japanese": 1492143,
+    "unique": 60790,
+    "spoken": 60998,
+    "narration": 10144,
+    "words_est": 793221,
+    "tokens_est": 1057628
+  },
+  "duplicates": {
+    "across_sections": 4286,
+    "across_route_labels": 3079
+  },
+  "body_duplicates": {
+    "across_sections": 3611,
+    "across_route_labels": 2657
+  },
+  "categories": {
+    "code label": {
+      "entries": 89,
+      "codepoints": 841,
+      "japanese": 706,
+      "unique": 89,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 378,
+      "tokens_est": 505
+    },
+    "data/card_voices.json": {
+      "entries": 3618,
+      "codepoints": 16392,
+      "japanese": 14280,
+      "unique": 19,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 7376,
+      "tokens_est": 9835
+    },
+    "data/gallery.json": {
+      "entries": 262,
+      "codepoints": 2856,
+      "japanese": 2415,
+      "unique": 262,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 1285,
+      "tokens_est": 1714
+    },
+    "data/home_voices.json": {
+      "entries": 5283,
+      "codepoints": 204573,
+      "japanese": 188047,
+      "unique": 2656,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 92058,
+      "tokens_est": 122744
+    },
+    "home character": {
+      "entries": 1583,
+      "codepoints": 16782,
+      "japanese": 15521,
+      "unique": 1038,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 7552,
+      "tokens_est": 10069
+    },
+    "msg_quote": {
+      "entries": 1390,
+      "codepoints": 33180,
+      "japanese": 28222,
+      "unique": 1308,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 14931,
+      "tokens_est": 19908
+    },
+    "msg_quote_subject": {
+      "entries": 1390,
+      "codepoints": 6668,
+      "japanese": 6515,
+      "unique": 1123,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 3001,
+      "tokens_est": 4001
+    },
+    "name": {
+      "entries": 1355,
+      "codepoints": 15545,
+      "japanese": 10332,
+      "unique": 1099,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 6995,
+      "tokens_est": 9327
+    },
+    "narration": {
+      "entries": 10144,
+      "codepoints": 329841,
+      "japanese": 284973,
+      "unique": 8783,
+      "spoken": 0,
+      "narration": 10144,
+      "words_est": 148428,
+      "tokens_est": 197905
+    },
+    "prefab": {
+      "entries": 627,
+      "codepoints": 4883,
+      "japanese": 3455,
+      "unique": 253,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 2197,
+      "tokens_est": 2930
+    },
+    "progression": {
+      "entries": 493,
+      "codepoints": 9992,
+      "japanese": 6909,
+      "unique": 395,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 4496,
+      "tokens_est": 5995
+    },
+    "route": {
+      "entries": 1333,
+      "codepoints": 6254,
+      "japanese": 4586,
+      "unique": 44,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 2814,
+      "tokens_est": 3752
+    },
+    "serif": {
+      "entries": 51,
+      "codepoints": 477,
+      "japanese": 386,
+      "unique": 46,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 215,
+      "tokens_est": 286
+    },
+    "speaker": {
+      "entries": 61017,
+      "codepoints": 219497,
+      "japanese": 217834,
+      "unique": 564,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 98774,
+      "tokens_est": 131698
+    },
+    "spoken": {
+      "entries": 60998,
+      "codepoints": 1432873,
+      "japanese": 1207170,
+      "unique": 52019,
+      "spoken": 60998,
+      "narration": 0,
+      "words_est": 644793,
+      "tokens_est": 859724
+    },
+    "summary": {
+      "entries": 724,
+      "codepoints": 21316,
+      "japanese": 16708,
+      "unique": 711,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 9592,
+      "tokens_est": 12790
+    },
+    "title": {
+      "entries": 21,
+      "codepoints": 277,
+      "japanese": 134,
+      "unique": 21,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 125,
+      "tokens_est": 166
+    },
+    "ui/text.json": {
+      "entries": 2017,
+      "codepoints": 24639,
+      "japanese": 19651,
+      "unique": 1497,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 11088,
+      "tokens_est": 14783
+    }
+  },
+  "chapters": [
+    {
+      "id": "0",
+      "title": "??? ???",
+      "status": "translated",
+      "review": "pending",
+      "translated": 181,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 181,
+      "codepoints": 2708,
+      "japanese": 2134,
+      "unique": 93,
+      "spoken": 84,
+      "narration": 3,
+      "words_est": 1219,
+      "tokens_est": 1625,
+      "playable": 1,
+      "sections": 42,
+      "inventory": "inventory/0.json"
+    },
+    {
+      "id": "919",
+      "title": "チュートリアル (Tutorial)",
+      "status": "translated",
+      "review": "pending",
+      "translated": 326,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 326,
+      "codepoints": 5097,
+      "japanese": 4230,
+      "unique": 194,
+      "spoken": 145,
+      "narration": 7,
+      "words_est": 2294,
+      "tokens_est": 3058,
+      "playable": 1,
+      "sections": 1,
+      "inventory": "inventory/919.json"
+    },
+    {
+      "id": "1",
+      "title": "第1章 王都の一日編",
+      "status": "translated",
+      "review": "pending",
+      "translated": 14548,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 14548,
+      "codepoints": 218115,
+      "japanese": 183973,
+      "unique": 7339,
+      "spoken": 6276,
+      "narration": 407,
+      "words_est": 98152,
+      "tokens_est": 130869,
+      "playable": 34,
+      "sections": 34,
+      "inventory": "inventory/1.json"
+    },
+    {
+      "id": "2",
+      "title": "第2章 屋敷の一週間編",
+      "status": "translated",
+      "review": "pending",
+      "translated": 15845,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 15845,
+      "codepoints": 205415,
+      "japanese": 175994,
+      "unique": 6857,
+      "spoken": 7088,
+      "narration": 736,
+      "words_est": 92437,
+      "tokens_est": 123249,
+      "playable": 46,
+      "sections": 46,
+      "inventory": "inventory/2.json"
+    },
+    {
+      "id": "3",
+      "title": "新章１ 囚人番号459 ナツキ・スバル",
+      "status": "translated",
+      "review": "pending",
+      "translated": 10051,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 10051,
+      "codepoints": 150199,
+      "japanese": 128141,
+      "unique": 4627,
+      "spoken": 4558,
+      "narration": 423,
+      "words_est": 67590,
+      "tokens_est": 90119,
+      "playable": 24,
+      "sections": 24,
+      "inventory": "inventory/3.json"
+    },
+    {
+      "id": "4",
+      "title": "第3章前編 失墜と迷走の王都",
+      "status": "translated",
+      "review": "pending",
+      "translated": 14135,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 14135,
+      "codepoints": 215078,
+      "japanese": 185412,
+      "unique": 7660,
+      "spoken": 5987,
+      "narration": 1414,
+      "words_est": 96785,
+      "tokens_est": 129047,
+      "playable": 38,
+      "sections": 38,
+      "inventory": "inventory/4.json"
+    },
+    {
+      "id": "5",
+      "title": "第3章後編 激闘と再会の曠野",
+      "status": "translated",
+      "review": "pending",
+      "translated": 9643,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 9643,
+      "codepoints": 160633,
+      "japanese": 139109,
+      "unique": 5063,
+      "spoken": 4042,
+      "narration": 1140,
+      "words_est": 72285,
+      "tokens_est": 96380,
+      "playable": 25,
+      "sections": 25,
+      "inventory": "inventory/5.json"
+    },
+    {
+      "id": "6",
+      "title": "新章2 ゼロカラアガナウイセカイセイカツ",
+      "status": "translated",
+      "review": "pending",
+      "translated": 9188,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 9188,
+      "codepoints": 129402,
+      "japanese": 110563,
+      "unique": 4011,
+      "spoken": 3682,
+      "narration": 1455,
+      "words_est": 58231,
+      "tokens_est": 77641,
+      "playable": 24,
+      "sections": 24,
+      "inventory": "inventory/6.json"
+    },
+    {
+      "id": "7",
+      "title": "OVA第1弾 Memory Snow",
+      "status": "translated",
+      "review": "pending",
+      "translated": 4018,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 4018,
+      "codepoints": 61445,
+      "japanese": 53694,
+      "unique": 2052,
+      "spoken": 1856,
+      "narration": 134,
+      "words_est": 27650,
+      "tokens_est": 36867,
+      "playable": 12,
+      "sections": 12,
+      "inventory": "inventory/7.json"
+    },
+    {
+      "id": "8",
+      "title": "新章3 犬鬼挽歌",
+      "status": "translated",
+      "review": "pending",
+      "translated": 12189,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 12189,
+      "codepoints": 192725,
+      "japanese": 166577,
+      "unique": 6202,
+      "spoken": 4940,
+      "narration": 1950,
+      "words_est": 86726,
+      "tokens_est": 115635,
+      "playable": 36,
+      "sections": 36,
+      "inventory": "inventory/8.json"
+    },
+    {
+      "id": "9",
+      "title": "新章4 名探偵スバル",
+      "status": "translated",
+      "review": "pending",
+      "translated": 347,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 347,
+      "codepoints": 6738,
+      "japanese": 3951,
+      "unique": 186,
+      "spoken": 0,
+      "narration": 179,
+      "words_est": 3032,
+      "tokens_est": 4043,
+      "playable": 28,
+      "sections": 28,
+      "inventory": "inventory/9.json"
+    },
+    {
+      "id": "910",
+      "title": "リゼロスサマーパーティ！",
+      "status": "translated",
+      "review": "pending",
+      "translated": 3340,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 3340,
+      "codepoints": 47284,
+      "japanese": 40723,
+      "unique": 1697,
+      "spoken": 1537,
+      "narration": 176,
+      "words_est": 21278,
+      "tokens_est": 28370,
+      "playable": 24,
+      "sections": 24,
+      "inventory": "inventory/910.json"
+    },
+    {
+      "id": "911",
+      "title": "ショートストーリー (Short Stories)",
+      "status": "translated",
+      "review": "pending",
+      "translated": 9736,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 9736,
+      "codepoints": 163141,
+      "japanese": 139810,
+      "unique": 4907,
+      "spoken": 4313,
+      "narration": 436,
+      "words_est": 73413,
+      "tokens_est": 97885,
+      "playable": 224,
+      "sections": 224,
+      "inventory": "inventory/911.json"
+    },
+    {
+      "id": "912",
+      "title": "追憶郷クエスト (Quest Mode)",
+      "status": "translated",
+      "review": "pending",
+      "translated": 7517,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 7517,
+      "codepoints": 108125,
+      "japanese": 92570,
+      "unique": 3672,
+      "spoken": 3402,
+      "narration": 570,
+      "words_est": 48656,
+      "tokens_est": 64875,
+      "playable": 47,
+      "sections": 47,
+      "inventory": "inventory/912.json"
+    },
+    {
+      "id": "913",
+      "title": "ドキドキ遊園地デート!! (Event)",
+      "status": "translated",
+      "review": "pending",
+      "translated": 6381,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 6381,
+      "codepoints": 100395,
+      "japanese": 87914,
+      "unique": 2726,
+      "spoken": 2974,
+      "narration": 318,
+      "words_est": 45178,
+      "tokens_est": 60237,
+      "playable": 35,
+      "sections": 35,
+      "inventory": "inventory/913.json"
+    },
+    {
+      "id": "914",
+      "title": "ドキドキ☆ホロゥパニック！ (Event)",
+      "status": "translated",
+      "review": "pending",
+      "translated": 4579,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 4579,
+      "codepoints": 71186,
+      "japanese": 62144,
+      "unique": 2310,
+      "spoken": 2125,
+      "narration": 224,
+      "words_est": 32034,
+      "tokens_est": 42712,
+      "playable": 33,
+      "sections": 33,
+      "inventory": "inventory/914.json"
+    },
+    {
+      "id": "915",
+      "title": "リゼロス・ショコラパラダイス！ (Event)",
+      "status": "translated",
+      "review": "pending",
+      "translated": 5332,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 5332,
+      "codepoints": 74377,
+      "japanese": 64149,
+      "unique": 2593,
+      "spoken": 2551,
+      "narration": 150,
+      "words_est": 33470,
+      "tokens_est": 44626,
+      "playable": 26,
+      "sections": 26,
+      "inventory": "inventory/915.json"
+    },
+    {
+      "id": "916",
+      "title": "勇者エミリア 空と夢と希望の大地 (Event)",
+      "status": "translated",
+      "review": "pending",
+      "translated": 4426,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 4426,
+      "codepoints": 60809,
+      "japanese": 52709,
+      "unique": 2250,
+      "spoken": 2056,
+      "narration": 204,
+      "words_est": 27364,
+      "tokens_est": 36485,
+      "playable": 28,
+      "sections": 28,
+      "inventory": "inventory/916.json"
+    },
+    {
+      "id": "917",
+      "title": "勇者エミリア 集いし仲間たち (Event)",
+      "status": "translated",
+      "review": "pending",
+      "translated": 2535,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 2535,
+      "codepoints": 34441,
+      "japanese": 30179,
+      "unique": 1304,
+      "spoken": 1189,
+      "narration": 79,
+      "words_est": 15498,
+      "tokens_est": 20665,
+      "playable": 16,
+      "sections": 16,
+      "inventory": "inventory/917.json"
+    },
+    {
+      "id": "918",
+      "title": "剣聖と決戦！？リゼロス大球宴！ (Event)",
+      "status": "translated",
+      "review": "pending",
+      "translated": 4294,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 4294,
+      "codepoints": 63669,
+      "japanese": 55412,
+      "unique": 2151,
+      "spoken": 2045,
+      "narration": 138,
+      "words_est": 28651,
+      "tokens_est": 38201,
+      "playable": 20,
+      "sections": 20,
+      "inventory": "inventory/918.json"
+    },
+    {
+      "id": "920",
+      "title": "超越再現 (Transcendent Re-enactment)",
+      "status": "translated",
+      "review": "pending",
+      "translated": 305,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 305,
+      "codepoints": 4938,
+      "japanese": 4381,
+      "unique": 171,
+      "spoken": 148,
+      "narration": 1,
+      "words_est": 2222,
+      "tokens_est": 2963,
+      "playable": 2,
+      "sections": 2,
+      "inventory": "inventory/920.json"
+    },
+    {
+      "id": "shared",
+      "title": "Interface, home and gallery",
+      "status": "translated",
+      "review": "pending",
+      "translated": 13479,
+      "dependencies": [
+        "upstream v1.2 viewer/public"
+      ],
+      "entries": 13479,
+      "codepoints": 270966,
+      "japanese": 244075,
+      "unique": 5595,
+      "spoken": 0,
+      "narration": 0,
+      "words_est": 121935,
+      "tokens_est": 162580
+    }
+  ]
+}

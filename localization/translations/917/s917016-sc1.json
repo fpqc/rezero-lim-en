@@ -1,0 +1,757 @@
+[
+  {
+    "id": "section/917016/line/1/msg_text",
+    "ja": "――次の街に向かって、森を越えようとする\n勇者エミリア一行。しかし森の様子がおかし\nいことに気づき……",
+    "en": "On their way to the next town, Hero Emilia's party tries to cross the forest. Then they notice something strange..."
+  },
+  {
+    "id": "section/917016/line/10/msg_text",
+    "ja": "――森・朝",
+    "en": "Forest, Morning"
+  },
+  {
+    "id": "section/917016/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/11/msg_text",
+    "ja": "って、元気よく出発したが、\nずいぶん鬱蒼とした森だな……",
+    "en": "Well, we set out full of energy, but this is one dense forest..."
+  },
+  {
+    "id": "section/917016/line/12/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/12/msg_text",
+    "ja": "すごーく背の高い草が生えてるわね。\n道がわからなくなりそう",
+    "en": "The grass is reeeally tall. We might lose the trail."
+  },
+  {
+    "id": "section/917016/line/13/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917016/line/13/msg_text",
+    "ja": "鋭い葉っぱも多いです。\n気をつけてください",
+    "en": "There are a lot of sharp leaves, too. Please be careful."
+  },
+  {
+    "id": "section/917016/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/14/msg_text",
+    "ja": "こっちの土は滑りやがる！\nエミリアたん、気をつけて",
+    "en": "The ground over here is slippery! Watch your step, Emilia-tan!"
+  },
+  {
+    "id": "section/917016/line/15/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/15/msg_text",
+    "ja": "ありがとう、でも大丈夫。\n進みにくいところは草を切っちゃうから",
+    "en": "Thanks, but I'll be fine. If anything's hard to get through, I'll just cut the grass."
+  },
+  {
+    "id": "section/917016/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/16/msg_text",
+    "ja": "さすがエミリアたん、勇ましいな",
+    "en": "That's my Emilia-tan, always so brave."
+  },
+  {
+    "id": "section/917016/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/17/msg_text",
+    "ja": "しかしこの草木を切り払って進む感じ、\n冒険してる感あっていいな",
+    "en": "I like this feeling of hacking through the undergrowth, though. It really feels like an adventure."
+  },
+  {
+    "id": "section/917016/line/18/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917016/line/18/msg_text",
+    "ja": "ずいぶん呑気ね。\n滑り落ちて帰りなさいバルス",
+    "en": "You're certainly taking it easy. Why don't you slide down the hill and go home, Barusu?"
+  },
+  {
+    "id": "section/917016/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/19/msg_text",
+    "ja": "こんなとこで滑り落ちたら再起不能だよ！",
+    "en": "If I fell down a slope out here, I'd never get back up!"
+  },
+  {
+    "id": "section/917016/line/2/msg_text",
+    "ja": "――街道・朝",
+    "en": "Highway, Morning"
+  },
+  {
+    "id": "section/917016/line/20/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/20/msg_text",
+    "ja": "……あれ、道が二つあるわね",
+    "en": "...Oh, the path splits in two here."
+  },
+  {
+    "id": "section/917016/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/21/msg_text",
+    "ja": "こんなところで分かれ道か？",
+    "en": "A fork in a place like this?"
+  },
+  {
+    "id": "section/917016/line/22/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917016/line/22/msg_text",
+    "ja": "どちらにいけばいいのでしょう",
+    "en": "Which way should we go?"
+  },
+  {
+    "id": "section/917016/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/23/msg_text",
+    "ja": "まぁ待て、そう焦るな。\nこういうのは看板が立ててあるもんなんだ",
+    "en": "Hold on. No need to rush. There's usually a signpost at a place like this."
+  },
+  {
+    "id": "section/917016/line/24/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/24/msg_text",
+    "ja": "これ、じゃない？\n看板を立ててたような穴しかないけど",
+    "en": "Would this be it? There's only a hole where it looks like a signpost used to stand."
+  },
+  {
+    "id": "section/917016/line/25/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917016/line/25/msg_text",
+    "ja": "掘り起こした跡がありますね。\n土の様子を見るに、\nそんなに時間は経っていないようですが………",
+    "en": "Someone's dug it up. From the look of the soil, it must have been recent..."
+  },
+  {
+    "id": "section/917016/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/26/msg_text",
+    "ja": "おいおい、\n誰かが看板を持っていきやがったのか",
+    "en": "Come on. Someone walked off with the signpost?"
+  },
+  {
+    "id": "section/917016/line/27/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/27/msg_text",
+    "ja": "困ったわね。\nこれだとどっちが正解の道かわからないわ",
+    "en": "That's a problem. Now we can't tell which path is right."
+  },
+  {
+    "id": "section/917016/line/27444/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/27444/msg_text",
+    "ja": "おう、話がわかるじゃねぇか",
+    "en": "Yeah, you get it."
+  },
+  {
+    "id": "section/917016/line/28/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917016/line/28/msg_text",
+    "ja": "左に進みましょう",
+    "en": "Let's take the left path."
+  },
+  {
+    "id": "section/917016/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/29/msg_text",
+    "ja": "ラム、わかるのか？",
+    "en": "You know the way, Ram?"
+  },
+  {
+    "id": "section/917016/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/3/msg_text",
+    "ja": "よっしゃ、新しい朝がきた。\nみんな、今日こそこの森を抜けるぞ、",
+    "en": "All right! A new day! We're getting through that forest today, everyone!"
+  },
+  {
+    "id": "section/917016/line/30/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917016/line/30/msg_text",
+    "ja": "カルステンシティで聞いたのよ\n途中に一つだけ分かれ道があるから、\nそこは左に進むと",
+    "en": "I asked in Karsten City. There's just one fork on the way, and we're to go left."
+  },
+  {
+    "id": "section/917016/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/31/msg_text",
+    "ja": "ナイスだ、ラム、助かったぜ",
+    "en": "Nice, Ram. You saved us."
+  },
+  {
+    "id": "section/917016/line/32/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/32/msg_text",
+    "ja": "じゃあ、左に進んでみましょう",
+    "en": "Then let's try the left path."
+  },
+  {
+    "id": "section/917016/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/33/msg_text",
+    "ja": "エミリアたん、どしたの？",
+    "en": "What's up, Emilia-tan?"
+  },
+  {
+    "id": "section/917016/line/34/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/34/msg_text",
+    "ja": "ううん。なんかこの森、変だなって",
+    "en": "Oh, I just thought there was something strange about this forest."
+  },
+  {
+    "id": "section/917016/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/35/msg_text",
+    "ja": "変？",
+    "en": "Strange?"
+  },
+  {
+    "id": "section/917016/line/36/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/36/msg_text",
+    "ja": "さっきから鳥や虫の声が全然しないの",
+    "en": "I haven't heard any birds or insects for a while now."
+  },
+  {
+    "id": "section/917016/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/37/msg_text",
+    "ja": "そういえば……静かすぎるな",
+    "en": "Now that you mention it... It's too quiet."
+  },
+  {
+    "id": "section/917016/line/38/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917016/line/38/msg_text",
+    "ja": "それと今気づいたんですが、\nあの背の高い木、さっきも見た気がします",
+    "en": "And I just realized I think we've seen that tall tree before."
+  },
+  {
+    "id": "section/917016/line/39/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917016/line/39/msg_text",
+    "ja": "同じ場所をぐるぐる回っているわね",
+    "en": "We're going around in circles in the same place."
+  },
+  {
+    "id": "section/917016/line/4/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/4/msg_text",
+    "ja": "ふふ。朝からすごーく元気ね、スバル",
+    "en": "Hehe. You've got a reeeal lot of energy this morning, Subaru."
+  },
+  {
+    "id": "section/917016/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/40/msg_text",
+    "ja": "……そんなことあるか？\n俺たちは一本道をずっときてただろ",
+    "en": "...How's that possible? We've followed a single path the whole time."
+  },
+  {
+    "id": "section/917016/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/41/msg_text",
+    "ja": "さすがにぐるぐる回ってたら俺だって――",
+    "en": "Even I would notice if we'd been going around in circles..."
+  },
+  {
+    "id": "section/917016/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/42/msg_text",
+    "ja": "って、嘘だろ！　道がねぇ！",
+    "en": "Wait, no way! The path's gone!"
+  },
+  {
+    "id": "section/917016/line/43/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917016/line/43/msg_text",
+    "ja": "歩いてきた道が崖に変わっていますね",
+    "en": "The way we came has turned into a cliff."
+  },
+  {
+    "id": "section/917016/line/44/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/44/msg_text",
+    "ja": "本当ね、すごーくビックリ……",
+    "en": "You're right. What a biiig surprise..."
+  },
+  {
+    "id": "section/917016/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/45/msg_text",
+    "ja": "ラム、本当に左の道で合ってたのか？",
+    "en": "Ram, are you sure it was the left path?"
+  },
+  {
+    "id": "section/917016/line/45494/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/45494/msg_text",
+    "ja": "うそ、スバルが二人！？",
+    "en": "No way, two Subarus?!"
+  },
+  {
+    "id": "section/917016/line/46/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917016/line/46/msg_text",
+    "ja": "ラムを疑うの？\nバルスにしてはいい度胸ね",
+    "en": "You doubt Ram? You've got some nerve, for Barusu."
+  },
+  {
+    "id": "section/917016/line/47/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917016/line/47/msg_text",
+    "ja": "もし違うなら、ラムに道を教えた街の人が\n間違っていたということよ",
+    "en": "If it's the wrong way, the person in town who gave Ram directions was mistaken."
+  },
+  {
+    "id": "section/917016/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/48/msg_text",
+    "ja": "いや、悪かった。\n実際、これは道を間違えてるってレベルの\n話じゃねぇもんな",
+    "en": "No, sorry. This is way past just taking a wrong turn, anyway."
+  },
+  {
+    "id": "section/917016/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/49/msg_text",
+    "ja": "まるで森が迷わせようとしてるみたいだ。\n……RPGお得意の、迷いの森だってのか？",
+    "en": "It's like the forest is trying to make us lose our way. ...Don't tell me this is a classic RPG Lost Woods."
+  },
+  {
+    "id": "section/917016/line/5/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917016/line/5/msg_text",
+    "ja": "そこがスバルくんのいいところですから",
+    "en": "That's one of Subaru's good qualities, after all."
+  },
+  {
+    "id": "section/917016/line/50/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/50/msg_text",
+    "ja": "さっきの街では、\nこんな森だなんて話は聞かなかったわよね",
+    "en": "In the last town, nobody said the forest was like this."
+  },
+  {
+    "id": "section/917016/line/51/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917016/line/51/msg_text",
+    "ja": "はい。\n少し険しい道がある森という話でした",
+    "en": "Yes, they said it was a forest with a slightly difficult trail."
+  },
+  {
+    "id": "section/917016/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/52/msg_text",
+    "ja": "旅人もここ通ってるはずだよな？\nそれならさすがに噂が立つだろ",
+    "en": "Travelers must come through here too, right? Rumors like this would get around."
+  },
+  {
+    "id": "section/917016/line/53/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917016/line/53/msg_text",
+    "ja": "妨害されている、ということですね",
+    "en": "Someone's trying to stop us, then."
+  },
+  {
+    "id": "section/917016/line/54/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/54/msg_text",
+    "ja": "ラム、それって？",
+    "en": "Ram, what do you mean?"
+  },
+  {
+    "id": "section/917016/line/55/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917016/line/55/msg_text",
+    "ja": "クルシュ様が言っていた話です。\n魔王軍四天王には、勇者のゆく手を\n妨害することに長けた者がいると",
+    "en": "Something Lady Crusch said. One of the Demon King's Four Generals specializes in obstructing Heroes."
+  },
+  {
+    "id": "section/917016/line/56/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/56/msg_text",
+    "ja": "魔王軍四天王……パックみたいに悪いことを\nしてる人がいるってことね",
+    "en": "The Four Generals... So someone else is making trouble like Puck did."
+  },
+  {
+    "id": "section/917016/line/57/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917016/line/57/msg_text",
+    "ja": "はい、おそらくは",
+    "en": "Yes, most likely."
+  },
+  {
+    "id": "section/917016/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/58/msg_text",
+    "ja": "妨害なんてめんどくさいことしやがって",
+    "en": "What a pain. Why'd they have to go and get in our way?"
+  },
+  {
+    "id": "section/917016/line/59/msg_character",
+    "ja": "偽スバル",
+    "en": "Fake Subaru"
+  },
+  {
+    "id": "section/917016/line/59/msg_text",
+    "ja": "――まったくだぜ。\nこんな森で足踏みしてられねぇってのに",
+    "en": "Tell me about it. We can't waste time in a forest like this."
+  },
+  {
+    "id": "section/917016/line/6/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917016/line/6/msg_text",
+    "ja": "起きたのはバルスが一番最後だけど",
+    "en": "Even though Barusu was the last to get up."
+  },
+  {
+    "id": "section/917016/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/60/msg_text",
+    "ja": "って誰だ、お前！",
+    "en": "Wait, who are you?!"
+  },
+  {
+    "id": "section/917016/line/61/msg_character",
+    "ja": "偽スバル",
+    "en": "Fake Subaru"
+  },
+  {
+    "id": "section/917016/line/61/msg_text",
+    "ja": "何言ってんだ。\n俺だよ、ナツキ・スバルだよ",
+    "en": "What are you talking about? It's me. Subaru Natsuki."
+  },
+  {
+    "id": "section/917016/line/62/msg_character",
+    "ja": "偽スバル二人目",
+    "en": "Second Fake Subaru"
+  },
+  {
+    "id": "section/917016/line/62/msg_text",
+    "ja": "いいや、ここにもいるぜ！",
+    "en": "No, there's one here too!"
+  },
+  {
+    "id": "section/917016/line/63/msg_text",
+    "ja": "スバルたち　が　あらわれた！",
+    "en": "A group of Subarus appeared!"
+  },
+  {
+    "id": "section/917016/line/64/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/64/msg_text",
+    "ja": "スバルが三人！？",
+    "en": "Three Subarus?!"
+  },
+  {
+    "id": "section/917016/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/66/msg_text",
+    "ja": "いやエミリアたん、\n律儀に数えなくていいから！",
+    "en": "You don't have to count us, Emilia-tan!"
+  },
+  {
+    "id": "section/917016/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/69/msg_text",
+    "ja": "おい、偽の俺たち！\n悪いけど、ナツキ・スバルは俺一人なんだよ",
+    "en": "Hey, you fake mes! Sorry, but there's only one Subaru Natsuki, and it's me."
+  },
+  {
+    "id": "section/917016/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/7/msg_text",
+    "ja": "まさかの待たせてたパターン！\nそりゃ悪いことしたな",
+    "en": "Wait, you were waiting for me? Sorry about that."
+  },
+  {
+    "id": "section/917016/line/71/msg_character",
+    "ja": "偽スバル",
+    "en": "Fake Subaru"
+  },
+  {
+    "id": "section/917016/line/71/msg_text",
+    "ja": "何言ってるんだ、スバルは俺だろ！",
+    "en": "What are you talking about? I'm Subaru!"
+  },
+  {
+    "id": "section/917016/line/72/msg_character",
+    "ja": "偽スバル二人目",
+    "en": "Second Fake Subaru"
+  },
+  {
+    "id": "section/917016/line/72/msg_text",
+    "ja": "いいや、俺が一番スバルスバルしてるね！",
+    "en": "No way, I'm the most Subaru Subaru here!"
+  },
+  {
+    "id": "section/917016/line/73/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/73/msg_text",
+    "ja": "待ちなさい、偽物たち",
+    "en": "Wait, you impostors."
+  },
+  {
+    "id": "section/917016/line/74/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/74/msg_text",
+    "ja": "今私の目の前に立っているスバルが本物よ。\nさっきまでしゃべってたんだから",
+    "en": "The Subaru in front of me is the real one. He's the one I've been talking to all this time."
+  },
+  {
+    "id": "section/917016/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/76/msg_text",
+    "ja": "さすがエミリアたん！\n見破ってくれると信じてたぜ",
+    "en": "That's my Emilia-tan! I knew you'd figure it out."
+  },
+  {
+    "id": "section/917016/line/78/msg_character",
+    "ja": "偽スバル",
+    "en": "Fake Subaru"
+  },
+  {
+    "id": "section/917016/line/78/msg_text",
+    "ja": "まずい、こうなったらやるぞ俺！",
+    "en": "Oh, crap. We gotta do it, me!"
+  },
+  {
+    "id": "section/917016/line/79/msg_character",
+    "ja": "偽スバル二人目",
+    "en": "Second Fake Subaru"
+  },
+  {
+    "id": "section/917016/line/79/msg_text",
+    "ja": "ああ！　やってやろうぜ俺！",
+    "en": "Yeah! Let's get 'em, me!"
+  },
+  {
+    "id": "section/917016/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917016/line/8/msg_text",
+    "ja": "けど、ぐーすか寝たおかげで気力は十分。\n森の一つや二つ越えてやろうってもんだぜ",
+    "en": "But I slept like a log, so I've got energy to spare. I could cross a forest or two, easy."
+  },
+  {
+    "id": "section/917016/line/81042/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/81042/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/917016/line/9/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917016/line/9/msg_text",
+    "ja": "ええ、その意気ね。\nじゃあ、今日も元気に出発しましょう！",
+    "en": "That's the spirit. Let's set off with that energy today!"
+  },
+  {
+    "id": "section/917016/name",
+    "ja": "第9話-1　迷いの森・1　一部フルボイス",
+    "en": "Episode 9-1: The Lost Woods, Part 1 (Partially Voiced)"
+  },
+  {
+    "id": "section/917016/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/917016/summary",
+    "ja": "第9話-1　迷いの森・1　一部フルボイス",
+    "en": "Episode 9-1: The Lost Woods, Part 1 (Partially Voiced)"
+  }
+]

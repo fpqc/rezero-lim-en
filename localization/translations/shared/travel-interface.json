@@ -1,0 +1,277 @@
+[
+  {
+    "id": "ui/text.json/travel_current_rank_msg",
+    "ja": "{0}位",
+    "en": "Rank {0}"
+  },
+  {
+    "id": "ui/text.json/travel_custom_support_card_create_ex_select_msg2",
+    "ja": "消費するカスタムハンマーを1つ選択してください\nコインを消費してスキルを強化しますか？",
+    "en": "Select one Custom Hammer to use.\nSpend coins to enhance the skill?"
+  },
+  {
+    "id": "ui/text.json/travel_custom_support_card_create_ex_select_none",
+    "ja": "カスタムハンマーを所持していません",
+    "en": "You have no Custom Hammers."
+  },
+  {
+    "id": "ui/text.json/travel_custom_support_card_create_ex_select_title",
+    "ja": "カスタムハンマー選択",
+    "en": "Select Custom Hammer"
+  },
+  {
+    "id": "ui/text.json/travel_custom_support_card_create_title_msg",
+    "ja": "カスタム記憶結晶作成",
+    "en": "Craft Custom Memory Crystal"
+  },
+  {
+    "id": "ui/text.json/travel_custom_support_title",
+    "ja": "カスタム記憶結晶",
+    "en": "Custom Memory Crystal"
+  },
+  {
+    "id": "ui/text.json/travel_deck_limit",
+    "ja": "特殊条件バトル",
+    "en": "Battle with Special Conditions"
+  },
+  {
+    "id": "ui/text.json/travel_event_detail_btn",
+    "ja": "イベント詳細",
+    "en": "Event Details"
+  },
+  {
+    "id": "ui/text.json/travel_event_exchange_btn",
+    "ja": "交換所",
+    "en": "Exchange"
+  },
+  {
+    "id": "ui/text.json/travel_finished_event",
+    "ja": "イベント期間が終了しています",
+    "en": "The event has ended."
+  },
+  {
+    "id": "ui/text.json/travel_finished_event_dialog_message",
+    "ja": "イベント期間が終了しました\n想い出記憶結晶作成とランキング確認は交換期間終了（{0}）までできます",
+    "en": "The event has ended. You can craft Keepsake Memory Crystals and view rankings until the exchange closes ({0})."
+  },
+  {
+    "id": "ui/text.json/travel_finished_event_dialog_title",
+    "ja": "イベント期間終了",
+    "en": "Event Ended"
+  },
+  {
+    "id": "ui/text.json/travel_finished_mini_event_dialog_message",
+    "ja": "イベント期間が終了しました\nカスタム記憶結晶作成とランキング確認は交換期間終了（{0}）までできます",
+    "en": "The event has ended. You can craft Custom Memory Crystals and view rankings until the exchange closes ({0})."
+  },
+  {
+    "id": "ui/text.json/travel_first_clear_prize",
+    "ja": "初クリア報酬獲得",
+    "en": "First-Clear Rewards"
+  },
+  {
+    "id": "ui/text.json/travel_footer_event_item_title",
+    "ja": "収集アイテム(所持数)",
+    "en": "Collectibles (Owned)"
+  },
+  {
+    "id": "ui/text.json/travel_footer_jump_btn",
+    "ja": "未挑戦へ",
+    "en": "Go to Unattempted Stage"
+  },
+  {
+    "id": "ui/text.json/travel_footer_mission_title",
+    "ja": "MISSION",
+    "en": "MISSION"
+  },
+  {
+    "id": "ui/text.json/travel_footer_ranking_title",
+    "ja": "総合ランキング",
+    "en": "Overall Rankings"
+  },
+  {
+    "id": "ui/text.json/travel_footer_special_mission_title",
+    "ja": "達成報酬！",
+    "en": "Mission Rewards!"
+  },
+  {
+    "id": "ui/text.json/travel_how_to_play_btn",
+    "ja": "遊び方",
+    "en": "How to Play"
+  },
+  {
+    "id": "ui/text.json/travel_map_bonus",
+    "ja": "獲得可能",
+    "en": "Available Rewards"
+  },
+  {
+    "id": "ui/text.json/travel_map_next",
+    "ja": "NEXT",
+    "en": "NEXT"
+  },
+  {
+    "id": "ui/text.json/travel_map_next_message",
+    "ja": "続きは{0}月{1}日12時以降に開放",
+    "en": "More stages unlock at 12:00 on {0}/{1}"
+  },
+  {
+    "id": "ui/text.json/travel_memory_btn",
+    "ja": "作成",
+    "en": "Craft"
+  },
+  {
+    "id": "ui/text.json/travel_memory_title",
+    "ja": "想い出記憶結晶",
+    "en": "Keepsake Memory Crystal"
+  },
+  {
+    "id": "ui/text.json/travel_mission_list_btn",
+    "ja": "ミッション一覧",
+    "en": "Missions"
+  },
+  {
+    "id": "ui/text.json/travel_new_excchange_item_notification",
+    "ja": "ミッションをクリアしたため\n交換品が追加されました",
+    "en": "Completing the mission added items to the exchange."
+  },
+  {
+    "id": "ui/text.json/travel_no_battle",
+    "ja": "バトルなし",
+    "en": "No Battle"
+  },
+  {
+    "id": "ui/text.json/travel_open_new_stage",
+    "ja": "クリアで新ステージ開放",
+    "en": "Clear to unlock a new stage"
+  },
+  {
+    "id": "ui/text.json/travel_quest_close_limit",
+    "ja": "{0}に終了",
+    "en": "Ends {0}"
+  },
+  {
+    "id": "ui/text.json/travel_quest_open_limit",
+    "ja": "{0}に開放",
+    "en": "Opens {0}"
+  },
+  {
+    "id": "ui/text.json/travel_ranking_btn",
+    "ja": "ランキング確認",
+    "en": "View Rankings"
+  },
+  {
+    "id": "ui/text.json/travel_ranking_first_half",
+    "ja": "前半",
+    "en": "First Half"
+  },
+  {
+    "id": "ui/text.json/travel_ranking_latter_half",
+    "ja": "後半",
+    "en": "Second Half"
+  },
+  {
+    "id": "ui/text.json/travel_ranking_title",
+    "ja": "収集アイテム獲得数ランキング",
+    "en": "Collectible Rankings"
+  },
+  {
+    "id": "ui/text.json/travel_ranking_total",
+    "ja": "総合",
+    "en": "Overall"
+  },
+  {
+    "id": "ui/text.json/travel_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/travel_skill_cell_title_msg",
+    "ja": "ボーナス効果{0}",
+    "en": "Bonus Effect {0}"
+  },
+  {
+    "id": "ui/text.json/travel_support_card_create_ex_confirm_after_title",
+    "ja": "上書きされるボーナス効果",
+    "en": "Replacement Bonus Effects"
+  },
+  {
+    "id": "ui/text.json/travel_support_card_create_ex_confirm_before_title",
+    "ja": "現在のボーナス効果",
+    "en": "Current Bonus Effects"
+  },
+  {
+    "id": "ui/text.json/travel_support_card_create_ex_confirm_message1",
+    "ja": "こちらの内容で上書きしますか？",
+    "en": "Apply these effects?"
+  },
+  {
+    "id": "ui/text.json/travel_support_card_create_ex_confirm_message2",
+    "ja": "※上書きをしない場合でもアイテムは消費されます",
+    "en": "Items will be used even if you keep the current effects."
+  },
+  {
+    "id": "ui/text.json/travel_support_card_create_ex_confirm_overlap_no",
+    "ja": "上書きしない",
+    "en": "Keep Current"
+  },
+  {
+    "id": "ui/text.json/travel_support_card_create_ex_confirm_overlap_yes",
+    "ja": "上書きする",
+    "en": "Overwrite"
+  },
+  {
+    "id": "ui/text.json/travel_support_card_create_ex_confirm_title",
+    "ja": "パラメーター上書き確認",
+    "en": "Confirm Stat Overwrite"
+  },
+  {
+    "id": "ui/text.json/travel_support_card_create_ex_result_reopen",
+    "ja": "続けて開放",
+    "en": "Unlock Another"
+  },
+  {
+    "id": "ui/text.json/travel_support_card_create_ex_result_title_msg",
+    "ja": "ボーナス効果抽選結果",
+    "en": "Bonus Effect Roll Results"
+  },
+  {
+    "id": "ui/text.json/travel_support_card_create_ex_select_msg2",
+    "ja": "消費する想い出ハンマーを１つ選択してください\nコインを消費してスキルを強化しますか？",
+    "en": "Select one Keepsake Hammer to use.\nSpend coins to enhance the skill?"
+  },
+  {
+    "id": "ui/text.json/travel_support_card_create_ex_select_none",
+    "ja": "想い出ハンマーを所持していません",
+    "en": "You have no Keepsake Hammers."
+  },
+  {
+    "id": "ui/text.json/travel_support_card_create_ex_select_title",
+    "ja": "想い出ハンマー選択",
+    "en": "Select Keepsake Hammer"
+  },
+  {
+    "id": "ui/text.json/travel_support_card_create_grow_btn",
+    "ja": "強化",
+    "en": "Enhance"
+  },
+  {
+    "id": "ui/text.json/travel_support_card_create_lottery_skill_list_btn",
+    "ja": "抽選ボーナス効果一覧",
+    "en": "Possible Bonus Effects"
+  },
+  {
+    "id": "ui/text.json/travel_support_card_create_skill_tab_title",
+    "ja": "ボーナス効果一覧",
+    "en": "Bonus Effects"
+  },
+  {
+    "id": "ui/text.json/travel_support_card_create_title_msg",
+    "ja": "想い出記憶結晶作成",
+    "en": "Craft Keepsake Memory Crystal"
+  },
+  {
+    "id": "ui/text.json/travel_unreleased_msg",
+    "ja": "ここから先は後日開放",
+    "en": "More stages will unlock later."
+  }
+]

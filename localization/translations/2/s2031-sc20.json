@@ -1,0 +1,777 @@
+[
+  {
+    "id": "section/2031/line/100/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/100/msg_text",
+    "ja": "（ロズワール達にそれを伝えられれば\n　いいが俺は情報の出所を説明できねぇし、\n　下手すると刺客の一味と疑われかねない）",
+    "en": "(I wish I could tell Roswaal and the others, but I can't explain how I know. Worst case, they'd think I was in league with the assassin.)"
+  },
+  {
+    "id": "section/2031/line/101/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/101/msg_text",
+    "ja": "（せめて、襲撃者の背格好だけでもわかれば\n　話も違うんだろうが……）",
+    "en": "(If I at least knew the attacker's height and build, that might be a different story…)"
+  },
+  {
+    "id": "section/2031/line/102/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/102/msg_text",
+    "ja": "（だから今回は、これから四日間\n　襲撃者の正体を暴くことに集中しよう。\n　そのためには――）",
+    "en": "(So this time I'll spend the next four days figuring out who the attacker is. To do that—)"
+  },
+  {
+    "id": "section/2031/line/103/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2031/line/103/msg_text",
+    "ja": "さーぁ、\nなんでも望みを言いたまーぇ！",
+    "en": "Well nooow, tell me whatever it is you wish for!"
+  },
+  {
+    "id": "section/2031/line/104/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/104/msg_text",
+    "ja": "――だったら……。",
+    "en": "—In that case…"
+  },
+  {
+    "id": "section/2031/line/104/option/0/msg_quote",
+    "ja": "俺をこの屋敷で、雇ってくれ！",
+    "en": "Hire me to work here at the manor!"
+  },
+  {
+    "id": "section/2031/line/104/option/0/msg_quote_subject",
+    "ja": "三度目の正直",
+    "en": "Third time's the charm"
+  },
+  {
+    "id": "section/2031/line/104/option/1/msg_quote",
+    "ja": "俺も男だ。欲望をさらけ出すぜ……",
+    "en": "I'm a man, too. I'm laying all my desires bare…"
+  },
+  {
+    "id": "section/2031/line/104/option/1/msg_quote_subject",
+    "ja": "欲望に忠実に",
+    "en": "Be true to my desires"
+  },
+  {
+    "id": "section/2031/line/105/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2031/line/105/msg_text",
+    "ja": "ほーぉう？",
+    "en": "Oh, iiis that so?"
+  },
+  {
+    "id": "section/2031/line/106/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2031/line/106/msg_text",
+    "ja": "いったいどーぉんな欲望なんだい？",
+    "en": "And what desires might those be, exaaactly?"
+  },
+  {
+    "id": "section/2031/line/106/option/0/msg_quote",
+    "ja": "俺を食客として、この屋敷で\n食っちゃ寝放題させてくれ！",
+    "en": "Let me stay as a guest at the manor, and eat and sleep as much as I want!"
+  },
+  {
+    "id": "section/2031/line/106/option/0/msg_quote_subject",
+    "ja": "食っちゃ寝放題",
+    "en": "Eat and sleep all I want"
+  },
+  {
+    "id": "section/2031/line/106/option/1/msg_quote",
+    "ja": "金だ！　天下の回り物をくれ！",
+    "en": "Money! Give me some of that stuff that makes the world go round!"
+  },
+  {
+    "id": "section/2031/line/106/option/1/msg_quote_subject",
+    "ja": "金！",
+    "en": "Money!"
+  },
+  {
+    "id": "section/2031/line/107/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2031/line/107/msg_text",
+    "ja": "……ふぁ〜あ……",
+    "en": "…Yaaawn…"
+  },
+  {
+    "id": "section/2031/line/144/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2031/line/144/msg_text",
+    "ja": "……ふぁ〜あ……",
+    "en": "…Yaaawn…"
+  },
+  {
+    "id": "section/2031/line/42/msg_text",
+    "ja": "――ベアトリスとのやり取りで多少メンタル\nを回復したスバル。エミリアとパックの絆の\n深さを知る。",
+    "en": "Trading words with Beatrice had helped Subaru pull himself together. Now he would learn how close Emilia and Puck really were."
+  },
+  {
+    "id": "section/2031/line/43/msg_text",
+    "ja": "――ロズワール邸の庭・朝",
+    "en": "—Roswaal Manor, Garden · Morning"
+  },
+  {
+    "id": "section/2031/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/44/msg_text",
+    "ja": "花壇がなかったら、即死だったな",
+    "en": "Without that flower bed, I'd have died on impact."
+  },
+  {
+    "id": "section/2031/line/45/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2031/line/45/msg_text",
+    "ja": "えーっと、大丈夫って聞いていい？",
+    "en": "Um, is it okay if I ask if you're all right?"
+  },
+  {
+    "id": "section/2031/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/46/msg_text",
+    "ja": "――！！",
+    "en": "—!!"
+  },
+  {
+    "id": "section/2031/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/47/msg_text",
+    "ja": "エミリアたん。その優しさだけが\n俺の癒やしだよ。これホント、嘘偽りなく",
+    "en": "Emilia-tan, your kindness is the only thing that can heal me. I mean that with all my heart."
+  },
+  {
+    "id": "section/2031/line/48/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2031/line/48/msg_text",
+    "ja": "そこの土……昨日、レムが動物の糞を\n肥料にまいてたのよね……",
+    "en": "That soil… Rem spread animal dung on it for fertilizer yesterday…"
+  },
+  {
+    "id": "section/2031/line/48/option/0/msg_quote",
+    "ja": "うおおおわああ、三秒ルール！\nノーカン！　ノーカンだよね！",
+    "en": "Aaaagh! Three-second rule! It doesn't count! It doesn't count, right?!"
+  },
+  {
+    "id": "section/2031/line/48/option/0/msg_quote_subject",
+    "ja": "三秒ルール",
+    "en": "Three-second rule"
+  },
+  {
+    "id": "section/2031/line/48/option/1/msg_quote",
+    "ja": "じつは土にまで埋もれてたと見せかけて\nちょっぴり宙に浮いてたからセーフ！",
+    "en": "It looked like I was buried in it, but actually I was hovering a tiny bit above it. I'm safe!"
+  },
+  {
+    "id": "section/2031/line/48/option/1/msg_quote_subject",
+    "ja": "セーフ！",
+    "en": "I'm safe!"
+  },
+  {
+    "id": "section/2031/line/49/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2031/line/49/msg_text",
+    "ja": "……こういうのは、\n『ウンが付く』って幸運がつくのと\n言い換える考え方があって――",
+    "en": "…You know, they say getting a little dung on you is like getting a little luck on you, so—"
+  },
+  {
+    "id": "section/2031/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/50/msg_text",
+    "ja": "すでにエミリアたんが\n慰めモードにシフトしてる……",
+    "en": "Emilia-tan's already switched into consolation mode…"
+  },
+  {
+    "id": "section/2031/line/51/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2031/line/51/msg_text",
+    "ja": "ふふ……。\nパック、起きて",
+    "en": "Hee hee… Puck, wake up."
+  },
+  {
+    "id": "section/2031/line/52/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2031/line/52/msg_text",
+    "ja": "うーん、おはよう、リア",
+    "en": "Mmm, good morning, Lia."
+  },
+  {
+    "id": "section/2031/line/53/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2031/line/53/msg_text",
+    "ja": "おはよ、パック。\n起きていきなりなんだけど、スバルの体、\n洗ってあげてくれる？",
+    "en": "Good morning, Puck. Sorry to ask as soon as you're up, but could you wash Subaru off?"
+  },
+  {
+    "id": "section/2031/line/54/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2031/line/54/msg_text",
+    "ja": "スバル？",
+    "en": "Subaru?"
+  },
+  {
+    "id": "section/2031/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/55/msg_text",
+    "ja": "……うう、頼んます……",
+    "en": "…Ugh, please…"
+  },
+  {
+    "id": "section/2031/line/56/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2031/line/56/msg_text",
+    "ja": "ああ、それじゃ洗うよー。それ！",
+    "en": "Oh, sure. I'll wash you off. Here goes!"
+  },
+  {
+    "id": "section/2031/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/57/msg_text",
+    "ja": "うぇいっ！？　おろろろろろっ！",
+    "en": "Whoa?! Blblblblbl!"
+  },
+  {
+    "id": "section/2031/line/58/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2031/line/58/msg_text",
+    "ja": "ほら、綺麗になった。よかったね",
+    "en": "There, you're clean. Isn't that nice?"
+  },
+  {
+    "id": "section/2031/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/59/msg_text",
+    "ja": "おろ、おろろろ……",
+    "en": "Bl-blblbl…"
+  },
+  {
+    "id": "section/2031/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/60/msg_text",
+    "ja": "死ぬかと思った……。もっと他に\nやり方あったんじゃない？\nなんか楽しんでなかった？",
+    "en": "I thought I was gonna die… Wasn't there another way? Were you maybe having fun with that?"
+  },
+  {
+    "id": "section/2031/line/61/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2031/line/61/msg_text",
+    "ja": "そんなことないよ。ぷんぷん",
+    "en": "I was not. Hmph, hmph."
+  },
+  {
+    "id": "section/2031/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/62/msg_text",
+    "ja": "そんなことなくもないだろう？\nてぃっ！",
+    "en": "You kinda were, though, right? Take that!"
+  },
+  {
+    "id": "section/2031/line/63/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2031/line/63/msg_text",
+    "ja": "うにゃ！　やったなぁ………。\nお返しパーンチ！",
+    "en": "Mreow! Now you've done it… Time for a counterpunch!"
+  },
+  {
+    "id": "section/2031/line/63/option/0/msg_quote",
+    "ja": "だったらこっちは\n必殺、猫泣かせワキワキだ！",
+    "en": "Then I unleash my finishing move: the Kitty-Crying Armpit Tickle!"
+  },
+  {
+    "id": "section/2031/line/63/option/0/msg_quote_subject",
+    "ja": "ワキを攻撃",
+    "en": "Go for the armpits"
+  },
+  {
+    "id": "section/2031/line/63/option/1/msg_quote",
+    "ja": "ならばこっちは\n奥義、顎の下スリスリだ！",
+    "en": "Then I unleash my secret technique: the Under-the-Chin Scritch!"
+  },
+  {
+    "id": "section/2031/line/63/option/1/msg_quote_subject",
+    "ja": "顎を攻撃",
+    "en": "Go for the chin"
+  },
+  {
+    "id": "section/2031/line/64/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2031/line/64/msg_text",
+    "ja": "んにゃにゃにゃにゃ！\nくすぐったいよー！",
+    "en": "Mreow-ow-ow! That tickles!"
+  },
+  {
+    "id": "section/2031/line/65/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2031/line/65/msg_text",
+    "ja": "ぷっ……",
+    "en": "Pfft…"
+  },
+  {
+    "id": "section/2031/line/66/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2031/line/66/msg_text",
+    "ja": "やめーい、尻尾パーンチ！",
+    "en": "Cut it ouuut! Tail punch!"
+  },
+  {
+    "id": "section/2031/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/67/msg_text",
+    "ja": "ぶへっ！？",
+    "en": "Bwah?!"
+  },
+  {
+    "id": "section/2031/line/68/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2031/line/68/msg_text",
+    "ja": "締めは肉球ぐりぐりだー！",
+    "en": "And to finish you off, paw-pad pummel!"
+  },
+  {
+    "id": "section/2031/line/69/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2031/line/69/msg_text",
+    "ja": "あははは！",
+    "en": "Ah ha ha ha!"
+  },
+  {
+    "id": "section/2031/line/70/msg_character",
+    "ja": "スバル・パック",
+    "en": "Subaru and Puck"
+  },
+  {
+    "id": "section/2031/line/70/msg_text",
+    "ja": "「ほえ？」「ん？」",
+    "en": "“Huh?” “Hmm?”"
+  },
+  {
+    "id": "section/2031/line/71/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2031/line/71/msg_text",
+    "ja": "もう、ごめん、ダメ。あは、ふふふふ！\nもう、二人して何やってるの……\nああ、お腹痛い。やだ、死んじゃう",
+    "en": "Oh, I'm sorry, I can't. Ah ha, hee hee hee! What are you two even doing…? Oh, my stomach hurts. I'm dying."
+  },
+  {
+    "id": "section/2031/line/72/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2031/line/72/msg_text",
+    "ja": "……ふの",
+    "en": "…Hmph."
+  },
+  {
+    "id": "section/2031/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/73/msg_text",
+    "ja": "とりあえず、最初の悪印象は挽回！\nアシストありがとうございます、\nお父さん！",
+    "en": "Well, that makes up for the bad first impression! Thanks for the assist, Dad!"
+  },
+  {
+    "id": "section/2031/line/74/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2031/line/74/msg_text",
+    "ja": "誰がお父さんか。\nそう簡単に娘はやらんよー",
+    "en": "Who's your dad? I'm not giving my daughter away that easily."
+  },
+  {
+    "id": "section/2031/line/75/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2031/line/75/msg_text",
+    "ja": "やめて。おかしいから二人共。\nあははは。あはははは",
+    "en": "Stop it. You're both ridiculous. Ah ha ha ha! Ah ha ha ha!"
+  },
+  {
+    "id": "section/2031/line/76/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2031/line/76/msg_text",
+    "ja": "リアの笑顔は最高だね",
+    "en": "Lia's smile is the best."
+  },
+  {
+    "id": "section/2031/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/77/msg_text",
+    "ja": "超……思うよ",
+    "en": "I so… agree."
+  },
+  {
+    "id": "section/2031/line/77/option/0/msg_quote",
+    "ja": "エミリアたんの笑顔は、\n俺には輝く一番星だ！",
+    "en": "To me, Emilia-tan's smile shines like the first star of the evening!"
+  },
+  {
+    "id": "section/2031/line/77/option/0/msg_quote_subject",
+    "ja": "星にたとえて",
+    "en": "Compare it to a star"
+  },
+  {
+    "id": "section/2031/line/77/option/1/msg_quote",
+    "ja": "エミリアたんの笑顔は、\nまさしく満開に咲く花のようだ！",
+    "en": "Emilia-tan's smile is just like a flower in full bloom!"
+  },
+  {
+    "id": "section/2031/line/77/option/1/msg_quote_subject",
+    "ja": "花にたとえて",
+    "en": "Compare it to a flower"
+  },
+  {
+    "id": "section/2031/line/78/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2031/line/78/msg_text",
+    "ja": "もうスバルまで……",
+    "en": "Oh, you too, Subaru…?"
+  },
+  {
+    "id": "section/2031/line/79/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2031/line/79/msg_text",
+    "ja": "あと、その「たん」ってなに？\nどこから出てきたの？",
+    "en": "Also, what's this “tan” business? Where did that come from?"
+  },
+  {
+    "id": "section/2031/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/80/msg_text",
+    "ja": "ん……？\nこれは、いわゆる愛称ってやつだよ",
+    "en": "Hmm…? It's what you'd call a nickname."
+  },
+  {
+    "id": "section/2031/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/81/msg_text",
+    "ja": "パックがエミリアたんをリアって\n呼ぶのと同じで、親しい二人の\n間柄を示す一種の愛情表現だな",
+    "en": "Like how Puck calls you Lia, Emilia-tan. It's a little way to show affection between two people who are close."
+  },
+  {
+    "id": "section/2031/line/82/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2031/line/82/msg_text",
+    "ja": "……私、スバルとそんなに仲良くなった\n覚えがないんだけど",
+    "en": "…I don't remember us getting that close, Subaru."
+  },
+  {
+    "id": "section/2031/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/83/msg_text",
+    "ja": "うぐっ……！\n地味に傷つく発言だけど、めげない俺！",
+    "en": "Oof…! That stings a little, but I refuse to be discouraged!"
+  },
+  {
+    "id": "section/2031/line/83554/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2031/line/83554/msg_text",
+    "ja": "……！",
+    "en": "…!"
+  },
+  {
+    "id": "section/2031/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/84/msg_text",
+    "ja": "関係の前借りだと思ってよ",
+    "en": "Think of it as an advance on our friendship."
+  },
+  {
+    "id": "section/2031/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/85/msg_text",
+    "ja": "俺は愛称で呼べる関係になる位、\n親しくしたいと思ってるってこと。\nオーケー？",
+    "en": "It means I'd like for us to get close enough to use nicknames. Okay?"
+  },
+  {
+    "id": "section/2031/line/86/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2031/line/86/msg_text",
+    "ja": "ん……わかった。\nそれで納得してあげます",
+    "en": "Hmm… All right. I'll accept that explanation."
+  },
+  {
+    "id": "section/2031/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/87/msg_text",
+    "ja": "ほぇ？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/2031/line/88/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2031/line/88/msg_text",
+    "ja": "やだ、ちょっとこっち見ないで",
+    "en": "Oh, don't look at me for a second."
+  },
+  {
+    "id": "section/2031/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/89/msg_text",
+    "ja": "げんなりされるかと思ったら、好感触だよ？\nどゆこと、解説のパックさん",
+    "en": "I thought she'd be put off, but she took that well? What's the call from our commentator, Mr. Puck?"
+  },
+  {
+    "id": "section/2031/line/90/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2031/line/90/msg_text",
+    "ja": "うちの娘、友達少ないから。\n呼び名とかそういうのに飢えてるんだよ。\nちょろいの",
+    "en": "My little girl doesn't have many friends. She's starved for things like nicknames. She's easy to win over."
+  },
+  {
+    "id": "section/2031/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/91/msg_text",
+    "ja": "俺のメインヒロイン、ちょろいんだ！",
+    "en": "So my main heroine's an easy route!"
+  },
+  {
+    "id": "section/2031/line/92/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2031/line/92/msg_text",
+    "ja": "姉様、姉様。ちょっと見ない間に、\nお客様が濡れネズミになってます",
+    "en": "Sister, Sister. We take our eyes off our guest for a moment and he's already a drowned rat."
+  },
+  {
+    "id": "section/2031/line/93/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2031/line/93/msg_text",
+    "ja": "レム、レム。ちょっと見ない間に、\nお客様が汚いボロ雑巾だわ",
+    "en": "Rem, Rem. We take our eyes off our guest for a moment and he's already a filthy old rag."
+  },
+  {
+    "id": "section/2031/line/94/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/94/msg_text",
+    "ja": "言われなくてもドブネズミになってんの\nわかってるよ",
+    "en": "You don't have to tell me I look like a rat that crawled out of a sewer."
+  },
+  {
+    "id": "section/2031/line/95/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2031/line/95/msg_text",
+    "ja": "当主、ロズワール様がお戻りに\nなられました。どうぞお屋敷へ",
+    "en": "Lord Roswaal, the master of the house, has returned. Please come inside."
+  },
+  {
+    "id": "section/2031/line/96/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2031/line/96/msg_text",
+    "ja": "ありがとう、ラム",
+    "en": "Thank you, Ram."
+  },
+  {
+    "id": "section/2031/line/97/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/97/msg_text",
+    "ja": "来たな、三度目の初対面イベント",
+    "en": "Here it comes, the third first-meeting event."
+  },
+  {
+    "id": "section/2031/line/98/msg_text",
+    "ja": "――ロズワール邸の食堂・朝",
+    "en": "—Roswaal Manor, Dining Room · Morning"
+  },
+  {
+    "id": "section/2031/line/99/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2031/line/99/msg_text",
+    "ja": "（今、判っていることは、四日目の夜に\n　何者かの襲撃があるという事実だ）",
+    "en": "(What I know so far is that someone attacks on the night of the fourth day.)"
+  },
+  {
+    "id": "section/2031/scene/20/name",
+    "ja": "ちょろいん？",
+    "en": "An Easy Route?"
+  },
+  {
+    "id": "section/2031/scene/20/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

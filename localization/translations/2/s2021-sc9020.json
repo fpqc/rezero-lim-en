@@ -1,0 +1,847 @@
+[
+  {
+    "id": "section/2021/line/13208/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/13208/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/2021/line/158/msg_text",
+    "ja": "――想定とは色々違ってしまった状況に戸惑\nいつつも、スバルはエミリアの専属執事とし\nて尽力する。",
+    "en": "Things had gone differently from what Subaru expected. He did his best to serve as Emilia’s personal butler all the same."
+  },
+  {
+    "id": "section/2021/line/159/msg_text",
+    "ja": "――ロズワール邸の厨房・昼",
+    "en": "Roswaal Manor, Kitchen — Day"
+  },
+  {
+    "id": "section/2021/line/160/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2021/line/160/msg_text",
+    "ja": "そろそろ、エミリア様の休憩のお時間ね。\nバルス、お茶の支度をなさい",
+    "en": "It’s nearly time for Lady Emilia’s break. Barusu, prepare some tea."
+  },
+  {
+    "id": "section/2021/line/161/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/161/msg_text",
+    "ja": "え？　俺がやっていいのか？",
+    "en": "Huh? You want me to do it?"
+  },
+  {
+    "id": "section/2021/line/162/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2021/line/162/msg_text",
+    "ja": "エミリア様の専属執事なんでしょ？\nバルスがやらなくて、誰がやるの",
+    "en": "You’re Lady Emilia’s personal butler, aren’t you? Who else would do it?"
+  },
+  {
+    "id": "section/2021/line/162/option/0/msg_quote",
+    "ja": "確かに！\nエミリアたん専属執事、ナツキ・スバルの\n腕の見せ所だな！",
+    "en": "You’re right! Emilia-tan’s personal butler, Subaru Natsuki, is about to show what he can do!"
+  },
+  {
+    "id": "section/2021/line/162/option/0/msg_quote_subject",
+    "ja": "強気に",
+    "en": "Act confident"
+  },
+  {
+    "id": "section/2021/line/162/option/1/msg_quote",
+    "ja": "え？　あ、ああ、そうだったな。\nわかった、じゃあ、い、いってくる",
+    "en": "Huh? Oh, r-right. Got it. I-I’ll go, then."
+  },
+  {
+    "id": "section/2021/line/162/option/1/msg_quote_subject",
+    "ja": "弱気に",
+    "en": "Act hesitant"
+  },
+  {
+    "id": "section/2021/line/163/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2021/line/163/msg_text",
+    "ja": "やる気があるのはいいことだけど、\nいったいどこからあんな自信が湧いてくるの\nかしら？",
+    "en": "A little enthusiasm is good, but where does he get all that confidence?"
+  },
+  {
+    "id": "section/2021/line/164/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2021/line/164/msg_text",
+    "ja": "……姉様、スバルくんに\nお茶の淹れ方、教えましたか？",
+    "en": "…Sister, did you show Subaru how to make tea?"
+  },
+  {
+    "id": "section/2021/line/165/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2021/line/165/msg_text",
+    "ja": "――。\n言わずとも、それぐらいわかるでしょう",
+    "en": "…He can work that much out for himself."
+  },
+  {
+    "id": "section/2021/line/166/msg_text",
+    "ja": "――エミリアの部屋・昼",
+    "en": "Emilia’s Room — Day"
+  },
+  {
+    "id": "section/2021/line/167/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/167/msg_text",
+    "ja": "はいはいどーも！\nエミリアたんの専属執事が参りましたよー",
+    "en": "Hellooo! Emilia-tan’s personal butler is here!"
+  },
+  {
+    "id": "section/2021/line/168/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/168/msg_text",
+    "ja": "休憩時間なので、\nお茶をお持ちいたしましたぁ！",
+    "en": "It’s break time, so I’ve brought you some teeea!"
+  },
+  {
+    "id": "section/2021/line/169/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/169/msg_text",
+    "ja": "スバル、お疲れ様。\nもうそんな時間なんだ？",
+    "en": "Thank you, Subaru. Is it that time already?"
+  },
+  {
+    "id": "section/2021/line/170/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/170/msg_text",
+    "ja": "そうそう。休憩も大事ってこと。\n根を詰めすぎても、良くないからさ",
+    "en": "That’s right. Breaks matter too, you know. It’s no good running yourself into the ground."
+  },
+  {
+    "id": "section/2021/line/171/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/171/msg_text",
+    "ja": "そうね。\nじゃあ、一息つきましょうか",
+    "en": "You’re right. Let’s take a little break, then."
+  },
+  {
+    "id": "section/2021/line/172/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/172/msg_text",
+    "ja": "あ、ひょっとして、\nスバルが淹れてくれるの？",
+    "en": "Oh, are you making the tea yourself?"
+  },
+  {
+    "id": "section/2021/line/173/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/173/msg_text",
+    "ja": "当然！　必然！\nエミリアたんの専属執事ですから！",
+    "en": "Naturally! Inevitably! I’m Emilia-tan’s personal butler!"
+  },
+  {
+    "id": "section/2021/line/174/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/174/msg_text",
+    "ja": "それじゃあ、今から淹れるから、\nちょーっとお待ちを……",
+    "en": "I’ll make it right now, so just give me a liiittle moment…"
+  },
+  {
+    "id": "section/2021/line/175/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/175/msg_text",
+    "ja": "なんだかわくわくしちゃうわね",
+    "en": "How exciting!"
+  },
+  {
+    "id": "section/2021/line/176/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/176/msg_text",
+    "ja": "粗茶ですが……",
+    "en": "I hope this humble tea is to your liking…"
+  },
+  {
+    "id": "section/2021/line/177/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/177/msg_text",
+    "ja": "ふふっ、いただきます",
+    "en": "Hehe. Thank you."
+  },
+  {
+    "id": "section/2021/line/178/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/178/msg_text",
+    "ja": "へへ、初めて淹れてみたけど自信作だぜ。\n色々とアレンジを加えてみたからな！",
+    "en": "Hehe. First time making tea, but I’m proud of this one. I added a few twists of my own!"
+  },
+  {
+    "id": "section/2021/line/179/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/179/msg_text",
+    "ja": "あれんじ？",
+    "en": "Twists?"
+  },
+  {
+    "id": "section/2021/line/180/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/180/msg_text",
+    "ja": "工夫を凝らしたってこと！\nささ、どうぞどうぞ！",
+    "en": "I got creative with it! Go on, go on!"
+  },
+  {
+    "id": "section/2021/line/181/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/181/msg_text",
+    "ja": "じゃあ、遠慮なく……んっ！？",
+    "en": "All right, if you insist… Mm?!"
+  },
+  {
+    "id": "section/2021/line/182/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/182/msg_text",
+    "ja": "ど、どんな感じ！？",
+    "en": "H-how is it?!"
+  },
+  {
+    "id": "section/2021/line/183/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/183/msg_text",
+    "ja": "そ、その、なんていうのか。\nえーっと……",
+    "en": "W-well, how shall I put it…? Um…"
+  },
+  {
+    "id": "section/2021/line/184/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/184/msg_text",
+    "ja": "す、すごーく、美味しいわ",
+    "en": "It’s veeery tasty."
+  },
+  {
+    "id": "section/2021/line/185/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/185/msg_text",
+    "ja": "んん〜？",
+    "en": "Hmm?"
+  },
+  {
+    "id": "section/2021/line/186/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/186/msg_text",
+    "ja": "ええと、使用人の分際であれですが\n俺も一杯いただいていいかな？",
+    "en": "Um, it might be above a servant’s station to ask, but could I have a cup too?"
+  },
+  {
+    "id": "section/2021/line/187/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/187/msg_text",
+    "ja": "え？　ちょっと待ってスバル！",
+    "en": "Huh? Wait a minute, Subaru!"
+  },
+  {
+    "id": "section/2021/line/188/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/188/msg_text",
+    "ja": "……ずず……。\nぐぶっ！！",
+    "en": "…Sip… Pffft!!"
+  },
+  {
+    "id": "section/2021/line/189/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/189/msg_text",
+    "ja": "ごほごほっ、うぇ！\nなんだこのクソマズいお茶は！",
+    "en": "Cough, cough! Ugh! Why does this tea taste like shit?!"
+  },
+  {
+    "id": "section/2021/line/190/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/190/msg_text",
+    "ja": "俺はこんなものを、\nエミリアたんに飲ませたってのか！？",
+    "en": "I made Emilia-tan drink this?!"
+  },
+  {
+    "id": "section/2021/line/191/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/191/msg_text",
+    "ja": "で、でも、こういうことは初めてなのよね？\n誰だって最初から上手くいくわけじゃ……",
+    "en": "B-but it was your first time, right? Nobody does it well the first time…"
+  },
+  {
+    "id": "section/2021/line/192/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/192/msg_text",
+    "ja": "上手くできるできない以前の問題だろ！",
+    "en": "This is way past a question of doing it well!"
+  },
+  {
+    "id": "section/2021/line/193/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/193/msg_text",
+    "ja": "こんな泥水にも劣るもので、エミリアたんの\nお口を汚してしまうなんて……！",
+    "en": "I’ve sullied Emilia-tan’s lips with something that tastes worse than muddy water…!"
+  },
+  {
+    "id": "section/2021/line/194/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/194/msg_text",
+    "ja": "そ、そこまでマズくなかったから！\n前にうっかり飲んじゃった泥水より全然！",
+    "en": "I-it wasn’t that bad! Much better than the muddy water I accidentally drank once!"
+  },
+  {
+    "id": "section/2021/line/195/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/195/msg_text",
+    "ja": "本物の泥水と比較された！",
+    "en": "You’re comparing it to actual muddy water!"
+  },
+  {
+    "id": "section/2021/line/196/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/196/msg_text",
+    "ja": "だ、大事なのはそうじゃないの！\nもう、聞いて！",
+    "en": "Th-that’s beside the point! Come on, listen to me!"
+  },
+  {
+    "id": "section/2021/line/197/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/197/msg_text",
+    "ja": "このお茶は、スバルが私のために、\n一生懸命淹れてくれたものだもの",
+    "en": "You tried your hardest to make this tea for me, Subaru."
+  },
+  {
+    "id": "section/2021/line/198/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/198/msg_text",
+    "ja": "ごくっ、ん……ほら、美味しいわ",
+    "en": "Gulp. Mm… See? It’s good."
+  },
+  {
+    "id": "section/2021/line/199/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/199/msg_text",
+    "ja": "エミリア、たん……。\n無理やり繕った笑顔もマジ天使……！",
+    "en": "Emilia… tan… Even when you’re forcing a smile, you’re an actual angel…!"
+  },
+  {
+    "id": "section/2021/line/200/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/200/msg_text",
+    "ja": "俺、修練を積んで、エミリアたんを\n心から笑顔にできるようなお茶を\n淹れられるように頑張るから！",
+    "en": "I’ll practice until I can make tea that really makes you smile, Emilia-tan!"
+  },
+  {
+    "id": "section/2021/line/201/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/201/msg_text",
+    "ja": "だったら、一緒に頑張りましょう",
+    "en": "In that case, let’s work hard together."
+  },
+  {
+    "id": "section/2021/line/202/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/202/msg_text",
+    "ja": "え？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/2021/line/203/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/203/msg_text",
+    "ja": "スバルは屋敷のお仕事。私は王選の勉強。\n内容は別でも、傍に努力してる人が\nいた方がやる気が出るでしょ",
+    "en": "You have your work here at the manor. I have my studies for the Royal Selection. It’s easier to try your best when someone else is trying theirs beside you."
+  },
+  {
+    "id": "section/2021/line/204/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/204/msg_text",
+    "ja": "エミリアたん……",
+    "en": "Emilia-tan…"
+  },
+  {
+    "id": "section/2021/line/205/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/205/msg_text",
+    "ja": "確かにエミリアたんとなら、\nどんなにキツいことでも\n乗り越えられそうな気がする！",
+    "en": "Yeah. If I’m with you, Emilia-tan, I feel like I can get through anything!"
+  },
+  {
+    "id": "section/2021/line/206/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/206/msg_text",
+    "ja": "じゃあ、約束ね。私とスバルは、\n『一緒に頑張る同盟』を結びます",
+    "en": "Then it’s a promise. You and I are forming the Work Hard Together Alliance."
+  },
+  {
+    "id": "section/2021/line/207/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/207/msg_text",
+    "ja": "お、おう！　俺なんかが\nエミリアたんの勉強の励みに\nなれるなら、本望ってもんだぜ",
+    "en": "Y-yeah! If a guy like me can help you keep going with your studies, there’s nothing I’d rather do."
+  },
+  {
+    "id": "section/2021/line/208/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/208/msg_text",
+    "ja": "誰かの力になれて本望なんて、\nスバルはすごーく立派ね……",
+    "en": "What a wonderful thing to say, Subaru. That helping someone is all you could ask for…"
+  },
+  {
+    "id": "section/2021/line/209/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/209/msg_text",
+    "ja": "私も王様を目指してるんだから、\n見習わなくっちゃ",
+    "en": "I’m trying to become ruler. I ought to follow your example."
+  },
+  {
+    "id": "section/2021/line/210/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/210/msg_text",
+    "ja": "いや、誰かじゃなくて、\nエミリアたんオンリーなんだけど……",
+    "en": "Well, by “someone” I mean Emilia-tan exclusively…"
+  },
+  {
+    "id": "section/2021/line/211/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/211/msg_text",
+    "ja": "おんりー？",
+    "en": "Exclu-sively?"
+  },
+  {
+    "id": "section/2021/line/212/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/212/msg_text",
+    "ja": "やっぱ伝わんないよな……",
+    "en": "Yeah, I figured it wouldn’t get through…"
+  },
+  {
+    "id": "section/2021/line/213/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/213/msg_text",
+    "ja": "ところで、純粋な興味から聞くんだけどさ、\n王選の勉強って、どんなことすんの？",
+    "en": "Just out of curiosity, what do you study for the Royal Selection?"
+  },
+  {
+    "id": "section/2021/line/214/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/214/msg_text",
+    "ja": "色々よ。ルグニカの歴史や文化、\n政治のこととか……覚えなくちゃいけない\nことはたくさんあるわ",
+    "en": "All sorts of things. Lugunica’s history, its culture, its politics… There’s a great deal I need to learn."
+  },
+  {
+    "id": "section/2021/line/214/option/0/msg_quote",
+    "ja": "何となくでしか想像できねぇけど\n大変そうなのは伝わってくるな",
+    "en": "I can only imagine, but I can tell it’s tough."
+  },
+  {
+    "id": "section/2021/line/214/option/0/msg_quote_subject",
+    "ja": "同情する",
+    "en": "Sympathize"
+  },
+  {
+    "id": "section/2021/line/214/option/1/msg_quote",
+    "ja": "民草のために鶴闘するエミリアたん……！\nやっぱり天使すぎる……",
+    "en": "Emilia-tan toils for her people…! She really is too much of an angel…"
+  },
+  {
+    "id": "section/2021/line/214/option/1/msg_quote_subject",
+    "ja": "感動する",
+    "en": "Be moved"
+  },
+  {
+    "id": "section/2021/line/215/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/215/msg_text",
+    "ja": "もちろん大変は大変だけど……。\n王様になるんだもの。\nこれぐらい、なんてことないわ",
+    "en": "It’s hard, of course… But I’m going to be ruler. This much is nothing."
+  },
+  {
+    "id": "section/2021/line/216/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/216/msg_text",
+    "ja": "エミリアたんの気持ちはわかった。\nけど、どうして王様になりたいんだ？",
+    "en": "I get how you feel, Emilia-tan. But why do you want to rule?"
+  },
+  {
+    "id": "section/2021/line/217/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/217/msg_text",
+    "ja": "それは……",
+    "en": "That’s…"
+  },
+  {
+    "id": "section/2021/line/218/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/218/msg_text",
+    "ja": "それは？",
+    "en": "Yes?"
+  },
+  {
+    "id": "section/2021/line/219/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/219/msg_text",
+    "ja": "みんなが笑い合える……\nそんな、公平な国を作りたいから、かな",
+    "en": "I suppose I want to make a fair country… a place where everyone can laugh together."
+  },
+  {
+    "id": "section/2021/line/220/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/220/msg_text",
+    "ja": "公平？",
+    "en": "Fair?"
+  },
+  {
+    "id": "section/2021/line/221/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/221/msg_text",
+    "ja": "そう……この国を、みんながちゃんと\n公平に扱われて、笑って暮らせる、\nそんな国にしたいの",
+    "en": "Yes… I want everyone here to be treated fairly, so they can live their lives with a smile."
+  },
+  {
+    "id": "section/2021/line/222/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/222/msg_text",
+    "ja": "え、えっと……変、かな？",
+    "en": "Um… Is that strange?"
+  },
+  {
+    "id": "section/2021/line/223/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/223/msg_text",
+    "ja": "いや……そんなことねぇと思う",
+    "en": "No… I don’t think it is."
+  },
+  {
+    "id": "section/2021/line/224/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/224/msg_text",
+    "ja": "意外な答えだったんで、\nちょっとびっくりしたけど、\n全然変なんかじゃねぇよ",
+    "en": "You surprised me a little because I didn’t expect that answer. But there’s nothing strange about it."
+  },
+  {
+    "id": "section/2021/line/225/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/225/msg_text",
+    "ja": "それを実現できたら、\nきっとみんなが幸せな国だろうな！",
+    "en": "If you can make that happen, I bet everyone in the country will be happy!"
+  },
+  {
+    "id": "section/2021/line/226/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/226/msg_text",
+    "ja": "そ、そうかな？",
+    "en": "Y-you think so?"
+  },
+  {
+    "id": "section/2021/line/227/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/227/msg_text",
+    "ja": "そうだよ！　俺は断然、エミリアたんに\n王様になってほしくなったね！",
+    "en": "I do! Now more than ever, I want you to be the one who rules, Emilia-tan!"
+  },
+  {
+    "id": "section/2021/line/228/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/228/msg_text",
+    "ja": "スバル……。\nありがとう。笑われないかなって、\nちょっとだけ不安だったの……",
+    "en": "Subaru… Thank you. I was a little afraid you might laugh at me."
+  },
+  {
+    "id": "section/2021/line/229/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/229/msg_text",
+    "ja": "んなわけあるか！　そんな奴がいたら\n俺が飛んでいってエミリアたんの国の\n素晴らしさを叩き込んでやる！",
+    "en": "No way! If somebody laughed, I’d run right over and make them understand how great your country would be!"
+  },
+  {
+    "id": "section/2021/line/230/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/230/msg_text",
+    "ja": "エミリアたんこそ、\nこの世界で一番王様に相応しい器だ！",
+    "en": "You’re the most fit to rule out of anyone in the whole world, Emilia-tan!"
+  },
+  {
+    "id": "section/2021/line/231/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/231/msg_text",
+    "ja": "ちょっと大げさすぎ……",
+    "en": "You’re getting a little carried away…"
+  },
+  {
+    "id": "section/2021/line/232/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/232/msg_text",
+    "ja": "でも、そんな風に言ってもらえるくらいに、\n頑張らないとダメよね",
+    "en": "Still, I’ll have to work hard enough to deserve someone saying that about me."
+  },
+  {
+    "id": "section/2021/line/233/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/233/msg_text",
+    "ja": "一緒に頑張る同盟のナツキ・スバルも、\n期待してるぜ！",
+    "en": "Subaru Natsuki of the Work Hard Together Alliance is counting on you, too!"
+  },
+  {
+    "id": "section/2021/line/234/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/234/msg_text",
+    "ja": "うん……！",
+    "en": "Mm-hm…!"
+  },
+  {
+    "id": "section/2021/line/235/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2021/line/235/msg_text",
+    "ja": "うーん……スバルが何を言ってるのか、\n全然わからない……",
+    "en": "Hmm… I don’t understand a word you’re saying, Subaru…"
+  },
+  {
+    "id": "section/2021/line/236/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2021/line/236/msg_text",
+    "ja": "やっぱり、バルスには\n荷が重かったかしら……？",
+    "en": "Maybe this really is too much for Barusu…?"
+  },
+  {
+    "id": "section/2021/line/80429/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2021/line/80429/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/2021/scene/9020/name",
+    "ja": "王の理由[♪]",
+    "en": "Why Become Ruler?[♪]"
+  },
+  {
+    "id": "section/2021/scene/9020/route",
+    "ja": "本編：エミリアVer.",
+    "en": "Main Story: Emilia Version"
+  }
+]

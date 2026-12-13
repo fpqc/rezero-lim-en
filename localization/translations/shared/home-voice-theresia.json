@@ -1,0 +1,572 @@
+[
+  {
+    "id": "data/home_voices.json/models/theresia01/aprilfool/0/t",
+    "ja": "実は私、もうこの世にはいないのよ。あなたが見ているのは幻、なんてね。えへへ、驚いた？",
+    "en": "The truth is, I'm no longer of this world. What you're seeing is an illusion. Hehe, only joking. Did I scare you?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/christmas/0/t",
+    "ja": "わたしに贈り物？はあ、花の種がたくさん！ありがとう、来年が楽しみだわ。",
+    "en": "A gift for me? Oh, so many flower seeds! Thank you. I can't wait for next year."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/halloween/0/t",
+    "ja": "仮装するなら、思い出の白いドレスをもう一度ヴィルヘルムに見てもらいたいかな。",
+    "en": "If I'm dressing up, I think I'd like Wilhelm to see me in that special white dress one more time."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/idle/0/t",
+    "ja": "なんだか様子がおかしいみたいだけど、どうかしたの？",
+    "en": "You don't seem quite yourself. Did something happen?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/idle/1/t",
+    "ja": "ちょっと、なんで黙ってるの？人の話、ちゃんと聞いてる？",
+    "en": "Hey, why so quiet? Are you listening to me?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/idle/2/t",
+    "ja": "もう、ちゃんと聞いてったら。",
+    "en": "Oh, come on. Listen properly."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/morning/0/t",
+    "ja": "こんな朝早くにここに来る人がいるのね。こんなところでどうしたの？",
+    "en": "Someone actually comes here this early in the morning? What brings you out here?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/morning/1/t",
+    "ja": "一度あの人が朝食を作ってくれたことがあったんだけど、真っ黒焦げなのに材料の切り方だけはすっごく上手だったのよ。",
+    "en": "He made me breakfast once. Everything was burned black, but he'd cut up all the ingredients beautifully."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/newyear/0/t",
+    "ja": "いくら歳を重ねようと、ヴィルヘルムは私に愛想を尽かしたりなんてしないわ、たぶん。",
+    "en": "No matter how old I get, Wilhelm will never tire of me. Probably."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/newyeareve/0/t",
+    "ja": "今日はあの人の好物をたっくさん作るわよ食事なんて何食べても同じだなんて言うけど顔を見ればわかるんだから。",
+    "en": "I'm making loads of his favorite things today! He says all food is the same, but I can tell by his face."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/night/0/t",
+    "ja": "そうね、そろそろあの子が心配して迎えに来てくれる頃かしら。すっごく可愛い女の子ですっごく強いのよ。",
+    "en": "I suppose it's about time for her to worry and come get me. She's an awfully sweet girl, and very strong."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/night/1/t",
+    "ja": "おやすみなさい。また明日、花畑で会いましょう。",
+    "en": "Good night. I'll see you in the flower field tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/noon/0/t",
+    "ja": "あなたって、ずいぶんと暇なのね。このところ、ずっとここに遊びに来ているぐらいだし。えへへ。",
+    "en": "You must have an awful lot of time on your hands, coming to see me here every day lately. Hehe."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/noon/1/t",
+    "ja": "明るいうちに花畑を見に行きましょう。",
+    "en": "Let's go see the flower field while it's still light out."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/present/0/t",
+    "ja": "あなたに届け物が来ているわよ花だったら私にも見せてね。",
+    "en": "A package came for you. If it's flowers, let me see too."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/setsubun/0/t",
+    "ja": "ちょ、ちょっと！それは私が蒔こうと思っていた花の種よ！投げるのも食べるのもダメです！",
+    "en": "H-Hey, wait! Those are the flower seeds I was going to plant. No throwing them, and no eating them!"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/tanabata/0/t",
+    "ja": "あなたって、ひたむきなところが、少しだけあの人に似てるかもね。身分違いの恋、頑張ってね。",
+    "en": "The way you throw yourself into things reminds me a little of him. Good luck with that romance across the ranks."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/touch/0/t",
+    "ja": "おいでおいで、ほらすっごく素敵な花畑でしょ。",
+    "en": "Come here, come here! Isn't this a wonderful flower field?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/touch/1/t",
+    "ja": "一人でも危なくないわ。大丈夫。だって、ここはいっつも強い剣士さんが見回りに来るから。えへへ。",
+    "en": "I'm perfectly safe here alone. A strong swordsman always comes to patrol here, after all. Hehe."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/touch/2/t",
+    "ja": "こーら、あまり女の子の顔を見つめるんじゃないの。失礼でしょ？",
+    "en": "Hey now, don't stare at a girl's face like that. It's rude, isn't it?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/touch/3/t",
+    "ja": "花は好きになった？",
+    "en": "Have you come to like flowers?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/touch/4/t",
+    "ja": "あの人ったら私のこと花女なんて呼んでたのよ頭が花畑って知って？ひどいわよね？ね？",
+    "en": "He called me Flower Girl. He meant my head was full of flowers. Isn't that awful? Isn't it?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/touch/5/t",
+    "ja": "今日は新しい花の種を蒔いているの。花が枯れるのは寂しいけど、次の季節に備えて新しい花を育てようと思って。",
+    "en": "I'm sowing new flower seeds today. It's sad when the flowers wither, but I'd like to grow new ones for next season."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/touch/6/t",
+    "ja": "いいえ、サボりじゃありません。花を見て心を豊かにしている。そう言ってくれる？",
+    "en": "No, I'm not slacking off. I'm nourishing my heart by looking at flowers. Would you call it that instead?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/touch/7/t",
+    "ja": "あなたにも、守りたい人がいるのね。それ、とてもいいと思うわ。",
+    "en": "You have someone you want to protect, too. I think that's a wonderful thing."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/valentine/0/t",
+    "ja": "今日は、好きな人にお菓子を渡す日なのね。じゃあ、張り切って作らなくっちゃ。",
+    "en": "Today you give sweets to someone you love, right? In that case, I'd better get to work."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia01/whiteday/0/t",
+    "ja": "ん？男の子がお返しをする日？ヴィルヘルムが突然花束を渡してきたのはそういうわけだったのねもう、いっつも言葉が足りないんだから。",
+    "en": "Hmm? A day when boys give something in return? So that's why Wilhelm suddenly handed me a bouquet. Oh, he never says enough."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/aprilfool/0/t",
+    "ja": "私が実は幻ですって？冗談にしても失礼ねそれならあなただって幻かもしれないじゃない。",
+    "en": "I'm an illusion? How rude, even as a joke. For all we know, you might be the illusion."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/christmas/0/t",
+    "ja": "え？今日は男の人が窓や煙突から忍び込んでくるの？大丈夫よ、怖い剣士さんが守ってくれるもの。",
+    "en": "Huh? A man is going to sneak in through a window or the chimney tonight? I'll be fine. A scary swordsman will protect me."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/halloween/0/t",
+    "ja": "お菓子を求めて彷徨うホロウだなんて、なんだか可哀想な気がしない？お菓子くらいならたくさんあげるのに。",
+    "en": "A Hollow wandering in search of sweets sounds a bit sad, doesn't it? If it wanted sweets, I'd give it plenty."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/idle/0/t",
+    "ja": "眉間にシワ寄せて、目つきなんかこんなに悪くして。どうせシワを作るなら、花でも見つめて、笑いシワを作ることにしたら？",
+    "en": "Look at you, scowling and knitting your brow. If you're going to make wrinkles, why not look at some flowers and make laugh lines?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/idle/1/t",
+    "ja": "あの人は、ずっと言ってくれている。目が、声が、態度が、行いが、ずっと。",
+    "en": "He's been telling me all along. His eyes, his voice, the way he acts, and everything he does. All this time."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/idle/2/t",
+    "ja": "実は一目惚れだったなんて、ううん、とても言えないけど。",
+    "en": "It was actually love at first sight. Oh, no, I could never say that to him."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/morning/0/t",
+    "ja": "朝食ができてるわよ。いつもうちの仕様に。いえ、友人が作ってくれるの。あなたも一緒にどう？",
+    "en": "Breakfast is ready. Our servant… no, a friend makes it every morning. Would you like to join me?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/morning/1/t",
+    "ja": "んううううううううううおはようよく眠れた。",
+    "en": "Mmmmmm! Good morning. I slept well."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/newyear/0/t",
+    "ja": "今日からまた、新しい年が始まるわね。今年こそ、戦のない平和な世の中になるように。",
+    "en": "Another new year begins today. May this be the year we finally have a peaceful world without war."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/newyeareve/0/t",
+    "ja": "さあ、今日は大掃除よ。こういうのは使用人に任せるのが普通だけど、やれることは自分でやりたいの。",
+    "en": "All right, time to clean from top to bottom. This is usually left to servants, but I want to do what I can myself."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/night/0/t",
+    "ja": "すっかり暗くなっちゃったわね。ううん、家まで送ってもらわなくても大丈夫よ。不愛想な剣士さんが来てくれるから。",
+    "en": "It's already quite dark. No, you don't need to walk me home. A certain gruff swordsman will come for me."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/night/1/t",
+    "ja": "夜の間は花も眠っちゃうけど、次の日に綺麗な花を咲かせるの。",
+    "en": "The flowers sleep at night, but they'll bloom beautifully again the next day."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/noon/0/t",
+    "ja": "あなたは食事も取らずに剣を振り続けるなんて無茶なことはしないわよね。",
+    "en": "You wouldn't do anything reckless like swing a sword all day without stopping to eat, would you?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/noon/1/t",
+    "ja": "あら、昼間からサボりに来たの？仕方ないから内緒にしてあげる？",
+    "en": "Oh, did you come to slack off in the middle of the day? I suppose I'll keep it a secret."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/present/0/t",
+    "ja": "何か届いてるみたい。大切な人からの贈り物かもしれないわね。",
+    "en": "It looks like something arrived. It might be a gift from someone close to you."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/setsubun/0/t",
+    "ja": "豆を蒔いたら退散するみんながみんな物語の鬼みたいだったらきっとよかったのにね。",
+    "en": "If only people were like oni in the stories. Wouldn't it be nice to scatter some beans and have them leave?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/tanabata/0/t",
+    "ja": "二人を分かつ、絶対に渡れないはずの天の川、それを無理やり渡ってきちゃったのよね、あの人は。",
+    "en": "The Milky Way keeps those two apart, and it's supposed to be impossible to cross. He went and forced his way across anyway."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/touch/0/t",
+    "ja": "どうして剣を振るの？",
+    "en": "Why do you swing a sword?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/touch/1/t",
+    "ja": "守るために剣を握ったんでしょ？騎士は誰かを守る人のことですもの。",
+    "en": "You picked up the sword to protect someone, didn't you? A knight is someone who protects others."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/touch/2/t",
+    "ja": "誰かを守るために剣を振る。それ、私もいいと思うわ。",
+    "en": "Wielding a sword to protect someone. I think that's a good reason, too."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/touch/3/t",
+    "ja": "血流とか、生き物に触るのは、ちょっと怖いかな。私の死神の加護で傷つけちゃったりなんかしたら大変だから。",
+    "en": "I'm a little afraid of touching ground dragons and other living things. It would be awful if my Divine Protection of the Death God hurt them."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/touch/4/t",
+    "ja": "あの人ったら一番大事なことを言ってくれないのよ。たったの一言なのにね。",
+    "en": "He never tells me the one thing that matters most. It's just a word, too."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/touch/5/t",
+    "ja": "うちのヴィルヘルムをよろしくね。照れ屋で素直になれなかったり、言葉が足りなかったりするけど、悪い人じゃないのよ。",
+    "en": "Look after my Wilhelm for me. He's shy, sometimes he can't say what he means, and he leaves a lot unsaid, but he's a good man."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/touch/6/t",
+    "ja": "彼を守り、家族を守り、王政を守り、王国も全部守ってしまおう。",
+    "en": "I'll protect him, our family, the crown, and the whole kingdom while I'm at it."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/touch/7/t",
+    "ja": "私が一番強いのだから剣聖は最強なのだから。",
+    "en": "Because I'm the strongest. The Sword Saint is the strongest, after all."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/valentine/0/t",
+    "ja": "今日ぐらい愛する奥さんにちゃんと贈り物をしてほしいなって思います。",
+    "en": "I think even just for today, a man ought to give a proper present to the wife he loves."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_armor01/whiteday/0/t",
+    "ja": "私にお菓子？ありがとう。でもヴィルヘルムに嫉妬されちゃうかも。斬られないように気をつけてね。なんて。",
+    "en": "Sweets for me? Thank you. Wilhelm might get jealous, though. Careful he doesn't cut you down. I'm only joking."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/christmas/0/t",
+    "ja": "わたしに贈り物？はあ、花の種がたくさん！ありがとう、来年が楽しみだわ。",
+    "en": "A gift for me? Oh, so many flower seeds! Thank you. I can't wait for next year."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/idle/0/t",
+    "ja": "なんだか様子がおかしいみたいだけど、どうかしたの？",
+    "en": "You don't seem quite yourself. Did something happen?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/idle/1/t",
+    "ja": "ちょっと、なんで黙ってるの？人の話、ちゃんと聞いてる？",
+    "en": "Hey, why so quiet? Are you listening to me?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/idle/2/t",
+    "ja": "もう、ちゃんと聞いてったら。",
+    "en": "Oh, come on. Listen properly."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/morning/0/t",
+    "ja": "こんな朝早くにここに来る人がいるのね。こんなところでどうしたの？",
+    "en": "Someone actually comes here this early in the morning? What brings you out here?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/morning/1/t",
+    "ja": "一度あの人が朝食を作ってくれたことがあったんだけど、真っ黒焦げなのに材料の切り方だけはすっごく上手だったのよ。",
+    "en": "He made me breakfast once. Everything was burned black, but he'd cut up all the ingredients beautifully."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/newyear/0/t",
+    "ja": "いくら歳を重ねようと、ヴィルヘルムは私に愛想を尽かしたりなんてしないわ。たぶん。",
+    "en": "No matter how old I get, Wilhelm will never tire of me. Probably."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/night/0/t",
+    "ja": "そうね、そろそろあの子が心配して迎えに来てくれる頃かしら。すっごく可愛い女の子ですっごく強いのよ。",
+    "en": "I suppose it's about time for her to worry and come get me. She's an awfully sweet girl, and very strong."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/night/1/t",
+    "ja": "おやすみなさい。また明日、花畑で会いましょう。",
+    "en": "Good night. I'll see you in the flower field tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/noon/0/t",
+    "ja": "あなたって、ずいぶんと暇なのね。このところ、ずっとここに遊びに来ているぐらいだし。えへへ。",
+    "en": "You must have an awful lot of time on your hands, coming to see me here every day lately. Hehe."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/noon/1/t",
+    "ja": "明るいうちに花畑を見に行きましょう。",
+    "en": "Let's go see the flower field while it's still light out."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/touch/0/t",
+    "ja": "ハロウィンって初めて聞くけど、お菓子を配ったり、仮装したり、面白いお祭りね。ヴィルヘルムにはどんな仮装が似合うかしら。",
+    "en": "I've never heard of Halloween before. Giving out sweets and dressing up sounds like a fun festival. I wonder what costume would suit Wilhelm."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/touch/1/t",
+    "ja": "ヴィルヘルムはすっごく頼れるんだけど、料理はまるでダメなのよね。お菓子をちょうだいって言ったら、真っ黒な炭が出てくるかも。",
+    "en": "Wilhelm is wonderfully dependable, but he's a hopeless cook. If I asked him for sweets, he'd probably bring out a lump of charcoal."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/touch/2/t",
+    "ja": "お菓子もいいけど、私は新しい花の種が嬉しいかな。季節が変わるたびに花畑も衣替えして、咲いた花をまたあの人と見に行くの。",
+    "en": "Sweets are nice, but I'd be happier with fresh flower seeds. The field can change its outfit each season, and I'll go see the flowers with him when they bloom."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/touch/3/t",
+    "ja": "花は好きになった？",
+    "en": "Have you come to like flowers?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/touch/4/t",
+    "ja": "あの人ったら、私のこと花女なんて呼んでたのよ。頭が花畑、って知って？ひどいわよね、ねえ！",
+    "en": "He called me Flower Girl, you know. He said my head was full of flowers. Isn't that just awful?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/touch/5/t",
+    "ja": "今日は新しい花の種を蒔いているの。花が枯れるのは寂しいけど、次の季節に備えて新しい花を育てようと思って。",
+    "en": "I'm sowing new flower seeds today. It's sad when the flowers wither, but I'd like to grow new ones for next season."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/touch/6/t",
+    "ja": "いいえ、サボりじゃありません。花を見て心を豊かにしている。そう言ってくれる？",
+    "en": "No, I'm not slacking off. I'm nourishing my heart by looking at flowers. Would you call it that instead?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/touch/7/t",
+    "ja": "あなたにも、守りたい人がいるのね。それ、とてもいいと思うわ。",
+    "en": "You have someone you want to protect, too. I think that's a wonderful thing."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_halloween/valentine/0/t",
+    "ja": "今日は、好きな人にお菓子を渡す日なのね。じゃあ、張り切って作らなくっちゃ。",
+    "en": "Today you give sweets to someone you love, right? In that case, I'd better get to work."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/christmas/0/t",
+    "ja": "わたしに贈り物？はあ、花の種がたくさん！ありがとう、来年が楽しみだわ。",
+    "en": "A gift for me? Oh, so many flower seeds! Thank you. I can't wait for next year."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/idle/0/t",
+    "ja": "なんだか様子がおかしいみたいだけど、どうかしたの？",
+    "en": "You don't seem quite yourself. Did something happen?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/idle/1/t",
+    "ja": "ちょっと、なんで黙ってるの？人の話、ちゃんと聞いてる？",
+    "en": "Hey, why so quiet? Are you listening to me?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/idle/2/t",
+    "ja": "もう、ちゃんと聞いてったら。",
+    "en": "Oh, come on. Listen properly."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/morning/0/t",
+    "ja": "こんな朝早くにここに来る人がいるのね。こんなところでどうしたの？",
+    "en": "Someone actually comes here this early in the morning? What brings you out here?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/morning/1/t",
+    "ja": "一度あの人が朝食を作ってくれたことがあったんだけど、真っ黒焦げなのに材料の切り方だけはすっごく上手だったのよ。",
+    "en": "He made me breakfast once. Everything was burned black, but he'd cut up all the ingredients beautifully."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/newyear/0/t",
+    "ja": "いくら歳を重ねようと、ヴィルヘルムは私に愛想を尽かしたりなんてしないわ。たぶん。",
+    "en": "No matter how old I get, Wilhelm will never tire of me. Probably."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/night/0/t",
+    "ja": "そうね、そろそろあの子が心配して迎えに来てくれる頃かしら。すっごく可愛い女の子ですっごく強いのよ。",
+    "en": "I suppose it's about time for her to worry and come get me. She's an awfully sweet girl, and very strong."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/night/1/t",
+    "ja": "おやすみなさい。また明日、花畑で会いましょう。",
+    "en": "Good night. I'll see you in the flower field tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/noon/0/t",
+    "ja": "あなたって、ずいぶんと暇なのね。このところ、ずっとここに遊びに来ているぐらいだし。えへへ。",
+    "en": "You must have an awful lot of time on your hands, coming to see me here every day lately. Hehe."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/noon/1/t",
+    "ja": "明るいうちに花畑を見に行きましょう。",
+    "en": "Let's go see the flower field while it's still light out."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/touch/0/t",
+    "ja": "式の途中で花嫁をさらう、なんてお話があるの？実はね、私もあの人にさらわれたの。剣に生きる定めから、ね。",
+    "en": "There are stories about someone carrying the bride off in the middle of the wedding? You know, he carried me off too. Away from the life the sword had chosen for me."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/touch/1/t",
+    "ja": "ヴィルヘルムが言っていたわ。剣聖に勝つより、私のお父様から結婚の許しを得る方がよっぽど苦労したんですって。",
+    "en": "Wilhelm told me getting my father's permission to marry me was far harder than defeating the Sword Saint."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/touch/2/t",
+    "ja": "ふつつか者ですがって、お嫁入りの挨拶だけど、うちは婿入りだし、あの人に言わせたらどんな顔をするかしら。",
+    "en": "A bride greets her new family by saying, \"I know I have much to learn.\" But he's the one marrying into my family. I wonder what face he'd make if I asked him to say it."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/touch/3/t",
+    "ja": "花は好きになった？",
+    "en": "Have you come to like flowers?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/touch/4/t",
+    "ja": "あの人ったら、私のこと花女なんて呼んでたのよ。頭が花畑、って知って？ひどいわよね、ねえ！",
+    "en": "He called me Flower Girl, you know. He said my head was full of flowers. Isn't that just awful?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/touch/5/t",
+    "ja": "今日は新しい花の種を蒔いているの。花が枯れるのは寂しいけど、次の季節に備えて新しい花を育てようと思って。",
+    "en": "I'm sowing new flower seeds today. It's sad when the flowers wither, but I'd like to grow new ones for next season."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/touch/6/t",
+    "ja": "いいえ、サボりじゃありません。花を見て心を豊かにしている。そう言ってくれる？",
+    "en": "No, I'm not slacking off. I'm nourishing my heart by looking at flowers. Would you call it that instead?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/touch/7/t",
+    "ja": "あなたにも、守りたい人がいるのね。それ、とてもいいと思うわ。",
+    "en": "You have someone you want to protect, too. I think that's a wonderful thing."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_wedding01/valentine/0/t",
+    "ja": "今日は、好きな人にお菓子を渡す日なのね。じゃあ、張り切って作らなくっちゃ。",
+    "en": "Today you give sweets to someone you love, right? In that case, I'd better get to work."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/christmas/0/t",
+    "ja": "わたしに贈り物？はあ、花の種がたくさん！ありがとう、来年が楽しみだわ。",
+    "en": "A gift for me? Oh, so many flower seeds! Thank you. I can't wait for next year."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/idle/0/t",
+    "ja": "なんだか様子がおかしいみたいだけど、どうかしたの？",
+    "en": "You don't seem quite yourself. Did something happen?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/idle/1/t",
+    "ja": "ちょっと、なんで黙ってるの？人の話、ちゃんと聞いてる？",
+    "en": "Hey, why so quiet? Are you listening to me?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/idle/2/t",
+    "ja": "もう、ちゃんと聞いてったら。",
+    "en": "Oh, come on. Listen properly."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/morning/0/t",
+    "ja": "こんな朝早くにここに来る人がいるのね。こんなところでどうしたの？",
+    "en": "Someone actually comes here this early in the morning? What brings you out here?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/morning/1/t",
+    "ja": "一度あの人が朝食を作ってくれたことがあったんだけど、真っ黒焦げなのに材料の切り方だけはすっごく上手だったのよ。",
+    "en": "He made me breakfast once. Everything was burned black, but he'd cut up all the ingredients beautifully."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/newyear/0/t",
+    "ja": "いくら歳を重ねようと、ヴィルヘルムは私に愛想を尽かしたりなんてしないわ。たぶん。",
+    "en": "No matter how old I get, Wilhelm will never tire of me. Probably."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/night/0/t",
+    "ja": "そうね、そろそろあの子が心配して迎えに来てくれる頃かしら。すっごく可愛い女の子ですっごく強いのよ。",
+    "en": "I suppose it's about time for her to worry and come get me. She's an awfully sweet girl, and very strong."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/night/1/t",
+    "ja": "おやすみなさい。また明日、花畑で会いましょう。",
+    "en": "Good night. I'll see you in the flower field tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/noon/0/t",
+    "ja": "あなたって、ずいぶんと暇なのね。このところ、ずっとここに遊びに来ているぐらいだし。えへへ。",
+    "en": "You must have an awful lot of time on your hands, coming to see me here every day lately. Hehe."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/noon/1/t",
+    "ja": "明るいうちに花畑を見に行きましょう。",
+    "en": "Let's go see the flower field while it's still light out."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/touch/0/t",
+    "ja": "クリスマスの花って、真っ赤で鮮やかで素敵。も、もちろん、ヴィルヘルムと出会ったダイアナの花畑も負けてないわよ。",
+    "en": "Christmas flowers are such a vivid, lovely red. O-Of course, the field of dianthus where I met Wilhelm is just as beautiful."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/touch/1/t",
+    "ja": "お祭りのご馳走は私に任せて。だから、ヴィルヘルムを厨房に近づけないでね。せっかくの食材が消し炭になっちゃう。",
+    "en": "Leave the holiday dinner to me. Just keep Wilhelm out of the kitchen, okay? All those lovely ingredients will be burned to ash."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/touch/2/t",
+    "ja": "煙突から家に入ってくる不思議なおじいさん。ヴィルヘルムに行っておかないと切り捨てちゃいそうだから気をつけないと。",
+    "en": "A mysterious old man who comes in down the chimney. I'd better warn Wilhelm or he might cut the man down."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/touch/3/t",
+    "ja": "花は好きになった？",
+    "en": "Have you come to like flowers?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/touch/4/t",
+    "ja": "あの人ったら、私のこと花女なんて呼んでたのよ。頭が花畑、って知って？ひどいわよね、ねえ！",
+    "en": "He called me Flower Girl, you know. He said my head was full of flowers. Isn't that just awful?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/touch/5/t",
+    "ja": "今日は新しい花の種を蒔いているの。花が枯れるのは寂しいけど、次の季節に備えて新しい花を育てようと思って。",
+    "en": "I'm sowing new flower seeds today. It's sad when the flowers wither, but I'd like to grow new ones for next season."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/touch/6/t",
+    "ja": "いいえ、サボりじゃありません。花を見て心を豊かにしている。そう言ってくれる？",
+    "en": "No, I'm not slacking off. I'm nourishing my heart by looking at flowers. Would you call it that instead?"
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/touch/7/t",
+    "ja": "あなたにも、守りたい人がいるのね。それ、とてもいいと思うわ。",
+    "en": "You have someone you want to protect, too. I think that's a wonderful thing."
+  },
+  {
+    "id": "data/home_voices.json/models/theresia_xmas01/valentine/0/t",
+    "ja": "今日は、好きな人にお菓子を渡す日なのね。じゃあ、張り切って作らなくっちゃ。",
+    "en": "Today you give sweets to someone you love, right? In that case, I'd better get to work."
+  }
+]

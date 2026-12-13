@@ -1,0 +1,777 @@
+[
+  {
+    "id": "section/1013/line/21/msg_text",
+    "ja": "――貧民街の取り締まりが強化され、\n『マヨネーズ』の取引に困るスバルたち。\nそこで売人を雇おうと考えるのだが……",
+    "en": "With the crackdown in the slums making it hard to sell mayonnaise, Subaru and Otto consider hiring dealers…"
+  },
+  {
+    "id": "section/1013/line/22/msg_text",
+    "ja": "――盗品蔵・昼",
+    "en": "The Loot House — Day"
+  },
+  {
+    "id": "section/1013/line/23/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/23/msg_text",
+    "ja": "で？　どの面下げて、\nアタシらの前に現れたんだ、兄ちゃん？",
+    "en": "So? How’ve you got the nerve to show your face around here again, big bro?"
+  },
+  {
+    "id": "section/1013/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/24/msg_text",
+    "ja": "や、やだなぁ……。\n俺とフェルトの仲じゃねぇか",
+    "en": "Aw, c-come on… You and I go way back, Felt."
+  },
+  {
+    "id": "section/1013/line/25/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/25/msg_text",
+    "ja": "その面、\n二度と見たくないって言わなかったか？",
+    "en": "Didn’t I tell you I never wanted to see that face again?"
+  },
+  {
+    "id": "section/1013/line/26/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/26/msg_text",
+    "ja": "な、ナツキさん？\n話が違うんですけど……",
+    "en": "M-Mr. Natsuki? This isn’t what you told me to expect…"
+  },
+  {
+    "id": "section/1013/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/27/msg_text",
+    "ja": "今、交渉中だから、\nちょっと黙って踊って待ってろ",
+    "en": "I’m negotiating here. Be quiet and do a little dance while you wait."
+  },
+  {
+    "id": "section/1013/line/28/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/28/msg_text",
+    "ja": "交渉だぁ？\nこっちにゃそのつもりはねーってんだ！",
+    "en": "Negotiating? I’m not negotiating a damn thing!"
+  },
+  {
+    "id": "section/1013/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/29/msg_text",
+    "ja": "カンカンだな……。\nそもそも、俺が交渉してんのは、\nロム爺であって、お前じゃねぇよ",
+    "en": "You’re still fuming, huh… Anyway, it’s Old Man Rom I’m negotiating with."
+  },
+  {
+    "id": "section/1013/line/30/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/30/msg_text",
+    "ja": "ロム爺にだって、\n散々迷惑かけたじゃねーか！",
+    "en": "You caused him a load of trouble too, you know!"
+  },
+  {
+    "id": "section/1013/line/31/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/31/msg_text",
+    "ja": "ロム爺も言ってやれよ！",
+    "en": "Tell him, Old Man Rom!"
+  },
+  {
+    "id": "section/1013/line/32/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1013/line/32/msg_text",
+    "ja": "落ち着け、フェルト\nこやつもそれなりの覚悟をしてここまで\nやってきたようじゃ",
+    "en": "Calm down, Felt. It looks like the boy knew what he was getting into when he came here."
+  },
+  {
+    "id": "section/1013/line/33/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1013/line/33/msg_text",
+    "ja": "ひとまず、話だけでも聞いてやるわい",
+    "en": "I’ll hear him out, at least."
+  },
+  {
+    "id": "section/1013/line/34/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/34/msg_text",
+    "ja": "ロム爺、本気かよ！？",
+    "en": "Are you serious, Old Man Rom?!"
+  },
+  {
+    "id": "section/1013/line/35/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1013/line/35/msg_text",
+    "ja": "それで、お前さん、何用でここまで来た？",
+    "en": "So, boy, what brought you all the way here?"
+  },
+  {
+    "id": "section/1013/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/36/msg_text",
+    "ja": "へへ、実はだな。\nオットー、ブツを出してくれ",
+    "en": "Hehe. Well, here’s the thing. Otto, show them the goods."
+  },
+  {
+    "id": "section/1013/line/37/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/37/msg_text",
+    "ja": "はい！",
+    "en": "Yes, sir!"
+  },
+  {
+    "id": "section/1013/line/38/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1013/line/38/msg_text",
+    "ja": "む？",
+    "en": "Hm?"
+  },
+  {
+    "id": "section/1013/line/39/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/39/msg_text",
+    "ja": "なんだ？　また妙な物、\n持ち込んできたんじゃねーだろうな？",
+    "en": "What’s this? Don’t tell me you brought in another weird thing…"
+  },
+  {
+    "id": "section/1013/line/40/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/40/msg_text",
+    "ja": "って、おい、それ！",
+    "en": "Wait, hey, that’s…"
+  },
+  {
+    "id": "section/1013/line/41/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/41/msg_text",
+    "ja": "『マヨネーズ』じゃねーか！！",
+    "en": "That’s mayonnaise!!"
+  },
+  {
+    "id": "section/1013/line/42/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1013/line/42/msg_text",
+    "ja": "何？　『マヨネーズ』じゃと？\nこれが噂の『マヨネーズ』なのか？",
+    "en": "What? Mayonnaise? This is the mayonnaise I’ve heard so much about?"
+  },
+  {
+    "id": "section/1013/line/43/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/43/msg_text",
+    "ja": "あ、ああ……。\n前に見たことあるから間違いねーよ",
+    "en": "Y-yeah… I’ve seen it before. No doubt about it."
+  },
+  {
+    "id": "section/1013/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/44/msg_text",
+    "ja": "こいつを売り捌くために、\n売人を紹介してほしいんだ",
+    "en": "I want you to introduce us to some dealers who can move it for us."
+  },
+  {
+    "id": "section/1013/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/45/msg_text",
+    "ja": "ロム爺なら、そういう知り合いの\n一人や二人、いるんじゃねぇのか？",
+    "en": "I figured you’d know one or two people like that, Old Man Rom."
+  },
+  {
+    "id": "section/1013/line/46/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/46/msg_text",
+    "ja": "売るって、こんなもん、\nどこで手に入れてきやがったんだ？",
+    "en": "You’re gonna sell it? Where’d you get your hands on this stuff?"
+  },
+  {
+    "id": "section/1013/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/47/msg_text",
+    "ja": "どこも何も、\nそいつは俺たちが作ってるんだよ",
+    "en": "Get it? We make it ourselves."
+  },
+  {
+    "id": "section/1013/line/48/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1013/line/48/msg_text",
+    "ja": "なんと……噂の『マヨネーズ』とやらを\n作っておったのはお前さんじゃったのか！",
+    "en": "Well, I’ll be… You’re the one making that mayonnaise everyone’s talking about!"
+  },
+  {
+    "id": "section/1013/line/49/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/49/msg_text",
+    "ja": "お、驚いたぜ。\nそんなことやってやがったのか？",
+    "en": "I-I’m surprised. That’s what you’ve been doing?"
+  },
+  {
+    "id": "section/1013/line/50/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/50/msg_text",
+    "ja": "早々に野垂れ死ぬと思ってたのに、\n案外しぶてーんだな、兄ちゃん",
+    "en": "I thought you’d turn up dead in a ditch before long. You’re tougher than you look, big bro."
+  },
+  {
+    "id": "section/1013/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/51/msg_text",
+    "ja": "そりゃ褒めてんのか、けなしてんのか、\nどっちなんだよ！！",
+    "en": "Was that a compliment or an insult? Which is it?!"
+  },
+  {
+    "id": "section/1013/line/52/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/52/msg_text",
+    "ja": "けど、なんで今さら人手がいんだよ。\nそれも売人って……そんなことしなくたって\n売れまくってるはずだろ？",
+    "en": "But why do you need help now? And dealers, of all things… Aren’t you selling heaps of the stuff already?"
+  },
+  {
+    "id": "section/1013/line/53/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/53/msg_text",
+    "ja": "それが貧民街の取り締まりが強化\nされてしまって……",
+    "en": "The problem is, they’ve stepped up patrols in the slums…"
+  },
+  {
+    "id": "section/1013/line/54/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1013/line/54/msg_text",
+    "ja": "なるほど、確かに今の状況で、\n路上で売り捌くのは得策ではなかろうよ",
+    "en": "I see. It wouldn’t be wise to keep selling on the street as things stand."
+  },
+  {
+    "id": "section/1013/line/55/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/55/msg_text",
+    "ja": "あの取り締まりの強化って、\n兄ちゃんたちのせいかよ！",
+    "en": "So it’s your fault they’re cracking down?!"
+  },
+  {
+    "id": "section/1013/line/56/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/56/msg_text",
+    "ja": "お蔭でこちとら、\n仕事がやりにくくなって困ってんだぞ！",
+    "en": "It’s making it a damn sight harder to do my own work, you know!"
+  },
+  {
+    "id": "section/1013/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/57/msg_text",
+    "ja": "俺たちだって困ってるんだよ！",
+    "en": "It’s a problem for us too!"
+  },
+  {
+    "id": "section/1013/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/58/msg_text",
+    "ja": "とにかく、そんなわけだから、きちんとした\n取引先か、売人を雇う必要があるんだよ",
+    "en": "Anyway, that’s why we need proper buyers or people to sell the stuff for us."
+  },
+  {
+    "id": "section/1013/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/59/msg_text",
+    "ja": "つっても、取引先を探すのは大変だし、\n人を雇おうにも信頼できる相手もいない",
+    "en": "But buyers are hard to find, and I don’t know anybody I trust enough to hire."
+  },
+  {
+    "id": "section/1013/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/60/msg_text",
+    "ja": "だから、俺の知ってる中で、\n一番顔が広くて、信用できそうなロム爺に\n売人を紹介してもらおうと思ったわけだ",
+    "en": "So I thought I’d ask you, Old Man Rom. You know more people than anyone I’ve met, and I figure I can trust you to put me in touch with somebody."
+  },
+  {
+    "id": "section/1013/line/61/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/61/msg_text",
+    "ja": "あんなひでー別れ方したくせに、\nよくここに顔出そうなんて考えられたな",
+    "en": "After we parted on such bad terms, I can’t believe you thought it was a good idea to show up here."
+  },
+  {
+    "id": "section/1013/line/62/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/62/msg_text",
+    "ja": "兄ちゃん、面の皮、厚すぎじゃねーか？",
+    "en": "You’ve got some nerve, big bro."
+  },
+  {
+    "id": "section/1013/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/63/msg_text",
+    "ja": "他に頼れるところがなかったんだから\n仕方ねぇだろ",
+    "en": "I didn’t have anybody else to turn to. What was I supposed to do?"
+  },
+  {
+    "id": "section/1013/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/64/msg_text",
+    "ja": "それに、二人に迷惑かけて、\n悪かったなって気持ちもあったんだ",
+    "en": "And I felt bad about the trouble I caused you both."
+  },
+  {
+    "id": "section/1013/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/65/msg_text",
+    "ja": "でも、あのときの俺には\nどうにかしてやる手段がなかった",
+    "en": "I didn’t have any way of making it right back then."
+  },
+  {
+    "id": "section/1013/line/66/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/66/msg_text",
+    "ja": "今ならある、みたいな言い方だな？",
+    "en": "You make it sound like you do now."
+  },
+  {
+    "id": "section/1013/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/67/msg_text",
+    "ja": "ああ、ある！\nオットー",
+    "en": "Yep, I do! Otto."
+  },
+  {
+    "id": "section/1013/line/68/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/68/msg_text",
+    "ja": "はい！",
+    "en": "Right!"
+  },
+  {
+    "id": "section/1013/line/69/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1013/line/69/msg_text",
+    "ja": "な、なんじゃその大金は！？",
+    "en": "Wh-what’s with all that money?!"
+  },
+  {
+    "id": "section/1013/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/70/msg_text",
+    "ja": "仲介料。\nそれに迷惑料も込みだ",
+    "en": "A finder’s fee. And something extra for the trouble I caused."
+  },
+  {
+    "id": "section/1013/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/71/msg_text",
+    "ja": "これで、売人を紹介してほしい",
+    "en": "For that, I’d like you to put us in touch with some dealers."
+  },
+  {
+    "id": "section/1013/line/72/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/72/msg_text",
+    "ja": "おいおいおいおい……。\n兄ちゃんたち、\nいったい、どんだけ儲けてんだ？",
+    "en": "Whoa, whoa, whoa, whoa… Just how much money are you boys making?"
+  },
+  {
+    "id": "section/1013/line/73/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/73/msg_text",
+    "ja": "これは先行投資ということで。\n結構無理しちゃってますけどね",
+    "en": "Let’s call this an investment. We’re stretching ourselves fairly thin for it, mind you."
+  },
+  {
+    "id": "section/1013/line/74/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1013/line/74/msg_text",
+    "ja": "お前さん……\nいい相棒を捕まえたようじゃな",
+    "en": "You’ve… found yourself a good partner, it seems."
+  },
+  {
+    "id": "section/1013/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/75/msg_text",
+    "ja": "おいおい、よしてくれ。\nたまたま一緒の仕事をしてるだけの、\n知らない人だよ",
+    "en": "Hey, cut it out. He’s some stranger I just happen to work with."
+  },
+  {
+    "id": "section/1013/line/76/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/76/msg_text",
+    "ja": "一蓮托生の相方に何を言うんですかねえ！？",
+    "en": "Is that what you say to a partner in it with you through thick and thin?!"
+  },
+  {
+    "id": "section/1013/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/77/msg_text",
+    "ja": "冗談だ、冗談。\n……たぶん",
+    "en": "I’m kidding, I’m kidding. …Probably."
+  },
+  {
+    "id": "section/1013/line/78/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/78/msg_text",
+    "ja": "不安にさせないでもらえます！？\nなんか、人生が順調にいってると\n僕らしくなくてすごい怖いんですから！",
+    "en": "Could you please not make me worry?! It’s terrifying enough having things go smoothly for once. It’s completely unlike me!"
+  },
+  {
+    "id": "section/1013/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/79/msg_text",
+    "ja": "こいつ、\n幸せに慣れてなさすぎる……！",
+    "en": "Man, you really aren’t used to being happy…!"
+  },
+  {
+    "id": "section/1013/line/80/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1013/line/80/msg_text",
+    "ja": "あいわかった。\n儂の知り合いで、お前さんの要望に\n応えられそうなのがおる",
+    "en": "Very well. I know somebody who should be able to give you what you’re asking for."
+  },
+  {
+    "id": "section/1013/line/81/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1013/line/81/msg_text",
+    "ja": "そいつを紹介してやろう",
+    "en": "I’ll introduce you."
+  },
+  {
+    "id": "section/1013/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/82/msg_text",
+    "ja": "おお！　助かるぜ、ロム爺！",
+    "en": "Whoa! You’re a lifesaver, Old Man Rom!"
+  },
+  {
+    "id": "section/1013/line/83/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1013/line/83/msg_text",
+    "ja": "なあに、もらうものをもらったんじゃ。\nなら、儂も筋を通さねばなるまいよ",
+    "en": "Well, you’ve given me what I’m owed. It’s only proper I do my part."
+  },
+  {
+    "id": "section/1013/line/84/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1013/line/84/msg_text",
+    "ja": "フェルトも、それで構わんじゃろ",
+    "en": "That’s all right with you too, isn’t it, Felt?"
+  },
+  {
+    "id": "section/1013/line/85/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1013/line/85/msg_text",
+    "ja": "まぁ、気に入らねーは気に入らねーけどな。\nこんだけ大金積まれたんじゃ、\n水に流すしかねーだろーよ",
+    "en": "I still don’t like it, but with that much money on the table, I guess I’ll let bygones be bygones."
+  },
+  {
+    "id": "section/1013/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/86/msg_text",
+    "ja": "じゃあ、やっと雪解けだな",
+    "en": "So we’ve finally gotten past all that."
+  },
+  {
+    "id": "section/1013/line/87/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1013/line/87/msg_text",
+    "ja": "とはいえ、儂のできるのはそこまでじゃ。\nあとの交渉は自分たちの腕次第じゃぞ？",
+    "en": "Still, the introduction is all I can do. The rest depends on how you handle the negotiations."
+  },
+  {
+    "id": "section/1013/line/88/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/88/msg_text",
+    "ja": "そこは僕の腕の見せ所ですね",
+    "en": "That’s where I get to show what I can do."
+  },
+  {
+    "id": "section/1013/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/89/msg_text",
+    "ja": "おう！　任せたぜ、オットー！",
+    "en": "Yeah! I’m counting on you, Otto!"
+  },
+  {
+    "id": "section/1013/line/90/msg_text",
+    "ja": "――貧民街・夕刻",
+    "en": "The Slums — Dusk"
+  },
+  {
+    "id": "section/1013/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/91/msg_text",
+    "ja": "それにしても、ロム爺が脅すからどうなるこ\nとかと思ったけど……",
+    "en": "Old Man Rom made it sound so dire, I wasn’t sure how it’d turn out…"
+  },
+  {
+    "id": "section/1013/line/92/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/92/msg_text",
+    "ja": "売人の元締めとの交渉もうまくいきましたし\nこれで売り子不足は解消されます。\n万事順調ですね、ナツキさん",
+    "en": "We struck a deal with the head of the dealers, so our staffing troubles are over. Everything’s going smoothly, Mr. Natsuki."
+  },
+  {
+    "id": "section/1013/line/93/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/93/msg_text",
+    "ja": "よせよ、オットー。\nそういう発言はフラグだぞ",
+    "en": "Don’t say that, Otto. That’s tempting fate."
+  },
+  {
+    "id": "section/1013/line/94/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/94/msg_text",
+    "ja": "絶対、良くないことが起きちまうパターンだ",
+    "en": "Every time somebody says that, something bad happens."
+  },
+  {
+    "id": "section/1013/line/95/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/95/msg_text",
+    "ja": "おっと、急に弱気なことを。\nナツキさんって意外と小心者なんですね",
+    "en": "Well now, you lost your nerve all of a sudden. You’re more of a worrier than I thought, Mr. Natsuki."
+  },
+  {
+    "id": "section/1013/line/96/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/96/msg_text",
+    "ja": "いや、今までの経験上の話でな……",
+    "en": "No, I’m speaking from experience…"
+  },
+  {
+    "id": "section/1013/line/97/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/97/msg_text",
+    "ja": "またまたー！\n悪いことより、良いことを考えましょうよ",
+    "en": "Oh, come now! Think about the good things, not the bad ones."
+  },
+  {
+    "id": "section/1013/line/98/msg_character",
+    "ja": "強面の男",
+    "en": "Grim-Faced Man"
+  },
+  {
+    "id": "section/1013/line/98/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/1013/scene/2/name",
+    "ja": "盗品蔵、再び",
+    "en": "Back to the Loot House"
+  },
+  {
+    "id": "section/1013/scene/2/route",
+    "ja": "IFルート：オットー",
+    "en": "IF Route: Otto"
+  }
+]

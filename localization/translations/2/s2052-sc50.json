@@ -1,0 +1,707 @@
+[
+  {
+    "id": "section/2052/line/1/msg_text",
+    "ja": "――周囲の信頼を勝ち取るために、使用人の\n仕事をこなしていくスバル。誰にも理解され\nぬ戦いは彼の精神を追い込んでいく……",
+    "en": "Subaru threw himself into his work to earn the household’s trust. The struggle no one else could understand was wearing him down."
+  },
+  {
+    "id": "section/2052/line/10/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2052/line/10/msg_text",
+    "ja": "君たちも疲労が溜まると眠くなるでしょ？\n精霊も活動力の源のマナが減少すると、\nまぁ、似たようなことになるよ",
+    "en": "You get sleepy when you’re tired, right? Spirits run on mana. When we run low, something like that happens to us, too."
+  },
+  {
+    "id": "section/2052/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/11/msg_text",
+    "ja": "二人して夜更かしさんとか、\nどうせ夜遅くまで好きな子の話とかで\n盛り上がってたんだろ？",
+    "en": "Were you two up late gabbing about who you have a crush on or something?"
+  },
+  {
+    "id": "section/2052/line/11/option/0/msg_quote",
+    "ja": "俺も混ぜろよー!え、俺の好きな子!?\nそれはねー、恥ずかしいんだけど―",
+    "en": "Let me join in! Huh, who do I like?! Well, I’m a little embarrassed to say, but—"
+  },
+  {
+    "id": "section/2052/line/11/option/0/msg_quote_subject",
+    "ja": "自分から言う",
+    "en": "Volunteer an answer"
+  },
+  {
+    "id": "section/2052/line/11/option/1/msg_quote",
+    "ja": "おいおい、誰よ誰よ？\n誰のことが好きなのよー",
+    "en": "C’mon, who is it? Who is it? Who do you like?"
+  },
+  {
+    "id": "section/2052/line/11/option/1/msg_quote_subject",
+    "ja": "問い詰める",
+    "en": "Press them"
+  },
+  {
+    "id": "section/2052/line/12/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2052/line/12/msg_text",
+    "ja": "私が好きなのはパックで、\nパックが好きなのは私。\nはい、お話おしまい",
+    "en": "I love Puck, and Puck loves me. There, end of discussion."
+  },
+  {
+    "id": "section/2052/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/13/msg_text",
+    "ja": "相思相愛！？\n俺の割り込む余地は！？",
+    "en": "It’s mutual?! Where does that leave me?!"
+  },
+  {
+    "id": "section/2052/line/14/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2052/line/14/msg_text",
+    "ja": "ニャいとも。\nボクの魅力にリアはメロメロだよ",
+    "en": "Meowhere, of course. Lia’s smitten with my charm."
+  },
+  {
+    "id": "section/2052/line/15/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2052/line/15/msg_text",
+    "ja": "スバルも悪い男じゃないけど、\nボクと比べりゃ形無しだ。\n素直にリアは諦めて――",
+    "en": "You’re not a bad guy, Subaru, but you don’t stand a chance against me. Give up on Lia and—"
+  },
+  {
+    "id": "section/2052/line/16/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2052/line/16/msg_text",
+    "ja": "二人とも調子乗らないの",
+    "en": "Don’t get carried away, either of you."
+  },
+  {
+    "id": "section/2052/line/17/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2052/line/17/msg_text",
+    "ja": "にゃうにゃう！",
+    "en": "Meow meow!"
+  },
+  {
+    "id": "section/2052/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/18/msg_text",
+    "ja": "あうあうっ！？",
+    "en": "Ow, ow?!"
+  },
+  {
+    "id": "section/2052/line/19/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2052/line/19/msg_text",
+    "ja": "そんなことだと、\n私も怒るんだからね",
+    "en": "Keep that up and I’ll get angry, you know."
+  },
+  {
+    "id": "section/2052/line/2/msg_text",
+    "ja": "――ロズワール邸の庭・朝",
+    "en": "Roswaal Manor, Garden — Morning"
+  },
+  {
+    "id": "section/2052/line/20/msg_character",
+    "ja": "スバル・パック",
+    "en": "Subaru and Puck"
+  },
+  {
+    "id": "section/2052/line/20/msg_text",
+    "ja": "痛い痛い怒ってる怒ってる！",
+    "en": "Ow, ow! She’s angry, she’s angry!"
+  },
+  {
+    "id": "section/2052/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/21/msg_text",
+    "ja": "おっと！\nそろそろ行かないとメイド姉妹に怒られる！\nんじゃ！",
+    "en": "Oh, shoot! If I don’t go now, the maid sisters’ll get mad at me too! See ya!"
+  },
+  {
+    "id": "section/2052/line/22/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2052/line/22/msg_text",
+    "ja": "あ、うん。\nがんばってね",
+    "en": "Oh, all right. Do your best."
+  },
+  {
+    "id": "section/2052/line/23/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2052/line/23/msg_text",
+    "ja": "どうしたの？　浮かない顔をしてるね",
+    "en": "What’s wrong? You look troubled."
+  },
+  {
+    "id": "section/2052/line/24/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2052/line/24/msg_text",
+    "ja": "なんだかこう、もやもやしてるの。\nうまく言葉にできないんだけど",
+    "en": "Something’s been bothering me. I can’t quite put it into words."
+  },
+  {
+    "id": "section/2052/line/25/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2052/line/25/msg_text",
+    "ja": "まぁ、リアが戸惑うのも無理はないよ。\n少しばかり、困ったことになってるからね",
+    "en": "I can see why you’re confused, Lia. There’s a bit of a problem."
+  },
+  {
+    "id": "section/2052/line/25449/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2052/line/25449/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/2052/line/26/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2052/line/26/msg_text",
+    "ja": "困った、こと？",
+    "en": "A problem…?"
+  },
+  {
+    "id": "section/2052/line/27/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2052/line/27/msg_text",
+    "ja": "スバルの心、だいぶごちゃごちゃしてる。\n外見と中身でぐちゃぐちゃだ",
+    "en": "Subaru’s feelings are all tangled up. The way he acts doesn’t match what’s going on inside him."
+  },
+  {
+    "id": "section/2052/line/28/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2052/line/28/msg_text",
+    "ja": "あのままじゃ、そう遠くない内に\n擦り切れちゃうんじゃないかなぁ……",
+    "en": "If he keeps this up, he’ll wear himself down to nothing before long…"
+  },
+  {
+    "id": "section/2052/line/29/msg_text",
+    "ja": "――ロズワール邸の廊下・昼",
+    "en": "Roswaal Manor, Hallway — Day"
+  },
+  {
+    "id": "section/2052/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/3/msg_text",
+    "ja": "グッドモーニング！\n今日も晴天、洗濯物に絶好調！\nハピネスな一日にしようぜ！",
+    "en": "Good morning! Blue skies again, perfect for laundry! Let’s make it a day full of happiness!"
+  },
+  {
+    "id": "section/2052/line/30/msg_text",
+    "ja": "掃除の最中にスバルは廊下に飾られていた\n花瓶を誤って割ってしまった。",
+    "en": "While cleaning, Subaru accidentally broke a vase in the hallway."
+  },
+  {
+    "id": "section/2052/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/31/msg_text",
+    "ja": "（ヤベぇッーー！）",
+    "en": "(Oh, crap!)"
+  },
+  {
+    "id": "section/2052/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/32/msg_text",
+    "ja": "（やっちまった……！　いや、\n　この程度の失敗なら取り戻せる――）",
+    "en": "(I screwed up…! No, I can still make up for a mistake like this—)"
+  },
+  {
+    "id": "section/2052/line/32232/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2052/line/32232/msg_text",
+    "ja": "――",
+    "en": "…"
+  },
+  {
+    "id": "section/2052/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/33/msg_text",
+    "ja": "ドンマイ！　ドンマイ！　気にすんな！\n大丈夫だ！",
+    "en": "No big deal! No big deal! Don’t even worry about it! It’s fine!"
+  },
+  {
+    "id": "section/2052/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/34/msg_text",
+    "ja": "安心しろ。迅速な後片付けで、\n負傷者なんて一人も出させやしないぜ！",
+    "en": "Relax. I’ll get this cleaned up so fast there won’t be a single casualty!"
+  },
+  {
+    "id": "section/2052/line/35/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2052/line/35/msg_text",
+    "ja": "その心がけは立派だと思いますけど、\n花瓶を落としたのもスバルくんでしょう？\n替えの花瓶を持ってきますから……",
+    "en": "I appreciate the attitude, Subaru, but you dropped the vase, didn’t you? I’ll fetch a replacement…"
+  },
+  {
+    "id": "section/2052/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/36/msg_text",
+    "ja": "いや、大丈夫！\n花瓶も花の手入れも俺がやるから！\n先輩は自分の仕事してて！",
+    "en": "No, I’ve got it! I’ll get a new vase and take care of the flowers! You just get on with your work!"
+  },
+  {
+    "id": "section/2052/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/37/msg_text",
+    "ja": "物置で眠っていた花瓶に、\n庭で可憐に咲いていたこの花を挿して……\n完了――っと！",
+    "en": "Put these lovely garden flowers in the vase I found gathering dust in the storeroom… and done!"
+  },
+  {
+    "id": "section/2052/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/38/msg_text",
+    "ja": "ふう。\n一仕事終えると気持ちがいいもんだな、\nレムりん！",
+    "en": "Whew. Nothing like getting a job done, huh, Rem-rin?"
+  },
+  {
+    "id": "section/2052/line/39/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2052/line/39/msg_text",
+    "ja": "自分で増やして自分で片付けた\nお仕事でしたけれど",
+    "en": "A job you made for yourself and did yourself, I might add."
+  },
+  {
+    "id": "section/2052/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/4/msg_text",
+    "ja": "はい、ヴィクトリー！",
+    "en": "And that’s a victory!"
+  },
+  {
+    "id": "section/2052/line/40/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2052/line/40/msg_text",
+    "ja": "……スバルくん、いつの間に\n花瓶の場所なんて聞いたんですか？\n姉様に？",
+    "en": "…Subaru, when did you find out where we keep the vases? Did my sister tell you?"
+  },
+  {
+    "id": "section/2052/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/41/msg_text",
+    "ja": "ん、あ、お……そう、姉様に！",
+    "en": "Uh, oh, ah… Yeah, your sister!"
+  },
+  {
+    "id": "section/2052/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/42/msg_text",
+    "ja": "俺のことだから、\nきっと花瓶を割る機会があるに違いないわーる",
+    "en": "Knowing you, you’re bouuund to break a vase sooner or later."
+  },
+  {
+    "id": "section/2052/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/43/msg_text",
+    "ja": "そのときのために花瓶の場所だけは\nちゃんと教えておくわね、ってな！",
+    "en": "So I’ll make sure you know where we keep them for when you do! That’s what she said."
+  },
+  {
+    "id": "section/2052/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/44/msg_text",
+    "ja": "おぉっと！\nラムちーに頼まれてる仕事があったの\n忘れてた！",
+    "en": "Oh, shoot! I forgot something Ram-chi asked me to do!"
+  },
+  {
+    "id": "section/2052/line/44226/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2052/line/44226/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/2052/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/45/msg_text",
+    "ja": "急ぎ、それ片付けてくるから\nちょっとごめんな！　また後で！\nすぐ合流すっから！",
+    "en": "Sorry, gotta run and take care of that! See you in a bit! I’ll catch up soon!"
+  },
+  {
+    "id": "section/2052/line/45638/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2052/line/45638/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/2052/line/46/msg_text",
+    "ja": "――ロズワール邸の厨房・昼",
+    "en": "Roswaal Manor, Kitchen — Day"
+  },
+  {
+    "id": "section/2052/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/47/msg_text",
+    "ja": "（気持ち悪い――）",
+    "en": "(I feel sick—)"
+  },
+  {
+    "id": "section/2052/line/48/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2052/line/48/msg_text",
+    "ja": "バルス――",
+    "en": "Barusu—"
+  },
+  {
+    "id": "section/2052/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/49/msg_text",
+    "ja": "お、ラムちー！　今の見たか？\n俺の包丁さばきってば、\nたったの一日でかなり洗練されてきてね？",
+    "en": "Oh, Ram-chi! Did you see that? Haven’t my knife skills gotten way better in just one day?"
+  },
+  {
+    "id": "section/2052/line/5/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2052/line/5/msg_text",
+    "ja": "……今日も朝からホントに元気よね",
+    "en": "…You really are energetic again this morning."
+  },
+  {
+    "id": "section/2052/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/50/msg_text",
+    "ja": "才能が開花したんじゃないか！？",
+    "en": "Maybe I’m a natural!"
+  },
+  {
+    "id": "section/2052/line/51/msg_text",
+    "ja": "――ロズワール邸の衣装部屋・昼",
+    "en": "Roswaal Manor, Wardrobe — Day"
+  },
+  {
+    "id": "section/2052/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/52/msg_text",
+    "ja": "レムりん、見て見て！",
+    "en": "Rem-rin, look, look!"
+  },
+  {
+    "id": "section/2052/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/53/msg_text",
+    "ja": "この繊細な細工を可能とする技量、\n今、俺の指先にはまさしく奇跡が\n宿っている！　イリュージョン！",
+    "en": "The skill it takes to do this kind of delicate work… A miracle is happening right at my fingertips! An illusion!"
+  },
+  {
+    "id": "section/2052/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/54/msg_text",
+    "ja": "（気持ち悪い気持ち悪い――）",
+    "en": "(I feel sick, I feel sick—)"
+  },
+  {
+    "id": "section/2052/line/55/msg_text",
+    "ja": "――ロズワール邸の玄関ホール・昼",
+    "en": "Roswaal Manor, Entrance Hall — Day"
+  },
+  {
+    "id": "section/2052/line/56/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2052/line/56/msg_text",
+    "ja": "あ、スバル――",
+    "en": "Oh, Subaru—"
+  },
+  {
+    "id": "section/2052/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/57/msg_text",
+    "ja": "エミリアたんてば会うたび俺の心を\n掻き乱すな！",
+    "en": "Emilia-tan, you make my heart go wild every time I see you!"
+  },
+  {
+    "id": "section/2052/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/58/msg_text",
+    "ja": "マジ罪作り過ぎてギルティだよ！",
+    "en": "Beauty like that ought to be a crime. Guilty!"
+  },
+  {
+    "id": "section/2052/line/59/msg_text",
+    "ja": "――ロズワール邸の衣装部屋・昼",
+    "en": "Roswaal Manor, Wardrobe — Day"
+  },
+  {
+    "id": "section/2052/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/6/msg_text",
+    "ja": "おぅ！　今日も今日とてメイド姉妹に\nあれこれ指図教育されつつも、\n使用人ライフ満喫するぜ！",
+    "en": "Yeah! Another day of getting an education from the maid sisters while they boss me around. I’m gonna live the servant life to the fullest!"
+  },
+  {
+    "id": "section/2052/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/60/msg_text",
+    "ja": "（もっと上手く笑えるはずだ。\n　もっと上手く笑わせられるはずだ。\n　今度は失敗できない）",
+    "en": "(I can smile better than that. I can make them laugh more than that. I can’t mess up this time.)"
+  },
+  {
+    "id": "section/2052/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/61/msg_text",
+    "ja": "（一秒だって無駄にはできない。\n　目の前の仕事に全力でぶつかって、\n　ちゃんと成果を出さねえと……）",
+    "en": "(I can’t waste a single second. I need to give the job in front of me everything I’ve got and make it count…)"
+  },
+  {
+    "id": "section/2052/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/62/msg_text",
+    "ja": "おっと、ラムちー。サボりじゃねぇよ？\nちゃんとお仕事はやり遂げますとも",
+    "en": "Oh, Ram-chi. I’m not slacking, okay? I’ll get it all done, you can count on me."
+  },
+  {
+    "id": "section/2052/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/63/msg_text",
+    "ja": "先輩はふんぞり返って部屋でステイしながら\nシエスタしててもいいぐらいです――",
+    "en": "In fact, you could kick back in your room and take a little siesta—"
+  },
+  {
+    "id": "section/2052/line/64/msg_text",
+    "ja": "――ロズワール邸の客間・昼",
+    "en": "Roswaal Manor, Drawing Room — Day"
+  },
+  {
+    "id": "section/2052/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/65/msg_text",
+    "ja": "うぇっおうええええぇぇ……ッ！",
+    "en": "Urgh… Bleeaaargh…!"
+  },
+  {
+    "id": "section/2052/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/66/msg_text",
+    "ja": "はぁ……はぁ、はぁ……",
+    "en": "Hah… hah, hah…"
+  },
+  {
+    "id": "section/2052/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/67/msg_text",
+    "ja": "ああ、クソ……かっこ悪ぃ……",
+    "en": "Ah, shit… I’m pathetic…"
+  },
+  {
+    "id": "section/2052/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/7/msg_text",
+    "ja": "けど、そんな生活に疲れ切ったら\nエミリアたんの膝に飛び込みに行くから、\nちゃんと空けといてね！",
+    "en": "If that life wears me out, though, I’m diving straight into Emilia-tan’s lap, so keep it free for me!"
+  },
+  {
+    "id": "section/2052/line/79501/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2052/line/79501/msg_text",
+    "ja": "――ッ！？",
+    "en": "…?!"
+  },
+  {
+    "id": "section/2052/line/8/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2052/line/8/msg_text",
+    "ja": "ふにゃ……ん〜……",
+    "en": "Mrow… Mmm…"
+  },
+  {
+    "id": "section/2052/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2052/line/9/msg_text",
+    "ja": "そういうとこ見ると、マジ猫だな！\n精霊とかもやっぱ眠くなったりすんの！？\n寝坊したりとかする！？",
+    "en": "You really are a cat, aren’t you? Do spirits get sleepy, too?! Can you oversleep?!"
+  },
+  {
+    "id": "section/2052/scene/50/name",
+    "ja": "作り笑い[♪]",
+    "en": "A Forced Smile[♪]"
+  },
+  {
+    "id": "section/2052/scene/50/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

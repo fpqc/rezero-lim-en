@@ -1,0 +1,962 @@
+[
+  {
+    "id": "section/3212/line/100/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3212/line/100/msg_text",
+    "ja": "前方に複数の看守を発見ですです！",
+    "en": "Several guards up ahead, yes, there are!"
+  },
+  {
+    "id": "section/3212/line/101/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3212/line/101/msg_text",
+    "ja": "――！\nお、お前ら、何をしている！？",
+    "en": "—! Wh-what do you people think you're doing?!"
+  },
+  {
+    "id": "section/3212/line/102/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3212/line/102/msg_text",
+    "ja": "こ、これが見えないのか！",
+    "en": "C-can't you see what I've got here?!"
+  },
+  {
+    "id": "section/3212/line/103/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3212/line/103/msg_text",
+    "ja": "く、首輪！？\nど、どうしましょう……！？",
+    "en": "Th-the collars?! Wh-what do we do...?!"
+  },
+  {
+    "id": "section/3212/line/103/option/0/msg_quote",
+    "ja": "気にすんな！\n痺れながらぶん殴れえええええっ！",
+    "en": "Forget about it! Just keep swinging through the shocks!"
+  },
+  {
+    "id": "section/3212/line/103/option/0/msg_quote_subject",
+    "ja": "気合いだ！",
+    "en": "Use sheer grit"
+  },
+  {
+    "id": "section/3212/line/103/option/1/msg_quote",
+    "ja": "人数で押し切れえええええっ！",
+    "en": "Overwhelm them with sheer numbers!"
+  },
+  {
+    "id": "section/3212/line/103/option/1/msg_quote_subject",
+    "ja": "物量だ！",
+    "en": "Use our numbers"
+  },
+  {
+    "id": "section/3212/line/104/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3212/line/104/msg_text",
+    "ja": "食らいやがれーっ！",
+    "en": "Eat this!"
+  },
+  {
+    "id": "section/3212/line/105/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3212/line/105/msg_text",
+    "ja": "うははははーッ！",
+    "en": "Wahahahaha!"
+  },
+  {
+    "id": "section/3212/line/106/msg_character",
+    "ja": "看守たち",
+    "en": "Guards"
+  },
+  {
+    "id": "section/3212/line/106/msg_text",
+    "ja": "ぎょええええええええええええええええええ",
+    "en": "EEEEEEAAAAAAAGH!"
+  },
+  {
+    "id": "section/3212/line/107/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3212/line/107/msg_text",
+    "ja": "がっはははは！\nみんななかなかやるやないか！",
+    "en": "Gahahahaha! These lads can handle themselves!"
+  },
+  {
+    "id": "section/3212/line/108/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3212/line/108/msg_text",
+    "ja": "こら、ワイもちぃと気張らんとな！",
+    "en": "I'd better put some back into it myself!"
+  },
+  {
+    "id": "section/3212/line/109/msg_character",
+    "ja": "カンバリー",
+    "en": "Camberley"
+  },
+  {
+    "id": "section/3212/line/109/msg_text",
+    "ja": "これはガストンのぶん！",
+    "en": "This one's for Gaston!"
+  },
+  {
+    "id": "section/3212/line/110/msg_character",
+    "ja": "ガストン",
+    "en": "Gaston"
+  },
+  {
+    "id": "section/3212/line/110/msg_text",
+    "ja": "これはカンバリーのぶん！",
+    "en": "This one's for Camberley!"
+  },
+  {
+    "id": "section/3212/line/111/msg_character",
+    "ja": "ラチンス",
+    "en": "Rachins"
+  },
+  {
+    "id": "section/3212/line/111/msg_text",
+    "ja": "これもカンバリーのぶんだああああああっ！",
+    "en": "And this one's for Camberley tooooo!"
+  },
+  {
+    "id": "section/3212/line/112/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/112/msg_text",
+    "ja": "よっしゃあ！　このまま突き進めーっ！！！",
+    "en": "All right! Keep pushing ahead!"
+  },
+  {
+    "id": "section/3212/line/113/msg_text",
+    "ja": "――ギルモア監獄の監視塔・昼",
+    "en": "—Gilmore Prison watchtower, daytime"
+  },
+  {
+    "id": "section/3212/line/114/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3212/line/114/msg_text",
+    "ja": "大変です、所長！\n囚人たちが暴動を起こしております！！",
+    "en": "Warden, we have a problem! The prisoners are rioting!"
+  },
+  {
+    "id": "section/3212/line/115/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3212/line/115/msg_text",
+    "ja": "何やら騒がしいと思えば、無駄なことを",
+    "en": "I wondered what all that noise was. What a waste of effort."
+  },
+  {
+    "id": "section/3212/line/116/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3212/line/116/msg_text",
+    "ja": "……どこだ？",
+    "en": "...Where?"
+  },
+  {
+    "id": "section/3212/line/117/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3212/line/117/msg_text",
+    "ja": "はっ？",
+    "en": "Sir?"
+  },
+  {
+    "id": "section/3212/line/118/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3212/line/118/msg_text",
+    "ja": "このギルモアは苦労して塀を越えても\n周りは湖に囲まれ道は正面の跳ね橋しかない",
+    "en": "Even if they somehow get over the walls of Gilmore Prison, there's a lake all around us. The front drawbridge is the only way across."
+  },
+  {
+    "id": "section/3212/line/119/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3212/line/119/msg_text",
+    "ja": "湖を泳いで渡ろうにも、\nそこには私のかわいい\nフランソワーズがいる――",
+    "en": "If they try to swim across the lake, they'll meet my sweet Françoise..."
+  },
+  {
+    "id": "section/3212/line/120/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3212/line/120/msg_text",
+    "ja": "ならば、連中が絶望するのは、\nいったいどこだろうな？",
+    "en": "So, where do you suppose they'll lose all hope?"
+  },
+  {
+    "id": "section/3212/line/121/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3212/line/121/msg_text",
+    "ja": "いえ、それが……\nこちらに向かってきているのです！",
+    "en": "Well, sir... They're heading this way!"
+  },
+  {
+    "id": "section/3212/line/122/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3212/line/122/msg_text",
+    "ja": "――なんだと！？",
+    "en": "—What?!"
+  },
+  {
+    "id": "section/3212/line/123/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3212/line/123/msg_text",
+    "ja": "ふふ……ふはははははは！\nなるほどな、連中の絶望は\nこの私自身ということか！",
+    "en": "Heh... Hahahahahaha! I see! Then I'll be the one to make them despair!"
+  },
+  {
+    "id": "section/3212/line/124/msg_character",
+    "ja": "囚人たち",
+    "en": "Prisoners"
+  },
+  {
+    "id": "section/3212/line/124/msg_text",
+    "ja": "おおおおおおおおおおおおおおおおおーっ！",
+    "en": "YEEEEEEEEAAAAAAAH!"
+  },
+  {
+    "id": "section/3212/line/125/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3212/line/125/msg_text",
+    "ja": "う、うお――",
+    "en": "W-whoa—"
+  },
+  {
+    "id": "section/3212/line/126/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3212/line/126/msg_text",
+    "ja": "よかろう！\n鍛え上げし我が肉体の――",
+    "en": "Very well! I shall show you what this honed physique can—"
+  },
+  {
+    "id": "section/3212/line/127/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3212/line/127/msg_text",
+    "ja": "ぷげら！",
+    "en": "Pffgh!"
+  },
+  {
+    "id": "section/3212/line/128/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/128/msg_text",
+    "ja": "よっしゃああああ！\n監視塔を占拠したぞーっ！！",
+    "en": "YEAH! We've taken the watchtower!"
+  },
+  {
+    "id": "section/3212/line/129/msg_character",
+    "ja": "囚人たち",
+    "en": "Prisoners"
+  },
+  {
+    "id": "section/3212/line/129/msg_text",
+    "ja": "おおーっ！！！",
+    "en": "YEAH!"
+  },
+  {
+    "id": "section/3212/line/130/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/130/msg_text",
+    "ja": "これでこの監獄は、\nほぼ俺たちの手中となった！",
+    "en": "We've got most of the prison in our hands now!"
+  },
+  {
+    "id": "section/3212/line/131/msg_character",
+    "ja": "囚人たち",
+    "en": "Prisoners"
+  },
+  {
+    "id": "section/3212/line/131/msg_text",
+    "ja": "おおーっ！！！",
+    "en": "YEAH!"
+  },
+  {
+    "id": "section/3212/line/132/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/132/msg_text",
+    "ja": "だが、まだ終わりじゃねぇ！\n抵抗する看守全員を、\n鎮圧したわけじゃねぇからな！",
+    "en": "But we're not done yet! There are still guards putting up a fight!"
+  },
+  {
+    "id": "section/3212/line/133/msg_character",
+    "ja": "囚人たち",
+    "en": "Prisoners"
+  },
+  {
+    "id": "section/3212/line/133/msg_text",
+    "ja": "おおーっ！！！",
+    "en": "YEAH!"
+  },
+  {
+    "id": "section/3212/line/134/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/134/msg_text",
+    "ja": "これまでの恨みを晴らそうぜ！",
+    "en": "Let's pay them back for everything they've done!"
+  },
+  {
+    "id": "section/3212/line/135/msg_character",
+    "ja": "囚人たち",
+    "en": "Prisoners"
+  },
+  {
+    "id": "section/3212/line/135/msg_text",
+    "ja": "おおーっ！！！",
+    "en": "YEAH!"
+  },
+  {
+    "id": "section/3212/line/136/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/136/msg_text",
+    "ja": "最後まで抜かるなよ、野郎ども！",
+    "en": "See it through to the end, you lot!"
+  },
+  {
+    "id": "section/3212/line/137/msg_character",
+    "ja": "囚人たち",
+    "en": "Prisoners"
+  },
+  {
+    "id": "section/3212/line/137/msg_text",
+    "ja": "おおーっ！！！",
+    "en": "YEAH!"
+  },
+  {
+    "id": "section/3212/line/138/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/138/msg_text",
+    "ja": "旗を掲げろーっ！\nこの監獄を、俺たちの城に\n変えてやろうぜーーーっ！！！",
+    "en": "Raise the flag! We'll make this prison our castle!"
+  },
+  {
+    "id": "section/3212/line/139/msg_character",
+    "ja": "囚人たち",
+    "en": "Prisoners"
+  },
+  {
+    "id": "section/3212/line/139/msg_text",
+    "ja": "おおーっ！　おおーっ！　おおーっ！！！",
+    "en": "YEAH! YEAH! YEAH!"
+  },
+  {
+    "id": "section/3212/line/140/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/140/msg_text",
+    "ja": "なんだかよくわかんねぇけど、\nきもちいいいぃっ！！！！！",
+    "en": "I have no idea what's happening, but this feels AMAZING!"
+  },
+  {
+    "id": "section/3212/line/141/msg_text",
+    "ja": "翌朝",
+    "en": "The next morning."
+  },
+  {
+    "id": "section/3212/line/142/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3212/line/142/msg_text",
+    "ja": "この先だ、お客人",
+    "en": "Right this way, ladies."
+  },
+  {
+    "id": "section/3212/line/143/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3212/line/143/msg_text",
+    "ja": "ここにスバルがいるのね。\n案内してくれて、ありがとう",
+    "en": "So this is where Subaru is. Thank you for showing us the way."
+  },
+  {
+    "id": "section/3212/line/144/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3212/line/144/msg_text",
+    "ja": "そこ、段差があるから気を付けな",
+    "en": "Watch that step there."
+  },
+  {
+    "id": "section/3212/line/145/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3212/line/145/msg_text",
+    "ja": "ご、ご丁寧に、どうも",
+    "en": "Th-that's very kind of you."
+  },
+  {
+    "id": "section/3212/line/146/msg_text",
+    "ja": "ギルモア監獄の所長室・朝",
+    "en": "Gilmore Prison warden's office, morning"
+  },
+  {
+    "id": "section/3212/line/147/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/147/msg_text",
+    "ja": "おっ、きてくれたのか！\nおはよう、二人とも！",
+    "en": "Oh, you came! Morning, you two!"
+  },
+  {
+    "id": "section/3212/line/148/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3212/line/148/msg_text",
+    "ja": "え、ええと……おはよう、スバル",
+    "en": "Um... Good morning, Subaru."
+  },
+  {
+    "id": "section/3212/line/149/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3212/line/149/msg_text",
+    "ja": "おはようございます、スバルくん",
+    "en": "Good morning, Subaru."
+  },
+  {
+    "id": "section/3212/line/150/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3212/line/150/msg_text",
+    "ja": "ええと……何がどうなってるの……\n面会室に通されると思ったんだけど",
+    "en": "Um... What's going on here? I thought they'd take us to the visiting room."
+  },
+  {
+    "id": "section/3212/line/151/msg_character",
+    "ja": "ガストン",
+    "en": "Gaston"
+  },
+  {
+    "id": "section/3212/line/151/msg_text",
+    "ja": "ほらよ、茶だ",
+    "en": "Here. Tea."
+  },
+  {
+    "id": "section/3212/line/152/msg_character",
+    "ja": "ラチンス",
+    "en": "Rachins"
+  },
+  {
+    "id": "section/3212/line/152/msg_text",
+    "ja": "冷めねえうちに飲んじまいな",
+    "en": "Drink it while it's hot."
+  },
+  {
+    "id": "section/3212/line/153/msg_character",
+    "ja": "カンバリー",
+    "en": "Camberley"
+  },
+  {
+    "id": "section/3212/line/153/msg_text",
+    "ja": "美味い菓子もあるぞ、食うか？",
+    "en": "We've got some good sweets too. Want any?"
+  },
+  {
+    "id": "section/3212/line/154/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3212/line/154/msg_text",
+    "ja": "あ、おかまいなく……",
+    "en": "Oh, please don't go to any trouble..."
+  },
+  {
+    "id": "section/3212/line/155/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3212/line/155/msg_text",
+    "ja": "い、いったい、昨日の今日で、\n何があったんですか？",
+    "en": "Wh-what could possibly have happened between yesterday and today?"
+  },
+  {
+    "id": "section/3212/line/156/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/156/msg_text",
+    "ja": "うん……実を言うと、\n俺もよくわからねぇんだが……",
+    "en": "Well... To tell the truth, I'm not quite sure myself..."
+  },
+  {
+    "id": "section/3212/line/157/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/157/msg_text",
+    "ja": "俺はここの王になっちまったらしい",
+    "en": "Apparently I've become the king here."
+  },
+  {
+    "id": "section/3212/line/158/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3212/line/158/msg_text",
+    "ja": "……おう？",
+    "en": "...King?"
+  },
+  {
+    "id": "section/3212/line/159/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/159/msg_text",
+    "ja": "そう、王。\nキング！　ロード！　あるいはカイザー！",
+    "en": "Yep, king. A lord! A sovereign! A kaiser, even!"
+  },
+  {
+    "id": "section/3212/line/160/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/160/msg_text",
+    "ja": "今の俺は、監獄王だ！",
+    "en": "I'm the Prison King now!"
+  },
+  {
+    "id": "section/3212/line/161/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3212/line/161/msg_text",
+    "ja": "監獄の……王様？",
+    "en": "The king of... the prison?"
+  },
+  {
+    "id": "section/3212/line/162/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3212/line/162/msg_text",
+    "ja": "なんだかよくわかりませんが、\nすごいです！　さすがスバルくんです！",
+    "en": "I'm not quite sure I understand, but that's amazing! I knew you could do it, Subaru!"
+  },
+  {
+    "id": "section/3212/line/163/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3212/line/163/msg_text",
+    "ja": "ぜひともスバルくんの\nお手伝いをさせてください！",
+    "en": "Please, let me help you!"
+  },
+  {
+    "id": "section/3212/line/164/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/164/msg_text",
+    "ja": "まぁまぁまぁ待て。\n俺は民主制を重んじ、\n人の上に人を置くことはしない",
+    "en": "Now, now, hold on. I believe in democracy. I don't put one person above another."
+  },
+  {
+    "id": "section/3212/line/165/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/165/msg_text",
+    "ja": "囚人であろうとそうでなかろうと、\n等しく人としての権利を\n尊重される、そんな国にしたいんだ！",
+    "en": "Prisoner or free, everyone deserves the same rights as a person. That's the country I want to build!"
+  },
+  {
+    "id": "section/3212/line/166/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3212/line/166/msg_text",
+    "ja": "みんしゅせい……相変わらず、\n何を言ってるんだかわからないけど",
+    "en": "Democracy...? I still have no idea what you're talking about, but..."
+  },
+  {
+    "id": "section/3212/line/167/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3212/line/167/msg_text",
+    "ja": "でも、みんなが幸せそうに笑ってるし、\nきっとスバルは、すごーく素敵な王様に\nなったのね！",
+    "en": "Everyone's smiling and looks happy. You must have become a very, very good king, Subaru!"
+  },
+  {
+    "id": "section/3212/line/168/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3212/line/168/msg_text",
+    "ja": "王候補として見習わないと！",
+    "en": "As a Royal Selection candidate, I should learn from you!"
+  },
+  {
+    "id": "section/3212/line/169/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/169/msg_text",
+    "ja": "その意気だぜ、エミリアたん！\nところで、俺の容疑って晴れたの？",
+    "en": "That's the spirit, Emilia-tan! By the way, was I cleared of the charges?"
+  },
+  {
+    "id": "section/3212/line/170/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3212/line/170/msg_text",
+    "ja": "はい、それに関しては\nラインハルト様が一から十まで",
+    "en": "Yes. Sir Reinhard handled that from start to finish."
+  },
+  {
+    "id": "section/3212/line/171/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3212/line/171/msg_text",
+    "ja": "スバルが人を殺すような子じゃないって、\n真犯人を連れてきて証明してくれたわ",
+    "en": "He brought in the real culprit and proved you're the last person who would kill someone, Subaru."
+  },
+  {
+    "id": "section/3212/line/172/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/172/msg_text",
+    "ja": "あ、そうなんだ。\nじゃあ、屋敷に帰ろうかな",
+    "en": "Oh, he did? Guess I'll head back to the mansion, then."
+  },
+  {
+    "id": "section/3212/line/173/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3212/line/173/msg_text",
+    "ja": "それなら、途中までご一緒させてください。\n囚人相手の商いも悪くはないですけど、\nやはり商売は胸を張ってしたいですからね！",
+    "en": "In that case, may I join you part of the way? Trading with prisoners has its merits, but I'd rather do business I can be proud of!"
+  },
+  {
+    "id": "section/3212/line/174/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3212/line/174/msg_text",
+    "ja": "せやな。ワイも飽きてきとったとこやし、\nそろそろお暇させてもろてもええ頃合いや",
+    "en": "Aye. I'd just about had my fill anyway. Seems like a good time to be on my way."
+  },
+  {
+    "id": "section/3212/line/175/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3212/line/175/msg_text",
+    "ja": "お姉ちゃんのところに、\n早く帰りたいです",
+    "en": "I'd like to get back to Big Sis soon."
+  },
+  {
+    "id": "section/3212/line/176/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3212/line/176/msg_text",
+    "ja": "スバルが『かんごくおー』になれたのは、\nあなたたちのおかげもあったのね",
+    "en": "So all of you helped Subaru become the “Prison King,” too."
+  },
+  {
+    "id": "section/3212/line/177/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3212/line/177/msg_text",
+    "ja": "アナスタシアさんにもよろしくって\nお礼を伝えておいてもらえるかしら",
+    "en": "Would you give Miss Anastasia my best and thank her for me?"
+  },
+  {
+    "id": "section/3212/line/178/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3212/line/178/msg_text",
+    "ja": "承りましたですです",
+    "en": "We will, yes, we will."
+  },
+  {
+    "id": "section/3212/line/179/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/179/msg_text",
+    "ja": "よし、それじゃあ帰るか！",
+    "en": "All right, let's go home!"
+  },
+  {
+    "id": "section/3212/line/180/msg_character",
+    "ja": "囚人たち",
+    "en": "Prisoners"
+  },
+  {
+    "id": "section/3212/line/180/msg_text",
+    "ja": "監獄王の新たなる門出に……",
+    "en": "To the Prison King, as he sets out anew..."
+  },
+  {
+    "id": "section/3212/line/181/msg_character",
+    "ja": "囚人たち",
+    "en": "Prisoners"
+  },
+  {
+    "id": "section/3212/line/181/msg_text",
+    "ja": "バンザーイ！\nバンザーイ！\nバンザーイ！！！",
+    "en": "Three cheers! Hip, hip, hooray! Hooray! Hooray!"
+  },
+  {
+    "id": "section/3212/line/182/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/182/msg_text",
+    "ja": "じゃあな、みんな！\n楽しかったぜ！",
+    "en": "See you, everyone! It's been fun!"
+  },
+  {
+    "id": "section/3212/line/183/msg_text",
+    "ja": "かくして、ギルモア監獄を征服した\n監獄王スバルは本来居るべき場所へと\n帰還を果たした。",
+    "en": "And so Subaru, the Prison King who had conquered Gilmore Prison, returned to where he belonged."
+  },
+  {
+    "id": "section/3212/line/184/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3212/line/184/msg_text",
+    "ja": "ぬおりゃあああっ！",
+    "en": "Raaaaaaah!"
+  },
+  {
+    "id": "section/3212/line/185/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3212/line/185/msg_text",
+    "ja": "ふははははーッ！",
+    "en": "Fuhahahahaha!"
+  },
+  {
+    "id": "section/3212/line/186/msg_character",
+    "ja": "看守たち",
+    "en": "Guards"
+  },
+  {
+    "id": "section/3212/line/186/msg_text",
+    "ja": "うぎゃあああああああああああああああああ\nあああああああああああああああああっ！？",
+    "en": "WAAAAAAAAAAGH?!"
+  },
+  {
+    "id": "section/3212/line/91/msg_text",
+    "ja": "――所長や看守らの度重なる暴挙に、反旗を\n翻すスバルたち。その大波は、全囚人を巻き\n込んだ大暴動へとうねりを上げていった。",
+    "en": "—Subaru and his allies rose up after one outrage too many from the warden and his guards. Their revolt swelled into a riot that swept up every prisoner."
+  },
+  {
+    "id": "section/3212/line/92/msg_text",
+    "ja": "――ギルモア監獄の廊下・昼",
+    "en": "—A corridor in Gilmore Prison, daytime"
+  },
+  {
+    "id": "section/3212/line/93/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3212/line/93/msg_text",
+    "ja": "ナツキさん、ネズミに頼んで\n牢屋の鍵を持ってこさせました！",
+    "en": "Mr. Natsuki, I asked the rats to bring us the cell key!"
+  },
+  {
+    "id": "section/3212/line/94/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/94/msg_text",
+    "ja": "おおっ、やるじゃねぇかオットー！",
+    "en": "Whoa! Nice work, Otto!"
+  },
+  {
+    "id": "section/3212/line/95/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3212/line/95/msg_text",
+    "ja": "僕がネズミたちと懇意にしているのを、\nちゃんと見ていてくれてたんですね！\nナ、ナツキさん……ぐすっ……！！",
+    "en": "You noticed I'd been making friends with the rats! M-Mr. Natsuki... sniff...!"
+  },
+  {
+    "id": "section/3212/line/96/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/96/msg_text",
+    "ja": "いやいや、今はそういうのいいから！\nとにかく鍵だ、鍵！",
+    "en": "Hey, this isn't the time! The key, Otto. The key!"
+  },
+  {
+    "id": "section/3212/line/97/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3212/line/97/msg_text",
+    "ja": "そ、そうでした！　どうぞナツキさん！",
+    "en": "R-right! Here you go, Mr. Natsuki!"
+  },
+  {
+    "id": "section/3212/line/98/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/98/msg_text",
+    "ja": "よっしゃ、全員解放だ！\n突撃ぃーッ！！！",
+    "en": "All right, let everyone out! Charge!"
+  },
+  {
+    "id": "section/3212/line/99/msg_character",
+    "ja": "囚人たち",
+    "en": "Prisoners"
+  },
+  {
+    "id": "section/3212/line/99/msg_text",
+    "ja": "うおおおおおおおおーっ！！！！！",
+    "en": "YEEEEAAAAAH!"
+  },
+  {
+    "id": "section/3212/scene/2060/name",
+    "ja": "自由のための闘争[♪]",
+    "en": "The Fight for Freedom[♪]"
+  },
+  {
+    "id": "section/3212/scene/2060/route",
+    "ja": "IFルート：監獄王",
+    "en": "IF Route: Prison King"
+  }
+]

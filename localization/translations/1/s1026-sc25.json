@@ -1,0 +1,322 @@
+[
+  {
+    "id": "section/1026/line/154/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1026/line/154/msg_text",
+    "ja": "ふむ、確かにこいつは珍しい\n高値で売れるのは間違いないじゃろうよ",
+    "en": "Hmm. This certainly is rare. No question it’d sell for a high price."
+  },
+  {
+    "id": "section/1026/line/155/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1026/line/155/msg_text",
+    "ja": "お、おお……う！？",
+    "en": "W-whoa…?!"
+  },
+  {
+    "id": "section/1026/line/156/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1026/line/156/msg_text",
+    "ja": "うわああっ！\n何の音だよ、眩しいっつの！",
+    "en": "Aaah! What’s that noise?! That’s bright!"
+  },
+  {
+    "id": "section/1026/line/21/msg_text",
+    "ja": "――盗品蔵の中へと場所を移して、引き続き\n交渉を続けるスバル。お金の代わりに提示し\nた交渉物件とは……",
+    "en": "Subaru takes the negotiations inside the loot house. What does he offer in place of money?"
+  },
+  {
+    "id": "section/1026/line/22/msg_text",
+    "ja": "――盗品蔵内・夕刻",
+    "en": "Inside the Loot House — Dusk"
+  },
+  {
+    "id": "section/1026/line/23/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1026/line/23/msg_text",
+    "ja": "で？　結局、金はどうすんだよ。\nさっきも言ったけど、\n一文無しですじゃ話になんねーぞ",
+    "en": "So what’re you doing about the money? Like I told you, if you’re flat broke, we’ve got nothing to discuss."
+  },
+  {
+    "id": "section/1026/line/23/option/0/msg_quote",
+    "ja": "確かに金はねぇ。\nだが、金に換えられるものがあるんだ",
+    "en": "It’s true I don’t have money. But I’ve got something I can turn into money."
+  },
+  {
+    "id": "section/1026/line/23/option/0/msg_quote_subject",
+    "ja": "カネはない",
+    "en": "You have no cash"
+  },
+  {
+    "id": "section/1026/line/23/option/1/msg_quote",
+    "ja": "ここは物々交換といこうぜ！\n絶対に損はさせねぇからさ！",
+    "en": "Let’s barter! I promise you won’t lose out!"
+  },
+  {
+    "id": "section/1026/line/23/option/1/msg_quote_subject",
+    "ja": "モノはある",
+    "en": "You have something to trade"
+  },
+  {
+    "id": "section/1026/line/24/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1026/line/24/msg_text",
+    "ja": "ああ？\nそりゃ、どーいうことだよ？",
+    "en": "Huh? What’s that supposed to mean?"
+  },
+  {
+    "id": "section/1026/line/25/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1026/line/25/msg_text",
+    "ja": "物々交換？\nアタシは金じゃなきゃ受け取らねーよ",
+    "en": "Barter? If it isn’t money, I’m not taking it."
+  },
+  {
+    "id": "section/1026/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1026/line/26/msg_text",
+    "ja": "まぁ、待てって",
+    "en": "Just wait a second."
+  },
+  {
+    "id": "section/1026/line/27/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1026/line/27/msg_text",
+    "ja": "何か策がおありで？",
+    "en": "Do you have something in mind?"
+  },
+  {
+    "id": "section/1026/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1026/line/28/msg_text",
+    "ja": "ああ！　ここに取り出しましたるは、\nおそらく世界にたった一つ！\n万物の時間を凍結させる魔器、ケータイだ！",
+    "en": "You bet! Allow me to present what may be the only one in the world! A magical device that freezes time for absolutely anything. Behold, the cell phone!"
+  },
+  {
+    "id": "section/1026/line/29/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1026/line/29/msg_text",
+    "ja": "な、なんだこりゃ……？",
+    "en": "Wh-what the hell’s this…?"
+  },
+  {
+    "id": "section/1026/line/30/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1026/line/30/msg_text",
+    "ja": "ほう……",
+    "en": "Oh…"
+  },
+  {
+    "id": "section/1026/line/31/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1026/line/31/msg_text",
+    "ja": "初めて見る代物じゃが……",
+    "en": "Never seen anything like it…"
+  },
+  {
+    "id": "section/1026/line/31/option/0/msg_quote",
+    "ja": "食らえ！秒間9発連続撮影！",
+    "en": "Take this! Nine photos a second in burst mode!"
+  },
+  {
+    "id": "section/1026/line/31/option/0/msg_quote_subject",
+    "ja": "意表を突く",
+    "en": "Catch them off guard"
+  },
+  {
+    "id": "section/1026/line/31/option/1/msg_quote",
+    "ja": "ちょっと待ってな、\nあんたらの時間を切り取って見せてやるぜ",
+    "en": "Wait just a second. I’ll take a slice out of your time and show it to you."
+  },
+  {
+    "id": "section/1026/line/31/option/1/msg_quote_subject",
+    "ja": "説明する",
+    "en": "Explain what you’ll do"
+  },
+  {
+    "id": "section/1026/line/32/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1026/line/32/msg_text",
+    "ja": "な、何しやがんだよ！\n怪しい真似してくれやがって！",
+    "en": "Wh-what are you doing?! Quit doing creepy stuff!"
+  },
+  {
+    "id": "section/1026/line/33/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1026/line/33/msg_text",
+    "ja": "いったい、何のつもりじゃ！",
+    "en": "What in blazes are you playing at?!"
+  },
+  {
+    "id": "section/1026/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1026/line/34/msg_text",
+    "ja": "まあまあ、落ち着け、深呼吸だ。\nいいか？\nこいつの中を見てみろよ",
+    "en": "Easy, easy. Calm down and take a deep breath. Ready? Now look inside this thing."
+  },
+  {
+    "id": "section/1026/line/35/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1026/line/35/msg_text",
+    "ja": "これは……儂とフェルトの顔じゃな。\nこりゃどうなっとるんじゃ？",
+    "en": "Those are… my face and Felt’s. How’d you do that?"
+  },
+  {
+    "id": "section/1026/line/36/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1026/line/36/msg_text",
+    "ja": "……驚きましたな",
+    "en": "…Remarkable."
+  },
+  {
+    "id": "section/1026/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1026/line/37/msg_text",
+    "ja": "言ったろ？\nこの道具であんたらの時間を切り取って、\nこの中に閉じ込めたってワケさ",
+    "en": "Like I said, I used this thing to cut out a piece of your time and trap it inside here."
+  },
+  {
+    "id": "section/1026/line/38/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1026/line/38/msg_text",
+    "ja": "初めて見るが……これが噂に聞く、\n『ミーティア』というヤツか？",
+    "en": "Never seen one before… but is this what they call a metia?"
+  },
+  {
+    "id": "section/1026/line/38/option/0/msg_quote",
+    "ja": "……『ミーティア』？\nこれ、そう呼ばれてんのか？",
+    "en": "…A metia? Is that what people call this thing?"
+  },
+  {
+    "id": "section/1026/line/38/option/0/msg_quote_subject",
+    "ja": "確認する",
+    "en": "Confirm the name"
+  },
+  {
+    "id": "section/1026/line/38/option/1/msg_quote",
+    "ja": "噂に！　そう、それ！\nどうだ、いい値が付くんじゃねぇか？",
+    "en": "You’ve heard of it! Yeah, exactly! So, think it’ll fetch a good price?"
+  },
+  {
+    "id": "section/1026/line/38/option/1/msg_quote_subject",
+    "ja": "流れに乗る",
+    "en": "Play along"
+  },
+  {
+    "id": "section/1026/line/39/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1026/line/39/msg_text",
+    "ja": "儂も詳しくは知らんが\nおいそれとは拝めぬ貴重な品じゃ",
+    "en": "I don’t know much about them myself, but they’re precious. You don’t come across one every day."
+  },
+  {
+    "id": "section/1026/line/40/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1026/line/40/msg_text",
+    "ja": "ロム爺、『ミーティア』って、あの？",
+    "en": "Old Man Rom, you mean one of THOSE metia?"
+  },
+  {
+    "id": "section/1026/line/41/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1026/line/41/msg_text",
+    "ja": "うむ、魔法使いでなくとも、\n魔法のような効果を発揮できる道具じゃ",
+    "en": "Aye. It’s a device that lets you produce something like magic even if you aren’t a mage."
+  },
+  {
+    "id": "section/1026/line/42/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1026/line/42/msg_text",
+    "ja": "スバル殿にとって、\n『ミーティア』を手放してでも\n手に入れたい物というわけですか",
+    "en": "So the item you seek means enough to you that you’d part with a metia for it, Master Subaru?"
+  },
+  {
+    "id": "section/1026/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1026/line/43/msg_text",
+    "ja": "もちろんだ！\n何しろ、あの子が大切にしている\n探し物だからな",
+    "en": "Of course! She’s looking for it because it means so much to her."
+  },
+  {
+    "id": "section/1026/scene/25/name",
+    "ja": "切り札",
+    "en": "The Trump Card"
+  },
+  {
+    "id": "section/1026/scene/25/route",
+    "ja": "本編：ヴィルヘルムVer.",
+    "en": "Main Story: Wilhelm Version"
+  }
+]

@@ -1,0 +1,557 @@
+[
+  {
+    "id": "section/916004/line/1/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/1/msg_text",
+    "ja": "はぁ……はぁ……まさかここまでやるとは",
+    "en": "Hah... Hah... I didn't think you'd put up that much of a fight."
+  },
+  {
+    "id": "section/916004/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/10/msg_text",
+    "ja": "なんだって！？　本当かよそれ",
+    "en": "What?! Are you serious?"
+  },
+  {
+    "id": "section/916004/line/11/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/11/msg_text",
+    "ja": "はい。遠目からでしたが、\n確かにこの目で確認しました。\n街の周りにも、ぐるっと見張りがいます",
+    "en": "Yes. I was some distance away, but I saw it with my own eyes. They've even posted lookouts all around town."
+  },
+  {
+    "id": "section/916004/line/12/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916004/line/12/msg_text",
+    "ja": "……ルグニカシティって、\n魔王軍に備えて守りを固めてる街よね？",
+    "en": "...Lugunica City's the one that built up its defenses against the Demon King's army, right?"
+  },
+  {
+    "id": "section/916004/line/13/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916004/line/13/msg_text",
+    "ja": "はい。魔王軍をせき止めるための最前線で、\nその街を治める貴族も武闘派という噂です",
+    "en": "Yes. It's the front line against the Demon King's army, and the noble who governs it is said to be quite a fighter."
+  },
+  {
+    "id": "section/916004/line/14/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916004/line/14/msg_text",
+    "ja": "そんな街が占拠されたって……。\nすごーく大変じゃない",
+    "en": "And they took over a town like that...? That's reeeally bad."
+  },
+  {
+    "id": "section/916004/line/15/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916004/line/15/msg_text",
+    "ja": "しかし、妙な話ですね。\nルグニカシティの周囲で盗賊が出るという\n話は、聞いたことがありません",
+    "en": "Still, it's odd. Ram has never heard of bandits around Lugunica City."
+  },
+  {
+    "id": "section/916004/line/16/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916004/line/16/msg_text",
+    "ja": "それにあの街は、かの『剣聖』の家系が\n守護しているはずです。盗賊ごときに\n落とせるとは思えませんが……",
+    "en": "Besides, the family of the Sword Saint is supposed to protect it. I don't see how mere bandits could take it."
+  },
+  {
+    "id": "section/916004/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/18/msg_text",
+    "ja": "『剣聖』って、もしかしてラインハルトか？\nあいつがいる街が占拠されるって、\nいよいよ只事じゃねぇな……",
+    "en": "The Sword Saint... You mean Reinhard? If a town with him in it fell, this is even worse than I thought."
+  },
+  {
+    "id": "section/916004/line/19/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/19/msg_text",
+    "ja": "そんな状況なので、\nルグニカシティに近付くのは\nおすすめしません",
+    "en": "Given the situation, I wouldn't recommend going near Lugunica City."
+  },
+  {
+    "id": "section/916004/line/2/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/2/msg_text",
+    "ja": "何をしてくれてるんですか！\nこんなことをしてる場合じゃないんですよ！",
+    "en": "What were you thinking?! This is no time for any of that!"
+  },
+  {
+    "id": "section/916004/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/20/msg_text",
+    "ja": "だからって\n避けて通るわけにもいかねぇしな……",
+    "en": "We can't exactly go around it, either..."
+  },
+  {
+    "id": "section/916004/line/21/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/21/msg_text",
+    "ja": "まぁ、あの魔王を倒そうとしている\nナツキさんたちを\n無理に止めようとは思いません",
+    "en": "Well, you and your friends are trying to defeat the Demon King, Mr. Natsuki. I won't try to stop you by force."
+  },
+  {
+    "id": "section/916004/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/22/msg_text",
+    "ja": "なんだオットー。\n俺たちのこと知ってたのか？",
+    "en": "Wait, Otto. You already knew about us?"
+  },
+  {
+    "id": "section/916004/line/23/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/23/msg_text",
+    "ja": "ええ、これでも行商人ですから、\n色々な伝手がありまして。\n確かな情報が入ってくるようになってます",
+    "en": "Yes. I am a traveling merchant, after all. I've made all sorts of connections, so I get reliable information."
+  },
+  {
+    "id": "section/916004/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/24/msg_text",
+    "ja": "へぇ、俺たちって\nどんな風に言われてるんだ？",
+    "en": "Oh yeah? What have people been saying about us?"
+  },
+  {
+    "id": "section/916004/line/25/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/25/msg_text",
+    "ja": "大精霊率いる数万の軍勢を退け、\n賭場では勝ちに勝って賭場を買い取り、\n快進撃を続けてる最強の勇者一行、ですかね",
+    "en": "You're the greatest band of heroes alive. You drove off tens of thousands led by a Great Spirit, won enough at the casino to buy it, and you've been unstoppable ever since."
+  },
+  {
+    "id": "section/916004/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/26/msg_text",
+    "ja": "すげぇ尾ひれがついてる！\n不確かな情報じゃねぇか",
+    "en": "That story's grown some legs! So much for reliable information."
+  },
+  {
+    "id": "section/916004/line/27/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/27/msg_text",
+    "ja": "あれぇ！？\n信頼できるとこからの\n情報のはずなんですが！？",
+    "en": "Whaaat?! I could have sworn that came from a trustworthy source!"
+  },
+  {
+    "id": "section/916004/line/28/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916004/line/28/msg_text",
+    "ja": "……本当に街が盗賊に占拠されたんですか？",
+    "en": "...Are you sure bandits took over the town?"
+  },
+  {
+    "id": "section/916004/line/29/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/29/msg_text",
+    "ja": "僕への信頼が一気に落ちてる！？\nいや、それは本当ですって！",
+    "en": "You trusted me a lot more a second ago! No, that part's true!"
+  },
+  {
+    "id": "section/916004/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/3/msg_text",
+    "ja": "始めたのはオットーだろ！？",
+    "en": "You're the one who started it, Otto!"
+  },
+  {
+    "id": "section/916004/line/30/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916004/line/30/msg_text",
+    "ja": "この行商人の言葉は話半分に聞くとして、\n問題はこれからどうするかですね",
+    "en": "We'll take this merchant's words with a grain of salt. The question is what we do next."
+  },
+  {
+    "id": "section/916004/line/31/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916004/line/31/msg_text",
+    "ja": "……魔王城の結界をどうにかするためには、\nあの街で話を聞かなくちゃいけないわ",
+    "en": "...If we're going to do something about the barrier at the Demon King's Castle, we have to ask around in town."
+  },
+  {
+    "id": "section/916004/line/32/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916004/line/32/msg_text",
+    "ja": "それに、オットーくんの話が本当なら、\n盗賊のせいでたくさんの人が困ってるはずよ。",
+    "en": "And if what Otto says is true, those bandits must be making life hard for a lot of people."
+  },
+  {
+    "id": "section/916004/line/32260/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/32260/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/916004/line/33/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916004/line/33/msg_text",
+    "ja": "――街の人たちを助けにいきましょう",
+    "en": "Let's go help the townspeople."
+  },
+  {
+    "id": "section/916004/line/34/msg_character",
+    "ja": "ラム&レム",
+    "en": "Ram & Rem"
+  },
+  {
+    "id": "section/916004/line/34/msg_text",
+    "ja": "はい！",
+    "en": "Yes!"
+  },
+  {
+    "id": "section/916004/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/35/msg_text",
+    "ja": "それでこそエミリアたんだぜ。\n実際、盗賊なんかがいたら\n調べ物だってままならねぇ",
+    "en": "That's Emilia-tan for you. Besides, good luck finding anything out with bandits everywhere."
+  },
+  {
+    "id": "section/916004/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/36/msg_text",
+    "ja": "……問題は、盗賊たちをどうするかだ",
+    "en": "...The question is what to do about them."
+  },
+  {
+    "id": "section/916004/line/37/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/37/msg_text",
+    "ja": "――明日の早朝、街の南側から入ることを\nお勧めします",
+    "en": "I suggest entering from the south early tomorrow morning."
+  },
+  {
+    "id": "section/916004/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/38/msg_text",
+    "ja": "オットー？",
+    "en": "Otto?"
+  },
+  {
+    "id": "section/916004/line/39/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/39/msg_text",
+    "ja": "早朝になると、見張りの交代があります。\nその時間なら、人数も少ないはずです",
+    "en": "The lookouts change shifts early in the morning. There should be fewer of them around then."
+  },
+  {
+    "id": "section/916004/line/4/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/4/msg_text",
+    "ja": "ナツキさんが触れるからですよ！",
+    "en": "Because you touched me, Mr. Natsuki!"
+  },
+  {
+    "id": "section/916004/line/40/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/40/msg_text",
+    "ja": "それから――盗賊の頭領は\n金髪の少女だと聞いています",
+    "en": "And I hear the bandit leader is a blond girl."
+  },
+  {
+    "id": "section/916004/line/41/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/41/msg_text",
+    "ja": "街を占拠できるほどの相手ですから、\n見た目に騙されないようにしてください",
+    "en": "She managed to take over a whole town, so don't let her looks fool you."
+  },
+  {
+    "id": "section/916004/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/42/msg_text",
+    "ja": "オットー、お前……",
+    "en": "Otto, you..."
+  },
+  {
+    "id": "section/916004/line/43/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/43/msg_text",
+    "ja": "いえ、エミリア様の言葉を聞いたら、\n僕もどうにか協力したくなりまして。\nこんな形でしか、お力になれませんが",
+    "en": "Well, after what Lady Emilia said, I wanted to help somehow. This is all I can offer, though."
+  },
+  {
+    "id": "section/916004/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/44/msg_text",
+    "ja": "いい顔してっけど、\nその情報は信じていいのか？",
+    "en": "You look awfully sincere, but can we trust this information?"
+  },
+  {
+    "id": "section/916004/line/45/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/45/msg_text",
+    "ja": "いい感じの雰囲気で応援してるんですから、\nここで水差すの\nやめてもらえませんかねぇ！？",
+    "en": "I'm cheering you on and everything was going so nicely! Do you have to spoil the moment?!"
+  },
+  {
+    "id": "section/916004/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/46/msg_text",
+    "ja": "いや冗談だよ。ありがとなオットー",
+    "en": "I'm kidding. Thanks, Otto."
+  },
+  {
+    "id": "section/916004/line/47/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/47/msg_text",
+    "ja": "いえ……それじゃ、僕はもういきますよ。\n積み荷の油をどう売るか、\n考えなきゃいけないので",
+    "en": "You're welcome... Well, I should be on my way. I've got to figure out how to sell this load of oil."
+  },
+  {
+    "id": "section/916004/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/48/msg_text",
+    "ja": "まーた油持て余してんのか……",
+    "en": "You're stuck with a load of oil again, huh..."
+  },
+  {
+    "id": "section/916004/line/49/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916004/line/49/msg_text",
+    "ja": "オットーくん、\n色々教えてくれてありがとう！",
+    "en": "Thanks for telling us all this, Otto!"
+  },
+  {
+    "id": "section/916004/line/5/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916004/line/5/msg_text",
+    "ja": "スバル、人に急に触っちゃダメよ",
+    "en": "Subaru, you mustn't touch people out of the blue."
+  },
+  {
+    "id": "section/916004/line/50/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/50/msg_text",
+    "ja": "ええ。ナツキさんたちも、\n頑張ってくださいね",
+    "en": "Of course. Good luck to you and your friends, Mr. Natsuki."
+  },
+  {
+    "id": "section/916004/line/51/msg_text",
+    "ja": "爽やかな笑みを浮かべ、\nオットーが差し出してきた手を\nスバルが握り返す。",
+    "en": "Otto offers his hand with a bright smile, and Subaru shakes it."
+  },
+  {
+    "id": "section/916004/line/52/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916004/line/52/msg_text",
+    "ja": "あっ。スバルくん、それは――",
+    "en": "Oh! Subaru, that's..."
+  },
+  {
+    "id": "section/916004/line/53/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/53/msg_text",
+    "ja": "――ナツキさん、やりましょうか",
+    "en": "Shall we, Mr. Natsuki?"
+  },
+  {
+    "id": "section/916004/line/54/msg_text",
+    "ja": "オットー　が　あらわれた",
+    "en": "Otto appeared."
+  },
+  {
+    "id": "section/916004/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/55/msg_text",
+    "ja": "だからこのシステムなんなんだよ！？",
+    "en": "What is with this game mechanic?!"
+  },
+  {
+    "id": "section/916004/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916004/line/6/msg_text",
+    "ja": "これ俺が悪いの！？",
+    "en": "How is this my fault?!"
+  },
+  {
+    "id": "section/916004/line/7/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916004/line/7/msg_text",
+    "ja": "それで、\n何か言おうとしていたんじゃないの？",
+    "en": "Now then, weren't you about to tell us something?"
+  },
+  {
+    "id": "section/916004/line/8/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/8/msg_text",
+    "ja": "は、そうだ！\nこれを最初に伝えようと思っていたんです。\n皆さん、驚かないで聞いてください",
+    "en": "Ah, right! That's what I meant to tell you in the first place. Everyone, try to stay calm."
+  },
+  {
+    "id": "section/916004/line/9/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916004/line/9/msg_text",
+    "ja": "――この先の街が、\n盗賊によって占拠されてしまったんです！",
+    "en": "Bandits have taken over the town up ahead!"
+  },
+  {
+    "id": "section/916004/name",
+    "ja": "第15話-2　旅路と行商人・2　フルボイス",
+    "en": "Episode 15-2: A Merchant on the Road, Part 2 (Fully Voiced)"
+  },
+  {
+    "id": "section/916004/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/916004/summary",
+    "ja": "第15話-2　旅路と行商人・2　フルボイス",
+    "en": "Episode 15-2: A Merchant on the Road, Part 2 (Fully Voiced)"
+  }
+]

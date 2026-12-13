@@ -1,0 +1,332 @@
+[
+  {
+    "id": "ui/text.json/gacha_10draw_free_ticket",
+    "ja": "１回だけ初回10連権",
+    "en": "One-Time First 10-Draw"
+  },
+  {
+    "id": "ui/text.json/gacha_10draw_free_ticket_left",
+    "ja": "残り{0}回",
+    "en": "{0} draws remaining"
+  },
+  {
+    "id": "ui/text.json/gacha_10draw_free_ticket_used",
+    "ja": "使用済み",
+    "en": "Used"
+  },
+  {
+    "id": "ui/text.json/gacha_all_skip",
+    "ja": "全スキップ",
+    "en": "Skip All"
+  },
+  {
+    "id": "ui/text.json/gacha_balloon_rare_get",
+    "ja": "★2以上1キャラ確定",
+    "en": "One 2-star or higher character guaranteed"
+  },
+  {
+    "id": "ui/text.json/gacha_card_detail_notice",
+    "ja": "【ご注意】本ステータスは各項目最大まで育成した場合の\nイメージとなり、現在または実際のステータスと異なります。",
+    "en": "These stats show the character at maximum upgrade. Current or actual stats may differ."
+  },
+  {
+    "id": "ui/text.json/gacha_confirm_attention",
+    "ja": "所持数限界を超えた場合、プレゼント\nボックスに送られます",
+    "en": "Items above your inventory limit are sent to your Gift Box."
+  },
+  {
+    "id": "ui/text.json/gacha_content_button_title",
+    "ja": "ガチャ詳細",
+    "en": "Summon Details"
+  },
+  {
+    "id": "ui/text.json/gacha_content_chara_disp",
+    "ja": "ミニキャラ表示",
+    "en": "Show Mini Character"
+  },
+  {
+    "id": "ui/text.json/gacha_content_chara_disp1",
+    "ja": "ミニキャラ",
+    "en": "Mini Character"
+  },
+  {
+    "id": "ui/text.json/gacha_content_chara_disp2",
+    "ja": "表示",
+    "en": "Display"
+  },
+  {
+    "id": "ui/text.json/gacha_content_etc_pick_up_title",
+    "ja": "主な★３ラインナップ",
+    "en": "Featured 3-Star Characters"
+  },
+  {
+    "id": "ui/text.json/gacha_content_etc_pick_up_title_normal",
+    "ja": "ラインナップ",
+    "en": "Lineup"
+  },
+  {
+    "id": "ui/text.json/gacha_content_limit_title",
+    "ja": "販売期間",
+    "en": "Availability"
+  },
+  {
+    "id": "ui/text.json/gacha_content_name",
+    "ja": "フードを装うエミリア",
+    "en": "Emilia in a Hood"
+  },
+  {
+    "id": "ui/text.json/gacha_content_resource_title",
+    "ja": "所持",
+    "en": "Owned"
+  },
+  {
+    "id": "ui/text.json/gacha_content_size_title",
+    "ja": "ステータス詳細",
+    "en": "Stat Details"
+  },
+  {
+    "id": "ui/text.json/gacha_content_size_title1",
+    "ja": "ステータス",
+    "en": "Stat"
+  },
+  {
+    "id": "ui/text.json/gacha_content_size_title2",
+    "ja": "詳細",
+    "en": "Details"
+  },
+  {
+    "id": "ui/text.json/gacha_draw_all",
+    "ja": "まとめて引く\n({0}回)",
+    "en": "Draw All\n({0} draws)"
+  },
+  {
+    "id": "ui/text.json/gacha_draw_free",
+    "ja": "無料",
+    "en": "Free"
+  },
+  {
+    "id": "ui/text.json/gacha_draw_num",
+    "ja": "{0}回引く",
+    "en": "Draw {0}"
+  },
+  {
+    "id": "ui/text.json/gacha_exec_confirm_have",
+    "ja": "{0}所持数",
+    "en": "{0} Owned"
+  },
+  {
+    "id": "ui/text.json/gacha_exec_confirm_induction",
+    "ja": "{0}時のその他の事項については\nMENU内の「特商法補足事項」をご確認ください",
+    "en": "For details about making a {0}, see Additional Commercial Disclosures in the menu."
+  },
+  {
+    "id": "ui/text.json/gacha_exec_confirm_induction_title",
+    "ja": "ガチャ購入",
+    "en": "Summon Purchase"
+  },
+  {
+    "id": "ui/text.json/gacha_exec_confirm_lack_go_shop",
+    "ja": "ショップへ",
+    "en": "Go to Shop"
+  },
+  {
+    "id": "ui/text.json/gacha_exec_confirm_lack_mes_cp",
+    "ja": "{0}が不足してるため、\n実行できません。",
+    "en": "You don't have enough {0} to make this draw."
+  },
+  {
+    "id": "ui/text.json/gacha_exec_confirm_lack_mes_other",
+    "ja": "{0}が不足してるため、\n実行できません。",
+    "en": "You don't have enough {0} to make this draw."
+  },
+  {
+    "id": "ui/text.json/gacha_exec_confirm_lack_title",
+    "ja": "実行できません",
+    "en": "Cannot Draw"
+  },
+  {
+    "id": "ui/text.json/gacha_exec_confirm_message",
+    "ja": "{0}を消費して、{1}回引きますか？",
+    "en": "Spend {0} to draw {1} times?"
+  },
+  {
+    "id": "ui/text.json/gacha_exec_confirm_message_free",
+    "ja": "{0}回引きますか？",
+    "en": "Draw {0} times?"
+  },
+  {
+    "id": "ui/text.json/gacha_exec_confirm_title",
+    "ja": "実行確認",
+    "en": "Confirm Draw"
+  },
+  {
+    "id": "ui/text.json/gacha_exec_confirm_use",
+    "ja": "{0}消費数",
+    "en": "{0} Spent"
+  },
+  {
+    "id": "ui/text.json/gacha_none__cp_gacha",
+    "ja": "魔法石ガチャがありません",
+    "en": "No Magic Stone summons are available."
+  },
+  {
+    "id": "ui/text.json/gacha_none__ticket_gacha",
+    "ja": "所持チケットで引けるガチャがありません",
+    "en": "None of your tickets can be used for the available summons."
+  },
+  {
+    "id": "ui/text.json/gacha_point_go_to_shop",
+    "ja": "交換所へ",
+    "en": "Go to Exchange"
+  },
+  {
+    "id": "ui/text.json/gacha_point_info_title",
+    "ja": "ガチャポイントとは？",
+    "en": "What Are Summon Points?"
+  },
+  {
+    "id": "ui/text.json/gacha_point_title",
+    "ja": "ガチャポイント",
+    "en": "Summon Points"
+  },
+  {
+    "id": "ui/text.json/gacha_price_down_daily",
+    "ja": "1日{0}回割引！",
+    "en": "{0} discounted draws per day!"
+  },
+  {
+    "id": "ui/text.json/gacha_price_down_daily_free",
+    "ja": "{0}回無料！",
+    "en": "{0} free draws!"
+  },
+  {
+    "id": "ui/text.json/gacha_price_down_daily_free2",
+    "ja": "1日{0}回無料！",
+    "en": "{0} free draws per day!"
+  },
+  {
+    "id": "ui/text.json/gacha_price_down_daily_limit",
+    "ja": "1日{0}回限定！",
+    "en": "Limited to {0} draws per day!"
+  },
+  {
+    "id": "ui/text.json/gacha_price_down_once",
+    "ja": "{0}回割引！",
+    "en": "{0} discounted draws!"
+  },
+  {
+    "id": "ui/text.json/gacha_price_down_once_free",
+    "ja": "{0}回無料！",
+    "en": "{0} free draws!"
+  },
+  {
+    "id": "ui/text.json/gacha_price_down_once_limit",
+    "ja": "{0}回限定！",
+    "en": "Limited to {0} draws!"
+  },
+  {
+    "id": "ui/text.json/gacha_price_down_rest",
+    "ja": "※残り{0}回",
+    "en": "{0} draws remaining"
+  },
+  {
+    "id": "ui/text.json/gacha_remind_10draw_free_ticket_limit_dialog_condition_message",
+    "ja": "①魔法石タブにあるガチャ\n②ガチャポイントが付与されるガチャ\n③ステップガチャ以外のガチャ\n④無償魔法石で引けるガチャ",
+    "en": "1. Listed under Magic Stones\n2. Awards Summon Points\n3. Is a standard summon\n4. Accepts free Magic Stones"
+  },
+  {
+    "id": "ui/text.json/gacha_remind_10draw_free_ticket_limit_dialog_ex_message",
+    "ja": "<color=#FF3471>初回10連権の期日が迫っています。 </color>\n\n対象のガチャで1回のみ10回引きが\n無料になります。\n\n権利の有効期限は獲得日を1日目にして\n<color=#FF3471>30日目の23:59:59</color>までとなります。\n\n以下の条件をすべて満たすものが\n対象ガチャとなります。",
+    "en": "<color=#FF3471>Your free first 10-draw is about to expire.</color>\n\nYou can make one free 10-draw on an eligible summon.\n\nCounting the day you earned it as Day 1, it expires at <color=#FF3471>23:59:59 on Day 30</color>.\n\nEligible summons must meet all of the following conditions."
+  },
+  {
+    "id": "ui/text.json/gacha_remind_10draw_free_ticket_limit_dialog_title",
+    "ja": "初回10連権",
+    "en": "First 10-Draw"
+  },
+  {
+    "id": "ui/text.json/gacha_result_continue",
+    "ja": "もう一度引く",
+    "en": "Draw Again"
+  },
+  {
+    "id": "ui/text.json/gacha_result_continue_step",
+    "ja": "次ステップを引く",
+    "en": "Draw Next Step"
+  },
+  {
+    "id": "ui/text.json/gacha_result_conv",
+    "ja": "変換",
+    "en": "Convert"
+  },
+  {
+    "id": "ui/text.json/gacha_result_ex",
+    "ja": "既に所持しているキャラクターはかけらに変換されます。\n既に所持しているかけらで最大まで覚醒できるキャラクターは、\nシオンメダルに変換されます。",
+    "en": "Duplicate characters are converted to shards. If you already have enough shards to fully awaken a character, they are converted to Shion Medals."
+  },
+  {
+    "id": "ui/text.json/gacha_result_get_point",
+    "ja": "{0}を{1}ポイント獲得しました",
+    "en": "You earned {1} {0} points."
+  },
+  {
+    "id": "ui/text.json/gacha_result_omake",
+    "ja": "おまけを獲得しました\nプレゼントボックスで確認してください",
+    "en": "You received a bonus. Check your Gift Box."
+  },
+  {
+    "id": "ui/text.json/gacha_result_title",
+    "ja": "ガチャ結果一覧",
+    "en": "Summon Results"
+  },
+  {
+    "id": "ui/text.json/gacha_sales_period",
+    "ja": "販売期間:{0}まで",
+    "en": "Available until {0}"
+  },
+  {
+    "id": "ui/text.json/gacha_step_comp_now",
+    "ja": "現在",
+    "en": "Current"
+  },
+  {
+    "id": "ui/text.json/gacha_step_comp_step",
+    "ja": "STEP",
+    "en": "STEP"
+  },
+  {
+    "id": "ui/text.json/gacha_step_list",
+    "ja": "ステップ一覧",
+    "en": "Steps"
+  },
+  {
+    "id": "ui/text.json/gacha_step_need_cost",
+    "ja": "必要数",
+    "en": "Cost"
+  },
+  {
+    "id": "ui/text.json/gacha_step_now",
+    "ja": "現在ステップ{0}",
+    "en": "Current Step {0}"
+  },
+  {
+    "id": "ui/text.json/gacha_step_title",
+    "ja": "ステップ内容",
+    "en": "Step Details"
+  },
+  {
+    "id": "ui/text.json/gacha_step_warning",
+    "ja": "ガチャラインナップにつきましては「ガチャ詳細」をご覧ください",
+    "en": "See Summon Details for the full lineup."
+  },
+  {
+    "id": "ui/text.json/gacha_tab_ticket",
+    "ja": "チケット",
+    "en": "Tickets"
+  },
+  {
+    "id": "ui/text.json/gacha_tap_to_start",
+    "ja": "Tap to Start",
+    "en": "Tap to Start"
+  }
+]

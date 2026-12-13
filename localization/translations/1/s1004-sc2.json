@@ -1,0 +1,212 @@
+[
+  {
+    "id": "section/1004/line/29/msg_text",
+    "ja": "『死に戻り』を自覚し、今度こそ最悪の\n事態からの脱却を目指すスバル。そのため、\nエルザへの対処に思いをめぐらせる。",
+    "en": "Now that Subaru understands Return by Death, he’s determined to avert disaster. To do that, he needs to figure out what to do about Elsa."
+  },
+  {
+    "id": "section/1004/line/30/msg_text",
+    "ja": "――王都の噴水前・昼",
+    "en": "At the Royal Capital Fountain — Day"
+  },
+  {
+    "id": "section/1004/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/31/msg_text",
+    "ja": "……さて、問題はエルザだ。\nあいつをどう攻略する？",
+    "en": "…Okay, Elsa’s the problem. How am I supposed to deal with her?"
+  },
+  {
+    "id": "section/1004/line/31/option/0/msg_quote",
+    "ja": "まずは冷静に、\n今までの状況を振り返ってみるか",
+    "en": "First, let’s take a breath and go over everything that’s happened so far."
+  },
+  {
+    "id": "section/1004/line/31/option/0/msg_quote_subject",
+    "ja": "まず情報整理",
+    "en": "Sort out what you know"
+  },
+  {
+    "id": "section/1004/line/31/option/1/msg_quote",
+    "ja": "どのみち、丸腰じゃ何もできねぇ\n衛兵に頼めば、武器ぐらい手に入るか？",
+    "en": "Either way, I can’t do a thing unarmed. If I ask the guards, maybe they can get me a weapon?"
+  },
+  {
+    "id": "section/1004/line/31/option/1/msg_quote_subject",
+    "ja": "とにかく武器",
+    "en": "Find a weapon first"
+  },
+  {
+    "id": "section/1004/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/32/msg_text",
+    "ja": "今まで起きたことと、\n起きなかったこととを整理してみよう。\nまず、持ち物だが……",
+    "en": "Let’s go over what happened and what didn’t. First up, my stuff…"
+  },
+  {
+    "id": "section/1004/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/33/msg_text",
+    "ja": "持ち物の中だと、\nこのスナック菓子か……",
+    "en": "Out of everything I’m carrying, there’s this snack…"
+  },
+  {
+    "id": "section/1004/line/33/option/0/msg_quote",
+    "ja": "まぁ、こいつは関係ないか。\nひとまず置いとこう",
+    "en": "Well, that probably doesn’t matter. I’ll set it aside for now."
+  },
+  {
+    "id": "section/1004/line/33/option/0/msg_quote_subject",
+    "ja": "時間がない",
+    "en": "There’s no time"
+  },
+  {
+    "id": "section/1004/line/33/option/1/msg_quote",
+    "ja": "今まで何回か、\nこいつの袋を開けてるわけだが……",
+    "en": "I’ve opened this bag a few times by now…"
+  },
+  {
+    "id": "section/1004/line/33/option/1/msg_quote_subject",
+    "ja": "記憶の確認",
+    "en": "Check your memory"
+  },
+  {
+    "id": "section/1004/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/34/msg_text",
+    "ja": "落ち着け、ナツキ・スバル。\n落ち着いて、続きを思い出してけ",
+    "en": "Calm down, Subaru Natsuki. Just keep remembering what happened next."
+  },
+  {
+    "id": "section/1004/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/35/msg_text",
+    "ja": "この次、\n俺が何してたかっていうと……",
+    "en": "So, what was I doing after that…?"
+  },
+  {
+    "id": "section/1004/line/35/option/0/msg_quote",
+    "ja": "そこの路地に入った。\nそうすると、俺はたぶん、\nまたあのトンチンカンに絡まれる",
+    "en": "I went into that alley. If I did that again, those three stooges would probably come after me."
+  },
+  {
+    "id": "section/1004/line/35/option/0/msg_quote_subject",
+    "ja": "チンピラに遭う",
+    "en": "Run into the thugs"
+  },
+  {
+    "id": "section/1004/line/35/option/1/msg_quote",
+    "ja": "荷物を広げて、袋の中身をあらためてた。\nで、その音を聞きつけて……",
+    "en": "I spread my things out and checked what was in the bag. Somebody heard the noise and…"
+  },
+  {
+    "id": "section/1004/line/35/option/1/msg_quote_subject",
+    "ja": "コンビニ袋",
+    "en": "Check the convenience store bag"
+  },
+  {
+    "id": "section/1004/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/36/msg_text",
+    "ja": "あいつらとは毎回遭遇すんだよな。\nできれば回避したいとこだが、\nあいつらは避けられないイベントなのか？",
+    "en": "I run into those guys every time. I’d rather avoid them if I could, but is that event unavoidable?"
+  },
+  {
+    "id": "section/1004/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/37/msg_text",
+    "ja": "でも俺の行動が変われば\nチンピラ共に遭遇したときの状況も変わる",
+    "en": "Still, if I do something different, things can go differently when I run into them."
+  },
+  {
+    "id": "section/1004/line/37/option/0/msg_quote",
+    "ja": "考え事に気を取られて、\nチンピラを適当にあしらうと……",
+    "en": "If I get lost in thought and just brush the thugs off…"
+  },
+  {
+    "id": "section/1004/line/37/option/0/msg_quote_subject",
+    "ja": "同じ道をたどる",
+    "en": "Retrace your steps"
+  },
+  {
+    "id": "section/1004/line/37/option/1/msg_quote",
+    "ja": "その前にあの子を捜すと……",
+    "en": "If I go looking for her before that…"
+  },
+  {
+    "id": "section/1004/line/37/option/1/msg_quote_subject",
+    "ja": "あの子を捜す",
+    "en": "Look for the girl"
+  },
+  {
+    "id": "section/1004/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/38/msg_text",
+    "ja": "そこで俺は刺されちまう。\nここは慎重にいくべきだな。",
+    "en": "That’s when I get stabbed. I’ll have to be careful this time."
+  },
+  {
+    "id": "section/1004/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/39/msg_text",
+    "ja": "色々考えてみたが、決定打がねぇ。\nクソ、こうなりゃ方法は一つだ！",
+    "en": "I’ve gone over everything and I’m still stuck. Damn it! There’s only one way to go!"
+  },
+  {
+    "id": "section/1004/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/40/msg_text",
+    "ja": "エルザが盗品蔵にいく前に、\nフェルトから徽章を買い取って\nあの子に返す！　これだ！",
+    "en": "I’ll buy the insignia from Felt before Elsa gets to the loot house and give it back to her! That’s it!"
+  },
+  {
+    "id": "section/1004/line/41/msg_character",
+    "ja": "Complete",
+    "en": "Complete"
+  },
+  {
+    "id": "section/1004/line/41/msg_text",
+    "ja": "四度目の果物屋",
+    "en": "Fourth Visit to the Fruit Stall"
+  },
+  {
+    "id": "section/1004/scene/2/name",
+    "ja": "エルザへの対処法",
+    "en": "What to Do About Elsa"
+  },
+  {
+    "id": "section/1004/scene/2/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

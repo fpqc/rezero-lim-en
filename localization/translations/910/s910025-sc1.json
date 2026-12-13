@@ -1,0 +1,552 @@
+[
+  {
+    "id": "section/910025/line/1/msg_text",
+    "ja": "――瀑布賊を撃破し、脱出の手段を探るスバ\nルたちは、とんでもない事態に直面する。",
+    "en": "After defeating the Waterfall Pirates, Subaru and the others looked for a way off the island. Then something unbelievable happened."
+  },
+  {
+    "id": "section/910025/line/10/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910025/line/10/msg_text",
+    "ja": "ううん。スバルが無事でよかった。\n連れていかれちゃったあと、\nすごーく心配したんだから",
+    "en": "It's all right. I'm just glad you're safe. I was sooo worried after they took you."
+  },
+  {
+    "id": "section/910025/line/11/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/910025/line/11/msg_text",
+    "ja": "お前はもっと落ち着きを覚えるべきなのよ。\n人騒がせにもほどがあるかしら",
+    "en": "You need to learn to keep still, I suppose. There's a limit to how much trouble one person should cause."
+  },
+  {
+    "id": "section/910025/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/12/msg_text",
+    "ja": "返す言葉もねぇ……",
+    "en": "I can't argue with that…"
+  },
+  {
+    "id": "section/910025/line/13/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910025/line/13/msg_text",
+    "ja": "言葉がなくても感謝なさい。\n珍妙な連中に連れ去られた珍妙なバルスの\nために、ラムまで骨を折ったのよ",
+    "en": "Words or no words, you can be grateful. Even Ram went out of her way when bizarre Barusu was abducted by these bizarre men."
+  },
+  {
+    "id": "section/910025/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/14/msg_text",
+    "ja": "それはすげぇ悪いとは思ってるけど、\n別に俺はそこまで珍妙じゃねぇよ！",
+    "en": "I do feel bad about it, but I'm not that bizarre!"
+  },
+  {
+    "id": "section/910025/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/15/msg_text",
+    "ja": "ともあれ、これで一件落着……っと。\nそうだ、こいつらに聞きたいことが\nあったんだ",
+    "en": "Anyway, that settles that… Oh, right. There's something I wanted to ask these guys."
+  },
+  {
+    "id": "section/910025/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/16/msg_text",
+    "ja": "なぁ、起きてくれ",
+    "en": "Hey. Wake up."
+  },
+  {
+    "id": "section/910025/line/17/msg_character",
+    "ja": "瀑布賊のお頭",
+    "en": "Waterfall Pirate Captain"
+  },
+  {
+    "id": "section/910025/line/17/msg_text",
+    "ja": "う……。\nクソ……あんな一方的にやられるなんて",
+    "en": "Ugh… Damn. They wiped the floor with us."
+  },
+  {
+    "id": "section/910025/line/18/msg_character",
+    "ja": "瀑布賊のお頭",
+    "en": "Waterfall Pirate Captain"
+  },
+  {
+    "id": "section/910025/line/18/msg_text",
+    "ja": "おい、兄ちゃんにひどいことした手前、\n身勝手なのはわかってるが、\nどうか仲間だけは傷付けないでくれねえか",
+    "en": "Listen, kid. I know I've got no right to ask after what we did to you, but please don't hurt my crew."
+  },
+  {
+    "id": "section/910025/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/19/msg_text",
+    "ja": "別に何もしたりしねぇよ。\nそれより、あんたらはどうやって\nこの島まできたんだ？",
+    "en": "I'm not gonna do anything to you. What I want to know is how you got to this island."
+  },
+  {
+    "id": "section/910025/line/2/msg_text",
+    "ja": "――瀑布賊のアジト・夜",
+    "en": "The Waterfall Pirates' hideout, nighttime."
+  },
+  {
+    "id": "section/910025/line/20/msg_character",
+    "ja": "瀑布賊のお頭",
+    "en": "Waterfall Pirate Captain"
+  },
+  {
+    "id": "section/910025/line/20/msg_text",
+    "ja": "どうやっても何も、\n船に乗ってきたに決まってるだろ",
+    "en": "How else? We came by ship, obviously."
+  },
+  {
+    "id": "section/910025/line/21/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910025/line/21/msg_text",
+    "ja": "それって……！",
+    "en": "Then that means…!"
+  },
+  {
+    "id": "section/910025/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/22/msg_text",
+    "ja": "よし！\nその船を使えば、無人島からもおさらばだ！",
+    "en": "Yes! We can use that ship and say goodbye to this island!"
+  },
+  {
+    "id": "section/910025/line/23/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910025/line/23/msg_text",
+    "ja": "その船は今、どこにあるの？",
+    "en": "Where's the ship now?"
+  },
+  {
+    "id": "section/910025/line/24/msg_character",
+    "ja": "瀑布賊のお頭",
+    "en": "Waterfall Pirate Captain"
+  },
+  {
+    "id": "section/910025/line/24/msg_text",
+    "ja": "島の南の浜辺に着けてある。\n船は二隻。それいけボルカニカ号と、\n走れアストレア号だ",
+    "en": "They're moored off the south beach. There are two of them. The Go Get 'Em, Volcanica and the Run Like the Wind, Astrea."
+  },
+  {
+    "id": "section/910025/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/25/msg_text",
+    "ja": "由来はわかるけど、\nすげぇ雑なネーミングだな……",
+    "en": "I get the references, but those names are pretty slapdash…"
+  },
+  {
+    "id": "section/910025/line/26/msg_character",
+    "ja": "瀑布賊のお頭",
+    "en": "Waterfall Pirate Captain"
+  },
+  {
+    "id": "section/910025/line/26/msg_text",
+    "ja": "船はやる……！\nけど、仲間たちだけは\n陸に帰してやってくれ！",
+    "en": "You can have the ships! Just get my crew back to the mainland, please!"
+  },
+  {
+    "id": "section/910025/line/27/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910025/line/27/msg_text",
+    "ja": "ちゃんと全員連れていくわ。\nただし、陸に着いたら\n悪いことした罰は受けてもらうからね",
+    "en": "We'll take all of you with us. But once we get to shore, you'll have to answer for the bad things you've done."
+  },
+  {
+    "id": "section/910025/line/28/msg_character",
+    "ja": "瀑布賊のお頭",
+    "en": "Waterfall Pirate Captain"
+  },
+  {
+    "id": "section/910025/line/28/msg_text",
+    "ja": "あ、ああ……！\nそれでも構わねえ！\nありがとう……！",
+    "en": "O-okay…! That's fine by me! Thank you…!"
+  },
+  {
+    "id": "section/910025/line/29/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910025/line/29/msg_text",
+    "ja": "でも、これでようやく帰ることが\nできますね！",
+    "en": "Now we can finally go home!"
+  },
+  {
+    "id": "section/910025/line/3/msg_character",
+    "ja": "瀑布賊",
+    "en": "Waterfall Pirate"
+  },
+  {
+    "id": "section/910025/line/3/msg_text",
+    "ja": "ぐええええええっ！？",
+    "en": "Guaaaaagh?!"
+  },
+  {
+    "id": "section/910025/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/30/msg_text",
+    "ja": "ああ。帰ろう、みんなで",
+    "en": "Yeah. Let's go home, all of us."
+  },
+  {
+    "id": "section/910025/line/31/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910025/line/31/msg_text",
+    "ja": "ラム？　どうしたの？",
+    "en": "Ram? What's the matter?"
+  },
+  {
+    "id": "section/910025/line/32/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910025/line/32/msg_text",
+    "ja": "いえ、何か妙な音が――",
+    "en": "It's nothing. I just heard an odd sound…"
+  },
+  {
+    "id": "section/910025/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/33/msg_text",
+    "ja": "な、なんだ！？　地震か！？",
+    "en": "Wh-what's this?! An earthquake?!"
+  },
+  {
+    "id": "section/910025/line/34/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910025/line/34/msg_text",
+    "ja": "外に出ましょう！\nあなたたちも早く！",
+    "en": "Let's get outside! You men, too. Hurry!"
+  },
+  {
+    "id": "section/910025/line/34745/msg_character",
+    "ja": "トルガロドン",
+    "en": "Torgalodon"
+  },
+  {
+    "id": "section/910025/line/34745/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/910025/line/35/msg_character",
+    "ja": "瀑布賊のお頭",
+    "en": "Waterfall Pirate Captain"
+  },
+  {
+    "id": "section/910025/line/35/msg_text",
+    "ja": "ちょま、縄が絡まって！\nぎゃああ、すり下ろされるぅ！？",
+    "en": "W-wait, the rope's tangled! Aaaah, I'm being grated to bits over here!"
+  },
+  {
+    "id": "section/910025/line/36/msg_text",
+    "ja": "――無人島・夜",
+    "en": "An uninhabited island, nighttime."
+  },
+  {
+    "id": "section/910025/line/37/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910025/line/37/msg_text",
+    "ja": "見て、空が……！",
+    "en": "Look at the sky…!"
+  },
+  {
+    "id": "section/910025/line/38/msg_text",
+    "ja": "揺れる島の上空に生まれたどす黒い雲が、\n澄んでいた夜空を覆い隠していく。",
+    "en": "Pitch-black clouds gathered over the shaking island and blotted out the once-clear night sky."
+  },
+  {
+    "id": "section/910025/line/39/msg_text",
+    "ja": "次いで強風が吹き荒れ、\n青白い雷が空で猛り狂う。",
+    "en": "Then a fierce wind blew in, and blue-white lightning raged overhead."
+  },
+  {
+    "id": "section/910025/line/4/msg_character",
+    "ja": "瀑布賊のお頭",
+    "en": "Waterfall Pirate Captain"
+  },
+  {
+    "id": "section/910025/line/4/msg_text",
+    "ja": "げべええええええ！！",
+    "en": "Bleeeeergh!!"
+  },
+  {
+    "id": "section/910025/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/40/msg_text",
+    "ja": "なんだなんだ！？\nこんな急に！？",
+    "en": "What is happening?! Where'd this come from?!"
+  },
+  {
+    "id": "section/910025/line/41/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910025/line/41/msg_text",
+    "ja": "これは……天候操作の魔法？\nでもこんな、誰が――",
+    "en": "Is this… weather magic? But who could do this…?"
+  },
+  {
+    "id": "section/910025/line/42/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910025/line/42/msg_text",
+    "ja": "え……？",
+    "en": "Huh…?"
+  },
+  {
+    "id": "section/910025/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/43/msg_text",
+    "ja": "どうした、エミリアたん？",
+    "en": "What's wrong, Emilia-tan?"
+  },
+  {
+    "id": "section/910025/line/44/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910025/line/44/msg_text",
+    "ja": "あれ……なに？",
+    "en": "What… is that?"
+  },
+  {
+    "id": "section/910025/line/45/msg_text",
+    "ja": "エミリアの視線の先――黒い雲から、\n何かが降ってくるのが見えた。",
+    "en": "Far off, where Emilia was looking, something fell from the black clouds."
+  },
+  {
+    "id": "section/910025/line/46/msg_text",
+    "ja": "雨にしては大粒すぎるそれは、\n強風に乗って次々に島へと降下してくる。",
+    "en": "Whatever it was, it was much bigger than rain. One after another, the wind swept them down onto the island."
+  },
+  {
+    "id": "section/910025/line/47/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/910025/line/47/msg_text",
+    "ja": "あれ……、こっちに向かってきてるのよ",
+    "en": "Those things… they're coming this way, I suppose."
+  },
+  {
+    "id": "section/910025/line/48/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910025/line/48/msg_text",
+    "ja": "う、うそ……",
+    "en": "Th-that can't be…"
+  },
+  {
+    "id": "section/910025/line/49/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910025/line/49/msg_text",
+    "ja": "あれは……まさか――",
+    "en": "Those are… No, surely not…"
+  },
+  {
+    "id": "section/910025/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/5/msg_text",
+    "ja": "容赦ねぇ……。\nけど、正当防衛だ。悪く思うなよ",
+    "en": "No mercy, huh…? Well, it was self-defense. No hard feelings."
+  },
+  {
+    "id": "section/910025/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/50/msg_text",
+    "ja": "――サメだああああ！？",
+    "en": "SHARKS?!"
+  },
+  {
+    "id": "section/910025/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/51/msg_text",
+    "ja": "空からサメが降ってきたぁ――！？",
+    "en": "It's raining sharks?!"
+  },
+  {
+    "id": "section/910025/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/52/msg_text",
+    "ja": "まてまてまてまて！\nやべぇ、突っ込んでくるぞ――っ！！",
+    "en": "Wait, wait, wait, wait! Oh crap, they're coming right at us!"
+  },
+  {
+    "id": "section/910025/line/53/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910025/line/53/msg_text",
+    "ja": "避けられない……！\nスバルくん、下がってください！",
+    "en": "We can't dodge them…! Get back, Subaru!"
+  },
+  {
+    "id": "section/910025/line/53236/msg_character",
+    "ja": "トルガロドン",
+    "en": "Torgalodon"
+  },
+  {
+    "id": "section/910025/line/53236/msg_text",
+    "ja": "――――！",
+    "en": "—!"
+  },
+  {
+    "id": "section/910025/line/54/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910025/line/54/msg_text",
+    "ja": "まったく、とんだ旅行だわ！",
+    "en": "Honestly. Some vacation this turned out to be!"
+  },
+  {
+    "id": "section/910025/line/6/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910025/line/6/msg_text",
+    "ja": "中に縄がありましたから、\nこれで縛っておきましょう。\nよくもスバル君を……",
+    "en": "There was some rope inside. Let's tie them up with it. How dare they lay a hand on Subaru…"
+  },
+  {
+    "id": "section/910025/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/7/msg_text",
+    "ja": "あんまキツく縛らないでやってくれ。\n捕まったけど、実際何もされてねぇんだ。\nそれに、多分そんな悪い奴らじゃないと思う",
+    "en": "Don't tie them up too tight. They caught me, but they didn't actually do anything. I don't think they're really that bad."
+  },
+  {
+    "id": "section/910025/line/77254/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910025/line/77254/msg_text",
+    "ja": "――？",
+    "en": "…?"
+  },
+  {
+    "id": "section/910025/line/8/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910025/line/8/msg_text",
+    "ja": "スバル君が、そう言うのでしたら……",
+    "en": "If you say so, Subaru…"
+  },
+  {
+    "id": "section/910025/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910025/line/9/msg_text",
+    "ja": "ああ、頼む。\n……それにしても、みんな。\n迷惑かけたな。ありがとう",
+    "en": "Yeah, please. Anyway, everyone, sorry I made trouble for you. Thank you."
+  },
+  {
+    "id": "section/910025/name",
+    "ja": "第16話　予兆の嵐",
+    "en": "Episode 16: An Ominous Storm"
+  },
+  {
+    "id": "section/910025/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/910025/summary",
+    "ja": "第16話　予兆の嵐",
+    "en": "Episode 16: An Ominous Storm"
+  }
+]

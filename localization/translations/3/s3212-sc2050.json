@@ -1,0 +1,957 @@
+[
+  {
+    "id": "section/3212/line/1/msg_text",
+    "ja": "――ロム爺を介し、ラインハルトに調査依頼\nを出したスバル。これで解決したも同然と、\n安心して昼食の席へと向かうが……",
+    "en": "—Through Old Man Rom, Subaru had asked Reinhard to investigate. Certain it was as good as settled, he went to lunch without a care..."
+  },
+  {
+    "id": "section/3212/line/10/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3212/line/10/msg_text",
+    "ja": "ん、なんか向こうの方が騒がしいですね",
+    "en": "Hm. It sounds like there's some commotion over there."
+  },
+  {
+    "id": "section/3212/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/11/msg_text",
+    "ja": "面倒事にはこれ以上首を突っこまねぇように\nしたいところだけど、なんか聞きおぼえの\nある声なんだよな……",
+    "en": "I'd rather keep my nose out of any more trouble, but that voice sounds familiar..."
+  },
+  {
+    "id": "section/3212/line/12/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Small Thug"
+  },
+  {
+    "id": "section/3212/line/12/msg_text",
+    "ja": "何しやがんだ、このやろう！\nそれは俺の飯だろ！",
+    "en": "What the hell are you doing, you bastard? That's my dinner!"
+  },
+  {
+    "id": "section/3212/line/13/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3212/line/13/msg_text",
+    "ja": "ああ？　お前の体の大きさなら、\nこの程度の食事量が相応だろう",
+    "en": "Huh? A meal that size should be plenty for a runt like you."
+  },
+  {
+    "id": "section/3212/line/14/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3212/line/14/msg_text",
+    "ja": "悔しかったら、もっと大きくなるんだな",
+    "en": "Don't like it? Grow bigger."
+  },
+  {
+    "id": "section/3212/line/15/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3212/line/15/msg_text",
+    "ja": "そうだ、ちょうどミルクの余りがあるぞ。\n大きくなりたいなら、\nこいつをいっぱい飲まなきゃな",
+    "en": "Oh, look, I've got some milk left. If you want to grow, you'll need to drink plenty of it."
+  },
+  {
+    "id": "section/3212/line/16/msg_text",
+    "ja": "看守は瓶を傾けて、\n小柄なチンピラの頭にミルクを注ぐ。",
+    "en": "The guard tipped the bottle and poured the milk over the small thug's head."
+  },
+  {
+    "id": "section/3212/line/17/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Small Thug"
+  },
+  {
+    "id": "section/3212/line/17/msg_text",
+    "ja": "て、てめえ！",
+    "en": "Y-you bastard!"
+  },
+  {
+    "id": "section/3212/line/18/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3212/line/18/msg_text",
+    "ja": "おっと、看守に逆らうとは、\nこりゃ教育が必要だなぁ！",
+    "en": "What's this? Defying a guard? Sounds like you need a lesson!"
+  },
+  {
+    "id": "section/3212/line/187/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3212/line/187/msg_text",
+    "ja": "兄ちゃんの言う通りや！\nここのやり口はどうにも好かんわ！",
+    "en": "The lad's right! I've had enough of how they do things around here!"
+  },
+  {
+    "id": "section/3212/line/19/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Small Thug"
+  },
+  {
+    "id": "section/3212/line/19/msg_text",
+    "ja": "ごふっ！",
+    "en": "Oof!"
+  },
+  {
+    "id": "section/3212/line/2/msg_text",
+    "ja": "――ギルモア監獄の食堂・昼",
+    "en": "—Gilmore Prison mess hall, daytime"
+  },
+  {
+    "id": "section/3212/line/20/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3212/line/20/msg_text",
+    "ja": "ひ、ひどいですね……",
+    "en": "Th-that's horrible..."
+  },
+  {
+    "id": "section/3212/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/21/msg_text",
+    "ja": "ああ、さすがに黙ってるわけには――",
+    "en": "Yeah. I can't just stand here and—"
+  },
+  {
+    "id": "section/3212/line/22/msg_character",
+    "ja": "ガストン",
+    "en": "Gaston"
+  },
+  {
+    "id": "section/3212/line/22/msg_text",
+    "ja": "やめろっ！",
+    "en": "Cut it out!"
+  },
+  {
+    "id": "section/3212/line/23/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Small Thug"
+  },
+  {
+    "id": "section/3212/line/23/msg_text",
+    "ja": "ガストン……！？",
+    "en": "Gaston...?!"
+  },
+  {
+    "id": "section/3212/line/24/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3212/line/24/msg_text",
+    "ja": "なんだ、お前は。\n同じ目に遭いたいのか？",
+    "en": "Who are you? You want some of the same?"
+  },
+  {
+    "id": "section/3212/line/25/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3212/line/25/msg_text",
+    "ja": "二人仲良く地獄を見せてやろう！",
+    "en": "I'll put the two of you through hell together!"
+  },
+  {
+    "id": "section/3212/line/26/msg_character",
+    "ja": "ガストン",
+    "en": "Gaston"
+  },
+  {
+    "id": "section/3212/line/26/msg_text",
+    "ja": "ぐっ……ごっ、がはっ！",
+    "en": "Ngh... guh, agh!"
+  },
+  {
+    "id": "section/3212/line/27/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Small Thug"
+  },
+  {
+    "id": "section/3212/line/27/msg_text",
+    "ja": "やめろ、こいつは関係ねえだろ！",
+    "en": "Stop! He's got nothing to do with this!"
+  },
+  {
+    "id": "section/3212/line/28/msg_character",
+    "ja": "ガストン",
+    "en": "Gaston"
+  },
+  {
+    "id": "section/3212/line/28/msg_text",
+    "ja": "ぐふっ……！\nだ、大丈夫か、カンバリー",
+    "en": "Guh...! A-are you all right, Camberley?"
+  },
+  {
+    "id": "section/3212/line/29/msg_character",
+    "ja": "カンバリー",
+    "en": "Camberley"
+  },
+  {
+    "id": "section/3212/line/29/msg_text",
+    "ja": "オイラは平気だ。\nそれより、ガストンのほうが……",
+    "en": "I'm fine. But Gaston, you're..."
+  },
+  {
+    "id": "section/3212/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/3/msg_text",
+    "ja": "さあて、今日の昼飯はなーにかなぁ？",
+    "en": "Now then, what's for lunch today?"
+  },
+  {
+    "id": "section/3212/line/30/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3212/line/30/msg_text",
+    "ja": "へへ、図体がでかい方が、\n殴りがいがあっていいよなぁ……！",
+    "en": "Heh. The bigger they are, the more fun they are to hit!"
+  },
+  {
+    "id": "section/3212/line/31/msg_character",
+    "ja": "ガストン",
+    "en": "Gaston"
+  },
+  {
+    "id": "section/3212/line/31/msg_text",
+    "ja": "がっ、ぐぅっ……ごぶっ！！",
+    "en": "Gah, ngh... oof!"
+  },
+  {
+    "id": "section/3212/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/32/msg_text",
+    "ja": "てめぇ！\nいい加減にしろよ！",
+    "en": "You bastard! That's enough!"
+  },
+  {
+    "id": "section/3212/line/33/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3212/line/33/msg_text",
+    "ja": "なんだぁ？\nお前も殴られたいのか",
+    "en": "Huh? You want me to hit you too?"
+  },
+  {
+    "id": "section/3212/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/34/msg_text",
+    "ja": "ぐぁっ！",
+    "en": "Gah!"
+  },
+  {
+    "id": "section/3212/line/35/msg_character",
+    "ja": "カンバリー",
+    "en": "Camberley"
+  },
+  {
+    "id": "section/3212/line/35/msg_text",
+    "ja": "お、お前……",
+    "en": "Y-you..."
+  },
+  {
+    "id": "section/3212/line/35260/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3212/line/35260/msg_text",
+    "ja": "――っ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/3212/line/36/msg_character",
+    "ja": "ガストン",
+    "en": "Gaston"
+  },
+  {
+    "id": "section/3212/line/36/msg_text",
+    "ja": "なんで、俺たちを……っ！",
+    "en": "Why are you helping us...?"
+  },
+  {
+    "id": "section/3212/line/37/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3212/line/37/msg_text",
+    "ja": "仲良し子良しの友情ごっこかよ！\n泣かせるぜえっ！",
+    "en": "Aww, look at the little pals playing at friendship! Almost brings a tear to my eye!"
+  },
+  {
+    "id": "section/3212/line/38/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3212/line/38/msg_text",
+    "ja": "――ワイもそういうの大好物なんや！\nせっかくやし混ぜてくれや！",
+    "en": "—I love this kind of thing too! Mind if I join in?"
+  },
+  {
+    "id": "section/3212/line/39/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3212/line/39/msg_text",
+    "ja": "そういや、デカい方が殴りがいがあるとか\n言うとったな",
+    "en": "Come to think of it, you said the bigger they are, the more fun they are to hit."
+  },
+  {
+    "id": "section/3212/line/4/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3212/line/4/msg_text",
+    "ja": "機嫌がいいですね、ナツキさん。\nいいことでもあったんですか？",
+    "en": "You're in a good mood, Mr. Natsuki. Did something nice happen?"
+  },
+  {
+    "id": "section/3212/line/40/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3212/line/40/msg_text",
+    "ja": "なんならワイのこと、兄ちゃんらの代わりに\n殴ってもええんやで？",
+    "en": "If you like, you can hit me instead of these lads."
+  },
+  {
+    "id": "section/3212/line/41/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3212/line/41/msg_text",
+    "ja": "ちっ……もういい。\nいつまでもお前らの相手をしてるほど、\n俺は暇じゃないんでな",
+    "en": "Tch... Enough. I don't have all day to deal with you lot."
+  },
+  {
+    "id": "section/3212/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/42/msg_text",
+    "ja": "た、助かった……\nありがとな、リカード",
+    "en": "Th-that was close... Thanks, Ricardo."
+  },
+  {
+    "id": "section/3212/line/43/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3212/line/43/msg_text",
+    "ja": "気にする必要あれへんわ！\n食堂きたら兄ちゃんが殴られてて\nなんや穏やかやないなと思うただけや！",
+    "en": "Don't worry about it! I walked into the mess hall and saw you gettin' hit. Figured something was wrong, that's all!"
+  },
+  {
+    "id": "section/3212/line/44/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3212/line/44/msg_text",
+    "ja": "ナツキさん、立派だったです",
+    "en": "That was brave of you, Mr. Natsuki."
+  },
+  {
+    "id": "section/3212/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/45/msg_text",
+    "ja": "んなことねぇよ。\nガストンは躊躇もせずに飛び出したんだ",
+    "en": "Nah. Gaston rushed in without a second thought."
+  },
+  {
+    "id": "section/3212/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/46/msg_text",
+    "ja": "それよりもカンバリーは大丈夫か？",
+    "en": "Anyway, is Camberley all right?"
+  },
+  {
+    "id": "section/3212/line/47/msg_character",
+    "ja": "カンバリー",
+    "en": "Camberley"
+  },
+  {
+    "id": "section/3212/line/47/msg_text",
+    "ja": "……ああ……な、なん……とかな……",
+    "en": "...Yeah... I'll... m-manage..."
+  },
+  {
+    "id": "section/3212/line/48/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3212/line/48/msg_text",
+    "ja": "こ、これはひどいですね……",
+    "en": "Th-this is awful..."
+  },
+  {
+    "id": "section/3212/line/49/msg_character",
+    "ja": "ラチンス",
+    "en": "Rachins"
+  },
+  {
+    "id": "section/3212/line/49/msg_text",
+    "ja": "お、お前らどうしたんだよ！？\n何があったんだ！？",
+    "en": "Wh-what happened to you guys?! What happened?!"
+  },
+  {
+    "id": "section/3212/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/5/msg_text",
+    "ja": "いや、まぁちょっとな。\n俺たち、近いうちにここを\n出られるんじゃねぇかと思ってさ！",
+    "en": "Well, sort of. I've got a feeling we'll be out of here before long!"
+  },
+  {
+    "id": "section/3212/line/50/msg_character",
+    "ja": "ガストン",
+    "en": "Gaston"
+  },
+  {
+    "id": "section/3212/line/50/msg_text",
+    "ja": "ラチンス……",
+    "en": "Rachins..."
+  },
+  {
+    "id": "section/3212/line/51/msg_character",
+    "ja": "ラチンス",
+    "en": "Rachins"
+  },
+  {
+    "id": "section/3212/line/51/msg_text",
+    "ja": "ボロボロじゃねえか、\n何があったんだよ！？",
+    "en": "You're both a mess! What happened?!"
+  },
+  {
+    "id": "section/3212/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/52/msg_text",
+    "ja": "落ち着けよ、ラチンス。\nお前の気持ちもわかるけどよ……",
+    "en": "Take it easy, Rachins. I know how you feel, but..."
+  },
+  {
+    "id": "section/3212/line/53/msg_character",
+    "ja": "ガストン",
+    "en": "Gaston"
+  },
+  {
+    "id": "section/3212/line/53/msg_text",
+    "ja": "まずはカンバリーの手当てだな。\n話はそれからだ",
+    "en": "Let's see to Camberley's injuries first. We can talk after that."
+  },
+  {
+    "id": "section/3212/line/54/msg_character",
+    "ja": "ラチンス",
+    "en": "Rachins"
+  },
+  {
+    "id": "section/3212/line/54/msg_text",
+    "ja": "そんなことが……！",
+    "en": "He did what...?!"
+  },
+  {
+    "id": "section/3212/line/55/msg_character",
+    "ja": "ラチンス",
+    "en": "Rachins"
+  },
+  {
+    "id": "section/3212/line/55/msg_text",
+    "ja": "俺もそばにいりゃ、あんな奴に\n好き勝手させなかったのによ……",
+    "en": "If I'd been there, I wouldn't have let him get away with it..."
+  },
+  {
+    "id": "section/3212/line/56/msg_character",
+    "ja": "ラチンス",
+    "en": "Rachins"
+  },
+  {
+    "id": "section/3212/line/56/msg_text",
+    "ja": "お前らばっかり……\nすまねえ！　すまねえ……！",
+    "en": "It was just the two of you... I'm sorry! I'm so sorry...!"
+  },
+  {
+    "id": "section/3212/line/57/msg_character",
+    "ja": "ガストン",
+    "en": "Gaston"
+  },
+  {
+    "id": "section/3212/line/57/msg_text",
+    "ja": "お前が謝ることじゃねえだろうがよ……",
+    "en": "You've got nothing to apologize for..."
+  },
+  {
+    "id": "section/3212/line/58/msg_character",
+    "ja": "カンバリー",
+    "en": "Camberley"
+  },
+  {
+    "id": "section/3212/line/58/msg_text",
+    "ja": "ガストンの言うとおりだ。\nラチンスまで、巻き込まれ……\nなくって……よかった……ぜ",
+    "en": "Gaston's right. I'm just... glad you didn't... get dragged into it too, Rachins..."
+  },
+  {
+    "id": "section/3212/line/59/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3212/line/59/msg_text",
+    "ja": "これだけボロボロに傷つきながら、\n仲間を気遣うなんて……ぐずっ！",
+    "en": "They're that badly hurt and they're still looking out for their friend... Sniff!"
+  },
+  {
+    "id": "section/3212/line/6/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3212/line/6/msg_text",
+    "ja": "何か進展があったんですね！",
+    "en": "So there's been some progress!"
+  },
+  {
+    "id": "section/3212/line/60/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3212/line/60/msg_text",
+    "ja": "なんや、兄ちゃん泣いとるんかいな",
+    "en": "What, are you cryin', lad?"
+  },
+  {
+    "id": "section/3212/line/61/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3212/line/61/msg_text",
+    "ja": "ずびばぜん……っ！\nこういうの、弱くって……！",
+    "en": "I'm shorry...! This sort of thing always gets to me...!"
+  },
+  {
+    "id": "section/3212/line/61/option/0/msg_quote",
+    "ja": "泣くなオットー！\nその涙は、ここを出るときまでとっとけ",
+    "en": "Don't cry, Otto! Save those tears for when we get out of here."
+  },
+  {
+    "id": "section/3212/line/61/option/0/msg_quote_subject",
+    "ja": "泣くな",
+    "en": "Hold back the tears"
+  },
+  {
+    "id": "section/3212/line/61/option/1/msg_quote",
+    "ja": "いい話で済ませる気にゃ、\nとてもじゃねぇけど俺はなれねぇ……",
+    "en": "I can't just call this a touching story and leave it at that..."
+  },
+  {
+    "id": "section/3212/line/61/option/1/msg_quote_subject",
+    "ja": "否定する",
+    "en": "Refuse to let it go"
+  },
+  {
+    "id": "section/3212/line/61495/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/61495/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/3212/line/62/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3212/line/62/msg_text",
+    "ja": "そうやで！\nここは泣くんやなくて、怒る場面や！",
+    "en": "That's right! Now's the time to get mad, lad!"
+  },
+  {
+    "id": "section/3212/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/63/msg_text",
+    "ja": "ラインハルトに冤罪を証明してもらうまで\n大人しくしてるつもりだったが……\nもう限界だ！",
+    "en": "I was going to keep quiet until Reinhard proved us innocent... But I can't take it anymore!"
+  },
+  {
+    "id": "section/3212/line/64/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3212/line/64/msg_text",
+    "ja": "……実は今朝、面会にきてくれた\nお姉ちゃんに所長のことを話したんです",
+    "en": "...Big Sis came to visit this morning, so we told her about the warden."
+  },
+  {
+    "id": "section/3212/line/65/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3212/line/65/msg_text",
+    "ja": "初日のナツキさんとの約束を破り、\n肉を踏みにじったという\n所長の所業を伝えたですです",
+    "en": "We told her what he did to Mr. Natsuki on the first day, how he broke his promise and trampled the meat, yes, we did."
+  },
+  {
+    "id": "section/3212/line/66/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3212/line/66/msg_text",
+    "ja": "そしたら",
+    "en": "And then she said..."
+  },
+  {
+    "id": "section/3212/line/67/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/3212/line/67/msg_text",
+    "ja": "――ゆるせませんなー",
+    "en": "—Can't let that slide!"
+  },
+  {
+    "id": "section/3212/line/67661/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/67661/msg_text",
+    "ja": "――！！",
+    "en": "—!!"
+  },
+  {
+    "id": "section/3212/line/68/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3212/line/68/msg_text",
+    "ja": "とか",
+    "en": "And..."
+  },
+  {
+    "id": "section/3212/line/69/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/3212/line/69/msg_text",
+    "ja": "――みなごろしだー！",
+    "en": "—Kill 'em all!"
+  },
+  {
+    "id": "section/3212/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/7/msg_text",
+    "ja": "ああ、まぁそんなところだ。\nたぶんほんの数日の辛抱さ。\nそれまで大人しく待ってようぜ",
+    "en": "Yeah, something like that. Probably just a few more days. Let's keep our heads down until then."
+  },
+  {
+    "id": "section/3212/line/70/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3212/line/70/msg_text",
+    "ja": "って言われてしまいました",
+    "en": "That's what she told us."
+  },
+  {
+    "id": "section/3212/line/71/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3212/line/71/msg_text",
+    "ja": "これに逆らったら、僕たちが\nお姉ちゃんに血祭りに上げられて\nしまうです……",
+    "en": "If we disobey, Big Sis will make a bloody mess of us instead..."
+  },
+  {
+    "id": "section/3212/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/72/msg_text",
+    "ja": "お前らの姉ちゃんの無茶振りも\n大概だよな……",
+    "en": "Your big sister sure asks a lot of you..."
+  },
+  {
+    "id": "section/3212/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/73/msg_text",
+    "ja": "とはいえ、二人も俺たちと同じく、\n後がねぇ者同士ってわけだ……へへ",
+    "en": "Still, I guess the two of you are in the same boat. None of us can back down now... Heh."
+  },
+  {
+    "id": "section/3212/line/74/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3212/line/74/msg_text",
+    "ja": "同じではないですし、\n「へへ」って笑う話でも\nないような気もしますが……",
+    "en": "I'm not sure we're in the same boat, or that this calls for a heh..."
+  },
+  {
+    "id": "section/3212/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/75/msg_text",
+    "ja": "なら、オットーはここでじっとしているか？",
+    "en": "So are you going to sit here and watch, Otto?"
+  },
+  {
+    "id": "section/3212/line/76/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3212/line/76/msg_text",
+    "ja": "僕だって腹に据えかねてはいますが、\nここで問題を起こすのは……",
+    "en": "I'm furious too, but making trouble in here..."
+  },
+  {
+    "id": "section/3212/line/77/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3212/line/77/msg_text",
+    "ja": "――わかった、わかりましたよ！\nどうせ傍観してたとしても、騒ぎがあれば\n共犯にされるでしょうしねえ！",
+    "en": "—All right! All right, I'm in! If a fight breaks out, they'll pin it on me even if I stand back and watch!"
+  },
+  {
+    "id": "section/3212/line/78/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3212/line/78/msg_text",
+    "ja": "よっしゃ、よう言うた！\nいっちょぶちかましたろか！",
+    "en": "That's the spirit! Let's give 'em hell!"
+  },
+  {
+    "id": "section/3212/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/79/msg_text",
+    "ja": "ああ。所長……いや、看守もろとも\nとっちめてやろうぜ！",
+    "en": "Yeah. We'll teach the warden a lesson. And the guards too!"
+  },
+  {
+    "id": "section/3212/line/8/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/3212/line/8/msg_text",
+    "ja": "ふざけんな！",
+    "en": "You've gotta be kidding me!"
+  },
+  {
+    "id": "section/3212/line/80/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3212/line/80/msg_text",
+    "ja": "面白そうな話してるじゃねえか",
+    "en": "Sounds like you're talking about something fun."
+  },
+  {
+    "id": "section/3212/line/81/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3212/line/81/msg_text",
+    "ja": "さっきの見てたぜ。\n仲間のために殴られにいく\nその根性、気に入った！",
+    "en": "Saw what you did back there. Taking a beating for your friends takes guts. I like that!"
+  },
+  {
+    "id": "section/3212/line/82/msg_character",
+    "ja": "囚人たち",
+    "en": "Prisoners"
+  },
+  {
+    "id": "section/3212/line/82/msg_text",
+    "ja": "おっ、看守どもに一発かます相談か？",
+    "en": "Oh, you planning to give the guards a taste of their own medicine?"
+  },
+  {
+    "id": "section/3212/line/83/msg_character",
+    "ja": "囚人たち",
+    "en": "Prisoners"
+  },
+  {
+    "id": "section/3212/line/83/msg_text",
+    "ja": "俺たちも我慢ならねえよ、\n一枚噛ませてくれ！",
+    "en": "We've had enough too! Let us in on it!"
+  },
+  {
+    "id": "section/3212/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/84/msg_text",
+    "ja": "あんたら……",
+    "en": "You guys..."
+  },
+  {
+    "id": "section/3212/line/85/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3212/line/85/msg_text",
+    "ja": "なんや、おもろいことに\nなってきたやんけ！",
+    "en": "Oh, this is gettin' interesting!"
+  },
+  {
+    "id": "section/3212/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/86/msg_text",
+    "ja": "よし、一寸の虫にも五分の魂だ！\nあいつらが侮りまくった囚人の怒り、\n叩きつけてやろうぜ！",
+    "en": "All right! Even a worm will turn! The guards have been looking down on us long enough. Let's show them how furious we are!"
+  },
+  {
+    "id": "section/3212/line/87/msg_character",
+    "ja": "囚人たち",
+    "en": "Prisoners"
+  },
+  {
+    "id": "section/3212/line/87/msg_text",
+    "ja": "おおおおおおおおおーっ！！！！！",
+    "en": "YEEEEAAAAAH!"
+  },
+  {
+    "id": "section/3212/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/88/msg_text",
+    "ja": "傍若無人な看守から、\n安寧の日々を取りもどすぞ！！",
+    "en": "We'll take back our peace and quiet from these guards who think they can do whatever they want!"
+  },
+  {
+    "id": "section/3212/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3212/line/89/msg_text",
+    "ja": "俺たちは、",
+    "en": "We are..."
+  },
+  {
+    "id": "section/3212/line/9/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/3212/line/9/msg_text",
+    "ja": "なんだ？　口答えするのか！？",
+    "en": "What was that? Are you talking back to me?!"
+  },
+  {
+    "id": "section/3212/line/90/msg_character",
+    "ja": "囚人たち",
+    "en": "Prisoners"
+  },
+  {
+    "id": "section/3212/line/90/msg_text",
+    "ja": "自由だぁっーーーーーッ！！！！！",
+    "en": "FREEEEEEE!"
+  },
+  {
+    "id": "section/3212/scene/2050/name",
+    "ja": "運命共同体[♪]",
+    "en": "In This Together[♪]"
+  },
+  {
+    "id": "section/3212/scene/2050/route",
+    "ja": "IFルート：監獄王",
+    "en": "IF Route: Prison King"
+  }
+]

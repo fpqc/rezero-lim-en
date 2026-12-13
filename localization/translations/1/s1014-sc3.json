@@ -1,0 +1,462 @@
+[
+  {
+    "id": "section/1014/line/51/msg_text",
+    "ja": "――チンピラたちが盗みと無関係だと知り、\n一度は立ち去るかに見えた銀髪の少女だった\nが、なぜか踵を返して……",
+    "en": "The silver-haired girl learns the thugs had nothing to do with the theft. She seems about to leave, then turns back…"
+  },
+  {
+    "id": "section/1014/line/52/msg_text",
+    "ja": "――王都の裏通り・昼",
+    "en": "Royal Capital, Back Alley — Day"
+  },
+  {
+    "id": "section/1014/line/53/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/53/msg_text",
+    "ja": "……でも、それはそれとして\n見過ごせる状況じゃないの",
+    "en": "…Still, whatever happened to me, I can’t just walk away from this."
+  },
+  {
+    "id": "section/1014/line/54/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1014/line/54/msg_text",
+    "ja": "ぐわああぁっ！",
+    "en": "Gwaaah!"
+  },
+  {
+    "id": "section/1014/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/55/msg_text",
+    "ja": "魔法……！？",
+    "en": "Magic…?!"
+  },
+  {
+    "id": "section/1014/line/56/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1014/line/56/msg_text",
+    "ja": "やって……くれやがったな",
+    "en": "You… You’re gonna pay for that."
+  },
+  {
+    "id": "section/1014/line/56/option/0/msg_quote",
+    "ja": "一人やった!けどまだ」",
+    "en": "One down! But there’s still—"
+  },
+  {
+    "id": "section/1014/line/56/option/0/msg_quote_subject",
+    "ja": "状況を見て",
+    "en": "Size up the situation"
+  },
+  {
+    "id": "section/1014/line/56/option/1/msg_quote",
+    "ja": "思ったより幻想的な感じじゃないな……",
+    "en": "That looked a lot less magical than I expected…"
+  },
+  {
+    "id": "section/1014/line/56/option/1/msg_quote_subject",
+    "ja": "魔法を見て",
+    "en": "Watch the magic"
+  },
+  {
+    "id": "section/1014/line/57/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/57/msg_text",
+    "ja": "呑気なこと言ってないの！\nそこにいると、次は危ないんだから",
+    "en": "This is no time for idle chatter! You could get hurt if you stay there."
+  },
+  {
+    "id": "section/1014/line/58/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1014/line/58/msg_text",
+    "ja": "ふざけやがって……！\nテメエら、ただで終わると思うなよ！",
+    "en": "Screw you…! You two aren’t getting away with this!"
+  },
+  {
+    "id": "section/1014/line/59/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1014/line/59/msg_text",
+    "ja": "こうなりゃ、相手が魔法使いだろうが\n貴族だろうが知ったことかよ！　ぶっ殺す！\n2対1で勝てると思ってんのか？！",
+    "en": "I don’t give a damn if you’re a mage or a noble anymore! I’ll kill you! Think you can take us two against one?!"
+  },
+  {
+    "id": "section/1014/line/60/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/1014/line/60/msg_text",
+    "ja": "――じゃ、2対2なら対等な条件かな？",
+    "en": "Well then, would two against two make it fair?"
+  },
+  {
+    "id": "section/1014/line/62/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1014/line/62/msg_text",
+    "ja": "そいつは、まさか……！\n――テメエ、精霊術師か！",
+    "en": "That thing… It can’t be! You’re a spirit arts user?!"
+  },
+  {
+    "id": "section/1014/line/62/option/0/msg_quote",
+    "ja": "へ？　その猫、どっから出てきたの？\nつーか、今の、その猫が喋ったのか？",
+    "en": "Huh? Where’d that cat come from? Wait, was that the CAT talking just now?"
+  },
+  {
+    "id": "section/1014/line/62/option/0/msg_quote_subject",
+    "ja": "小猫を見て",
+    "en": "Look at the kitten"
+  },
+  {
+    "id": "section/1014/line/62/option/1/msg_quote",
+    "ja": "え？　こいつらなんでビビッてんの？\nもしかして、その猫ってすげぇヤバいの？",
+    "en": "Huh? Why are these guys freaking out? Is that cat seriously dangerous or something?"
+  },
+  {
+    "id": "section/1014/line/62/option/1/msg_quote_subject",
+    "ja": "チンピラを見て",
+    "en": "Look at the thugs"
+  },
+  {
+    "id": "section/1014/line/63/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/63/msg_text",
+    "ja": "この子はすごーく強い精霊なの。\nあなたも、あんまり見くびらないで",
+    "en": "He’s a reeeally strong spirit. You shouldn’t underestimate him, either."
+  },
+  {
+    "id": "section/1014/line/64/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/64/msg_text",
+    "ja": "……あなたたち、\n今すぐ引き下がるなら追わないわ。\nすぐ決断して。急いでるの",
+    "en": "…If you leave right now, I won’t come after you. Make up your minds. I’m in a hurry."
+  },
+  {
+    "id": "section/1014/line/65/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1014/line/65/msg_text",
+    "ja": "クソアマ。次に会ったときは\nただじゃおかねえからな！",
+    "en": "You bitch. Next time I see you, you’re gonna pay!"
+  },
+  {
+    "id": "section/1014/line/66/msg_character",
+    "ja": "喋る小猫",
+    "en": "Talking Kitten"
+  },
+  {
+    "id": "section/1014/line/66/msg_text",
+    "ja": "この子に何かしたら、末代まで祟るよ？\nその場合、君が末代なんだけど",
+    "en": "Lay a finger on my girl and I’ll curse your family down to the last generation, okay? That’d be you, by the way."
+  },
+  {
+    "id": "section/1014/line/67/msg_character",
+    "ja": "チンピラ三人",
+    "en": "Three Thugs"
+  },
+  {
+    "id": "section/1014/line/67/msg_text",
+    "ja": "ひぃ……！\nお、覚えてやがれーっ！！",
+    "en": "Eek…! Y-you haven’t heard the last of us!"
+  },
+  {
+    "id": "section/1014/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/68/msg_text",
+    "ja": "助かった。ありが……",
+    "en": "You saved me. Thank—"
+  },
+  {
+    "id": "section/1014/line/69/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/69/msg_text",
+    "ja": "動かないで。\nあなた、あの人たちの関係者？",
+    "en": "Don’t move. Are you with those men?"
+  },
+  {
+    "id": "section/1014/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/70/msg_text",
+    "ja": "う…",
+    "en": "Uh…"
+  },
+  {
+    "id": "section/1014/line/71/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/71/msg_text",
+    "ja": "ほら、やましいことがあるから\n目を逸らしたんだわ。\n私の目に狂いはないみたいね",
+    "en": "See? You looked away because you have something to hide. Looks like I was right about you."
+  },
+  {
+    "id": "section/1014/line/71/option/0/msg_quote",
+    "ja": "え！？　違うって、これは……！",
+    "en": "Huh?! No, you’ve got it wrong! I was just…!"
+  },
+  {
+    "id": "section/1014/line/71/option/0/msg_quote_subject",
+    "ja": "しどろもどろに",
+    "en": "Stammer a denial"
+  },
+  {
+    "id": "section/1014/line/71/option/1/msg_quote",
+    "ja": "え！？　いや、これは、\n美少女を目の前にした男の子の\n当然の反応と言うか……",
+    "en": "Huh?! No, it’s just, well… Any guy would react that way in front of a beautiful girl…"
+  },
+  {
+    "id": "section/1014/line/71/option/1/msg_quote_subject",
+    "ja": "言い訳を考える",
+    "en": "Think of an excuse"
+  },
+  {
+    "id": "section/1014/line/72/msg_character",
+    "ja": "喋る小猫",
+    "en": "Talking Kitten"
+  },
+  {
+    "id": "section/1014/line/72/msg_text",
+    "ja": "うん、うちの娘の可愛さがわかるとは\n君の目も確かだね",
+    "en": "Mm-hmm. You can tell how cute my little girl is. You’ve got a good eye, too."
+  },
+  {
+    "id": "section/1014/line/73/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/73/msg_text",
+    "ja": "パックは黙ってるの",
+    "en": "Quiet, Puck."
+  },
+  {
+    "id": "section/1014/line/74/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/74/msg_text",
+    "ja": "あなた、私から徽章を盗んだ子を\n知ってるでしょ？",
+    "en": "You know the girl who stole my insignia, don’t you?"
+  },
+  {
+    "id": "section/1014/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/75/msg_text",
+    "ja": "いや、悪いけど全然全くこれっぽっちも\n知らない",
+    "en": "Sorry, but I don’t know her at all. Not even a teensy little bit."
+  },
+  {
+    "id": "section/1014/line/76/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/76/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/1014/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/77/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/1014/line/78/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/78/msg_text",
+    "ja": "……え、やだ、嘘？\nまさか、本当にただ回り道しちゃった\nだけ……？",
+    "en": "…Oh, no. Really? Don’t tell me I actually just went out of my way for nothing…?"
+  },
+  {
+    "id": "section/1014/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/79/msg_text",
+    "ja": "助けてくれてありがとう。\n何かお礼すべきなんだろうけど……\n急いでるんだろ？",
+    "en": "Thanks for saving me. I should do something to thank you, but… You’re in a hurry, right?"
+  },
+  {
+    "id": "section/1014/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/80/msg_text",
+    "ja": "早く犯人を追いかけた方が、いい……",
+    "en": "You’d better go after the thief before she gets away…"
+  },
+  {
+    "id": "section/1014/line/81/msg_character",
+    "ja": "喋る小猫",
+    "en": "Talking Kitten"
+  },
+  {
+    "id": "section/1014/line/81/msg_text",
+    "ja": "あー、無理して立つから……",
+    "en": "Ah, that’s what happens when you force yourself to stand…"
+  },
+  {
+    "id": "section/1014/line/82/msg_character",
+    "ja": "喋る小猫",
+    "en": "Talking Kitten"
+  },
+  {
+    "id": "section/1014/line/82/msg_text",
+    "ja": "……どうしよっか？",
+    "en": "…What should we do?"
+  },
+  {
+    "id": "section/1014/line/83/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/83/msg_text",
+    "ja": "関係、ないでしょ。\n死ぬほどじゃないもの。\n放っておくわよ",
+    "en": "He’s got nothing to do with us. His injuries won’t kill him. I’m leaving him here."
+  },
+  {
+    "id": "section/1014/line/84/msg_character",
+    "ja": "喋る小猫",
+    "en": "Talking Kitten"
+  },
+  {
+    "id": "section/1014/line/84/msg_text",
+    "ja": "ホントに？",
+    "en": "Really?"
+  },
+  {
+    "id": "section/1014/line/85/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/85/msg_text",
+    "ja": "ホントに！",
+    "en": "Really!"
+  },
+  {
+    "id": "section/1014/line/86/msg_character",
+    "ja": "喋る小猫",
+    "en": "Talking Kitten"
+  },
+  {
+    "id": "section/1014/line/86/msg_text",
+    "ja": "そんなこと言って助けるんじゃない？",
+    "en": "You say that, but aren’t you going to help him anyway?"
+  },
+  {
+    "id": "section/1014/line/87/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/87/msg_text",
+    "ja": "助けない！\n絶対の絶対、助けたりなんか\nしないんだからっ！！",
+    "en": "I am not! I absolutely, positively refuse to help him!!"
+  },
+  {
+    "id": "section/1014/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/88/msg_text",
+    "ja": "（……怒った顔もすんげぇ可愛いな。\n　さすが異世界ファンタジー……）",
+    "en": "(…Man, she’s cute even when she’s mad. Now that’s an otherworld fantasy for you…)"
+  },
+  {
+    "id": "section/1014/line/89/msg_character",
+    "ja": "喋る小猫",
+    "en": "Talking Kitten"
+  },
+  {
+    "id": "section/1014/line/89/msg_text",
+    "ja": "うん、今のは男の子的な反応ってだけで、\n邪悪な感じはゼロだったね",
+    "en": "Mm-hmm. That was just a boy being a boy. I didn’t sense the slightest malice in it."
+  },
+  {
+    "id": "section/1014/line/90/msg_character",
+    "ja": "喋る小猫",
+    "en": "Talking Kitten"
+  },
+  {
+    "id": "section/1014/line/90/msg_text",
+    "ja": "あんまり期待を込めて見られると、\nなんだね。照れちゃう",
+    "en": "Gosh, when you look at me with those big, expectant eyes… Well, I get a little shy."
+  },
+  {
+    "id": "section/1014/line/91/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/91/msg_text",
+    "ja": "まだ続けるの？\n倒れてる子を連れて退散して！",
+    "en": "You still want to fight? Take your friend off the ground and go!"
+  },
+  {
+    "id": "section/1014/scene/3/name",
+    "ja": "魔法と精霊[♪]",
+    "en": "Magic and Spirits[♪]"
+  },
+  {
+    "id": "section/1014/scene/3/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

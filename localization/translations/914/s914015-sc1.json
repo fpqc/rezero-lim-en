@@ -1,0 +1,977 @@
+[
+  {
+    "id": "section/914015/line/1/msg_text",
+    "ja": "――ホーシン商会の瀑布の家にやってきたス\nバルたちを出迎えたのは、『最優』の騎士ユ\nリウスだった。",
+    "en": "Subaru and his friends arrive at the Hoshin Company's waterfall hut, where Julius, the Finest Knight, greets them."
+  },
+  {
+    "id": "section/914015/line/10/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/10/msg_text",
+    "ja": "ユリウス、今は瀑布の家の店員なんやから\nお客様に失礼があったらあかんよ",
+    "en": "Julius, you're serving at the waterfall hut right now. Don't be rude to the customers."
+  },
+  {
+    "id": "section/914015/line/11/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/11/msg_text",
+    "ja": "大変失礼しました。お席にご案内します",
+    "en": "My sincerest apologies. Allow me to show you to your table."
+  },
+  {
+    "id": "section/914015/line/12/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914015/line/12/msg_text",
+    "ja": "この場に騎士ユリウスがいるのは\nともかく、なぜ店員を？",
+    "en": "It's one thing for Sir Julius to be here, but why is he waiting tables?"
+  },
+  {
+    "id": "section/914015/line/13/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/13/msg_text",
+    "ja": "ウチが瀑布の家の仕事を始めたら\n自分だけ見てるわけにもいかんからって",
+    "en": "When I started working at the hut, he said he couldn't just stand around watching."
+  },
+  {
+    "id": "section/914015/line/14/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/14/msg_text",
+    "ja": "ちなみに、騎士服のままなのはユリウスに\n合う制服がなかったからや。大瀑布では\nちょおっと暑苦しいかもしれんけど、堪忍な",
+    "en": "He's still in his knight's clothes because none of the uniforms fit. Forgive him if he looks a wee bit stuffy for the Great Waterfall."
+  },
+  {
+    "id": "section/914015/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/15/msg_text",
+    "ja": "堪忍も何も、逆にあいつのウェイター姿見て\n喜ぶ奴なんてどこにいるんだよ",
+    "en": "Forgive what? Who'd be happy to see him dressed up as a waiter anyway?"
+  },
+  {
+    "id": "section/914015/line/16/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/914015/line/16/msg_text",
+    "ja": "いく場所にいけば\n需要はあると思うけどねえ",
+    "en": "I imagine there's a market for it in the right places."
+  },
+  {
+    "id": "section/914015/line/17/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/17/msg_text",
+    "ja": "ご注文がお決まりの頃にまたお呼びください。",
+    "en": "Please call me when you're ready to order."
+  },
+  {
+    "id": "section/914015/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/18/msg_text",
+    "ja": "つか、結構楽しんでるだろお前！",
+    "en": "You're getting a real kick out of this, aren't you?!"
+  },
+  {
+    "id": "section/914015/line/19/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/19/msg_text",
+    "ja": "いかなる職務も前向きに取り組むことを\n旨としております、お客様",
+    "en": "I make it a point to approach every duty with enthusiasm, sir."
+  },
+  {
+    "id": "section/914015/line/2/msg_text",
+    "ja": "――ホーシン商会の瀑布の家・昼",
+    "en": "The Hoshin Company's waterfall hut, daytime"
+  },
+  {
+    "id": "section/914015/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/20/msg_text",
+    "ja": "気持ち悪いので\nいつも通りにしてくれませんかね！",
+    "en": "It's creeping me out, so could you please talk normally?!"
+  },
+  {
+    "id": "section/914015/line/20987/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/20987/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/914015/line/21/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/21/msg_text",
+    "ja": "ああ、ナツキくんたちがええなら、いつもの\nしゃべり方でええよ。お客様第一の精神で！",
+    "en": "If that's what Mr. Natsuki and his friends want, talk as you usually do. The customer's always first!"
+  },
+  {
+    "id": "section/914015/line/22/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/22/msg_text",
+    "ja": "あと、料理はここからここまで\n一通り持ってきてな。ウチの自信作を\nエミリアさんたちに食べてもらいたいんよ",
+    "en": "And bring a bit of everything from here to here. I want Emilia and her friends to taste the things I'm proudest of."
+  },
+  {
+    "id": "section/914015/line/23/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/23/msg_text",
+    "ja": "かしこまりました",
+    "en": "Certainly."
+  },
+  {
+    "id": "section/914015/line/24/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914015/line/24/msg_text",
+    "ja": "せっかくなら、\nユリウスも一緒に食べましょう？",
+    "en": "Why don't you eat with us, Julius?"
+  },
+  {
+    "id": "section/914015/line/25/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/25/msg_text",
+    "ja": "せやね。知らない間柄ってわけやないんやし\n給仕の真似事はここまでにしよか",
+    "en": "Good idea. We know one another, after all. Let's leave off playing waiter now."
+  },
+  {
+    "id": "section/914015/line/26/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/26/msg_text",
+    "ja": "真似事とは……確かに、彼に対する接客には\n不手際があったやもしれません。私なりに\n真剣に取り組んでいたつもりだったのですが",
+    "en": "Playing...? Perhaps my service to him was lacking. I believed I was taking the work seriously in my own way."
+  },
+  {
+    "id": "section/914015/line/27/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/27/msg_text",
+    "ja": "真剣すぎるんよ。ユリウスがきちっと\nやりすぎて、他の従業員のみんなが\nぎこちなくなってるやないの",
+    "en": "Too seriously. You're so proper about it that all the other staff are starting to stiffen up."
+  },
+  {
+    "id": "section/914015/line/28/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/28/msg_text",
+    "ja": "それは\nなるほど……盲点でした",
+    "en": "I see... I'd failed to consider that."
+  },
+  {
+    "id": "section/914015/line/29/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/29/msg_text",
+    "ja": "商人ゆうんは数字以外の部分では\nあそび――余裕が必要なんよ",
+    "en": "A merchant needs a bit of room to play, of course, everywhere except in the figures."
+  },
+  {
+    "id": "section/914015/line/29712/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/29712/msg_text",
+    "ja": "な――！",
+    "en": "Wha—!"
+  },
+  {
+    "id": "section/914015/line/3/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/3/msg_text",
+    "ja": "いらっしゃいませ、",
+    "en": "Welcome..."
+  },
+  {
+    "id": "section/914015/line/30/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/30/msg_text",
+    "ja": "お客さんが身構えてしまうような堅苦しさは\n瀑布の家にはいらんやろ",
+    "en": "The waterfall hut doesn't need formality that'll put the customers on edge."
+  },
+  {
+    "id": "section/914015/line/31/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/31/msg_text",
+    "ja": "慧眼、痛み入ります",
+    "en": "I am indebted to you for your keen insight."
+  },
+  {
+    "id": "section/914015/line/32/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/32/msg_text",
+    "ja": "そういうところや。まだまだユリウスには\n瀑布の家の店員は任せられんな",
+    "en": "That's exactly what I mean. You're still a ways off from being fit to serve in the waterfall hut, Julius."
+  },
+  {
+    "id": "section/914015/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/33/msg_text",
+    "ja": "――へへ、\nあいつアナスタシアさんに注意されてるぜ",
+    "en": "Heh heh. He's getting lectured by Anastasia."
+  },
+  {
+    "id": "section/914015/line/34/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914015/line/34/msg_text",
+    "ja": "逆にバルスには騎士ユリウスの\n爪の垢を煎じて飲ませたいくらいね",
+    "en": "And there's so much you could learn from Sir Julius, Barusu. I'd brew you a tea from the dirt under his nails if it would make a difference."
+  },
+  {
+    "id": "section/914015/line/35/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914015/line/35/msg_text",
+    "ja": "でしたら、スバルくんの爪の垢は\nレムが煎じて飲みます！",
+    "en": "In that case, Rem will drink tea made from the dirt under Subaru's nails!"
+  },
+  {
+    "id": "section/914015/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/36/msg_text",
+    "ja": "俺は飲まねぇからレムも飲むな！",
+    "en": "I'm not drinking it, and neither are you, Rem!"
+  },
+  {
+    "id": "section/914015/line/37/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/37/msg_text",
+    "ja": "そうそう、こういうところや",
+    "en": "Yes, that right there. That's what I mean."
+  },
+  {
+    "id": "section/914015/line/38/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/38/msg_text",
+    "ja": "――どうやら、一朝一夕で\n私が身に付けるのは困難なようです",
+    "en": "It seems I won't acquire that knack overnight."
+  },
+  {
+    "id": "section/914015/line/39/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/39/msg_text",
+    "ja": "この注文を厨房に伝えたら、瀑布の家の\n店員の任務は辞することといたします",
+    "en": "Once I take this order to the kitchen, I'll resign from my duties at the waterfall hut."
+  },
+  {
+    "id": "section/914015/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/4/msg_text",
+    "ja": "――げっ！",
+    "en": "Gah!"
+  },
+  {
+    "id": "section/914015/line/40/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914015/line/40/msg_text",
+    "ja": "落ち込まないで。そういうところが\nユリウスの素敵なところだって、私は思うわ",
+    "en": "Don't be discouraged. I think that's one of the things that's lovely about you, Julius."
+  },
+  {
+    "id": "section/914015/line/41/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/41/msg_text",
+    "ja": "――――ありがとうございます",
+    "en": "...Thank you very much."
+  },
+  {
+    "id": "section/914015/line/42/msg_text",
+    "ja": "ほどなくして、スバルたちのテーブルに\nアナスタシアが考案した数々のメニューが\n並んだ。",
+    "en": "Before long, the table was full of dishes Anastasia had come up with."
+  },
+  {
+    "id": "section/914015/line/43/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/43/msg_text",
+    "ja": "かき氷にオクタヤキ、焼きペグヤン、\nそしてこれがウチの自信作。瀑布の幸を\nふんだんに盛り込んだダイスキヤキや！",
+    "en": "Shaved ice, octayaki, fried Peg-yan, and my personal favorite, daisukiyaki packed with the Great Waterfall's bounty!"
+  },
+  {
+    "id": "section/914015/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/44/msg_text",
+    "ja": "かき氷にオクタヤキはまぁいいとして……",
+    "en": "Well, shaved ice and octayaki are one thing, but..."
+  },
+  {
+    "id": "section/914015/line/45/msg_text",
+    "ja": "スバルの知識に照らし合わせるならば、\n焼きペグヤンは焼きそば。\nダイスキヤキはお好み焼きだ。",
+    "en": "As far as Subaru could tell, fried Peg-yan was yakisoba, and daisukiyaki was okonomiyaki."
+  },
+  {
+    "id": "section/914015/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/46/msg_text",
+    "ja": "ダイスキヤキはともかく……ペグヤン……？",
+    "en": "I can see where daisukiyaki came from, but Peg-yan...?"
+  },
+  {
+    "id": "section/914015/line/47/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/47/msg_text",
+    "ja": "ナツキくん、何難しい顔してるん？\n苦手なものとかあった？",
+    "en": "What's that serious look for, Mr. Natsuki? Something you don't like?"
+  },
+  {
+    "id": "section/914015/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/48/msg_text",
+    "ja": "ああいや、異文化交流を堪能してたとこ！\nそれにしてもこのオクタヤキはうめぇなぁ！",
+    "en": "Oh, no, I'm just enjoying the cultural exchange! This octayaki is fantastic!"
+  },
+  {
+    "id": "section/914015/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/49/msg_text",
+    "ja": "オッチャンには悪いけど、一口食べて\nものが違うのが俺の舌でもはっきりわかるわ",
+    "en": "Sorry, pops, but even I can taste the difference after just one bite."
+  },
+  {
+    "id": "section/914015/line/5/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914015/line/5/msg_text",
+    "ja": "あら、ユリウス。久しぶりね",
+    "en": "Oh, Julius. It's been a while."
+  },
+  {
+    "id": "section/914015/line/50/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914015/line/50/msg_text",
+    "ja": "このダイスキヤキもすごーくおいしい！",
+    "en": "The daisukiyaki is reeally good, too!"
+  },
+  {
+    "id": "section/914015/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/51/msg_text",
+    "ja": "確かに！　アナスタシアさんが\n自信作って言うだけのことはあるわ",
+    "en": "Definitely! I can see why you're so proud of it, Anastasia."
+  },
+  {
+    "id": "section/914015/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/52/msg_text",
+    "ja": "これならいくらでもいけるな！",
+    "en": "I could eat this all day!"
+  },
+  {
+    "id": "section/914015/line/53/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914015/line/53/msg_text",
+    "ja": "スバルくんがあんな笑顔に……！\n姉様、なんとかこの味を\nお屋敷でも再現できないでしょうか？",
+    "en": "Look at Subaru smiling...! Sister, do you think we could recreate it at the mansion somehow?"
+  },
+  {
+    "id": "section/914015/line/54/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914015/line/54/msg_text",
+    "ja": "さすがに一筋縄ではいかないわね。\n焼き加減は何度か試してみれば\n真似できるかもしれないけれど、",
+    "en": "It won't be that easy. We could get the cooking right with a few tries, perhaps..."
+  },
+  {
+    "id": "section/914015/line/55/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914015/line/55/msg_text",
+    "ja": "この上にかかっているタレに\n何か秘密がありそうね",
+    "en": "...but the sauce on top seems to have a secret to it."
+  },
+  {
+    "id": "section/914015/line/56/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/56/msg_text",
+    "ja": "さすがラムさん、鋭いわぁ。\nこのダイスキヤキの上にかかってるんは\n瀑布の家を始めるに当たって、",
+    "en": "Sharp as ever, Ram. The sauce on the daisukiyaki..."
+  },
+  {
+    "id": "section/914015/line/57/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/57/msg_text",
+    "ja": "ホーシン商会の調理班が開発した\n秘伝のタレや。そう簡単に\n味を盗むことはできへんよ",
+    "en": "...is a secret recipe the Hoshin Company's cooks developed when we opened the hut. You won't steal that flavor so easily."
+  },
+  {
+    "id": "section/914015/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/58/msg_text",
+    "ja": "だけど、このダイスキヤキ……\nなんかひと味足りなくねぇか？",
+    "en": "Still, isn't there something missing from this daisukiyaki?"
+  },
+  {
+    "id": "section/914015/line/59/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/59/msg_text",
+    "ja": "なんやて？",
+    "en": "What's that now?"
+  },
+  {
+    "id": "section/914015/line/6/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/6/msg_text",
+    "ja": "これはエミリア様、\nご無沙汰しておりました。\nご壮健でいらっしゃるようで何よりです",
+    "en": "Lady Emilia. It has indeed been some time. I'm delighted to see you in good health."
+  },
+  {
+    "id": "section/914015/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/60/msg_text",
+    "ja": "このダイスキヤキを、もっとおいしくできる\nものを持ってるって言ったら、どうする？",
+    "en": "What would you say if I told you I have something that'll make it even better?"
+  },
+  {
+    "id": "section/914015/line/61/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/61/msg_text",
+    "ja": "なんやナツキくん、えらい自信満々やなぁ。\nそない出来すぎた話、よっぽど迂闊な\n商人でもなきゃ飛びついたりせえへんよ",
+    "en": "Well, aren't you confident, Mr. Natsuki? A merchant would have to be mighty careless to leap at a deal that sounds that good."
+  },
+  {
+    "id": "section/914015/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/62/msg_text",
+    "ja": "だが、あるんだ――",
+    "en": "Well, I do have it."
+  },
+  {
+    "id": "section/914015/line/63/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/63/msg_text",
+    "ja": "ヘえ……なら、今ここで\n試すこともできるって話でええんかな？",
+    "en": "Oh? So you're saying you can prove it right here, right now?"
+  },
+  {
+    "id": "section/914015/line/64/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/64/msg_text",
+    "ja": "それでナツキくんの見立てに\n間違いなしってことなら、\nウチもこの秘伝のタレの調合を教えたげるよ",
+    "en": "If you're right, I'll even tell you how to make the secret sauce."
+  },
+  {
+    "id": "section/914015/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/65/msg_text",
+    "ja": "へっへっへ……言質を取ったぜ。\nレム、あいつを出してくれ！",
+    "en": "Heh heh heh... I'll hold you to that. Rem, bring it out!"
+  },
+  {
+    "id": "section/914015/line/66/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914015/line/66/msg_text",
+    "ja": "あいつ……ハッ！？\nアレのことですね！！",
+    "en": "It? Gasp! You mean that!!"
+  },
+  {
+    "id": "section/914015/line/67/msg_text",
+    "ja": "レムが荷物の中から小瓶を取り出して\nスバルに託す。",
+    "en": "Rem took a small jar out of their belongings and entrusted it to Subaru."
+  },
+  {
+    "id": "section/914015/line/68/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/68/msg_text",
+    "ja": "それは――",
+    "en": "What is that...?"
+  },
+  {
+    "id": "section/914015/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/69/msg_text",
+    "ja": "――マヨネーズだ",
+    "en": "Mayonnaise."
+  },
+  {
+    "id": "section/914015/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/7/msg_text",
+    "ja": "なんでお前がここにいるんだよ――！",
+    "en": "What are you doing here?!"
+  },
+  {
+    "id": "section/914015/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/70/msg_text",
+    "ja": "メイザース邸で今最もホットな調味料だぜ！",
+    "en": "The hottest condiment at the Mathers mansion!"
+  },
+  {
+    "id": "section/914015/line/71/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/71/msg_text",
+    "ja": "まよねーず……？　なんや、見たことも\n聞いたこともないようなシロモノやね",
+    "en": "May-on-naise...? Never seen or heard of anything like it."
+  },
+  {
+    "id": "section/914015/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/72/msg_text",
+    "ja": "そうかもしれないけどな。俺の地元じゃ、\nダイスキヤキとマヨネーズは\n切っても切れない関係なんだぜ！",
+    "en": "That may be, but where I'm from, daisukiyaki and mayonnaise go hand in hand!"
+  },
+  {
+    "id": "section/914015/line/73/msg_text",
+    "ja": "スバルは小瓶に入ったマヨネーズを、\nダイスキヤキの上に振りかけた。",
+    "en": "Subaru drizzled the mayonnaise from the little jar over the daisukiyaki."
+  },
+  {
+    "id": "section/914015/line/74/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/74/msg_text",
+    "ja": "マヨネーズの白と、タレの茶色が合わさって\n見た目はちょっと悪ぅなるなぁ",
+    "en": "The white mayonnaise mixing with that brown sauce does make it look a bit worse."
+  },
+  {
+    "id": "section/914015/line/75/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/75/msg_text",
+    "ja": "まずは、私が毒味をいたしましょう",
+    "en": "Allow me to taste it first to make sure it's safe."
+  },
+  {
+    "id": "section/914015/line/76/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/76/msg_text",
+    "ja": "これは――",
+    "en": "This is..."
+  },
+  {
+    "id": "section/914015/line/77/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/77/msg_text",
+    "ja": "どない？",
+    "en": "Well?"
+  },
+  {
+    "id": "section/914015/line/78/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/78/msg_text",
+    "ja": "驚きました。味はいささかくどくなりますが\n今までになかった酸味が加わって、\n味に奥行きが生まれています",
+    "en": "How surprising. It is somewhat richer, but the acidity it adds gives the flavor a depth it didn't have before."
+  },
+  {
+    "id": "section/914015/line/79/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/79/msg_text",
+    "ja": "へえ、そしたらウチも……",
+    "en": "Oh really? Then let me try..."
+  },
+  {
+    "id": "section/914015/line/8/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/8/msg_text",
+    "ja": "アナスタシア様がこの場にいるのだから、\n私がいても何らおかしくないと思うのだが",
+    "en": "Lady Anastasia is here. I fail to see why my presence should be in any way surprising."
+  },
+  {
+    "id": "section/914015/line/80/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/80/msg_text",
+    "ja": "もきゅもきゅ……",
+    "en": "Munch, munch..."
+  },
+  {
+    "id": "section/914015/line/81/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/81/msg_text",
+    "ja": "――ナツキくん、\nなんてもんを持ってきてくれたんや",
+    "en": "Mr. Natsuki, what in the world have you brought us?"
+  },
+  {
+    "id": "section/914015/line/82/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/82/msg_text",
+    "ja": "今までに食べたことないような深いコクと\n味わい……こんなんどこで見付けたん？",
+    "en": "I've never tasted anything that rich and full of flavor. Where'd you find it?"
+  },
+  {
+    "id": "section/914015/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/83/msg_text",
+    "ja": "それについては企業秘密ってことで",
+    "en": "Let's call that a trade secret."
+  },
+  {
+    "id": "section/914015/line/84/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/914015/line/84/msg_text",
+    "ja": "確かに、マヨネーズとダイスキヤキの\n相性の良さには目を見張るものがあるね",
+    "en": "Mayonnaise and daisukiyaki really are quite a pair."
+  },
+  {
+    "id": "section/914015/line/85/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914015/line/85/msg_text",
+    "ja": "パックったらいつの間に……\nでも、私も一口……",
+    "en": "When did you get a bite, Puck? Well, I'll try some too..."
+  },
+  {
+    "id": "section/914015/line/86/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914015/line/86/msg_text",
+    "ja": "――ホント、すごーくおいしい！",
+    "en": "Oh, it's reeally delicious!"
+  },
+  {
+    "id": "section/914015/line/87/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914015/line/87/msg_text",
+    "ja": "あのアナスタシア様を\n唸らせるだけのことはあるわね",
+    "en": "Small wonder it impressed Lady Anastasia."
+  },
+  {
+    "id": "section/914015/line/88/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914015/line/88/msg_text",
+    "ja": "――さすがスバルくんです！\nレムは感服しました！",
+    "en": "That's Subaru for you! Rem is amazed!"
+  },
+  {
+    "id": "section/914015/line/89/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/89/msg_text",
+    "ja": "実際にお客さんに出すときは、\nもう少しマヨネーズの量を抑えた方が\nええ気もするけど、これはウチの負けやわ",
+    "en": "I think I'd go a bit lighter on the mayonnaise for the customers, but you win this one."
+  },
+  {
+    "id": "section/914015/line/9/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914015/line/9/msg_text",
+    "ja": "その程度のことがわからないとは、私は\n君を高く買いかぶりすぎていただろうか？",
+    "en": "If you can't work out that much, perhaps I've thought too highly of you."
+  },
+  {
+    "id": "section/914015/line/90/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/90/msg_text",
+    "ja": "ううん、これだけのもんやと、ウチらの\n秘伝のタレはちょっと釣り合わんなぁ",
+    "en": "Hmm. A thing like this is worth a bit more than our secret sauce."
+  },
+  {
+    "id": "section/914015/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/91/msg_text",
+    "ja": "では、お代官様、マヨネーズの提供料は\n瀑布の家のダイスキヤキの売上のうち\nこれくらいで……",
+    "en": "Well, honorable magistrate, let's say I get about this much of the waterfall hut's daisukiyaki sales for supplying the mayonnaise..."
+  },
+  {
+    "id": "section/914015/line/92/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914015/line/92/msg_text",
+    "ja": "ふっふっふ、お主も悪やねえ……。\nあとでじっくり相談しよか",
+    "en": "Heh heh heh. You're quite the scoundrel yourself... Let's discuss it later at our leisure."
+  },
+  {
+    "id": "section/914015/line/93/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914015/line/93/msg_text",
+    "ja": "ほう、アナスタシア・ホーシンに\n商談を持ちかけるとは、ナツキ・スバルも\nなかなかに豪胆なところがあるな",
+    "en": "Oh? Proposing a business deal to Anastasia Hoshin. You're quite bold, Subaru Natsuki."
+  },
+  {
+    "id": "section/914015/line/94/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914015/line/94/msg_text",
+    "ja": "豪胆っていうか、命知らず？\n骨の一本くらいは拾ってあげたいけど、\nそれすらも残らにゃそうですよネ",
+    "en": "Bold or just reckless? I'd like to pick up a bone or two after you're done, but I doubt even those will be left, meow."
+  },
+  {
+    "id": "section/914015/line/95/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914015/line/95/msg_text",
+    "ja": "この声って――",
+    "en": "That voice..."
+  },
+  {
+    "id": "section/914015/line/96/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914015/line/96/msg_text",
+    "ja": "――奇偶だな。\nこんなところで会うとは思っていなかったぞ。",
+    "en": "What a coincidence. I didn't expect to meet you here."
+  },
+  {
+    "id": "section/914015/line/97/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914015/line/97/msg_text",
+    "ja": "クルシュさん！？",
+    "en": "Crusch?!"
+  },
+  {
+    "id": "section/914015/name",
+    "ja": "第3話　瀑布の家の『最優』",
+    "en": "Episode 3 · The Finest Knight at the Waterfall Hut"
+  },
+  {
+    "id": "section/914015/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/914015/summary",
+    "ja": "第3話　瀑布の家の『最優』",
+    "en": "Episode 3 · The Finest Knight at the Waterfall Hut"
+  }
+]

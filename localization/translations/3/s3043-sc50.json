@@ -1,0 +1,572 @@
+[
+  {
+    "id": "section/3043/line/1/msg_text",
+    "ja": "――脱獄計画を推し進めるスバルたち。いよ\nいよ、下水管までのトンネルが、完成する。",
+    "en": "Subaru and the others press ahead with the escape. At last, the tunnel to the sewer is finished."
+  },
+  {
+    "id": "section/3043/line/10/msg_text",
+    "ja": "――ギルモア監獄の廊下・昼",
+    "en": "—Gilmore Prison corridor, daytime"
+  },
+  {
+    "id": "section/3043/line/11/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/11/msg_text",
+    "ja": "それで？\n奴らの妙な踊りの狙いはわかったのか？",
+    "en": "Well? Have you found out what that odd dance of theirs is for?"
+  },
+  {
+    "id": "section/3043/line/12/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3043/line/12/msg_text",
+    "ja": "い、いえ、それが全く不明で。\n囚人たちに聞いても、\n新しい習慣を始めたとの一点張りでして……",
+    "en": "N-no, sir. No idea. We’ve asked the prisoners and they all say it’s a new routine they’ve taken up…"
+  },
+  {
+    "id": "section/3043/line/13/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3043/line/13/msg_text",
+    "ja": "仕切ってるのは、あの新入り……。\n例の459番のようなのですが",
+    "en": "It seems to be that newcomer leading it. Number 459."
+  },
+  {
+    "id": "section/3043/line/14/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/14/msg_text",
+    "ja": "459番か……。\n231番と同房に放り込まれて、\n大人しくしているかと思えば妙な男だ",
+    "en": "Number 459… I expected him to keep quiet once we put him in with 231. A strange fellow."
+  },
+  {
+    "id": "section/3043/line/15/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/15/msg_text",
+    "ja": "気に入らんな",
+    "en": "I don’t like it."
+  },
+  {
+    "id": "section/3043/line/16/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3043/line/16/msg_text",
+    "ja": "では、理由をつけてやめさせますか？",
+    "en": "Shall we find an excuse to put a stop to it, then?"
+  },
+  {
+    "id": "section/3043/line/17/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/17/msg_text",
+    "ja": "――。いや、放っておけ。\nどうせ、あと数日で計画は実行される。\nその前に囚人共を警戒させたくない",
+    "en": "—No. Leave them to it. In a few days we put our plan into action. I don’t want the prisoners getting wary before then."
+  },
+  {
+    "id": "section/3043/line/18/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/18/msg_text",
+    "ja": "奴らには遊ばせておけ。\n数日後、自分たちが死ぬとも知らない\n哀れな犯罪者共をな",
+    "en": "Let the poor criminals have their fun. They don’t know they’ll all be dead in a few days."
+  },
+  {
+    "id": "section/3043/line/19/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3043/line/19/msg_text",
+    "ja": "はっ！　了解しました",
+    "en": "Yes, sir! Understood."
+  },
+  {
+    "id": "section/3043/line/2/msg_text",
+    "ja": "――ギルモア監獄の運動場・昼",
+    "en": "—Gilmore Prison yard, daytime"
+  },
+  {
+    "id": "section/3043/line/20/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/20/msg_text",
+    "ja": "それにしても、459番め。\n冤罪を訴え続けられては面倒だと\n思っていたが、とんだ腑抜けだったな",
+    "en": "Still, that Number 459. I thought it’d be a nuisance if he kept insisting he was innocent, but he’s turned out to be spineless."
+  },
+  {
+    "id": "section/3043/line/21/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3043/line/21/msg_text",
+    "ja": "まぁ、その方が幸せか……。\nいくら抗おうと、生きてこの監獄を\n出ることはできんのだからな……",
+    "en": "Perhaps he’s happier that way. No matter how much he fights, he won’t leave this prison alive…"
+  },
+  {
+    "id": "section/3043/line/22/msg_text",
+    "ja": "――ギルモア監獄の運動場・昼",
+    "en": "—Gilmore Prison yard, daytime"
+  },
+  {
+    "id": "section/3043/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/23/msg_text",
+    "ja": "――腕を上げて、ビクトリー！",
+    "en": "—Arms up, and victory!"
+  },
+  {
+    "id": "section/3043/line/24/msg_character",
+    "ja": "囚人たち",
+    "en": "Prisoners"
+  },
+  {
+    "id": "section/3043/line/24/msg_text",
+    "ja": "ビクトリ――ッ！！",
+    "en": "Victoryyy!!"
+  },
+  {
+    "id": "section/3043/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/25/msg_text",
+    "ja": "うしうし、みんなありがとよー！",
+    "en": "Yeah, that’s it! Thanks, everybody!"
+  },
+  {
+    "id": "section/3043/line/26/msg_text",
+    "ja": "ラジオ体操を終えたスバルは、\n囚人たちと笑顔でハイタッチを交わす。",
+    "en": "After the radio calisthenics, Subaru smiled and traded high fives with the prisoners."
+  },
+  {
+    "id": "section/3043/line/27/msg_text",
+    "ja": "そのとき、こっそりと仲間たちに\nスバル謹製の牢の合鍵を手渡していた。",
+    "en": "As he did, he slipped his homemade copies of the cell keys to his friends."
+  },
+  {
+    "id": "section/3043/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/28/msg_text",
+    "ja": "オットー、お前とも。\nウェーイ！",
+    "en": "You too, Otto. Yeah!"
+  },
+  {
+    "id": "section/3043/line/29/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/29/msg_text",
+    "ja": "う、うぇーい……って、\n別にこんなノリ必要ないですよねえ！？",
+    "en": "Y-yeah… Wait, we don’t have to put on this much of a show, do we?!"
+  },
+  {
+    "id": "section/3043/line/3/msg_text",
+    "ja": "――脱獄計画が、\n少しずつ、着実に進行していく",
+    "en": "Little by little, the escape plan moved forward."
+  },
+  {
+    "id": "section/3043/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/30/msg_text",
+    "ja": "馬鹿言えよ。\nどこが計画の穴になるかわからねぇんだ。\nちゃんとパリピな囚人を演じとけ",
+    "en": "Don’t be stupid. We don’t know what might give the plan away. Play the part of a prisoner who’s here to party."
+  },
+  {
+    "id": "section/3043/line/31/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/31/msg_text",
+    "ja": "その、パリピがよくわからないんですが、\nあえてそれを選んだ意味は？",
+    "en": "I don’t really know what that means. Is there a reason you picked that particular role?"
+  },
+  {
+    "id": "section/3043/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/32/msg_text",
+    "ja": "パリピは今を満喫する人種だからな。\nそれが脱獄を企ててるなんて、\nまさか看守たちも思いもよらねぇだろうよ",
+    "en": "Party people live for the moment. It’ll never occur to the guards that they’re planning to escape."
+  },
+  {
+    "id": "section/3043/line/33/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/33/msg_text",
+    "ja": "それはパリピを過信しすぎでは……",
+    "en": "I think you put too much faith in party people…"
+  },
+  {
+    "id": "section/3043/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/34/msg_text",
+    "ja": "それより、合鍵だ。\nちゃんと受け取って、なくすなよ。\n強度が不安だから、一回しか使えねぇぞ",
+    "en": "Anyway, the spare key. Make sure you take it and don’t lose it. I don’t know how strong it is, so it’s good for one use."
+  },
+  {
+    "id": "section/3043/line/35/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/35/msg_text",
+    "ja": "ええ、確かに。\n……それにしても、器用ですね",
+    "en": "Right, I have it. …You really are good with your hands."
+  },
+  {
+    "id": "section/3043/line/36/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/36/msg_text",
+    "ja": "鍵の実物と比べると、\nそっくりすぎて怖いですよ",
+    "en": "It looks so much like the real key, it’s uncanny."
+  },
+  {
+    "id": "section/3043/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/37/msg_text",
+    "ja": "型を取ったんだから、似てて当然だろ。\nゼロからこねたわけじゃないんだから、\nそんなごちゃごちゃ言うない",
+    "en": "Of course it does. It came out of a mold. I didn’t shape it from scratch, so quit making a fuss about it."
+  },
+  {
+    "id": "section/3043/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/38/msg_text",
+    "ja": "それより……",
+    "en": "More importantly…"
+  },
+  {
+    "id": "section/3043/line/39/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/39/msg_text",
+    "ja": "脱獄用の穴、ですね。\n何とか、ギリギリ間に合わせました",
+    "en": "The escape tunnel, you mean. We got it done just in time."
+  },
+  {
+    "id": "section/3043/line/4/msg_text",
+    "ja": "残された期間は短く、時間は無駄にできな\nい。一日、二日と徐々に徐々に時間は過ぎて\nいき――、",
+    "en": "They were running out of time and couldn’t afford to waste a second. One day passed, then another…"
+  },
+  {
+    "id": "section/3043/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/40/msg_text",
+    "ja": "……お前、実はこっそり、\n動物に協力させて掘らせたりしてたろ",
+    "en": "…You had some animals secretly do a bit of the digging, didn’t you?"
+  },
+  {
+    "id": "section/3043/line/41/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/41/msg_text",
+    "ja": "ぎくっ！\nな、何のことですか？",
+    "en": "Ah! Wh-what are you talking about?"
+  },
+  {
+    "id": "section/3043/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/42/msg_text",
+    "ja": "隠し事に向かない奴だな……。\n別に怒ったりしねぇよ。つーか、むしろ、\nお前の方が自慢していいことだろ",
+    "en": "You’re terrible at keeping secrets… I’m not mad. You should be bragging about it, if anything."
+  },
+  {
+    "id": "section/3043/line/43/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/43/msg_text",
+    "ja": "……僕の勝手な心配性ですからね。\nそれに、わざわざ手柄をひけらかすのって\n格好悪いじゃないですか",
+    "en": "…That’s just me worrying too much. Besides, going out of your way to boast about what you’ve done is hardly a good look."
+  },
+  {
+    "id": "section/3043/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/44/msg_text",
+    "ja": "そうか？　俺はやったこと褒められたいし、\nすげぇことやった奴はすげぇことやったって\n胸張っててほしいと思うけどな",
+    "en": "You think? I like getting praised, and I think someone who did something amazing ought to feel proud of it."
+  },
+  {
+    "id": "section/3043/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/45/msg_text",
+    "ja": "あれ、なんか変なこと言った？",
+    "en": "Huh? Did I say something weird?"
+  },
+  {
+    "id": "section/3043/line/46/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/46/msg_text",
+    "ja": "……いえ、変ってほどでは。\nただ、加護持ちはどうしても色々、\n普通の人とは勝手が違うものですから",
+    "en": "…No, not weird exactly. It’s just that things work a little differently for people who have Divine Protections."
+  },
+  {
+    "id": "section/3043/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/47/msg_text",
+    "ja": "特別な力があるなんて、\n便利だと思うけど……は！",
+    "en": "A special power sounds handy to me, though… Ah!"
+  },
+  {
+    "id": "section/3043/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/48/msg_text",
+    "ja": "いや、そんなことないな！\n全然！　特別な力があるからって、\nそれが何でもすげぇわけじゃねぇわ！",
+    "en": "Actually, no! Not at all! Having a special power doesn’t automatically make it a wonderful thing!"
+  },
+  {
+    "id": "section/3043/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/49/msg_text",
+    "ja": "だから、それをいい感じに使いこなせる\nお前はすげぇと思うぜ！　尊敬する！",
+    "en": "That’s why I think it’s amazing that you know how to make yours work for you, Otto! I respect that!"
+  },
+  {
+    "id": "section/3043/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/5/msg_text",
+    "ja": "次が、身体を横に曲げる運動。",
+    "en": "Next, we bend from side to side."
+  },
+  {
+    "id": "section/3043/line/50/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/50/msg_text",
+    "ja": "なんで急にそんな感じになったのか\nわかんなくて、喜びづらいんですがねえ！",
+    "en": "It’s hard to take the compliment when I have no idea why you got so worked up all of a sudden!"
+  },
+  {
+    "id": "section/3043/line/51/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3043/line/51/msg_text",
+    "ja": "なんやなんや！\n二人っしてなーにを騒いどんねや！",
+    "en": "Well, well! What are you two makin’ such a fuss about?"
+  },
+  {
+    "id": "section/3043/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/52/msg_text",
+    "ja": "うお！　リカード！\n急にのしかかってくんなよ！　重い！",
+    "en": "Whoa, Ricardo! Quit leaning on me out of nowhere! You’re heavy!"
+  },
+  {
+    "id": "section/3043/line/53/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3043/line/53/msg_text",
+    "ja": "がはははは！　つれないこと言うなや！\n――穴と鍵の準備ができた。今夜やろ？",
+    "en": "Gahahaha! Don’t be like that! …The tunnel and keys are ready. Tonight, right?"
+  },
+  {
+    "id": "section/3043/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/54/msg_text",
+    "ja": "――。ああ、そうだ。\nヘータローとティビーの二人にも\n昼寝させておいてくれ",
+    "en": "—Yeah. Have Hetaro and Tivey take a nap this afternoon, too."
+  },
+  {
+    "id": "section/3043/line/55/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3043/line/55/msg_text",
+    "ja": "長い夜になりそうやからな！",
+    "en": "It’s lookin’ to be a long night!"
+  },
+  {
+    "id": "section/3043/line/56/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/56/msg_text",
+    "ja": "ですね。……ここまで準備したら、\nあとはやってやるだけです",
+    "en": "Yes. …After all this preparation, the only thing left is to do it."
+  },
+  {
+    "id": "section/3043/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/57/msg_text",
+    "ja": "お前も、ここ一番の度胸はすげぇな。\nそれでなきゃ、こんな脱獄計画に\n協力しようなんて考えたりしねぇか",
+    "en": "You’ve got guts when it counts. You never would’ve agreed to a plan like this otherwise."
+  },
+  {
+    "id": "section/3043/line/58/msg_text",
+    "ja": "ここ数日、オットーやリカードたちと\nやってきた準備が蘇り、スバルは笑った。",
+    "en": "Subaru smiled, thinking of the last few days he’d spent getting ready with Otto and Ricardo’s crew."
+  },
+  {
+    "id": "section/3043/line/59/msg_text",
+    "ja": "このギルモア監獄との決戦、\n――それが、間近に迫ってきている。",
+    "en": "The showdown with Gilmore Prison was close now."
+  },
+  {
+    "id": "section/3043/line/6/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/6/msg_text",
+    "ja": "いち、に――！",
+    "en": "One, two!"
+  },
+  {
+    "id": "section/3043/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3043/line/60/msg_text",
+    "ja": "さあ、やってやろうぜ、みんな。\nこの監獄を取り巻く悪巧み、\n全部まとめてぶっ潰してやろうじゃねぇか！",
+    "en": "Come on, everybody. Let’s put an end to every rotten scheme they’ve got going in this prison!"
+  },
+  {
+    "id": "section/3043/line/62754/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3043/line/62754/msg_text",
+    "ja": "――――。",
+    "en": "——."
+  },
+  {
+    "id": "section/3043/line/7/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3043/line/7/msg_text",
+    "ja": "さん、し――！",
+    "en": "Three, four!"
+  },
+  {
+    "id": "section/3043/line/8/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3043/line/8/msg_text",
+    "ja": "ごーろく――！",
+    "en": "Five, six!"
+  },
+  {
+    "id": "section/3043/line/9/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3043/line/9/msg_text",
+    "ja": "しちはち、です――！",
+    "en": "Seven, eight, yes!"
+  },
+  {
+    "id": "section/3043/scene/50/name",
+    "ja": "脱獄準備[♪]",
+    "en": "Preparing the Escape[♪]"
+  },
+  {
+    "id": "section/3043/scene/50/route",
+    "ja": "本編：True",
+    "en": "Main Story: True"
+  }
+]

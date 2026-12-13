@@ -1,0 +1,672 @@
+[
+  {
+    "id": "section/4013/line/1/msg_text",
+    "ja": "――王城へと向かうスバル。どうやって中に\n入るか悩む彼だったが……",
+    "en": "—Subaru sets off for the castle. He still has to figure out how to get inside..."
+  },
+  {
+    "id": "section/4013/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/10/msg_text",
+    "ja": "けど、俺一人じゃ、\n城に忍び込むどころか、\nそのためのルートも見つけられねぇ",
+    "en": "I can't sneak into a castle by myself. I wouldn't even be able to find a way in."
+  },
+  {
+    "id": "section/4013/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/11/msg_text",
+    "ja": "そういうのに詳しそうな相手っていうと、\n俺の王都の知り合いは選択肢が……",
+    "en": "As for people who might know a thing or two about that, I don't have many friends in the capital to pick from..."
+  },
+  {
+    "id": "section/4013/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/12/msg_text",
+    "ja": "一番可能性の高い奴は今、\nラインハルトに捕まってるらしいし、\nどうしたもんだかな……",
+    "en": "My best bet is apparently in Reinhard's custody right now. So what am I supposed to do...?"
+  },
+  {
+    "id": "section/4013/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/13/msg_text",
+    "ja": "クソ、誰か助けてくれねぇかな！",
+    "en": "Damn it, can't somebody help me out?!"
+  },
+  {
+    "id": "section/4013/line/14/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/4013/line/14/msg_text",
+    "ja": "――いよう、兄弟！\nこんなとこで何してんだ？",
+    "en": "—Hey, brother! What're you doing out here?"
+  },
+  {
+    "id": "section/4013/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/15/msg_text",
+    "ja": "あん？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/4013/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/16/msg_text",
+    "ja": "な、なんだこの恥ずかしいくらいに\n派手な竜車！？",
+    "en": "Wh-what's with this embarrassingly flashy dragon carriage?!"
+  },
+  {
+    "id": "section/4013/line/17/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4013/line/17/msg_text",
+    "ja": "乗ってくかい？",
+    "en": "Need a ride?"
+  },
+  {
+    "id": "section/4013/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/18/msg_text",
+    "ja": "お前は、昨日の……！",
+    "en": "You're the guy from yesterday...!"
+  },
+  {
+    "id": "section/4013/line/18279/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/18279/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4013/line/19/msg_text",
+    "ja": "この毒々しいほど豪奢な竜車は、\n昨日の主従のものであった。",
+    "en": "The garishly ornate dragon carriage belonged to the lady and her retainer from the day before."
+  },
+  {
+    "id": "section/4013/line/2/msg_text",
+    "ja": "――王都、大通り・昼",
+    "en": "—The capital's main street, daytime"
+  },
+  {
+    "id": "section/4013/line/20/msg_text",
+    "ja": "ドレスの少女と兜の男、\n二人の竜車でスバルは王城へと向かう――",
+    "en": "Subaru rode toward the castle with the girl in the dress and the man in the helmet."
+  },
+  {
+    "id": "section/4013/line/21/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4013/line/21/msg_text",
+    "ja": "ラッキーだったな兄弟。偶然に感謝しな",
+    "en": "You got lucky, brother. Be thankful we happened to pass by."
+  },
+  {
+    "id": "section/4013/line/22/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4013/line/22/msg_text",
+    "ja": "オレらもちょうど\n王城に向かう途中だったからよ",
+    "en": "We were just on our way to the castle ourselves."
+  },
+  {
+    "id": "section/4013/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/23/msg_text",
+    "ja": "お前らも城って、何をしに？",
+    "en": "You're going too? What for?"
+  },
+  {
+    "id": "section/4013/line/24/msg_character",
+    "ja": "赤いドレスの少女",
+    "en": "Girl in a Red Dress"
+  },
+  {
+    "id": "section/4013/line/24/msg_text",
+    "ja": "今日という日に王城に向かう理由は\nただ一つであろう",
+    "en": "There can be only one reason to go to the castle today."
+  },
+  {
+    "id": "section/4013/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/25/msg_text",
+    "ja": "ってことは、\nやっぱりお前は……",
+    "en": "In that case, you really are..."
+  },
+  {
+    "id": "section/4013/line/26/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4013/line/26/msg_text",
+    "ja": "あれ、知らなかったの？",
+    "en": "Wait, you didn't know?"
+  },
+  {
+    "id": "section/4013/line/27/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4013/line/27/msg_text",
+    "ja": "こちらにおわす方こそ、ルグニカ王国\n王位継承の候補者の一人――",
+    "en": "Standing before you is one of the candidates to succeed to the throne of the Kingdom of Lugunica..."
+  },
+  {
+    "id": "section/4013/line/28/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4013/line/28/msg_text",
+    "ja": "プリシラ・バーリエル様その人であーる",
+    "en": "The one and only Lady Priscilla Barielle."
+  },
+  {
+    "id": "section/4013/line/28163/msg_character",
+    "ja": "マーコス騎十団長",
+    "en": "Captain Marcos"
+  },
+  {
+    "id": "section/4013/line/28163/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4013/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/29/msg_text",
+    "ja": "王選候補……！\nやっぱり納得って話だが、なんで俺を？\nわざわざ連れてってくれる理由がねぇだろ",
+    "en": "A Royal Selection candidate...! That makes sense, but why me? You've got no reason to go out of your way to bring me."
+  },
+  {
+    "id": "section/4013/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/3/msg_text",
+    "ja": "レムに甘えっ放しの俺は最低だな……",
+    "en": "I'm the worst, always leaning on Rem like this..."
+  },
+  {
+    "id": "section/4013/line/30/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4013/line/30/msg_text",
+    "ja": "興が乗った故の戯れに過ぎん。\n余興の類じゃ",
+    "en": "It is a whim. A little amusement to pass the time."
+  },
+  {
+    "id": "section/4013/line/31/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4013/line/31/msg_text",
+    "ja": "貴様を王選の場に引き連れていった方が\n『面白い』ことになる",
+    "en": "It will be more interesting if I bring you to the Royal Selection."
+  },
+  {
+    "id": "section/4013/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/32/msg_text",
+    "ja": "おも、しろいって……",
+    "en": "More... interesting?"
+  },
+  {
+    "id": "section/4013/line/33/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4013/line/33/msg_text",
+    "ja": "この世の全ては、妾の都合の良いように\nできておる。故にあらゆる事柄の結果は\n妾に利するよう決まっておる",
+    "en": "Everything in this world is made to suit me. Therefore, whatever comes to pass is bound to benefit me."
+  },
+  {
+    "id": "section/4013/line/34/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4013/line/34/msg_text",
+    "ja": "ならば興が乗るか乗らぬか、\nそれで選ぶだけじゃ",
+    "en": "So I need only decide whether it amuses me."
+  },
+  {
+    "id": "section/4013/line/35/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4013/line/35/msg_text",
+    "ja": "ま、オレにとっちゃ\n同郷のよしみ、ってやつだしな",
+    "en": "As for me, let's call it a favor to a fellow countryman."
+  },
+  {
+    "id": "section/4013/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/36/msg_text",
+    "ja": "――あ？",
+    "en": "—Huh?"
+  },
+  {
+    "id": "section/4013/line/37/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4013/line/37/msg_text",
+    "ja": "なんだぁ、オイ？\nまさか、気付いてねぇのかよ",
+    "en": "What is it, pal? Don't tell me you haven't figured it out."
+  },
+  {
+    "id": "section/4013/line/38/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4013/line/38/msg_text",
+    "ja": "オレが兄弟にとって、苦悩を分かち合える\nたった一人のお仲間だってことによ",
+    "en": "I'm the only person you've got who knows what you're going through, brother."
+  },
+  {
+    "id": "section/4013/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/39/msg_text",
+    "ja": "――は？",
+    "en": "—What?"
+  },
+  {
+    "id": "section/4013/line/4/msg_text",
+    "ja": "――わずか数分後。",
+    "en": "—Just a few minutes later."
+  },
+  {
+    "id": "section/4013/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/40/msg_text",
+    "ja": "待て。……待て。\n苦悩を分かち合えるって……\nあんた、いや、本当に？",
+    "en": "Hold on. ...Hold on. You know what I'm going through? You... you really mean it?"
+  },
+  {
+    "id": "section/4013/line/41/msg_text",
+    "ja": "では、この男も――\nスバルと同じく、この世界に\n召喚されてきた人間だというのか。",
+    "en": "Had this man been summoned to this world, just like Subaru?"
+  },
+  {
+    "id": "section/4013/line/42/msg_text",
+    "ja": "同じ境遇の仲間と出会えて、\n本来ならば、スバルは大いに\n喜ぶべきであったのだろうが――",
+    "en": "He ought to have been thrilled to meet someone in the same predicament, and yet..."
+  },
+  {
+    "id": "section/4013/line/43/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4013/line/43/msg_text",
+    "ja": "そうだよ。オレが召喚されたのは、\nもう十八年も前……今の兄弟と、\nそう変わらねぇ年頃のときのこった",
+    "en": "Yeah. I was summoned eighteen years ago. I was about the age you are now, brother."
+  },
+  {
+    "id": "section/4013/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/44/msg_text",
+    "ja": "じゅ……っ！？",
+    "en": "Eight...?!"
+  },
+  {
+    "id": "section/4013/line/45/msg_text",
+    "ja": "途方もない年月を聞かされて、\n思わず声を詰まらせた。",
+    "en": "The sheer number of years caught in Subaru's throat."
+  },
+  {
+    "id": "section/4013/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/46/msg_text",
+    "ja": "原因、とかは……わかって……？",
+    "en": "Do you know... what caused it?"
+  },
+  {
+    "id": "section/4013/line/47/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4013/line/47/msg_text",
+    "ja": "いや――積極的にこの世界に呼ばれた理由を\n探してはねぇよ。\n……生きるのに、必死だった",
+    "en": "No. I never went out of my way to find out why I was brought here. ...I was too busy trying to stay alive."
+  },
+  {
+    "id": "section/4013/line/48/msg_text",
+    "ja": "長い年月を経ようとも、帰る方法どころか\n呼ばれた理由すらわからぬというのだ――",
+    "en": "Even after all those years, he didn't know why he'd been summoned, much less how to get home."
+  },
+  {
+    "id": "section/4013/line/49/msg_text",
+    "ja": "しかもアルの全身の傷。\n頼る者なき異世界で生きるのは、本来\nどれほど過酷なことであったのか……",
+    "en": "And there were the scars all over Al's body. How hard must it have been to survive in another world without anyone to depend on?"
+  },
+  {
+    "id": "section/4013/line/5/msg_text",
+    "ja": "スバルは、王城へと向かって駆けていた。",
+    "en": "Subaru was running toward the castle."
+  },
+  {
+    "id": "section/4013/line/50/msg_text",
+    "ja": "スバルは運がよかった。もしもエミリアと\n出会っていなければ、彼もまた……\nそれを思い知らされた。",
+    "en": "Subaru had been lucky. If he hadn't met Emilia, he might have... The thought hit him hard."
+  },
+  {
+    "id": "section/4013/line/51/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4013/line/51/msg_text",
+    "ja": "――黙って見ておれば、\n男二人で辛気臭い面を並べおって",
+    "en": "—I have listened in silence long enough. Look at the pair of you, sitting there with faces like funerals."
+  },
+  {
+    "id": "section/4013/line/52/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4013/line/52/msg_text",
+    "ja": "仮にも大瀑布の彼方が故郷と\nうそぶく道化同士、\nもっと妾を興じさせる話でもせよ",
+    "en": "Two jesters who claim to hail from beyond the Great Waterfall ought to manage a tale that entertains me."
+  },
+  {
+    "id": "section/4013/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/53/msg_text",
+    "ja": "大瀑布の、彼方……？",
+    "en": "Beyond the Great Waterfall...?"
+  },
+  {
+    "id": "section/4013/line/54/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4013/line/54/msg_text",
+    "ja": "知らんのか？　大陸図の端、世界の四隅では\n大地が途切れ、そこには全てを押し流す\n水の奔流――即ち、大瀑布がある",
+    "en": "You don't know? At the four corners of the map, the land ends and a torrent sweeps everything away. That is the Great Waterfall."
+  },
+  {
+    "id": "section/4013/line/55/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4013/line/55/msg_text",
+    "ja": "貴様やアルのように、その彼方から\nやってきたと吹聴する輩が時折おるのよ。\n大抵は世迷い事の類じゃが……",
+    "en": "Now and then some fellow claims, as you and Al do, that he came from beyond it. Usually it is the ravings of a fool..."
+  },
+  {
+    "id": "section/4013/line/56/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4013/line/56/msg_text",
+    "ja": "アルは違う。勘でわかる。\nそして貴様も……どうやらそのようじゃ",
+    "en": "Al is different. I know it by instinct. And you... appear to be the same."
+  },
+  {
+    "id": "section/4013/line/57/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4013/line/57/msg_text",
+    "ja": "つまらぬ虚言しか口にできぬ\n凡百どもとは違う。\n――珍しい毛色の良い道化よ",
+    "en": "You are unlike the rabble who can only tell dull lies. A rare sort of jester, and a fine one at that."
+  },
+  {
+    "id": "section/4013/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/58/msg_text",
+    "ja": "……俺を王城に連れていってくれるのも、\n『良い道化』だからか？",
+    "en": "...Is that why you're giving me a ride to the castle? Because I'm a fine jester?"
+  },
+  {
+    "id": "section/4013/line/59/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4013/line/59/msg_text",
+    "ja": "そうじゃ。言ったであろう？\n貴様を連れていった方が\n『面白い』ことになる。妾にはわかる",
+    "en": "Yes. Did I not tell you? Things will be more interesting with you along. I can tell."
+  },
+  {
+    "id": "section/4013/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/6/msg_text",
+    "ja": "けど、問題はどうやって城の中に入るかだ。\n……こういうときはやっぱアレか",
+    "en": "Question is, how do I get inside? ...At a time like this, there's always the old standby."
+  },
+  {
+    "id": "section/4013/line/6/option/0/msg_quote",
+    "ja": "ヒッチハイク！",
+    "en": "I'll hitchhike!"
+  },
+  {
+    "id": "section/4013/line/6/option/0/msg_quote_subject",
+    "ja": "ヒッチハイク！",
+    "en": "Hitchhike!"
+  },
+  {
+    "id": "section/4013/line/6/option/1/msg_quote",
+    "ja": "忍び込む――とか？",
+    "en": "Maybe I could sneak in?"
+  },
+  {
+    "id": "section/4013/line/6/option/1/msg_quote_subject",
+    "ja": "忍び込む？",
+    "en": "Sneak in?"
+  },
+  {
+    "id": "section/4013/line/60/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4013/line/60/msg_text",
+    "ja": "――が、一つ、それ以外に\n理由があるとすれば",
+    "en": "—Though if I were to name one other reason..."
+  },
+  {
+    "id": "section/4013/line/60074/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/60074/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4013/line/61/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4013/line/61/msg_text",
+    "ja": "リンガ、じゃな",
+    "en": "Appas."
+  },
+  {
+    "id": "section/4013/line/62/msg_character",
+    "ja": "マーコス騎士団長",
+    "en": "Captain Marcos"
+  },
+  {
+    "id": "section/4013/line/62/msg_text",
+    "ja": "リンガ係、ですか？",
+    "en": "Your appa attendant, my lady?"
+  },
+  {
+    "id": "section/4013/line/63/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4013/line/63/msg_text",
+    "ja": "そうじゃ。\n妾に赤く甘酸っぱいリンガを献上することを\n至上の使命とした哀れな道化の類よ",
+    "en": "Precisely. A pitiful jester whose highest calling is to offer me sweet, tart red appas."
+  },
+  {
+    "id": "section/4013/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/64/msg_text",
+    "ja": "ちょ……っ",
+    "en": "Wait, wha—"
+  },
+  {
+    "id": "section/4013/line/65/msg_character",
+    "ja": "マーコス騎士団長",
+    "en": "Captain Marcos"
+  },
+  {
+    "id": "section/4013/line/65/msg_text",
+    "ja": "承知しました。\n皆様、中ですでにお待ちです。\nお急ぎを",
+    "en": "Understood. Everyone is already waiting inside. Please hurry."
+  },
+  {
+    "id": "section/4013/line/66/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/4013/line/66/msg_text",
+    "ja": "凡俗を待たせるのも妾の優越よ",
+    "en": "Keeping commoners waiting is a privilege of my station."
+  },
+  {
+    "id": "section/4013/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/7/msg_text",
+    "ja": "ヘーイ！　そこの車、乗せてって！",
+    "en": "Heeey! You in the carriage! Give me a ride!"
+  },
+  {
+    "id": "section/4013/line/75524/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/75524/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4013/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4013/line/8/msg_text",
+    "ja": "はは、ウソだろ……？　ホントに止まった",
+    "en": "Ha. No way... They actually stopped."
+  },
+  {
+    "id": "section/4013/line/9/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/4013/line/9/msg_text",
+    "ja": "乗ってくかい？",
+    "en": "Need a ride?"
+  },
+  {
+    "id": "section/4013/scene/70/name",
+    "ja": "王城への道のり[♪]",
+    "en": "The Road to the Castle[♪]"
+  },
+  {
+    "id": "section/4013/scene/70/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

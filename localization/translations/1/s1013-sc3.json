@@ -1,0 +1,937 @@
+[
+  {
+    "id": "section/1013/line/100/msg_text",
+    "ja": "――貧民街の外れ・昼",
+    "en": "Outskirts of the Slums — Day"
+  },
+  {
+    "id": "section/1013/line/101/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/101/msg_text",
+    "ja": "やっぱり、売人がいるのといないのとじゃ\n全然違うな！",
+    "en": "Man, having dealers makes all the difference!"
+  },
+  {
+    "id": "section/1013/line/102/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/102/msg_text",
+    "ja": "まあ、こちらは仕入れと製造に\n集中できますしね",
+    "en": "Well, now we can concentrate on getting supplies and making the product."
+  },
+  {
+    "id": "section/1013/line/103/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/103/msg_text",
+    "ja": "さて、そんじゃま、\n明日の分の仕込みといきますかぁ！",
+    "en": "Okay, then. Let’s get tomorrow’s batch going!"
+  },
+  {
+    "id": "section/1013/line/104/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/104/msg_text",
+    "ja": "ええ、そうで……っ！\nナツキさん、待ってください",
+    "en": "Yes, let’s…! Mr. Natsuki, wait."
+  },
+  {
+    "id": "section/1013/line/105/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/105/msg_text",
+    "ja": "僕らの竜車の中に誰かいます",
+    "en": "There’s someone inside our dragon carriage."
+  },
+  {
+    "id": "section/1013/line/106/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/106/msg_text",
+    "ja": "っ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/1013/line/107/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/107/msg_text",
+    "ja": "ここは一度、離れましょう",
+    "en": "Let’s get away from here for now."
+  },
+  {
+    "id": "section/1013/line/108/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/108/msg_text",
+    "ja": "あ、ああ……",
+    "en": "R-right…"
+  },
+  {
+    "id": "section/1013/line/109/msg_character",
+    "ja": "ガタイの良い男",
+    "en": "Burly Man"
+  },
+  {
+    "id": "section/1013/line/109/msg_text",
+    "ja": "おっと、どこにいくんだ？",
+    "en": "Hold it. Where do you think you’re going?"
+  },
+  {
+    "id": "section/1013/line/110/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/110/msg_text",
+    "ja": "ぐっ…\nもう一人とは、用意周到ですね",
+    "en": "Ngh… Another one. They planned this well."
+  },
+  {
+    "id": "section/1013/line/111/msg_character",
+    "ja": "ガタイの良い男",
+    "en": "Burly Man"
+  },
+  {
+    "id": "section/1013/line/111/msg_text",
+    "ja": "へっ、逆らおうなんて思うなよ？\nてめえらが『加護持ち』って話は聞いてる",
+    "en": "Heh. Don’t bother resisting. We heard you’ve got a divine protection."
+  },
+  {
+    "id": "section/1013/line/112/msg_character",
+    "ja": "ガタイの良い男",
+    "en": "Burly Man"
+  },
+  {
+    "id": "section/1013/line/112/msg_text",
+    "ja": "だからこっちも、\nそれなりの準備をさせてもらったぜ",
+    "en": "So we came prepared ourselves."
+  },
+  {
+    "id": "section/1013/line/113/msg_character",
+    "ja": "強面の男",
+    "en": "Grim-Faced Man"
+  },
+  {
+    "id": "section/1013/line/113/msg_text",
+    "ja": "そういうことだ。\n竜車を警戒して、\n周りへの注意が散漫だったな",
+    "en": "That’s right. You were watching the carriage so closely you forgot to watch your back."
+  },
+  {
+    "id": "section/1013/line/114/msg_character",
+    "ja": "細身の男",
+    "en": "Thin Man"
+  },
+  {
+    "id": "section/1013/line/114/msg_text",
+    "ja": "逃がしゃしねえ……。\nぐへへへ、覚悟しろぉ……！",
+    "en": "You ain’t getting away… Hehehe. You’re in for it now!"
+  },
+  {
+    "id": "section/1013/line/115/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/115/msg_text",
+    "ja": "クソ、ぞろぞろと集まりやがって……",
+    "en": "Damn it. They just keep coming…"
+  },
+  {
+    "id": "section/1013/line/116/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/116/msg_text",
+    "ja": "お前ら、何が目的だ！",
+    "en": "What do you guys want?!"
+  },
+  {
+    "id": "section/1013/line/117/msg_character",
+    "ja": "ガタイの良い男",
+    "en": "Burly Man"
+  },
+  {
+    "id": "section/1013/line/117/msg_text",
+    "ja": "お前ら、ずいぶん稼いでるらしいな。\nだが、誰に許可を得てここで商売してる？",
+    "en": "You’ve been making a fair bit of money, I hear. But who gave you permission to do business here?"
+  },
+  {
+    "id": "section/1013/line/118/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/118/msg_text",
+    "ja": "ナツキさん、\nあの人、貧民街の元締めですよ",
+    "en": "Mr. Natsuki, that man runs the slums."
+  },
+  {
+    "id": "section/1013/line/119/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/119/msg_text",
+    "ja": "ああ、そういうことか……",
+    "en": "Ah. Now I get it…"
+  },
+  {
+    "id": "section/1013/line/120/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/120/msg_text",
+    "ja": "すまなかったな、元締めさん。\nそういうのが必要とは知らなかったんだ",
+    "en": "Sorry, boss. I didn’t know we needed permission."
+  },
+  {
+    "id": "section/1013/line/121/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/121/msg_text",
+    "ja": "それで、\n許可を得るにはどうしたらいい？",
+    "en": "So what do we have to do to get it?"
+  },
+  {
+    "id": "section/1013/line/122/msg_character",
+    "ja": "ガタイの良い男",
+    "en": "Burly Man"
+  },
+  {
+    "id": "section/1013/line/122/msg_text",
+    "ja": "話の早い男で助かるぜ。\nとりあえず、仲介料に場所代、\nそれに今までの迷惑料も込みで……",
+    "en": "Glad you get right to the point. Let’s see, a finder’s fee, rent, a little something for all the trouble so far…"
+  },
+  {
+    "id": "section/1013/line/123/msg_character",
+    "ja": "ガタイの良い男",
+    "en": "Burly Man"
+  },
+  {
+    "id": "section/1013/line/123/msg_text",
+    "ja": "聖金貨5000枚ってとこか？",
+    "en": "Call it five thousand holy gold coins?"
+  },
+  {
+    "id": "section/1013/line/124/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/124/msg_text",
+    "ja": "ごっ――！！",
+    "en": "Five th—"
+  },
+  {
+    "id": "section/1013/line/125/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/125/msg_text",
+    "ja": "ふざけんな！\nそんな金、あるわけねぇだろ！！",
+    "en": "You gotta be kidding! Of course we don’t have that kind of money!"
+  },
+  {
+    "id": "section/1013/line/126/msg_character",
+    "ja": "ガタイの良い男",
+    "en": "Burly Man"
+  },
+  {
+    "id": "section/1013/line/126/msg_text",
+    "ja": "おやおや、そうなのか？\nてっきりそれくらい稼いでると\n思ったんだがなぁ？",
+    "en": "Oh, really? I could’ve sworn you were making that much."
+  },
+  {
+    "id": "section/1013/line/127/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/127/msg_text",
+    "ja": "仮にあったとしても、\n材料費や売人に支払う金だって必要なんだ。\nそんなの出せるわけがねぇだろ",
+    "en": "Even if we had it, we still have to pay for supplies and dealers. We couldn’t hand it all over."
+  },
+  {
+    "id": "section/1013/line/128/msg_character",
+    "ja": "ガタイの良い男",
+    "en": "Burly Man"
+  },
+  {
+    "id": "section/1013/line/128/msg_text",
+    "ja": "まぁ、そうかもしれねえな",
+    "en": "Well, maybe not."
+  },
+  {
+    "id": "section/1013/line/129/msg_character",
+    "ja": "ガタイの良い男",
+    "en": "Burly Man"
+  },
+  {
+    "id": "section/1013/line/129/msg_text",
+    "ja": "そうだな、だったら……。\n『マヨネーズ』の作り方でもいいんだぜ？",
+    "en": "In that case… you could tell us how you make mayonnaise instead."
+  },
+  {
+    "id": "section/1013/line/130/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/130/msg_text",
+    "ja": "ちっ、そっちが本当の狙いか！",
+    "en": "Tch. So that’s what you really want!"
+  },
+  {
+    "id": "section/1013/line/131/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/131/msg_text",
+    "ja": "そ、そんなもの、\n教えられるわけないじゃないですか",
+    "en": "W-we can hardly tell you something like that!"
+  },
+  {
+    "id": "section/1013/line/132/msg_character",
+    "ja": "ガタイの良い男",
+    "en": "Burly Man"
+  },
+  {
+    "id": "section/1013/line/132/msg_text",
+    "ja": "別に教えてくれなくてもいいんだぜ？\nその代わり、お前らには一生、\n『マヨネーズ』を作り続けてもらうがな！",
+    "en": "You don’t have to tell us. But then you can make mayonnaise for us for the rest of your lives!"
+  },
+  {
+    "id": "section/1013/line/133/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/133/msg_text",
+    "ja": "どっちも、お断りです！",
+    "en": "I’m afraid we’ll have to decline both offers!"
+  },
+  {
+    "id": "section/1013/line/134/msg_character",
+    "ja": "ガタイの良い男",
+    "en": "Burly Man"
+  },
+  {
+    "id": "section/1013/line/134/msg_text",
+    "ja": "うおわっ！？",
+    "en": "Whoa?!"
+  },
+  {
+    "id": "section/1013/line/135/msg_character",
+    "ja": "強面の男",
+    "en": "Grim-Faced Man"
+  },
+  {
+    "id": "section/1013/line/135/msg_text",
+    "ja": "な、なんだ？　急に目の前が……！",
+    "en": "Wh-what? Suddenly I can’t see…!"
+  },
+  {
+    "id": "section/1013/line/136/msg_character",
+    "ja": "細身の男",
+    "en": "Thin Man"
+  },
+  {
+    "id": "section/1013/line/136/msg_text",
+    "ja": "虫？　クソ！\nなんでこんなに大量の虫が！？",
+    "en": "Bugs?! Damn it! Where’d all these bugs come from?!"
+  },
+  {
+    "id": "section/1013/line/137/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/137/msg_text",
+    "ja": "ナツキさん、今です！",
+    "en": "Now, Mr. Natsuki!"
+  },
+  {
+    "id": "section/1013/line/138/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/138/msg_text",
+    "ja": "お、おう！",
+    "en": "R-right!"
+  },
+  {
+    "id": "section/1013/line/139/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/139/msg_text",
+    "ja": "つか、なんだ、あの虫の大群は？",
+    "en": "Wait, what was with that swarm of bugs?"
+  },
+  {
+    "id": "section/1013/line/140/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/140/msg_text",
+    "ja": "『言霊の加護』のちょっとした応用ですよ。\nそれよりも今のうちに！",
+    "en": "A little application of the Divine Protection of Soul Language. Come on, while we have the chance!"
+  },
+  {
+    "id": "section/1013/line/141/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/141/msg_text",
+    "ja": "そうだな",
+    "en": "Right."
+  },
+  {
+    "id": "section/1013/line/142/msg_character",
+    "ja": "ガタイの良い男",
+    "en": "Burly Man"
+  },
+  {
+    "id": "section/1013/line/142/msg_text",
+    "ja": "待ちやがれ、ぼんくら共がぁ！！",
+    "en": "Get back here, you morons!!"
+  },
+  {
+    "id": "section/1013/line/143/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/143/msg_text",
+    "ja": "ちょ！　意外に足はえぇ！\n全然足止めになってねぇぞ、オットー！！",
+    "en": "Whoa! He’s faster than he looks! They’re not slowing him down at all, Otto!"
+  },
+  {
+    "id": "section/1013/line/144/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/144/msg_text",
+    "ja": "そんなこと言われましても――っ！",
+    "en": "What do you expect me to do about that—?!"
+  },
+  {
+    "id": "section/1013/line/145/msg_character",
+    "ja": "ガタイの良い男",
+    "en": "Burly Man"
+  },
+  {
+    "id": "section/1013/line/145/msg_text",
+    "ja": "うおおおおおおお！！",
+    "en": "Raaaaaaagh!!"
+  },
+  {
+    "id": "section/1013/line/146/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/146/msg_text",
+    "ja": "クソ！\nこのままじゃ追いつかれる！",
+    "en": "Damn it! They’re gonna catch us at this rate!"
+  },
+  {
+    "id": "section/1013/line/147/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/147/msg_text",
+    "ja": "こうなったら……\nうりゃああああああああ！！",
+    "en": "In that case… HYAAAAAH!!"
+  },
+  {
+    "id": "section/1013/line/148/msg_character",
+    "ja": "ガタイの良い男",
+    "en": "Burly Man"
+  },
+  {
+    "id": "section/1013/line/148/msg_text",
+    "ja": "ぐお！",
+    "en": "Guh!"
+  },
+  {
+    "id": "section/1013/line/149/msg_character",
+    "ja": "強面の男",
+    "en": "Grim-Faced Man"
+  },
+  {
+    "id": "section/1013/line/149/msg_text",
+    "ja": "ぐは！",
+    "en": "Oof!"
+  },
+  {
+    "id": "section/1013/line/150/msg_character",
+    "ja": "細身の男",
+    "en": "Thin Man"
+  },
+  {
+    "id": "section/1013/line/150/msg_text",
+    "ja": "うぎゃ！",
+    "en": "Gack!"
+  },
+  {
+    "id": "section/1013/line/151/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/151/msg_text",
+    "ja": "今のうちです。\nナツキさん、逃げてください！",
+    "en": "Now’s your chance. Run, Mr. Natsuki!"
+  },
+  {
+    "id": "section/1013/line/152/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/152/msg_text",
+    "ja": "ば、馬鹿野郎！\nお前を置いて逃げられるかよ！",
+    "en": "I-idiot! I can’t run and leave you here!"
+  },
+  {
+    "id": "section/1013/line/153/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/153/msg_text",
+    "ja": "二人で逃げるのは無理です！\nだからナツキさんだけでも！！",
+    "en": "We can’t both get away! So at least you can!"
+  },
+  {
+    "id": "section/1013/line/154/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/154/msg_text",
+    "ja": "そんなことできるか！！",
+    "en": "I can’t do that!!"
+  },
+  {
+    "id": "section/1013/line/155/msg_character",
+    "ja": "ガタイの良い男",
+    "en": "Burly Man"
+  },
+  {
+    "id": "section/1013/line/155/msg_text",
+    "ja": "テメエ、この、は、放せ！",
+    "en": "You little… L-let go!"
+  },
+  {
+    "id": "section/1013/line/156/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/156/msg_text",
+    "ja": "放しません！\nナツキさん、いってください！！",
+    "en": "I won’t! Go, Mr. Natsuki!"
+  },
+  {
+    "id": "section/1013/line/157/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/157/msg_text",
+    "ja": "くっ……！",
+    "en": "Ngh…!"
+  },
+  {
+    "id": "section/1013/line/158/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/158/msg_text",
+    "ja": "（このままじゃ、共倒れ。\n　だったら、どっちかが逃げるのが得策）",
+    "en": "(At this rate we’ll both go down. Better for one of us to get away.)"
+  },
+  {
+    "id": "section/1013/line/159/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/159/msg_text",
+    "ja": "（わかってる、わかってるんだが……）",
+    "en": "(I know that, I know, but…)"
+  },
+  {
+    "id": "section/1013/line/160/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/160/msg_text",
+    "ja": "ナツキさん――っ！",
+    "en": "Mr. Natsuki!!"
+  },
+  {
+    "id": "section/1013/line/161/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/161/msg_text",
+    "ja": "ち、ちくしょおぉぉぉぉ――！！",
+    "en": "D-damn it all!!"
+  },
+  {
+    "id": "section/1013/line/162/msg_character",
+    "ja": "ガタイの良い男",
+    "en": "Burly Man"
+  },
+  {
+    "id": "section/1013/line/162/msg_text",
+    "ja": "クソ、待ちやがれ！\n何やってる、追え！",
+    "en": "Damn it, stop! What are you doing? Go after him!"
+  },
+  {
+    "id": "section/1013/line/163/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/1013/line/163/msg_text",
+    "ja": "追わせません！",
+    "en": "I won’t let you!"
+  },
+  {
+    "id": "section/1013/line/164/msg_character",
+    "ja": "強面の男",
+    "en": "Grim-Faced Man"
+  },
+  {
+    "id": "section/1013/line/164/msg_text",
+    "ja": "こいつ、邪魔しやがって！\n放せ！　放しやがれええええ！！",
+    "en": "He’s in the damn way! Let go! Let go of me!!"
+  },
+  {
+    "id": "section/1013/line/165/msg_text",
+    "ja": "――王都の街角・昼",
+    "en": "Royal Capital, Street Corner — Day"
+  },
+  {
+    "id": "section/1013/line/166/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/166/msg_text",
+    "ja": "はぁ、はぁ、はぁ……",
+    "en": "Hah, hah, hah…"
+  },
+  {
+    "id": "section/1013/line/167/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/167/msg_text",
+    "ja": "撒いた、のか？",
+    "en": "Did I… lose them?"
+  },
+  {
+    "id": "section/1013/line/168/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/168/msg_text",
+    "ja": "いや、オットーが足止めしてくれたお蔭か",
+    "en": "No, that’s thanks to Otto holding them back."
+  },
+  {
+    "id": "section/1013/line/169/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/169/msg_text",
+    "ja": "オットー……",
+    "en": "Otto…"
+  },
+  {
+    "id": "section/1013/line/170/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/170/msg_text",
+    "ja": "これからどうする？\nあそこへ戻る？",
+    "en": "What do I do now? Go back there?"
+  },
+  {
+    "id": "section/1013/line/171/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/171/msg_text",
+    "ja": "いや、戻ってどうすんだ",
+    "en": "No. What would going back accomplish?"
+  },
+  {
+    "id": "section/1013/line/172/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/172/msg_text",
+    "ja": "せっかくオットーが命懸けで\n逃がしてくれたってのに、\n俺が戻ったんじゃ何の意味もねぇだろ……",
+    "en": "Otto risked his life to get me out of there. If I go back, it’ll all be for nothing…"
+  },
+  {
+    "id": "section/1013/line/173/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/173/msg_text",
+    "ja": "いや、でも、\nだからって見捨てられるかよ！",
+    "en": "But I can’t just leave him to them!"
+  },
+  {
+    "id": "section/1013/line/174/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/174/msg_text",
+    "ja": "あいつは、俺の相棒なんだ。\nこの世界でできた、大事なダチなんだよ",
+    "en": "He’s my partner. He’s my friend, one of the best things I’ve found in this world."
+  },
+  {
+    "id": "section/1013/line/175/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/175/msg_text",
+    "ja": "見捨てられるわけねぇだろうが……！",
+    "en": "Of course I can’t abandon him…!"
+  },
+  {
+    "id": "section/1013/line/176/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/176/msg_text",
+    "ja": "だが、どうする？\n相手は貧民街の元締めって話だ",
+    "en": "But what do I do? That guy runs the slums."
+  },
+  {
+    "id": "section/1013/line/177/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/177/msg_text",
+    "ja": "頭下げて頼んでも、\n聞き入れてくれるようなお行儀のいい\n連中じゃないのは間違いない……",
+    "en": "They’re definitely not the sort of people who’ll listen if I go back and bow and beg…"
+  },
+  {
+    "id": "section/1013/line/178/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/178/msg_text",
+    "ja": "どうやって、交渉すればいい？",
+    "en": "How am I supposed to negotiate with them?"
+  },
+  {
+    "id": "section/1013/line/178/option/0/msg_quote",
+    "ja": "やっぱり、\nマヨネーズの作り方を教えるしか……",
+    "en": "I guess all I can do is tell them how to make mayonnaise…"
+  },
+  {
+    "id": "section/1013/line/178/option/0/msg_quote_subject",
+    "ja": "マヨの作り方",
+    "en": "Offer the recipe"
+  },
+  {
+    "id": "section/1013/line/178/option/1/msg_quote",
+    "ja": "何とか、金で問題解決できないか？",
+    "en": "Isn’t there some way I can solve this with money?"
+  },
+  {
+    "id": "section/1013/line/178/option/1/msg_quote_subject",
+    "ja": "お金を払う",
+    "en": "Offer money"
+  },
+  {
+    "id": "section/1013/line/179/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/179/msg_text",
+    "ja": "ダメだ、ダメだ。\nそんなの向こうの思う壺だろ",
+    "en": "No, no. That’s exactly what they want."
+  },
+  {
+    "id": "section/1013/line/180/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/180/msg_text",
+    "ja": "クソ、交渉事は基本的に\nオットーに任せっきりだったからな",
+    "en": "Damn it, I pretty much left all the negotiating to Otto."
+  },
+  {
+    "id": "section/1013/line/181/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/181/msg_text",
+    "ja": "こんなことなら、\nもっと真剣に交渉も勉強しとくんだったぜ",
+    "en": "If I’d known it’d come to this, I’d have made a real effort to learn."
+  },
+  {
+    "id": "section/1013/line/182/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/182/msg_text",
+    "ja": "こんなとき、\nつくづく無知ってやつが憎らしくなる……",
+    "en": "It’s times like this when I really hate how little I know…"
+  },
+  {
+    "id": "section/1013/line/183/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/183/msg_text",
+    "ja": "何とかならないか？\n連中からオットーを取り戻すために、\nあいつらと交渉のテーブルにつくには……",
+    "en": "Isn’t there anything I can do? Some way to get them to sit at a table and bargain so I can get Otto back…?"
+  },
+  {
+    "id": "section/1013/line/184/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/184/msg_text",
+    "ja": "無理か……。\n連中と渡り合えるような、\nそんなツテ、ねぇしな……",
+    "en": "No chance… I don’t know anybody who can take those guys on…"
+  },
+  {
+    "id": "section/1013/line/185/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/185/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1013/line/186/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/186/msg_text",
+    "ja": "いや、待てよ？\nないなら作ればいいんじゃないか？",
+    "en": "Wait a second. If I don’t have a connection, why don’t I make one?"
+  },
+  {
+    "id": "section/1013/line/187/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/187/msg_text",
+    "ja": "あの連中にカウンターを喰らわせる、\n一発逆転の手段……",
+    "en": "Some way to hit back, to turn the whole thing around in one move…"
+  },
+  {
+    "id": "section/1013/line/188/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/188/msg_text",
+    "ja": "一か八かになるけど……構うかよ。\n今だって、このままじゃ大負けするんだ",
+    "en": "It’s a gamble… But what the hell. I’m losing badly already if things stay the way they are."
+  },
+  {
+    "id": "section/1013/line/189/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/189/msg_text",
+    "ja": "だったら、どんな賭けだろうと、\nやる価値はあるはずだ――！",
+    "en": "So no matter what kind of gamble it is, it has to be worth a try!"
+  },
+  {
+    "id": "section/1013/line/308/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1013/line/308/msg_text",
+    "ja": "だが、そうなると\n骨までしゃぶりつくされそうだよな",
+    "en": "But if I do that, they’ll probably bleed me for every last coin."
+  },
+  {
+    "id": "section/1013/line/99/msg_text",
+    "ja": "ロム爺に売人を紹介してもらい。\n『マヨネーズ』の売れ行きも順調、\nなのだが……",
+    "en": "Old Man Rom puts them in touch with dealers, and the mayonnaise sells well. However…"
+  },
+  {
+    "id": "section/1013/scene/3/name",
+    "ja": "悪い予感はよく当たる",
+    "en": "Bad Feelings Usually Pan Out"
+  },
+  {
+    "id": "section/1013/scene/3/route",
+    "ja": "IFルート：オットー",
+    "en": "IF Route: Otto"
+  }
+]

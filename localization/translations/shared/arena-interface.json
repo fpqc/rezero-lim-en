@@ -1,0 +1,607 @@
+[
+  {
+    "id": "ui/text.json/arena_battle_list_cell_defeat_title",
+    "ja": "敗北",
+    "en": "Defeat"
+  },
+  {
+    "id": "ui/text.json/arena_battle_list_cell_draw_title",
+    "ja": "引き分け",
+    "en": "Draw"
+  },
+  {
+    "id": "ui/text.json/arena_battle_list_cell_perfect_victory_title",
+    "ja": "完全勝利",
+    "en": "Perfect Victory"
+  },
+  {
+    "id": "ui/text.json/arena_battle_list_cell_reward_title",
+    "ja": "対戦報酬",
+    "en": "Match Reward"
+  },
+  {
+    "id": "ui/text.json/arena_battle_list_cell_size_title",
+    "ja": "対戦",
+    "en": "Matches"
+  },
+  {
+    "id": "ui/text.json/arena_battle_list_cell_time",
+    "ja": "{0}時間前",
+    "en": "{0} hours ago"
+  },
+  {
+    "id": "ui/text.json/arena_battle_list_cell_victory_title",
+    "ja": "勝利",
+    "en": "Victory"
+  },
+  {
+    "id": "ui/text.json/arena_battle_list_disable_time",
+    "ja": "再挑戦まで\n{0}",
+    "en": "Retry in\n{0}"
+  },
+  {
+    "id": "ui/text.json/arena_battle_list_grand_title",
+    "ja": "グランドアリーナ",
+    "en": "Grand Arena"
+  },
+  {
+    "id": "ui/text.json/arena_battle_list_size_title",
+    "ja": "リスト更新",
+    "en": "Refresh List"
+  },
+  {
+    "id": "ui/text.json/arena_battle_list_tab_battle",
+    "ja": "対戦",
+    "en": "Matches"
+  },
+  {
+    "id": "ui/text.json/arena_battle_list_tab_history",
+    "ja": "防衛履歴",
+    "en": "Defense History"
+  },
+  {
+    "id": "ui/text.json/arena_battle_list_tab_rival",
+    "ja": "演習",
+    "en": "Practice"
+  },
+  {
+    "id": "ui/text.json/arena_battle_list_title",
+    "ja": "アリーナ",
+    "en": "Arena"
+  },
+  {
+    "id": "ui/text.json/arena_deck_empty",
+    "ja": "デッキを空にすることはできません",
+    "en": "Your deck cannot be empty."
+  },
+  {
+    "id": "ui/text.json/arena_deck_grand_leader_skill",
+    "ja": "リーダースキル",
+    "en": "Leader Skill"
+  },
+  {
+    "id": "ui/text.json/arena_deck_grand_party",
+    "ja": "パーティ",
+    "en": "Party"
+  },
+  {
+    "id": "ui/text.json/arena_deck_grand_party_enemy",
+    "ja": "編成",
+    "en": "Formation"
+  },
+  {
+    "id": "ui/text.json/arena_deck_grand_party_index",
+    "ja": "パーティ{0}",
+    "en": "Party {0}"
+  },
+  {
+    "id": "ui/text.json/arena_emblem_point",
+    "ja": "位",
+    "en": "Rank"
+  },
+  {
+    "id": "ui/text.json/arena_emblem_point_ranking_out",
+    "ja": "ランク圏外",
+    "en": "Unranked"
+  },
+  {
+    "id": "ui/text.json/arena_emblem_size_point",
+    "ja": "pt",
+    "en": "pt"
+  },
+  {
+    "id": "ui/text.json/arena_entrance_arena_info",
+    "ja": "最強のパーティで\n週間ポイントを競おう",
+    "en": "Compete for weekly points with your strongest party."
+  },
+  {
+    "id": "ui/text.json/arena_entrance_exchange_title",
+    "ja": "交換所",
+    "en": "Exchange"
+  },
+  {
+    "id": "ui/text.json/arena_entrance_grand_info",
+    "ja": "複数パーティで\n最高順位を目指そう",
+    "en": "Use multiple parties to aim for the top rank."
+  },
+  {
+    "id": "ui/text.json/arena_entrance_icon_arena_title",
+    "ja": "アリーナ",
+    "en": "Arena"
+  },
+  {
+    "id": "ui/text.json/arena_entrance_icon_grand_title",
+    "ja": "グランドアリーナ",
+    "en": "Grand Arena"
+  },
+  {
+    "id": "ui/text.json/arena_entrance_icon_limit",
+    "ja": "終了まで {0}",
+    "en": "Ends in {0}"
+  },
+  {
+    "id": "ui/text.json/arena_entrance_icon_pt",
+    "ja": "{0}pt",
+    "en": "{0} pt"
+  },
+  {
+    "id": "ui/text.json/arena_entrance_icon_ranking_in",
+    "ja": "{0}位",
+    "en": "Rank {0}"
+  },
+  {
+    "id": "ui/text.json/arena_entrance_icon_ranking_out",
+    "ja": "ランク圏外",
+    "en": "Unranked"
+  },
+  {
+    "id": "ui/text.json/arena_entrance_icon_season",
+    "ja": "シーズン{0}",
+    "en": "Season {0}"
+  },
+  {
+    "id": "ui/text.json/arena_entrance_icon_totalling",
+    "ja": "集計まで",
+    "en": "Until Results"
+  },
+  {
+    "id": "ui/text.json/arena_entrance_preopen_title",
+    "ja": "正式オープン",
+    "en": "Official Launch"
+  },
+  {
+    "id": "ui/text.json/arena_entrance_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/arena_entrance_title_label",
+    "ja": "アリーナ",
+    "en": "Arena"
+  },
+  {
+    "id": "ui/text.json/arena_entrance_totalling_time",
+    "ja": "----",
+    "en": "----"
+  },
+  {
+    "id": "ui/text.json/arena_grand_battle_index_01",
+    "ja": "1st",
+    "en": "1st"
+  },
+  {
+    "id": "ui/text.json/arena_grand_battle_index_02",
+    "ja": "2nd",
+    "en": "2nd"
+  },
+  {
+    "id": "ui/text.json/arena_grand_battle_index_03",
+    "ja": "Final",
+    "en": "Final"
+  },
+  {
+    "id": "ui/text.json/arena_grand_defense_log_detail",
+    "ja": "詳細",
+    "en": "Details"
+  },
+  {
+    "id": "ui/text.json/arena_grand_dialog_close",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/text.json/arena_grand_opponent_dialog_title",
+    "ja": "対戦相手編成",
+    "en": "Opponent Formation"
+  },
+  {
+    "id": "ui/text.json/arena_grand_player_dialog_battle_btn",
+    "ja": "出撃する",
+    "en": "Deploy"
+  },
+  {
+    "id": "ui/text.json/arena_grand_player_dialog_check_box_msg",
+    "ja": "高速バトルをする",
+    "en": "Use Fast Battle"
+  },
+  {
+    "id": "ui/text.json/arena_grand_player_dialog_ex01_msg",
+    "ja": "このパーティで挑みますか",
+    "en": "Challenge with this party?"
+  },
+  {
+    "id": "ui/text.json/arena_grand_player_dialog_title",
+    "ja": "パーティ編成確認",
+    "en": "Confirm Party"
+  },
+  {
+    "id": "ui/text.json/arena_grand_rank_reward_notice_daily",
+    "ja": "※毎日15時集計",
+    "en": "Daily tally at 15:00."
+  },
+  {
+    "id": "ui/text.json/arena_grand_rank_reward_notice_defense",
+    "ja": "1日5回まで獲得可能",
+    "en": "Can be earned up to 5 times per day."
+  },
+  {
+    "id": "ui/text.json/arena_grand_rank_reward_notice_rank",
+    "ja": "一定以上の最高順位更新時に獲得",
+    "en": "Earned when you reach a qualifying new best rank."
+  },
+  {
+    "id": "ui/text.json/arena_grand_rank_reward_tab_daily",
+    "ja": "デイリー",
+    "en": "Daily"
+  },
+  {
+    "id": "ui/text.json/arena_grand_rank_reward_tab_defense",
+    "ja": "防衛",
+    "en": "Defense"
+  },
+  {
+    "id": "ui/text.json/arena_grand_rank_reward_tab_rank",
+    "ja": "最高順位",
+    "en": "Best Rank"
+  },
+  {
+    "id": "ui/text.json/arena_grand_result_battle_record_battle_index_01",
+    "ja": "1st",
+    "en": "1st"
+  },
+  {
+    "id": "ui/text.json/arena_grand_result_battle_record_battle_index_02",
+    "ja": "2nd",
+    "en": "2nd"
+  },
+  {
+    "id": "ui/text.json/arena_grand_result_battle_record_battle_index_03",
+    "ja": "Final",
+    "en": "Final"
+  },
+  {
+    "id": "ui/text.json/arena_grand_result_battle_record_subtitle_attack_score",
+    "ja": "ダメージ戦績",
+    "en": "Damage Breakdown"
+  },
+  {
+    "id": "ui/text.json/arena_grand_result_battle_record_subtitle_get_point",
+    "ja": "獲得スコア",
+    "en": "Score Earned"
+  },
+  {
+    "id": "ui/text.json/arena_grand_result_battle_record_title",
+    "ja": "戦績詳細",
+    "en": "Match Details"
+  },
+  {
+    "id": "ui/text.json/arena_grand_result_best_rank_update",
+    "ja": "最高順位更新",
+    "en": "New Best Rank"
+  },
+  {
+    "id": "ui/text.json/arena_grand_result_rank_title",
+    "ja": "順位",
+    "en": "Rank"
+  },
+  {
+    "id": "ui/text.json/arena_grand_result_rank_value",
+    "ja": "{0}位",
+    "en": "Rank {0}"
+  },
+  {
+    "id": "ui/text.json/arena_grand_result_reward_point",
+    "ja": "獲得pt",
+    "en": "Points Earned"
+  },
+  {
+    "id": "ui/text.json/arena_grand_result_reward_title",
+    "ja": "獲得報酬",
+    "en": "Rewards Earned"
+  },
+  {
+    "id": "ui/text.json/arena_grand_result_title",
+    "ja": "グランドアリーナ対戦結果",
+    "en": "Grand Arena Results"
+  },
+  {
+    "id": "ui/text.json/arena_grand_result_total",
+    "ja": "TOTAL",
+    "en": "TOTAL"
+  },
+  {
+    "id": "ui/text.json/arena_grand_result_total_point",
+    "ja": "合計",
+    "en": "Total"
+  },
+  {
+    "id": "ui/text.json/arena_grand_strength_title",
+    "ja": "戦力",
+    "en": "Power"
+  },
+  {
+    "id": "ui/text.json/arena_grand_time_reward_get",
+    "ja": "受取",
+    "en": "Claim"
+  },
+  {
+    "id": "ui/text.json/arena_grand_time_reward_get_num",
+    "ja": "受取可能数　{0}個",
+    "en": "Available to Claim: {0}"
+  },
+  {
+    "id": "ui/text.json/arena_grand_time_reward_notice",
+    "ja": "現在の順位に応じて\n1時間ごとに付与される報酬が増加\n※上限値を超えると増加が停止します",
+    "en": "Rewards accumulate every hour based on your rank.\nAccumulation stops when you reach the cap."
+  },
+  {
+    "id": "ui/text.json/arena_grand_time_reward_per_hour",
+    "ja": "{0}個／時間",
+    "en": "{0} per hour"
+  },
+  {
+    "id": "ui/text.json/arena_grand_time_reward_rank",
+    "ja": "位",
+    "en": "Rank"
+  },
+  {
+    "id": "ui/text.json/arena_grand_time_reward_title",
+    "ja": "タイム報酬",
+    "en": "Hourly Rewards"
+  },
+  {
+    "id": "ui/text.json/arena_list_update_all",
+    "ja": "全員と対戦しました\nリストを更新します",
+    "en": "You've fought every opponent. The list will refresh."
+  },
+  {
+    "id": "ui/text.json/arena_list_update_confirm",
+    "ja": "リストを更新しますか？",
+    "en": "Refresh the list?"
+  },
+  {
+    "id": "ui/text.json/arena_list_update_ex_01",
+    "ja": "魔法石×{0}を消費して更新しますか？",
+    "en": "Spend {0} Magic Stones to refresh?"
+  },
+  {
+    "id": "ui/text.json/arena_list_update_induction",
+    "ja": "{0}時のその他の事項については\nMENU内の「特商法補足事項」をご確認ください",
+    "en": "For other terms applicable to {0}, see Supplementary Commerce Terms in the menu."
+  },
+  {
+    "id": "ui/text.json/arena_list_update_result",
+    "ja": "リストを更新しました",
+    "en": "List refreshed"
+  },
+  {
+    "id": "ui/text.json/arena_list_update_title",
+    "ja": "リスト更新",
+    "en": "Refresh List"
+  },
+  {
+    "id": "ui/text.json/arena_list_update_update_time_title",
+    "ja": "無料更新まであと",
+    "en": "Next Free Refresh"
+  },
+  {
+    "id": "ui/text.json/arena_ranking_dialog_empty",
+    "ja": "未参加",
+    "en": "Did not participate"
+  },
+  {
+    "id": "ui/text.json/arena_ranking_dialog_my_result_title",
+    "ja": "前シーズン最終結果",
+    "en": "Last Season's Final Results"
+  },
+  {
+    "id": "ui/text.json/arena_ranking_dialog_my_result_title_now",
+    "ja": "現在の順位",
+    "en": "Current Rank"
+  },
+  {
+    "id": "ui/text.json/arena_ranking_dialog_tab_MyRank",
+    "ja": "自分",
+    "en": "My Rank"
+  },
+  {
+    "id": "ui/text.json/arena_ranking_dialog_tab_Top10",
+    "ja": "TOP10",
+    "en": "TOP 10"
+  },
+  {
+    "id": "ui/text.json/arena_ranking_dialog_tab_Top100",
+    "ja": "51～100",
+    "en": "51–100"
+  },
+  {
+    "id": "ui/text.json/arena_ranking_dialog_tab_Top50",
+    "ja": "11～50",
+    "en": "11–50"
+  },
+  {
+    "id": "ui/text.json/arena_ranking_dialog_title",
+    "ja": "ランキング",
+    "en": "Rankings"
+  },
+  {
+    "id": "ui/text.json/arena_result_grand_title_defeat",
+    "ja": "グランドアリーナ\n敗北",
+    "en": "Grand Arena\nDefeat"
+  },
+  {
+    "id": "ui/text.json/arena_result_grand_title_draw",
+    "ja": "グランドアリーナ\n引き分け",
+    "en": "Grand Arena\nDraw"
+  },
+  {
+    "id": "ui/text.json/arena_result_grand_title_perfect_victory",
+    "ja": "グランドアリーナ\n完全勝利",
+    "en": "Grand Arena\nPerfect Victory"
+  },
+  {
+    "id": "ui/text.json/arena_result_grand_title_victory",
+    "ja": "グランドアリーナ\n勝利",
+    "en": "Grand Arena\nVictory"
+  },
+  {
+    "id": "ui/text.json/arena_result_next_title",
+    "ja": "シーズン報酬アップまで",
+    "en": "To Next Season Reward Tier"
+  },
+  {
+    "id": "ui/text.json/arena_result_reward_title",
+    "ja": "獲得報酬",
+    "en": "Rewards Earned"
+  },
+  {
+    "id": "ui/text.json/arena_result_score_title",
+    "ja": "スコア",
+    "en": "Score"
+  },
+  {
+    "id": "ui/text.json/arena_result_title_defeat",
+    "ja": "アリーナ\n敗北",
+    "en": "Arena\nDefeat"
+  },
+  {
+    "id": "ui/text.json/arena_result_title_draw",
+    "ja": "アリーナ\n引き分け",
+    "en": "Arena\nDraw"
+  },
+  {
+    "id": "ui/text.json/arena_result_title_perfect_victory",
+    "ja": "アリーナ\n完全勝利",
+    "en": "Arena\nPerfect Victory"
+  },
+  {
+    "id": "ui/text.json/arena_result_title_victory",
+    "ja": "アリーナ\n勝利",
+    "en": "Arena\nVictory"
+  },
+  {
+    "id": "ui/text.json/arena_reward_dialog_rank",
+    "ja": "～{0}位",
+    "en": "Through Rank {0}"
+  },
+  {
+    "id": "ui/text.json/arena_reward_dialog_rank_out",
+    "ja": "圏外",
+    "en": "Unranked"
+  },
+  {
+    "id": "ui/text.json/arena_reward_dialog_tab_ranking",
+    "ja": "ランキング報酬",
+    "en": "Ranking Rewards"
+  },
+  {
+    "id": "ui/text.json/arena_reward_dialog_tab_score",
+    "ja": "クラス報酬",
+    "en": "Class Rewards"
+  },
+  {
+    "id": "ui/text.json/arena_reward_dialog_title",
+    "ja": "報酬確認",
+    "en": "View Rewards"
+  },
+  {
+    "id": "ui/text.json/arena_root_decide_title",
+    "ja": "対戦一覧へ",
+    "en": "View Matches"
+  },
+  {
+    "id": "ui/text.json/arena_root_deco",
+    "ja": "story",
+    "en": "story"
+  },
+  {
+    "id": "ui/text.json/arena_root_defence_deck_title",
+    "ja": "防衛編成",
+    "en": "Defense Formation"
+  },
+  {
+    "id": "ui/text.json/arena_root_exhange_size_title",
+    "ja": "交換所",
+    "en": "Exchange"
+  },
+  {
+    "id": "ui/text.json/arena_root_grand_title",
+    "ja": "グランドアリーナ",
+    "en": "Grand Arena"
+  },
+  {
+    "id": "ui/text.json/arena_root_leader_skill_title",
+    "ja": "リーダースキル",
+    "en": "Leader Skill"
+  },
+  {
+    "id": "ui/text.json/arena_root_reward_size_title",
+    "ja": "報酬確認",
+    "en": "View Rewards"
+  },
+  {
+    "id": "ui/text.json/arena_root_season",
+    "ja": "シーズン{0}",
+    "en": "Season {0}"
+  },
+  {
+    "id": "ui/text.json/arena_root_size_title",
+    "ja": "ランキング",
+    "en": "Rankings"
+  },
+  {
+    "id": "ui/text.json/arena_root_time_day_title",
+    "ja": "デイリー集計まで",
+    "en": "Until Daily Results"
+  },
+  {
+    "id": "ui/text.json/arena_root_time_title",
+    "ja": "終了まで",
+    "en": "Time Left"
+  },
+  {
+    "id": "ui/text.json/arena_root_title",
+    "ja": "アリーナ",
+    "en": "Arena"
+  },
+  {
+    "id": "ui/text.json/arena_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/arena_tier_up_reward_up_title",
+    "ja": "シーズン報酬アップ！",
+    "en": "Season Rewards Increased!"
+  },
+  {
+    "id": "ui/text.json/arena_tier_up_title",
+    "ja": "クラス\n昇格",
+    "en": "Class\nPromotion"
+  },
+  {
+    "id": "ui/text.json/arena_user_invalid_text",
+    "ja": "※※※※",
+    "en": "****"
+  }
+]

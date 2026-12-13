@@ -1,0 +1,937 @@
+[
+  {
+    "id": "section/6023/line/1/msg_text",
+    "ja": "――ロム爺から魔女教徒の情報を得たスバル\nは、彼らを追うべくすぐさま出発した。その\n日の夜は、森で野宿することになり……",
+    "en": "After hearing about the Witch Cultists from Old Man Rom, Subaru sets out in pursuit. That night, he camps in the forest."
+  },
+  {
+    "id": "section/6023/line/10/msg_text",
+    "ja": "スバルが推測する限り、彼らは一ヶ所に\n定まった秘密基地のようなものを\n作らないことでその隠匿性を保っている。",
+    "en": "As far as Subaru could tell, they stayed hidden by doing without a permanent base."
+  },
+  {
+    "id": "section/6023/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/11/msg_text",
+    "ja": "ちょうど、おあつらえ向きに、\n息をひそめるのにぴったりの森が\n近くにあるな",
+    "en": "Well, look at that. There’s a forest nearby that’s just right for laying low."
+  },
+  {
+    "id": "section/6023/line/12/msg_text",
+    "ja": "地図に印をつけるスバルの視界が霞んだ。\nパトラッシュと同様に彼自身も\n体力の限界であることを自覚する。",
+    "en": "His vision blurred as he marked the map. He realized he was just as exhausted as Patrasche."
+  },
+  {
+    "id": "section/6023/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/13/msg_text",
+    "ja": "これで明日へばっちまったら、\nパトラッシュにも怒られちまうな",
+    "en": "She’ll be mad at me if I’m the one who keels over tomorrow."
+  },
+  {
+    "id": "section/6023/line/14/msg_text",
+    "ja": "スバルは毛布を羽織り、まぶたを閉じる。\n深い眠りは、すぐにやってきた。",
+    "en": "Subaru wrapped himself in a blanket and closed his eyes. Deep sleep came quickly."
+  },
+  {
+    "id": "section/6023/line/15/msg_text",
+    "ja": "――王都の大通り・夜",
+    "en": "—The capital, main street. Night."
+  },
+  {
+    "id": "section/6023/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/16/msg_text",
+    "ja": "――あれ？",
+    "en": "—Huh?"
+  },
+  {
+    "id": "section/6023/line/17/msg_text",
+    "ja": "夜の王都だ。\n周囲にはたくさんの人がいて、\n喧騒に包まれている。",
+    "en": "It was night in the capital. Crowds bustled all around him."
+  },
+  {
+    "id": "section/6023/line/18/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/18/msg_text",
+    "ja": "スバル、何してるの？\n早くいかないと、人形劇が\n終わっちゃうわよ？",
+    "en": "Subaru, what are you doing? Hurry, or we’ll miss the puppet show."
+  },
+  {
+    "id": "section/6023/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/19/msg_text",
+    "ja": "人形劇？",
+    "en": "Puppet show?"
+  },
+  {
+    "id": "section/6023/line/2/msg_text",
+    "ja": "――森・夜",
+    "en": "—The forest. Night."
+  },
+  {
+    "id": "section/6023/line/21/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/21/msg_text",
+    "ja": "スバルくん、こっちです。\nよく見える特等席を取っておきました",
+    "en": "This way, Subaru. I saved us the best seats, where we can see everything."
+  },
+  {
+    "id": "section/6023/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/22/msg_text",
+    "ja": "お、レム！\n悪ぃな、場所取りなんかさせちまって",
+    "en": "Oh, Rem! Sorry I made you save seats for us."
+  },
+  {
+    "id": "section/6023/line/24/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/24/msg_text",
+    "ja": "えヘヘ……褒めてくれても構いませんよ？",
+    "en": "Hehe… You could praise me if you like."
+  },
+  {
+    "id": "section/6023/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/25/msg_text",
+    "ja": "よしよし",
+    "en": "Good girl."
+  },
+  {
+    "id": "section/6023/line/26/msg_text",
+    "ja": "スバルが頭を撫でてやると、\nレムは心地よさそうに眼を細める。",
+    "en": "When Subaru patted her head, Rem closed her eyes partway in contentment."
+  },
+  {
+    "id": "section/6023/line/27/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/27/msg_text",
+    "ja": "ほらほら、二人とも、\nもう始まるみたいよ",
+    "en": "Come on, you two. I think it’s starting."
+  },
+  {
+    "id": "section/6023/line/28/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/28/msg_text",
+    "ja": "さぁ、さぁさぁさぁお立ち会いデス",
+    "en": "Step right up! Come one, come all!"
+  },
+  {
+    "id": "section/6023/line/28390/msg_character",
+    "ja": "パトラッシュ",
+    "en": "Patrasche"
+  },
+  {
+    "id": "section/6023/line/28390/msg_text",
+    "ja": "――",
+    "en": "—"
+  },
+  {
+    "id": "section/6023/line/29/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/29/msg_text",
+    "ja": "これよりご覧に入れますのは、\n愛に殉じた一人の少女の顛末――",
+    "en": "We present to you the tale of a girl who gave her life for love!"
+  },
+  {
+    "id": "section/6023/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/3/msg_text",
+    "ja": "気にするな、パトラッシュ。\nただでさえ限界近かったのに、\nむしろよくここまで走ってくれたよ",
+    "en": "Don’t worry, Patrasche. You were already near your limit. I’m amazed you ran this far."
+  },
+  {
+    "id": "section/6023/line/30/msg_text",
+    "ja": "人形使いが口上を述べると、小さな\n舞台の上に一人の少女の人形が現れる。",
+    "en": "As the puppeteer made his introduction, a puppet of a young girl appeared on the little stage."
+  },
+  {
+    "id": "section/6023/line/31/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/31/msg_text",
+    "ja": "少女の目的は、洞窟で捕らわれてしまった\n最愛の少年を救うこと",
+    "en": "The girl had come to save her beloved, a boy held captive in a cave."
+  },
+  {
+    "id": "section/6023/line/31350/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/31350/msg_text",
+    "ja": "――",
+    "en": "—"
+  },
+  {
+    "id": "section/6023/line/32/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/32/msg_text",
+    "ja": "少女は単身、洞窟に乗り込むのデス！\n数で押し寄せる敵に対して、\n我が身が傷つくのも厭わずに戦った！",
+    "en": "She entered the cave all alone! Foes swarmed her, yet she fought without a thought for her own well-being!"
+  },
+  {
+    "id": "section/6023/line/32186/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/32186/msg_text",
+    "ja": "夢――",
+    "en": "A dream—"
+  },
+  {
+    "id": "section/6023/line/33/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/33/msg_text",
+    "ja": "あああ、なんという献身！\nこれぞ愛、まさしく愛！\n愛愛愛愛愛のなせる業なのデス！",
+    "en": "Ahhh, what devotion! It’s love! Love indeed! All through the power of love, love, love, love, love!"
+  },
+  {
+    "id": "section/6023/line/34/msg_text",
+    "ja": "小さな舞台の上で、少女の人形が\n縦横無尽に飛び回って、覆面の怪人共を\n得物の鉄球と魔法でなぎ倒していく。",
+    "en": "The girl swept back and forth across the little stage, bringing down the masked villains with her iron ball and magic."
+  },
+  {
+    "id": "section/6023/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/35/msg_text",
+    "ja": "はは……",
+    "en": "Ha ha…"
+  },
+  {
+    "id": "section/6023/line/36/msg_text",
+    "ja": "なんだこの茶番は……と、\nスバルは心ここにあらずで人形劇を眺める。",
+    "en": "What is this farce? Subaru watched the puppet show with his mind elsewhere."
+  },
+  {
+    "id": "section/6023/line/37/msg_text",
+    "ja": "まるで子ども騙しだ。\nなんで、こんなものを\n自分は見にきているのだろう？",
+    "en": "It was the kind of thing you used to fool children. Why had he come to see it?"
+  },
+  {
+    "id": "section/6023/line/37765/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/37765/msg_text",
+    "ja": "――ッ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/6023/line/38/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/38/msg_text",
+    "ja": "――見るのデス",
+    "en": "—Watch."
+  },
+  {
+    "id": "section/6023/line/39/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/39/msg_text",
+    "ja": "愛のために少女は身を尽くして戦った。\nその運命に抗ったのデス",
+    "en": "The girl poured all she had into her fight for love. She defied her very fate!"
+  },
+  {
+    "id": "section/6023/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/4/msg_text",
+    "ja": "いいから。今日はもう休め。\n俺もそうするから",
+    "en": "It’s all right. Rest for tonight. I will, too."
+  },
+  {
+    "id": "section/6023/line/40/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/40/msg_text",
+    "ja": "しかし、しかししかししかしぃ――",
+    "en": "But, but, but, but—"
+  },
+  {
+    "id": "section/6023/line/41/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/41/msg_text",
+    "ja": "思い届かず破れ、愛は行き場を失い、\n願いは果たされず虚空を舞った――",
+    "en": "Her feelings never reached him. Her love had nowhere to go. Her wish went unanswered and drifted into the void."
+  },
+  {
+    "id": "section/6023/line/42/msg_text",
+    "ja": "少女の人形が、\n宙に釣り上げられ、ねじ切られる。",
+    "en": "The girl was hoisted into the air, twisted until she broke."
+  },
+  {
+    "id": "section/6023/line/43/msg_text",
+    "ja": "首を半回転させ、手足の関節をあらぬ方向に\n曲げて、おどけた道化師のような\nポーズを取らせられる。",
+    "en": "Her head turned halfway round, the joints of her arms and legs bent the wrong way, and she was made to pose like a clown."
+  },
+  {
+    "id": "section/6023/line/43428/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/43428/msg_text",
+    "ja": "あ――",
+    "en": "Ah—"
+  },
+  {
+    "id": "section/6023/line/44/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/44/msg_text",
+    "ja": "少女は……『怠惰』だったのデス",
+    "en": "The girl… was slothful."
+  },
+  {
+    "id": "section/6023/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/45/msg_text",
+    "ja": "やめろ――",
+    "en": "Stop it—"
+  },
+  {
+    "id": "section/6023/line/46/msg_text",
+    "ja": "ひどく、気分が悪い。\nどうしてこんな場所にいるのか？",
+    "en": "He felt violently ill. Why was he here?"
+  },
+  {
+    "id": "section/6023/line/47/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/47/msg_text",
+    "ja": "スバルくん",
+    "en": "Subaru."
+  },
+  {
+    "id": "section/6023/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/48/msg_text",
+    "ja": "ああ……レム",
+    "en": "Oh… Rem."
+  },
+  {
+    "id": "section/6023/line/49547/msg_character",
+    "ja": "パトラッシュ",
+    "en": "Patrasche"
+  },
+  {
+    "id": "section/6023/line/49547/msg_text",
+    "ja": "――",
+    "en": "—"
+  },
+  {
+    "id": "section/6023/line/5/msg_text",
+    "ja": "優しく頭を撫でてやると、\nすでに体力の限界に達していた地竜は\nすぐに眠りに就いた。",
+    "en": "He stroked her head gently, and the exhausted ground dragon fell asleep at once."
+  },
+  {
+    "id": "section/6023/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/50/msg_text",
+    "ja": "なんか、胸くそ悪ぃ劇だな。\nこんなん見るこたねぇよ。いこうぜ――",
+    "en": "This is a sick excuse for a play. You don’t need to see this. Come on, let’s—"
+  },
+  {
+    "id": "section/6023/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/51/msg_text",
+    "ja": "――え？",
+    "en": "—Huh?"
+  },
+  {
+    "id": "section/6023/line/52/msg_text",
+    "ja": "隣で一緒に人形劇を見ていた少女の姿は\n消えていた。",
+    "en": "The girl who’d sat beside him watching the show was gone."
+  },
+  {
+    "id": "section/6023/line/53/msg_text",
+    "ja": "少女の姿は正面の舞台の上に、ある。",
+    "en": "There she was, on the stage in front of him."
+  },
+  {
+    "id": "section/6023/line/54/msg_text",
+    "ja": "宙に釣り上げられたレムの体は、\n舞台の上の人形と同じポーズを\nとらされていた。",
+    "en": "Rem’s body hung in the air, forced into the same pose as the puppet."
+  },
+  {
+    "id": "section/6023/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/55/msg_text",
+    "ja": "れ、レム……",
+    "en": "R-Rem…"
+  },
+  {
+    "id": "section/6023/line/56/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/56/msg_text",
+    "ja": "見るのデス。焼きつけるのデス。\nアナタの、行いの結果そのものを",
+    "en": "Look. Burn it into your eyes. This is the very consequence of your actions."
+  },
+  {
+    "id": "section/6023/line/57/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/57/msg_text",
+    "ja": "アナタの行いの結果デス。\nアナタは何もせず『怠惰』であった。\nそれゆえに少女は死んだのデス！",
+    "en": "The consequence of your actions! You did nothing. You were slothful. And so the girl died!"
+  },
+  {
+    "id": "section/6023/line/58/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/58/msg_text",
+    "ja": "アナタが、殺したのデス！",
+    "en": "You killed her!"
+  },
+  {
+    "id": "section/6023/line/58769/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/58769/msg_text",
+    "ja": "ここ……",
+    "en": "This is…"
+  },
+  {
+    "id": "section/6023/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/59/msg_text",
+    "ja": "――やめろ",
+    "en": "—Stop."
+  },
+  {
+    "id": "section/6023/line/6/msg_text",
+    "ja": "スバルは常備している地図を開いて、\n焚き火の明かりを頼りに\nデギルタ周辺の地理を確認する。",
+    "en": "Subaru unfolded the map he always carried and studied the terrain around Degilta by the light of the fire."
+  },
+  {
+    "id": "section/6023/line/60/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/60/msg_text",
+    "ja": "ワタシの腕で、\nワタシの指で、\nワタシの体で！",
+    "en": "With my arms! With my fingers! With my body!"
+  },
+  {
+    "id": "section/6023/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/61/msg_text",
+    "ja": "やめろ……っ！",
+    "en": "Stop it…!"
+  },
+  {
+    "id": "section/6023/line/62/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/62/msg_text",
+    "ja": "アナタが、アナタが、アナタがアナタが\nアナタがアナタがたがたがたぁ……",
+    "en": "You, you, you, you, you-you-you-you-you…"
+  },
+  {
+    "id": "section/6023/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/64/msg_text",
+    "ja": "――やめろぉぉっ！",
+    "en": "—Stooop!"
+  },
+  {
+    "id": "section/6023/line/65/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/65/msg_text",
+    "ja": "殺したの、デス！",
+    "en": "You killed her!"
+  },
+  {
+    "id": "section/6023/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/66/msg_text",
+    "ja": "ペテルギウスぅぅぅぅぅ！！",
+    "en": "Petelgeuse!!"
+  },
+  {
+    "id": "section/6023/line/67/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6023/line/67/msg_text",
+    "ja": "――スバルくん！",
+    "en": "—Subaru!"
+  },
+  {
+    "id": "section/6023/line/67924/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/67924/msg_text",
+    "ja": "は――",
+    "en": "Hah—"
+  },
+  {
+    "id": "section/6023/line/68/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/68/msg_text",
+    "ja": "スバルくん……",
+    "en": "Subaru…"
+  },
+  {
+    "id": "section/6023/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/69/msg_text",
+    "ja": "レム……",
+    "en": "Rem…"
+  },
+  {
+    "id": "section/6023/line/7/msg_text",
+    "ja": "この二十年間、スバルもただ闇雲に\n魔女教を追ってきたわけではなかった。",
+    "en": "He hadn’t spent twenty years following the Witch’s Cult blindly."
+  },
+  {
+    "id": "section/6023/line/70/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/70/msg_text",
+    "ja": "大丈夫ですか？\nとても、うなされていました……",
+    "en": "Are you all right? You were in terrible distress…"
+  },
+  {
+    "id": "section/6023/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/71/msg_text",
+    "ja": "――心配いらねぇよ。\nいつもの夢だ",
+    "en": "—You don’t have to worry. It’s the usual dream."
+  },
+  {
+    "id": "section/6023/line/72/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/72/msg_text",
+    "ja": "けど……",
+    "en": "But…"
+  },
+  {
+    "id": "section/6023/line/73/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/73/msg_text",
+    "ja": "――何か、お話をしましょう。\n気が紛れるような",
+    "en": "—Let’s talk about something. Anything to take your mind off it."
+  },
+  {
+    "id": "section/6023/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/74/msg_text",
+    "ja": "お話って……ったく",
+    "en": "Talk about something… Honestly."
+  },
+  {
+    "id": "section/6023/line/75/msg_text",
+    "ja": "脳内で作り出した幻覚でしかない少女に、\n何を言わせているのだろうか。",
+    "en": "What was he making this girl say? She was nothing more than a vision out of his own head."
+  },
+  {
+    "id": "section/6023/line/76/msg_text",
+    "ja": "とはいえ、すぐに眠れそうにないのも\n事実である。彼女に付き合う以外に、\n選択肢はなかった。",
+    "en": "All the same, he wasn’t getting back to sleep soon. All he could do was humor her."
+  },
+  {
+    "id": "section/6023/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/77/msg_text",
+    "ja": "――そういや、ベアトリスに会ったよ",
+    "en": "—Come to think of it, I saw Beatrice."
+  },
+  {
+    "id": "section/6023/line/77794/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/77794/msg_text",
+    "ja": "――っ",
+    "en": "—!"
+  },
+  {
+    "id": "section/6023/line/78/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/78/msg_text",
+    "ja": "お元気そうでしたか？\nレムも、久しぶりにお話したかったです",
+    "en": "Did she look well? I wish I could have spoken to her, too. It’s been so long."
+  },
+  {
+    "id": "section/6023/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/79/msg_text",
+    "ja": "――お前と同じで、何も変わってねぇよ。\n相変わらず、生意気な幼女様だ",
+    "en": "—She hasn’t changed, any more than you have. Same little brat as ever."
+  },
+  {
+    "id": "section/6023/line/8/msg_text",
+    "ja": "魔女教徒たちの大多数は、市井の人々の\n中に紛れ込んでおり、福音書に書かれた\n指示に従って行動している。",
+    "en": "Most cultists lived among ordinary people, and they acted on instructions written in their Gospels."
+  },
+  {
+    "id": "section/6023/line/80/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/80/msg_text",
+    "ja": "スバルくんたら、またそうやって\n怒らせてしまったんじゃないですか？",
+    "en": "There you go again, Subaru. I bet you made her angry."
+  },
+  {
+    "id": "section/6023/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/81/msg_text",
+    "ja": "ハハッ……まあな。\n返す言葉もねぇよ――",
+    "en": "Ha… I did. You’ve got me there."
+  },
+  {
+    "id": "section/6023/line/82/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/82/msg_text",
+    "ja": "他には何かありませんか？\n楽しいお話",
+    "en": "Isn’t there anything else? Something nice?"
+  },
+  {
+    "id": "section/6023/line/82/option/0/msg_quote",
+    "ja": "そうだな。屋敷の様子とかか？",
+    "en": "Let’s see. How about what the mansion looked like?"
+  },
+  {
+    "id": "section/6023/line/82/option/0/msg_quote_subject",
+    "ja": "屋敷の話",
+    "en": "Talk about the mansion"
+  },
+  {
+    "id": "section/6023/line/82/option/1/msg_quote",
+    "ja": "拝借してきた物の話とかはどうだ？",
+    "en": "How about the things I borrowed?"
+  },
+  {
+    "id": "section/6023/line/82/option/1/msg_quote_subject",
+    "ja": "盗品の話",
+    "en": "Talk about the loot"
+  },
+  {
+    "id": "section/6023/line/82000/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/82000/msg_text",
+    "ja": "――！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/6023/line/83/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/83/msg_text",
+    "ja": "――お金になりそうなものはまだたくさん\nあったのに、どうしてもっと持って\nいかなかったんですか？",
+    "en": "There were plenty of other things worth money. Why didn’t you take more?"
+  },
+  {
+    "id": "section/6023/line/83606/msg_character",
+    "ja": "パトラッシュ",
+    "en": "Patrasche"
+  },
+  {
+    "id": "section/6023/line/83606/msg_text",
+    "ja": "――",
+    "en": "—"
+  },
+  {
+    "id": "section/6023/line/84/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/84/msg_text",
+    "ja": "例えば、衣装部屋に残されていた服とか。\n生地は傷んでいても、ボタンや\n飾りの宝石は高い値段がついたと思います",
+    "en": "The clothes left in the dressing room, for instance. Even if the cloth was ruined, the buttons and jewels might have sold for a lot."
+  },
+  {
+    "id": "section/6023/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/85/msg_text",
+    "ja": "聞かなくても、わかるだろ",
+    "en": "You don’t need to ask. You know why."
+  },
+  {
+    "id": "section/6023/line/86/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/86/msg_text",
+    "ja": "……スバルくんは、優しいですね",
+    "en": "…You’re kind, Subaru."
+  },
+  {
+    "id": "section/6023/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/87/msg_text",
+    "ja": "優しい男は、こんなことしてねぇよ",
+    "en": "A kind man wouldn’t be doing this."
+  },
+  {
+    "id": "section/6023/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/88/msg_text",
+    "ja": "――なんか、全然楽しい話じゃねぇな",
+    "en": "—That wasn’t much of a nice story, was it?"
+  },
+  {
+    "id": "section/6023/line/89/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/89/msg_text",
+    "ja": "レムはこうしてスバルくんと\nお話をしているだけで楽しいです",
+    "en": "Just sitting here talking with you is nice for me, Subaru."
+  },
+  {
+    "id": "section/6023/line/9/msg_text",
+    "ja": "また、何らかの破壊活動を起こす際は、\nたいていその現場近くに\n即席の拠点を設けていた。",
+    "en": "Whenever they set out to wreak havoc, they usually made a temporary camp somewhere nearby."
+  },
+  {
+    "id": "section/6023/line/90/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/90/msg_text",
+    "ja": "レムー",
+    "en": "Rem…"
+  },
+  {
+    "id": "section/6023/line/91/msg_text",
+    "ja": "スバルはそのまま、自らの生み出した幻と話\nし続ける。まるで懺悔でもするかのように。",
+    "en": "Subaru went on talking with the vision he had made, as though making a confession."
+  },
+  {
+    "id": "section/6023/line/92/msg_text",
+    "ja": "やがて空が白む頃、レムの幻は消え、\nスバルは短い眠りに就いた。",
+    "en": "When the sky began to pale, the vision of Rem faded, and Subaru slept a little."
+  },
+  {
+    "id": "section/6023/line/94/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/94/msg_text",
+    "ja": "どうでしたか？　お屋敷の様子は",
+    "en": "How was it? What did the mansion look like?"
+  },
+  {
+    "id": "section/6023/line/95/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/95/msg_text",
+    "ja": "まぁ、悲惨って言ったら悲惨だったよ",
+    "en": "Well, it was a sorry sight, all right."
+  },
+  {
+    "id": "section/6023/line/96/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/96/msg_text",
+    "ja": "でも思ったより荒らされてなかったな。\nあれは――",
+    "en": "But it hadn’t been picked over as much as I thought. That must’ve been…"
+  },
+  {
+    "id": "section/6023/line/97/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6023/line/97/msg_text",
+    "ja": "あれは？",
+    "en": "It must’ve been what?"
+  },
+  {
+    "id": "section/6023/line/98/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6023/line/98/msg_text",
+    "ja": "いや、何でもねぇ",
+    "en": "Nothing. Never mind."
+  },
+  {
+    "id": "section/6023/scene/50/name",
+    "ja": "夢[♪]",
+    "en": "A Dream[♪]"
+  },
+  {
+    "id": "section/6023/scene/50/route",
+    "ja": "本編：共通",
+    "en": "Main Story: Common"
+  }
+]

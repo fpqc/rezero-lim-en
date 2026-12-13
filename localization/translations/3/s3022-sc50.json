@@ -1,0 +1,342 @@
+[
+  {
+    "id": "section/3022/line/1/msg_text",
+    "ja": "――牢名主を警戒するまま、時が過ぎていき\nスバルは前回死んだ七日目を迎える。",
+    "en": "Subaru keeps his guard up around the cell boss as the days pass. Then comes the seventh day, when he died last time."
+  },
+  {
+    "id": "section/3022/line/10/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3022/line/10/msg_text",
+    "ja": "馬鹿ね。エミリア様に何かあったら、\nこんなところにいるわけないでしょう",
+    "en": "Idiot. If something had happened to Lady Emilia, I wouldn’t be here."
+  },
+  {
+    "id": "section/3022/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/11/msg_text",
+    "ja": "ああ、まぁ、そりゃそうだよな……",
+    "en": "Oh, well, yeah. Of course…"
+  },
+  {
+    "id": "section/3022/line/12/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3022/line/12/msg_text",
+    "ja": "ただ、王都の方で何かとキナ臭い\n動きがあることは事実よ",
+    "en": "Still, there really is something suspicious going on in the capital."
+  },
+  {
+    "id": "section/3022/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/13/msg_text",
+    "ja": "キナ臭い……。\nリカードたちからも、アナスタシアさんが\nそんなこと言ってたって聞いたな",
+    "en": "Suspicious… Ricardo’s crew said Anastasia had told them the same thing."
+  },
+  {
+    "id": "section/3022/line/14/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3022/line/14/msg_text",
+    "ja": "それもあって、バルスの事件について\n再捜査が進んでいない、といったところね",
+    "en": "That’s part of why reopening the investigation into your case has gotten nowhere, Barusu."
+  },
+  {
+    "id": "section/3022/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/15/msg_text",
+    "ja": "なるほどな……判然としないけど、\n警戒態勢ってわけか……",
+    "en": "I see… So you don’t know what’s going on, but you’re on alert…"
+  },
+  {
+    "id": "section/3022/line/16/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3022/line/16/msg_text",
+    "ja": "どうにも後手に回っている気がするわね。\nバルス自身、何か感じてることが、\nあるんじゃないの？",
+    "en": "I can’t help feeling we’re a step behind. Have you noticed anything yourself, Barusu?"
+  },
+  {
+    "id": "section/3022/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/17/msg_text",
+    "ja": "（俺のSOSを察知して、\n　何か知ってるかもと考えたから、\n　きてくれたのか……さすがは姉様だぜ）",
+    "en": "(She picked up on my SOS and thought I might know something, so she came herself… That’s Ram for you.)"
+  },
+  {
+    "id": "section/3022/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/18/msg_text",
+    "ja": "（けど……）",
+    "en": "(But…)"
+  },
+  {
+    "id": "section/3022/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/19/msg_text",
+    "ja": "俺も変な状況だと思ってはいる。\nけど、それが何かはわからねぇんだ",
+    "en": "I think it’s weird too. I just don’t know what’s behind it."
+  },
+  {
+    "id": "section/3022/line/2/msg_text",
+    "ja": "――ギルモア監獄の面会室・昼",
+    "en": "—Gilmore Prison visiting room, daytime"
+  },
+  {
+    "id": "section/3022/line/20/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3022/line/20/msg_text",
+    "ja": "愚鈍ね",
+    "en": "How slow of you."
+  },
+  {
+    "id": "section/3022/line/20/option/0/msg_quote",
+    "ja": "何もわかってないのはお互い様だろ、\nって言いたいのをぐっと堪えるぜ……！",
+    "en": "I’d like to say neither of us has a damn clue, but I’ll bite my tongue…!"
+  },
+  {
+    "id": "section/3022/line/20/option/0/msg_quote_subject",
+    "ja": "皮肉る",
+    "en": "Be sarcastic"
+  },
+  {
+    "id": "section/3022/line/20/option/1/msg_quote",
+    "ja": "しょうがねぇだろ……こっちも慣れない\n刑務所生活でいっぱいいっぱいなんだ……",
+    "en": "What do you expect? I’ve got my hands full getting used to prison…"
+  },
+  {
+    "id": "section/3022/line/20/option/1/msg_quote_subject",
+    "ja": "ヘコむ",
+    "en": "Get discouraged"
+  },
+  {
+    "id": "section/3022/line/21/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3022/line/21/msg_text",
+    "ja": "口に出して言ってる時点で、\n堪えられてないじゃない",
+    "en": "If you say it out loud, you aren’t biting your tongue."
+  },
+  {
+    "id": "section/3022/line/22/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3022/line/22/msg_text",
+    "ja": "ハッ！",
+    "en": "Hah!"
+  },
+  {
+    "id": "section/3022/line/23/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3022/line/23/msg_text",
+    "ja": "まぁ、いいわ。バルスに期待するだけ\n無駄だというのはわかっていたし",
+    "en": "Well, never mind. I knew better than to expect anything of you."
+  },
+  {
+    "id": "section/3022/line/24/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3022/line/24/msg_text",
+    "ja": "とにかく説明した通り、\nバルスをここから出すのには、もうしばらく\n時間がかかるから、覚悟しておきなさい",
+    "en": "As I said, Barusu, getting you out of here is going to take a little longer. Brace yourself for that."
+  },
+  {
+    "id": "section/3022/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/25/msg_text",
+    "ja": "わかった……。\nとにかく、きてくれてありがとうな",
+    "en": "Got it… Anyway, thanks for coming."
+  },
+  {
+    "id": "section/3022/line/26/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3022/line/26/msg_text",
+    "ja": "それと、レムが作った\n差し入れのお菓子だけど――",
+    "en": "Oh, and those treats Rem baked for you—"
+  },
+  {
+    "id": "section/3022/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/27/msg_text",
+    "ja": "おお、今日もあんのか！\nいつも悪いな……",
+    "en": "Oh, I get some today too? I don’t know what I’d do without them…"
+  },
+  {
+    "id": "section/3022/line/28/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3022/line/28/msg_text",
+    "ja": "くる途中で小腹が空いてラムが食べたから、\nバルスの分はないわ",
+    "en": "I got a little hungry on the way and ate them, so there’s none for you."
+  },
+  {
+    "id": "section/3022/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/29/msg_text",
+    "ja": "鬼かよ！？\nいや、鬼だったわ！",
+    "en": "What are you, an ogre?! Oh, right. You are!"
+  },
+  {
+    "id": "section/3022/line/3/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3022/line/3/msg_text",
+    "ja": "囚人服がよく似合うわね。\nとうとう終の住み処を見つけたという\n感じかしら？",
+    "en": "Those prison clothes suit you. Does it feel like you’ve finally found your forever home?"
+  },
+  {
+    "id": "section/3022/line/38114/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/38114/msg_text",
+    "ja": "――！",
+    "en": "—!"
+  },
+  {
+    "id": "section/3022/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/4/msg_text",
+    "ja": "冗談があんまり笑える状況じゃねぇから、\n突っ込みはなしでいいか？",
+    "en": "I’m not really in a place to laugh at that joke. Mind if I skip the comeback?"
+  },
+  {
+    "id": "section/3022/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/5/msg_text",
+    "ja": "……にしても、ちょっと意外だったぜ。\nまさかラムが面会にきてくれるなんてな",
+    "en": "…Anyway, color me surprised. I never thought you’d come visit, Ram."
+  },
+  {
+    "id": "section/3022/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/6/msg_text",
+    "ja": "（前回はなかった展開だ……\n　何かが変わったのか……？）",
+    "en": "(This didn’t happen last time… Did something change?)"
+  },
+  {
+    "id": "section/3022/line/7/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3022/line/7/msg_text",
+    "ja": "レムから、バルスが面会にいく度に\n冤罪を主張するっていうのを聞いて、\n少し気になっただけよ",
+    "en": "Rem told me you insist you were framed every time she sees you, Barusu. I was mildly curious."
+  },
+  {
+    "id": "section/3022/line/8/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3022/line/8/msg_text",
+    "ja": "それと、レムは今、エミリア様に\nついていて身動きが取れない状況だから",
+    "en": "Besides, she’s with Lady Emilia right now and can’t get away."
+  },
+  {
+    "id": "section/3022/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/9/msg_text",
+    "ja": "エミリアに何かあったのか！？",
+    "en": "Did something happen to Emilia?!"
+  },
+  {
+    "id": "section/3022/line/98/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/3022/line/98/msg_text",
+    "ja": "てっきり……いいえ、確実に\nバルスは前科があると思ってたわ",
+    "en": "I thought you might… No, I was certain you had a criminal record, Barusu."
+  },
+  {
+    "id": "section/3022/line/99/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/99/msg_text",
+    "ja": "全身善良の塊みたいな俺のどこに\nそんな要素が！",
+    "en": "How can you say that about a guy who’s the very picture of innocence?!"
+  },
+  {
+    "id": "section/3022/scene/50/name",
+    "ja": "ラムの面会[♪]",
+    "en": "A Visit from Ram[♪]"
+  },
+  {
+    "id": "section/3022/scene/50/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

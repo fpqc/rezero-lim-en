@@ -1,0 +1,632 @@
+[
+  {
+    "id": "data/home_voices.json/models/rem_2ndidle01/touch/0/t",
+    "ja": "今回の舞台衣装…レムに似合っていますか？えへへ…ありがとうございます！胸を張ってステージに立ちますね！",
+    "en": "Does this stage outfit suit me? Ehehe… Thank you! I'll wear it proudly onstage!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_2ndidle01/touch/1/t",
+    "ja": "この日のために歌と踊りの稽古をしっかり積んできました。鬼がかったパフォーマンスを期待してくれて構いませんよ。",
+    "en": "I've been practicing my singing and dancing for this day. You can expect a performance fit for an oni!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_2ndidle01/touch/2/t",
+    "ja": "先ほど楽屋で、姉さまから差し入れのふかし芋をいただきました。これで百人力です。今日の舞台の成功は間違いありません。",
+    "en": "My sister brought me some steamed potatoes backstage. Now I feel a hundred times stronger. Today's show is sure to be a success."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_amusementpark01/touch/0/t",
+    "ja": "誰かを好きになったら止められない気持ち、レムにはわかります。そんな誰かと二人きりで過ごせる時間があったら素敵ですよね。",
+    "en": "I know how it feels when you fall for someone and can't stop yourself. It would be lovely to have time alone with someone you feel that way about."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_amusementpark01/touch/1/t",
+    "ja": "この遊園地は広いですが、たとえ迷子になっても心配はいりません。迷子捜索の秘策があるので、安心して迷ってください。",
+    "en": "This amusement park is big, but don't worry if you get lost. I have a secret way of finding lost people, so feel free to get lost."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_amusementpark01/touch/2/t",
+    "ja": "スバルくん、レムはカップルジュースというものがとても気になっていまして、その、もしよろしければ。",
+    "en": "Subaru, I'm very curious about this drink for couples. Um, if you wouldn't mind…"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/birthday/0/t",
+    "ja": "お姉ちゃんの誕生日！たくさんお芋をふかさないと！",
+    "en": "It's Big Sis's birthday! I've got so many potatoes to steam!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/christmas/0/t",
+    "ja": "動物に乗ったヒゲのおじいさん？族長の知り合いなのかな？",
+    "en": "An old man with a beard who rides an animal? Maybe the village chief knows him."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/idle/0/t",
+    "ja": "あ、一人でも大丈夫だから。",
+    "en": "Oh, I'll be all right by myself."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/idle/1/t",
+    "ja": "今のうちにお芋掘りに行ってこようかな。",
+    "en": "Maybe I'll go dig up some potatoes while I have the chance."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/idle/2/t",
+    "ja": "お姉ちゃん、早く帰ってこないかな。",
+    "en": "I wish Big Sis would come home soon."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/morning/0/t",
+    "ja": "あ…おはようございます…はぁ…",
+    "en": "Oh… Good morning… Yawn…"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/morning/1/t",
+    "ja": "レムが起きるときは、お姉ちゃんはもう起きてて、お姉ちゃんの寝顔、見たことないかも。",
+    "en": "Big Sis is already awake by the time I get up. I don't think I've ever seen her asleep."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/newyear/0/t",
+    "ja": "新しい年もお姉ちゃんとずっと一緒にいたい。",
+    "en": "I want to stay with Big Sis all through the new year, too."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/night/0/t",
+    "ja": "晩ごはん作るの失敗しちゃった。",
+    "en": "I tried making dinner, but I messed it up."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/night/1/t",
+    "ja": "怖いときはお布団の中でお姉ちゃんが手を握っててくれる。",
+    "en": "When I'm scared, Big Sis gets under the covers and holds my hand."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/noon/0/t",
+    "ja": "うとうとして起きたらお布団の中でお姉ちゃんが運んでくれたみたい。",
+    "en": "I dozed off, and when I woke up, I was tucked in bed. Big Sis must have carried me there."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/noon/1/t",
+    "ja": "あの、お昼ご飯、レムが作ったふかし芋、食べる？",
+    "en": "Um, I made steamed potatoes for lunch. Would you like some?"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/touch/0/t",
+    "ja": "こ、この里に何か来ようなの？",
+    "en": "D-Did something come to the village?"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/touch/1/t",
+    "ja": "お姉ちゃんにはかなわないけど、レムも少しでも追いつけるように、頑張らなきゃ。",
+    "en": "I can't do what Big Sis can, but I have to work hard so I can at least catch up a little."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/touch/2/t",
+    "ja": "お姉ちゃんが大事なお役目をしているときは、レムは河原でずっと石を集めて積んでるの。だから一人でも平気。",
+    "en": "When Big Sis is busy with her important job, I collect stones by the river and pile them up. So I'm okay on my own."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/touch/3/t",
+    "ja": "お姉ちゃん、時々大人の人とお話ししてるけど、何を話してるのか、レムにはちっともわからないの。",
+    "en": "Sometimes Big Sis talks to the grown-ups, but I don't know what they're talking about at all."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/touch/4/t",
+    "ja": "そろそろお姉ちゃんが帰ってくる時間一緒に遊んでくれるかな。",
+    "en": "It's almost time for Big Sis to come home. I wonder if she'll play with me."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/touch/5/t",
+    "ja": "晩御飯はレムが作るね！バルバラウサギの肉と、きのみの炒め物と、ふかし芋！",
+    "en": "I'll make dinner! Barbara rabbit, stir-fried nuts, and steamed potatoes!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/touch/6/t",
+    "ja": "お姉ちゃん、大好き。",
+    "en": "I love you, Big Sis."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/touch/7/t",
+    "ja": "レムはお姉ちゃんのお手伝いをしたい。レムじゃ何もできないかもしれないけど、一緒にいたい。",
+    "en": "I want to help Big Sis. I might not be much use, but I want to be with her."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_childhood01/valentine/0/t",
+    "ja": "好きな人に贈り物？そういえば、レムはお姉ちゃんに、ちゃんとした贈り物ってあげたことないかも。",
+    "en": "A gift for someone you love? I don't think I've ever given Big Sis a proper present."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_chocolatier01/touch/0/t",
+    "ja": "レムが精魂込めた手作りのお菓子です。隠し味はもちろん、この胸いっぱいの愛情ですよ。レムが食べさせてあげますね。",
+    "en": "I poured my heart and soul into these homemade sweets. The secret ingredient is all the love in my heart, of course. Here, let me feed you."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_chocolatier01/touch/1/t",
+    "ja": "レムの気持ちをチョコレートケーキの高さで表現しようとしたのですが、まだまだ足りないので、厨房の天井を外します。",
+    "en": "I tried to show how I feel with the height of this chocolate cake, but it still isn't nearly tall enough. I'll take the kitchen ceiling out."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_chocolatier01/touch/2/t",
+    "ja": "スバルくんにはもちろんですが、姉様にも味わっていただきたい。お菓子職人の道は、なかなか険しくてやりがいがありますね。",
+    "en": "I want my sister to try these as well as you, of course, Subaru. Becoming a confectioner is hard work, but it's rewarding."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/birthday/0/t",
+    "ja": "戦場にいても、姉さまとレムの誕生日を覚えていてくれるなんて、本当に嬉しいです。絶対、無事に帰りましょう。",
+    "en": "It means so much to me that you remembered our birthday, even on the battlefield. Let's both make it home safely, no matter what."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/christmas/0/t",
+    "ja": "クリスマスはお屋敷で、姉さまやスバルくんとお祝いするんです。ここで立ち止まってはいられません。",
+    "en": "I'm going to celebrate Christmas at the mansion with my sister and you, Subaru. I can't stop here."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/idle/0/t",
+    "ja": "あの、本当にそこにいますよね。幻じゃないですよね。",
+    "en": "Um, you're really there, aren't you? You're no illusion, are you?"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/idle/1/t",
+    "ja": "戦場では休息も大切かと。心ゆくまでレムのそばでおやすみください。",
+    "en": "Rest is important on the battlefield, too. Please sleep by my side for as long as you like."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/idle/2/t",
+    "ja": "大丈夫ですか？もしお疲れなようでしたら、レムがおんぶしましょうか。",
+    "en": "Are you all right? If you're tired, would you like me to carry you on my back?"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/morning/0/t",
+    "ja": "おはようございます。レムは朝の見回りに出てきますね。",
+    "en": "Good morning. I'm going out on my morning patrol."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/morning/1/t",
+    "ja": "一緒にいるのは、夢でも幻でもない、ですよね。…良かった。改めて、今日もおはようございます。",
+    "en": "We're really together? This isn't a dream or an illusion, is it? …Thank goodness. Then let me say it properly. Good morning."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/newyear/0/t",
+    "ja": "明けましておめでとうございます。戦場にいても、こういった特別な日は忘れないでいたいですね。",
+    "en": "Happy New Year. I'd like to remember special days like this, even on the battlefield."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/night/0/t",
+    "ja": "もう遅い時間ですし、出歩くのは控えておきましょう。見張りは任せてください。",
+    "en": "It's late, so we'd better stay put. You can leave the watch to me."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/night/1/t",
+    "ja": "眠れませんか？でしたら少しだけ夜更かしして、お話でもしましょうか。",
+    "en": "Can't sleep? Shall we stay up a little longer and talk, then?"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/noon/0/t",
+    "ja": "お昼ご飯の食材、そろそろ調達しに出かけた方がいいでしょうか。",
+    "en": "Should I go and get the ingredients for lunch soon?"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/noon/1/t",
+    "ja": "普段より質素なものにはなりますが、レムが腕によりをかけてお食事を用意します。",
+    "en": "It will be simpler than our usual meals, but I'll use all my skill to make you a good one."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/touch/0/t",
+    "ja": "これは亜人戦争時代の服装のようです、メイド服より動きやすいですがあまり落ち着きませんね。",
+    "en": "These clothes seem to be from the Demi-Human War. They're easier to move in than a maid uniform, but I don't quite feel at home in them."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/touch/1/t",
+    "ja": "亜人戦争についてレムはあまり詳しくなくて、鬼族はこの戦いには加わっていなかったそうですから。",
+    "en": "I don't know much about the Demi-Human War. Apparently the oni didn't take part."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/touch/2/t",
+    "ja": "野営でしたらお任せください。レムのふるさとは山の中の村でしたから、食べられる植物や木の実は覚えているんです。",
+    "en": "You can leave the camping to me. I grew up in a mountain village, so I remember which plants and nuts are safe to eat."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/touch/3/t",
+    "ja": "この服ですが、レムよりも姉様の方が似合うのではないかと。今度、姉様に着てみていただけないか聞いてみますね。",
+    "en": "I think this outfit would suit my sister better than me. I'll ask if she'd try it on sometime."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/touch/4/t",
+    "ja": "剣鬼恋歌なら、レムも知っています。とても素敵な歌…ですが…",
+    "en": "I know The Sword Devil's Love Song, too. It's a lovely song… but…"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/touch/5/t",
+    "ja": "一人でいたときは心細かったです。でも、スバルくんを思うと、縮こまっていられないと奮起できました。",
+    "en": "I was nervous on my own. But when I thought of you, Subaru, I knew I couldn't just curl up and hide, so I pulled myself together."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/touch/6/t",
+    "ja": "レムは信じていました。きっと、きっと迎えに来てくれると。",
+    "en": "I believed you'd come for me. I knew you would."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/touch/7/t",
+    "ja": "スバルくんが必ずレムのところへ駆けつけてくれるように、レムもすぐ駆けつけます。",
+    "en": "Just as I know you'll always come running to me, Subaru, I'll come running to you."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_kenkibanka01/valentine/0/t",
+    "ja": "今日はバレンタイン。思いを伝えるのにいい日です。伝えるべき時にきちんと伝えておくべきだと、レムは思います。",
+    "en": "It's Valentine's Day, a good day to say how you feel. I think when the time is right, you ought to say it properly."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/birthday/0/t",
+    "ja": "姉さまの誕生日なので、今日はお屋敷でご馳走の準備です。あ、それにしても、姉さまはどこにお出かけなのでしょうか。",
+    "en": "It's my sister's birthday, so I'm getting a feast ready at the mansion today. Oh, but where could my sister have gone?"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/christmas/0/t",
+    "ja": "街中の人たちが幸せな気持ちになる聖夜に、幸せを狙う邪精霊が現れたら大変です。レムがしっかり警戒します。",
+    "en": "On Christmas Eve, the whole town is happy. It would be awful if evil spirits came for all that happiness. I'll be on my guard."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/idle/0/t",
+    "ja": "邪精霊を警戒しているんですか？レムがずっとそばにいるので、安心してください。",
+    "en": "Are you keeping an eye out for evil spirits? I'll stay with you the whole time, so there's no need to worry."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/idle/1/t",
+    "ja": "今日は静かですね。邪精霊もおとなしくしているようなので、お散歩にでも行きませんか？",
+    "en": "It's quiet today. The evil spirits seem to be behaving. Would you like to go for a walk?"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/idle/2/t",
+    "ja": "もし具合が悪いようなら、レムがつきっきりで看病します。もちろん、病気でない時もずっと見守ります。",
+    "en": "If you aren't feeling well, I'll stay with you and nurse you. Of course, I'll keep looking after you even when you're well."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/morning/0/t",
+    "ja": "おはようございます。朝食のおかずを作ったので持ってきました。美味しく食べてもらえたら、レムはとても嬉しいです。",
+    "en": "Good morning. I made some things for breakfast and brought them over. I hope you enjoy them."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/morning/1/t",
+    "ja": "今日は、エミリア様と甘味屋さんに新作のお菓子を食べに行く予定なのですが、一緒に行きませんか？本当に美味しいお店なんですよ。",
+    "en": "Lady Emilia and I are going to try the new sweets at the dessert shop today. Would you like to come? Everything there is delicious."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/newyear/0/t",
+    "ja": "今年こそ、すべての邪精霊をやっつけて、みんなの幸せが奪われないようにしたいです。魔法少女の絆があれば、きっと叶います！",
+    "en": "This year I want to defeat all the evil spirits so no one's happiness will be stolen. With the bond between magical girls, I know we can do it!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/night/0/t",
+    "ja": "まだ眠くないようでしたら、レムとおしゃべりしませんか？明日はお屋敷の仕事がお休みなので、夜更かししても大丈夫です。",
+    "en": "If you aren't sleepy yet, would you like to talk? I'm off work at the mansion tomorrow, so I can stay up late."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/night/1/t",
+    "ja": "少し寝苦しそうでしたが、大丈夫ですか？うなされている寝顔がなんだか可愛らしくて、つい起こしそびれてしまいました。",
+    "en": "You seemed to be sleeping a little restlessly. Are you all right? You looked so cute having a bad dream that I forgot to wake you."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/noon/0/t",
+    "ja": "邪精霊が暴れていないか、見回りに行ってきますね。以前は一月に一体くらいでしたが、今は頻繁に現れるので油断なりません。",
+    "en": "I'll go on patrol to make sure the evil spirits are behaving. We used to see maybe one a month, but they're showing up too often to let our guard down now."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/noon/1/t",
+    "ja": "掃除と洗濯、食事の用意はレムが済ませておきました。レムが24時間ずっとお世話しますので、何でも言ってくださいね。",
+    "en": "I've done the cleaning and the laundry, and the meals are ready. I'll look after you twenty-four hours a day, so ask me for anything."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/touch/0/t",
+    "ja": "ずっと隠していてごめんなさい。ロズワール様のお屋敷で働くレムは、実は魔法少女のブルーレモンだったんです。",
+    "en": "I'm sorry I kept it a secret all this time. I work at Lord Roswaal's mansion, but I'm also Magical Girl Blue Lemon."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/touch/1/t",
+    "ja": "魔法少女は誰かの幸せを守る存在です。そんな魔法少女に悪い人なんていないと思います。",
+    "en": "Magical girls protect people's happiness. I don't think anyone who does that can be a bad person."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/touch/2/t",
+    "ja": "エミリア様と一緒にいるのは、魔法少女を導くと言われる大精霊様なんです。レムもこの目で見るのは初めてですね。思ったよりもモフモフしていらっしゃいます。",
+    "en": "The one with Lady Emilia is the great spirit who guides magical girls. This is the first time I've seen him myself. He's fluffier than I'd imagined."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/touch/3/t",
+    "ja": "邪精霊の居場所を探るなら、レムにお任せください！みょんみょんみょんみょんみょんみょん…",
+    "en": "If you need someone to track down an evil spirit, leave it to me! Mmmm, mmmm…"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/touch/4/t",
+    "ja": "レムは正真正銘の魔法少女なので、持っているのは魔法のステッキです。決して棍棒ではないので、間違えないでくださいね。",
+    "en": "I'm a bona fide magical girl, so this is a magic wand. Please don't mistake it for a club."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/touch/5/t",
+    "ja": "この魔法少女の衣装、メイド服に比べて動きやすく、可愛らしくてレムは好きです。その、レムに似合っていますか？",
+    "en": "This magical girl outfit is easier to move in than my maid uniform, and it's cute. I like it. Um, does it suit me?"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/touch/6/t",
+    "ja": "今までは、レムが一人で邪精霊から街を守っていました。なので、同じ魔法少女が仲間として戦ってくれるのは、とても心強いです。",
+    "en": "Until now, I've been protecting the town from evil spirits on my own. It's reassuring to have another magical girl at my side."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/touch/7/t",
+    "ja": "エミリア様は、初めてできた魔法少女の友達です。今度のお休みに、遊園地でジェットコースターに乗る約束をしているんですよ。",
+    "en": "Lady Emilia is the first magical girl I've made friends with. On our next day off, we're going to ride the roller coaster at the amusement park."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_magical01/valentine/0/t",
+    "ja": "今日は乙女の勝負の日です。邪精霊との戦いでも、恋でも、レムは負けません！",
+    "en": "Today a maiden gives it her all. Whether I'm fighting evil spirits or fighting for love, I won't lose!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/aprilfool/0/t",
+    "ja": "偽り、許さない、殺す、殺す、殺す！",
+    "en": "Lies! Unforgivable! Kill, kill, kill!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/birthday/0/t",
+    "ja": "…姉さま…姉さま姉さま姉さま！",
+    "en": "…Big Sis… Big Sis, Big Sis, Big Sis!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/christmas/0/t",
+    "ja": "赤い…歯…赤い…身…赤い…真っ赤な…服…",
+    "en": "Red… Teeth… Red… Body… Red… A bright red… Dress…"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/halloween/0/t",
+    "ja": "魔女！魔女！魔女！殺せ！",
+    "en": "Witch! Witch! Witch! Kill her!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/idle/0/t",
+    "ja": "血…赤い血…もっと…もっと…！",
+    "en": "Blood… Red blood… More… More!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/idle/1/t",
+    "ja": "死ね…全部…死ぬ…死ね！死ね！死ね！",
+    "en": "Die… All of them… Die… Die! Die! Die!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/idle/2/t",
+    "ja": "すべて殺した。",
+    "en": "I killed them all."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/morning/0/t",
+    "ja": "太陽…赤い…血…",
+    "en": "The sun… Red… Blood…"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/morning/1/t",
+    "ja": "夜明け…血の色…",
+    "en": "Dawn… The color of blood…"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/newyear/0/t",
+    "ja": "日の出…赤い…血…",
+    "en": "Sunrise… Red… Blood…"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/newyeareve/0/t",
+    "ja": "終わりの日…すべて…アッハッハッハッハッハッハッハッハッハッ。",
+    "en": "The final day… Everything… Ahahahahahahahaha!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/night/0/t",
+    "ja": "あの夜、魔女…",
+    "en": "That night… The Witch…"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/night/1/t",
+    "ja": "焦げる…匂い…火…赤い…火…",
+    "en": "Burning… That smell… Fire… Red fire…"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/noon/0/t",
+    "ja": "殺す…殺し尽くす！",
+    "en": "Kill… Kill them all!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/noon/1/t",
+    "ja": "森、雨、雷、どうして？",
+    "en": "Forest. Rain. Thunder. Why?"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/present/0/t",
+    "ja": "潰す、残らず、すべて。",
+    "en": "Crush them. All of them. Every last one."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/setsubun/0/t",
+    "ja": "魔石…許さ…ない…敵…！",
+    "en": "Magic Stone… Won't… forgive… Enemy!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/touch/0/t",
+    "ja": "アハハハハハハ。",
+    "en": "Ahahahahaha."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/touch/1/t",
+    "ja": "フフフフ、魔獣！",
+    "en": "Hehehehe… Mabeast!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/touch/2/t",
+    "ja": "あははは、滅ぼす、すべて！",
+    "en": "Ahahaha! Destroy it all!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/touch/3/t",
+    "ja": "あの時、よくも、許さない！",
+    "en": "What you did back then… How dare you! I'll never forgive you!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/touch/4/t",
+    "ja": "魔女！軽類…潰す！？",
+    "en": "Witch! Her kind… Crush them?!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/touch/5/t",
+    "ja": "殺す！殺す！殺す！殺す！",
+    "en": "Kill! Kill! Kill! Kill!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/touch/6/t",
+    "ja": "殺す、潰す、滅ぼす、一匹残らず…",
+    "en": "Kill, crush, destroy… Every last one…"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/touch/7/t",
+    "ja": "殺す、すべて、残らず！ウフフフ、アッハッハッハッハッハッ！",
+    "en": "Kill them all. Leave none! Hehehe… Ahahahahaha!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/valentine/0/t",
+    "ja": "心臓、命、流れる、血！",
+    "en": "Heart! Life! Flowing blood!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_ogre01/whiteday/0/t",
+    "ja": "殺す、殺し、殺され、殺す！",
+    "en": "Kill, kill, be killed, kill!"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/birthday/0/t",
+    "ja": "祝っていただいて、ありがとうございます。では、姉さまにも誕生日の祝福を……どうですか？僧侶らしくできていますか？",
+    "en": "Thank you for celebrating my birthday. Now, a birthday blessing for my sister, too… Well? Did I sound like a priest?"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/christmas/0/t",
+    "ja": "ああ、お花が真っ赤に。すぐに楽にして。え？クリスマスの仮装なんですか？",
+    "en": "Oh, your nose is bright red! I'll soothe it right awa— Huh? It's part of your Christmas costume?"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/idle/0/t",
+    "ja": "魔獣を警戒しているんですか？草むらや沼地に入らなければ心配はいりませんよ。",
+    "en": "Are you keeping an eye out for mabeasts? There's no need to worry if you stay out of the tall grass and swamps."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/idle/1/t",
+    "ja": "静かですねー、魔王なんていなければこれも平和なおかげだと思えたのでしょうか。",
+    "en": "It's quiet. If there were no Demon King, I wonder if this would just feel like peace."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/idle/2/t",
+    "ja": "黙っているお顔からも、魔王を倒すという確かな決意を感じます。すごく凛々しいと、レムは思います。",
+    "en": "Even when you're quiet, I can see you're determined to defeat the Demon King. You look positively gallant."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/morning/0/t",
+    "ja": "早い時間のうちに今日の旅程を組んでおきましょう。まだまだ先は長いですから。",
+    "en": "Let's plan today's route while it's still early. We have a long way to go."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/morning/1/t",
+    "ja": "おはようございます。旅の疲れは残っていませんか？少しでも残っていたら、レムが癒します。",
+    "en": "Good morning. Are you still tired from traveling? If you're even a little worn out, I'll heal you."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/newyear/0/t",
+    "ja": "年の初めですから、それにふさわしいお祈りをしましょう。また一年、平和に過ごせますように。",
+    "en": "Since it's the first day of the year, let's say a prayer for the occasion. May the year ahead be peaceful."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/night/0/t",
+    "ja": "疲れたまま暗い森で先を急ぐのは危険です、今日はこのあたりで野宿にしましょうか。",
+    "en": "It isn't safe to hurry through a dark forest when you're tired. Shall we camp here for the night?"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/night/1/t",
+    "ja": "野宿の夜は寒いですね。焚火の薪、足りてますか？足りなければレムが拾ってきますね。",
+    "en": "It's cold at night when you camp out. Do we have enough wood for the fire? If not, I'll gather some."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/noon/0/t",
+    "ja": "もうお昼時ですね。あまり予定から大きく外れていないといいのですが、調子はどうですか？",
+    "en": "It's lunchtime already. I hope we haven't fallen too far behind schedule. How are you doing?"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/noon/1/t",
+    "ja": "昼食は街でとりますか？もちろん、お望みとあらば、この場でレムがお作りしますよ。",
+    "en": "Shall we have lunch in town? Of course, if you'd prefer, I'll make it for you right here."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/touch/0/t",
+    "ja": "レムはちゃんと治療もできますよ。でもそもそも傷を負う前に敵を倒してしまう方が確実です。先手必勝です。",
+    "en": "I can heal, of course. But it's safer to defeat the enemy before anyone gets hurt. Strike first and victory is yours."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/touch/1/t",
+    "ja": "整備された道以外を歩くのはとても危険なことなんですもし不安でしたらレムと手をつないで歩きましょう。",
+    "en": "Leaving the roads can be very dangerous. If you're worried, you can hold my hand while we walk."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/touch/2/t",
+    "ja": "長旅と野宿は切っても切り離せませんから。レムは以前姉さまと冒険していたので、わからないことは何でも聞いてください。",
+    "en": "A long journey means camping out sooner or later. I used to go adventuring with my sister, so ask me if there's anything you don't know."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/touch/3/t",
+    "ja": "カジノの遊戯にはレムも少し興味があります。なので簡単にできるものがあったらレムも遊んでみたいです。",
+    "en": "I'm a little curious about the games at the casino, too. If there's an easy one, I'd like to try it."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/touch/4/t",
+    "ja": "治癒の魔法が使える僧侶がいれば、少しの無茶はできてしまいます。でも、まずは傷つかないことを考えてくださいね。",
+    "en": "Having a priest who can heal you does let you take a few extra chances. But please put avoiding injury first."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/touch/5/t",
+    "ja": "踊らずのラム、癒さずのレムと呼ばれるのは、その必要がないだけです。やらないわけではないんですよ。",
+    "en": "They call us Ram the Dancer Who Won't Dance and Rem the Healer Who Won't Heal because we haven't had to. We can when we need to."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/touch/6/t",
+    "ja": "スバルくんから借りた剣玉という武器、すごく手に馴染んだんです。初めて使ったはずなのに、不思議ですね。",
+    "en": "That weapon you lent me, the kendama, felt so natural in my hands, Subaru. Strange, considering I'd never used it before."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/touch/7/t",
+    "ja": "傷ついたときは言ってください。すぐ楽にして差し上げます。",
+    "en": "If you get hurt, tell me. I'll put you out of your misery right away."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_quest01/valentine/0/t",
+    "ja": "チョコレート、いっぱい食べてください。もし鼻血が出てしまっても、その時はレムが癒しますから。",
+    "en": "Have plenty of chocolate. If you get a nosebleed, I'll heal you."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_sports01/touch/0/t",
+    "ja": "チアガールになった姉様の応援で、いっぱい力をいただきました。姉様の声に応えるため、レムも一生懸命応援しますね。",
+    "en": "Seeing my sister cheer gave me lots of energy. I'll cheer as hard as I can to answer her in kind."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_sports01/touch/1/t",
+    "ja": "レムには打撃の素質があるようです。あとは、ミートをあげるべしと言われたのですが、どうすればいいのでしょうか。",
+    "en": "Apparently I have a knack for batting. They told me to improve my contact. How do I do that?"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_sports01/touch/2/t",
+    "ja": "本日のメニューは千本ノックですね。本番でも試合と応援を両立できるように精一杯練習に励みます。",
+    "en": "Today's drill is a thousand fungoes. I'll practice as hard as I can so I can play and cheer when it counts."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_valentine01/touch/0/t",
+    "ja": "甘いものはいかがですか？レムが精魂込めて作らせていただきました。",
+    "en": "Would you care for something sweet? I poured my heart and soul into making it."
+  },
+  {
+    "id": "data/home_voices.json/models/rem_valentine01/touch/1/t",
+    "ja": "今日はちょっとおめかししたんです。どうしてだかわかりますか？",
+    "en": "I dressed up a little today. Can you guess why?"
+  },
+  {
+    "id": "data/home_voices.json/models/rem_valentine01/touch/2/t",
+    "ja": "3月にはホワイトデーだそうですねレムは気持ちで構いませんでも楽しみに待っていますね。",
+    "en": "I hear White Day is in March. Your feelings are all I need, but I'll still be looking forward to it."
+  }
+]

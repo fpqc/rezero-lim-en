@@ -1,0 +1,567 @@
+[
+  {
+    "id": "section/7211/line/1/msg_text",
+    "ja": "――騎士団の演習場で対峙する、パックとラ\nインハルト。主人がその騎士を応援しない、\nいささか奇妙な戦いに。",
+    "en": "Puck and Reinhard square off at the knights’ training grounds. It’s an odd contest when a lady won’t root for her own knight."
+  },
+  {
+    "id": "section/7211/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/10/msg_text",
+    "ja": "両者、いい感じで睨み合っております！\nパックは身内だけど、ここは友人として\nラインハルト応援するのもアリか？",
+    "en": "Our two fighters are staring each other down! Puck’s one of ours, but can I root for Reinhard as a friend here?"
+  },
+  {
+    "id": "section/7211/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/11/msg_text",
+    "ja": "赤勝て、白勝て、っていう\n毒にも薬にもならねぇ運動会の応援、\nここが使い時かもしれねぇな",
+    "en": "Maybe this is the time for that utterly pointless sports-day chant. Go, red! Go, white!"
+  },
+  {
+    "id": "section/7211/line/13/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7211/line/13/msg_text",
+    "ja": "パック、大丈夫かしら……\nむ、無茶はしないでね！",
+    "en": "I wonder if Puck will be okay… D-don’t push yourself too hard!"
+  },
+  {
+    "id": "section/7211/line/14/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/7211/line/14/msg_text",
+    "ja": "心配しないで、リア〜",
+    "en": "Don’t worry, Lia!"
+  },
+  {
+    "id": "section/7211/line/15/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7211/line/15/msg_text",
+    "ja": "猫精霊、手ェ抜くんじゃねーぞ！",
+    "en": "Cat spirit! Don’t you dare go easy!"
+  },
+  {
+    "id": "section/7211/line/16/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/7211/line/16/msg_text",
+    "ja": "うん、全力で頑張るよ～",
+    "en": "Yep! I’ll give it my all!"
+  },
+  {
+    "id": "section/7211/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/17/msg_text",
+    "ja": "スタジアムはホームなのに\n完全にアウェーじゃねぇか、ラインハルト！\nさすがに応援しないと心が痛むわ！",
+    "en": "You’re in your own stadium, and it still sounds like an away game, Reinhard! I’d feel bad if I didn’t cheer for you!"
+  },
+  {
+    "id": "section/7211/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/18/msg_text",
+    "ja": "よーし、やれー！　ラインハルトー！",
+    "en": "Okay, get him! Go, Reinhard!"
+  },
+  {
+    "id": "section/7211/line/19/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7211/line/19/msg_text",
+    "ja": "応援ありがとう、スバル。\nそれに応えて全力を尽くすとしようか",
+    "en": "Thank you for cheering me on, Subaru. I’ll give it my best so I don’t let you down."
+  },
+  {
+    "id": "section/7211/line/2/msg_text",
+    "ja": "――騎士団の演習場・昼",
+    "en": "—Knights’ training grounds. Day."
+  },
+  {
+    "id": "section/7211/line/20/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/7211/line/20/msg_text",
+    "ja": "さて、いい感じに場もあったまってきたし、\nそろそろ始めちゃう？",
+    "en": "Well, now that things are warming up, shall we get started?"
+  },
+  {
+    "id": "section/7211/line/21/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7211/line/21/msg_text",
+    "ja": "そうですね。\n辺境伯のご懸念通り、時間をかけすぎると\n王都の民の生活に支障があります",
+    "en": "Yes. As the margrave feared, this will disrupt life in the capital if we take too long."
+  },
+  {
+    "id": "section/7211/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/22/msg_text",
+    "ja": "あんなこと言ってっけど、\nあったまってるどころか、\nどんどん吹雪いてきてんじゃねぇか！",
+    "en": "What do you mean, warming up? The blizzard’s getting worse by the second!"
+  },
+  {
+    "id": "section/7211/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/23/msg_text",
+    "ja": "エミリアたん――は、大丈夫なんだった\nフェルトは平気か？",
+    "en": "Emilia-tan— Oh, right, you’ll be fine. Felt, are you okay?"
+  },
+  {
+    "id": "section/7211/line/24/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7211/line/24/msg_text",
+    "ja": "さすがにちっと寒いな。\n兄ちゃん、身ぐるみ全部置いてきな",
+    "en": "Gotta admit it’s cold now. Big bro, give me everything you’re wearing."
+  },
+  {
+    "id": "section/7211/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/25/msg_text",
+    "ja": "上着だけじゃなくて！？",
+    "en": "Not just the coat?!"
+  },
+  {
+    "id": "section/7211/line/26/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/7211/line/26/msg_text",
+    "ja": "うーん、これだけの吹雪でも\n顔色ひとつ変えないかぁ……",
+    "en": "Hmm. All this snow and he hasn’t so much as blinked…"
+  },
+  {
+    "id": "section/7211/line/27/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7211/line/27/msg_text",
+    "ja": "少しだけ焦ってはいますよ。\nフェルト様がお風邪を召されるかも\nしれませんので……",
+    "en": "I’m in a bit of a hurry, actually. Lady Felt might catch a cold."
+  },
+  {
+    "id": "section/7211/line/28/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/7211/line/28/msg_text",
+    "ja": "あー、\n確かに、ここに連れてきて風邪をひかれると\n可哀想だしね〜",
+    "en": "Oh, true. It would be a shame if she caught a cold after you brought her out here."
+  },
+  {
+    "id": "section/7211/line/29/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/7211/line/29/msg_text",
+    "ja": "さくっとやっちゃうとしよっか！\nあ、でも腰の剣は使われると面倒だから、\nやめてね？",
+    "en": "Let’s make this quick! Oh, but that sword at your waist could be a problem. Don’t use it, okay?"
+  },
+  {
+    "id": "section/7211/line/3/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7211/line/3/msg_text",
+    "ja": "フェルトちゃん、寒くない？",
+    "en": "Aren’t you cold, Felt?"
+  },
+  {
+    "id": "section/7211/line/30/msg_text",
+    "ja": "一秒を数えるごとに勢いを増す猛吹雪は、\nラインハルトに対するパックの、\n警戒心の現れでもあった。",
+    "en": "The blizzard grew fiercer by the second, a sign of how wary Puck was of Reinhard."
+  },
+  {
+    "id": "section/7211/line/31/msg_text",
+    "ja": "わずかに雪が積もるだけだった演習場は、\n十数秒にも満たぬうちに極寒の銀世界へと\n姿を変える。",
+    "en": "In barely a dozen seconds, the thin scattering of snow on the training grounds had become a world of bitter cold and unbroken white."
+  },
+  {
+    "id": "section/7211/line/32/msg_text",
+    "ja": "その中にあって、ラインハルトは\n悠然と立ち続けた。",
+    "en": "Reinhard stood there at perfect ease."
+  },
+  {
+    "id": "section/7211/line/33/msg_text",
+    "ja": "『龍剣』とは別に用意した騎士剣の柄を\n握り、パックを正面から見据える。",
+    "en": "He gripped the hilt of an ordinary knight’s sword, drawn in place of the Dragon Sword, and looked straight at Puck."
+  },
+  {
+    "id": "section/7211/line/34/msg_text",
+    "ja": "そして、両者の緊張が、\nひときわ高まる一刹那――！",
+    "en": "Then, just as the tension between them reached its peak—"
+  },
+  {
+    "id": "section/7211/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/35/msg_text",
+    "ja": "え、あれ！？　終わり！？",
+    "en": "Huh? Wait! It’s over?!"
+  },
+  {
+    "id": "section/7211/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/36/msg_text",
+    "ja": "なに、何があったの！？",
+    "en": "What? What happened?!"
+  },
+  {
+    "id": "section/7211/line/37/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7211/line/37/msg_text",
+    "ja": "なんだ、兄ちゃん、見えなかったのか？",
+    "en": "What, big bro, you didn’t see?"
+  },
+  {
+    "id": "section/7211/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/38/msg_text",
+    "ja": "見えなかったけど！？",
+    "en": "No, I didn’t?!"
+  },
+  {
+    "id": "section/7211/line/39/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7211/line/39/msg_text",
+    "ja": "――アタシも見えなかった",
+    "en": "—Neither did I."
+  },
+  {
+    "id": "section/7211/line/4/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7211/line/4/msg_text",
+    "ja": "ちょっとな。\nだから上着、着てるだろ？",
+    "en": "A little. That’s why I’ve got a coat on, see?"
+  },
+  {
+    "id": "section/7211/line/40/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7211/line/40/msg_text",
+    "ja": "言えることはひとつだけ、\n猫精霊が何かしよーとして、\nラインハルトが何かしたってことだな",
+    "en": "All I can tell you is the cat spirit tried something and Reinhard did something."
+  },
+  {
+    "id": "section/7211/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/41/msg_text",
+    "ja": "そりゃあそうだろうよ！\nその思わせぶりな強者ムーブはなんだよ！",
+    "en": "Well, obviously! Why’d you make it sound like you knew something I didn’t?!"
+  },
+  {
+    "id": "section/7211/line/42/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7211/line/42/msg_text",
+    "ja": "パック！　パック、大丈夫！？",
+    "en": "Puck! Puck, are you okay?!"
+  },
+  {
+    "id": "section/7211/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/43/msg_text",
+    "ja": "そういやパック、どこいった？\n吹雪がやんだのに姿が見えねぇけど……",
+    "en": "Come to think of it, where’d Puck go? The blizzard stopped, but I don’t see him."
+  },
+  {
+    "id": "section/7211/line/44/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/7211/line/44/msg_text",
+    "ja": "リア〜、ここだよ〜",
+    "en": "Lia! Over here!"
+  },
+  {
+    "id": "section/7211/line/44079/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/7211/line/44079/msg_text",
+    "ja": "ここ、ここ〜",
+    "en": "Here! Right here!"
+  },
+  {
+    "id": "section/7211/line/45/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7211/line/45/msg_text",
+    "ja": "ど、どこ？\n声が小さくて見つからない……っ",
+    "en": "Wh-where? Your voice is so faint I can’t find you…"
+  },
+  {
+    "id": "section/7211/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/46/msg_text",
+    "ja": "雪の中に埋もれてんのか？",
+    "en": "Is he buried in the snow?"
+  },
+  {
+    "id": "section/7211/line/47/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7211/line/47/msg_text",
+    "ja": "大精霊様でしたら、こちらですよ、\nエミリア様",
+    "en": "The great spirit is right here, Lady Emilia."
+  },
+  {
+    "id": "section/7211/line/48/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7211/line/48/msg_text",
+    "ja": "よかった、パッ……ク……？",
+    "en": "Thank goodness, Pu… ck…?"
+  },
+  {
+    "id": "section/7211/line/49/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/7211/line/49/msg_text",
+    "ja": "いやぁ、心配かけちゃってごめんごめん",
+    "en": "Oh, sorry I worried you. I really am."
+  },
+  {
+    "id": "section/7211/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/5/msg_text",
+    "ja": "それが上着としての機能を果たしているのか\nはなはだ疑問ってとこだけどな",
+    "en": "Whether that thing actually works as a coat is another question."
+  },
+  {
+    "id": "section/7211/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/50/msg_text",
+    "ja": "ええええええ！\nすっげぇ小っちゃくなってる",
+    "en": "Whaaaat?! You’re tiny!"
+  },
+  {
+    "id": "section/7211/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/51/msg_text",
+    "ja": "あの一瞬で何があったんだ？\nラインハルト、小型化ビームでも撃った？",
+    "en": "What happened in that split second? Did you shoot him with a shrink ray, Reinhard?"
+  },
+  {
+    "id": "section/7211/line/52/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7211/line/52/msg_text",
+    "ja": "そういった魔法は習得していないよ。\nそれよりも、大精霊様や\n君たちにケガがなくて何よりだ",
+    "en": "I haven’t learned any magic like that. More importantly, I’m glad the great spirit and all of you are unharmed."
+  },
+  {
+    "id": "section/7211/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/53/msg_text",
+    "ja": "あれは、\nケガがなかったうちに入るのか……？",
+    "en": "Does this count as unharmed…?"
+  },
+  {
+    "id": "section/7211/line/54/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7211/line/54/msg_text",
+    "ja": "それは……おっと、すまない。\n少し待っていてくれ",
+    "en": "Well… Oh, excuse me. Wait one moment, please."
+  },
+  {
+    "id": "section/7211/line/55/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7211/line/55/msg_text",
+    "ja": "だぁーっ！　クソ！\nこんな時でも隙ができねーのかよ！",
+    "en": "Aaargh! Damn it! You still didn’t let your guard down?!"
+  },
+  {
+    "id": "section/7211/line/56/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/7211/line/56/msg_text",
+    "ja": "ええ、大精霊様と向き合いながら、\nフェルト様にも気を配るのは\n少しだけ大変でしたよ",
+    "en": "Indeed. I must admit it was a little difficult keeping an eye on you while facing the great spirit, Lady Felt."
+  },
+  {
+    "id": "section/7211/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/57/msg_text",
+    "ja": "俺は、とんでもねえ奴に\n模擬戦の相手を頼んじまったのかも\nしれねえな……",
+    "en": "I think I might’ve picked somebody truly terrifying for a practice match…"
+  },
+  {
+    "id": "section/7211/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/6/msg_text",
+    "ja": "ラインハルトが用意させた服って、\n絶対それだけじゃなかったろ……",
+    "en": "There’s no way that was all the clothing Reinhard had brought for you…"
+  },
+  {
+    "id": "section/7211/line/7/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7211/line/7/msg_text",
+    "ja": "まー、他にも色々あったけどな\nいちいち全部着てらんねーよ。\nこれ羽織るくらいで十分だって",
+    "en": "Well, there was other stuff, but I’m not putting every last bit of it on. Throwing this over my shoulders is plenty."
+  },
+  {
+    "id": "section/7211/line/76838/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/76838/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/7211/line/78234/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/7211/line/78234/msg_text",
+    "ja": "――――。",
+    "en": "——."
+  },
+  {
+    "id": "section/7211/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/8/msg_text",
+    "ja": "たくましい話だ。\n子どもは風の子ってのを地でいってんな",
+    "en": "You’re a tough one. Living proof that kids don’t mind the cold."
+  },
+  {
+    "id": "section/7211/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7211/line/9/msg_text",
+    "ja": "さて、それはそうと――",
+    "en": "Anyway, back to the match…"
+  },
+  {
+    "id": "section/7211/scene/2020/name",
+    "ja": "赤勝て、白勝て[♪]",
+    "en": "Go, Red! Go, White![♪]"
+  },
+  {
+    "id": "section/7211/scene/2020/route",
+    "ja": "IFルート：ラインハルト",
+    "en": "IF Route: Reinhard"
+  }
+]

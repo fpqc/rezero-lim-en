@@ -1,0 +1,532 @@
+[
+  {
+    "id": "section/1045/line/1/msg_text",
+    "ja": "――エルザを避けるために素早く交渉し、徽\n章を取り戻そうとしたスバルだったが、やは\nり事はうまく運ばず時は過ぎる……",
+    "en": "Subaru tried to get the insignia back by negotiating quickly enough to avoid Elsa. Things still didn’t go to plan, and time slipped away…"
+  },
+  {
+    "id": "section/1045/line/10/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1045/line/10/msg_text",
+    "ja": "……確かに、堅気って感じの姉ちゃんじゃ\nなかったのは本当だけどよ",
+    "en": "…I guess it’s true she didn’t exactly look like an honest citizen."
+  },
+  {
+    "id": "section/1045/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1045/line/11/msg_text",
+    "ja": "その勘は間違いねぇよ。\n今なら、そいつと鉢合わせする前に\n危ない状況からおさらばできるんだ",
+    "en": "Your gut was right. Right now, you can still get out of this mess before you run into her."
+  },
+  {
+    "id": "section/1045/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1045/line/12/msg_text",
+    "ja": "俺の提案はこうだ\n徽章と『ミーティア』を交換して、\nフェルトと爺さんはさっさとここを引き払う",
+    "en": "Here’s my offer. We trade the insignia for the metia, and you and the old man clear out of here before she shows up."
+  },
+  {
+    "id": "section/1045/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1045/line/13/msg_text",
+    "ja": "あとは俺たちで何とかする。\nここにいたら命の保証はできないぜ",
+    "en": "We’ll take it from there. If you stay, I can’t promise you’ll make it out alive."
+  },
+  {
+    "id": "section/1045/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1045/line/14/msg_text",
+    "ja": "さあ、どうする？",
+    "en": "So what’s it gonna be?"
+  },
+  {
+    "id": "section/1045/line/15/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1045/line/15/msg_text",
+    "ja": "どうする、ったってな……",
+    "en": "What’s it gonna be, he says…"
+  },
+  {
+    "id": "section/1045/line/16/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1045/line/16/msg_text",
+    "ja": "妙な気迫があるのぅ……。\n口から出任せではなさそうじゃが……",
+    "en": "There’s a queer intensity about him. He doesn’t seem to be making this up…"
+  },
+  {
+    "id": "section/1045/line/17/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1045/line/17/msg_text",
+    "ja": "私からも、お願いしたい。\n『腸狩り』を放置しておけば、\n犠牲者は増える一方だ",
+    "en": "I ask you as well. As long as the Bowel Hunter goes unchecked, her list of victims will only grow."
+  },
+  {
+    "id": "section/1045/line/18/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1045/line/18/msg_text",
+    "ja": "私も、『最優』と評されるものとして、\nそれを見過ごすなどできはしない",
+    "en": "As one known as the Finest of Knights, I cannot stand by and let that happen."
+  },
+  {
+    "id": "section/1045/line/19/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1045/line/19/msg_text",
+    "ja": "『最優』……そうか。\n騎士にしても、ずいぶんと大物がきたの",
+    "en": "The Finest… I see. A rather important man, even among knights."
+  },
+  {
+    "id": "section/1045/line/2/msg_text",
+    "ja": "――盗品蔵・夕方",
+    "en": "Loot House — Evening"
+  },
+  {
+    "id": "section/1045/line/20/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1045/line/20/msg_text",
+    "ja": "ご大層なこと並べやがる。\nそんな大物が、こんなちんけな場所にきて\nアタシに頭なんか下げるかよ……！",
+    "en": "Listen to all that fancy talk. Like some big shot would come to a dump like this and beg me for anything…!"
+  },
+  {
+    "id": "section/1045/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1045/line/21/msg_text",
+    "ja": "わかるだろ？\nもうそんなこと言ってる場合じゃねぇんだ",
+    "en": "Don’t you get it? We’re way past that now."
+  },
+  {
+    "id": "section/1045/line/21/option/0/msg_quote",
+    "ja": "死んだらどうしようもねぇんだ！\nやり直しなんかできない……\nそれぐらいわかるだろ！",
+    "en": "Once you’re dead, it’s over! You don’t get another try… You understand that much, right?!"
+  },
+  {
+    "id": "section/1045/line/21/option/0/msg_quote_subject",
+    "ja": "命は一つだ",
+    "en": "You only get one life"
+  },
+  {
+    "id": "section/1045/line/21/option/1/msg_quote",
+    "ja": "このままじゃ俺もヤバい。\n俺は死ぬのも殺されるのも御免なんだよ！",
+    "en": "I’m in danger too if we stay here. I’m not about to lie down and die or let somebody kill me!"
+  },
+  {
+    "id": "section/1045/line/21/option/1/msg_quote_subject",
+    "ja": "死ぬのはイヤ",
+    "en": "I don’t want to die"
+  },
+  {
+    "id": "section/1045/line/22/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1045/line/22/msg_text",
+    "ja": "わかってるっての！\nでもな……",
+    "en": "I know that! But—"
+  },
+  {
+    "id": "section/1045/line/23/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1045/line/23/msg_text",
+    "ja": "アタシだって死ぬのは御免だ！\nでもな……",
+    "en": "I don’t want to die either! But—"
+  },
+  {
+    "id": "section/1045/line/24/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1045/line/24/msg_text",
+    "ja": "下がれっ！！",
+    "en": "Get back!!"
+  },
+  {
+    "id": "section/1045/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1045/line/25/msg_text",
+    "ja": "うぉっ！？",
+    "en": "Whoa?!"
+  },
+  {
+    "id": "section/1045/line/26/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1045/line/26/msg_text",
+    "ja": "話し声がすると思ったら、\nずいぶんとたくさん先客がいたのね",
+    "en": "I thought I heard voices. You’ve quite a crowd in here already, don’t you?"
+  },
+  {
+    "id": "section/1045/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1045/line/27/msg_text",
+    "ja": "クソ！　間に合わなかった！",
+    "en": "Shit! We ran out of time!"
+  },
+  {
+    "id": "section/1045/line/28/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1045/line/28/msg_text",
+    "ja": "……あなたが、『腸狩り』だな",
+    "en": "…You’re the Bowel Hunter."
+  },
+  {
+    "id": "section/1045/line/29/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1045/line/29/msg_text",
+    "ja": "あら、私のことを知っているの？\nお会いするのは初めてだと思うのだけれど",
+    "en": "Oh? You know me? I’m fairly sure we’ve never met."
+  },
+  {
+    "id": "section/1045/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1045/line/3/msg_text",
+    "ja": "話が合ったかと思えば今度はケンカか！\nいい加減にしてくれ！\n今は俺との交渉の場面のはずだろ？",
+    "en": "First you agree, now you’re fighting?! Give it a rest! You’re supposed to be negotiating with me right now, remember?"
+  },
+  {
+    "id": "section/1045/line/30/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1045/line/30/msg_text",
+    "ja": "お、おい！　いきなりなんだよ！？\nなんでいきなり斬りかかって……",
+    "en": "H-hey, what the hell?! Why’d you just start swinging at us out of nowhere…?"
+  },
+  {
+    "id": "section/1045/line/31/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1045/line/31/msg_text",
+    "ja": "下がるんじゃ、フェルト！\n悔しいが、あの二人の言う通りだった\nということじゃ。……あの娘は危険すぎる",
+    "en": "Stand back, Felt! Much as I hate to admit it, those two were right. That woman is far too dangerous."
+  },
+  {
+    "id": "section/1045/line/32/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1045/line/32/msg_text",
+    "ja": "ぐ、く……っ！",
+    "en": "Grgh…!"
+  },
+  {
+    "id": "section/1045/line/33/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1045/line/33/msg_text",
+    "ja": "その通り、ここから先は、\n私の仕事だ。下がっていてくれ",
+    "en": "Indeed. It’s my responsibility from here. Stay back."
+  },
+  {
+    "id": "section/1045/line/34/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1045/line/34/msg_text",
+    "ja": "そう。あなた、腕に覚えがありそうね。\n退屈な仕事になるかと思っていたけれど、\nこれならずいぶん楽しめそう……！",
+    "en": "I see. You look like you can handle yourself. I thought this would be a dull job, but now I think I’m going to enjoy it…!"
+  },
+  {
+    "id": "section/1045/line/35/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1045/line/35/msg_text",
+    "ja": "残念だが……\nあなたに楽しむ余裕は与えない！",
+    "en": "I’m afraid… I won’t give you a chance to enjoy yourself!"
+  },
+  {
+    "id": "section/1045/line/36/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1045/line/36/msg_text",
+    "ja": "目くらまし……！？",
+    "en": "Blinding me…?!"
+  },
+  {
+    "id": "section/1045/line/37/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1045/line/37/msg_text",
+    "ja": "はぁっ！",
+    "en": "Hah!"
+  },
+  {
+    "id": "section/1045/line/38/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1045/line/38/msg_text",
+    "ja": "くっ！？",
+    "en": "Guh?!"
+  },
+  {
+    "id": "section/1045/line/39/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1045/line/39/msg_text",
+    "ja": "今だ！\n全員、ここから離れろ！",
+    "en": "Now! Everyone, get out of here!"
+  },
+  {
+    "id": "section/1045/line/4/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1045/line/4/msg_text",
+    "ja": "話は終わりだって言ってんだろ。\n大体、こっちも依頼されて盗んできたもんを\n勝手に横流しなんかできるわけねーよ",
+    "en": "I told you we’re done talking. Besides, somebody paid me to steal this thing. I can’t just go sell it to someone else on the side."
+  },
+  {
+    "id": "section/1045/line/40/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1045/line/40/msg_text",
+    "ja": "なっ！？\nなんで騎士の言いなりなんかに……！",
+    "en": "What?! Why should I take orders from a knight…?!"
+  },
+  {
+    "id": "section/1045/line/41/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1045/line/41/msg_text",
+    "ja": "フェルト、つべこべ言わずに、\n早く逃げるんじゃ！",
+    "en": "No arguing, Felt! Get out, now!"
+  },
+  {
+    "id": "section/1045/line/42/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1045/line/42/msg_text",
+    "ja": "クソ！　礼なんか言わねーからな！",
+    "en": "Damn it! You’re not getting a thank-you from me!"
+  },
+  {
+    "id": "section/1045/line/43/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1045/line/43/msg_text",
+    "ja": "スバル！　君もだ！",
+    "en": "Subaru! You too!"
+  },
+  {
+    "id": "section/1045/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1045/line/44/msg_text",
+    "ja": "いや、まだだ！\n俺にはまだ、やれることがある……！",
+    "en": "No, not yet! There’s still something I can do…!"
+  },
+  {
+    "id": "section/1045/line/45/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1045/line/45/msg_text",
+    "ja": "見くびられたものね",
+    "en": "You’ve underestimated me."
+  },
+  {
+    "id": "section/1045/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1045/line/46/msg_text",
+    "ja": "ぐあっ！？",
+    "en": "Gah?!"
+  },
+  {
+    "id": "section/1045/line/47/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1045/line/47/msg_text",
+    "ja": "スバル！？",
+    "en": "Subaru?!"
+  },
+  {
+    "id": "section/1045/line/48/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1045/line/48/msg_text",
+    "ja": "残念、時間切れ。\nその足じゃ逃げられないわよ",
+    "en": "Too bad. Time’s up. You won’t get far on that leg."
+  },
+  {
+    "id": "section/1045/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1045/line/49/msg_text",
+    "ja": "いてぇ……でも、死んだわけじゃねぇ！\nユリウス！　俺は大丈夫だ！\nそいつに集中してくれ！",
+    "en": "That hurts… But I’m not dead yet! Julius, I’m okay! Keep your eyes on her!"
+  },
+  {
+    "id": "section/1045/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1045/line/5/msg_text",
+    "ja": "……その依頼人、\nすげぇ色っぽい美人だっただろ？\nそいつが、すげぇ危ない奴って知ってるか？",
+    "en": "…Your client. She was gorgeous, right? Real sultry? Did you know she’s dangerous as hell?"
+  },
+  {
+    "id": "section/1045/line/50/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1045/line/50/msg_text",
+    "ja": "……わかった！\nしばし、そこでじっとしていてくれ！",
+    "en": "…Very well! Stay right where you are for a moment!"
+  },
+  {
+    "id": "section/1045/line/6/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1045/line/6/msg_text",
+    "ja": "はあ？\nなんで兄ちゃんが依頼人のこと……",
+    "en": "Huh? How the hell do you know about my client, big bro…?"
+  },
+  {
+    "id": "section/1045/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1045/line/7/msg_text",
+    "ja": "そいつは『腸狩り』のエルザ。\n関わると碌なことにならねぇ。悪いこと\n言わねぇから、徽章を置いてとんずらしろ",
+    "en": "That’s Elsa the Bowel Hunter. Nothing good comes from getting mixed up with her. Do yourself a favor. Leave the insignia and get out of here."
+  },
+  {
+    "id": "section/1045/line/74005/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1045/line/74005/msg_text",
+    "ja": "――ッ！",
+    "en": "…!"
+  },
+  {
+    "id": "section/1045/line/8/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1045/line/8/msg_text",
+    "ja": "オイオイ、\n適当なこと言ってんじゃねーぞ。\n誰がそんな話を信じてやると……",
+    "en": "Hey, quit talking out of your ass. Like anybody’s gonna believe a story like—"
+  },
+  {
+    "id": "section/1045/line/9/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1045/line/9/msg_text",
+    "ja": "待て、フェルト。聞いた名前じゃ。\n確かに、そんな名前の危ない殺し屋が\nおるという話は儂の耳にも入っておる",
+    "en": "Wait, Felt. I know that name. I’ve heard tell of a dangerous killer who goes by it."
+  },
+  {
+    "id": "section/1045/scene/54/name",
+    "ja": "殺意の一撃",
+    "en": "A Killing Blow"
+  },
+  {
+    "id": "section/1045/scene/54/route",
+    "ja": "本編：ユリウスVer.",
+    "en": "Main Story: Julius Version"
+  }
+]

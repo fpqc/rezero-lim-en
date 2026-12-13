@@ -1,0 +1,282 @@
+[
+  {
+    "id": "section/1003/line/1/msg_text",
+    "ja": "――エルザに殺されたはずが、再び無傷で目\n覚めたスバル。再会したサテラに冷たい視線\nを浴びせられ、茫然自失となるが……",
+    "en": "Elsa killed Subaru, yet he’s woken up without a scratch. When he sees Satella again, her cold look leaves him reeling…"
+  },
+  {
+    "id": "section/1003/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/10/msg_text",
+    "ja": "あ……！",
+    "en": "Ah…!"
+  },
+  {
+    "id": "section/1003/line/11/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/1003/line/11/msg_text",
+    "ja": "へへっ……！",
+    "en": "Hehe…!"
+  },
+  {
+    "id": "section/1003/line/114/msg_character",
+    "ja": "サテラ(？)",
+    "en": "Satella (?)"
+  },
+  {
+    "id": "section/1003/line/114/msg_text",
+    "ja": "盗みの仲間じゃない……の？\nでもあの子の名前は知ってる？\nどういうこと？",
+    "en": "So you aren’t working with the thief…? But you know her name? How does that make sense?"
+  },
+  {
+    "id": "section/1003/line/115/msg_character",
+    "ja": "サテラ(？)",
+    "en": "Satella (?)"
+  },
+  {
+    "id": "section/1003/line/115/msg_text",
+    "ja": "誰に吹き込まれたのか知らないけど、\nあなたに名前を答える義理はないわ",
+    "en": "I don’t know who put you up to this, but I don’t owe you my name."
+  },
+  {
+    "id": "section/1003/line/116/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1003/line/116/msg_text",
+    "ja": "！　……それって――",
+    "en": "! …You mean—"
+  },
+  {
+    "id": "section/1003/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/12/msg_text",
+    "ja": "フェルト……！",
+    "en": "Felt…!"
+  },
+  {
+    "id": "section/1003/line/14/msg_character",
+    "ja": "サテラ(？)",
+    "en": "Satella (?)"
+  },
+  {
+    "id": "section/1003/line/14/msg_text",
+    "ja": "……？",
+    "en": "…?"
+  },
+  {
+    "id": "section/1003/line/15/msg_character",
+    "ja": "サテラ(？)",
+    "en": "Satella (?)"
+  },
+  {
+    "id": "section/1003/line/15/msg_text",
+    "ja": "あ！　まさか……！",
+    "en": "Ah! Don’t tell me…"
+  },
+  {
+    "id": "section/1003/line/16/msg_character",
+    "ja": "サテラ(？)",
+    "en": "Satella (?)"
+  },
+  {
+    "id": "section/1003/line/16/msg_text",
+    "ja": "……ない！",
+    "en": "…It’s gone!"
+  },
+  {
+    "id": "section/1003/line/17/msg_character",
+    "ja": "サテラ(？)",
+    "en": "Satella (?)"
+  },
+  {
+    "id": "section/1003/line/17/msg_text",
+    "ja": "盗られた？\nこのための足止め……あなたもグル！？",
+    "en": "She stole it? You were keeping me here for her… Are you in on it?!"
+  },
+  {
+    "id": "section/1003/line/17/option/0/msg_quote",
+    "ja": "ち、違う！　誤解だ！",
+    "en": "N-no! You’ve got it wrong!"
+  },
+  {
+    "id": "section/1003/line/17/option/0/msg_quote_subject",
+    "ja": "否定する",
+    "en": "Deny it"
+  },
+  {
+    "id": "section/1003/line/17/option/1/msg_quote",
+    "ja": "……え？　今、盗まれたのか？\nいったい、どうなってるんだ？",
+    "en": "…Huh? Did she just steal it? What the hell is going on?"
+  },
+  {
+    "id": "section/1003/line/17/option/1/msg_quote_subject",
+    "ja": "混乱する",
+    "en": "Show your confusion"
+  },
+  {
+    "id": "section/1003/line/18/msg_character",
+    "ja": "サテラ(？)",
+    "en": "Satella (?)"
+  },
+  {
+    "id": "section/1003/line/18/msg_text",
+    "ja": "今、あの子の名前を呼んでるの、\nはっきり聞いたわ！\n仲間じゃないならどうして知ってるの！？",
+    "en": "I heard you call that girl by name! How do you know her if you aren’t working with her?!"
+  },
+  {
+    "id": "section/1003/line/19/msg_character",
+    "ja": "サテラ(？)",
+    "en": "Satella (?)"
+  },
+  {
+    "id": "section/1003/line/19/msg_text",
+    "ja": "いえ、それは後回しよ、\n早く追いかけないと！",
+    "en": "No, that can wait. I have to go after her!"
+  },
+  {
+    "id": "section/1003/line/2/msg_text",
+    "ja": "――王都の商業街・昼",
+    "en": "Royal Capital, Shopping District — Day"
+  },
+  {
+    "id": "section/1003/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/20/msg_text",
+    "ja": "おい、ちょっと待ってくれ！\n俺は――",
+    "en": "Hey, wait a second! I’m—"
+  },
+  {
+    "id": "section/1003/line/3/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1003/line/3/msg_text",
+    "ja": "もう一度、聞くわ。\nどうして私を『嫉妬の魔女』の名で呼ぶの？",
+    "en": "I’ll ask you again. Why are you calling me by the name of the Witch of Jealousy?"
+  },
+  {
+    "id": "section/1003/line/3/option/0/msg_quote",
+    "ja": "『嫉妬の魔女』……？\nなんだ、それ……？",
+    "en": "The Witch of Jealousy…? What’s that…?"
+  },
+  {
+    "id": "section/1003/line/3/option/0/msg_quote_subject",
+    "ja": "とまどう",
+    "en": "Show your confusion"
+  },
+  {
+    "id": "section/1003/line/3/option/1/msg_quote",
+    "ja": "いや、だって。\nそう呼べって……",
+    "en": "Well, because… you told me to call you that…"
+  },
+  {
+    "id": "section/1003/line/3/option/1/msg_quote_subject",
+    "ja": "弁明する",
+    "en": "Explain yourself"
+  },
+  {
+    "id": "section/1003/line/4/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1003/line/4/msg_text",
+    "ja": "とぼけないで！\n知らないなんて言わせないわ",
+    "en": "Don’t play dumb! You can’t tell me you don’t know."
+  },
+  {
+    "id": "section/1003/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/5/msg_text",
+    "ja": "な、なぁ……。\n俺が悪かったのはあやま……",
+    "en": "H-hey… I’m sorry if I—"
+  },
+  {
+    "id": "section/1003/line/6/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1003/line/6/msg_text",
+    "ja": "誰に言われたか知らないけど、\n趣味が悪すぎる。乗る方も乗る方よ",
+    "en": "I don’t know who told you to say that, but it’s in terrible taste. You’re just as bad for going along with it."
+  },
+  {
+    "id": "section/1003/line/7/msg_character",
+    "ja": "サテラ(？)",
+    "en": "Satella (?)"
+  },
+  {
+    "id": "section/1003/line/7/msg_text",
+    "ja": "禁忌の象徴、『嫉妬の魔女』。\n口にするのも憚られる、\nそんな名前で呼ぶなんて",
+    "en": "The Witch of Jealousy. The very name is taboo. People hardly dare say it, and here you are using it to address me."
+  },
+  {
+    "id": "section/1003/line/7/option/0/msg_quote",
+    "ja": "口にするのも憚られる？\nそんな名前を、どうして……",
+    "en": "People hardly dare say it? Then why would you give me a name like that…?"
+  },
+  {
+    "id": "section/1003/line/7/option/0/msg_quote_subject",
+    "ja": "考え込む",
+    "en": "Think it through"
+  },
+  {
+    "id": "section/1003/line/7/option/1/msg_quote",
+    "ja": "え？　ちょっと待ってくれ。ってことは、\nつまり……サテラってのは偽の名前？\nじゃあ、君の本当の名前は……",
+    "en": "Huh? Hold on. Does that mean… Satella was a fake name? Then what’s your real name…?"
+  },
+  {
+    "id": "section/1003/line/7/option/1/msg_quote_subject",
+    "ja": "問い直す",
+    "en": "Ask her again"
+  },
+  {
+    "id": "section/1003/line/8/msg_character",
+    "ja": "サテラ(？)",
+    "en": "Satella (?)"
+  },
+  {
+    "id": "section/1003/line/8/msg_text",
+    "ja": "どこまでとぼける気なの？\nもう、付き合ってられないわ",
+    "en": "How long do you plan to keep playing dumb? I’ve had enough."
+  },
+  {
+    "id": "section/1003/line/9/msg_character",
+    "ja": "サテラ(？)",
+    "en": "Satella (?)"
+  },
+  {
+    "id": "section/1003/line/9/msg_text",
+    "ja": "……用がないならいくわ。\n私も暇じゃないの",
+    "en": "…If you have no business with me, I’ll be on my way. I don’t have time to spare."
+  },
+  {
+    "id": "section/1003/scene/1/name",
+    "ja": "サテラとの再会？",
+    "en": "Reunited with Satella?"
+  },
+  {
+    "id": "section/1003/scene/1/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

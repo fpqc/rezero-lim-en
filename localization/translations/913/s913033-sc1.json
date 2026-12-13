@@ -1,0 +1,872 @@
+[
+  {
+    "id": "section/913033/line/1/msg_text",
+    "ja": "――意気消沈するクラーラ。デートの空気を\n変えるために、スバルは二人をホロゥ屋敷へ\n案内することに。",
+    "en": "Clara is crestfallen. To change the mood between her and Crusch, Subaru decides to take them to the Hollow Mansion."
+  },
+  {
+    "id": "section/913033/line/10/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/10/msg_text",
+    "ja": "大丈夫だ、私がついている。\n怖いならば、私だけを見ていればいい",
+    "en": "It's all right. I'm here. If you're afraid, just keep your eyes on me."
+  },
+  {
+    "id": "section/913033/line/11/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/11/msg_text",
+    "ja": "トゥンク……！\nは、はいですわっ……！",
+    "en": "Ba-dum...! Y-yes, my lady!"
+  },
+  {
+    "id": "section/913033/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913033/line/12/msg_text",
+    "ja": "――ってな感じで、男女……？\nいや、仮に女性同士でも\n距離を急接近させる効果があるんだ！",
+    "en": "See? That's how it brings a guy and a girl... or, sure, two women a whole lot closer together!"
+  },
+  {
+    "id": "section/913033/line/13/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913033/line/13/msg_text",
+    "ja": "な、なるほど……！\nすごいです、レムもスバルくんと\nホロゥ屋敷に入って効果を実感したいです！",
+    "en": "I-I see...! It's amazing! Rem would like to try the Hollow Mansion with you and experience it for herself!"
+  },
+  {
+    "id": "section/913033/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913033/line/14/msg_text",
+    "ja": "いや、レムの場合は、\nここをよぉぉく読んでからにしようか",
+    "en": "In your case, Rem, let's start by reading this very carefully."
+  },
+  {
+    "id": "section/913033/line/15/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913033/line/15/msg_text",
+    "ja": "ええっと……当ホロゥ屋敷の\nホロゥへの暴力行為は、故意・過失を問わず\n騎士団に通報させていただきます……",
+    "en": "Let's see... Any act of violence against the Hollows in this mansion, intentional or accidental, will be reported to the Knights."
+  },
+  {
+    "id": "section/913033/line/16/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913033/line/16/msg_text",
+    "ja": "ど、どういうことなんですか？",
+    "en": "Wh-what does that mean?"
+  },
+  {
+    "id": "section/913033/line/17/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/17/msg_text",
+    "ja": "ようするに、出てくるホロゥはみな偽物で、\nこのアトラクションは、\n怖がることを楽しむもの、ということだな",
+    "en": "In short, the Hollows that appear are all fake, and the purpose of this attraction is to enjoy being frightened."
+  },
+  {
+    "id": "section/913033/line/18/msg_text",
+    "ja": "レムが読み上げた注意書きを見たクルシュが\nクラーラには聞こえないように、\nスバルに確認を取った。",
+    "en": "Having read the notice Rem recited, Crusch spoke quietly to Subaru so Clara wouldn't hear."
+  },
+  {
+    "id": "section/913033/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913033/line/19/msg_text",
+    "ja": "おお、さすがクルシュさん！\n本質を突いた満額回答！",
+    "en": "Oh, that's Crusch for you! You got right to the heart of it. Full marks!"
+  },
+  {
+    "id": "section/913033/line/2/msg_text",
+    "ja": "――パックーランド・昼",
+    "en": "Puckoo Land, daytime"
+  },
+  {
+    "id": "section/913033/line/20/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913033/line/20/msg_text",
+    "ja": "怖がることを楽しむ……？\nレムには、まだ少し早いようです……",
+    "en": "Enjoy being frightened...? That may be a little too advanced for Rem just yet..."
+  },
+  {
+    "id": "section/913033/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913033/line/21/msg_text",
+    "ja": "まぁ、ようするにお遊びの場所だから、\n武器を出すのはナシなってことだ",
+    "en": "Basically, this is a place for fun, so no drawing weapons."
+  },
+  {
+    "id": "section/913033/line/22/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/22/msg_text",
+    "ja": "本物のホロゥが出るわけではないのなら、\nそれでいい。それを確認したかった",
+    "en": "As long as there aren't any real Hollows, that's fine. I wanted to make sure of that."
+  },
+  {
+    "id": "section/913033/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913033/line/23/msg_text",
+    "ja": "クルシュさん？",
+    "en": "Crusch?"
+  },
+  {
+    "id": "section/913033/line/24/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913033/line/24/msg_text",
+    "ja": "そういえばクルシュ様は、\nホロゥを信じているんでしたね……",
+    "en": "Come to think of it, Lady Crusch believes in Hollows, doesn't she?"
+  },
+  {
+    "id": "section/913033/line/25/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913033/line/25/msg_text",
+    "ja": "御託はいいから、とっとと入るのよ",
+    "en": "Enough talk. Get inside already, in fact."
+  },
+  {
+    "id": "section/913033/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913033/line/26/msg_text",
+    "ja": "まぁ待てって。先にクルシュさんたちが\n入って、俺たちはそのあとだ",
+    "en": "Hold on. Let Crusch and Clara go in first. We'll follow."
+  },
+  {
+    "id": "section/913033/line/27/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/913033/line/27/msg_text",
+    "ja": "みんな、頑張ってね",
+    "en": "Good luck, everyone."
+  },
+  {
+    "id": "section/913033/line/28/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/913033/line/28/msg_text",
+    "ja": "ラムたちは出口で待っているわ",
+    "en": "We'll be waiting at the exit."
+  },
+  {
+    "id": "section/913033/line/29/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913033/line/29/msg_text",
+    "ja": "はい！　姉様たちは大船に乗ったつもりで\n待っていてください！",
+    "en": "Yes! You've nothing to worry about while you wait, Sister!"
+  },
+  {
+    "id": "section/913033/line/3/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/3/msg_text",
+    "ja": "ほう、これがホロゥ屋敷か――",
+    "en": "So this is the Hollow Mansion..."
+  },
+  {
+    "id": "section/913033/line/30/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/30/msg_text",
+    "ja": "お、おどろおどろしいですわ……ホントに\nどこからかホロゥが出てきそうな……",
+    "en": "H-how dreadful... It really does feel like a Hollow might emerge from somewhere..."
+  },
+  {
+    "id": "section/913033/line/31/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/31/msg_text",
+    "ja": "クラーラ・マロンタールは、\nホロゥが苦手か？",
+    "en": "Clara Marontale, are Hollows a problem for you?"
+  },
+  {
+    "id": "section/913033/line/32/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/32/msg_text",
+    "ja": "と、得意な方なんて\nいらっしゃいますのでしょうか？",
+    "en": "I-is there anyone who has no trouble with them?"
+  },
+  {
+    "id": "section/913033/line/33/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/33/msg_text",
+    "ja": "それもそうだな……実を言うと、\n私も得体の知れないものは苦手だ",
+    "en": "Fair enough. To tell the truth, I don't do well with things I can't make sense of either."
+  },
+  {
+    "id": "section/913033/line/35/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/35/msg_text",
+    "ja": "まあ……！　あのクルシュ様にも\n苦手なものなんてあるんですのね",
+    "en": "Oh my...! Even Lady Crusch has things she can't handle!"
+  },
+  {
+    "id": "section/913033/line/36/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/36/msg_text",
+    "ja": "むしろ、不得意なものの方が多い。\nその点、私の騎士であるフェリスに\n支えられている部分が大きいだろう",
+    "en": "In fact, there are rather a lot of them. My knight, Ferris, helps me with many such things."
+  },
+  {
+    "id": "section/913033/line/37/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/37/msg_text",
+    "ja": "このホロゥ屋敷についても\nナツキ・スバルの前置きがなければ、\n踏み込むのに勇気がいったからな",
+    "en": "Even here, I'd have needed some courage to set foot in the mansion without Subaru Natsuki's explanation."
+  },
+  {
+    "id": "section/913033/line/38/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/38/msg_text",
+    "ja": "スバル様の、ですの……！？\nクルシュ様も、あの方を評価して？",
+    "en": "Master Subaru's explanation? Do you think highly of him too, Lady Crusch?"
+  },
+  {
+    "id": "section/913033/line/39/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/39/msg_text",
+    "ja": "いささか得体の知れないところがあるが、\n侮れない発想と、能力を持つ人物だ",
+    "en": "He's a little difficult to fathom, but his ideas and abilities are nothing to take lightly."
+  },
+  {
+    "id": "section/913033/line/4/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/4/msg_text",
+    "ja": "ほ、ホロゥが出てくるんですの……？",
+    "en": "D-do Hollows really come out in there?"
+  },
+  {
+    "id": "section/913033/line/40/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/40/msg_text",
+    "ja": "色んな側面がある方なんですのね……",
+    "en": "There really are many sides to him..."
+  },
+  {
+    "id": "section/913033/line/41/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/41/msg_text",
+    "ja": "確かに、このパックーランドもそうですが\nわたくしの服をひと目見たときの\n評価の言葉を取っても、",
+    "en": "Puckoo Land itself is certainly proof. And when he saw my clothes, his first comments made me think..."
+  },
+  {
+    "id": "section/913033/line/42/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/42/msg_text",
+    "ja": "どこか人並みではない感性を\nお持ちだと思いましたわ",
+    "en": "...he has a sensibility quite unlike anyone else's."
+  },
+  {
+    "id": "section/913033/line/43/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/43/msg_text",
+    "ja": "服？\n今、卿が着ているもののことか？",
+    "en": "Clothes? Do you mean what you're wearing now?"
+  },
+  {
+    "id": "section/913033/line/44/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/44/msg_text",
+    "ja": "いえ、そうではなくて、\nベアトリスちゃんやラムさんレムさんが\n今日着ていた服のことですわ",
+    "en": "No, the clothes Miss Beatrice, Ram, and Rem were wearing today."
+  },
+  {
+    "id": "section/913033/line/45/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/45/msg_text",
+    "ja": "なに……？　いつもと違う装いだったが、\nあれは卿が仕立てたものだったのか？",
+    "en": "What? I noticed they were dressed differently than usual. You made those outfits?"
+  },
+  {
+    "id": "section/913033/line/46/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/46/msg_text",
+    "ja": "ええ。\n手すさびでございますが……",
+    "en": "Indeed. I only dabble in it, though..."
+  },
+  {
+    "id": "section/913033/line/47/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/47/msg_text",
+    "ja": "手すさびなどと謙遜するな。\nとても素人仕事には見えなかったぞ",
+    "en": "Don't be so modest. There was nothing amateur about them."
+  },
+  {
+    "id": "section/913033/line/48/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/48/msg_text",
+    "ja": "ふふーんですわ！",
+    "en": "Hee hee! Naturally!"
+  },
+  {
+    "id": "section/913033/line/49/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/49/msg_text",
+    "ja": "――ハッ！？　い、いやですわ、\nわたくしったらはしたない……",
+    "en": "Gasp! Oh, dear! How shameless of me..."
+  },
+  {
+    "id": "section/913033/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913033/line/5/msg_text",
+    "ja": "まぁ、出てくるか出てこないかで言ったら\nそりゃあ当然出てくるよな",
+    "en": "Well, if it's a question of whether they'll come out or not, of course they will."
+  },
+  {
+    "id": "section/913033/line/50/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/50/msg_text",
+    "ja": "いや、自負するに見合うものだ。\n恥じることはない",
+    "en": "Your work merits that pride. You have no reason to be ashamed."
+  },
+  {
+    "id": "section/913033/line/51/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/51/msg_text",
+    "ja": "クルシュ様……",
+    "en": "Lady Crusch..."
+  },
+  {
+    "id": "section/913033/line/52/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/52/msg_text",
+    "ja": "クルシュ様にそのように言っていただける\nなんて、まるで夢を見ているみたいですわ",
+    "en": "To hear you say such a thing is like a dream come true."
+  },
+  {
+    "id": "section/913033/line/53/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/53/msg_text",
+    "ja": "実はわたくしの服、\nポルテ様も評価してくださっていますの",
+    "en": "In fact, Master Porte also thinks highly of my clothes."
+  },
+  {
+    "id": "section/913033/line/54/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/54/msg_text",
+    "ja": "――ポルテとは、あのプレッタ・ポルテか？\n当代きっての仕立て職人ではないか",
+    "en": "Porte? You mean Prette Porte? The finest tailor of our time?"
+  },
+  {
+    "id": "section/913033/line/55/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/55/msg_text",
+    "ja": "あの者に評価されているのならば、\nもはや一人前どころの話ではない。\nもっと、胸を張って誇るべきであろう",
+    "en": "If Porte approves, you're well beyond merely competent. You ought to hold your head high."
+  },
+  {
+    "id": "section/913033/line/56/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/56/msg_text",
+    "ja": "ええ、わたくしも、\nとっても誇らしいことだと思っていますの",
+    "en": "Yes, I think it's something to be very proud of myself."
+  },
+  {
+    "id": "section/913033/line/57/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/57/msg_text",
+    "ja": "ただ……ひゃわぁっ！",
+    "en": "Only... Eeeep!"
+  },
+  {
+    "id": "section/913033/line/58/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/58/msg_text",
+    "ja": "どうした？",
+    "en": "What is it?"
+  },
+  {
+    "id": "section/913033/line/59/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/59/msg_text",
+    "ja": "い、今、お首筋に、\nヒンヤリとした冷たい風が……！",
+    "en": "I-I just felt a cold gust at the back of my neck!"
+  },
+  {
+    "id": "section/913033/line/6/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913033/line/6/msg_text",
+    "ja": "え、スバルくん……エミリア様たちに\n言っていたことと違いますが……",
+    "en": "Huh, Subaru? That's different from what you told Lady Emilia and the others..."
+  },
+  {
+    "id": "section/913033/line/60/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/60/msg_text",
+    "ja": "ああ……",
+    "en": "Ah..."
+  },
+  {
+    "id": "section/913033/line/61/msg_text",
+    "ja": "クルシュは、近くの戸棚の後ろに隠れて\n団扇で扇いでいるスタッフの気配を\n瞬時に掴むものの、",
+    "en": "Crusch immediately sensed an employee hiding behind the nearby cabinet and waving a fan."
+  },
+  {
+    "id": "section/913033/line/62/msg_text",
+    "ja": "このアトラクションの性質を思えば\nそれをクラーラに伝えるのも\n興醒めと判断して黙っておく。",
+    "en": "But given the nature of the attraction, she kept quiet so as not to spoil the fun."
+  },
+  {
+    "id": "section/913033/line/63/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/63/msg_text",
+    "ja": "どうやら世間話が長すぎて、\nホロゥが我々に嫉妬したようだな",
+    "en": "It seems we spent so long talking that a Hollow grew jealous."
+  },
+  {
+    "id": "section/913033/line/64/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/64/msg_text",
+    "ja": "ホロゥが嫉妬なんてするんですの！？",
+    "en": "Hollows can get jealous?!"
+  },
+  {
+    "id": "section/913033/line/65/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/65/msg_text",
+    "ja": "わたくし、さすがにホロゥに想いをお寄せ\nいただいてもお応えできる自信は……",
+    "en": "If a Hollow were to fall in love with me, I doubt I could return its affections..."
+  },
+  {
+    "id": "section/913033/line/66/msg_text",
+    "ja": "――ガタァンッ！",
+    "en": "BANG!"
+  },
+  {
+    "id": "section/913033/line/67/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/67/msg_text",
+    "ja": "ひいいいっ！！",
+    "en": "Eeeeeek!!"
+  },
+  {
+    "id": "section/913033/line/68/msg_text",
+    "ja": "今度は、大きなクローゼットの内側で\n物音がした。",
+    "en": "This time, the noise came from inside a large wardrobe."
+  },
+  {
+    "id": "section/913033/line/69/msg_text",
+    "ja": "目をやると、軋むような音を立てて開く\n扉の隙間から、体を包帯でグルグル巻きに\nした男がヌゥウゥッと姿を現し――",
+    "en": "They turned to look. As the door creaked open, a man with bandages wrapped all around him loomed out of the gap."
+  },
+  {
+    "id": "section/913033/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913033/line/7/msg_text",
+    "ja": "バッ！　いいかレム。そもそも遊園地に\nおけるホロゥ屋敷っていうのはな",
+    "en": "Rem! Listen. The whole idea of an amusement park haunted house is..."
+  },
+  {
+    "id": "section/913033/line/70/msg_character",
+    "ja": "キャスト",
+    "en": "Cast Member"
+  },
+  {
+    "id": "section/913033/line/70/msg_text",
+    "ja": "あああああああああっっ！",
+    "en": "AAAAAAAAAAH!!"
+  },
+  {
+    "id": "section/913033/line/71/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/71/msg_text",
+    "ja": "い、いやあああぁっ！　ですわぁっ！",
+    "en": "N-nooooo, if you pleaaase!"
+  },
+  {
+    "id": "section/913033/line/72/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913033/line/72/msg_text",
+    "ja": "クラーラ・マロンタール！",
+    "en": "Clara Marontale!"
+  },
+  {
+    "id": "section/913033/line/73/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/73/msg_text",
+    "ja": "わ、わたくし！　今わかりましたわぁっ！\nこういうの、とぉっても苦手ですわぁっ！！",
+    "en": "I-I just realized something! I'm veeeery bad with things like this, if you pleaaase!!"
+  },
+  {
+    "id": "section/913033/line/74/msg_character",
+    "ja": "次に潜んでいたキャスト",
+    "en": "Next Hidden Cast Member"
+  },
+  {
+    "id": "section/913033/line/74/msg_text",
+    "ja": "おおおぁぁあああっっ！",
+    "en": "BWAAAAAAAH!!"
+  },
+  {
+    "id": "section/913033/line/75/msg_character",
+    "ja": "さらに隠れていたキャスト",
+    "en": "Another Hidden Cast Member"
+  },
+  {
+    "id": "section/913033/line/75/msg_text",
+    "ja": "へへへへへへーーーーーっ！！",
+    "en": "HEH-HEH-HEH-HEEEEEH!!"
+  },
+  {
+    "id": "section/913033/line/76/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/76/msg_text",
+    "ja": "ひいぃぃぃぃっっ！？",
+    "en": "EEEEEEEEEK?!"
+  },
+  {
+    "id": "section/913033/line/77/msg_text",
+    "ja": "クラーラは、ものすごい勢いで走り出し、\nホロゥ屋敷の暗闇の中に消えていった。",
+    "en": "Clara tore off at a run and vanished into the darkness of the Hollow Mansion."
+  },
+  {
+    "id": "section/913033/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913033/line/78/msg_text",
+    "ja": "――クルシュさんとクラーラさん\nちょっといい感じだったのに、\nホロゥのキャストが邪魔になってなかった？",
+    "en": "Crusch and Clara were starting to hit it off. Weren't the Hollow actors kind of getting in the way?"
+  },
+  {
+    "id": "section/913033/line/79/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913033/line/79/msg_text",
+    "ja": "自分で誘い込んでおいて、\n他人事みたいな言い草かしら",
+    "en": "You brought them here yourself, and now you talk like it has nothing to do with you, I suppose."
+  },
+  {
+    "id": "section/913033/line/8/msg_character",
+    "ja": "不気味なホロゥ",
+    "en": "Eerie Hollow"
+  },
+  {
+    "id": "section/913033/line/8/msg_text",
+    "ja": "うぼわー",
+    "en": "Bwoooaaah!"
+  },
+  {
+    "id": "section/913033/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913033/line/80/msg_text",
+    "ja": "てか、マズい！　こっから先はルートが\n細分化されてて一度離れ離れになると、\nゴールまで合流できないぞ！",
+    "en": "Wait, this is bad! The paths split from here. Once you get separated, you can't meet again till the exit!"
+  },
+  {
+    "id": "section/913033/line/81/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913033/line/81/msg_text",
+    "ja": "なんだってそんな\n面倒な設計になってるのよ！",
+    "en": "Why did you make it so complicated, in fact?!"
+  },
+  {
+    "id": "section/913033/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913033/line/82/msg_text",
+    "ja": "俺とラヴィちゃんで、何度入っても楽しめる\nアトラクションを目指しちゃったからさ！",
+    "en": "Lovey and I wanted it to be fun no matter how many times you went in!"
+  },
+  {
+    "id": "section/913033/line/83/msg_character",
+    "ja": "キャスト",
+    "en": "Cast Member"
+  },
+  {
+    "id": "section/913033/line/83/msg_text",
+    "ja": "おああああぁっっ！",
+    "en": "WAAAAAAAH!!"
+  },
+  {
+    "id": "section/913033/line/84/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913033/line/84/msg_text",
+    "ja": "スバルくんに仇なす者、\n何人たりともレムが許しません！",
+    "en": "Rem will forgive no one who would do Subaru harm!"
+  },
+  {
+    "id": "section/913033/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913033/line/85/msg_text",
+    "ja": "ああああ、そして、やっぱりこっちは\nちゃんと理解してなかった",
+    "en": "Aaaah! And, of course, she didn't get it after all."
+  },
+  {
+    "id": "section/913033/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913033/line/87/msg_text",
+    "ja": "レム、ダメだ！　武器はしまえ！",
+    "en": "Rem, stop! Put the weapon away!"
+  },
+  {
+    "id": "section/913033/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913033/line/88/msg_text",
+    "ja": "スタッフー！　スタッフー！\nこの子ちょっと外に連れてって！",
+    "en": "Staff! Hey, staff! Can you take this girl outside for a minute?"
+  },
+  {
+    "id": "section/913033/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913033/line/89/msg_text",
+    "ja": "んでゴール付近にいる\n桃色髪の女の子に預けてきて！",
+    "en": "And leave her with the pink-haired girl near the exit!"
+  },
+  {
+    "id": "section/913033/line/9/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913033/line/9/msg_text",
+    "ja": "きゃああっ！？\nこ、怖いですわぁっ！",
+    "en": "Eeeek! I-I'm scared!"
+  },
+  {
+    "id": "section/913033/line/90/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913033/line/90/msg_text",
+    "ja": "――はぁ、ホントに世話が焼けるかしら",
+    "en": "Sigh... You really are a handful, I suppose."
+  },
+  {
+    "id": "section/913033/line/91/msg_character",
+    "ja": "パックーニャンコ",
+    "en": "Puckoo Kitty"
+  },
+  {
+    "id": "section/913033/line/91/msg_text",
+    "ja": "モフー……！",
+    "en": "Fluff...!"
+  },
+  {
+    "id": "section/913033/line/92/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913033/line/92/msg_text",
+    "ja": "あれは……",
+    "en": "Isn't that...?"
+  },
+  {
+    "id": "section/913033/name",
+    "ja": "第14話A　ホロゥ屋敷でつかまえて",
+    "en": "Episode 14A · Catch Me in the Hollow Mansion"
+  },
+  {
+    "id": "section/913033/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/913033/summary",
+    "ja": "第14話A　ホロゥ屋敷でつかまえて",
+    "en": "Episode 14A · Catch Me in the Hollow Mansion"
+  }
+]

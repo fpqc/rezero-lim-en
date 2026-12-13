@@ -1,0 +1,31 @@
+[
+  {
+    "section": 919002,
+    "file": "ch919_s919002.json",
+    "playable": true,
+    "next": [],
+    "scenes": {
+      "1": {
+        "entries": 321,
+        "codepoints": 5011,
+        "japanese": 4170,
+        "unique": 191,
+        "spoken": 145,
+        "narration": 7,
+        "words_est": 2255,
+        "tokens_est": 3007
+      }
+    },
+    "entries": 324,
+    "codepoints": 5061,
+    "japanese": 4216,
+    "unique": 193,
+    "spoken": 145,
+    "narration": 7,
+    "words_est": 2277,
+    "tokens_est": 3037,
+    "translated": 324,
+    "status": "translated",
+    "review": "pending"
+  }
+]

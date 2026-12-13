@@ -1,0 +1,422 @@
+[
+  {
+    "id": "section/1029/line/111/msg_text",
+    "ja": "――ロム爺の立ち合いによる、スバルとエル\nザの交渉に、手札の『ミーティア』を切るこ\nとで、どうにか競り勝ったスバルであった。",
+    "en": "With Old Man Rom overseeing the negotiations, Subaru plays his trump card, the metia, and manages to outbid Elsa."
+  },
+  {
+    "id": "section/1029/line/112/msg_text",
+    "ja": "――盗品蔵・夕方",
+    "en": "The Loot House — Evening"
+  },
+  {
+    "id": "section/1029/line/113/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1029/line/113/msg_text",
+    "ja": "まさか、『ミーティア』を相手に交渉を\nすることになるなんて思ってもみなかったわ",
+    "en": "I never imagined I’d find myself bidding against a metia."
+  },
+  {
+    "id": "section/1029/line/114/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/114/msg_text",
+    "ja": "悪かったな、エルザさん\n雇い主に怒られちまうよな？",
+    "en": "Sorry, Miss Elsa. Your employer’s gonna be mad at you, huh?"
+  },
+  {
+    "id": "section/1029/line/115/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1029/line/115/msg_text",
+    "ja": "こちらの用意が足りなかっただけ。\nあなたが気にすることではないわ",
+    "en": "I simply came unprepared. It’s nothing you need to worry about."
+  },
+  {
+    "id": "section/1029/line/116/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/116/msg_text",
+    "ja": "そうだぜ、兄ちゃん。\nきちんと交渉をした上で、\n正々堂々こいつを手に入れたんだからな",
+    "en": "Yeah, big bro. You negotiated properly and won this thing fair and square."
+  },
+  {
+    "id": "section/1029/line/117/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/117/msg_text",
+    "ja": "いや、まぁ盗品なんですけどね？\n盗んだ本人がよく言うぜ",
+    "en": "Well, it IS stolen property, you know? Pretty rich coming from the thief herself."
+  },
+  {
+    "id": "section/1029/line/118/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1029/line/118/msg_text",
+    "ja": "それじゃ、私は失礼するわね。\n……何だかあなたとは、\nまたどこかで会えそうな気がするわ",
+    "en": "If you’ll excuse me, then. …I have a feeling you and I will meet again somewhere."
+  },
+  {
+    "id": "section/1029/line/119/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/119/msg_text",
+    "ja": "美人にそう言われて光栄だよ。\nまたな、エルザさん！",
+    "en": "I’m honored to hear that from a beauty like you. See ya, Miss Elsa!"
+  },
+  {
+    "id": "section/1029/line/120/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/120/msg_text",
+    "ja": "ふいーっ、ドッとちかれた……",
+    "en": "Phew! Boy, am I pooped…"
+  },
+  {
+    "id": "section/1029/line/121/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/121/msg_text",
+    "ja": "なんだよ、兄ちゃん、だらしねーな。\nさっきまでの威勢はどーしたんだよ",
+    "en": "What’s with you, big bro? Pull yourself together. Where’d all that nerve go?"
+  },
+  {
+    "id": "section/1029/line/121/option/0/msg_quote",
+    "ja": "何しろ競りの交渉なんて、\n初めての経験だったからな。\nようやく肩の力が抜けたんだ",
+    "en": "First time I’ve ever had to bargain at an auction. I can finally relax."
+  },
+  {
+    "id": "section/1029/line/121/option/0/msg_quote_subject",
+    "ja": "安心する",
+    "en": "Breathe a sigh of relief"
+  },
+  {
+    "id": "section/1029/line/121/option/1/msg_quote",
+    "ja": "うーん……あの様子なら、\nエルザさんも納得してるってことだよな。\n徽章のことで、余計な恨みは買いたくねぇ",
+    "en": "Hmm… Going by how she acted, Miss Elsa’s okay with how things turned out, right? I don’t want anyone holding a grudge over this insignia."
+  },
+  {
+    "id": "section/1029/line/121/option/1/msg_quote_subject",
+    "ja": "心配する",
+    "en": "Share your worries"
+  },
+  {
+    "id": "section/1029/line/122/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/122/msg_text",
+    "ja": "それにしても、堂々としとったな。\n『ミーティア』があったとはいえ、\nなかなか見事な交渉じゃったぞ",
+    "en": "You handled yourself with confidence. Metia or no metia, that was a fine bit of negotiating."
+  },
+  {
+    "id": "section/1029/line/123/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/123/msg_text",
+    "ja": "商売のプロがそう言ってくれるなら\n間違いはねぇな！\nありがとよ、ロム爺！",
+    "en": "If a pro says so, I’ll take your word for it! Thanks, Old Man Rom!"
+  },
+  {
+    "id": "section/1029/line/124/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/124/msg_text",
+    "ja": "儂はフェルトのために\n場所を提供しただけじゃよ",
+    "en": "All I did was lend Felt a place to do business."
+  },
+  {
+    "id": "section/1029/line/125/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/125/msg_text",
+    "ja": "さて……と。\nほらよ、これでこいつはアンタのもんだ",
+    "en": "Well, then… Here you go. It’s yours now."
+  },
+  {
+    "id": "section/1029/line/126/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/126/msg_text",
+    "ja": "おおっ！\nこれが全人類の探し求めた幻の宝、\n銀髪美少女の徽章か！",
+    "en": "Whoa! So this is the legendary treasure all mankind has been searching for, the silver-haired beauty’s insignia!"
+  },
+  {
+    "id": "section/1029/line/127/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/127/msg_text",
+    "ja": "大げさな奴だな……。\n他には、さっきの姉さんの雇い主って\n奴が欲しがってるぐれーだろ",
+    "en": "You sure like to make a big deal outta things… Far as I know, the only other person who wants it is that lady’s employer."
+  },
+  {
+    "id": "section/1029/line/128/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/128/msg_text",
+    "ja": "それで、小僧。\nこれからどうするつもりなんじゃ？",
+    "en": "So, boy, what do you plan to do now?"
+  },
+  {
+    "id": "section/1029/line/129/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/129/msg_text",
+    "ja": "これからどうするか？\nそれならもう決まってるぜ",
+    "en": "What am I gonna do now? I’ve already made up my mind."
+  },
+  {
+    "id": "section/1029/line/130/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/130/msg_text",
+    "ja": "俺はこいつを、\n元の持ち主に返そうと思ってる",
+    "en": "I’m gonna give this back to its rightful owner."
+  },
+  {
+    "id": "section/1029/line/131/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/131/msg_text",
+    "ja": "……はあ？",
+    "en": "…Huh?"
+  },
+  {
+    "id": "section/1029/line/132/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/132/msg_text",
+    "ja": "そのためにはまず、\n銀髪美少女を探し出さないといけねぇな！",
+    "en": "Which means I gotta find that silver-haired beauty first!"
+  },
+  {
+    "id": "section/1029/line/133/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/133/msg_text",
+    "ja": "いや、ちょっと待てよ！\nせっかく盗んで、しかも自分で買い取ったっ\nてもんをわざわざ持ち主に返すのか！？",
+    "en": "Now hold on! I went to all the trouble of stealing it, and you PAID for it yourself, and you’re just gonna hand it back to the owner?!"
+  },
+  {
+    "id": "section/1029/line/134/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/134/msg_text",
+    "ja": "ああ、それが俺の目的だ。\nそのために徽章を探し回ってたんだからな",
+    "en": "Yep, that’s the idea. It’s why I’ve been running around looking for it."
+  },
+  {
+    "id": "section/1029/line/135/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/135/msg_text",
+    "ja": "……まさか兄ちゃん、\nそいつを持ってた姉ちゃんの関係者か……？",
+    "en": "…Don’t tell me you’re with the girl who had it, big bro…?"
+  },
+  {
+    "id": "section/1029/line/135/option/0/msg_quote",
+    "ja": "いや、銀髪で超絶美少女ってことと……\nあとはそうだな、\n名前ぐらいしか知らねぇけど",
+    "en": "Nope. I know she’s silver-haired and drop-dead gorgeous… Oh, and I know her name. That’s about it."
+  },
+  {
+    "id": "section/1029/line/135/option/0/msg_quote_subject",
+    "ja": "違う",
+    "en": "Deny it"
+  },
+  {
+    "id": "section/1029/line/135/option/1/msg_quote",
+    "ja": "おうよ！　人で溢れ返るこの王都での偶然の\n出会い！　今はまぁ、どういうわけか影も\n形も見当たらねぇが……",
+    "en": "You bet! A chance encounter in a royal capital teeming with people! Though now, for some reason, there’s no sign of her…"
+  },
+  {
+    "id": "section/1029/line/135/option/1/msg_quote_subject",
+    "ja": "話を盛る",
+    "en": "Play it up"
+  },
+  {
+    "id": "section/1029/line/136/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/136/msg_text",
+    "ja": "ほとんど知らねーやつってことかよ",
+    "en": "So you barely know her."
+  },
+  {
+    "id": "section/1029/line/137/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/137/msg_text",
+    "ja": "俺とあの子の関係を語るのに、\nそんなことは些細な問題だぜ！",
+    "en": "A minor detail in the grand story of our relationship!"
+  },
+  {
+    "id": "section/1029/line/138/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/138/msg_text",
+    "ja": "はぁ……。\nまぁ、兄ちゃんがアタシらを\n売る気がねーってんならそれでいいよ",
+    "en": "Sigh… Well, long as you’re not planning to turn us in, I don’t care."
+  },
+  {
+    "id": "section/1029/line/139/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/139/msg_text",
+    "ja": "あー、そういう心配か。\nここまで手順踏んで徽章を取り戻したんだ。\n今さらそんな真似しねぇよ",
+    "en": "Oh, THAT’S what you’re worried about. I went through all the proper steps to get the insignia back. I’m not gonna do that now."
+  },
+  {
+    "id": "section/1029/line/140/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/140/msg_text",
+    "ja": "ふむ……。\nま、それはそうじゃろうな",
+    "en": "Hmm… I suppose that makes sense."
+  },
+  {
+    "id": "section/1029/line/141/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/141/msg_text",
+    "ja": "どうやらこの徽章は、\nあの子にとって大切なものらしくてな",
+    "en": "Apparently, this insignia means a lot to her."
+  },
+  {
+    "id": "section/1029/line/142/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/142/msg_text",
+    "ja": "そういうわけで、俺はその子を探す。\nそれはもう、超特急で！",
+    "en": "So I’m gonna find her. And I’m gonna do it at full speed!"
+  },
+  {
+    "id": "section/1029/line/143/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/143/msg_text",
+    "ja": "あ、おい！",
+    "en": "Ah, hey!"
+  },
+  {
+    "id": "section/1029/line/144/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/144/msg_text",
+    "ja": "二人とも、色々と世話になったな！\n感謝してるぜ！　強く生きろよ！",
+    "en": "Thanks for all your help, you two! I owe you one! Stay strong!"
+  },
+  {
+    "id": "section/1029/line/145/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/145/msg_text",
+    "ja": "なんだよ、せわしねー奴だな",
+    "en": "Geez, what’s got him in such a hurry?"
+  },
+  {
+    "id": "section/1029/line/146/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/146/msg_text",
+    "ja": "やれやれ、\nこれでようやく静かになるわい……",
+    "en": "Good grief. Maybe now I’ll have a little peace and quiet…"
+  },
+  {
+    "id": "section/1029/line/276/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/276/msg_text",
+    "ja": "それって、ホントの知り合いか？\n兄ちゃん、かなりあぶねー奴なのか？",
+    "en": "Do you actually know her? Or are you a lot creepier than I thought, big bro?"
+  },
+  {
+    "id": "section/1029/line/277/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/277/msg_text",
+    "ja": "ずいぶんと慎重じゃのう。\n交渉は終始順調に進んどった。\nさして問題はなかろう",
+    "en": "Cautious, aren’t you? The negotiation went smoothly from start to finish. I doubt there’ll be any trouble."
+  },
+  {
+    "id": "section/1029/scene/57/name",
+    "ja": "念願叶って",
+    "en": "Wish Granted"
+  },
+  {
+    "id": "section/1029/scene/57/route",
+    "ja": "IFルート：フェルト",
+    "en": "IF Route: Felt"
+  }
+]

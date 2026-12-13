@@ -1,0 +1,332 @@
+[
+  {
+    "id": "section/1049/line/1/msg_text",
+    "ja": "――エルザによって絶体絶命の窮地に追い込\nまれたスバルを救ったのは、『剣聖』ライン\nハルトだった。",
+    "en": "Elsa has Subaru cornered with no way out. It’s Reinhard the Sword Saint who comes to his rescue."
+  },
+  {
+    "id": "section/1049/line/10/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1049/line/10/msg_text",
+    "ja": "ラインハルト……\nあなた、ラインハルトと知り合いなの？",
+    "en": "Reinhard… You know Reinhard?"
+  },
+  {
+    "id": "section/1049/line/10/option/0/msg_quote",
+    "ja": "実はさっき、助けてもらったんだ",
+    "en": "He actually helped me out earlier."
+  },
+  {
+    "id": "section/1049/line/10/option/0/msg_quote_subject",
+    "ja": "率直に話す",
+    "en": "Explain honestly"
+  },
+  {
+    "id": "section/1049/line/10/option/1/msg_quote",
+    "ja": "ああ！　さっき友達になったんだ",
+    "en": "Yep! We became friends earlier!"
+  },
+  {
+    "id": "section/1049/line/10/option/1/msg_quote_subject",
+    "ja": "アピールする",
+    "en": "Play up the connection"
+  },
+  {
+    "id": "section/1049/line/11/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1049/line/11/msg_text",
+    "ja": "そうなんだ……あなた、\n他にもたくさん無茶してそうだもんね",
+    "en": "I see… You do seem like you’ve been doing a lot of other reckless things, too."
+  },
+  {
+    "id": "section/1049/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1049/line/12/msg_text",
+    "ja": "それ、褒められてないよね！？",
+    "en": "That wasn’t a compliment, was it?!"
+  },
+  {
+    "id": "section/1049/line/13/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1049/line/13/msg_text",
+    "ja": "とにかく、\nラインハルトがきてくれたなら、もう……",
+    "en": "Anyway, now that Reinhard’s here, I think we can…"
+  },
+  {
+    "id": "section/1049/line/14/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/14/msg_text",
+    "ja": "……黒髪に黒い装束、\nそして北国特有の刀剣",
+    "en": "…Black hair, black clothes, and a blade distinctive to the northern lands."
+  },
+  {
+    "id": "section/1049/line/15/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/15/msg_text",
+    "ja": "それだけ特徴があれば、\n見間違えたりしない。\n君は『腸狩り』だね？",
+    "en": "With that many details, there’s little room for doubt. You’re the Bowel Hunter, aren’t you?"
+  },
+  {
+    "id": "section/1049/line/15/option/0/msg_quote",
+    "ja": "なんだその超物騒な名前……！",
+    "en": "What kind of terrifying name is that…?!"
+  },
+  {
+    "id": "section/1049/line/15/option/0/msg_quote_subject",
+    "ja": "ヤバい？",
+    "en": "Is she dangerous?"
+  },
+  {
+    "id": "section/1049/line/15/option/1/msg_quote",
+    "ja": "ヤバいヤバいとは思ってたけど、\nやっぱりこいつって有名人？",
+    "en": "I knew she was seriously bad news, but is she famous too?"
+  },
+  {
+    "id": "section/1049/line/15/option/1/msg_quote_subject",
+    "ja": "有名人？",
+    "en": "Is she famous?"
+  },
+  {
+    "id": "section/1049/line/16/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/16/msg_text",
+    "ja": "ああ、その特徴的な殺し方から\n呼ばれるようになった異名だよ",
+    "en": "Yes. She earned that name because of her distinctive way of killing."
+  },
+  {
+    "id": "section/1049/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1049/line/17/msg_text",
+    "ja": "つまり、やっぱり\n有名な凶悪犯ってことか！",
+    "en": "So she’s a notorious killer after all!"
+  },
+  {
+    "id": "section/1049/line/171/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/171/msg_text",
+    "ja": "ああ。危険人物として、\n王都でも名前が上がっている",
+    "en": "Yes. She’s known to be dangerous even here in the royal capital."
+  },
+  {
+    "id": "section/1049/line/172/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1049/line/172/msg_text",
+    "ja": "ラインハルトはああいう人だけど、\nあなたと友達なんてすごーく意外……",
+    "en": "Reinhard is the way he is, but I’m reeeally surprised you and he are friends…"
+  },
+  {
+    "id": "section/1049/line/173/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/173/msg_text",
+    "ja": "遅れてすまない。\n無事なようでよかった",
+    "en": "I’m sorry I’m late. I’m glad to see you’re all right."
+  },
+  {
+    "id": "section/1049/line/18/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1049/line/18/msg_text",
+    "ja": "ラインハルト――そう、騎士の中の騎士。\n『剣聖』の家系、ね。素敵、素敵だわ。\nこんなに楽しい相手ばかりだなんて",
+    "en": "Reinhard… Yes, the knight among knights. Heir to the Sword Saint’s lineage. Lovely. How very lovely. So many delightful people to fight."
+  },
+  {
+    "id": "section/1049/line/19/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/19/msg_text",
+    "ja": "色々と聞き出したいこともある。\n投降をお勧めしますが",
+    "en": "There’s a great deal I’d like to ask you. I recommend you surrender."
+  },
+  {
+    "id": "section/1049/line/2/msg_text",
+    "ja": "――盗品蔵・夜",
+    "en": "The Loot House — Night"
+  },
+  {
+    "id": "section/1049/line/20/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1049/line/20/msg_text",
+    "ja": "血の滴る極上の獲物を前にして、\n飢えた肉食獣が我慢するとでも？",
+    "en": "Do you expect a starving beast to restrain itself with such exquisite prey before it, practically dripping with blood?"
+  },
+  {
+    "id": "section/1049/line/21/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/21/msg_text",
+    "ja": "……スバル、少し離れていてくれ。\nあの方の側にいてくれると助かる",
+    "en": "…Subaru, stand back a little. It would help if you stayed at the lady’s side."
+  },
+  {
+    "id": "section/1049/line/22/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1049/line/22/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1049/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1049/line/23/msg_text",
+    "ja": "合点承知。\n化け物みてぇな女だから、油断しないでな？",
+    "en": "You got it. That woman’s a monster, so keep your guard up, okay?"
+  },
+  {
+    "id": "section/1049/line/24/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/24/msg_text",
+    "ja": "幸いなことに、\n怪物狩りは僕の専売特許でもあるんだ",
+    "en": "Fortunately, hunting monsters happens to be one of my specialties."
+  },
+  {
+    "id": "section/1049/line/3/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/3/msg_text",
+    "ja": "――大丈夫かい？",
+    "en": "Are you all right?"
+  },
+  {
+    "id": "section/1049/line/3/option/0/msg_quote",
+    "ja": "ラインハルト……か！？",
+    "en": "Reinhard… Is that you?!"
+  },
+  {
+    "id": "section/1049/line/3/option/0/msg_quote_subject",
+    "ja": "思い出す",
+    "en": "Recognize him"
+  },
+  {
+    "id": "section/1049/line/3/option/1/msg_quote",
+    "ja": "本当に助けがきてくれた……",
+    "en": "Help really came…"
+  },
+  {
+    "id": "section/1049/line/3/option/1/msg_quote_subject",
+    "ja": "安心する",
+    "en": "Breathe a sigh of relief"
+  },
+  {
+    "id": "section/1049/line/4/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/4/msg_text",
+    "ja": "そうだよ、スバル。\nさっきぶりだね",
+    "en": "That’s right, Subaru. We haven’t been apart long, have we?"
+  },
+  {
+    "id": "section/1049/line/5/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/5/msg_text",
+    "ja": "僕なりに動いてはいたけど、\n間に合ったのは彼女のおかげだ。\n彼女が、助けを呼んでくれていてね",
+    "en": "I was making my own inquiries, but she’s the reason I made it in time. She went to get help."
+  },
+  {
+    "id": "section/1049/line/6/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1049/line/6/msg_text",
+    "ja": "――――。！",
+    "en": "…!"
+  },
+  {
+    "id": "section/1049/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1049/line/7/msg_text",
+    "ja": "フェルト……お前",
+    "en": "Felt… You…"
+  },
+  {
+    "id": "section/1049/line/8/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1049/line/8/msg_text",
+    "ja": "な、なんだよその顔は！\n兄ちゃんがそう言ったんじゃねーか！",
+    "en": "Wh-what’s with that face? You’re the one who told me to, big bro!"
+  },
+  {
+    "id": "section/1049/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1049/line/9/msg_text",
+    "ja": "――そう、そうだな。確かに言った。\nサンキューな",
+    "en": "…Yeah, you’re right. I did. Thanks."
+  },
+  {
+    "id": "section/1049/scene/15/name",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/scene/15/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

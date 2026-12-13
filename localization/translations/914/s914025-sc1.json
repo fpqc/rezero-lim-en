@@ -1,0 +1,932 @@
+[
+  {
+    "id": "section/914025/line/1/msg_text",
+    "ja": "――ひとまずエドワウと和解した一行は、彼\nの正体を探る。",
+    "en": "The group makes peace with Edwow for the time being and tries to work out who he is."
+  },
+  {
+    "id": "section/914025/line/10/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914025/line/10/msg_text",
+    "ja": "げ、そうなのか？",
+    "en": "Ugh, really?"
+  },
+  {
+    "id": "section/914025/line/100079/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914025/line/100079/msg_text",
+    "ja": "そ、そうね……こっちにきてるのが\n危ない人たちかもしれないわけだし……",
+    "en": "Y-yes... The people coming toward us might be dangerous."
+  },
+  {
+    "id": "section/914025/line/100080/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914025/line/100080/msg_text",
+    "ja": "私たちも、\nフェルトちゃんたちと一緒にいきます",
+    "en": "We'll go with Felt and the others."
+  },
+  {
+    "id": "section/914025/line/100081/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914025/line/100081/msg_text",
+    "ja": "まぁ、ラインハルトがいれば\n変なことにはならにゃいと思うけど、心配な\n組み合わせだったから、それがいいかもネ",
+    "en": "I doubt anything will get out of hand with Reinhard there, meow. But I was worried about that group, so that's probably for the best."
+  },
+  {
+    "id": "section/914025/line/100082/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/100082/msg_text",
+    "ja": "またおっ始めそうになったら、\nパックの出番だからな。頼むぜ",
+    "en": "If they look like they're gonna start up again, it's your turn, Puck. I'm counting on you."
+  },
+  {
+    "id": "section/914025/line/100083/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/914025/line/100083/msg_text",
+    "ja": "一応ホロゥ退治に備えて\n力は温存しておいたけど、さすがに\nあの二人が相手じゃ、ボクも厳しいかな",
+    "en": "I've been saving my strength in case I have to fight a Hollow, but against those two, I don't think even I could do much."
+  },
+  {
+    "id": "section/914025/line/100084/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/914025/line/100084/msg_text",
+    "ja": "それよりも、あの赤い子が\nリアを悲しませるようなことを言ったら、\nボクがボクを抑えられるかどうか……",
+    "en": "Besides, if that red girl says something to make Lia sad, I'm not sure I'll be able to hold myself back."
+  },
+  {
+    "id": "section/914025/line/100085/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/100085/msg_text",
+    "ja": "頼れる仲間が\n一転して最大の不安要素！？",
+    "en": "How did my most dependable ally turn into my biggest worry?!"
+  },
+  {
+    "id": "section/914025/line/11/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914025/line/11/msg_text",
+    "ja": "ど、どうなんでしょうか……？",
+    "en": "I-is that so...?"
+  },
+  {
+    "id": "section/914025/line/12/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914025/line/12/msg_text",
+    "ja": "んー……けど、にゃんていうか、\nホロゥが目の前にいる理由がわかったら、\nそれもうホロゥじゃなくない？",
+    "en": "Hmm... But, how to put it? If we knew why a Hollow was standing right in front of us, would it still be a Hollow?"
+  },
+  {
+    "id": "section/914025/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/13/msg_text",
+    "ja": "なんかややこしいな！　言いたいことは\nわかるけど、ホロゥってこっちだと\nそんな風に見られてるのか",
+    "en": "That's complicated! I get what you mean, but is that how people here think of Hollows?"
+  },
+  {
+    "id": "section/914025/line/13650/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914025/line/13650/msg_text",
+    "ja": "――え",
+    "en": "Huh...?"
+  },
+  {
+    "id": "section/914025/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/14/msg_text",
+    "ja": "俺の地元だと、大体ホロゥが出てくる原因は\n誰かに恨みがあったり、\n何かの未練があったりする感じだけど",
+    "en": "Where I'm from, they mostly appear when they've got a grudge against someone or have unfinished business."
+  },
+  {
+    "id": "section/914025/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/15/msg_text",
+    "ja": "――うーむ",
+    "en": "Hmm..."
+  },
+  {
+    "id": "section/914025/line/16/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914025/line/16/msg_text",
+    "ja": "――な、なんでしょうか？",
+    "en": "I-is something the matter?"
+  },
+  {
+    "id": "section/914025/line/17/msg_text",
+    "ja": "スバルはエドワウをジロジロと観察する。",
+    "en": "Subaru looked Edwow up and down."
+  },
+  {
+    "id": "section/914025/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/18/msg_text",
+    "ja": "エドワウの場合、誰かを恨んでるようには\n見えないから、たぶんなんかの\n心残りがこの大瀑布にあるんじゃねえかな",
+    "en": "You don't look like you're holding a grudge, so maybe there's some unfinished business keeping you at the Great Waterfall."
+  },
+  {
+    "id": "section/914025/line/19/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914025/line/19/msg_text",
+    "ja": "ホロゥは未練があるから地上に迷い出る、か\n……凡愚の考えにしては悪くないな。\nこのホロゥの在り様にも筋が通ろう",
+    "en": "The dead stray into this world because they have regrets... Not bad for the thinking of a fool. It would explain this Hollow's presence."
+  },
+  {
+    "id": "section/914025/line/19532/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914025/line/19532/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/914025/line/2/msg_text",
+    "ja": "――ホロゥ船・夜",
+    "en": "The Hollow ship, nighttime"
+  },
+  {
+    "id": "section/914025/line/20/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914025/line/20/msg_text",
+    "ja": "未練、心残り……",
+    "en": "Regrets... Unfinished business..."
+  },
+  {
+    "id": "section/914025/line/21/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914025/line/21/msg_text",
+    "ja": "言われてみれば、確かに胸のあたりが\nモヤモヤしているような、何か大切なことを\n忘れているような気がします",
+    "en": "Now you mention it, I do feel something nagging at me. Like I've forgotten something important."
+  },
+  {
+    "id": "section/914025/line/22/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914025/line/22/msg_text",
+    "ja": "ナツキくんの考えは、\n掘り下げてみる価値がありそうやね",
+    "en": "I think your idea is worth looking into, Mr. Natsuki."
+  },
+  {
+    "id": "section/914025/line/23/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914025/line/23/msg_text",
+    "ja": "ただ、当人も忘れてしまっている未練を\nどうやって見付ける？",
+    "en": "But how do we find out what he regrets if he can't recall it himself?"
+  },
+  {
+    "id": "section/914025/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/24/msg_text",
+    "ja": "それは――。\nどうにかして思い出せないか？",
+    "en": "Well... Is there any way you can remember?"
+  },
+  {
+    "id": "section/914025/line/25/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914025/line/25/msg_text",
+    "ja": "私としても、\n思い出したいのは山々なのですが……",
+    "en": "I'd like nothing more than to remember, but..."
+  },
+  {
+    "id": "section/914025/line/26/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914025/line/26/msg_text",
+    "ja": "あ！\nパックに教えてもらったことがあるわ。\nそういう人には頭をポカっとやればいいって",
+    "en": "Oh! Puck told me what to do about someone like that. Give him a little knock on the head."
+  },
+  {
+    "id": "section/914025/line/27/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914025/line/27/msg_text",
+    "ja": "――ひぃいっ！？",
+    "en": "E-eek?!"
+  },
+  {
+    "id": "section/914025/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/28/msg_text",
+    "ja": "解決方法が昭和！　\nレムも凶器を取り出さなくていいから！",
+    "en": "What an old-school fix! Rem, you don't have to get your weapon out!"
+  },
+  {
+    "id": "section/914025/line/29/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914025/line/29/msg_text",
+    "ja": "レムの鉄球では\n衝撃が足りないでしょうか？",
+    "en": "Would Rem's iron ball not be a hard enough knock?"
+  },
+  {
+    "id": "section/914025/line/3/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914025/line/3/msg_text",
+    "ja": "しかし、名前以外自分が何者なのか\nわからないというのは、なかなかに厄介だな",
+    "en": "Still, it presents quite a problem if he doesn't know who he is apart from his name."
+  },
+  {
+    "id": "section/914025/line/30/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914025/line/30/msg_text",
+    "ja": "ガタガタガタガタガタガタガタガタガタ",
+    "en": "RATTLE-RATTLE-RATTLE-RATTLE..."
+  },
+  {
+    "id": "section/914025/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/31/msg_text",
+    "ja": "そういう問題じゃねぇって。つか、当たら\nないんだからあんたもビビッてんなよ！",
+    "en": "That's not what I meant. And you, stop panicking! It can't hit you anyway!"
+  },
+  {
+    "id": "section/914025/line/32/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914025/line/32/msg_text",
+    "ja": "まずは、このホロゥ船を\n調べてみるべきではないかと思うわ",
+    "en": "I think the first thing we ought to do is look around the Hollow ship."
+  },
+  {
+    "id": "section/914025/line/33/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914025/line/33/msg_text",
+    "ja": "せやね。もしかしたら、\n船長の日誌とかあるかもしれへん",
+    "en": "Aye. There might be something like a captain's log."
+  },
+  {
+    "id": "section/914025/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/34/msg_text",
+    "ja": "ホロゥ船の探検か……。\nまた新たなホロゥが出てきたりしてな",
+    "en": "Exploring a Hollow ship... Maybe more Hollows will show up."
+  },
+  {
+    "id": "section/914025/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/35/msg_text",
+    "ja": "ああ、嘘嘘！\nたぶんホロゥはもう出ないよ！",
+    "en": "Oh, kidding, I'm kidding! There probably won't be any more!"
+  },
+  {
+    "id": "section/914025/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/36/msg_text",
+    "ja": "何かいたって、さっきエミリアたんの\n魔法でぶっ飛ばせたんだし",
+    "en": "And even if there are, your magic sent them flying earlier, Emilia-tan."
+  },
+  {
+    "id": "section/914025/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/37/msg_text",
+    "ja": "それに、ここにはこれだけの面子が\n揃ってるんだから、大丈夫だって",
+    "en": "With everyone we've got here, we'll be fine."
+  },
+  {
+    "id": "section/914025/line/38/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914025/line/38/msg_text",
+    "ja": "いや、ここにいる皆で探索するのは\nやめた方がよさそうだ",
+    "en": "No, I don't think we should all go exploring."
+  },
+  {
+    "id": "section/914025/line/39/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914025/line/39/msg_text",
+    "ja": "どういうこと？",
+    "en": "What do you mean?"
+  },
+  {
+    "id": "section/914025/line/4/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914025/line/4/msg_text",
+    "ja": "ホロゥなんて、適当にぶっ飛ばしちまえば\nいいんじゃねーのか？",
+    "en": "Can't we just give the Hollow a good whack and be done with it?"
+  },
+  {
+    "id": "section/914025/line/40/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914025/line/40/msg_text",
+    "ja": "南の方角から、大きな船が\nこっちに向かってきている",
+    "en": "There's a large ship coming toward us from the south."
+  },
+  {
+    "id": "section/914025/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/41/msg_text",
+    "ja": "この夜中に大きな船？\nしかもこっちに向かってきてるって――",
+    "en": "A large ship at this time of night? And it's headed right for us?"
+  },
+  {
+    "id": "section/914025/line/42/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914025/line/42/msg_text",
+    "ja": "まさか、アタシら以外にも\nこの船に用がある物好きがいんのか？",
+    "en": "What, there's another bunch of weirdoes who want something from this ship, besides us?"
+  },
+  {
+    "id": "section/914025/line/43/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914025/line/43/msg_text",
+    "ja": "ちょうどよい。死した凡愚の\n未練を調べるなど下々の務め",
+    "en": "Excellent. Investigating the regrets of a dead fool is work for my inferiors."
+  },
+  {
+    "id": "section/914025/line/44/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914025/line/44/msg_text",
+    "ja": "そのような些事に妾の手を汚さねば\nならぬのかと興が削がれていたところよ",
+    "en": "I'd been growing bored at the thought that I might have to dirty my hands with such a trifle."
+  },
+  {
+    "id": "section/914025/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/45/msg_text",
+    "ja": "ホロゥの未練の話は\n筋が通ってるとか自分で言ってなかった！？",
+    "en": "Weren't you the one who said the Hollow's regrets made sense?!"
+  },
+  {
+    "id": "section/914025/line/46/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914025/line/46/msg_text",
+    "ja": "筋が通ってるのと、興味を惹かれるのは\nまた別ってことだろ",
+    "en": "It can make sense without being the least bit interesting to her."
+  },
+  {
+    "id": "section/914025/line/47/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914025/line/47/msg_text",
+    "ja": "ま、こんな夜中にこんな場所までくる連中は\nよほど酔狂な暇人だろうし\nオレと姫さんに任せてくれよ",
+    "en": "Anyone who'd come all this way at this time of night must have a hell of a lot of time to spare. Leave them to the Princess and me."
+  },
+  {
+    "id": "section/914025/line/48/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914025/line/48/msg_text",
+    "ja": "いや、アタシらもそっちにいくぜ",
+    "en": "No, we're going that way too."
+  },
+  {
+    "id": "section/914025/line/48178/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914025/line/48178/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/914025/line/49/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914025/line/49/msg_text",
+    "ja": "そこの高慢女だけだと、\n余計に話を拗らせかねねーしな",
+    "en": "Leave it to the stuck-up woman alone and she'll just make everything worse."
+  },
+  {
+    "id": "section/914025/line/5/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914025/line/5/msg_text",
+    "ja": "――ひぃいっ！？",
+    "en": "E-eek?!"
+  },
+  {
+    "id": "section/914025/line/50/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914025/line/50/msg_text",
+    "ja": "――貧民。今自分が\n何を口にしたのかわかっておるのか？",
+    "en": "Pauper. Do you have any idea what you've just said?"
+  },
+  {
+    "id": "section/914025/line/51/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914025/line/51/msg_text",
+    "ja": "あ？　聞こえたかよ。誰のことを\n言ってるのかわかるんなら自覚あんだな",
+    "en": "Huh? You heard me? If you know who I meant, you already know that's what you are."
+  },
+  {
+    "id": "section/914025/line/52/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914025/line/52/msg_text",
+    "ja": "――フェルト様",
+    "en": "Lady Felt."
+  },
+  {
+    "id": "section/914025/line/53/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914025/line/53/msg_text",
+    "ja": "あんだよ、先に貧民呼ばわりしてきたのは\nあっちだかんな！　アタシは謝らねーぞ！",
+    "en": "What? She's the one who called me a pauper first! I'm not saying sorry!"
+  },
+  {
+    "id": "section/914025/line/54/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914025/line/54/msg_text",
+    "ja": "謝る必要はありません。が――",
+    "en": "You needn't apologize. However..."
+  },
+  {
+    "id": "section/914025/line/55/msg_text",
+    "ja": "プリシラとラインハルトが睨み合った瞬間、\n一筋の光が走った。",
+    "en": "The instant Priscilla and Reinhard locked eyes, a streak of light flashed between them."
+  },
+  {
+    "id": "section/914025/line/56/msg_text",
+    "ja": "プリシラの手元から伸びた赤い閃光は、\nフェルトを庇うように立ったラインハルトの\n眼前で弾かれて空の彼方へと消え失せる。",
+    "en": "A scarlet flash shot from Priscilla's hand. Reinhard stepped in front of Felt and deflected it out of sight into the sky."
+  },
+  {
+    "id": "section/914025/line/57/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914025/line/57/msg_text",
+    "ja": "プリシラ様、どうかお戯れは\nほどほどにしていただけないでしょうか？",
+    "en": "Lady Priscilla, would you please show some restraint in your amusements?"
+  },
+  {
+    "id": "section/914025/line/58/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914025/line/58/msg_text",
+    "ja": "そう、戯れよ。妾がここにいることも\n貴様たちがこの場にいることも。\n全て、妾の戯れじゃ――",
+    "en": "Indeed. All of this is my amusement. My presence here, and yours as well."
+  },
+  {
+    "id": "section/914025/line/59/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914025/line/59/msg_text",
+    "ja": "この世界は、妾の都合の良いように\nできておるのじゃからな",
+    "en": "The whole world is arranged for my convenience, after all."
+  },
+  {
+    "id": "section/914025/line/6/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914025/line/6/msg_text",
+    "ja": "待って。乱暴なことをする前に、\nちゃんとお話し合いをしましょう",
+    "en": "Wait. Let's talk things through properly before we do anything rough."
+  },
+  {
+    "id": "section/914025/line/60/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914025/line/60/msg_text",
+    "ja": "おいおい、姫さん！\n『剣聖』相手にそんな真似は……",
+    "en": "Whoa there, Princess! Doing that to the Sword Saint, of all people..."
+  },
+  {
+    "id": "section/914025/line/61/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914025/line/61/msg_text",
+    "ja": "アル、誰が口を挟む許可を与えた？",
+    "en": "Al, who gave you leave to interrupt?"
+  },
+  {
+    "id": "section/914025/line/62/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914025/line/62/msg_text",
+    "ja": "『剣聖』よ、今の太刀筋に免じて\nそこな小娘の不敬千万な物言いには\n目をつぶってやるとしよう",
+    "en": "Sword Saint, in recognition of that stroke, I shall overlook the little girl's outrageous disrespect."
+  },
+  {
+    "id": "section/914025/line/62431/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914025/line/62431/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/914025/line/63/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914025/line/63/msg_text",
+    "ja": "ご寛恕を賜り、感謝いたします",
+    "en": "I'm grateful for your clemency."
+  },
+  {
+    "id": "section/914025/line/64/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914025/line/64/msg_text",
+    "ja": "フェルト様も、よろしいですか？",
+    "en": "Is that agreeable to you as well, Lady Felt?"
+  },
+  {
+    "id": "section/914025/line/65/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914025/line/65/msg_text",
+    "ja": "――わーったよ。アタシだって、\nガキじゃねーからな",
+    "en": "Fine. I'm not a kid, you know."
+  },
+  {
+    "id": "section/914025/line/66/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914025/line/66/msg_text",
+    "ja": "――差し出がましい振る舞い、\n申し訳ありませんでした",
+    "en": "Forgive me for acting beyond my station."
+  },
+  {
+    "id": "section/914025/line/67/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914025/line/67/msg_text",
+    "ja": "――話はまとまったな。\n我らはエドワウの未練の調査に当たろう",
+    "en": "Then it's settled. We'll look into Edwow's unfinished business."
+  },
+  {
+    "id": "section/914025/line/68/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914025/line/68/msg_text",
+    "ja": "はーい。フェリちゃんは\nクルシュ様の判断に大賛成〜♪",
+    "en": "Yes! Ferris agrees with you entirely, Lady Crusch♪"
+  },
+  {
+    "id": "section/914025/line/69/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914025/line/69/msg_text",
+    "ja": "あっちの方にいったら、\n命がいくつあっても足らなそうだもんネ……。",
+    "en": "If we went over there, I get the feeling we'd need more than one life between us..."
+  },
+  {
+    "id": "section/914025/line/7/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914025/line/7/msg_text",
+    "ja": "せやね。さっきの攻撃も\n悪気があったわけやないみたいやし、\nウチも平和的な解決を目指すべきやと思う",
+    "en": "Aye. Looks like he meant no harm when he attacked earlier. I think we ought to find a peaceful solution too."
+  },
+  {
+    "id": "section/914025/line/70/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914025/line/70/msg_text",
+    "ja": "ウチらもエドワウさんと\nホロゥ船を調べるとしよか",
+    "en": "We'll look into Edwow and the Hollow ship too."
+  },
+  {
+    "id": "section/914025/line/71/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914025/line/71/msg_text",
+    "ja": "いざというときのために、\n船は一隻ずつあった方がええやろ",
+    "en": "Best to have one ship with each group in case something happens."
+  },
+  {
+    "id": "section/914025/line/72/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914025/line/72/msg_text",
+    "ja": "それに、ユリウスもそっちの方が\n興味ありそうやしね",
+    "en": "Besides, I reckon Julius is more interested in this side of things."
+  },
+  {
+    "id": "section/914025/line/73/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914025/line/73/msg_text",
+    "ja": "――ご配慮を賜り、恐縮です",
+    "en": "I'm obliged to you for taking that into consideration."
+  },
+  {
+    "id": "section/914025/line/74/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914025/line/74/msg_text",
+    "ja": "エミリアたちはどうする？",
+    "en": "What will you and the others do, Emilia?"
+  },
+  {
+    "id": "section/914025/line/75/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914025/line/75/msg_text",
+    "ja": "わ、私たちは――――",
+    "en": "W-we will..."
+  },
+  {
+    "id": "section/914025/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/76/msg_text",
+    "ja": "怖いホロゥか、剣呑なプリシラたちか……\nエミリアたん、迷ってるな",
+    "en": "Scary Hollows or Priscilla picking another fight... Emilia-tan can't decide."
+  },
+  {
+    "id": "section/914025/line/76/option/0/msg_quote",
+    "ja": "エミリアたん、ここは\nホロゥ船に残る方がいいんじゃないかな",
+    "en": "Emilia-tan, I think we'd be better off staying on the Hollow ship."
+  },
+  {
+    "id": "section/914025/line/76/option/0/msg_quote_subject",
+    "ja": "ホロゥ船の調査",
+    "en": "Investigate the Hollow Ship"
+  },
+  {
+    "id": "section/914025/line/76/option/1/msg_quote",
+    "ja": "ちょっと心配だし、フェルトたちと一緒に\n謎の船に備えるのも手かもしれないぜ？",
+    "en": "I'm a bit worried. Maybe we should go with Felt and get ready for that mystery ship?"
+  },
+  {
+    "id": "section/914025/line/76/option/1/msg_quote_subject",
+    "ja": "迫る船に備える",
+    "en": "Meet the Approaching Ship"
+  },
+  {
+    "id": "section/914025/line/77/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914025/line/77/msg_text",
+    "ja": "そ、そうね……。\nエドワウさん、悪い人じゃなさそうだし……",
+    "en": "Y-yes. Edwow doesn't seem like a bad person..."
+  },
+  {
+    "id": "section/914025/line/78/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914025/line/78/msg_text",
+    "ja": "私たちは、ホロゥ船に残ります",
+    "en": "We'll stay aboard the Hollow ship."
+  },
+  {
+    "id": "section/914025/line/79/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914025/line/79/msg_text",
+    "ja": "バルス、覚えておきなさい",
+    "en": "Remember this, Barusu."
+  },
+  {
+    "id": "section/914025/line/8/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914025/line/8/msg_text",
+    "ja": "百年以上前に亡くなった方が\nこうして今我々の目の前にいるなら\n何か理由があるはずかと",
+    "en": "If someone who died more than a hundred years ago is standing before us now, I imagine there's a reason for it."
+  },
+  {
+    "id": "section/914025/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914025/line/80/msg_text",
+    "ja": "いや、あっちより絶対マシだって！",
+    "en": "Come on, it's definitely better than the other option!"
+  },
+  {
+    "id": "section/914025/line/80755/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914025/line/80755/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/914025/line/9/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914025/line/9/msg_text",
+    "ja": "闇雲に力で解決しても、またエドワウ殿が\n大瀑布に出てこないとは限りません",
+    "en": "If we blindly resort to force, Sir Edwow may simply reappear at the Great Waterfall."
+  },
+  {
+    "id": "section/914025/name",
+    "ja": "第10話 ハウツー昇天",
+    "en": "Episode 10 · How to Move On"
+  },
+  {
+    "id": "section/914025/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/914025/summary",
+    "ja": "第10話 ハウツー昇天",
+    "en": "Episode 10 · How to Move On"
+  }
+]

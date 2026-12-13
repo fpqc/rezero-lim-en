@@ -1,0 +1,712 @@
+[
+  {
+    "id": "section/914008/line/1/msg_text",
+    "ja": "――クルシュ、アナスタシア陣営と共にホロ\nゥ船の調査をすることに決めた、エミリア陣\n営。エドワウの未練とは……？",
+    "en": "Emilia's camp stays behind to investigate the Hollow ship with Crusch and Anastasia. What unfinished business keeps Edwow here?"
+  },
+  {
+    "id": "section/914008/line/10/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914008/line/10/msg_text",
+    "ja": "スッキリ……確かに、何かとても辛い……\n悲しいことがあったような、\n気はするのですが……",
+    "en": "Feel clean... I do get the feeling something terribly painful... something sad happened..."
+  },
+  {
+    "id": "section/914008/line/11/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914008/line/11/msg_text",
+    "ja": "悲しいこと？",
+    "en": "Something sad?"
+  },
+  {
+    "id": "section/914008/line/12/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914008/line/12/msg_text",
+    "ja": "この胸にあるのは、\n深い絶望と、自己嫌悪……",
+    "en": "I feel a deep despair, and loathing for myself..."
+  },
+  {
+    "id": "section/914008/line/13/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914008/line/13/msg_text",
+    "ja": "ああああ！\nどうして私なんかが生きているのか！",
+    "en": "Ohhh! Why is someone like me still alive?!"
+  },
+  {
+    "id": "section/914008/line/14/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914008/line/14/msg_text",
+    "ja": "いや、死んでるっぽいんだけど？",
+    "en": "Well, looks like you're dead, meow."
+  },
+  {
+    "id": "section/914008/line/15/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914008/line/15/msg_text",
+    "ja": "深い絶望と自己嫌悪……それが\nエドワウさんの未練ってことなんかな？",
+    "en": "Deep despair and self-loathing... Could those be what's keeping you here, Edwow?"
+  },
+  {
+    "id": "section/914008/line/16/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914008/line/16/msg_text",
+    "ja": "無関係ではないだろうな。\n臆病の風にまぎれてはっきりと見通せないが\nこの男の背後には様々な風が渦巻いている",
+    "en": "They cannot be unrelated. I can't see clearly through the winds of fear, but many currents swirl about him."
+  },
+  {
+    "id": "section/914008/line/17/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914008/line/17/msg_text",
+    "ja": "そういえば、クルシュさんの『風見の加護』\nって、ホロゥ相手でも通用するんやねえ",
+    "en": "So your Divine Protection of Wind Indication works on Hollows too, Crusch."
+  },
+  {
+    "id": "section/914008/line/18/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914008/line/18/msg_text",
+    "ja": "試してみたのは今回が初めてだ。\n私も内心では驚いている",
+    "en": "I've never tried it before now. I'm rather surprised myself."
+  },
+  {
+    "id": "section/914008/line/19/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914008/line/19/msg_text",
+    "ja": "わ、私の臆病は、生来のものです……\n臆病の度が過ぎて……ああ、そうだ……\n周りからはよく悪口を言われてたっけ……",
+    "en": "I-I've been a coward all my life. So much of a coward that... Oh, yes. Everyone used to say terrible things about me..."
+  },
+  {
+    "id": "section/914008/line/2/msg_text",
+    "ja": "――ホロゥ船・夜",
+    "en": "The Hollow ship, nighttime"
+  },
+  {
+    "id": "section/914008/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914008/line/20/msg_text",
+    "ja": "生来の臆病は、\n死後も残るものなんだなぁ",
+    "en": "I guess being born a coward is something that sticks with you after you die."
+  },
+  {
+    "id": "section/914008/line/21/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914008/line/21/msg_text",
+    "ja": "臆病が治らないということは、きっと\n馬鹿も死んでも治らないのね……残念だわ",
+    "en": "If death can't cure cowardice, it probably can't cure stupidity either. What a pity."
+  },
+  {
+    "id": "section/914008/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914008/line/22/msg_text",
+    "ja": "どうしてこっちを見ながら言ってるのか\n理由を教えてもらっていいですか！？",
+    "en": "May I ask why you're looking at me when you say that?!"
+  },
+  {
+    "id": "section/914008/line/23/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914008/line/23/msg_text",
+    "ja": "大丈夫です！　スバルくんは\n寝ても覚めても、たとえ死んだって\n生まれ変わってスバルくんです！",
+    "en": "It's all right! Awake or asleep, even dead and reborn, Subaru will always be Subaru!"
+  },
+  {
+    "id": "section/914008/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914008/line/24/msg_text",
+    "ja": "――ちょっと難解すぎるかな！？",
+    "en": "That was a little too profound for me, maybe?!"
+  },
+  {
+    "id": "section/914008/line/25/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914008/line/25/msg_text",
+    "ja": "生まれ、変わる……",
+    "en": "Reborn..."
+  },
+  {
+    "id": "section/914008/line/26/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914008/line/26/msg_text",
+    "ja": "そうだ……思い出しました……。\n私は、こんな自分を変えたいと、\nずっと考えてきました……",
+    "en": "Yes... Now I remember. For the longest time, I wanted to change who I was."
+  },
+  {
+    "id": "section/914008/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914008/line/27/msg_text",
+    "ja": "なんか、話してると結構思い出してくるな。\n案外、身なりとかから\nどこの誰だか見当がついたりしないか？",
+    "en": "Talking about this is bringing a fair bit back. Maybe we can tell who he was or where he came from by looking at his clothes."
+  },
+  {
+    "id": "section/914008/line/28/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914008/line/28/msg_text",
+    "ja": "それなんだが、エドワウ殿\nその帽子に付いているボタンを\nよく見せてもらっていいだろうか？",
+    "en": "About that, Sir Edwow. Would you mind letting me take a closer look at the button on your hat?"
+  },
+  {
+    "id": "section/914008/line/29/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914008/line/29/msg_text",
+    "ja": "こ、これのことでしょうか……？",
+    "en": "Th-this one, you mean?"
+  },
+  {
+    "id": "section/914008/line/3/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914008/line/3/msg_text",
+    "ja": "そしたらさっそくやけど、\n手分けして色々探してみよか？",
+    "en": "Right, then. Shall we split up and look around?"
+  },
+  {
+    "id": "section/914008/line/30/msg_text",
+    "ja": "エドワウが差し出すボタンを覗き込む。",
+    "en": "They leaned in to peer at the button Edwow held out."
+  },
+  {
+    "id": "section/914008/line/31/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914008/line/31/msg_text",
+    "ja": "これは……なかなかに\n精緻な細工が施されているな",
+    "en": "This is... quite intricate workmanship."
+  },
+  {
+    "id": "section/914008/line/32/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914008/line/32/msg_text",
+    "ja": "初めて見る模様ね……羽根があって\n鳥みたいだけど、描かれてるのは何かしら？",
+    "en": "I've never seen that design. Those are feathers, so is it some kind of bird?"
+  },
+  {
+    "id": "section/914008/line/33/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914008/line/33/msg_text",
+    "ja": "表面がかすれてて、ようわからんなあ。\nユリウスは、これに見覚えがあるん？",
+    "en": "The surface is too worn to tell. Do you recognize it, Julius?"
+  },
+  {
+    "id": "section/914008/line/34/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914008/line/34/msg_text",
+    "ja": "申し訳ありません。どこかで見たことが\nあるような気がするのですが……。\n少し、時間をいただけないでしょうか",
+    "en": "My apologies. I feel certain I've seen it somewhere... Might I have a little time?"
+  },
+  {
+    "id": "section/914008/line/35/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914008/line/35/msg_text",
+    "ja": "ユリウスでもそんなことあるんだネ",
+    "en": "So that happens even to Julius."
+  },
+  {
+    "id": "section/914008/line/36/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914008/line/36/msg_text",
+    "ja": "ボタンそのものも相当傷んでいるからな。\n仕方あるまい",
+    "en": "The button itself is quite worn. It can't be helped."
+  },
+  {
+    "id": "section/914008/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914008/line/37/msg_text",
+    "ja": "でも、これもぶっちゃけ霊体で、\nお前の一部みたいなもんなんだろ？",
+    "en": "It is kind of incorporeal, though. Isn't it part of you?"
+  },
+  {
+    "id": "section/914008/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914008/line/38/msg_text",
+    "ja": "気合を入れれば\n新品の状態にすることとかできないか？",
+    "en": "Couldn't you just concentrate hard and make it as good as new?"
+  },
+  {
+    "id": "section/914008/line/38998/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914008/line/38998/msg_text",
+    "ja": "――――。",
+    "en": "..."
+  },
+  {
+    "id": "section/914008/line/39/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914008/line/39/msg_text",
+    "ja": "よ、よくわかりませんが、\n無茶なことを言われてます？",
+    "en": "I-I don't quite understand. Am I being asked to do something impossible?"
+  },
+  {
+    "id": "section/914008/line/4/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914008/line/4/msg_text",
+    "ja": "そうだな。しかし、その前に――",
+    "en": "Yes. But first..."
+  },
+  {
+    "id": "section/914008/line/40/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914008/line/40/msg_text",
+    "ja": "ただ――",
+    "en": "However..."
+  },
+  {
+    "id": "section/914008/line/41/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914008/line/41/msg_text",
+    "ja": "ただ？",
+    "en": "However?"
+  },
+  {
+    "id": "section/914008/line/42/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914008/line/42/msg_text",
+    "ja": "どうしてでしょうか………\nこのボタンを見ていると、\n不思議と私の胸が熱くなるような……",
+    "en": "I wonder why... As I look at this button, I feel a peculiar warmth stirring in my chest."
+  },
+  {
+    "id": "section/914008/line/43/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914008/line/43/msg_text",
+    "ja": "どうしたんですか、クルシュ様",
+    "en": "What is it, Lady Crusch?"
+  },
+  {
+    "id": "section/914008/line/44/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914008/line/44/msg_text",
+    "ja": "今、言葉通り、\nエドワウから熱い風を感じた……",
+    "en": "Just as he said it, I felt a warm wind coming from Edwow..."
+  },
+  {
+    "id": "section/914008/line/45/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914008/line/45/msg_text",
+    "ja": "この感情は……挑戦……\nいや、冒険心、か？",
+    "en": "Is it... the will to take on a challenge? No, a thirst for adventure?"
+  },
+  {
+    "id": "section/914008/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914008/line/46/msg_text",
+    "ja": "冒険心……まぁ、そりゃあ、船乗りなら\nそういうのがあっても不思議じゃないかもなく",
+    "en": "A thirst for adventure, huh. I guess that's hardly surprising from a sailor."
+  },
+  {
+    "id": "section/914008/line/47/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914008/line/47/msg_text",
+    "ja": "うーん……大瀑布にいて冒険心って\nフェリちゃんはピンとこないかな",
+    "en": "Hmm... The Great Waterfall doesn't exactly make Ferris think of adventure."
+  },
+  {
+    "id": "section/914008/line/48/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914008/line/48/msg_text",
+    "ja": "当てはまるとしたら、\n「大瀑布にはお宝が眠ってるー」とか\n言ってる、瀑布賊くらいやろね",
+    "en": "About the only ones that fit are Waterfall Pirates. They go around saying there's treasure buried in the Great Waterfall."
+  },
+  {
+    "id": "section/914008/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914008/line/49/msg_text",
+    "ja": "瀑布賊……ああ……",
+    "en": "The Waterfall Pirates... Oh, yeah..."
+  },
+  {
+    "id": "section/914008/line/5/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914008/line/5/msg_text",
+    "ja": "エドワウよ。改めて、自分がどうして\nここにいるのか思い出すことはできないか？",
+    "en": "Edwow, let me ask you once more. Can you recall why you are here?"
+  },
+  {
+    "id": "section/914008/line/50/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914008/line/50/msg_text",
+    "ja": "懐かしいわね。\nみんな、元気にしてるかしら",
+    "en": "That takes me back. I wonder how they're doing."
+  },
+  {
+    "id": "section/914008/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914008/line/51/msg_text",
+    "ja": "まぁ、足を洗うっつってたし、\nしぶとくやってんじゃねぇかな",
+    "en": "They said they were going straight. I'm sure they're getting by."
+  },
+  {
+    "id": "section/914008/line/52/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914008/line/52/msg_text",
+    "ja": "瀑布賊のお知り合いがいるのですか？",
+    "en": "You're acquainted with Waterfall Pirates?"
+  },
+  {
+    "id": "section/914008/line/53/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914008/line/53/msg_text",
+    "ja": "ええ。前に大瀑布にきたときに。\nもう瀑布賊はやめるって言ってたけど。\nお話してみたらとってもいい人たちだったわ",
+    "en": "Yes. From our last visit to the Great Waterfall. They said they were giving up piracy. Once we talked, they were really quite nice."
+  },
+  {
+    "id": "section/914008/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914008/line/54/msg_text",
+    "ja": "いきなり人質にされて、\nふん縛られたりもしたけどな……",
+    "en": "After they took us hostage and tied us up out of nowhere, sure..."
+  },
+  {
+    "id": "section/914008/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914008/line/55/msg_text",
+    "ja": "こないだのシャークネードに引き続いて、\n今度はホロゥ船……俺、呪われてんのかな？",
+    "en": "First that Sharknado last time, now a Hollow ship... Am I cursed or something?"
+  },
+  {
+    "id": "section/914008/line/56/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914008/line/56/msg_text",
+    "ja": "しゃーくねーど……ってなんやの？",
+    "en": "A Shark... nado? What's that now?"
+  },
+  {
+    "id": "section/914008/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914008/line/57/msg_text",
+    "ja": "ああ、なんだっけ、あの馬鹿でかいの……\n確か、トルガプリ――",
+    "en": "Oh, what was that gigantic thing called? Torgapri..."
+  },
+  {
+    "id": "section/914008/line/58/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914008/line/58/msg_text",
+    "ja": "――まさか、トルガプリオン？\nトルガロドンではなく",
+    "en": "You don't mean Torgaprion? As distinct from Torgalodon?"
+  },
+  {
+    "id": "section/914008/line/59/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914008/line/59/msg_text",
+    "ja": "ユリウス、知ってるん？",
+    "en": "You know what that is, Julius?"
+  },
+  {
+    "id": "section/914008/line/6/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914008/line/6/msg_text",
+    "ja": "そ、それは――",
+    "en": "Th-that's..."
+  },
+  {
+    "id": "section/914008/line/60/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914008/line/60/msg_text",
+    "ja": "あの白鯨にも匹敵する大きさで、天候を\n変化させる魔法も操る、危険な魔獣です",
+    "en": "A dangerous mabeast, comparable in size to the White Whale, and able to alter the weather with magic."
+  },
+  {
+    "id": "section/914008/line/61/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914008/line/61/msg_text",
+    "ja": "嵐を巻き起こし、風で巻き上げた\n仲間のトルガロドンを空から降らせると\n文献で読んだことがあります",
+    "en": "I've read it can summon storms, sweep its fellow Torgalodons up in the wind, and rain them down from the sky."
+  },
+  {
+    "id": "section/914008/line/62/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914008/line/62/msg_text",
+    "ja": "凶暴ゆえ、二百年前に狩り尽くされた\nはずなのに、まだ残っていたとは……",
+    "en": "They were so ferocious that they were hunted to extinction two centuries ago, or so I thought. To think one survived..."
+  },
+  {
+    "id": "section/914008/line/63/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914008/line/63/msg_text",
+    "ja": "なんか、聞いてるだけで\n目眩がしてきそうにゃ魔獣だネ……",
+    "en": "Ferris is getting dizzy just listening to this, meow."
+  },
+  {
+    "id": "section/914008/line/64/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914008/line/64/msg_text",
+    "ja": "実際、しばらく夢に出たわ。\nレムが一緒に寝てくれていなかったら\nこのラムが寝不足になっていたところよ",
+    "en": "I dreamed about it for a while afterward, actually. If Rem hadn't slept beside me, even Ram would have lost sleep over it."
+  },
+  {
+    "id": "section/914008/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914008/line/65/msg_text",
+    "ja": "偉そうに言うことか？\nあと、夢見が悪いだけで妹に同衾を迫るな！",
+    "en": "Nothing to sound proud of! And quit making your sister sleep with you just because you have bad dreams!"
+  },
+  {
+    "id": "section/914008/line/66/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914008/line/66/msg_text",
+    "ja": "お望みとあらば、レムは\nスバルくんのお布団にもお邪魔しますが！",
+    "en": "If you like, Subaru, Rem can come to your bed too!"
+  },
+  {
+    "id": "section/914008/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914008/line/67/msg_text",
+    "ja": "とりあえず間に合ってます！",
+    "en": "I'm covered, thanks!"
+  },
+  {
+    "id": "section/914008/line/68/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914008/line/68/msg_text",
+    "ja": "エミリアさんたちの武勇伝も気になるけど、\nひとまずはホロゥ船の調査を開始しよか",
+    "en": "I'd like to hear more about your exploits, Emilia, but for now let's get started with the Hollow ship."
+  },
+  {
+    "id": "section/914008/line/69/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914008/line/69/msg_text",
+    "ja": "そうだな。船内を一緒に見て回れば\nエドワウも何かを思い出すかもしれない",
+    "en": "Yes. Perhaps Edwow will remember something if we look around the ship together."
+  },
+  {
+    "id": "section/914008/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914008/line/7/msg_text",
+    "ja": "案外、大瀑布とは関係なしに\n歯磨きを忘れて口の中がスッキリしないとか\nそういう可能性もあるか",
+    "en": "Maybe it has nothing to do with the Great Waterfall. He might've forgotten to brush his teeth and his mouth just doesn't feel clean."
+  },
+  {
+    "id": "section/914008/line/70/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914008/line/70/msg_text",
+    "ja": "それじゃあ、ホロゥ船の探険にしゅっぱ〜つ",
+    "en": "Then off we go to explore the Hollow ship!"
+  },
+  {
+    "id": "section/914008/line/8/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914008/line/8/msg_text",
+    "ja": "さすがスバルくん、鋭い目の着けどころ\nです！　確かに、歯磨きを忘れたら、\nぐっすり眠れません！",
+    "en": "What insight, Subaru! It's true, Rem couldn't get a good night's sleep without brushing her teeth!"
+  },
+  {
+    "id": "section/914008/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914008/line/9/msg_text",
+    "ja": "まぁ、名作絵本の\nアイディアなんだけどな！",
+    "en": "I got the idea from a classic picture book, to be fair."
+  },
+  {
+    "id": "section/914008/name",
+    "ja": "第11話A　ホロゥ船調査",
+    "en": "Episode 11A · Investigating the Hollow Ship"
+  },
+  {
+    "id": "section/914008/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/914008/summary",
+    "ja": "第11話A　ホロゥ船調査",
+    "en": "Episode 11A · Investigating the Hollow Ship"
+  }
+]

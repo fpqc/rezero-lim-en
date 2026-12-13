@@ -1,0 +1,722 @@
+[
+  {
+    "id": "character/crusch01/greetLines/0",
+    "ja": "我が名はクルシュ・カルステン",
+    "en": "My name is Crusch Karsten."
+  },
+  {
+    "id": "character/crusch01/greetLines/1",
+    "ja": "私に嘘は通用しない",
+    "en": "Lies will not work on me."
+  },
+  {
+    "id": "character/crusch01/greetLines/2",
+    "ja": "よく戻った。今日の予定を確認しよう",
+    "en": "Welcome back. Let's go over today's plans."
+  },
+  {
+    "id": "character/crusch01/quote",
+    "ja": "私に嘘は通用しない",
+    "en": "Lies will not work on me."
+  },
+  {
+    "id": "character/crusch01/tapLines/0",
+    "ja": "急にどうした？何か報告でもあるのか？",
+    "en": "What happened so suddenly? Have you something to report?"
+  },
+  {
+    "id": "character/crusch01/tapLines/1",
+    "ja": "無礼者…とは言わんが、少々驚いたな",
+    "en": "I won't call that rude, though it did surprise me a little."
+  },
+  {
+    "id": "character/crusch01/tapLines/2",
+    "ja": "私は私自身の信じる道を往くのみだ",
+    "en": "I simply walk the path I believe in."
+  },
+  {
+    "id": "character/crusch01/tapLines/3",
+    "ja": "ふっ、君といると退屈しないな",
+    "en": "Hm. You certainly don't let me get bored."
+  },
+  {
+    "id": "character/crusch_2022swimsuit01/greetLines/0",
+    "ja": "海風を感じるのも心地よいな",
+    "en": "It feels good to let the sea breeze wash over me."
+  },
+  {
+    "id": "character/crusch_2022swimsuit01/greetLines/1",
+    "ja": "鍛錬の一環として遠泳を試みようか",
+    "en": "Perhaps I'll try a long swim as part of my training."
+  },
+  {
+    "id": "character/crusch_2022swimsuit01/quote",
+    "ja": "海風を感じるのも心地よいな",
+    "en": "It feels good to let the sea breeze wash over me."
+  },
+  {
+    "id": "character/crusch_2022swimsuit01/tapLines/0",
+    "ja": "波の音に耳を傾けていると心が洗われる",
+    "en": "Listening to the waves clears the mind."
+  },
+  {
+    "id": "character/crusch_2022swimsuit01/tapLines/1",
+    "ja": "フェリスがはしゃぎすぎて困るよ",
+    "en": "Ferris is getting rather too excited."
+  },
+  {
+    "id": "character/crusch_2022swimsuit01/tapLines/2",
+    "ja": "君も一緒に泳がないか？",
+    "en": "Would you care to swim with me?"
+  },
+  {
+    "id": "character/crusch_armor01/greetLines/0",
+    "ja": "我が剣は王国の正義のためにある",
+    "en": "My sword serves the justice of the kingdom."
+  },
+  {
+    "id": "character/crusch_armor01/greetLines/1",
+    "ja": "戦陣に立つ覚悟はいつでもできている",
+    "en": "I am ready to take the field at any time."
+  },
+  {
+    "id": "character/crusch_armor01/quote",
+    "ja": "戦陣に立つ騎士の姿だ",
+    "en": "A Knight on the Front Line"
+  },
+  {
+    "id": "character/crusch_armor01/tapLines/0",
+    "ja": "百人一太刀の威力、見せてやろう",
+    "en": "I shall show you a strike powerful enough to fell a hundred."
+  },
+  {
+    "id": "character/crusch_armor01/tapLines/1",
+    "ja": "武具の手入れは怠らない",
+    "en": "I never neglect the care of my equipment."
+  },
+  {
+    "id": "character/crusch_armor01/tapLines/2",
+    "ja": "君の背中は私が守る",
+    "en": "I have your back."
+  },
+  {
+    "id": "character/crusch_dress01/greetLines/0",
+    "ja": "たまにはこうした装いも良いものだな",
+    "en": "It's pleasant to dress like this from time to time."
+  },
+  {
+    "id": "character/crusch_dress01/greetLines/1",
+    "ja": "夜会の席でも油断は禁物だ",
+    "en": "You must stay alert even at an evening reception."
+  },
+  {
+    "id": "character/crusch_dress01/quote",
+    "ja": "華麗なる白蝶",
+    "en": "The Elegant White Butterfly"
+  },
+  {
+    "id": "character/crusch_dress01/tapLines/0",
+    "ja": "ドレス姿に見惚れたか？ふっ、光栄だな",
+    "en": "Has my dress caught your eye? Hm. I'm honored."
+  },
+  {
+    "id": "character/crusch_dress01/tapLines/1",
+    "ja": "フェリスが張り切って選んでくれたのだ",
+    "en": "Ferris was eager to choose it for me."
+  },
+  {
+    "id": "character/crusch_dress01/tapLines/2",
+    "ja": "共に踊っていただけるか？",
+    "en": "Would you dance with me?"
+  },
+  {
+    "id": "character/crusch_girl_festival01/greetLines/0",
+    "ja": "おかえりなさい！クルシュです",
+    "en": "Welcome back. It's Crusch."
+  },
+  {
+    "id": "character/crusch_girl_festival01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/crusch_girl_festival01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/crusch_girl_festival01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/crusch_kimono01/greetLines/0",
+    "ja": "異国の着物というものだ。奥が深いな",
+    "en": "It's called a kimono, from another land. There is much to learn about it."
+  },
+  {
+    "id": "character/crusch_kimono01/greetLines/1",
+    "ja": "優雅さと動きやすさを兼ね備えている",
+    "en": "It's elegant and easy to move in."
+  },
+  {
+    "id": "character/crusch_kimono01/quote",
+    "ja": "異国の装いも悪くない",
+    "en": "Foreign Attire Suits Me Well Enough"
+  },
+  {
+    "id": "character/crusch_kimono01/tapLines/0",
+    "ja": "帯の結び目が少々窮屈だがな",
+    "en": "The knot in the sash is a little tight, though."
+  },
+  {
+    "id": "character/crusch_kimono01/tapLines/1",
+    "ja": "凛とした心持ちになる",
+    "en": "I feel more composed in it."
+  },
+  {
+    "id": "character/crusch_kimono01/tapLines/2",
+    "ja": "君の目にはどう映っているだろうか",
+    "en": "How does it look to you?"
+  },
+  {
+    "id": "character/crusch_nemaki01/greetLines/0",
+    "ja": "執務の手を止め、休息を取るとしよう",
+    "en": "I shall set aside my duties and take a rest."
+  },
+  {
+    "id": "character/crusch_nemaki01/greetLines/1",
+    "ja": "夜の静寂は心を研ぎ澄ませてくれる",
+    "en": "The quiet of night sharpens the mind."
+  },
+  {
+    "id": "character/crusch_nemaki01/quote",
+    "ja": "ひとときの休息を",
+    "en": "A Moment's Rest"
+  },
+  {
+    "id": "character/crusch_nemaki01/tapLines/0",
+    "ja": "あまり無防備な姿は見せられんな…",
+    "en": "I really oughtn't let you see me with my guard down…"
+  },
+  {
+    "id": "character/crusch_nemaki01/tapLines/1",
+    "ja": "ふふ、君も早く休むといい",
+    "en": "Heh. You should get some rest soon, too."
+  },
+  {
+    "id": "character/crusch_nemaki01/tapLines/2",
+    "ja": "明日も良き日にしよう",
+    "en": "Let's make tomorrow a good day as well."
+  },
+  {
+    "id": "character/felt01/greetLines/0",
+    "ja": "よっ！アタシに何か用か？",
+    "en": "Hey! Need me for something?"
+  },
+  {
+    "id": "character/felt01/greetLines/1",
+    "ja": "アタシの盗みの腕前は、王都じゃちょっとしたもんなんだぜ？",
+    "en": "I'm a pretty big deal in the capital's thieving circles, y'know."
+  },
+  {
+    "id": "character/felt01/greetLines/2",
+    "ja": "退屈してたところだ、どっか行こうぜ！",
+    "en": "I was just getting bored. Let's go somewhere!"
+  },
+  {
+    "id": "character/felt01/quote",
+    "ja": "アタシの盗みの腕前は王都一だぜ！",
+    "en": "I'm the best thief in the capital!"
+  },
+  {
+    "id": "character/felt01/tapLines/0",
+    "ja": "わっ！いきなり触んなよな！",
+    "en": "Whoa! Don't touch me outta nowhere!"
+  },
+  {
+    "id": "character/felt01/tapLines/1",
+    "ja": "へへっ、足の速さなら誰にも負けねえぜ！",
+    "en": "Heh! Nobody's faster on their feet than me!"
+  },
+  {
+    "id": "character/felt01/tapLines/2",
+    "ja": "爺っちゃに言いつけてやるからな！",
+    "en": "I'm telling Grandpa on you!"
+  },
+  {
+    "id": "character/felt01/tapLines/3",
+    "ja": "アタシをからかうと痛い目見るぜ？",
+    "en": "Keep messing with me and you're gonna get hurt."
+  },
+  {
+    "id": "character/felt_2022swimsuit01/greetLines/0",
+    "ja": "海だーっ！泳ぎ放題だな！",
+    "en": "The ocean! We can swim all we want!"
+  },
+  {
+    "id": "character/felt_2022swimsuit01/greetLines/1",
+    "ja": "砂浜ダッシュ勝負、負けねえぜ！",
+    "en": "Race you along the sand! I won't lose!"
+  },
+  {
+    "id": "character/felt_2022swimsuit01/quote",
+    "ja": "浜辺で大はしゃぎだ！",
+    "en": "A Blast at the Beach"
+  },
+  {
+    "id": "character/felt_2022swimsuit01/tapLines/0",
+    "ja": "波に乗ってスイスイだ！",
+    "en": "Ride the waves and skim right along!"
+  },
+  {
+    "id": "character/felt_2022swimsuit01/tapLines/1",
+    "ja": "水しぶきアタック！へへっ！",
+    "en": "Splash attack! Hehe!"
+  },
+  {
+    "id": "character/felt_2022swimsuit01/tapLines/2",
+    "ja": "夏は最高だな！",
+    "en": "Summer's the best!"
+  },
+  {
+    "id": "character/felt_beast01/greetLines/0",
+    "ja": "がおー！獣耳フェルト様だぜ！",
+    "en": "Rooar! Make way for Felt the Beast-Eared!"
+  },
+  {
+    "id": "character/felt_beast01/greetLines/1",
+    "ja": "爪を研いでおいたからな、引っ掻くぞ！",
+    "en": "I sharpened my claws. Don't make me scratch you!"
+  },
+  {
+    "id": "character/felt_beast01/quote",
+    "ja": "がおー！似合ってるだろ？",
+    "en": "Rooar! Looks good on me, huh?"
+  },
+  {
+    "id": "character/felt_beast01/tapLines/0",
+    "ja": "耳触んなって！ピクピクしちまうだろ！",
+    "en": "Don't touch my ears! You'll make them twitch!"
+  },
+  {
+    "id": "character/felt_beast01/tapLines/1",
+    "ja": "へへっ、身軽さ倍増だぜ！",
+    "en": "Heh! I'm twice as quick on my feet now!"
+  },
+  {
+    "id": "character/felt_beast01/tapLines/2",
+    "ja": "獲物は逃がさねえよ！",
+    "en": "My prey won't get away!"
+  },
+  {
+    "id": "character/felt_dress01/greetLines/0",
+    "ja": "王選だか何だか知らねえが、アタシが全部ぶっ壊してやるよ！",
+    "en": "Royal Selection or whatever it's called, I'm gonna smash the whole thing!"
+  },
+  {
+    "id": "character/felt_dress01/greetLines/1",
+    "ja": "この服、動きづらくてかなわねえぜ",
+    "en": "I can barely move in these clothes."
+  },
+  {
+    "id": "character/felt_dress01/quote",
+    "ja": "窮屈な服だけどやってやるよ！",
+    "en": "This outfit's a pain, but I'll do it!"
+  },
+  {
+    "id": "character/felt_dress01/tapLines/0",
+    "ja": "ドレス着ててもアタシはアタシだ！",
+    "en": "Dress or no dress, I'm still me!"
+  },
+  {
+    "id": "character/felt_dress01/tapLines/1",
+    "ja": "ラインハルトの野郎、調子狂うぜ…",
+    "en": "That damn Reinhard throws me off…"
+  },
+  {
+    "id": "character/felt_dress01/tapLines/2",
+    "ja": "へっ、アタシに相応しい王座を奪ってやる！",
+    "en": "Heh. I'll take the throne I deserve!"
+  },
+  {
+    "id": "character/felt_girl_festival01/greetLines/0",
+    "ja": "おかえりなさい！フェルトです",
+    "en": "Welcome back! It's Felt."
+  },
+  {
+    "id": "character/felt_girl_festival01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/felt_girl_festival01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Heh, that tickles."
+  },
+  {
+    "id": "character/felt_girl_festival01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "You call me?"
+  },
+  {
+    "id": "character/felt_newyear01/greetLines/0",
+    "ja": "あけましておめでとうだぜ！お年玉くれよな！",
+    "en": "Happy New Year! Now, where's my New Year's money?"
+  },
+  {
+    "id": "character/felt_newyear01/greetLines/1",
+    "ja": "めでたい空気ってのも悪くねえな！",
+    "en": "Hey, a little celebration's not bad."
+  },
+  {
+    "id": "character/felt_newyear01/quote",
+    "ja": "新年のお祝いだぜ！",
+    "en": "Happy New Year's!"
+  },
+  {
+    "id": "character/felt_newyear01/tapLines/0",
+    "ja": "羽根つき勝負すっか！負けたら顔に墨だぜ！",
+    "en": "Let's play battledore! Loser gets an ink mark on their face!"
+  },
+  {
+    "id": "character/felt_newyear01/tapLines/1",
+    "ja": "餅食いすぎて腹いっぱいだ〜",
+    "en": "I ate so much mochi I can't move."
+  },
+  {
+    "id": "character/felt_newyear01/tapLines/2",
+    "ja": "今年も暴れ回ってやるぜ！",
+    "en": "I'm gonna raise hell again this year!"
+  },
+  {
+    "id": "character/felt_sports01/greetLines/0",
+    "ja": "プレイボールだ！盗塁王フェルト様だぜ！",
+    "en": "Play ball! Felt, Queen of Stolen Bases, reporting in!"
+  },
+  {
+    "id": "character/felt_sports01/greetLines/1",
+    "ja": "どんな打球も追いついてみせるよ！",
+    "en": "I'll run down any ball they hit!"
+  },
+  {
+    "id": "character/felt_sports01/quote",
+    "ja": "俊足の野球少女参上！",
+    "en": "The Speedy Baseball Girl Is Here!"
+  },
+  {
+    "id": "character/felt_sports01/tapLines/0",
+    "ja": "ホームラン打ってやるぜ！",
+    "en": "I'm gonna hit a home run!"
+  },
+  {
+    "id": "character/felt_sports01/tapLines/1",
+    "ja": "ベースランニングなら秒殺だ！",
+    "en": "I'll round the bases in seconds!"
+  },
+  {
+    "id": "character/felt_sports01/tapLines/2",
+    "ja": "へへっ、ナイスキャッチ！",
+    "en": "Heh, nice catch!"
+  },
+  {
+    "id": "character/felt_tigeryear01/greetLines/0",
+    "ja": "虎耳メイドのお給仕だ！…って柄じゃねえよ！",
+    "en": "Tiger-eared maid, at your service! …Who am I kidding? This isn't me!"
+  },
+  {
+    "id": "character/felt_tigeryear01/greetLines/1",
+    "ja": "ラインハルトの差し金だな、まったく！",
+    "en": "This has Reinhard written all over it!"
+  },
+  {
+    "id": "character/felt_tigeryear01/quote",
+    "ja": "虎耳メイドのお給仕だぜ！",
+    "en": "Service from the Tiger-Eared Maid!"
+  },
+  {
+    "id": "character/felt_tigeryear01/tapLines/0",
+    "ja": "お茶淹れりゃいいんだろ、お茶！",
+    "en": "I just have to make tea, right? Tea!"
+  },
+  {
+    "id": "character/felt_tigeryear01/tapLines/1",
+    "ja": "尻尾踏んだら許さねえからな！",
+    "en": "Step on my tail and you'll pay!"
+  },
+  {
+    "id": "character/felt_tigeryear01/tapLines/2",
+    "ja": "へっ、こんな姿でも盗みは得意だぜ！",
+    "en": "Heh! I can still steal just fine dressed like this!"
+  },
+  {
+    "id": "character/ferris01/greetLines/0",
+    "ja": "フェリちゃんのお出迎えだよ〜ん！",
+    "en": "Ferri's here to welcome you!"
+  },
+  {
+    "id": "character/ferris01/greetLines/1",
+    "ja": "今日も一日、クルシュ様のためにがんばるにゃ！",
+    "en": "Ferri's going to work hard for Lady Crusch again today, nya!"
+  },
+  {
+    "id": "character/ferris01/greetLines/2",
+    "ja": "おかえり〜！フェリちゃん待ってたよ〜",
+    "en": "Welcome baaack! Ferri was waiting for you!"
+  },
+  {
+    "id": "character/ferris01/quote",
+    "ja": "フェリちゃんのお出迎えだよ〜ん！",
+    "en": "Ferri's here to welcome you!"
+  },
+  {
+    "id": "character/ferris01/tapLines/0",
+    "ja": "にゃ〜ん！くすぐったいにゃ〜！",
+    "en": "Nyaa! That tickles!"
+  },
+  {
+    "id": "character/ferris01/tapLines/1",
+    "ja": "つんつんするなんて、えっちにゃんだから！",
+    "en": "Poking me like that? How naughty, nya!"
+  },
+  {
+    "id": "character/ferris01/tapLines/2",
+    "ja": "フェリちゃんの治癒魔法、受けてみる？",
+    "en": "Want to try Ferri's healing magic?"
+  },
+  {
+    "id": "character/ferris01/tapLines/3",
+    "ja": "フェリちゃんはクルシュ様だけのものにゃんだからね！",
+    "en": "Ferri belongs to Lady Crusch alone, nya!"
+  },
+  {
+    "id": "character/ferris_after20y01/greetLines/0",
+    "ja": "おかえりなさい！フェリスです",
+    "en": "Welcome back! It's Ferris."
+  },
+  {
+    "id": "character/ferris_after20y01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What's up?"
+  },
+  {
+    "id": "character/ferris_after20y01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/ferris_after20y01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/ferris_dress01/greetLines/0",
+    "ja": "小悪魔の本気を見せちゃうにゃ！",
+    "en": "I'll show you what this little devil can do, nya!"
+  },
+  {
+    "id": "character/ferris_dress01/greetLines/1",
+    "ja": "可愛いフェリちゃんに見惚れちゃった？",
+    "en": "Can't take your eyes off cute little Ferri?"
+  },
+  {
+    "id": "character/ferris_dress01/quote",
+    "ja": "小悪魔の本気を見せちゃうにゃ！",
+    "en": "I'll show you what this little devil can do, nya!"
+  },
+  {
+    "id": "character/ferris_dress01/tapLines/0",
+    "ja": "ふふ〜ん、ドキドキした？",
+    "en": "Hehe. Did I make your heart flutter?"
+  },
+  {
+    "id": "character/ferris_dress01/tapLines/1",
+    "ja": "フェリちゃんの魅力にメロメロにゃ！",
+    "en": "You've fallen for Ferri's charms, nya!"
+  },
+  {
+    "id": "character/ferris_dress01/tapLines/2",
+    "ja": "クルシュ様も褒めてくれたんだよ〜",
+    "en": "Even Lady Crusch complimented me!"
+  },
+  {
+    "id": "character/ferris_kimono01/greetLines/0",
+    "ja": "着物姿のフェリちゃんも最高に可愛いでしょ？",
+    "en": "Isn't Ferri just the cutest in a kimono, too?"
+  },
+  {
+    "id": "character/ferris_kimono01/greetLines/1",
+    "ja": "おしとやかにお出迎えにゃん",
+    "en": "Allow me to welcome you with grace, nya."
+  },
+  {
+    "id": "character/ferris_kimono01/quote",
+    "ja": "艶やかなフェリちゃんにゃ！",
+    "en": "It's elegant Ferri, nya!"
+  },
+  {
+    "id": "character/ferris_kimono01/tapLines/0",
+    "ja": "袖をひらひら〜、どうかにゃ？",
+    "en": "Fluttering sleeves! What do you think, nya?"
+  },
+  {
+    "id": "character/ferris_kimono01/tapLines/1",
+    "ja": "帯がぎゅってなってて細身が際立つでしょ？",
+    "en": "The sash hugs my waist and shows how trim I am, doesn't it?"
+  },
+  {
+    "id": "character/ferris_kimono01/tapLines/2",
+    "ja": "甘えちゃってもいいかにゃ〜？",
+    "en": "Will you spoil me a little, nya?"
+  },
+  {
+    "id": "character/reinhard01/greetLines/0",
+    "ja": "『剣聖』の家系、ラインハルト・ヴァン・アストレア",
+    "en": "Reinhard van Astrea, of the Sword Saint's line."
+  },
+  {
+    "id": "character/reinhard01/greetLines/1",
+    "ja": "君の力になれるなら、喜んで",
+    "en": "If I can help you, I'd be glad to."
+  },
+  {
+    "id": "character/reinhard01/greetLines/2",
+    "ja": "今日が良い一日になるよう祈っているよ",
+    "en": "I pray you have a good day."
+  },
+  {
+    "id": "character/reinhard01/quote",
+    "ja": "『剣聖』ラインハルト・ヴァン・アストレア",
+    "en": "Reinhard van Astrea, the Sword Saint"
+  },
+  {
+    "id": "character/reinhard01/tapLines/0",
+    "ja": "僕に何か用かい？",
+    "en": "Did you need something from me?"
+  },
+  {
+    "id": "character/reinhard01/tapLines/1",
+    "ja": "君の頼みなら、喜んで引き受けよう",
+    "en": "If you're the one asking, I'd be glad to do it."
+  },
+  {
+    "id": "character/reinhard01/tapLines/2",
+    "ja": "ふふ、くすぐったいね",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/reinhard01/tapLines/3",
+    "ja": "何か困ったことがあれば、いつでも言ってくれ",
+    "en": "If you're ever in trouble, you can always tell me."
+  },
+  {
+    "id": "character/reinhard_formal01/greetLines/0",
+    "ja": "式典の礼服を身にまとっているよ",
+    "en": "I'm wearing my dress uniform for the ceremony."
+  },
+  {
+    "id": "character/reinhard_formal01/greetLines/1",
+    "ja": "騎士としての務めを果たそう",
+    "en": "Let us fulfill our duties as knights."
+  },
+  {
+    "id": "character/reinhard_formal01/quote",
+    "ja": "剣聖の名を冠して",
+    "en": "Bearing the Sword Saint's Name"
+  },
+  {
+    "id": "character/reinhard_formal01/tapLines/0",
+    "ja": "君をお守りするのが、僕の役目だ",
+    "en": "It is my duty to keep you safe."
+  },
+  {
+    "id": "character/reinhard_formal01/tapLines/1",
+    "ja": "ふふ、少し畏まりすぎたかな？",
+    "en": "Hehe. Was that a bit too formal?"
+  },
+  {
+    "id": "character/reinhard_formal01/tapLines/2",
+    "ja": "いつでも声をかけてくれ",
+    "en": "Feel free to call on me anytime."
+  },
+  {
+    "id": "character/reinhard_idle01/greetLines/0",
+    "ja": "おかえりなさい！ラインハルトです",
+    "en": "Welcome back. It's Reinhard."
+  },
+  {
+    "id": "character/reinhard_idle01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/reinhard_idle01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/reinhard_idle01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/reinhard_newyear01/greetLines/0",
+    "ja": "おかえりなさい！ラインハルトです",
+    "en": "Welcome back. It's Reinhard."
+  },
+  {
+    "id": "character/reinhard_newyear01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/reinhard_newyear01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/reinhard_newyear01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/reinhard_sports01/greetLines/0",
+    "ja": "おかえりなさい！ラインハルトです",
+    "en": "Welcome back. It's Reinhard."
+  },
+  {
+    "id": "character/reinhard_sports01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/reinhard_sports01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/reinhard_sports01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/reinhard_tigeryear01/greetLines/0",
+    "ja": "おかえりなさい！ラインハルトです",
+    "en": "Welcome back. It's Reinhard."
+  },
+  {
+    "id": "character/reinhard_tigeryear01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/reinhard_tigeryear01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/reinhard_tigeryear01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  }
+]

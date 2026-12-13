@@ -1,0 +1,1567 @@
+[
+  {
+    "id": "section/4512/line/1/msg_text",
+    "ja": "――無事にフェルトを逃がすことに成功した\nスバルとロム爺。しかしその行く手には……",
+    "en": "Subaru and Old Man Rom manage to get Felt out safely. But someone is in their path..."
+  },
+  {
+    "id": "section/4512/line/10/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/10/msg_text",
+    "ja": "けどよ……問題はこの格好だよ！\nいつまでこれでうろついてりゃいいんだ？",
+    "en": "Only problem is this getup. How long do I have to walk around in it?"
+  },
+  {
+    "id": "section/4512/line/100/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/100/msg_text",
+    "ja": "……！？　外から声が……",
+    "en": "...?! Someone’s shouting outside..."
+  },
+  {
+    "id": "section/4512/line/101/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/101/msg_text",
+    "ja": "おーい、『王都のサソリ団』に伝言だ",
+    "en": "Hey! Got a message for the Scorpions of the Capital!"
+  },
+  {
+    "id": "section/4512/line/102/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/102/msg_text",
+    "ja": "衛兵がこの倉庫を嗅ぎつけたぞー。\n計画は中止だー。\nいったんここを離れて、立て直せー",
+    "en": "The guards found your warehouse! Call the whole thing off! Get out of here and regroup!"
+  },
+  {
+    "id": "section/4512/line/103/msg_character",
+    "ja": "シラー",
+    "en": "Schiller"
+  },
+  {
+    "id": "section/4512/line/103/msg_text",
+    "ja": "ま、まずいことになったんだな？\nは、早く逃げないと大変なんだな",
+    "en": "W-We’re in trouble, yeah? W-We gotta get out fast!"
+  },
+  {
+    "id": "section/4512/line/104/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/104/msg_text",
+    "ja": "……慌てるな！　誰がこの状況で\n伝令なんて送ってきたんだ？",
+    "en": "...Don’t panic! Who would’ve sent a messenger at a time like this?"
+  },
+  {
+    "id": "section/4512/line/105/msg_character",
+    "ja": "シラー",
+    "en": "Schiller"
+  },
+  {
+    "id": "section/4512/line/105/msg_text",
+    "ja": "だ、『ダンナ』じゃないのかな？",
+    "en": "Th-The gentleman, maybe?"
+  },
+  {
+    "id": "section/4512/line/106/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/106/msg_text",
+    "ja": "……違うな。あの人の立場なら、\nあっさり切り捨てるはずだ",
+    "en": "...No. A man in his position would cut us loose without a second thought."
+  },
+  {
+    "id": "section/4512/line/107/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/107/msg_text",
+    "ja": "おい、伝令！\n伝言の前に合言葉を忘れているだろう！",
+    "en": "Hey, messenger! Didn’t you forget the password before you gave us the message?"
+  },
+  {
+    "id": "section/4512/line/108/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/108/msg_text",
+    "ja": "『ダンナ』の二つ名を！",
+    "en": "The gentleman’s byname!"
+  },
+  {
+    "id": "section/4512/line/109/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/109/msg_text",
+    "ja": "と、二つ名だって？\nえーと、何だったかな……",
+    "en": "H-His byname? Uh, what was it again...?"
+  },
+  {
+    "id": "section/4512/line/11/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/11/msg_text",
+    "ja": "ヒラッヒラで動きにくいし、\n腰回りは締めつけられてて窮屈なんだぜ？",
+    "en": "There are frills everywhere, I can barely move, and it’s squeezing the life outta my waist!"
+  },
+  {
+    "id": "section/4512/line/11/option/0/msg_quote",
+    "ja": "似合ってるぜ、お嬢さん？",
+    "en": "But it suits you, young lady."
+  },
+  {
+    "id": "section/4512/line/11/option/0/msg_quote_subject",
+    "ja": "似合ってる",
+    "en": "It suits you"
+  },
+  {
+    "id": "section/4512/line/11/option/1/msg_quote",
+    "ja": "全然似合ってねぇしな",
+    "en": "Yeah, it doesn’t suit you at all."
+  },
+  {
+    "id": "section/4512/line/11/option/1/msg_quote_subject",
+    "ja": "似合ってない",
+    "en": "It doesn’t suit you"
+  },
+  {
+    "id": "section/4512/line/110/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/110/msg_text",
+    "ja": "馬鹿が！　引っかかったな！\n『ダンナ』に二つ名なんてあるもんかよ！",
+    "en": "Idiot! You fell for it! The gentleman doesn’t have a byname!"
+  },
+  {
+    "id": "section/4512/line/111/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/111/msg_text",
+    "ja": "ちっ、思ったより頭が回りやがる……！",
+    "en": "Tch. He’s quicker than I gave him credit for...!"
+  },
+  {
+    "id": "section/4512/line/112/msg_character",
+    "ja": "シラー",
+    "en": "Schiller"
+  },
+  {
+    "id": "section/4512/line/112/msg_text",
+    "ja": "だ、騙されるところだったんだな！\n絶対に許さない、ぶっ潰すんだな！",
+    "en": "Y-You nearly fooled us, yeah! You’ll pay for that! I’m gonna crush you!"
+  },
+  {
+    "id": "section/4512/line/113/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/113/msg_text",
+    "ja": "待て、シラー！\nこんなバレバレの陽動、\n何のために仕掛けてきやがった……？",
+    "en": "Wait, Schiller! What were they trying to accomplish with such an obvious distraction?"
+  },
+  {
+    "id": "section/4512/line/114/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/114/msg_text",
+    "ja": "――まさか、火の魔石か！？",
+    "en": "Wait... The fire magic stones?!"
+  },
+  {
+    "id": "section/4512/line/115/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/115/msg_text",
+    "ja": "げ！　本気で舐めてた！\n思ったより全然馬鹿じゃねーぞ！",
+    "en": "Crap, I really underestimated him! He’s way less stupid than I thought!"
+  },
+  {
+    "id": "section/4512/line/116/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/116/msg_text",
+    "ja": "うるせえ！　誰が馬鹿だ！\nぶっ飛ばすぞ、クソガキ！",
+    "en": "Shut up! Who’re you calling stupid?! I’ll knock your teeth out, brat!"
+  },
+  {
+    "id": "section/4512/line/117/msg_character",
+    "ja": "シラー",
+    "en": "Schiller"
+  },
+  {
+    "id": "section/4512/line/117/msg_text",
+    "ja": "……な、なんだかおかしいんだな！",
+    "en": "...S-Something’s wrong, yeah!"
+  },
+  {
+    "id": "section/4512/line/118/msg_character",
+    "ja": "シラー",
+    "en": "Schiller"
+  },
+  {
+    "id": "section/4512/line/118/msg_text",
+    "ja": "な、何者かが天井から忍び込んで……\nひ、火の魔石を運んでるみたいなんだな？",
+    "en": "S-Someone got in through the ceiling, and it looks like they’re movin’ the f-fire magic stones, yeah?"
+  },
+  {
+    "id": "section/4512/line/119/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/119/msg_text",
+    "ja": "そいつらは泥棒だ！\n盗まれる前に捕まえろ！",
+    "en": "They’re thieves! Get them before they steal our stones!"
+  },
+  {
+    "id": "section/4512/line/12/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/12/msg_text",
+    "ja": "ぶっ殺されてーのか！？",
+    "en": "You got a death wish?!"
+  },
+  {
+    "id": "section/4512/line/120/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/120/msg_text",
+    "ja": "革命家の上前をはねるとは、何て泥棒だ！",
+    "en": "The nerve, stealing from revolutionaries!"
+  },
+  {
+    "id": "section/4512/line/121/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/121/msg_text",
+    "ja": "ちっ、気づかれたか！",
+    "en": "Tch! We’ve been spotted!"
+  },
+  {
+    "id": "section/4512/line/122/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/122/msg_text",
+    "ja": "やっぱ、そう上手くはいかねぇか",
+    "en": "I guess that was never going to be easy."
+  },
+  {
+    "id": "section/4512/line/123/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/123/msg_text",
+    "ja": "ロム爺！　……こうなったら仕方ねー、\nちゃちゃっと片付けてやるぜ！",
+    "en": "Old Man Rom! ...Guess we’re doing this now. Let’s make it quick!"
+  },
+  {
+    "id": "section/4512/line/124/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/124/msg_text",
+    "ja": "――テメーら、そこを動くな！",
+    "en": "You bastards, don’t move!"
+  },
+  {
+    "id": "section/4512/line/125/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/125/msg_text",
+    "ja": "――！？\n誰だ、てめえら！？",
+    "en": "—?! Who the hell are you?!"
+  },
+  {
+    "id": "section/4512/line/128/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/128/msg_text",
+    "ja": "くそ、お前ら……邪魔しやがって",
+    "en": "Damn you... You had to go and get in our way."
+  },
+  {
+    "id": "section/4512/line/129/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/129/msg_text",
+    "ja": "はん！　大したことなかったな",
+    "en": "Ha! They weren’t much trouble!"
+  },
+  {
+    "id": "section/4512/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/13/msg_text",
+    "ja": "ははっ、それでこそお前だな",
+    "en": "Ha! Now that’s the Felt I know."
+  },
+  {
+    "id": "section/4512/line/130/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/130/msg_text",
+    "ja": "な、なし崩しの奇襲が成功しただけだろ。\n調子に乗んなっての……",
+    "en": "W-We were lucky our surprise attack worked after all that. Don’t get cocky."
+  },
+  {
+    "id": "section/4512/line/131/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/131/msg_text",
+    "ja": "とっとと縛り上げるぞ。\n大通りにでも転がしておけば\nあとは衛兵が何とかするじゃろ",
+    "en": "Let’s tie them up quick. We can leave them in the main street and let the guards deal with them."
+  },
+  {
+    "id": "section/4512/line/132/msg_text",
+    "ja": "――だが、そんなとき……",
+    "en": "But just then..."
+  },
+  {
+    "id": "section/4512/line/133/msg_character",
+    "ja": "戻ってきた手下",
+    "en": "Returning Lackey"
+  },
+  {
+    "id": "section/4512/line/133/msg_text",
+    "ja": "ボッシュのアニキ、準備できてやすぜ……",
+    "en": "Boss Bosch, we’re all set..."
+  },
+  {
+    "id": "section/4512/line/134/msg_character",
+    "ja": "戻ってきた手下",
+    "en": "Returning Lackey"
+  },
+  {
+    "id": "section/4512/line/134/msg_text",
+    "ja": "――って、おい！\nこいつぁどういうことだ！？",
+    "en": "Wait, hey! What the hell is going on?!"
+  },
+  {
+    "id": "section/4512/line/135/msg_character",
+    "ja": "その仲間",
+    "en": "His Accomplice"
+  },
+  {
+    "id": "section/4512/line/135/msg_text",
+    "ja": "なんだこりゃ！？\nカチコミだ！　全員こっち集まれ！",
+    "en": "What’s this?! We’re under attack! Everybody, get in here!"
+  },
+  {
+    "id": "section/4512/line/136/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/136/msg_text",
+    "ja": "新手かよ！？",
+    "en": "There’s more of them?!"
+  },
+  {
+    "id": "section/4512/line/137/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/137/msg_text",
+    "ja": "ぬぅ、まだ他にもおったのか！",
+    "en": "Ngh! They had more men waiting?!"
+  },
+  {
+    "id": "section/4512/line/138/msg_text",
+    "ja": "――むしろ倉庫にいたのは、\nごく一部でしかなかったらしい。\nぞろぞろと大勢集まってくる男たちに――",
+    "en": "Apparently the men in the warehouse were only a small part of the gang. More and more of them filed in."
+  },
+  {
+    "id": "section/4512/line/139/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/139/msg_text",
+    "ja": "いったい何人いるんだよこいつら！？",
+    "en": "How many of these guys are there?!"
+  },
+  {
+    "id": "section/4512/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/14/msg_text",
+    "ja": "でも、悪目立ちしてるのは確かだ。\n人目を避けるため裏通りにきたのに、\nこれじゃ逆効果なんじゃねぇか？",
+    "en": "It does draw the wrong kind of attention, though. Coming through the back streets to avoid being seen might backfire with you dressed like that."
+  },
+  {
+    "id": "section/4512/line/140/msg_text",
+    "ja": "スバルは、思わず悲鳴を上げた。\nその圧倒的人数に、\n三人は完全に取り囲まれる……",
+    "en": "Subaru let out a cry. There were so many that the three of them were completely surrounded."
+  },
+  {
+    "id": "section/4512/line/141/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/141/msg_text",
+    "ja": "別働隊の可能性を失念しとった……\n儂としたことが、完全な失態じゃ",
+    "en": "I forgot they might have men posted elsewhere. I’ve made a complete mess of this."
+  },
+  {
+    "id": "section/4512/line/142/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/142/msg_text",
+    "ja": "ああ、さすがにこの数はやベーな……",
+    "en": "Yeah. With this many, we’re in real trouble..."
+  },
+  {
+    "id": "section/4512/line/143/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/143/msg_text",
+    "ja": "……おい、殺すんじゃねえぞ！\n捕らえて誰の差し金か吐かせるんだ！",
+    "en": "Hey, don’t kill them! Take them alive and make them tell us who sent them!"
+  },
+  {
+    "id": "section/4512/line/144/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/144/msg_text",
+    "ja": "いや、まだ何とかなりそーだぜ？",
+    "en": "Actually, we might still be able to do something."
+  },
+  {
+    "id": "section/4512/line/145/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/145/msg_text",
+    "ja": "そうじゃな。殺されなければ、\n何かしらの活路は開けるじゃろ",
+    "en": "Aye. As long as we’re alive, there’ll be some way out of it."
+  },
+  {
+    "id": "section/4512/line/146/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/146/msg_text",
+    "ja": "お前ら、本当に度胸が据わってるな！？",
+    "en": "Do you two ever get scared?!"
+  },
+  {
+    "id": "section/4512/line/147/msg_text",
+    "ja": "三人は両手を挙げて降参する――",
+    "en": "All three raised their hands in surrender."
+  },
+  {
+    "id": "section/4512/line/148/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/148/msg_text",
+    "ja": "王都には今、エミリアもいるし、\n他にも世話になった連中がいる。\nもし、巻き込まれでもしたら――",
+    "en": "Emilia’s in the capital, and there are other people here who’ve helped me. If they get caught up in all this..."
+  },
+  {
+    "id": "section/4512/line/149/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/149/msg_text",
+    "ja": "へっ、アタシもおんなじこと考えてたぜ",
+    "en": "Heh. I was thinking the same thing."
+  },
+  {
+    "id": "section/4512/line/15/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/15/msg_text",
+    "ja": "そうじゃな……\nたしか、近くに使われておらん倉庫がある。\nあそこで着替えるのがよかろう",
+    "en": "True enough. There’s an empty warehouse near here, I think. You can change there."
+  },
+  {
+    "id": "section/4512/line/150/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/150/msg_text",
+    "ja": "王都のこともラインハルトのことも\n知ったこっちゃねーが……あの家の\n世話係の婆ちゃんには世話になったからな",
+    "en": "The capital and Reinhard can look after themselves... But the old lady who looked after me at the house did right by me."
+  },
+  {
+    "id": "section/4512/line/151/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/151/msg_text",
+    "ja": "うまい飯を食わせてもらった恩は、\nここで返させてもらうぜ",
+    "en": "I’ll pay her back for all the good food she gave me."
+  },
+  {
+    "id": "section/4512/line/152/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/152/msg_text",
+    "ja": "お、おい、お前さんたち、危ない真似は――",
+    "en": "H-Hey, you two. Don’t take any foolish chances—"
+  },
+  {
+    "id": "section/4512/line/153/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/153/msg_text",
+    "ja": "心配すんなって。\nちょっと様子見るだけだから",
+    "en": "Don’t worry. We’re just gonna have a look."
+  },
+  {
+    "id": "section/4512/line/154/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/154/msg_text",
+    "ja": "いいや、心配じゃ",
+    "en": "That’s exactly what worries me."
+  },
+  {
+    "id": "section/4512/line/155/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/155/msg_text",
+    "ja": "俺だってイヤな予感バリバリだよ",
+    "en": "I’ve got a really bad feeling about this myself."
+  },
+  {
+    "id": "section/4512/line/156/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/156/msg_text",
+    "ja": "馬子にも衣装とはいかねぇみたいだぜ、\nロム爺",
+    "en": "Guess clothes don’t make the woman after all, Old Man Rom."
+  },
+  {
+    "id": "section/4512/line/157/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/157/msg_text",
+    "ja": "お前さん、よくわからん言い回しをするのぅ",
+    "en": "You come out with the strangest sayings, lad."
+  },
+  {
+    "id": "section/4512/line/158/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/158/msg_text",
+    "ja": "とにかく似合ってねーってことだろ？\nアタシだって似合いたかねーけど、\n他人に指摘されんのもムカつくな",
+    "en": "You’re saying it doesn’t suit me, right? I don’t want it to, but it still pisses me off when someone else says it."
+  },
+  {
+    "id": "section/4512/line/16/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/16/msg_text",
+    "ja": "着替えがねーよ",
+    "en": "I ain’t got anything to change into."
+  },
+  {
+    "id": "section/4512/line/17/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/17/msg_text",
+    "ja": "心配いらん。持っておる",
+    "en": "Never fear. I brought something."
+  },
+  {
+    "id": "section/4512/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/18/msg_text",
+    "ja": "マジか、ロム爺……\n普段から女物の服、持ち歩いてんのかよ",
+    "en": "Seriously, Old Man Rom...? Do you always carry girls’ clothes around with you?"
+  },
+  {
+    "id": "section/4512/line/19/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/19/msg_text",
+    "ja": "違う！　こんなこともあろうかと、\n持ってきたんじゃ！",
+    "en": "No! I brought them in case something like this happened!"
+  },
+  {
+    "id": "section/4512/line/2/msg_text",
+    "ja": "――王都の路地裏・昼",
+    "en": "Capital, Back Alley — Day"
+  },
+  {
+    "id": "section/4512/line/20/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/20/msg_text",
+    "ja": "アストレア家の化け物どもから\n拷問されておったらどうしようかと思ってな",
+    "en": "I was worried about what those monsters in House Astrea might’ve done if they’d tortured her."
+  },
+  {
+    "id": "section/4512/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/21/msg_text",
+    "ja": "その発想もどうかと思うけどな……",
+    "en": "That’s a whole other leap of logic..."
+  },
+  {
+    "id": "section/4512/line/22/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/22/msg_text",
+    "ja": "いや、ありゃ\nアタシにとっちゃ拷問だったぞ！",
+    "en": "Hey, if you ask me, that WAS torture!"
+  },
+  {
+    "id": "section/4512/line/23/msg_text",
+    "ja": "着替えのために一同は、\n裏通りのさらに裏手にある\n汚い廃倉庫を訪れるが――",
+    "en": "They headed off to a filthy disused warehouse tucked away beyond the back streets so Felt could change."
+  },
+  {
+    "id": "section/4512/line/24/msg_text",
+    "ja": "――ドアノブに手をかける直前に、\n気が付いた。",
+    "en": "Just before touching the doorknob, they realized..."
+  },
+  {
+    "id": "section/4512/line/25/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/25/msg_text",
+    "ja": "ロム爺……ここ、空き家じゃねーぜ",
+    "en": "Old Man Rom... This place ain’t empty."
+  },
+  {
+    "id": "section/4512/line/26/msg_text",
+    "ja": "扉の向こうから人の気配がする。\n小窓から中を覗くと、\n中には人相の悪い男たち――",
+    "en": "Someone was on the other side of the door. A peek through the little window revealed several unsavory-looking men."
+  },
+  {
+    "id": "section/4512/line/27/msg_character",
+    "ja": "顎ひげの男",
+    "en": "Bearded Man"
+  },
+  {
+    "id": "section/4512/line/27/msg_text",
+    "ja": "……つうわけだ",
+    "en": "...So that’s how it’s gonna be."
+  },
+  {
+    "id": "section/4512/line/28/msg_character",
+    "ja": "太った大男",
+    "en": "Heavyset Man"
+  },
+  {
+    "id": "section/4512/line/28/msg_text",
+    "ja": "さ、さすが頭いいんだな",
+    "en": "L-Look at you, boss. You’re smart, yeah."
+  },
+  {
+    "id": "section/4512/line/29/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/29/msg_text",
+    "ja": "……なんだ、あいつら",
+    "en": "...Who are those guys?"
+  },
+  {
+    "id": "section/4512/line/3/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/3/msg_text",
+    "ja": "こっちじゃ！",
+    "en": "This way!"
+  },
+  {
+    "id": "section/4512/line/30/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/30/msg_text",
+    "ja": "しっ、関わるでない。\n奴らは最近ここいらで大きな顔をしとる\nボッシュとその仲間じゃ",
+    "en": "Shh. Stay out of it. That’s Bosch and his crew. They’ve been throwing their weight around lately."
+  },
+  {
+    "id": "section/4512/line/31/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/31/msg_text",
+    "ja": "タチの悪い連中じゃから、\n見つかると面倒じゃぞ",
+    "en": "Nasty bunch. We’ll have trouble on our hands if they spot us."
+  },
+  {
+    "id": "section/4512/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/32/msg_text",
+    "ja": "ほら、いこうぜ、フェルト",
+    "en": "Come on, Felt. Let’s go."
+  },
+  {
+    "id": "section/4512/line/33/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/33/msg_text",
+    "ja": "あ、ああ……",
+    "en": "Y-Yeah..."
+  },
+  {
+    "id": "section/4512/line/34/msg_text",
+    "ja": "無視して、倉庫を後にしようとする\n一同だったが……",
+    "en": "They were about to leave the warehouse and mind their own business when..."
+  },
+  {
+    "id": "section/4512/line/35/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/35/msg_text",
+    "ja": "――『剣聖』は屋敷を離れた。予定通りだ",
+    "en": "The Sword Saint’s left the estate. Just like we planned."
+  },
+  {
+    "id": "section/4512/line/36/msg_text",
+    "ja": "その、小さな囁き声\n常人のスバルには聞こえぬ会話の中に\nフェルトは、聞き捨てならぬ単語を耳にした",
+    "en": "The words were whispered too quietly for Subaru’s ordinary ears, but Felt heard a name she couldn’t ignore."
+  },
+  {
+    "id": "section/4512/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/37/msg_text",
+    "ja": "――？　どうした、フェルト？\n急に立ち止まって",
+    "en": "Hm? What’s wrong, Felt? Why’d you stop?"
+  },
+  {
+    "id": "section/4512/line/38/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/38/msg_text",
+    "ja": "いや……",
+    "en": "Oh, nothing..."
+  },
+  {
+    "id": "section/4512/line/39/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/39/msg_text",
+    "ja": "……悪い。やっぱちょっと気になるわ。\n兄ちゃんも聞いたろ？",
+    "en": "...Sorry. Something bugs me. You heard it too, right?"
+  },
+  {
+    "id": "section/4512/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/4/msg_text",
+    "ja": "裏通りかよ。ガラの悪い連中ばっかりだぜ",
+    "en": "The back streets? They’re full of sketchy people."
+  },
+  {
+    "id": "section/4512/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/40/msg_text",
+    "ja": "いや、何も聞こえなかったが",
+    "en": "No, I didn’t hear anything."
+  },
+  {
+    "id": "section/4512/line/41/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/41/msg_text",
+    "ja": "なんだよ。役に立たねーな。\nどうやら本気でタチの悪い連中みてーだぜ",
+    "en": "You’re no help. These guys might be really bad news."
+  },
+  {
+    "id": "section/4512/line/42/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/42/msg_text",
+    "ja": "どういうことじゃ？",
+    "en": "What do you mean?"
+  },
+  {
+    "id": "section/4512/line/43/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/43/msg_text",
+    "ja": "あいつら、アストレア家を狙ってやがる",
+    "en": "They’re going after House Astrea."
+  },
+  {
+    "id": "section/4512/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/44/msg_text",
+    "ja": "なんだって！？",
+    "en": "What?!"
+  },
+  {
+    "id": "section/4512/line/45/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/45/msg_text",
+    "ja": "ラインハルトを助ける理由はねーけど、\n使用人の婆ちゃんたちにはうまい飯食わせても\nらったから、どうしたもんかな……",
+    "en": "I don’t owe Reinhard anything, but the old ladies who look after the place cooked me some good meals. What am I supposed to do about this...?"
+  },
+  {
+    "id": "section/4512/line/46/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/46/msg_text",
+    "ja": "ふん。アストレア家の化け物どもなら、\nあの程度、簡単に打ち払うじゃろうて",
+    "en": "Hmph. With all the monsters in House Astrea, they’ll drive off the likes of that lot easily enough."
+  },
+  {
+    "id": "section/4512/line/47/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/47/msg_text",
+    "ja": "わかってねーな、ロム爺",
+    "en": "You don’t get it, Old Man Rom."
+  },
+  {
+    "id": "section/4512/line/48/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/48/msg_text",
+    "ja": "ラインハルトがいねーとこ狙うってことは、\nあいつがいなきゃどうにかする自信とか\n作戦があるってこったろ？",
+    "en": "If they’re waiting for Reinhard to leave, they must have a plan, or at least think they can pull it off with him out of the way."
+  },
+  {
+    "id": "section/4512/line/49/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/49/msg_text",
+    "ja": "現に、今はアタシに逃げられてんだ。\n何があっても不思議じゃねーよ",
+    "en": "I got out, didn’t I? Anything could happen now."
+  },
+  {
+    "id": "section/4512/line/5/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/5/msg_text",
+    "ja": "人目を避けるためには仕方あるまい",
+    "en": "We have to stay out of sight."
+  },
+  {
+    "id": "section/4512/line/50/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/50/msg_text",
+    "ja": "フェルト……",
+    "en": "Felt..."
+  },
+  {
+    "id": "section/4512/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/51/msg_text",
+    "ja": "フェルト、そんなに奴らが気になるのか？\nおい――",
+    "en": "Felt, do those guys really bother you that much? Look..."
+  },
+  {
+    "id": "section/4512/line/51/option/0/msg_quote",
+    "ja": "今はまずいだろ、さすがに",
+    "en": "This really isn’t a good time."
+  },
+  {
+    "id": "section/4512/line/51/option/0/msg_quote_subject",
+    "ja": "ためらう",
+    "en": "Hesitate"
+  },
+  {
+    "id": "section/4512/line/51/option/1/msg_quote",
+    "ja": "しょうがねぇな。\nそういうことなら、付き合うか……",
+    "en": "Well, all right. If that’s how it is, I’m with you."
+  },
+  {
+    "id": "section/4512/line/51/option/1/msg_quote_subject",
+    "ja": "つき合う",
+    "en": "Go with Felt"
+  },
+  {
+    "id": "section/4512/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/52/msg_text",
+    "ja": "ようやく逃げられたとこだぞ？",
+    "en": "We just got you out of there."
+  },
+  {
+    "id": "section/4512/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/53/msg_text",
+    "ja": "ラインハルトの家のことは\nここを出てから誰かに伝えるとかさ",
+    "en": "We could tell someone about Reinhard’s house once we’re clear, you know."
+  },
+  {
+    "id": "section/4512/line/54/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/54/msg_text",
+    "ja": "そんなまどろっこしいことやってたら、\n間に合わねーだろ",
+    "en": "If we waste time doing all that, we’ll be too late."
+  },
+  {
+    "id": "section/4512/line/55/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/55/msg_text",
+    "ja": "そもそも誰に伝えるってんだよ。\nそれこそ怪しまれるだけじゃねーか",
+    "en": "Who are we gonna tell, anyway? They’ll just think we look suspicious."
+  },
+  {
+    "id": "section/4512/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/56/msg_text",
+    "ja": "それは……だけどよ……",
+    "en": "Well... Yeah, but..."
+  },
+  {
+    "id": "section/4512/line/57/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/57/msg_text",
+    "ja": "じゃあ兄ちゃんはここまででいーよ",
+    "en": "Then this is where you get off, man."
+  },
+  {
+    "id": "section/4512/line/58/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/58/msg_text",
+    "ja": "っていうか兄ちゃん、\n何の役にも立ってねーよな。\nなんのためにここにいんだ？",
+    "en": "Come to think of it, you haven’t been any use at all. Why are you even here?"
+  },
+  {
+    "id": "section/4512/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/59/msg_text",
+    "ja": "見張りしてただろうがよ！\n見張り超大事！\n巻き込まれただけの俺に辛辣すぎねぇ！？",
+    "en": "I kept watch, didn’t I?! Keeping watch is super important! You’re laying it on awfully thick for a guy you dragged into this!"
+  },
+  {
+    "id": "section/4512/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/6/msg_text",
+    "ja": "ま、ロム爺の巨体があれば\n向こうから仕掛けてくることはねぇか",
+    "en": "Well, with someone as huge as Old Man Rom around, they’re not about to start anything."
+  },
+  {
+    "id": "section/4512/line/60/msg_text",
+    "ja": "小窓から中をよく見れば、中には\nリーダーのボッシュと、手下が二、三人。\nさらには――",
+    "en": "A closer look through the little window showed Bosch, the leader, and two or three of his men. And there was something else..."
+  },
+  {
+    "id": "section/4512/line/61/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/61/msg_text",
+    "ja": "なんだよ、ありゃ！？",
+    "en": "What the hell is that?!"
+  },
+  {
+    "id": "section/4512/line/62/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/62/msg_text",
+    "ja": "火の魔石……それも尋常な量ではないぞ",
+    "en": "Fire magic stones... And an extraordinary quantity of them."
+  },
+  {
+    "id": "section/4512/line/63/msg_text",
+    "ja": "爆薬としても使われる火の魔石が\nうず高く積まれていたのだ。",
+    "en": "Piled high were fire magic stones, which could also be used as explosives."
+  },
+  {
+    "id": "section/4512/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/64/msg_text",
+    "ja": "あいつら、何をする気なんだよ",
+    "en": "What are they planning to do?"
+  },
+  {
+    "id": "section/4512/line/65/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/65/msg_text",
+    "ja": "作戦開始だ……\nシラー、おめえわかってんのか？",
+    "en": "Time to get started... Schiller, you know what we’re doing?"
+  },
+  {
+    "id": "section/4512/line/66/msg_character",
+    "ja": "シラー",
+    "en": "Schiller"
+  },
+  {
+    "id": "section/4512/line/66/msg_text",
+    "ja": "お、俺、難しいことわかんないんだな。\nけど……あの『ダンナ』が言ってんなら\n間違いないんだな？　な？",
+    "en": "I-I don’t get the tricky stuff, yeah. But if the gentleman says it’s right, it’s right, yeah? Yeah?"
+  },
+  {
+    "id": "section/4512/line/67/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/67/msg_text",
+    "ja": "――穏やかじゃねーな。\nあいつら、何企んでやがんだよ",
+    "en": "...This doesn’t sound good. What are those guys up to?"
+  },
+  {
+    "id": "section/4512/line/68/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/68/msg_text",
+    "ja": "あんまり頭は良さそうではないが、\nだからこそ無茶なこともしそうじゃな",
+    "en": "They don’t look especially bright, which is precisely why they might try something reckless."
+  },
+  {
+    "id": "section/4512/line/69/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/69/msg_text",
+    "ja": "強盗にしちゃ、大掛かり過ぎねーか？",
+    "en": "Doesn’t this seem like an awful lot of trouble for a robbery?"
+  },
+  {
+    "id": "section/4512/line/7/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/7/msg_text",
+    "ja": "へっ、この匂いに、この光景。\nやっぱこっちの方が落ち着くぜ",
+    "en": "Heh. That smell. These streets. This is where I feel at home."
+  },
+  {
+    "id": "section/4512/line/70/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/70/msg_text",
+    "ja": "いいか、おめえら……",
+    "en": "All right, you lot. Listen up."
+  },
+  {
+    "id": "section/4512/line/71/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/71/msg_text",
+    "ja": "計画通り、今から――貴族街に火を放つ！",
+    "en": "We’re setting the nobles’ quarter on fire. Just like we planned!"
+  },
+  {
+    "id": "section/4512/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/72/msg_text",
+    "ja": "――なんだって！？",
+    "en": "They’re doing what?!"
+  },
+  {
+    "id": "section/4512/line/73/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/73/msg_text",
+    "ja": "狙いはラインハルトの家じゃねーのかよ！？",
+    "en": "Weren’t they after Reinhard’s house?!"
+  },
+  {
+    "id": "section/4512/line/74/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/74/msg_text",
+    "ja": "しっ、声が大きいぞ",
+    "en": "Shh. Keep your voice down."
+  },
+  {
+    "id": "section/4512/line/75/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/75/msg_text",
+    "ja": "……何のつもりだよ、あいつら",
+    "en": "...What the hell are they thinking?"
+  },
+  {
+    "id": "section/4512/line/76/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/76/msg_text",
+    "ja": "いいか、地図のこのあたりだ。\n間違えんなよ",
+    "en": "Right about here on the map. Make sure you get it right."
+  },
+  {
+    "id": "section/4512/line/77/msg_character",
+    "ja": "シラー",
+    "en": "Schiller"
+  },
+  {
+    "id": "section/4512/line/77/msg_text",
+    "ja": "ひ、人が大勢死ぬけど……\n仕方ないんだな？　な？",
+    "en": "L-Lots of people will die... We got no choice, yeah? Yeah?"
+  },
+  {
+    "id": "section/4512/line/78/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/78/msg_text",
+    "ja": "そうだ。これがセイジっつうもんだ。\nこの国のためなんだよ",
+    "en": "Right. That’s politics. It’s for the good of the country."
+  },
+  {
+    "id": "section/4512/line/79/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/79/msg_text",
+    "ja": "ぬぅ……国家転覆を狙う過激派か",
+    "en": "Ngh... Extremists trying to bring down the government."
+  },
+  {
+    "id": "section/4512/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/8/msg_text",
+    "ja": "正直、脱走なんて大げさだと思ったけど、\n俺もお前はこっちの景色にいる方が\n似合うし、落ち着くって思うぜ",
+    "en": "Honestly, I thought breaking out was a little dramatic. But yeah, you fit in better here. I feel more at ease seeing you here, too."
+  },
+  {
+    "id": "section/4512/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/80/msg_text",
+    "ja": "テロリストってやつか。\nこっちの世界にもいんのかよ",
+    "en": "Terrorists, huh? They have those in this world, too?"
+  },
+  {
+    "id": "section/4512/line/81/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/81/msg_text",
+    "ja": "しかもあいつらが言ってるのって、\nラインハルトの屋敷の近くじゃねーか",
+    "en": "And the place they’re talking about is near Reinhard’s estate."
+  },
+  {
+    "id": "section/4512/line/82/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/82/msg_text",
+    "ja": "その隙に、例の的をかっさらう！\nいいか、おめえら！？",
+    "en": "While they’re distracted, we grab the target! Everyone clear?"
+  },
+  {
+    "id": "section/4512/line/83/msg_character",
+    "ja": "ボッシュ",
+    "en": "Bosch"
+  },
+  {
+    "id": "section/4512/line/83/msg_text",
+    "ja": "俺たち『王都のサソリ団』が、\nこの国を変えるんだよ！",
+    "en": "We, the Scorpions of the Capital, are gonna change this country!"
+  },
+  {
+    "id": "section/4512/line/84/msg_character",
+    "ja": "手下たち",
+    "en": "Lackeys"
+  },
+  {
+    "id": "section/4512/line/84/msg_text",
+    "ja": "おう！",
+    "en": "Yeah!"
+  },
+  {
+    "id": "section/4512/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/85/msg_text",
+    "ja": "本気みてぇだな……どうする？",
+    "en": "They sound serious... What do we do?"
+  },
+  {
+    "id": "section/4512/line/85/option/0/msg_quote",
+    "ja": "こうなると俺たちだけじゃ荷が重いぜ。\nここはいったん引いて、通報するか？",
+    "en": "This is more than we can handle. Should we back off for now and tell the guards?"
+  },
+  {
+    "id": "section/4512/line/85/option/0/msg_quote_subject",
+    "ja": "通報する？",
+    "en": "Tell the guards?"
+  },
+  {
+    "id": "section/4512/line/85/option/1/msg_quote",
+    "ja": "俺らであいつらを倒して、街を守るか？",
+    "en": "Do we take these guys down ourselves and protect the city?"
+  },
+  {
+    "id": "section/4512/line/85/option/1/msg_quote_subject",
+    "ja": "戦う？",
+    "en": "Fight them?"
+  },
+  {
+    "id": "section/4512/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/86/msg_text",
+    "ja": "王都には今、エミリアもいるし、\n他にも世話になった連中がいる。\n早く通報しないと大惨事だ――",
+    "en": "Emilia’s in the capital, and there are other people here who’ve helped me. If we don’t tell the guards fast, it’ll be a disaster..."
+  },
+  {
+    "id": "section/4512/line/87/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/87/msg_text",
+    "ja": "なに日和ってんだよ、兄ちゃん",
+    "en": "Why’re you chickening out, man?"
+  },
+  {
+    "id": "section/4512/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/88/msg_text",
+    "ja": "日和ってるって、どういうことだよ？",
+    "en": "What do you mean, “chickening out”?"
+  },
+  {
+    "id": "section/4512/line/89/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/89/msg_text",
+    "ja": "衛兵が駆け付ける間に、連中が\n散り散りになったら手に負えねーだろ。\nここで、アタシらがやるしかねーよ",
+    "en": "What if they scatter before the guards come? Then we can’t do a thing about it. We have to do something right here, ourselves."
+  },
+  {
+    "id": "section/4512/line/9/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/9/msg_text",
+    "ja": "だよな！　兄ちゃんもそう思うよな！",
+    "en": "Right?! You get it, man!"
+  },
+  {
+    "id": "section/4512/line/90/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/90/msg_text",
+    "ja": "正面からやり合う気かよ！？",
+    "en": "You want to take them head-on?!"
+  },
+  {
+    "id": "section/4512/line/91/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/4512/line/91/msg_text",
+    "ja": "そんなわけねーだろ。連中の準備が整う前に\nさっさと火の魔石を盗むなりなんなり\nすりゃいいだけだ",
+    "en": "Of course not. We just have to swipe the fire magic stones or something before they’re ready to go."
+  },
+  {
+    "id": "section/4512/line/92/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/92/msg_text",
+    "ja": "そういうことじゃな",
+    "en": "Exactly."
+  },
+  {
+    "id": "section/4512/line/93/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/93/msg_text",
+    "ja": "それって俺、戦力に入れてねぇか？\n自慢じゃねぇけど一切期待するなよ？",
+    "en": "Are you counting me as part of your fighting force? It’s nothing to brag about, but you shouldn’t count on me at all."
+  },
+  {
+    "id": "section/4512/line/94/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/94/msg_text",
+    "ja": "行動は迅速に、じゃ。\n衛兵に通報して、ラインハルトの奴に\n気取られるのも避けねばならんしな",
+    "en": "We have to act quickly. If we go to the guards, Reinhard will catch wind of it as well."
+  },
+  {
+    "id": "section/4512/line/95/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/95/msg_text",
+    "ja": "……そうだった。\n通報できねぇ事情もあるんだっけか",
+    "en": "...Oh, right. We’ve got our own reasons to keep quiet."
+  },
+  {
+    "id": "section/4512/line/96/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/96/msg_text",
+    "ja": "そうじゃ。フェルトをまたアストレア家へ\n戻すわけにはいかんのでな",
+    "en": "Aye. We can’t have Felt sent back to House Astrea."
+  },
+  {
+    "id": "section/4512/line/97/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/97/msg_text",
+    "ja": "相手の人数も少ない。\n儂らでやった方が早いのは確かじゃな",
+    "en": "I don’t see many of them. We can certainly move faster ourselves."
+  },
+  {
+    "id": "section/4512/line/98/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/4512/line/98/msg_text",
+    "ja": "まず、問題は火の魔石と連中を\nどうやって引き離すか、じゃが――",
+    "en": "First we need to figure out how to get them away from the fire magic stones..."
+  },
+  {
+    "id": "section/4512/line/99/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4512/line/99/msg_text",
+    "ja": "――って、フェルトはどこいったんだ？",
+    "en": "Wait, where’d Felt go?"
+  },
+  {
+    "id": "section/4512/scene/5030/name",
+    "ja": "三重奏",
+    "en": "Trio"
+  },
+  {
+    "id": "section/4512/scene/5030/route",
+    "ja": "IFルート：フェルト",
+    "en": "IF Route: Felt"
+  }
+]

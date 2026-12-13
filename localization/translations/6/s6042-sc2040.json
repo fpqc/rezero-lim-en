@@ -1,0 +1,1937 @@
+[
+  {
+    "id": "section/6042/line/105/msg_text",
+    "ja": "――単独行動をするフェリスに胸騒ぎを覚え\nたスバルは、彼を追うことにしたが……",
+    "en": "Uneasy about Ferris setting off on his own, Subaru decides to follow him."
+  },
+  {
+    "id": "section/6042/line/106/msg_text",
+    "ja": "――ビシトーの街・夜",
+    "en": "—Bichito. Night."
+  },
+  {
+    "id": "section/6042/line/107/msg_character",
+    "ja": "チンピラ",
+    "en": "Thug"
+  },
+  {
+    "id": "section/6042/line/107/msg_text",
+    "ja": "ヘヘヘ……兄ちゃん、\nけっこうきれいな顔してるじゃねえか",
+    "en": "Hehehe… You’ve got a pretty face on you, pal."
+  },
+  {
+    "id": "section/6042/line/108/msg_character",
+    "ja": "連れのチンピラ",
+    "en": "Other Thug"
+  },
+  {
+    "id": "section/6042/line/108/msg_text",
+    "ja": "ちょっと割のいい仕事を\n紹介できるけど、どぅ？",
+    "en": "We could put you onto a nice little job that pays well. Interested?"
+  },
+  {
+    "id": "section/6042/line/109/msg_text",
+    "ja": "宿へ向かうフェリスの行く手を、\n二人のガラの悪い男が遮った。",
+    "en": "Two rough men blocked Ferris’s path to the inn."
+  },
+  {
+    "id": "section/6042/line/110/msg_character",
+    "ja": "チンピラ",
+    "en": "Thug"
+  },
+  {
+    "id": "section/6042/line/110/msg_text",
+    "ja": "おっと、無視していこうとすんなよ。\nこっちも色々と都合があってな",
+    "en": "Whoa, don’t just walk past us. We’ve got our own situation to think about."
+  },
+  {
+    "id": "section/6042/line/111/msg_character",
+    "ja": "チンピラ",
+    "en": "Thug"
+  },
+  {
+    "id": "section/6042/line/111/msg_text",
+    "ja": "ったく、あの黒女がおかしなことを\nしでかさなきゃ、こんなに急いで街を離れる\n必要もなかったんだが……",
+    "en": "Damn that woman in black. If she hadn’t stirred things up, we wouldn’t have to leave town in such a damn hurry."
+  },
+  {
+    "id": "section/6042/line/112/msg_character",
+    "ja": "連れのチンピラ",
+    "en": "Other Thug"
+  },
+  {
+    "id": "section/6042/line/112/msg_text",
+    "ja": "兄貴、こいつ\n本当に女なんじゃないっすか？",
+    "en": "Hey, boss. What if this one really is a woman?"
+  },
+  {
+    "id": "section/6042/line/113/msg_character",
+    "ja": "チンピラ",
+    "en": "Thug"
+  },
+  {
+    "id": "section/6042/line/113/msg_text",
+    "ja": "女の一人旅は危ねえからって、\n男装するのはよくあることよ",
+    "en": "It’s dangerous for a woman to travel alone. Plenty of them dress up as men."
+  },
+  {
+    "id": "section/6042/line/114/msg_character",
+    "ja": "チンピラ",
+    "en": "Thug"
+  },
+  {
+    "id": "section/6042/line/114/msg_text",
+    "ja": "どっちにしろ需要はあるんだ。\n確認は後回しで構わねえ",
+    "en": "There’s a market either way. We can check later."
+  },
+  {
+    "id": "section/6042/line/115/msg_character",
+    "ja": "連れのチンピラ",
+    "en": "Other Thug"
+  },
+  {
+    "id": "section/6042/line/115/msg_text",
+    "ja": "こっちにきな――！",
+    "en": "Come here—"
+  },
+  {
+    "id": "section/6042/line/116/msg_text",
+    "ja": "そのとき、フェリスの背後から\n飛び出してきた影がチンピラの腕を阻んだ。",
+    "en": "Just then, a figure darted out from behind Ferris and stopped the thug’s arm."
+  },
+  {
+    "id": "section/6042/line/117/msg_character",
+    "ja": "連れのチンピラ",
+    "en": "Other Thug"
+  },
+  {
+    "id": "section/6042/line/117/msg_text",
+    "ja": "な、なんだてめえは！？",
+    "en": "Wh-who the hell are you?!"
+  },
+  {
+    "id": "section/6042/line/117/option/0/msg_quote",
+    "ja": "こいつの連れだよ",
+    "en": "I’m with him."
+  },
+  {
+    "id": "section/6042/line/117/option/0/msg_quote_subject",
+    "ja": "答える",
+    "en": "Answer"
+  },
+  {
+    "id": "section/6042/line/117/option/1/msg_quote",
+    "ja": "こいつはやめとけ。\n中身は見た目ほど可愛らしくねぇからな",
+    "en": "Leave this one alone. He’s not half as cute on the inside as he looks."
+  },
+  {
+    "id": "section/6042/line/117/option/1/msg_quote_subject",
+    "ja": "助言する",
+    "en": "Warn them off"
+  },
+  {
+    "id": "section/6042/line/118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/118/msg_text",
+    "ja": "いってぇ！\nなんで助太刀にきたのに\n後ろから蹴られてるんだよ！",
+    "en": "Ow! I came to help you. Why’d you kick me from behind?!"
+  },
+  {
+    "id": "section/6042/line/119/msg_character",
+    "ja": "チンピラ",
+    "en": "Thug"
+  },
+  {
+    "id": "section/6042/line/119/msg_text",
+    "ja": "くっ！\n悪ぃな、こっちも尻に火がついてるんだよ",
+    "en": "Tch! Sorry, pal, but we’re in a tight spot ourselves."
+  },
+  {
+    "id": "section/6042/line/120/msg_character",
+    "ja": "連れのチンピラ",
+    "en": "Other Thug"
+  },
+  {
+    "id": "section/6042/line/120/msg_text",
+    "ja": "助っ人が一人増えたくらいで、\n金づるを手放すか！",
+    "en": "You think we’ll let our payday go just because someone showed up to help?!"
+  },
+  {
+    "id": "section/6042/line/121/msg_text",
+    "ja": "チンピラはナイフを抜いて正面に構えると、\nスバルめがけて突っ込んできた。",
+    "en": "The thug drew a knife, held it in front of him, and charged Subaru."
+  },
+  {
+    "id": "section/6042/line/12118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/12118/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/122/msg_character",
+    "ja": "連れのチンピラ",
+    "en": "Other Thug"
+  },
+  {
+    "id": "section/6042/line/122/msg_text",
+    "ja": "おらぁっ！",
+    "en": "Raaah!"
+  },
+  {
+    "id": "section/6042/line/123/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/123/msg_text",
+    "ja": "――ちっ！\n騒ぎは起こしたくねぇんだけどな",
+    "en": "—Tch! I wasn’t trying to make a scene."
+  },
+  {
+    "id": "section/6042/line/124/msg_text",
+    "ja": "スバルは素速く身をかわして、\n通り過ぎざまに相手の足首を蹴り上げた。",
+    "en": "Subaru dodged swiftly and caught the thug’s ankle with a kick as he passed."
+  },
+  {
+    "id": "section/6042/line/125/msg_character",
+    "ja": "連れのチンピラ",
+    "en": "Other Thug"
+  },
+  {
+    "id": "section/6042/line/125/msg_text",
+    "ja": "うぐぁあっ！？",
+    "en": "Gwaaah?!"
+  },
+  {
+    "id": "section/6042/line/126/msg_text",
+    "ja": "スバルはもう一人の兄貴分の方を\n探したが、すでに視界の外にいる。",
+    "en": "Subaru looked for the older thug, the one who seemed to be in charge, but he’d already vanished from sight."
+  },
+  {
+    "id": "section/6042/line/127/msg_text",
+    "ja": "まさか、フェリスを人質に――？",
+    "en": "Could he be going for Ferris?"
+  },
+  {
+    "id": "section/6042/line/128/msg_text",
+    "ja": "そう思った矢先、背後から伸びてきた\n太い腕がスバルを羽交い締めにした。",
+    "en": "Just as Subaru thought that, a pair of thick arms reached from behind and pinned his arms back."
+  },
+  {
+    "id": "section/6042/line/129/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/129/msg_text",
+    "ja": "てめぇっ、後ろに……！",
+    "en": "You bastard! Behind me…!"
+  },
+  {
+    "id": "section/6042/line/130/msg_character",
+    "ja": "連れのチンピラ",
+    "en": "Other Thug"
+  },
+  {
+    "id": "section/6042/line/130/msg_text",
+    "ja": "よくもやってくれやがったな",
+    "en": "You’ll pay for that."
+  },
+  {
+    "id": "section/6042/line/131/msg_text",
+    "ja": "最初に転倒した弟分が、\n身動きの取れないスバルに対して\nナイフを突きつける。",
+    "en": "The younger one who’d fallen first leveled a knife at Subaru, who couldn’t move."
+  },
+  {
+    "id": "section/6042/line/132/msg_text",
+    "ja": "スバルは、とっさにフェリスの方を見た。\n彼は、今にもどこかにいってしまいそうな、\n気のない表情をしている。",
+    "en": "Subaru shot a look at Ferris. He looked so thoroughly uninterested he might walk off any moment."
+  },
+  {
+    "id": "section/6042/line/133/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/133/msg_text",
+    "ja": "ちょっとでも期待した俺が馬鹿だったよ！",
+    "en": "I was an idiot to expect anything out of you!"
+  },
+  {
+    "id": "section/6042/line/134/msg_character",
+    "ja": "連れのチンピラ",
+    "en": "Other Thug"
+  },
+  {
+    "id": "section/6042/line/134/msg_text",
+    "ja": "何言ってやがる！",
+    "en": "What are you going on about?!"
+  },
+  {
+    "id": "section/6042/line/135/msg_text",
+    "ja": "スバルは突き出されたナイフを\n頭を動かして紙一重で回避する。",
+    "en": "Subaru jerked his head aside, narrowly dodging the thrust."
+  },
+  {
+    "id": "section/6042/line/136/msg_text",
+    "ja": "頬に赤い筋が走り、\n赤い血が地面に飛び散った。",
+    "en": "A red line opened on his cheek and droplets hit the ground."
+  },
+  {
+    "id": "section/6042/line/137/msg_character",
+    "ja": "連れのチンピラ",
+    "en": "Other Thug"
+  },
+  {
+    "id": "section/6042/line/137/msg_text",
+    "ja": "ちっ！",
+    "en": "Tch!"
+  },
+  {
+    "id": "section/6042/line/138/msg_character",
+    "ja": "チンピラ",
+    "en": "Thug"
+  },
+  {
+    "id": "section/6042/line/138/msg_text",
+    "ja": "馬鹿野郎！　後ろに俺がいるんだぞ！\n腹狙え腹！",
+    "en": "You idiot! I’m right behind him! Go for his belly!"
+  },
+  {
+    "id": "section/6042/line/139/msg_character",
+    "ja": "連れのチンピラ",
+    "en": "Other Thug"
+  },
+  {
+    "id": "section/6042/line/139/msg_text",
+    "ja": "おおおっ！",
+    "en": "Raaah!"
+  },
+  {
+    "id": "section/6042/line/140/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/140/msg_text",
+    "ja": "なめんじゃねぇぞ、三下がぁっ！",
+    "en": "Don’t look down on me, you little shit!"
+  },
+  {
+    "id": "section/6042/line/141/msg_text",
+    "ja": "羽交い締めにされたスバルは、\n弟分が突っ込んでくるのに合わせて\n鋭い蹴りを見舞った。",
+    "en": "His arms still pinned, Subaru drove a sharp kick at the younger man as he came at him."
+  },
+  {
+    "id": "section/6042/line/142/msg_character",
+    "ja": "連れのチンピラ",
+    "en": "Other Thug"
+  },
+  {
+    "id": "section/6042/line/142/msg_text",
+    "ja": "がぁっ！",
+    "en": "Gah!"
+  },
+  {
+    "id": "section/6042/line/143/msg_text",
+    "ja": "スバルのつま先はナイフを握った\n腕ごと相手の顎を捉えて、\nそのまま意識を刈り取った。",
+    "en": "The toe of Subaru’s boot caught the knife arm and the man’s jaw in one hit, knocking him cold."
+  },
+  {
+    "id": "section/6042/line/144/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/144/msg_text",
+    "ja": "次は、てめぇの番だ！",
+    "en": "Your turn!"
+  },
+  {
+    "id": "section/6042/line/145/msg_text",
+    "ja": "羽交い締めにしたチンピラに\n頭突きを喰らわせ、怯んだところを\nたたらを踏むように投げ飛ばす。",
+    "en": "Subaru headbutted the man holding him, then threw him off as he reeled."
+  },
+  {
+    "id": "section/6042/line/146/msg_character",
+    "ja": "チンピラ",
+    "en": "Thug"
+  },
+  {
+    "id": "section/6042/line/146/msg_text",
+    "ja": "がぁっ――",
+    "en": "Gah—"
+  },
+  {
+    "id": "section/6042/line/147/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/147/msg_text",
+    "ja": "トドメだ",
+    "en": "Time to finish it."
+  },
+  {
+    "id": "section/6042/line/148/msg_text",
+    "ja": "倒れた敵のみぞおちに肘鉄を落として、\n気を失わせる。",
+    "en": "He dropped an elbow into the fallen man’s solar plexus, and the man blacked out."
+  },
+  {
+    "id": "section/6042/line/149/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/149/msg_text",
+    "ja": "――腹を狙ったのは失敗だったな。\nいざってときのために、\nシミュレーションしてんだよ",
+    "en": "—Going for the belly was a mistake. I practice for exactly that kind of thing."
+  },
+  {
+    "id": "section/6042/line/150/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/150/msg_text",
+    "ja": "まぁ、あいつを前にしたら、\n意味ねぇだろうけどな……",
+    "en": "Not that it’ll do me much good against him…"
+  },
+  {
+    "id": "section/6042/line/151/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/151/msg_text",
+    "ja": "なんだよ？",
+    "en": "What?"
+  },
+  {
+    "id": "section/6042/line/152/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/152/msg_text",
+    "ja": "別に？\nただ、はしゃぎ過ぎちゃったかもネ",
+    "en": "Nothing. You might have had a little too much fun."
+  },
+  {
+    "id": "section/6042/line/15234/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/6042/line/15234/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/153/msg_text",
+    "ja": "フェリスの指摘する通り、\n騒ぎを聞きつけた野次馬が\nこちらに視線を向けていた。",
+    "en": "Sure enough, people who’d heard the commotion were watching them now."
+  },
+  {
+    "id": "section/6042/line/155/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/155/msg_text",
+    "ja": "やべ。\n騎士とか呼ばれたら面倒だし、\nちょっと逃げるぞ",
+    "en": "Shit. If someone calls the knights, it’ll be a pain. We’re getting out of here."
+  },
+  {
+    "id": "section/6042/line/156/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/156/msg_text",
+    "ja": "なんで私まで！",
+    "en": "Why do I have to come?!"
+  },
+  {
+    "id": "section/6042/line/157/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/157/msg_text",
+    "ja": "まっすぐ宿にいったら、\nどこの誰なのかバレちまう\nかもしれないだろうが！",
+    "en": "If we go straight to the inn, somebody could find out who we are!"
+  },
+  {
+    "id": "section/6042/line/158/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/158/msg_text",
+    "ja": "いくぞ！",
+    "en": "Come on!"
+  },
+  {
+    "id": "section/6042/line/159/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/159/msg_text",
+    "ja": "はぁ……スバルくんが\nきたせいで、とんだ災難だよ",
+    "en": "Sigh… What a mess you’ve dragged me into, Subaru."
+  },
+  {
+    "id": "section/6042/line/160/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/160/msg_text",
+    "ja": "助けに入らなかったら、\nお前が面倒な目に遭ってたろ",
+    "en": "If I hadn’t stepped in, you’d have been in trouble."
+  },
+  {
+    "id": "section/6042/line/161/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/161/msg_text",
+    "ja": "あれぐらい、私だったら\nもっと静かに処理できてたし",
+    "en": "I could’ve dealt with that lot a lot more quietly."
+  },
+  {
+    "id": "section/6042/line/162/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/162/msg_text",
+    "ja": "――ったく",
+    "en": "—Sheesh."
+  },
+  {
+    "id": "section/6042/line/163/msg_text",
+    "ja": "――ビシトーの裏通り・夜",
+    "en": "—A side street in Bichito. Night."
+  },
+  {
+    "id": "section/6042/line/164/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/164/msg_text",
+    "ja": "……ここまでくりゃ大丈夫か",
+    "en": "…We should be all right here."
+  },
+  {
+    "id": "section/6042/line/165/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/165/msg_text",
+    "ja": "結構入り組んだ場所まで\nきちゃったけど\nここがどこだかわかってるの？",
+    "en": "We took quite a few turns. Do you know where we are?"
+  },
+  {
+    "id": "section/6042/line/166/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/166/msg_text",
+    "ja": "安心しろ。ビシトーには何度か\nきてるから、土地勘はある",
+    "en": "Relax. I’ve been to Bichito a few times. I know my way around."
+  },
+  {
+    "id": "section/6042/line/167/msg_text",
+    "ja": "スバルは汗を拭おうとして、\n顎を伝うヌルリとした感触に気付く。",
+    "en": "Subaru went to wipe his sweat and felt something slippery run down his chin."
+  },
+  {
+    "id": "section/6042/line/168/msg_text",
+    "ja": "先の小競り合いで頬に負った傷から、\n流れ出た血だった。",
+    "en": "Blood from the cut he’d taken across his cheek in the fight."
+  },
+  {
+    "id": "section/6042/line/169/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/169/msg_text",
+    "ja": "思いのほか、ざっくりいかれてたのか……",
+    "en": "I guess he got me deeper than I thought…"
+  },
+  {
+    "id": "section/6042/line/170/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/170/msg_text",
+    "ja": "はぁ、しょうがないネ",
+    "en": "Sigh. I guess I’d better."
+  },
+  {
+    "id": "section/6042/line/171/msg_text",
+    "ja": "フェリスの治癒魔法は、\n瞬く間にスバルの頬の傷を塞いだ。",
+    "en": "Ferris’s healing magic closed the wound in an instant."
+  },
+  {
+    "id": "section/6042/line/172/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/172/msg_text",
+    "ja": "これで、さっきのことは\n本当に貸し借りなしだよ",
+    "en": "There. Now we really are even for earlier."
+  },
+  {
+    "id": "section/6042/line/173/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/173/msg_text",
+    "ja": "あんなので、私にしてる仕打ちの償いを\nしている気になられても迷惑だからネ",
+    "en": "I don’t want you thinking that little stunt makes up for what you’ve done to me."
+  },
+  {
+    "id": "section/6042/line/174/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/174/msg_text",
+    "ja": "そんなつもりなんてねぇよ",
+    "en": "That wasn’t what I meant to do."
+  },
+  {
+    "id": "section/6042/line/175/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/175/msg_text",
+    "ja": "にしても、相変わらず大した腕だな",
+    "en": "You’re as good as ever, though."
+  },
+  {
+    "id": "section/6042/line/176/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/176/msg_text",
+    "ja": "おだてても何も出ないよ",
+    "en": "Flattery won’t get you anything."
+  },
+  {
+    "id": "section/6042/line/17653/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/17653/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/177/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/177/msg_text",
+    "ja": "ちょっとは素直に受け取れって。\n普通に感心してるだけだよ",
+    "en": "Just take the compliment. I’m genuinely impressed."
+  },
+  {
+    "id": "section/6042/line/178/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/178/msg_text",
+    "ja": "お前以外にも治癒術師の知り合いは\nいるけど、どいつもこいつも\nお前の足元にも及ばないのは事実だ",
+    "en": "I know other healers, but none of them comes even close to you. That’s a fact."
+  },
+  {
+    "id": "section/6042/line/179/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/179/msg_text",
+    "ja": "だから、お前を選んだ",
+    "en": "That’s why I chose you."
+  },
+  {
+    "id": "section/6042/line/180/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/180/msg_text",
+    "ja": "だったら、こんな力なくてもよかった",
+    "en": "Then I wish I’d never had this power."
+  },
+  {
+    "id": "section/6042/line/181/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/181/msg_text",
+    "ja": "――とは、思えないんだよネ",
+    "en": "—Except I don’t actually feel that way."
+  },
+  {
+    "id": "section/6042/line/182/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/182/msg_text",
+    "ja": "治せるのは、体の傷だけ。\n記憶を元に戻したりすることもできない\n不完全な力だけど",
+    "en": "All it can do is heal wounds. It can’t bring memories back. It can only do so much, but…"
+  },
+  {
+    "id": "section/6042/line/183/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/183/msg_text",
+    "ja": "私はどこかで、\nこの力を誇りに思ってる",
+    "en": "Some part of me is proud of it."
+  },
+  {
+    "id": "section/6042/line/184/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/184/msg_text",
+    "ja": "人を傷つけるよりも\n癒やすことの方が大事なのを知ってる",
+    "en": "I know that healing people matters more than hurting them."
+  },
+  {
+    "id": "section/6042/line/185/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/185/msg_text",
+    "ja": "だったら、俺にもっと優しくしても\nいいんじゃないか、とか思ったでしょ？",
+    "en": "And now you’re thinking, “Then couldn’t you be a little nicer to me?”"
+  },
+  {
+    "id": "section/6042/line/186/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/186/msg_text",
+    "ja": "――思っても言わねぇよ",
+    "en": "—Even if I thought it, I wouldn’t say it."
+  },
+  {
+    "id": "section/6042/line/187/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/187/msg_text",
+    "ja": "それ、言っちゃったら同じじゃない？",
+    "en": "By saying that, didn’t you just say it anyway?"
+  },
+  {
+    "id": "section/6042/line/188/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/188/msg_text",
+    "ja": "聞かれたら、そう言うしかねぇだろ",
+    "en": "If you ask me, what else am I supposed to say?"
+  },
+  {
+    "id": "section/6042/line/189/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/189/msg_text",
+    "ja": "――思い出した",
+    "en": "—I remember now."
+  },
+  {
+    "id": "section/6042/line/190/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/190/msg_text",
+    "ja": "ん？",
+    "en": "Hmm?"
+  },
+  {
+    "id": "section/6042/line/191/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/191/msg_text",
+    "ja": "十年前、お前と再会したときのこと",
+    "en": "When we ran into each other again ten years ago."
+  },
+  {
+    "id": "section/6042/line/192/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/192/msg_text",
+    "ja": "ああ、あの……魔女教徒とやり合ったって、\nお腹に三つも穴を空けたまま\n地面を這いずりながら現れたときのことネ",
+    "en": "Oh, that… You crawled in with three holes in your belly and said you’d fought some Witch Cultists."
+  },
+  {
+    "id": "section/6042/line/193/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/193/msg_text",
+    "ja": "――そう、そのときのことだよ",
+    "en": "—Yeah. That’s the time I mean."
+  },
+  {
+    "id": "section/6042/line/194/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/194/msg_text",
+    "ja": "スバルくんに言われるまで、\n私は誰だかわからなくて――",
+    "en": "I didn’t know who you were until you told me, Subaru…"
+  },
+  {
+    "id": "section/6042/line/195/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/195/msg_text",
+    "ja": "――老けたネ、スバルくん",
+    "en": "—You’ve gotten old, Subaru."
+  },
+  {
+    "id": "section/6042/line/196/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/196/msg_text",
+    "ja": "お前が変わらなさすぎなんだっつの。\nそいつも治癒魔法の一環なんだっけか？",
+    "en": "You’re the one who hasn’t changed enough. Is that more healing magic?"
+  },
+  {
+    "id": "section/6042/line/197/msg_text",
+    "ja": "フェリスは、答えない。",
+    "en": "Ferris didn’t answer."
+  },
+  {
+    "id": "section/6042/line/198/msg_text",
+    "ja": "しかし、記憶を失っている彼が、\n魔法を使ってでも二十年前の姿を止めようと\nしているのは、一種の抵抗であろう。",
+    "en": "But for a man who’d lost his memories, using magic to cling to how he’d looked twenty years earlier was its own kind of resistance."
+  },
+  {
+    "id": "section/6042/line/199/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/199/msg_text",
+    "ja": "俺、嬉しかった気がするんだ。\nお前が治療院をやってるって知って",
+    "en": "I think I was happy when I found out you were running a clinic."
+  },
+  {
+    "id": "section/6042/line/200/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/200/msg_text",
+    "ja": "――なんで？",
+    "en": "—Why?"
+  },
+  {
+    "id": "section/6042/line/201/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/201/msg_text",
+    "ja": "なんでだろう……",
+    "en": "I wonder why…"
+  },
+  {
+    "id": "section/6042/line/202/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/202/msg_text",
+    "ja": "十年前にもお前に世話になってて、\nそれで――",
+    "en": "You helped me ten years ago, too. And then…"
+  },
+  {
+    "id": "section/6042/line/203/msg_text",
+    "ja": "――当時のことを、思い出したから？",
+    "en": "Was it because it reminded him of those days?"
+  },
+  {
+    "id": "section/6042/line/204/msg_text",
+    "ja": "頭によぎる考えをスバルは打ち消す。",
+    "en": "Subaru swept the thought away."
+  },
+  {
+    "id": "section/6042/line/205/msg_text",
+    "ja": "過去のために生きる復讐鬼は、\nそのために、それまでの自身と決別した。",
+    "en": "He lived for the past and the revenge he owed it. He’d cut himself off from his old self to do so."
+  },
+  {
+    "id": "section/6042/line/206/msg_text",
+    "ja": "二十年前を懐かしがる資格など、ない。",
+    "en": "He had no right to be nostalgic about those days twenty years ago."
+  },
+  {
+    "id": "section/6042/line/207/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/207/msg_text",
+    "ja": "平和に治療院の先生をしてたのに",
+    "en": "I was living quietly, running my clinic."
+  },
+  {
+    "id": "section/6042/line/208/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/208/msg_text",
+    "ja": "だったらどうして、\n私を連れ出すようなことをしてくれたのかな",
+    "en": "So why did you have to go and drag me away from it?"
+  },
+  {
+    "id": "section/6042/line/209/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/209/msg_text",
+    "ja": "お前に、\n悪いことしてるとは思ってる",
+    "en": "I know I’m doing you wrong."
+  },
+  {
+    "id": "section/6042/line/210/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/210/msg_text",
+    "ja": "それだけ？\n他に言うことあるんじゃないの？",
+    "en": "That’s it? Don’t you have anything else to say?"
+  },
+  {
+    "id": "section/6042/line/211/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/211/msg_text",
+    "ja": "――今はまだ、ない",
+    "en": "—Nothing yet."
+  },
+  {
+    "id": "section/6042/line/212/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/212/msg_text",
+    "ja": "俺から全てを奪った\nあの男を、殺すまでは……！",
+    "en": "Not until I kill the man who took everything from me…!"
+  },
+  {
+    "id": "section/6042/line/213/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/213/msg_text",
+    "ja": "いいよネ、スバルくんは",
+    "en": "Must be nice to be you, Subaru."
+  },
+  {
+    "id": "section/6042/line/214/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/214/msg_text",
+    "ja": "そうやって自分一人だけ\n悲劇の主人公ぶってればいいんだもの",
+    "en": "You can just go on pretending you’re the only lead in a tragedy."
+  },
+  {
+    "id": "section/6042/line/21495/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/21495/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/215/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/215/msg_text",
+    "ja": "――んだと？",
+    "en": "—What did you say?"
+  },
+  {
+    "id": "section/6042/line/216/msg_text",
+    "ja": "拭うことのできない罪悪感はあった。\nそれでも、その言葉は許容できない。",
+    "en": "He felt guilt he couldn’t erase. Even so, he couldn’t let those words pass."
+  },
+  {
+    "id": "section/6042/line/217/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/217/msg_text",
+    "ja": "俺から全てを奪った？\n全てじゃないでしょ",
+    "en": "He took everything from you? It wasn’t everything."
+  },
+  {
+    "id": "section/6042/line/218/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/218/msg_text",
+    "ja": "大切なものを失ったかもしれないけど、\nスバルくん自身の手で捨てたものも\nたくさんありそうに見えるよ",
+    "en": "You lost something precious, but it looks to me like you threw plenty of things away with your own hands."
+  },
+  {
+    "id": "section/6042/line/219/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/219/msg_text",
+    "ja": "――ッ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/6042/line/220/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/220/msg_text",
+    "ja": "フェリス、やめろ",
+    "en": "Ferris, stop."
+  },
+  {
+    "id": "section/6042/line/221/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/221/msg_text",
+    "ja": "やめてなんかあげないよ。\nスバルくんは一人でこの世の不幸を\n背負ったような顔をしてる",
+    "en": "I won’t stop. You go around looking as if you carry all the misery in the world by yourself."
+  },
+  {
+    "id": "section/6042/line/222/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/222/msg_text",
+    "ja": "そうしてれば、頭の中で飼ってる\nレムちゃんの幻覚が優しくしてくれるもんネ",
+    "en": "And when you do, you get to have that phantom Rem you keep in your head be nice to you."
+  },
+  {
+    "id": "section/6042/line/222/option/0/msg_quote",
+    "ja": "――ッ！",
+    "en": "—!"
+  },
+  {
+    "id": "section/6042/line/222/option/0/msg_quote_subject",
+    "ja": "感情的に",
+    "en": "Give in to anger"
+  },
+  {
+    "id": "section/6042/line/222/option/1/msg_quote",
+    "ja": "――くっ",
+    "en": "—Ngh."
+  },
+  {
+    "id": "section/6042/line/222/option/1/msg_quote_subject",
+    "ja": "理性的に",
+    "en": "Keep your temper"
+  },
+  {
+    "id": "section/6042/line/223/msg_text",
+    "ja": "フェリスの胸ぐらに伸びそうになった右手を\nスバルは握り拳を作って抑え込んだ。",
+    "en": "His right hand nearly went for Ferris’s collar. Subaru clenched it into a fist and held it back."
+  },
+  {
+    "id": "section/6042/line/224/msg_text",
+    "ja": "深呼吸を繰り返し、\n感情的になりかけた自分を落ち着かせる。",
+    "en": "He took deep breaths, one after another, to calm himself before he lost his temper."
+  },
+  {
+    "id": "section/6042/line/225/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/225/msg_text",
+    "ja": "消せるもんなら、消してぇよ",
+    "en": "If I could make her disappear, I would."
+  },
+  {
+    "id": "section/6042/line/226/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/226/msg_text",
+    "ja": "けど、消えてくれねぇんだよ",
+    "en": "But she won’t go away."
+  },
+  {
+    "id": "section/6042/line/227/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/227/msg_text",
+    "ja": "いつもいつも、俺の前に現れては、\n「生きろ」「生きろ」って……",
+    "en": "She keeps appearing in front of me. “Live,” she says. “Live.”"
+  },
+  {
+    "id": "section/6042/line/228/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/228/msg_text",
+    "ja": "俺を、許してくれねぇんだよ！",
+    "en": "She won’t forgive me!"
+  },
+  {
+    "id": "section/6042/line/229/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/229/msg_text",
+    "ja": "声を荒げたかと思ったら今度は泣き落とし？\n私が言ってるのは、そういうところだよ",
+    "en": "First you raise your voice, now you want pity? That’s exactly what I’m talking about."
+  },
+  {
+    "id": "section/6042/line/230/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/230/msg_text",
+    "ja": "――スバルくんが、羨ましいよ。\n私も、幻覚でいいから会ってみたい",
+    "en": "—I envy you, Subaru. I’d take a hallucination if it meant I could see what I lost."
+  },
+  {
+    "id": "section/6042/line/231/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/231/msg_text",
+    "ja": "会う……？　会うで、合ってるのかな？\n私の中にあるはずのものは、\nいったい何だったの？",
+    "en": "See…? Is “see” even the word? What was it that should still be inside me?"
+  },
+  {
+    "id": "section/6042/line/232/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/232/msg_text",
+    "ja": "私には、スバルくんが\n贅沢を言っているようにしか見えないよ",
+    "en": "All I hear from you, Subaru, is someone who doesn’t know how good he has it."
+  },
+  {
+    "id": "section/6042/line/233/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/233/msg_text",
+    "ja": "この何年間かさ、君がボロボロになって\n治療院にやってきて、寝てる間に\n悪夢にうなされるのを見る度に思ってたよ",
+    "en": "For years now, you’ve shown up at my clinic half dead. Every time I watched you suffer in your sleep, I had the same thought."
+  },
+  {
+    "id": "section/6042/line/234/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/234/msg_text",
+    "ja": "見られる悪夢があるだけ、\n報われてるなぁって……",
+    "en": "How lucky you were to have a nightmare you could see."
+  },
+  {
+    "id": "section/6042/line/235/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/235/msg_text",
+    "ja": "そんなスバルくんが本当に、\n嫌いで嫌いでしょうがなかった",
+    "en": "I hated you for that. I hated you so much I couldn’t stand it."
+  },
+  {
+    "id": "section/6042/line/236/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/236/msg_text",
+    "ja": "そして、極めつけは憎い憎い君が、\n私の忘れてることを\n知っているだなんて言い出したこと",
+    "en": "And the worst part was when you, the man I hated, told me you knew what I’d forgotten."
+  },
+  {
+    "id": "section/6042/line/237/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/237/msg_text",
+    "ja": "この世に地獄があるとしたら、\n今まさにここなんだろうって思うよ",
+    "en": "If there’s a hell in this world, I think I must be here in it right now."
+  },
+  {
+    "id": "section/6042/line/238/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/238/msg_text",
+    "ja": "――違う",
+    "en": "—No."
+  },
+  {
+    "id": "section/6042/line/239/msg_text",
+    "ja": "ケタ。",
+    "en": "Heh."
+  },
+  {
+    "id": "section/6042/line/240/msg_text",
+    "ja": "ケタケタケタ、ケタケタケタ。\nケタケタケタ、ケタケタケタ。",
+    "en": "Heh-heh-heh. Heh-heh-heh. Heh-heh-heh. Heh-heh-heh."
+  },
+  {
+    "id": "section/6042/line/241/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6042/line/241/msg_text",
+    "ja": "い、きて",
+    "en": "L-live."
+  },
+  {
+    "id": "section/6042/line/242/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/6042/line/242/msg_text",
+    "ja": "だ、す……きぃ……",
+    "en": "I... l-love... you..."
+  },
+  {
+    "id": "section/6042/line/243/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/243/msg_text",
+    "ja": "地獄は、そんなもんじゃない",
+    "en": "Hell is worse than that."
+  },
+  {
+    "id": "section/6042/line/244/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/244/msg_text",
+    "ja": "これだけ言っても\nそんな風に返してくるなんて、\n本当に、スバルくんはスバルくんだネ",
+    "en": "I tell you all this and that’s what you come back with. You really are Subaru."
+  },
+  {
+    "id": "section/6042/line/245/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/245/msg_text",
+    "ja": "これ、誉めてないよ",
+    "en": "That wasn’t a compliment."
+  },
+  {
+    "id": "section/6042/line/246/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/246/msg_text",
+    "ja": "――んなもん、お互い様だ",
+    "en": "—Same goes for you."
+  },
+  {
+    "id": "section/6042/line/247/msg_text",
+    "ja": "無力感を抱えながらもがき続ける二人は、\n共通する部分をお互いに\n認め合うこともできたかもしれない。",
+    "en": "Both of them were struggling through their helplessness. Perhaps they could have recognized the things they had in common."
+  },
+  {
+    "id": "section/6042/line/248/msg_text",
+    "ja": "しかし、二十年前の悪夢に囚われた\nスバルと、二十年間大切な人の記憶を\n失ったままのフェリス。",
+    "en": "But Subaru was held captive by a nightmare from twenty years ago, and Ferris had spent those same twenty years unable to remember someone dear to him."
+  },
+  {
+    "id": "section/6042/line/249/msg_text",
+    "ja": "両者の溝は、\n決して埋まることはなかった。",
+    "en": "The gap between them would never close."
+  },
+  {
+    "id": "section/6042/line/250/msg_text",
+    "ja": "翌朝、スバルたちは宿の隣にある\n食堂で朝食をとりながら、\nエルザがくるのを待った。",
+    "en": "The next morning, the party ate breakfast at the dining hall next to the inn and waited for Elsa."
+  },
+  {
+    "id": "section/6042/line/251/msg_character",
+    "ja": "男",
+    "en": "Man"
+  },
+  {
+    "id": "section/6042/line/251/msg_text",
+    "ja": "おい、聞いたか？",
+    "en": "Hey, did you hear?"
+  },
+  {
+    "id": "section/6042/line/252/msg_character",
+    "ja": "別の男",
+    "en": "Another Man"
+  },
+  {
+    "id": "section/6042/line/252/msg_text",
+    "ja": "ああ――",
+    "en": "Yeah…"
+  },
+  {
+    "id": "section/6042/line/253/msg_character",
+    "ja": "別の男",
+    "en": "Another Man"
+  },
+  {
+    "id": "section/6042/line/253/msg_text",
+    "ja": "全員、死んでたらしい……",
+    "en": "They say every one of them was dead."
+  },
+  {
+    "id": "section/6042/line/25388/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/25388/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/254/msg_character",
+    "ja": "男",
+    "en": "Man"
+  },
+  {
+    "id": "section/6042/line/254/msg_text",
+    "ja": "いったい、どこの連中の差し金なんだ？",
+    "en": "Who put someone up to doing a thing like that?"
+  },
+  {
+    "id": "section/6042/line/255/msg_character",
+    "ja": "別の男",
+    "en": "Another Man"
+  },
+  {
+    "id": "section/6042/line/255/msg_text",
+    "ja": "わからん、屋敷に乗り込んでったのは、\n黒ずくめの女一人だって話だが――",
+    "en": "No idea. They say only one woman dressed in black went into the mansion…"
+  },
+  {
+    "id": "section/6042/line/256/msg_character",
+    "ja": "男",
+    "en": "Man"
+  },
+  {
+    "id": "section/6042/line/256/msg_text",
+    "ja": "さ、さすがにそれは与太だろ――",
+    "en": "S-surely that’s just a rumor—"
+  },
+  {
+    "id": "section/6042/line/257/msg_character",
+    "ja": "男",
+    "en": "Man"
+  },
+  {
+    "id": "section/6042/line/257/msg_text",
+    "ja": "――ひっ！？",
+    "en": "—Eek?!"
+  },
+  {
+    "id": "section/6042/line/258/msg_character",
+    "ja": "別の男",
+    "en": "Another Man"
+  },
+  {
+    "id": "section/6042/line/258/msg_text",
+    "ja": "――く、黒ずくめの女っ！？",
+    "en": "—A w-woman in black?!"
+  },
+  {
+    "id": "section/6042/line/259/msg_character",
+    "ja": "男",
+    "en": "Man"
+  },
+  {
+    "id": "section/6042/line/259/msg_text",
+    "ja": "か、会計はここに置いてくぜ！",
+    "en": "I’ll l-leave the money here!"
+  },
+  {
+    "id": "section/6042/line/260/msg_character",
+    "ja": "別の男",
+    "en": "Another Man"
+  },
+  {
+    "id": "section/6042/line/260/msg_text",
+    "ja": "ま、待てよっ！！",
+    "en": "W-wait for me!"
+  },
+  {
+    "id": "section/6042/line/261/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/261/msg_text",
+    "ja": "あー……大暴れだったみたいだな",
+    "en": "Uh… Sounds like you got pretty wild last night."
+  },
+  {
+    "id": "section/6042/line/262/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/262/msg_text",
+    "ja": "それほどでもないわ。手間がかかった割に\nさして楽しめなくて、消化不良気味よ",
+    "en": "Hardly. It was a lot of trouble for very little pleasure. I’m still unsatisfied."
+  },
+  {
+    "id": "section/6042/line/263/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/263/msg_text",
+    "ja": "この渇きを、あなたの依頼で\n癒やせることを期待してるわね",
+    "en": "I hope the job you’ve given me will satisfy this thirst."
+  },
+  {
+    "id": "section/6042/line/264/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/264/msg_text",
+    "ja": "ハハッ……ご希望に添えるよう、\nせいぜい扱き使ってやるよ",
+    "en": "Ha… I’ll be sure to work you hard enough to give you what you want."
+  },
+  {
+    "id": "section/6042/line/265/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/265/msg_text",
+    "ja": "――ふふ",
+    "en": "—Hehe."
+  },
+  {
+    "id": "section/6042/line/267/msg_text",
+    "ja": "スバルたちは店を出て、\n宿の前に止めておいた竜車に乗った。",
+    "en": "The party left the dining hall and got into the carriage they’d parked outside the inn."
+  },
+  {
+    "id": "section/6042/line/268/msg_text",
+    "ja": "スバルが御者台に座り手綱を振ると、\nパトラッシュが短く鳴いて走り出す。",
+    "en": "Subaru took the driver’s seat and flicked the reins. Patrasche made a short sound and set off."
+  },
+  {
+    "id": "section/6042/line/269/msg_text",
+    "ja": "空は、不自然なほどに\n青く澄み渡っていた。",
+    "en": "The sky was clear and blue, almost unnaturally so."
+  },
+  {
+    "id": "section/6042/line/272/msg_text",
+    "ja": "スバルの右手がフェリスの胸ぐらを\n掴んでいた。",
+    "en": "Subaru’s right hand had closed on Ferris’s collar."
+  },
+  {
+    "id": "section/6042/line/273/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/273/msg_text",
+    "ja": "お前に……お前に何がわかるっ！",
+    "en": "You… What would you know about it?!"
+  },
+  {
+    "id": "section/6042/line/274/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/274/msg_text",
+    "ja": "消えてくれねぇんだよ！　あいつは！",
+    "en": "She won’t go away! She won’t!"
+  },
+  {
+    "id": "section/6042/line/275/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/275/msg_text",
+    "ja": "いつも俺の前に現れて！\n「生きろ」って……そう言ってくるんだ！",
+    "en": "She’s always there in front of me, telling me to live! That’s what she says!"
+  },
+  {
+    "id": "section/6042/line/276/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/276/msg_text",
+    "ja": "――放して",
+    "en": "—Let go."
+  },
+  {
+    "id": "section/6042/line/277/msg_text",
+    "ja": "フェリスは大声を上げるスバルに\n一切ひるむことなく、\n突き飛ばすように彼から離れた。",
+    "en": "Ferris didn’t flinch at Subaru’s shout. He pulled away as though shoving him off."
+  },
+  {
+    "id": "section/6042/line/278/msg_text",
+    "ja": "乱れた服の襟を直しながら、\n侮蔑の瞳でスバルを見つめる。",
+    "en": "He straightened his rumpled collar and stared at Subaru with contempt."
+  },
+  {
+    "id": "section/6042/line/280/msg_character",
+    "ja": "チンピラ",
+    "en": "Thug"
+  },
+  {
+    "id": "section/6042/line/280/msg_text",
+    "ja": "ちっ！\n紐付きかよ！",
+    "en": "Tch! So someone’s already got you on a leash!"
+  },
+  {
+    "id": "section/6042/line/281/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/281/msg_text",
+    "ja": "変な言い方するとお前殺されるぞ、\nこいつに",
+    "en": "Talk like that and he’ll kill you himself."
+  },
+  {
+    "id": "section/6042/line/29173/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/29173/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/30445/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/30445/msg_text",
+    "ja": "――ん",
+    "en": "—Hmm."
+  },
+  {
+    "id": "section/6042/line/32946/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/32946/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/34455/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/34455/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/36295/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/36295/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/40533/msg_character",
+    "ja": "チンピラ",
+    "en": "Thug"
+  },
+  {
+    "id": "section/6042/line/40533/msg_text",
+    "ja": "な――",
+    "en": "Wha—"
+  },
+  {
+    "id": "section/6042/line/41281/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/41281/msg_text",
+    "ja": "――ッ！",
+    "en": "—!"
+  },
+  {
+    "id": "section/6042/line/41723/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/41723/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/42740/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/42740/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/42922/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/42922/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/45921/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/45921/msg_text",
+    "ja": "――ッ！",
+    "en": "—!"
+  },
+  {
+    "id": "section/6042/line/47855/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/47855/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/50007/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/50007/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/51053/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/51053/msg_text",
+    "ja": "――クソ！",
+    "en": "—Shit!"
+  },
+  {
+    "id": "section/6042/line/52256/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/52256/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/56803/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/56803/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/56954/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/56954/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/57426/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/57426/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/58523/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/58523/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/60153/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/60153/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/65131/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/65131/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/67629/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/67629/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/68309/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/68309/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/68313/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/68313/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/73513/msg_character",
+    "ja": "チンピラ",
+    "en": "Thug"
+  },
+  {
+    "id": "section/6042/line/73513/msg_text",
+    "ja": "――ヘッ！",
+    "en": "—Heh!"
+  },
+  {
+    "id": "section/6042/line/74431/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/74431/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/80264/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/80264/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/84839/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/84839/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/87239/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/87239/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/87460/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/87460/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/87552/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/87552/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/89435/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/89435/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/89944/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/89944/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/scene/2040/name",
+    "ja": "スバルとフェリス",
+    "en": "Subaru and Ferris"
+  },
+  {
+    "id": "section/6042/scene/2040/route",
+    "ja": "本編：フェリス",
+    "en": "Main Story: Ferris"
+  }
+]

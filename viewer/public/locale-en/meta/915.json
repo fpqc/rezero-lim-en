@@ -1,0 +1,380 @@
+{
+  "data/index.json": {
+    "15": {
+      "name": [
+        "リゼロス・ショコラパラダイス！ (Event)",
+        "Re:Zero Lost in Memories: Chocolate Paradise! (Event)"
+      ],
+      "title": [
+        "リゼロス・ショコラパラダイス！ (Event)",
+        "Re:Zero Lost in Memories: Chocolate Paradise! (Event)"
+      ],
+      "sections": {
+        "24": {
+          "name": [
+            "幕間:レム　たった一人のための『ちょこれいと』",
+            "Interlude: Rem's Chocolate for One Special Person"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間:レム　たった一人のための『ちょこれいと』",
+            "Interlude: Rem's Chocolate for One Special Person"
+          ]
+        },
+        "14": {
+          "name": [
+            "第15話　勝負の決め手",
+            "Episode 15 · What Makes the Difference"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第15話　勝負の決め手",
+            "Episode 15 · What Makes the Difference"
+          ]
+        },
+        "16": {
+          "name": [
+            "第17話　まだ、足りない",
+            "Episode 17 · Still Not Enough"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第17話　まだ、足りない",
+            "Episode 17 · Still Not Enough"
+          ]
+        },
+        "11": {
+          "name": [
+            "第12話　少女の追憶",
+            "Episode 12 · A Girl's Memories"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第12話　少女の追憶",
+            "Episode 12 · A Girl's Memories"
+          ]
+        },
+        "10": {
+          "name": [
+            "第11話　予選の先",
+            "Episode 11 · Past the Preliminaries"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第11話　予選の先",
+            "Episode 11 · Past the Preliminaries"
+          ]
+        },
+        "2": {
+          "name": [
+            "第3話　甘味職人の右腕",
+            "Episode 3 · A Confectioner's Right Hand"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第3話　甘味職人の右腕",
+            "Episode 3 · A Confectioner's Right Hand"
+          ]
+        },
+        "9": {
+          "name": [
+            "第10話　祭典開催",
+            "Episode 10 · The Festival Begins"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第10話　祭典開催",
+            "Episode 10 · The Festival Begins"
+          ]
+        },
+        "8": {
+          "name": [
+            "第9話　前日祭",
+            "Episode 9 · The Festival Preview"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第9話　前日祭",
+            "Episode 9 · The Festival Preview"
+          ]
+        },
+        "15": {
+          "name": [
+            "第16話　繰り出す甘味は───",
+            "Episode 16 · The Sweet They'll Serve..."
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第16話　繰り出す甘味は───",
+            "Episode 16 · The Sweet They'll Serve..."
+          ]
+        },
+        "23": {
+          "name": [
+            "幕間:ラム　自らの手で",
+            "Interlude: Ram Makes It Herself"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間:ラム　自らの手で",
+            "Interlude: Ram Makes It Herself"
+          ]
+        },
+        "18": {
+          "name": [
+            "第19話　波乱、起きる",
+            "Episode 19 · Trouble at the Final"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第19話　波乱、起きる",
+            "Episode 19 · Trouble at the Final"
+          ]
+        },
+        "5": {
+          "name": [
+            "第6話　修行とシフォンケーキ",
+            "Episode 6 · Practice and Chiffon Cake"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第6話　修行とシフォンケーキ",
+            "Episode 6 · Practice and Chiffon Cake"
+          ]
+        },
+        "1": {
+          "name": [
+            "第2話　甘味職人の少女",
+            "Episode 2 · The Young Confectioner"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第2話　甘味職人の少女",
+            "Episode 2 · The Young Confectioner"
+          ]
+        },
+        "6": {
+          "name": [
+            "第7話　商会とライバル",
+            "Episode 7 · The Company and the Competition"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第7話　商会とライバル",
+            "Episode 7 · The Company and the Competition"
+          ]
+        },
+        "25": {
+          "name": [
+            "幕間　給仕としての本気",
+            "Interlude: A Waiter Gives His All"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間　給仕としての本気",
+            "Interlude: A Waiter Gives His All"
+          ]
+        },
+        "19": {
+          "name": [
+            "第20話　食べてほしい人",
+            "Episode 20 · Who Do You Want to Taste It?"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第20話　食べてほしい人",
+            "Episode 20 · Who Do You Want to Taste It?"
+          ]
+        },
+        "3": {
+          "name": [
+            "第4話　難関お手伝い",
+            "Episode 4 · Hard Work in the Kitchen"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第4話　難関お手伝い",
+            "Episode 4 · Hard Work in the Kitchen"
+          ]
+        },
+        "22": {
+          "name": [
+            "幕間:アナスタシア　『ばれんたいん』の創業",
+            "Interlude: Anastasia Founds Valentine's Day"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間:アナスタシア　『ばれんたいん』の創業",
+            "Interlude: Anastasia Founds Valentine's Day"
+          ]
+        },
+        "17": {
+          "name": [
+            "第18話　一抹の危惧",
+            "Episode 18 · A Hint of Unease"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第18話　一抹の危惧",
+            "Episode 18 · A Hint of Unease"
+          ]
+        },
+        "20": {
+          "name": [
+            "第21話　仮面を着けた理由",
+            "Episode 21: Why He Wore the Mask"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第21話　仮面を着けた理由",
+            "Episode 21: Why He Wore the Mask"
+          ]
+        },
+        "13": {
+          "name": [
+            "第14話　意外な対戦相手",
+            "Episode 14 · An Unexpected Opponent"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第14話　意外な対戦相手",
+            "Episode 14 · An Unexpected Opponent"
+          ]
+        },
+        "4": {
+          "name": [
+            "第5話　厄介な強敵",
+            "Episode 5 · A Formidable Rival"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第5話　厄介な強敵",
+            "Episode 5 · A Formidable Rival"
+          ]
+        },
+        "21": {
+          "name": [
+            "第22話　それぞれのバレンタイン",
+            "Episode 22: Valentine's for Everyone"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第22話　それぞれのバレンタイン",
+            "Episode 22: Valentine's for Everyone"
+          ]
+        },
+        "7": {
+          "name": [
+            "第8話　仮面の男",
+            "Episode 8 · The Masked Man"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第8話　仮面の男",
+            "Episode 8 · The Masked Man"
+          ]
+        },
+        "0": {
+          "name": [
+            "第1話　次なるビジネス",
+            "Episode 1 · The Next Venture"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第1話　次なるビジネス",
+            "Episode 1 · The Next Venture"
+          ]
+        },
+        "12": {
+          "name": [
+            "第13話　準決勝の朝",
+            "Episode 13 · The Morning of the Semifinals"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第13話　準決勝の朝",
+            "Episode 13 · The Morning of the Semifinals"
+          ]
+        }
+      }
+    }
+  }
+}

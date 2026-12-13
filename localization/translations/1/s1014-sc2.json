@@ -1,0 +1,532 @@
+[
+  {
+    "id": "section/1014/line/1/msg_text",
+    "ja": "――果物屋の店先を離れたスバルは、情報収\n集のつもりで街中を歩き回る。しかし、無知\nかつ無一文のスバルに人々は冷たく……",
+    "en": "Subaru leaves the fruit stall to ask around town. But people have little time for a clueless boy without a cent…"
+  },
+  {
+    "id": "section/1014/line/10/msg_character",
+    "ja": "一同",
+    "en": "Everyone"
+  },
+  {
+    "id": "section/1014/line/10/msg_text",
+    "ja": "ん？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/1014/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/12/msg_text",
+    "ja": "誰かきた？\n誰だかわからないが――",
+    "en": "Someone’s coming? I dunno who it is, but—"
+  },
+  {
+    "id": "section/1014/line/12/option/0/msg_quote",
+    "ja": "ちょ、ちょっと待ってくれ！\n頼む！！",
+    "en": "W-wait a second! Please!!"
+  },
+  {
+    "id": "section/1014/line/12/option/0/msg_quote_subject",
+    "ja": "呼び止める",
+    "en": "Call out to her"
+  },
+  {
+    "id": "section/1014/line/12/option/1/msg_quote",
+    "ja": "ひょっとして今度こそ、\n召喚した美少女本人か！？",
+    "en": "Could it finally be the beautiful girl who summoned me?!"
+  },
+  {
+    "id": "section/1014/line/12/option/1/msg_quote_subject",
+    "ja": "期待する",
+    "en": "Get your hopes up"
+  },
+  {
+    "id": "section/1014/line/13/msg_character",
+    "ja": "金髪の小柄な少女",
+    "en": "Petite Blond Girl"
+  },
+  {
+    "id": "section/1014/line/13/msg_text",
+    "ja": "は？　召喚？\nなんかしんねーけど、\nアタシ忙しいんだ！",
+    "en": "Huh? Summoned? Dunno what you’re on about, but I’m busy!"
+  },
+  {
+    "id": "section/1014/line/14/msg_character",
+    "ja": "金髪の小柄な少女",
+    "en": "Petite Blond Girl"
+  },
+  {
+    "id": "section/1014/line/14/msg_text",
+    "ja": "ゴメンな！　強く生きてくれ！",
+    "en": "Sorry! Stay strong, okay?!"
+  },
+  {
+    "id": "section/1014/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/16/msg_text",
+    "ja": "――って、ええ！？　マジで！？",
+    "en": "Wait, what?! Seriously?!"
+  },
+  {
+    "id": "section/1014/line/17/msg_character",
+    "ja": "一同",
+    "en": "Everyone"
+  },
+  {
+    "id": "section/1014/line/17/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/1014/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/18/msg_text",
+    "ja": "……今ので毒気が抜かれて\n気が変わってたりしませんかね？",
+    "en": "…Any chance that little interruption took the wind out of your sails and you’ve had a change of heart?"
+  },
+  {
+    "id": "section/1014/line/19/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1014/line/19/msg_text",
+    "ja": "むしろ水差されて気分を害したぜ",
+    "en": "If anything, having the fun spoiled put me in a worse mood."
+  },
+  {
+    "id": "section/1014/line/2/msg_text",
+    "ja": "――王都の裏通り・昼",
+    "en": "Royal Capital, Back Alley — Day"
+  },
+  {
+    "id": "section/1014/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/20/msg_text",
+    "ja": "ですよねー",
+    "en": "Yup, figured."
+  },
+  {
+    "id": "section/1014/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/21/msg_text",
+    "ja": "（……だが、落ち着け、ナツキ・スバル。\n　古来より異世界に招かれた人間は\n　超常の力を発揮するのがお約束……）",
+    "en": "(…Easy, Subaru Natsuki. Since time immemorial, people summoned to other worlds have always had supernatural powers…)"
+  },
+  {
+    "id": "section/1014/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/22/msg_text",
+    "ja": "バッタバッタなぎ倒して、\n俺の輝かしい未来の瓶にしてやる、\n経験値共めえええ――ーっ！",
+    "en": "I’ll mow you down one by one and use you to fuel my glorious future, you walking piles of XP!"
+  },
+  {
+    "id": "section/1014/line/23/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1014/line/23/msg_text",
+    "ja": "なに言ってんのかわかんねえけど、\n俺らを馬鹿にしてんのはわかった。\nぶち殺す！",
+    "en": "No idea what you just said, but I know when I’m being made fun of. I’ll kill you!"
+  },
+  {
+    "id": "section/1014/line/23/option/0/msg_quote",
+    "ja": "そりゃこっちのセリフだ……\n後悔させてやる、ぜ！",
+    "en": "Took the words right outta my mouth… You’re gonna regret this!"
+  },
+  {
+    "id": "section/1014/line/23/option/0/msg_quote_subject",
+    "ja": "強気にいく",
+    "en": "Talk tough"
+  },
+  {
+    "id": "section/1014/line/23/option/1/msg_quote",
+    "ja": "なんか重力が元の世界の十分のーとか、\nそんな気がしてきたぜ！",
+    "en": "You know, I’m starting to think gravity here is, like, a tenth of what it was back home!"
+  },
+  {
+    "id": "section/1014/line/23/option/1/msg_quote_subject",
+    "ja": "調子に乗る",
+    "en": "Get cocky"
+  },
+  {
+    "id": "section/1014/line/24/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1014/line/24/msg_text",
+    "ja": "ぐはっ！",
+    "en": "Oof!"
+  },
+  {
+    "id": "section/1014/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/25/msg_text",
+    "ja": "初めて人を殴った！\n思ったよりもこっちも痛い。\n――もういっちょ！",
+    "en": "First time I’ve ever punched anybody! Hurts more than I thought on my end, too. One more!"
+  },
+  {
+    "id": "section/1014/line/26/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1014/line/26/msg_text",
+    "ja": "ぐえっ！！",
+    "en": "Gack!!"
+  },
+  {
+    "id": "section/1014/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/27/msg_text",
+    "ja": "やっぱこの世界だと俺は強い設定か！\nアドレナリンだばだばで\nこれはもらったあああ――",
+    "en": "So I AM supposed to be strong in this world! Adrenaline’s pumping like crazy! I’ve got this in the baaag—"
+  },
+  {
+    "id": "section/1014/line/28/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1014/line/28/msg_text",
+    "ja": "よくもやりやがったな！",
+    "en": "You got some nerve!"
+  },
+  {
+    "id": "section/1014/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/3/msg_text",
+    "ja": "……話が違う！\n異世界召喚じゃねえのかよ！？\nつーか、そもそも召喚ものなら",
+    "en": "…This isn’t how it’s supposed to go! Didn’t I get summoned to another world?! I mean, if this is a summoning story—"
+  },
+  {
+    "id": "section/1014/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/30/msg_text",
+    "ja": "すみません俺が全面的に悪かったです許して\nください命だけは平にご容赦をををを\nを――ー一つ！",
+    "en": "I’m sorry it was all my fault please forgive me I humbly beg you just spare my liiiife!"
+  },
+  {
+    "id": "section/1014/line/31/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1014/line/31/msg_text",
+    "ja": "頭下げたくらいで許すかよ！",
+    "en": "Think bowing your head’s gonna make us forgive you?!"
+  },
+  {
+    "id": "section/1014/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/32/msg_text",
+    "ja": "ごぁっ！　ぎゃああ！",
+    "en": "Guh! Gyaaaah!"
+  },
+  {
+    "id": "section/1014/line/33/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1014/line/33/msg_text",
+    "ja": "ふんっ、やってくれたな",
+    "en": "Hmph. Got your licks in, huh?"
+  },
+  {
+    "id": "section/1014/line/34/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1014/line/34/msg_text",
+    "ja": "ふざけた真似しやがって。ぶっ殺す！",
+    "en": "Think you can pull that crap on us? I’ll kill you!"
+  },
+  {
+    "id": "section/1014/line/35/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1014/line/35/msg_text",
+    "ja": "楽に逝けると思うなよ！",
+    "en": "Don’t think you’re getting an easy death!"
+  },
+  {
+    "id": "section/1014/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/36/msg_text",
+    "ja": "ぎあっ！　ぐっ！　があああ！",
+    "en": "Gyah! Ngh! Gaaaah!"
+  },
+  {
+    "id": "section/1014/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/37/msg_text",
+    "ja": "（ヤバい、ヤバい、ヤバい……！\n　これ、マジで痛い、ヤバいぞ……）",
+    "en": "(This is bad, bad, bad… It seriously hurts. I’m in trouble…)"
+  },
+  {
+    "id": "section/1014/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/38/msg_text",
+    "ja": "（まさか、俺、ここで終わり？\n　こんなとこで、まだ、何も……）",
+    "en": "(No way. Is this it for me? In a place like this? I haven’t even done anything…)"
+  },
+  {
+    "id": "section/1014/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/39/msg_text",
+    "ja": "（何も――）",
+    "en": "(Anything—)"
+  },
+  {
+    "id": "section/1014/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/4/msg_text",
+    "ja": "俺を召喚した美少女どこよ！\nまさか召喚しといて放置！？\n職務怠慢ってヤツじゃねぇのか！？",
+    "en": "Where’s the beautiful girl who summoned me?! Did she seriously summon me and ditch me?! Talk about sleeping on the job!"
+  },
+  {
+    "id": "section/1014/line/40/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/1014/line/40/msg_text",
+    "ja": "そこまでよ、悪党",
+    "en": "That’s far enough, you villains."
+  },
+  {
+    "id": "section/1014/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/41/msg_text",
+    "ja": "――！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/1014/line/43/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1014/line/43/msg_text",
+    "ja": "盗んだもの……？",
+    "en": "Something stolen…?"
+  },
+  {
+    "id": "section/1014/line/44/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/44/msg_text",
+    "ja": "お願い、あれは大切なものなの。\n他のものなら諦めもつくけど、\nあれだけは絶対にダメ！",
+    "en": "Please, it means a lot to me. If it were anything else, I could let it go. But I can’t lose that!"
+  },
+  {
+    "id": "section/1014/line/45/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/45/msg_text",
+    "ja": "いい子だから大人しく渡して",
+    "en": "Be good boys and hand it over quietly."
+  },
+  {
+    "id": "section/1014/line/46/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1014/line/46/msg_text",
+    "ja": "こいつを助けにきたわけじゃねえのか？",
+    "en": "You mean you didn’t come to save this guy?"
+  },
+  {
+    "id": "section/1014/line/47/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/47/msg_text",
+    "ja": "……変な格好の人ね。\n私と関係あるのかって聞かれたら、\n無関係って答えるしかないわ",
+    "en": "…What strange clothes he’s wearing. If you’re asking what he has to do with me, I’d have to say nothing."
+  },
+  {
+    "id": "section/1014/line/48/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1014/line/48/msg_text",
+    "ja": "だ、だったら俺らは関係ねえ！\n何か盗まれたってんなら、\nさっきの金髪のガキだ！",
+    "en": "Th-then we’ve got nothing to do with this! If somebody stole something from you, it was that blond brat!"
+  },
+  {
+    "id": "section/1014/line/49/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1014/line/49/msg_text",
+    "ja": "そうだ。あっちだ！\nあっちに逃げてった！",
+    "en": "Yeah. That way! She ran off that way!"
+  },
+  {
+    "id": "section/1014/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/5/msg_text",
+    "ja": "お、やっときたか！？\n俺のこと召喚した美少女――",
+    "en": "Oh, finally! Is that her?! The beautiful girl who summoned—"
+  },
+  {
+    "id": "section/1014/line/50/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1014/line/50/msg_text",
+    "ja": "……嘘じゃ、ないみたいね。\nそれじゃ、早く追いかけないと",
+    "en": "…You seem to be telling the truth. I’d better hurry after her, then."
+  },
+  {
+    "id": "section/1014/line/6/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1014/line/6/msg_text",
+    "ja": "てめえ、なにブツブツ言ってんだぁ？",
+    "en": "The hell are you mumbling about?"
+  },
+  {
+    "id": "section/1014/line/7/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1014/line/7/msg_text",
+    "ja": "痛ぇ思いしたくなきゃ、出すもん出しな",
+    "en": "Hand it over unless you wanna get hurt."
+  },
+  {
+    "id": "section/1014/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/8/msg_text",
+    "ja": "やべぇ、強制イベント発生だ",
+    "en": "Crap. Unskippable event."
+  },
+  {
+    "id": "section/1014/line/9/msg_character",
+    "ja": "金髪の小柄な少女",
+    "en": "Petite Blond Girl"
+  },
+  {
+    "id": "section/1014/line/9/msg_text",
+    "ja": "どけどけーーーっ！！",
+    "en": "Outta my waaay!!"
+  },
+  {
+    "id": "section/1014/line/92/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1014/line/92/msg_text",
+    "ja": "ぐえっ！！",
+    "en": "Gack!!"
+  },
+  {
+    "id": "section/1014/line/93/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1014/line/93/msg_text",
+    "ja": "やっててよかった、\n喧嘩シミュレーション。\n次ぃ！",
+    "en": "All those fights I ran through in my head sure paid off. Next!"
+  },
+  {
+    "id": "section/1014/line/94/msg_character",
+    "ja": "金髪の小柄な少女",
+    "en": "Petite Blond Girl"
+  },
+  {
+    "id": "section/1014/line/94/msg_text",
+    "ja": "頼まれても待たねーよ！\nこっちも忙しいんだ、見りゃわかんだろ！",
+    "en": "I’m not stopping just because you asked! Can’t you see I’m busy?!"
+  },
+  {
+    "id": "section/1014/scene/2/name",
+    "ja": "少女との出会い[♪]",
+    "en": "Meeting a Girl[♪]"
+  },
+  {
+    "id": "section/1014/scene/2/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

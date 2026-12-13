@@ -1,0 +1,322 @@
+[
+  {
+    "id": "section/1019/line/100/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/100/msg_text",
+    "ja": "まぁな。これは俺の地元から持ってきた\n……なんというか、特別なもんなんだ。\nここいらじゃ見かけないと思うぜ",
+    "en": "Yeah. I brought it from back home. It’s… well, it’s special. Doubt you’d see one around here."
+  },
+  {
+    "id": "section/1019/line/101/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/1019/line/101/msg_text",
+    "ja": "特別ね〜。\nそんなに珍しい物なの？",
+    "en": "Special, huh? Is it really that unusual?"
+  },
+  {
+    "id": "section/1019/line/102/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/102/msg_text",
+    "ja": "まあな！　軽くて丈夫、その上、\n急な雨でも水を弾いてくれる。\nこう見えて、便利で優秀なヤツなんだぜ？",
+    "en": "You bet! Light, tough, and if you get caught in the rain, the water rolls right off. Doesn’t look like much, but it’s a handy little marvel!"
+  },
+  {
+    "id": "section/1019/line/103/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/1019/line/103/msg_text",
+    "ja": "にゃるほど。着てる服といい持ち物といい、\n物珍しくてちょっぴり心配しちゃったけど、\n特に問題なさそうだね。安心したよ",
+    "en": "Meow I see. Your clothes and your things are so unusual I got a teensy bit worried. But everything seems fine. What a relief."
+  },
+  {
+    "id": "section/1019/line/103/option/0/msg_quote",
+    "ja": "目つきの悪さは自覚があるけど、\n危険人物扱いはさすがにショックを受けるぜ",
+    "en": "I know I’ve got mean-looking eyes, but getting treated like a dangerous character is still kind of a shock."
+  },
+  {
+    "id": "section/1019/line/103/option/0/msg_quote_subject",
+    "ja": "軽くグチる",
+    "en": "Grumble a little"
+  },
+  {
+    "id": "section/1019/line/103/option/1/msg_quote",
+    "ja": "まかせてくれ！\n完全無欠のありふれた一般市民だぜ！",
+    "en": "You can count on me! I’m a one hundred percent bona fide ordinary citizen!"
+  },
+  {
+    "id": "section/1019/line/103/option/1/msg_quote_subject",
+    "ja": "胸を張る",
+    "en": "Puff out your chest"
+  },
+  {
+    "id": "section/1019/line/104/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/1019/line/104/msg_text",
+    "ja": "自分で一般市民って言い張るところが\n逆に怪しいけど……まぁそれはいいや",
+    "en": "Insisting you’re an ordinary citizen actually makes you sound suspicious… Ah, never mind."
+  },
+  {
+    "id": "section/1019/line/105/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/1019/line/105/msg_text",
+    "ja": "フェリちゃんも一応は騎士だからネ。\n街中で変な子を見つけたら、\n確認しなくちゃいけないんだよ",
+    "en": "Ferris is a knight, after all. When I see a strange boy in town, it’s my job to check up on him."
+  },
+  {
+    "id": "section/1019/line/106/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/106/msg_text",
+    "ja": "ひどっ！　俺ってば、変な子なの！？",
+    "en": "Ouch! I’m a strange boy now?!"
+  },
+  {
+    "id": "section/1019/line/107/msg_character",
+    "ja": "フェリちゃん",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1019/line/107/msg_text",
+    "ja": "……ホントに大丈夫なんだよネ？",
+    "en": "…You really are harmless, right?"
+  },
+  {
+    "id": "section/1019/line/108/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/108/msg_text",
+    "ja": "このナツキ・スバル。\n天に誓って悪さなんかしてねぇぜ！",
+    "en": "I, Subaru Natsuki, swear on heaven itself I haven’t done anything wrong!"
+  },
+  {
+    "id": "section/1019/line/109/msg_character",
+    "ja": "フェリちゃん",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1019/line/109/msg_text",
+    "ja": "変な子なのは間違いないけど、\n怪しい子ではないってとこかな……",
+    "en": "Definitely a strange boy, but I guess you’re not a suspicious one…"
+  },
+  {
+    "id": "section/1019/line/110/msg_character",
+    "ja": "フェリちゃん",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1019/line/110/msg_text",
+    "ja": "ま、それなら別にいっか。\nあんまり怪しいことしちゃダメだよ。\nじゃね〜",
+    "en": "Well, that’s all right, then. Don’t go doing anything too suspicious. Bye-bye!"
+  },
+  {
+    "id": "section/1019/line/111/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/111/msg_text",
+    "ja": "おう、心配かけて悪かったな！",
+    "en": "Sure thing! Sorry to worry you!"
+  },
+  {
+    "id": "section/1019/line/112/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/112/msg_text",
+    "ja": "……",
+    "en": "…"
+  },
+  {
+    "id": "section/1019/line/113/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/113/msg_text",
+    "ja": "フェリちゃんとか言ってたな、あの猫耳娘。\nあれで騎士だってんだから、\n人は見かけによらねぇもんだ",
+    "en": "Ferris, huh? That catgirl said she was a knight. You really can’t judge by appearances."
+  },
+  {
+    "id": "section/1019/line/114/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/114/msg_text",
+    "ja": "まぁ、俺には関係のねぇことだ。\nさて、さくっと戻らねぇとな！",
+    "en": "Well, that’s got nothing to do with me. Time to get a move on and head back!"
+  },
+  {
+    "id": "section/1019/line/155/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/1019/line/155/msg_text",
+    "ja": "しょっく……？\nよくわかんにゃいけど、疑ってごめんネ",
+    "en": "A “shock”…? Dunno what you mean by that, but I’m sorry I doubted mew."
+  },
+  {
+    "id": "section/1019/line/156/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/1019/line/156/msg_text",
+    "ja": "そ、そんな危にゃいものをなんで！\n……にゃーんちゃって、\nちょっと変わった物ってだけみたいだネ",
+    "en": "Wh-why would you have something so dangerous?! …Just kitten. It looks like it’s only a little out of the ordinary."
+  },
+  {
+    "id": "section/1019/line/89/msg_text",
+    "ja": "――水路に落ちて、持っていたコンビニ袋も\n濡れてしまったが、どうやら中身は無事。\nほっと胸を撫で下ろすスバルだったが……",
+    "en": "The dunk in the canal soaked Subaru’s convenience store bag, but everything inside seems fine. He breathes a sigh of relief…"
+  },
+  {
+    "id": "section/1019/line/90/msg_text",
+    "ja": "――王都の街角・昼",
+    "en": "Royal Capital, Street Corner — Day"
+  },
+  {
+    "id": "section/1019/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/91/msg_text",
+    "ja": "水は……入ってねぇな。\n危ねぇ危ねぇ",
+    "en": "No water… got inside. Whew, close one."
+  },
+  {
+    "id": "section/1019/line/92/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/1019/line/92/msg_text",
+    "ja": "んん〜？\n今、にゃーんか聞きなれない\n変な音がしなかった？",
+    "en": "Mrrr? Did I just hear some strange new sound right meow?"
+  },
+  {
+    "id": "section/1019/line/93/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/93/msg_text",
+    "ja": "おお！　そのふわっとした耳！\n程よい長さの尻尾！\n猫耳の獣っ子が現れた！",
+    "en": "Whoa! Those fluffy ears! That tail, just the right length! A cat-eared beastgirl appeared!"
+  },
+  {
+    "id": "section/1019/line/94/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/1019/line/94/msg_text",
+    "ja": "ええ……何その過剰反応。\n別に猫耳なんて王都でも\n珍しいものじゃないでしょーが",
+    "en": "Uh… What’s with the huge reaction? Cat ears aren’t exactly rare in the capital, you know."
+  },
+  {
+    "id": "section/1019/line/95/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/95/msg_text",
+    "ja": "ととと、いやいや、そうだったな。\nここじゃ普通のことだった。\n悪い悪い、気にしないでくれ",
+    "en": "Wh-whoa, right, of course. Totally normal here. Sorry, sorry! Pay me no mind."
+  },
+  {
+    "id": "section/1019/line/96/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/1019/line/96/msg_text",
+    "ja": "じ〜っ",
+    "en": "Staaare…"
+  },
+  {
+    "id": "section/1019/line/97/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/97/msg_text",
+    "ja": "おっ、なんだ？",
+    "en": "Oh? What is it?"
+  },
+  {
+    "id": "section/1019/line/98/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/1019/line/98/msg_text",
+    "ja": "君のそれ、見たことない物だけど、\n危ないものじゃないよネ？",
+    "en": "That thing you’ve got. I’ve never seen one before. It isn’t dangerous, is it?"
+  },
+  {
+    "id": "section/1019/line/98/option/0/msg_quote",
+    "ja": "おうよ。\n中に入ってるのは、ただの食い物だからな",
+    "en": "Nope. All I’ve got in here is food."
+  },
+  {
+    "id": "section/1019/line/98/option/0/msg_quote_subject",
+    "ja": "素で答える",
+    "en": "Answer plainly"
+  },
+  {
+    "id": "section/1019/line/98/option/1/msg_quote",
+    "ja": "実は衝撃を与えるとボカーン！\n……とか爆発しちゃったらどうする？",
+    "en": "Actually, one good knock and KABOOM! …What would you do if it blew up like that?"
+  },
+  {
+    "id": "section/1019/line/98/option/1/msg_quote_subject",
+    "ja": "驚かす",
+    "en": "Give her a scare"
+  },
+  {
+    "id": "section/1019/line/99/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/1019/line/99/msg_text",
+    "ja": "ふーん、でも不思議だネ。\nそんな素材の袋、王都でも見たことないけど",
+    "en": "Hmm, it’s strange, though. Even here in the capital I’ve never seen a bag made of that stuff."
+  },
+  {
+    "id": "section/1019/scene/17/name",
+    "ja": "猫の聴覚[♪]",
+    "en": "A Cat’s Ears[♪]"
+  },
+  {
+    "id": "section/1019/scene/17/route",
+    "ja": "本編：ヴィルヘルムVer.",
+    "en": "Main Story: Wilhelm Version"
+  }
+]

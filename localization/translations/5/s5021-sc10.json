@@ -1,0 +1,597 @@
+[
+  {
+    "id": "section/5021/line/1/msg_text",
+    "ja": "――ヴィルヘルムに『戦え』と言われ、決意\nを新たにしたスバル。だが突然、奇妙な空間\nに閉じ込められる。その犯人は……",
+    "en": "Wilhelm tells Subaru to fight, and Subaru finds his resolve again. Then he’s suddenly trapped in a strange place. Who put him there...?"
+  },
+  {
+    "id": "section/5021/line/10/msg_text",
+    "ja": "あれほど懐いていたはずの地竜が、\nスバルの声に反応しない。\nぷい、と横を向いたままだ。",
+    "en": "The ground dragon who’d grown so fond of him gave no sign of hearing him. She kept her head averted."
+  },
+  {
+    "id": "section/5021/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/11/msg_text",
+    "ja": "く……あががが……",
+    "en": "Ghh... Aghhh..."
+  },
+  {
+    "id": "section/5021/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/12/msg_text",
+    "ja": "……違う、こんな花は現実にありえない……\n俺を見殺しにするパトラッシュも……",
+    "en": "...No. There’s no way a flower like this is real... and Patrasche would never leave me to die..."
+  },
+  {
+    "id": "section/5021/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/13/msg_text",
+    "ja": "つまりこれは……幻影……\n全部……まやかしだ……！",
+    "en": "That makes this... an illusion. All of it... a trick...!"
+  },
+  {
+    "id": "section/5021/line/14/msg_text",
+    "ja": "それは、いつかの赤い微精霊だった。\n魔女教徒の女に襲われたときにも\n助けてくれた、あの。",
+    "en": "It was the same little red spirit as before. The one that had saved him from the Witch Cultist woman."
+  },
+  {
+    "id": "section/5021/line/15/msg_text",
+    "ja": "青い花は微精霊の火で燃やされて、\nスバルに巻きつく蔦も消える",
+    "en": "The lesser spirit’s fire burned away the blue flowers, and the vines twisted around Subaru vanished."
+  },
+  {
+    "id": "section/5021/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/16/msg_text",
+    "ja": "お前また俺を助けて……",
+    "en": "You saved me again..."
+  },
+  {
+    "id": "section/5021/line/164/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5021/line/164/msg_text",
+    "ja": "その憎まれ口は君で間違いないようだ。\nよもや私の意識下の君が、ここまで\n本物を再現できるとは思えないからね",
+    "en": "Nobody else could come up with a retort so spiteful. I doubt a version of you conjured by my own mind could imitate you that well."
+  },
+  {
+    "id": "section/5021/line/17/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5021/line/17/msg_text",
+    "ja": "スバル！\n無事か？",
+    "en": "Subaru! Are you all right?"
+  },
+  {
+    "id": "section/5021/line/17/option/0/msg_quote",
+    "ja": "お前かよ……",
+    "en": "Oh, it’s you..."
+  },
+  {
+    "id": "section/5021/line/17/option/0/msg_quote_subject",
+    "ja": "お前かよ",
+    "en": "Oh, it’s you"
+  },
+  {
+    "id": "section/5021/line/17/option/1/msg_quote",
+    "ja": "……おいおい、これも幻覚か？",
+    "en": "...Come on. Is this an illusion too?"
+  },
+  {
+    "id": "section/5021/line/17/option/1/msg_quote_subject",
+    "ja": "また幻覚か？",
+    "en": "Another illusion?"
+  },
+  {
+    "id": "section/5021/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/18/msg_text",
+    "ja": "なんとか幻覚から解放されたかと思ったら、\n一番見たくねぇ顔のお出ましとか",
+    "en": "I thought I’d finally broken out of the illusion, and the face I least wanted to see shows up."
+  },
+  {
+    "id": "section/5021/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/19/msg_text",
+    "ja": "術者の性格の悪さが滲み出てるぜ？\nむしろ幻覚であってくれよ",
+    "en": "The caster really has it in for me. I’d rather this were still the illusion."
+  },
+  {
+    "id": "section/5021/line/2/msg_text",
+    "ja": "――謎の空間・朝",
+    "en": "Mysterious Place — Morning"
+  },
+  {
+    "id": "section/5021/line/20/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5021/line/20/msg_text",
+    "ja": "想像以上の憎まれ口だ。\nこちらとしては、それで君が現実だと\n確証を得られたがね",
+    "en": "That’s even more spiteful than I expected. At least I can be certain now that you’re real."
+  },
+  {
+    "id": "section/5021/line/21/msg_text",
+    "ja": "ユリウスに促されて周りを見たスバルは、\n呆然と立ち尽くす討伐隊の姿に\nギョッとする。",
+    "en": "At Julius’s urging, Subaru looked around. The sight of the entire expedition standing motionless startled him."
+  },
+  {
+    "id": "section/5021/line/21168/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/5021/line/21168/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5021/line/22/msg_text",
+    "ja": "討伐隊は軒並み全員、人も騎獣も何もかもが\nその場で動かなくなっていたのだ。\n完全に、凍り付いたように微動だにせず。",
+    "en": "Every member of the expedition, rider and mount alike, had stopped in place. They didn’t so much as twitch, as though frozen."
+  },
+  {
+    "id": "section/5021/line/23/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5021/line/23/msg_text",
+    "ja": "幻惑系の術だ。数秒間だけ意識が飛んだ。\n今は私と君の二人だけしか戻ってきて\nいない。どうやって戻ってきた？",
+    "en": "Some kind of illusion spell. We lost consciousness for a few seconds. You and I are the only ones who’ve come back. How did you get out?"
+  },
+  {
+    "id": "section/5021/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/24/msg_text",
+    "ja": "数秒？　向こうじゃ何分も経ってたぞ？\n頭の中だからか？",
+    "en": "A few seconds? I was in there for minutes. Was that because it was all in my head?"
+  },
+  {
+    "id": "section/5021/line/25/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5021/line/25/msg_text",
+    "ja": "まさか君にこの手の魔法の抵抗力があると\n思わなかった。どうやって戻った？",
+    "en": "I never expected you to have any resistance to this kind of magic. How did you get back?"
+  },
+  {
+    "id": "section/5021/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/26/msg_text",
+    "ja": "これ、みんなも呑まれてるのかよ？\n数秒が数分って、このまま足止め食ってたら\nいい的じゃねぇか、どうにかしねぇと！",
+    "en": "Is everyone trapped in there? If seconds turn into minutes, we’ll be sitting ducks! We’ve gotta get them out!"
+  },
+  {
+    "id": "section/5021/line/27/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5021/line/27/msg_text",
+    "ja": "だからどうやって戻ったのかを\n君に聞いている！",
+    "en": "That’s why I’m asking how you got back!"
+  },
+  {
+    "id": "section/5021/line/28/msg_text",
+    "ja": "この男が声を荒げるなんて初めて見た。\nスバルは目を丸くしつつも、\n言い合う場合ではないと切り替えて、",
+    "en": "He’d never seen Julius raise his voice. Subaru’s eyes went wide, but this was no time to argue."
+  },
+  {
+    "id": "section/5021/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/29/msg_text",
+    "ja": "幻覚の中で、花を焼いた……",
+    "en": "I burned the flowers inside the illusion..."
+  },
+  {
+    "id": "section/5021/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/3/msg_text",
+    "ja": "どうなってんだ、くそっ！\n魔女教の仕業か？",
+    "en": "What the hell’s going on?! Is this the Witch’s Cult?"
+  },
+  {
+    "id": "section/5021/line/30/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5021/line/30/msg_text",
+    "ja": "なるほど。\n花の香りに暗示の術式を乗せたのか……",
+    "en": "I see. They used the scent of the flowers to carry a spell of suggestion."
+  },
+  {
+    "id": "section/5021/line/31/msg_text",
+    "ja": "ユリウスの掌の上には、\n複数の光が灯っていた。\n色とりどりの輝きは全部で六色。中には、",
+    "en": "Several points of light hovered above Julius’s palm. There were six colors in all. Among them..."
+  },
+  {
+    "id": "section/5021/line/32/msg_text",
+    "ja": "スバルを救った、あの赤い光もいた。",
+    "en": "...was the red light that had saved Subaru."
+  },
+  {
+    "id": "section/5021/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/33/msg_text",
+    "ja": "お前！　それって……！",
+    "en": "You! Those are...!"
+  },
+  {
+    "id": "section/5021/line/34/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5021/line/34/msg_text",
+    "ja": "我が蕾たちの輝きだよ。\n今から全員に幻惑の破り方を伝える",
+    "en": "The lights of my buds. I’ll tell everyone how to break the illusion now."
+  },
+  {
+    "id": "section/5021/line/35/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5021/line/35/msg_text",
+    "ja": "イン！　ネス！",
+    "en": "In! Nes!"
+  },
+  {
+    "id": "section/5021/line/36/msg_text",
+    "ja": "ユリウスの指先に、白と黒、\n二色の光が灯る。\n二つの光は混ざり合うように輝きを増し、",
+    "en": "A black light and a white light appeared at Julius’s fingertips. The lights grew brighter as they began to blend together."
+  },
+  {
+    "id": "section/5021/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/37/msg_text",
+    "ja": "な、何が……",
+    "en": "Wh-What’s..."
+  },
+  {
+    "id": "section/5021/line/38/msg_text",
+    "ja": "起きるのか、と言葉にするより早く、\n変化の方がスバルの脳に突き刺さる。\n――頭の中で、声が聞こえた。",
+    "en": "Before he could ask what was happening, the change stabbed into Subaru’s brain. He heard a voice inside his head."
+  },
+  {
+    "id": "section/5021/line/39/msg_character",
+    "ja": "ミミの声",
+    "en": "Mimi’s Voice"
+  },
+  {
+    "id": "section/5021/line/39/msg_text",
+    "ja": "ちょいやさーちょいやさー！\nだれもいなーい！　ここどこー！",
+    "en": "Heave-ho, heave-ho! Nobody’s heeere! Where am I?!"
+  },
+  {
+    "id": "section/5021/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/4/msg_text",
+    "ja": "おい！　誰か！　誰かいねぇのかよ！\n返事してくれ！　誰か――！",
+    "en": "Hey! Anyone! Is anybody there?! Answer me! Somebody, please—!"
+  },
+  {
+    "id": "section/5021/line/40/msg_character",
+    "ja": "ヴィルヘルムの声",
+    "en": "Wilhelm’s Voice"
+  },
+  {
+    "id": "section/5021/line/40/msg_text",
+    "ja": "逸れた……いや、分断された。\nマズい、このままでは",
+    "en": "We’ve become separated... No, someone split us up. This is bad. If it goes on..."
+  },
+  {
+    "id": "section/5021/line/41/msg_character",
+    "ja": "リカードの声",
+    "en": "Ricardo’s Voice"
+  },
+  {
+    "id": "section/5021/line/41/msg_text",
+    "ja": "アカン、これ最悪や。\nどんだけ森壊しても変わらんやんけ",
+    "en": "Oh, this is bad. No matter how much of the forest I knock down, nothin’ changes."
+  },
+  {
+    "id": "section/5021/line/42/msg_character",
+    "ja": "フェリスの声",
+    "en": "Ferris’s Voice"
+  },
+  {
+    "id": "section/5021/line/42/msg_text",
+    "ja": "こんなときにこんな手……クルシュ様……！",
+    "en": "A trick like this, now of all times... Lady Crusch...!"
+  },
+  {
+    "id": "section/5021/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/43/msg_text",
+    "ja": "が、ぁ……っ！",
+    "en": "G-Aah...!"
+  },
+  {
+    "id": "section/5021/line/44/msg_text",
+    "ja": "流れ込んでくる。流れ込んでくる。\n思念は濁流のように容赦なく、\nスバルの耳朶を通り抜け、",
+    "en": "The thoughts kept pouring in. They passed through Subaru’s ears like a flood that would not let up."
+  },
+  {
+    "id": "section/5021/line/45/msg_text",
+    "ja": "頭蓋の中に、頭蓋の中の脳に\n処理できない量が一挙に押し寄せた。",
+    "en": "They pressed into his skull all at once, more than his brain could process."
+  },
+  {
+    "id": "section/5021/line/46/msg_text",
+    "ja": "痛い、苦しい、のかもよくわからない。\n痛みではない。苦しみではない。重たい。",
+    "en": "He couldn’t even tell if it hurt or made him suffer. It was just unbearably heavy."
+  },
+  {
+    "id": "section/5021/line/47/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5021/line/47/msg_text",
+    "ja": "――親和性が高すぎるのか？\nすまない。深呼吸して耐えてくれ",
+    "en": "Is your affinity too strong? I’m sorry. Breathe deeply and bear it."
+  },
+  {
+    "id": "section/5021/line/47280/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/47280/msg_text",
+    "ja": "――っ",
+    "en": "—!"
+  },
+  {
+    "id": "section/5021/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/48/msg_text",
+    "ja": "お、前、この野郎……ッ",
+    "en": "Y-You bastard...!"
+  },
+  {
+    "id": "section/5021/line/49/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5021/line/49/msg_text",
+    "ja": "今は君だけのために調律する余裕がない。\n全員を引き戻すのが優先だ",
+    "en": "I don’t have time to adjust it for you alone. I need to bring everyone back first."
+  },
+  {
+    "id": "section/5021/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/5/msg_text",
+    "ja": "……なんだ？　この強烈な匂い……",
+    "en": "...What is that? That smell is strong..."
+  },
+  {
+    "id": "section/5021/line/50/msg_text",
+    "ja": "この意識の撹拌はユリウスの所業だ。\n幻覚を破る手段を伝えるために、\n何らかの魔法でこの状況を作り出している。",
+    "en": "Julius had caused their minds to mingle. He was using some sort of magic to tell everyone how to break the illusion."
+  },
+  {
+    "id": "section/5021/line/51/msg_text",
+    "ja": "こうしている間にも、誰かの幻覚の中で\nあの青い花が散り、解放されていく。\n少しずつだが確実にその数を減らしていく。",
+    "en": "Even as Subaru endured it, there were people whose blue flowers withered in their illusions, setting them free. Slowly but surely, fewer remained trapped."
+  },
+  {
+    "id": "section/5021/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/52/msg_text",
+    "ja": "このまま、全員解放されれば……",
+    "en": "If we can just get everyone out like this..."
+  },
+  {
+    "id": "section/5021/line/53/msg_text",
+    "ja": "スバルが脂汗を掻きつつ耐えていた、\nそんなとき――",
+    "en": "A cold sweat broke out on Subaru as he held on. Just then..."
+  },
+  {
+    "id": "section/5021/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/54/msg_text",
+    "ja": "――！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/5021/line/55/msg_text",
+    "ja": "突如現れた白影は、\n問答無用にスバルを連れ去る構え。\n――幻覚の術者だと、スバルは直感する。",
+    "en": "A white figure appeared from nowhere and grabbed for Subaru without a word. He had a feeling this was the caster behind the illusion."
+  },
+  {
+    "id": "section/5021/line/56/msg_text",
+    "ja": "当然、魔女教徒。\nここでスバルが連れ去られてしまえば、\n『見えざる手』に対抗する手段はなくなる。",
+    "en": "A Witch Cultist, of course. If they took him, the others would have no way to counter the Unseen Hand."
+  },
+  {
+    "id": "section/5021/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/57/msg_text",
+    "ja": "クソがっ……！",
+    "en": "Damn it...!"
+  },
+  {
+    "id": "section/5021/line/58/msg_text",
+    "ja": "踏ん張り、抵抗するものの\nスバルの力では敵うはずもなく、\nそのまま彼を引き摺って離脱を試み――",
+    "en": "He dug in his heels and struggled, but he was no match for his attacker, who began dragging him away."
+  },
+  {
+    "id": "section/5021/line/59/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/5021/line/59/msg_text",
+    "ja": "――そこまでにしていただこう",
+    "en": "That will do, I think."
+  },
+  {
+    "id": "section/5021/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/6/msg_text",
+    "ja": "こんなところに花……？",
+    "en": "Flowers in a place like this...?"
+  },
+  {
+    "id": "section/5021/line/60/msg_text",
+    "ja": "これでは勝てぬと襲撃者も諦めたのか\n自らの手で、そのフードを脱ぎ\n顔を晒した。",
+    "en": "Perhaps realizing there was no hope of winning, their attacker pulled down the hood and showed her face."
+  },
+  {
+    "id": "section/5021/line/61/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5021/line/61/msg_text",
+    "ja": "……殺しなさい。辱めは受けないわ",
+    "en": "...Go on and kill me. I will not be disgraced."
+  },
+  {
+    "id": "section/5021/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/62/msg_text",
+    "ja": "ラム！",
+    "en": "Ram!"
+  },
+  {
+    "id": "section/5021/line/65430/msg_character",
+    "ja": "パトラッシュ",
+    "en": "Patrasche"
+  },
+  {
+    "id": "section/5021/line/65430/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5021/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/7/msg_text",
+    "ja": "あがっ……！？",
+    "en": "Gah...?!"
+  },
+  {
+    "id": "section/5021/line/8/msg_text",
+    "ja": "息のできぬ苦悶の中、スバルは\n近くに自分の地竜がいるのに気づく。\n思わず愛竜の名を呼ぶが――",
+    "en": "Desperate for air, Subaru realized his ground dragon was nearby. He called out to her without thinking."
+  },
+  {
+    "id": "section/5021/line/87091/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/87091/msg_text",
+    "ja": "微精霊……",
+    "en": "A lesser spirit..."
+  },
+  {
+    "id": "section/5021/line/89510/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/89510/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5021/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5021/line/9/msg_text",
+    "ja": "くっ……う……パトラッシュ……",
+    "en": "Ghh... Patrasche..."
+  },
+  {
+    "id": "section/5021/scene/10/name",
+    "ja": "幻想空間",
+    "en": "The Illusion"
+  },
+  {
+    "id": "section/5021/scene/10/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

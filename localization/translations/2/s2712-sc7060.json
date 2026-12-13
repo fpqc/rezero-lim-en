@@ -1,0 +1,952 @@
+[
+  {
+    "id": "section/2712/line/128/msg_text",
+    "ja": "――大浴場で転倒して頭を打ったスバル。彼\nが目を覚ますと、そこは……",
+    "en": "Subaru fell in the bathhouse and hit his head. When he woke, he found himself…"
+  },
+  {
+    "id": "section/2712/line/129/msg_text",
+    "ja": "――温泉宿の部屋・夜",
+    "en": "Hot Spring Inn, Guest Room — Night"
+  },
+  {
+    "id": "section/2712/line/130/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/130/msg_text",
+    "ja": "……知らない天井だ",
+    "en": "…A ceiling I don’t recognize."
+  },
+  {
+    "id": "section/2712/line/131/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/131/msg_text",
+    "ja": "おーやぁ、目を覚ましたようだね",
+    "en": "Ohhh, you’re awake."
+  },
+  {
+    "id": "section/2712/line/132/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/132/msg_text",
+    "ja": "ロズっち……そうだ。\n一緒に温泉に入ってて……あれ、ここは？",
+    "en": "Roz… Right. We were in the hot spring together… Where are we?"
+  },
+  {
+    "id": "section/2712/line/133/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/133/msg_text",
+    "ja": "温泉の傍にあった宿だよ。\nずいぶん強く頭を打ったようだからね",
+    "en": "The inn next to the springs. You seem to have hit your head quite hard."
+  },
+  {
+    "id": "section/2712/line/134/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/134/msg_text",
+    "ja": "できる限りの手当てはしたけーぇれど、\n気分はどうだい？",
+    "en": "I did what I could to treat you. How do you feel?"
+  },
+  {
+    "id": "section/2712/line/135/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/135/msg_text",
+    "ja": "ああ、大丈夫だ……ホント悪ぃ。\n忙しいときだってのに、\nまた足引っ張っちまった",
+    "en": "Yeah, I’m okay… I’m really sorry. You’re busy enough already and I slowed you down again."
+  },
+  {
+    "id": "section/2712/line/136/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/136/msg_text",
+    "ja": "ただでさえ今日は文字通りロズっちに\nおんぶに抱っこだったってのに、\nさすがに情けなくて辛くなるぜ",
+    "en": "You’d literally been carrying me all day already. Kinda hard not to feel pathetic at this point."
+  },
+  {
+    "id": "section/2712/line/137/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/137/msg_text",
+    "ja": "気にすることはないよ。\n今晩はこのままここに泊まることに\nしたから、ゆっくり休むといい",
+    "en": "Don’t worry about it. I’ve decided we’ll stay here tonight. Take your time and rest."
+  },
+  {
+    "id": "section/2712/line/138/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/138/msg_text",
+    "ja": "何から何まで……でも、\n俺たちが帰らないと、エミリアたんたちが\n心配するんじゃねぇか？",
+    "en": "You’ve done everything for me… But won’t Emilia-tan and the others worry if we don’t get back?"
+  },
+  {
+    "id": "section/2712/line/139/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/139/msg_text",
+    "ja": "せめてロズっちだけでも、帰った方が……",
+    "en": "Maybe you should go back without me, anyway…"
+  },
+  {
+    "id": "section/2712/line/140/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/140/msg_text",
+    "ja": "それなら心配はいらなーぁいよ。\n旅館の対話鏡で、ラムに事情を\n伝えておいたからね",
+    "en": "Nooo need to worry. I told Ram what happened using the inn’s conversation mirror."
+  },
+  {
+    "id": "section/2712/line/140/option/0/msg_quote",
+    "ja": "たいわきょう……？",
+    "en": "A conversation mirror…?"
+  },
+  {
+    "id": "section/2712/line/140/option/0/msg_quote_subject",
+    "ja": "対話鏡？",
+    "en": "Conversation mirror?"
+  },
+  {
+    "id": "section/2712/line/140/option/1/msg_quote",
+    "ja": "ラムと話できてるのか。\nてか、もしかしなくても、\n俺のこと怒ってた？",
+    "en": "You got hold of Ram, huh? Is she mad at me? I bet she is."
+  },
+  {
+    "id": "section/2712/line/140/option/1/msg_quote_subject",
+    "ja": "ラムのこと",
+    "en": "Ask about Ram"
+  },
+  {
+    "id": "section/2712/line/141/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/141/msg_text",
+    "ja": "遠くに離れた者同士でも話をできる\n便利な『ミーティア』だーぁよ",
+    "en": "A handy metia that lets people speak from far away, you seee."
+  },
+  {
+    "id": "section/2712/line/142/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/142/msg_text",
+    "ja": "それよりも、屋敷に帰ったら、\n色々と覚悟をしておいた方が\nいいかもしれなーぁいね",
+    "en": "More to the point, you might want to brace yourself for when we get back to the manor."
+  },
+  {
+    "id": "section/2712/line/143/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/143/msg_text",
+    "ja": "ラムか……怒ってんだろうな",
+    "en": "Ram, huh… She’s probably mad."
+  },
+  {
+    "id": "section/2712/line/144/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/144/msg_text",
+    "ja": "うへぇ……ちょっと帰るのが怖くなってきた",
+    "en": "Ugh… I’m starting to get a little scared of going back."
+  },
+  {
+    "id": "section/2712/line/145/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/145/msg_text",
+    "ja": "その恐怖に立ち向かうための英気を、\nしっかり養うとしようじゃーぁないの",
+    "en": "Then let’s get plenty of rest so we’re ready to face that fear."
+  },
+  {
+    "id": "section/2712/line/146/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/146/msg_text",
+    "ja": "だな……災い転じて福となす。\nせっかくの機会だし、\n男同士で親睦を深めるとしようぜ",
+    "en": "Yeah… Make the best of a bad situation. We might as well take the chance to bond, man to man."
+  },
+  {
+    "id": "section/2712/line/147/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/147/msg_text",
+    "ja": "男同士の親睦……なんだか\n興味深い響きだーぁね",
+    "en": "Bonding, man to man… That sounds intriguing."
+  },
+  {
+    "id": "section/2712/line/148/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/148/msg_text",
+    "ja": "で、いったいどんなことをしようと\nいうんだい？",
+    "en": "What exactly did you have in mind?"
+  },
+  {
+    "id": "section/2712/line/149/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/149/msg_text",
+    "ja": "へへへ……温泉旅館に男が浴衣姿で\n二人っきり",
+    "en": "Hehehe… Two guys in yukata robes at a hot spring inn, all alone…"
+  },
+  {
+    "id": "section/2712/line/150/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/150/msg_text",
+    "ja": "こういうときは、好きな子の話をするのが、\n定番なんだぜ！",
+    "en": "This is when you’re supposed to talk about the girls you like!"
+  },
+  {
+    "id": "section/2712/line/151/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/151/msg_text",
+    "ja": "ちなみに俺は――",
+    "en": "Me, for example—"
+  },
+  {
+    "id": "section/2712/line/152/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/152/msg_text",
+    "ja": "わかっているから、\n言わなくてもいーぃよ",
+    "en": "I already know, so you needn’t tell me."
+  },
+  {
+    "id": "section/2712/line/153/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/153/msg_text",
+    "ja": "ズルッ……！\nなんだよ、ノリが悪ぃな",
+    "en": "No fair…! Where’s your sense of fun?"
+  },
+  {
+    "id": "section/2712/line/154/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/154/msg_text",
+    "ja": "そういうのは普段から胸の内に\n秘めていることを打ち明けるから\nわくわくするんじゃないかなーぁ？",
+    "en": "Isn’t the fun in sharing something you normally keep to yourself?"
+  },
+  {
+    "id": "section/2712/line/155/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/155/msg_text",
+    "ja": "ぐ、ぐぅの音も出ねぇ正論……",
+    "en": "Y-you’ve got me there. Can’t argue with that…"
+  },
+  {
+    "id": "section/2712/line/156/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/156/msg_text",
+    "ja": "本当に欲しいものは、\nそう簡単に口にはしないものだーぁよ",
+    "en": "People rarely speak easily about what they truly want."
+  },
+  {
+    "id": "section/2712/line/157/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/157/msg_text",
+    "ja": "おお、なんか大人っぽい台詞！",
+    "en": "Whoa, that sounds like something a grown-up would say!"
+  },
+  {
+    "id": "section/2712/line/158/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/158/msg_text",
+    "ja": "ロズっちの恋バナ、すげぇ興味出てきた。\nもしかして、あの道化メイクには\n甘酸っぱい初恋の思い出が――",
+    "en": "Now I really want to hear about who you love, Roz. Maybe that clown makeup hides bittersweet memories of a first love—"
+  },
+  {
+    "id": "section/2712/line/159/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/159/msg_text",
+    "ja": "――ベーぇつに詰まってないけどね",
+    "en": "It hides no such thing, nooo."
+  },
+  {
+    "id": "section/2712/line/160/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/160/msg_text",
+    "ja": "ないのか……",
+    "en": "Guess not…"
+  },
+  {
+    "id": "section/2712/line/161/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/161/msg_text",
+    "ja": "ふふ、そんなに私の恋について、\n聞きたいのかい？",
+    "en": "Hehe. Do you really want to hear about my love life that badly?"
+  },
+  {
+    "id": "section/2712/line/162/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/162/msg_text",
+    "ja": "そりゃ、大貴族ロズワールさんの恋愛話！\nどれだけ浮名を流してきたのか、同じ男と\nして大いに参考にさせていただきたいぜ！",
+    "en": "Of course! The great noble Roswaal’s romances! I’d love to learn a thing or two, man to man, from all the hearts you’ve stolen."
+  },
+  {
+    "id": "section/2712/line/163/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/163/msg_text",
+    "ja": "おやおや……しかし、\nそれだと君の期待には応えられないかも\nしれないねーぇ",
+    "en": "Well, well… I might disappoint you, in that caaase."
+  },
+  {
+    "id": "section/2712/line/164/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/164/msg_text",
+    "ja": "お？",
+    "en": "Oh?"
+  },
+  {
+    "id": "section/2712/line/165/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/165/msg_text",
+    "ja": "なにせ、私にとって心を焼くほどの想いは、\nたったの一度、ただの一人にしか向けられて\nいないのだーぁから",
+    "en": "I’ve only felt something strong enough to set my heart ablaze once, and only for one person."
+  },
+  {
+    "id": "section/2712/line/166/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/166/msg_text",
+    "ja": "おお！　たったの一人！　一度の恋！\nいいじゃんいいじゃん、盛り上がる！\n聞かせてくれよ、その話！",
+    "en": "Oh! One person! One love! Nice, nice, now we’re getting somewhere! Tell me that story!"
+  },
+  {
+    "id": "section/2712/line/167/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/167/msg_text",
+    "ja": "ふむ……そうだね。\nたまには、そんな話をするのもいい",
+    "en": "Hmm… Well. I suppose it’s all right to talk about it now and then."
+  },
+  {
+    "id": "section/2712/line/168/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/168/msg_text",
+    "ja": "……私とその女性との出会いは、\n私がまだまだ愚かで弱い子どもの頃でね",
+    "en": "…I met that woman when I was still a weak, foolish child."
+  },
+  {
+    "id": "section/2712/line/169/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/169/msg_text",
+    "ja": "大げさな話でなく、彼女と出会い、\n私の人生は変わった。世界が一変したんだ",
+    "en": "It’s no exaggeration that meeting her changed my life. My whole world changed."
+  },
+  {
+    "id": "section/2712/line/170/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/170/msg_text",
+    "ja": "それまでは空の色を、風の匂いを、\n日の光を、世界の鼓動を気にも留めて\nいなかったが、何ほどでもない",
+    "en": "Until then I’d paid no mind to the color of the sky, the smell of the wind, the sunlight, or the beating heart of the world. None of it mattered to me."
+  },
+  {
+    "id": "section/2712/line/171/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/171/msg_text",
+    "ja": "世界から置き去りにされたと思っていたのは\n私の勘違いで、私が世界に対して背を向けて\nいただけだった",
+    "en": "I thought the world had left me behind. I was mistaken. I was the one who had turned my back on it."
+  },
+  {
+    "id": "section/2712/line/172/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/172/msg_text",
+    "ja": "彼女は、それを私に教えてくれたんだ。\n誇張なく、命の恩人と言えるね",
+    "en": "She was the one who taught me that. I can say without exaggeration that she saved my life."
+  },
+  {
+    "id": "section/2712/line/173/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/173/msg_text",
+    "ja": "スバルくん？\nおや、ちょっと浸りすぎてしまったねーぇ。\n意味のわからない話をして……",
+    "en": "Subaru? Ah, I went on a little too long, didn’t I? Telling you a story that makes no sense…"
+  },
+  {
+    "id": "section/2712/line/174/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/174/msg_text",
+    "ja": "――いや、わかる。わかるよ",
+    "en": "…No. I understand. I really do."
+  },
+  {
+    "id": "section/2712/line/175/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/175/msg_text",
+    "ja": "ほう？",
+    "en": "Oh?"
+  },
+  {
+    "id": "section/2712/line/176/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/176/msg_text",
+    "ja": "命の恩人で、世界を変えてくれたんだろ？\n俺も、その気持ちは超わかる！　わかるよ！",
+    "en": "She saved you and changed your whole world, right? Believe me, I know exactly how that feels!"
+  },
+  {
+    "id": "section/2712/line/177/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/177/msg_text",
+    "ja": "そうだよ、切っ掛けはあっちからなんだ。\nだから、もらったもんを何とかして返したい\nだけで……それなんだよ！",
+    "en": "She’s the one who got things started, so you just want to find some way to give back what she gave you… That’s it!"
+  },
+  {
+    "id": "section/2712/line/178/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/178/msg_text",
+    "ja": "あ。わ、悪い、俺も盛り上がっちまって。\nけど、本当にわかると思ったんだよ",
+    "en": "Ah, s-sorry. I got carried away, too. I just really felt like I understood what you meant."
+  },
+  {
+    "id": "section/2712/line/179/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/179/msg_text",
+    "ja": "なぁ、ロズっち。\nその人って――",
+    "en": "Hey, Roz. Was she—?"
+  },
+  {
+    "id": "section/2712/line/180/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/180/msg_text",
+    "ja": "野暮なことは聞くもんじゃーぁないよ",
+    "en": "It’s rude to pryyy, you know."
+  },
+  {
+    "id": "section/2712/line/181/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/181/msg_text",
+    "ja": "――だよな。\nえっと、その……話してくれて、ありがとな",
+    "en": "…Yeah, it is. Um, well… Thanks for telling me."
+  },
+  {
+    "id": "section/2712/line/182/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/182/msg_text",
+    "ja": "あんな話でよければいつでも……\nとは、いかないかーぁな？",
+    "en": "If that kind of story suits you, then anytime… Well, perhaps not anytime."
+  },
+  {
+    "id": "section/2712/line/183/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/183/msg_text",
+    "ja": "私も、どうしてこんなことを\n君に話しているのか、\n少し解せない気分だよ",
+    "en": "I can’t entirely understand why I told you such a thing myself."
+  },
+  {
+    "id": "section/2712/line/184/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/184/msg_text",
+    "ja": "（なんだろう……いつも通り冗談めかした\n　口ぶりではあるんだけど、凄みっつーか、\n　迫力みたいなもんがあったな）",
+    "en": "(What was that…? He sounded like he was joking the way he always does, but there was something intense underneath it.)"
+  },
+  {
+    "id": "section/2712/line/185/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/185/msg_text",
+    "ja": "（ロズワールは、本当にその人のことが\n　好きなんだな……）",
+    "en": "(Roswaal really loves that woman…)"
+  },
+  {
+    "id": "section/2712/line/186/msg_text",
+    "ja": "想い人を語るロズワールの横顔を見ていると\nスバルの脳裏にも一人の少女が立ち現れる。",
+    "en": "As Subaru watched Roswaal speak about the one he loved, a girl came to mind."
+  },
+  {
+    "id": "section/2712/line/187/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/187/msg_text",
+    "ja": "（エミリア……）",
+    "en": "(Emilia…)"
+  },
+  {
+    "id": "section/2712/line/188/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/188/msg_text",
+    "ja": "――俺も、負けてらんねぇな",
+    "en": "I’d better step up my game too."
+  },
+  {
+    "id": "section/2712/line/189/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/189/msg_text",
+    "ja": "ん？　何か言ったかい？",
+    "en": "Hm? Did you say something?"
+  },
+  {
+    "id": "section/2712/line/190/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/190/msg_text",
+    "ja": "いやさ、ロズっちの話を聞いてたら、\n俺ももっと腹をくくらなきゃなって、\nそう思ったんだよ",
+    "en": "It’s just, after hearing your story, Roz, I realized I need to stop holding back."
+  },
+  {
+    "id": "section/2712/line/191/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/191/msg_text",
+    "ja": "ほーぉう、\nそれはどういう意味なのかな？",
+    "en": "Ooh? And what do you mean by thaaat?"
+  },
+  {
+    "id": "section/2712/line/192/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/192/msg_text",
+    "ja": "エミリアたんの力になりてぇってことだ",
+    "en": "I want to help Emilia-tan."
+  },
+  {
+    "id": "section/2712/line/193/msg_text",
+    "ja": "突然、異世界に放り込まれて途方に暮れ、\n避けようのない暴力にさらされていた\nスバルに差し伸べられたエミリアの手。",
+    "en": "He’d been thrown into another world, at a loss and facing violence he couldn’t avoid. Emilia had reached out to him."
+  },
+  {
+    "id": "section/2712/line/194/msg_text",
+    "ja": "あのとき救ってくれたエミリアの力に\nなりたくて今ここにいるのだと、\nスバルは決意を新たにする。",
+    "en": "She’d saved him. Now he remembered why he was here and resolved again to do what he could for her."
+  },
+  {
+    "id": "section/2712/line/195/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/195/msg_text",
+    "ja": "正直、国の王様になるっていうのは、\nちょっとピンときてなかったんだけどさ",
+    "en": "To be honest, I never really got why anyone would want to rule a country."
+  },
+  {
+    "id": "section/2712/line/196/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/196/msg_text",
+    "ja": "それでもそれがエミリアの願いなら\n全力で応援する！",
+    "en": "But if it’s what Emilia wants, I’ll back her with everything I’ve got!"
+  },
+  {
+    "id": "section/2712/line/197/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/197/msg_text",
+    "ja": "種族だか髪の色だか知らねぇが、\nそんなつまんねぇ障害があるってんなら\nなおさらだ！",
+    "en": "If people are gonna put stupid obstacles in her way because of her race or her hair color, all the more reason!"
+  },
+  {
+    "id": "section/2712/line/198/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/198/msg_text",
+    "ja": "ふふ……話した通り、\n道は険しーぃよ",
+    "en": "Hehe… As I said, the road will be a hard one."
+  },
+  {
+    "id": "section/2712/line/199/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/199/msg_text",
+    "ja": "楽な道を歩んで王様になった奴と、\n険しい道を歩んで王様になった奴",
+    "en": "You’ve got somebody who took the easy road to the throne, and somebody who took the hard one."
+  },
+  {
+    "id": "section/2712/line/200/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/200/msg_text",
+    "ja": "俺だったら断然、後者の方が\n王様に相応しいと思うね！",
+    "en": "If it were up to me, the second one’s by far the better choice to rule!"
+  },
+  {
+    "id": "section/2712/line/201/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/201/msg_text",
+    "ja": "ハンデ上等！　だからこそ\n王様になるべきって考え方もあるはずだろ",
+    "en": "Bring on the handicap! Maybe getting through it is precisely what makes her fit to rule."
+  },
+  {
+    "id": "section/2712/line/202/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/202/msg_text",
+    "ja": "なかなか面白いことを言うねーぇ。\nけど、具体的にはどうするんだい？",
+    "en": "An interesting argument. But what are you going to do about it?"
+  },
+  {
+    "id": "section/2712/line/203/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/203/msg_text",
+    "ja": "それは、まだわかんねぇけど……",
+    "en": "I haven’t worked that part out yet…"
+  },
+  {
+    "id": "section/2712/line/204/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/204/msg_text",
+    "ja": "庶民の俺からすると、こういうのって\n地盤固めが大事なんじゃねぇかなって、\n気がするんだよな",
+    "en": "From where I’m standing as a regular guy, it feels like building a base of support matters."
+  },
+  {
+    "id": "section/2712/line/205/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/205/msg_text",
+    "ja": "そりゃ、支援してくれる有力な貴族に\n挨拶回りをするのも大事だけどよ",
+    "en": "Of course it’s important to make the rounds and ask powerful nobles to back her."
+  },
+  {
+    "id": "section/2712/line/206/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/206/msg_text",
+    "ja": "もっとこう、領民目線っつーか、\n足元の草の根運動っつーか",
+    "en": "I’m thinking more about how it looks to the people living here. Something that starts from the ground up."
+  },
+  {
+    "id": "section/2712/line/207/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/207/msg_text",
+    "ja": "――ほーぉう",
+    "en": "…Ooh."
+  },
+  {
+    "id": "section/2712/line/208/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/208/msg_text",
+    "ja": "――ああ、いや、すまねぇ。\nロズっちがそこらへんを疎かに\nしてるって意味じゃなくてさ",
+    "en": "Oh, sorry. I didn’t mean you’re neglecting any of that, Roz."
+  },
+  {
+    "id": "section/2712/line/209/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/209/msg_text",
+    "ja": "ただ、俺が応援したくなる王様ってのは\nどんな奴かなって考えたらさ",
+    "en": "I was just thinking what kind of ruler I’d want to back."
+  },
+  {
+    "id": "section/2712/line/210/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/210/msg_text",
+    "ja": "庶民である俺たちのことも気にかけてくれる\n親しみを持てる人がいいなって思ったんだ",
+    "en": "I’d want a person who cares about ordinary people like us. Someone we can relate to."
+  },
+  {
+    "id": "section/2712/line/211/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/211/msg_text",
+    "ja": "なるほど、なるほーぉど。\n確かに大事な観点だ",
+    "en": "I see, I seeee. That is an important point."
+  },
+  {
+    "id": "section/2712/line/212/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/212/msg_text",
+    "ja": "貴族であれ庶民であれ、\n人の信頼を勝ち取るには、\n足を使わなければならない",
+    "en": "Noble or commoner, anyone who wants to earn people’s trust has to go out and meet them."
+  },
+  {
+    "id": "section/2712/line/213/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/213/msg_text",
+    "ja": "この頃は屋敷の近くの村にいくのも\nラムとレムばかりに任せてしまって\nいたのを思い出したよ",
+    "en": "You’ve reminded me that I’ve been leaving every visit to the village near the manor to Ram and Rem lately."
+  },
+  {
+    "id": "section/2712/line/214/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/214/msg_text",
+    "ja": "屋敷の近くに村があるのか？\nだったら、今度二人でいってみようぜ！",
+    "en": "There’s a village near the manor? Then let’s go together sometime!"
+  },
+  {
+    "id": "section/2712/line/215/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/215/msg_text",
+    "ja": "こう見えて、ガキとお年寄りには\nなんでか好かれるんだよ",
+    "en": "Hard to believe, but kids and old people tend to like me for some reason."
+  },
+  {
+    "id": "section/2712/line/216/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/216/msg_text",
+    "ja": "そーぉれは心強い話だ。\n新しい使用人の紹介がてら、\n私もいくとしようかーぁな",
+    "en": "How reassuring. I think I’ll come along and introduce my new servant while I’m there."
+  },
+  {
+    "id": "section/2712/line/217/msg_text",
+    "ja": "約束を交わすスバルとロズワール。\n旅館の夜はゆっくりと更けていった。",
+    "en": "Subaru and Roswaal made their plans. The night at the inn wore on at an unhurried pace."
+  },
+  {
+    "id": "section/2712/line/218/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/218/msg_text",
+    "ja": "いいや",
+    "en": "No."
+  },
+  {
+    "id": "section/2712/line/219/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/219/msg_text",
+    "ja": "たーぁだ、色々と覚悟しておいた方が\nいいかもしれないね",
+    "en": "Buuut you might want to prepare yourself for the worst anyway."
+  },
+  {
+    "id": "section/2712/line/45115/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/45115/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/2712/line/59849/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2712/line/59849/msg_text",
+    "ja": "……ふ。",
+    "en": "…Heh."
+  },
+  {
+    "id": "section/2712/line/61153/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2712/line/61153/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/2712/scene/7060/name",
+    "ja": "お泊まり[♪]",
+    "en": "Staying the Night[♪]"
+  },
+  {
+    "id": "section/2712/scene/7060/route",
+    "ja": "IFルート：ロズワール",
+    "en": "IF Route: Roswaal"
+  }
+]

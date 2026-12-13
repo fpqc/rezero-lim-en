@@ -1,0 +1,642 @@
+[
+  {
+    "id": "section/2012/line/100/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/100/msg_text",
+    "ja": "――誰にも言わないから安心しろ。\n人はみな、その感触の前では……",
+    "en": "Relax, I won't tell anybody. Nobody can resist how that fur feels—"
+  },
+  {
+    "id": "section/2012/line/101/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/101/msg_text",
+    "ja": "グハァッ",
+    "en": "Guh!"
+  },
+  {
+    "id": "section/2012/line/102/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/102/msg_text",
+    "ja": "いって…\nって、最後まで聞けよ！",
+    "en": "Ow… Hey, let me finish!"
+  },
+  {
+    "id": "section/2012/line/103/msg_text",
+    "ja": "ベアトリスの魔法で吹き飛ばされたスバル。\nひとりでに閉まった扉を彼が再び開けると、\nそこは清潔感のあるトイレだった。",
+    "en": "Beatrice's magic sent Subaru flying. The door shut on its own, and when he opened it again, there was a spotless restroom on the other side."
+  },
+  {
+    "id": "section/2012/line/104/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/104/msg_text",
+    "ja": "あれ、トイレになってる……？",
+    "en": "Huh? Now it's a restroom…?"
+  },
+  {
+    "id": "section/2012/line/105/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/105/msg_text",
+    "ja": "これがベアトリス様の『扉渡り』",
+    "en": "That's Lady Beatrice's Door Crossing."
+  },
+  {
+    "id": "section/2012/line/106/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/106/msg_text",
+    "ja": "つまり屋敷の扉のどことでも自室に\n繋げられる魔法ってことか？",
+    "en": "So it's magic that lets her link her room to any door in the manor?"
+  },
+  {
+    "id": "section/2012/line/107/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/107/msg_text",
+    "ja": "そう。一度、ベアトリス様が気配を\n消されたら、屋敷の扉を総当たりしない限り\n見つからないわ",
+    "en": "Yes. Once Lady Beatrice conceals her presence, you'd have to try every door in the manor to find her."
+  },
+  {
+    "id": "section/2012/line/108/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/108/msg_text",
+    "ja": "そういうこと言われると、\n無駄に見つけたくなっちまうのが、\n男心だよな",
+    "en": "When you put it like that, a guy just wants to find her for the hell of it."
+  },
+  {
+    "id": "section/2012/line/109/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/109/msg_text",
+    "ja": "――ここだ！",
+    "en": "It's this one!"
+  },
+  {
+    "id": "section/2012/line/110/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2012/line/110/msg_text",
+    "ja": "――ひゃんっ！？",
+    "en": "Eek?!"
+  },
+  {
+    "id": "section/2012/line/111/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2012/line/111/msg_text",
+    "ja": "すごいね、スバル",
+    "en": "Nice work, Subaru."
+  },
+  {
+    "id": "section/2012/line/112/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2012/line/112/msg_text",
+    "ja": "また正解を引きやがったのよ！",
+    "en": "The little pest got it right again, in fact!"
+  },
+  {
+    "id": "section/2012/line/113/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/113/msg_text",
+    "ja": "言っただろ、俺はゲームマスター泣かせの\nフラグクラッシャーだ！",
+    "en": "I told you, I'm a flag crusher. Every game master's worst nightmare!"
+  },
+  {
+    "id": "section/2012/line/114/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2012/line/114/msg_text",
+    "ja": "言ってる意味がわからないのよ！",
+    "en": "Betty hasn't the faintest idea what you're saying, in fact!"
+  },
+  {
+    "id": "section/2012/line/115/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/115/msg_text",
+    "ja": "俺もお前が誰だかわかんねえよ。\nロズっちの妹？",
+    "en": "And I haven't the faintest idea who you are. Rozzy's little sister?"
+  },
+  {
+    "id": "section/2012/line/116/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2012/line/116/msg_text",
+    "ja": "アレの親戚扱いなんて願い下げなのよ。\nお前、\nよっぽどベティーを怒らせたいのかしら？",
+    "en": "Betty wants nothing to do with being related to that thing. Are you trying to make Betty angry, I suppose?"
+  },
+  {
+    "id": "section/2012/line/117/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2012/line/117/msg_text",
+    "ja": "ベティーはロズワールのお屋敷にある\n禁書庫の司書さんだよー",
+    "en": "Betty's the librarian in charge of the Forbidden Library here at Roswaal's manor."
+  },
+  {
+    "id": "section/2012/line/118/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/118/msg_text",
+    "ja": "ロズワール様は王国最高の魔術師。\n人目に触れさせられない本も\nたくさんあります",
+    "en": "Lord Roswaal is the finest mage in the kingdom. He has plenty of books the public must never see."
+  },
+  {
+    "id": "section/2012/line/119/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/119/msg_text",
+    "ja": "ベアトリス様は契約で、\nそれを守ってらっしゃるのです",
+    "en": "Lady Beatrice is under contract to protect them."
+  },
+  {
+    "id": "section/2012/line/120/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2012/line/120/msg_text",
+    "ja": "わかったらさっさと消えるのよ！",
+    "en": "Now that you know, hurry up and get lost, in fact!"
+  },
+  {
+    "id": "section/2012/line/121/msg_text",
+    "ja": "――ロズワール邸の庭・昼",
+    "en": "—Roswaal Manor, Garden · Day"
+  },
+  {
+    "id": "section/2012/line/122/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/122/msg_text",
+    "ja": "屋敷全体の案内はこれでおしまいね。\nここまでで質問は？",
+    "en": "That concludes the tour of the manor. Any questions so far?"
+  },
+  {
+    "id": "section/2012/line/123/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/123/msg_text",
+    "ja": "終わってから言うのもなんだけど、\n案内イベントって本来ならエミリアたんが\nやってくれるべきイベントな気がしないか？",
+    "en": "Bit late to bring this up, but doesn't the tour feel like an event Emilia-tan should've been the one to do?"
+  },
+  {
+    "id": "section/2012/line/124/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/124/msg_text",
+    "ja": "ないようだから、実際の仕事の方に\n移るとしましょうか。\nラムの仕事をバルスにも手伝ってもらうわ",
+    "en": "Since you have no questions, let's move on to the actual work. You'll help Ram with her duties, Barusu."
+  },
+  {
+    "id": "section/2012/line/125/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/125/msg_text",
+    "ja": "ここで俺の秘められた、\n執事スキルが覚醒する展開！",
+    "en": "And here's where my secret butler skills awaken!"
+  },
+  {
+    "id": "section/2012/line/126/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/126/msg_text",
+    "ja": "今日のラムの仕事は、前庭と庭園の手入れ。\n昼食の準備を手伝って、その後、\n銀食器を磨き。寝台の布団干し",
+    "en": "Today Ram has to tend the front yard and garden, help prepare lunch, polish the silverware, and air the bedding."
+  },
+  {
+    "id": "section/2012/line/127/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/127/msg_text",
+    "ja": "洗濯と浴室の掃除。\n月に一度の屋敷全体のすす払い…",
+    "en": "Then there's the wash, the bath to clean, and the monthly dusting of the entire manor…"
+  },
+  {
+    "id": "section/2012/line/128/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/128/msg_text",
+    "ja": "……あ、ああ……",
+    "en": "…R-Right…"
+  },
+  {
+    "id": "section/2012/line/130/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/2012/line/130/msg_text",
+    "ja": "もちろん、私が指示をすれば、\n何でも言うことを聞くとーぉも",
+    "en": "Of course, if I give the order, I'm suuure they'll do whatever I say—"
+  },
+  {
+    "id": "section/2012/line/190/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2012/line/190/msg_text",
+    "ja": "小刻みに震えないでください。\n気色悪いです",
+    "en": "Please stop trembling like that. It's disgusting."
+  },
+  {
+    "id": "section/2012/line/47278/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/47278/msg_text",
+    "ja": "――",
+    "en": "—"
+  },
+  {
+    "id": "section/2012/line/67/msg_text",
+    "ja": "――ロズワール邸の使用人となったスバル。\n彼の新たな日々が幕を開ける。",
+    "en": "And so Subaru's new life as a servant at Roswaal Manor began."
+  },
+  {
+    "id": "section/2012/line/68/msg_text",
+    "ja": "――ロズワール邸の衣装部屋・朝",
+    "en": "—Roswaal Manor, Dressing Room · Morning"
+  },
+  {
+    "id": "section/2012/line/69/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2012/line/69/msg_text",
+    "ja": "それじゃちょっとあんまり……\n他に合うのはなかったの、スバル？",
+    "en": "That's a little much… Was there really nothing else that fit, Subaru?"
+  },
+  {
+    "id": "section/2012/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/70/msg_text",
+    "ja": "女物なら何故かあったんだが",
+    "en": "For some reason, they had women's clothes that fit."
+  },
+  {
+    "id": "section/2012/line/71/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2012/line/71/msg_text",
+    "ja": "申し訳ありません、お客様……\n改め、スバルくん",
+    "en": "I'm terribly sorry, sir… I mean, Subaru-kun."
+  },
+  {
+    "id": "section/2012/line/72/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/72/msg_text",
+    "ja": "無様ですね、お客様……改め、バルス",
+    "en": "You look ridiculous, sir… I mean, Barusu."
+  },
+  {
+    "id": "section/2012/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/73/msg_text",
+    "ja": "おい、姉様。\n俺の名前が目潰しの呪文になってんぞ",
+    "en": "Hey, big sis. You turned my name into a spell that blinds people."
+  },
+  {
+    "id": "section/2012/line/74/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/74/msg_text",
+    "ja": "レム、無様なバルスの姿を見て\n気付くことは？",
+    "en": "Rem, what do you notice about how ridiculous Barusu looks?"
+  },
+  {
+    "id": "section/2012/line/75/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2012/line/75/msg_text",
+    "ja": "肩回りがおかしいのと、足が短いことと、\n目つきが恐いことですか？",
+    "en": "Something's wrong with the shoulders, his legs are short, and his eyes are scary. Is that it?"
+  },
+  {
+    "id": "section/2012/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/76/msg_text",
+    "ja": "どうにもならない部分が\n二ヶ所入ってきたな！",
+    "en": "Two of those are things I can't do anything about!"
+  },
+  {
+    "id": "section/2012/line/77/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/77/msg_text",
+    "ja": "こんな貧相な格好で\n働かせておくなんてできないわ",
+    "en": "We can't let you work looking that shabby."
+  },
+  {
+    "id": "section/2012/line/78/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/78/msg_text",
+    "ja": "屋敷の、ひいてはロズワール様の\n品位が疑われるから",
+    "en": "It would reflect poorly on the manor, and on Lord Roswaal himself."
+  },
+  {
+    "id": "section/2012/line/79/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/79/msg_text",
+    "ja": "上着だけでも直してしまいましょう。\nレム、お願い",
+    "en": "Let's at least fix the jacket. Rem, if you would."
+  },
+  {
+    "id": "section/2012/line/80/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2012/line/80/msg_text",
+    "ja": "それじゃ、私は王選の勉強があるから。\nスバルもお仕事、頑張ってね",
+    "en": "Well, I've got to study for the Royal Selection. Good luck with your work, Subaru."
+  },
+  {
+    "id": "section/2012/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/81/msg_text",
+    "ja": "なにそれ超うれしい。\nやる気がモリモリでたわ",
+    "en": "Now that makes my day. I'm fired up already."
+  },
+  {
+    "id": "section/2012/line/82/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2012/line/82/msg_text",
+    "ja": "採寸します。\nそこに背筋を伸ばして立ってください",
+    "en": "I'll take your measurements. Please stand over there with your back straight."
+  },
+  {
+    "id": "section/2012/line/83/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2012/line/83/msg_text",
+    "ja": "両手を肩の高さで伸ばして……",
+    "en": "Stretch your arms out at shoulder height…"
+  },
+  {
+    "id": "section/2012/line/83/option/0/msg_quote",
+    "ja": "うひ",
+    "en": "Eep!"
+  },
+  {
+    "id": "section/2012/line/83/option/0/msg_quote_subject",
+    "ja": "声を出す",
+    "en": "Let out a sound"
+  },
+  {
+    "id": "section/2012/line/83/option/1/msg_quote",
+    "ja": "…………",
+    "en": "…………"
+  },
+  {
+    "id": "section/2012/line/83/option/1/msg_quote_subject",
+    "ja": "声を殺す",
+    "en": "Stifle the sound"
+  },
+  {
+    "id": "section/2012/line/84/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2012/line/84/msg_text",
+    "ja": "あまり変な声を出さないでください。\n不愉快です",
+    "en": "Please refrain from making strange noises. It's unpleasant."
+  },
+  {
+    "id": "section/2012/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/85/msg_text",
+    "ja": "今のは不可抗力だろ！\n色々とこそばゆくて男の子は大変なんだよ！",
+    "en": "I couldn't help it! Everything tickles, okay? It's hard being a guy!"
+  },
+  {
+    "id": "section/2012/line/86/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/86/msg_text",
+    "ja": "それが終わったら屋敷を案内するわ。\nついてきなさい、バルス",
+    "en": "Once that's done, I'll show you around the manor. Follow me, Barusu."
+  },
+  {
+    "id": "section/2012/line/87/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/87/msg_text",
+    "ja": "ここが貴賓室――",
+    "en": "This is the guest parlor—"
+  },
+  {
+    "id": "section/2012/line/88/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/88/msg_text",
+    "ja": "ここが浴室――",
+    "en": "This is the bathroom—"
+  },
+  {
+    "id": "section/2012/line/89/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/89/msg_text",
+    "ja": "ここが厨房――",
+    "en": "This is the kitchen—"
+  },
+  {
+    "id": "section/2012/line/90/msg_text",
+    "ja": "――ロズワール邸の廊下・朝",
+    "en": "—Roswaal Manor, Hallway · Morning"
+  },
+  {
+    "id": "section/2012/line/91/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2012/line/91/msg_text",
+    "ja": "――そして、ここがお手洗い",
+    "en": "—And this is the restroom."
+  },
+  {
+    "id": "section/2012/line/92/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/92/msg_text",
+    "ja": "これだけの豪邸。\nトイレもさぞかしでかいんだろうな……",
+    "en": "A mansion this huge has got to have one heck of a toilet…"
+  },
+  {
+    "id": "section/2012/line/93/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2012/line/93/msg_text",
+    "ja": "どれどれ、お邪魔しますよー",
+    "en": "Well, let's have a look. Pardon the intrusion!"
+  },
+  {
+    "id": "section/2012/line/94/msg_text",
+    "ja": "スバルが扉を開く。しかし、その向こうに\n広がっていたのはトイレではなく、\n今朝彼が迷い込んだ書庫だった。",
+    "en": "Subaru opened the door. Beyond it lay the library he'd stumbled into that morning."
+  },
+  {
+    "id": "section/2012/line/95/msg_text",
+    "ja": "――ロズワール邸の禁書庫・朝",
+    "en": "—Roswaal Manor, Forbidden Library · Morning"
+  },
+  {
+    "id": "section/2012/line/96/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2012/line/96/msg_text",
+    "ja": "にーちゃ素敵。\n最高の毛並みなのよー！",
+    "en": "Big Brother, you're wonderful. Your fur is the softest in the whole world!"
+  },
+  {
+    "id": "section/2012/line/97/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2012/line/97/msg_text",
+    "ja": "うふふあはは……",
+    "en": "Hee hee, ha ha…"
+  },
+  {
+    "id": "section/2012/line/98/msg_text",
+    "ja": "禁書庫で見た目相応の童女のごとく\nパックとじゃれ合っていたベアトリスは、\nスバルの視線に気づいて固まる。",
+    "en": "Beatrice had been playing with Puck like the little girl she appeared to be. She froze when she noticed Subaru watching."
+  },
+  {
+    "id": "section/2012/line/99/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2012/line/99/msg_text",
+    "ja": "ハッ！？",
+    "en": "Huh?!"
+  },
+  {
+    "id": "section/2012/scene/51/name",
+    "ja": "使用人の日々",
+    "en": "Life as a Servant"
+  },
+  {
+    "id": "section/2012/scene/51/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

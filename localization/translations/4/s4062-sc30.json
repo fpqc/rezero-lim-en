@@ -1,0 +1,997 @@
+[
+  {
+    "id": "section/4062/line/1/msg_text",
+    "ja": "――何もかも失い、街道にただ一人放り出さ\nれたスバル。そんな彼の前に……",
+    "en": "—Having lost everything, Subaru is left alone on the road. Then something approaches..."
+  },
+  {
+    "id": "section/4062/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/10/msg_text",
+    "ja": "……そうか",
+    "en": "...I see."
+  },
+  {
+    "id": "section/4062/line/100/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/100/msg_text",
+    "ja": "逃げて、どうなる……",
+    "en": "What good would running do...?"
+  },
+  {
+    "id": "section/4062/line/101/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/101/msg_text",
+    "ja": "勇気を、貸してくれ、レム――",
+    "en": "Lend me your courage, Rem..."
+  },
+  {
+    "id": "section/4062/line/102/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4062/line/102/msg_text",
+    "ja": "――スバル？",
+    "en": "—Subaru?"
+  },
+  {
+    "id": "section/4062/line/11/msg_text",
+    "ja": "彼の身に何が起きたのかは、\nこうして単独の地竜を見れば明らかだった。",
+    "en": "Seeing the ground dragon alone told him enough about what had happened to Otto."
+  },
+  {
+    "id": "section/4062/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/12/msg_text",
+    "ja": "……いこう",
+    "en": "...Let's go."
+  },
+  {
+    "id": "section/4062/line/12806/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/12806/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4062/line/13/msg_text",
+    "ja": "御者台に乗り込み手綱を握ると、\n地竜は戸惑うように\nスバルをつぶらな瞳で一旦見上げたのち",
+    "en": "He climbed onto the driver's bench and took the reins. The ground dragon looked up at him with wide, puzzled eyes."
+  },
+  {
+    "id": "section/4062/line/14/msg_text",
+    "ja": "――銀色の月の輝きの下で、\n竜車はゆっくりと走り出した。",
+    "en": "—Under the silver light of the moon, the carriage slowly began to move."
+  },
+  {
+    "id": "section/4062/line/15/msg_text",
+    "ja": "ゆっくり、ゆっくりと、竜車は走り続けた。",
+    "en": "On and on it went, slowly, slowly."
+  },
+  {
+    "id": "section/4062/line/16/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/4062/line/16/msg_text",
+    "ja": "――あれ、スバル？",
+    "en": "—Huh? Subaru?"
+  },
+  {
+    "id": "section/4062/line/17/msg_character",
+    "ja": "ミルド",
+    "en": "Mildo"
+  },
+  {
+    "id": "section/4062/line/17/msg_text",
+    "ja": "やっぱスバルだ",
+    "en": "It is Subaru!"
+  },
+  {
+    "id": "section/4062/line/18/msg_character",
+    "ja": "ダイン",
+    "en": "Dain"
+  },
+  {
+    "id": "section/4062/line/18/msg_text",
+    "ja": "どしたの、スバル",
+    "en": "What's wrong, Subaru?"
+  },
+  {
+    "id": "section/4062/line/19/msg_character",
+    "ja": "リュカ",
+    "en": "Luca"
+  },
+  {
+    "id": "section/4062/line/19/msg_text",
+    "ja": "小汚い、スバル。臭い",
+    "en": "You're filthy, Subaru. You stink."
+  },
+  {
+    "id": "section/4062/line/2/msg_text",
+    "ja": "――リーファウス街道・夜",
+    "en": "—Lifaus Highway, night"
+  },
+  {
+    "id": "section/4062/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/20/msg_text",
+    "ja": "お前、ら……",
+    "en": "You... guys..."
+  },
+  {
+    "id": "section/4062/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/21/msg_text",
+    "ja": "今回は間に合っちまうのかよ……",
+    "en": "So this time I actually made it..."
+  },
+  {
+    "id": "section/4062/line/22/msg_text",
+    "ja": "――安堵で、張り詰めていた\n心の糸が切れたのか、それとも、",
+    "en": "Had the tension finally snapped in his relief? Or..."
+  },
+  {
+    "id": "section/4062/line/23/msg_text",
+    "ja": "もう本当はとっくに疲れ果て、\n諦めていたのに間に合ってしまい、",
+    "en": "...had he already been exhausted and given up long before, only to make it in time anyway?"
+  },
+  {
+    "id": "section/4062/line/24/msg_text",
+    "ja": "まだ続くのか、まだ終わらぬのかと、\n心が折れてしまったのか――",
+    "en": "Was the thought of it still going on, still not ending, too much for him to take?"
+  },
+  {
+    "id": "section/4062/line/25/msg_text",
+    "ja": "スバルは意識を失い、その場に倒れた。",
+    "en": "Subaru lost consciousness and collapsed."
+  },
+  {
+    "id": "section/4062/line/26/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/4062/line/26/msg_text",
+    "ja": "スバル！？",
+    "en": "Subaru?!"
+  },
+  {
+    "id": "section/4062/line/262/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/262/msg_text",
+    "ja": "ラムに、妹なんて、いないわ",
+    "en": "Ram... has no sister."
+  },
+  {
+    "id": "section/4062/line/27/msg_text",
+    "ja": "――最初に目に入ったのは\n見知った調度品だった。",
+    "en": "—The first thing he saw was familiar furniture."
+  },
+  {
+    "id": "section/4062/line/28/msg_text",
+    "ja": "身体を起こし、部屋の中を見回して、\nロズワール邸の客室であることを確かめる。\nその広いベッドの脇には――",
+    "en": "He sat up and looked around. He was in a guest room at Roswaal Manor. Next to the wide bed..."
+  },
+  {
+    "id": "section/4062/line/29/msg_text",
+    "ja": "メイドの少女の姿があった。",
+    "en": "...sat a young maid."
+  },
+  {
+    "id": "section/4062/line/29461/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/29461/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4062/line/3/msg_text",
+    "ja": "レムを失い、オットーに見捨てられ、\n白鯨すらもスバルを捨て置いた。暗闇の中、\nスバルはどこまでも一人きりだった。",
+    "en": "Rem was gone. Otto had abandoned him. Even the White Whale had left him there. In that darkness, Subaru was as alone as he could be."
+  },
+  {
+    "id": "section/4062/line/30/msg_text",
+    "ja": "スバルは、思わず少女の手を握る。\nその柔らかな感触は、彼の知るそれと\nほぼ同じものではあったが――",
+    "en": "Without thinking, Subaru took the girl's hand. It felt soft, almost exactly as he remembered."
+  },
+  {
+    "id": "section/4062/line/31/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/31/msg_text",
+    "ja": "――何を気安く触っているの、バルス",
+    "en": "—What do you think you're touching, Barusu?"
+  },
+  {
+    "id": "section/4062/line/32/msg_text",
+    "ja": "レムであるはずがなかった。",
+    "en": "Of course it wasn't Rem."
+  },
+  {
+    "id": "section/4062/line/33/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/33/msg_text",
+    "ja": "数日ぶりにラムと会えたのが\n嬉しいのはわかるけど、そうして\n本能のままに飛びかからないで。いやらしい",
+    "en": "Ram understands that you're delighted to see her after a few days, but please don't pounce on her like an animal. It's indecent."
+  },
+  {
+    "id": "section/4062/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/34/msg_text",
+    "ja": "あぁ……そう、だよな",
+    "en": "Ah... Right. Of course."
+  },
+  {
+    "id": "section/4062/line/35/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/35/msg_text",
+    "ja": "それじゃ、バルス。\n話を聞かせてもらうとするわ",
+    "en": "Now, Barusu. I will hear what you have to say."
+  },
+  {
+    "id": "section/4062/line/36/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/36/msg_text",
+    "ja": "ひどい有様だったわ。外れた肩と割れた額。\n折れた肋骨は接いであるけど、無理したら\n傷が開くわ。血と泥で汚れた服は処分した",
+    "en": "You were a mess. A dislocated shoulder and a split forehead. Your ribs have been mended, but move too much and you'll reopen the injuries. I disposed of the clothes covered in blood and mud."
+  },
+  {
+    "id": "section/4062/line/36503/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/36503/msg_text",
+    "ja": "――レム！",
+    "en": "—Rem!"
+  },
+  {
+    "id": "section/4062/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/37/msg_text",
+    "ja": "……ああ、そら助かる",
+    "en": "...Right. Thanks."
+  },
+  {
+    "id": "section/4062/line/38/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/38/msg_text",
+    "ja": "何があったの？",
+    "en": "What happened?"
+  },
+  {
+    "id": "section/4062/line/38/option/0/msg_quote",
+    "ja": "……俺の傷、治してくれたのって……",
+    "en": "...Who healed me...?"
+  },
+  {
+    "id": "section/4062/line/38/option/0/msg_quote_subject",
+    "ja": "話をそらす",
+    "en": "Change the subject"
+  },
+  {
+    "id": "section/4062/line/38/option/1/msg_quote",
+    "ja": "……レムが、ラムの異変を共感覚で察知して",
+    "en": "...Rem sensed something was wrong with you through your link."
+  },
+  {
+    "id": "section/4062/line/38/option/1/msg_quote_subject",
+    "ja": "答える",
+    "en": "Answer her"
+  },
+  {
+    "id": "section/4062/line/39/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/39/msg_text",
+    "ja": "エミリア様よ",
+    "en": "Lady Emilia."
+  },
+  {
+    "id": "section/4062/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/4/msg_text",
+    "ja": "レム……レム……許してくれ",
+    "en": "Rem... Rem... Please forgive me."
+  },
+  {
+    "id": "section/4062/line/40/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/40/msg_text",
+    "ja": "王都でエミリア様とバルスの間に\n何があったのか、ラムは聞いてないわ。\n興味もない",
+    "en": "Ram hasn't heard what happened between Lady Emilia and Barusu in the capital. She isn't interested, either."
+  },
+  {
+    "id": "section/4062/line/41/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/41/msg_text",
+    "ja": "今の反応を見れば、どうせバルスが\n碌でもないことをしたんでしょう",
+    "en": "From the look on your face, I assume Barusu did something utterly foolish."
+  },
+  {
+    "id": "section/4062/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/42/msg_text",
+    "ja": "辛辣だな",
+    "en": "Harsh."
+  },
+  {
+    "id": "section/4062/line/43/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/43/msg_text",
+    "ja": "相応の評価だと思うけど？",
+    "en": "I think it's fair."
+  },
+  {
+    "id": "section/4062/line/44/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/44/msg_text",
+    "ja": "核心に踏み込むのが怖くて、\n答えるのを少しでも先延ばしに\nしようとしてるヘタレにはぴったりだわ",
+    "en": "It suits a coward who's afraid to get to the point and is putting off his answer even now."
+  },
+  {
+    "id": "section/4062/line/45/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/45/msg_text",
+    "ja": "それで、何があったの？",
+    "en": "So, what happened?"
+  },
+  {
+    "id": "section/4062/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/46/msg_text",
+    "ja": "――レムが、死んだ",
+    "en": "—Rem... died."
+  },
+  {
+    "id": "section/4062/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/47/msg_text",
+    "ja": "俺、援軍を連れてこようと思って\nあっちこっちに声をかけたんだけど……\n誰も取り合ってくれなくて……",
+    "en": "I tried to bring back reinforcements. I asked everyone I could think of... but nobody would take me seriously..."
+  },
+  {
+    "id": "section/4062/line/47731/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/47731/msg_text",
+    "ja": "夢……",
+    "en": "A dream..."
+  },
+  {
+    "id": "section/4062/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/48/msg_text",
+    "ja": "それで、せめてみんなを逃がそうと……\n行商人を使って……",
+    "en": "So I tried to get everyone out, at least... with the help of some merchants..."
+  },
+  {
+    "id": "section/4062/line/49/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/49/msg_text",
+    "ja": "バルス、話が見えないわ",
+    "en": "Barusu, I don't understand."
+  },
+  {
+    "id": "section/4062/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/5/msg_text",
+    "ja": "お、前は……",
+    "en": "Y-you're..."
+  },
+  {
+    "id": "section/4062/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/50/msg_text",
+    "ja": "――レムが、死んだ",
+    "en": "—Rem died."
+  },
+  {
+    "id": "section/4062/line/51/msg_text",
+    "ja": "いや、そうではない。殺した。\nスバルが死なせたのだ。これで四度目。\n口にした瞬間、胸の中の何かが堰を切り、",
+    "en": "No. He had killed her. Subaru had let her die. This was the fourth time. Saying it aloud broke something open in his chest."
+  },
+  {
+    "id": "section/4062/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/52/msg_text",
+    "ja": "俺が……何もできなくて――",
+    "en": "I... I couldn't do anything..."
+  },
+  {
+    "id": "section/4062/line/53/msg_text",
+    "ja": "とめどなく涙が溢れ出た。",
+    "en": "Tears poured out of him, and wouldn't stop."
+  },
+  {
+    "id": "section/4062/line/54/msg_text",
+    "ja": "四度も繰り返していながら、\n彼がレムのために泣くのは\nこれが初めてのことになる。",
+    "en": "It had happened four times, and this was the first time he'd cried for Rem."
+  },
+  {
+    "id": "section/4062/line/55/msg_text",
+    "ja": "やっと純粋に、\nただレムのためだけに流す涙――",
+    "en": "At last, the tears were for her and no one else."
+  },
+  {
+    "id": "section/4062/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/56/msg_text",
+    "ja": "街道に霧が……白鯨が、出たんだ。\nそれで、レムが俺を逃がそうとして……",
+    "en": "There was fog on the road. The White Whale... appeared. Rem tried to get me out..."
+  },
+  {
+    "id": "section/4062/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/57/msg_text",
+    "ja": "でも、俺は霧の中に\n取り残されて……それで――",
+    "en": "But I got stranded in the fog, and then..."
+  },
+  {
+    "id": "section/4062/line/58/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/58/msg_text",
+    "ja": "バルス",
+    "en": "Barusu."
+  },
+  {
+    "id": "section/4062/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/59/msg_text",
+    "ja": "それで、俺は……",
+    "en": "And then, I..."
+  },
+  {
+    "id": "section/4062/line/59539/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/59539/msg_text",
+    "ja": "――っ",
+    "en": "—!"
+  },
+  {
+    "id": "section/4062/line/6/msg_text",
+    "ja": "見覚えのあるそれは間違いなく、\nオットーが所有していた地竜だ。\n竜車は今も引いたままであったが――",
+    "en": "He recognized it. That was Otto's ground dragon. The carriage was still hitched to it, but..."
+  },
+  {
+    "id": "section/4062/line/60/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/60/msg_text",
+    "ja": "レムって、誰のこと？",
+    "en": "Who is Rem?"
+  },
+  {
+    "id": "section/4062/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/61/msg_text",
+    "ja": "あ、ぇ、は……？",
+    "en": "Ah, uh, what...?"
+  },
+  {
+    "id": "section/4062/line/62/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/62/msg_text",
+    "ja": "レムって誰のことなの、バルス",
+    "en": "Who are you talking about, Barusu? Who is Rem?"
+  },
+  {
+    "id": "section/4062/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/63/msg_text",
+    "ja": "だ、誰も何も……",
+    "en": "Wh-what do you mean, who...?"
+  },
+  {
+    "id": "section/4062/line/64/msg_text",
+    "ja": "――レムッテダレノコト？\n質問の意味が呑み込めず、彼は間の抜けた\n慌てぶりを晒すのみであったが、",
+    "en": "Who is Rem? He couldn't grasp what she was asking. He could only stammer in bewilderment."
+  },
+  {
+    "id": "section/4062/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/65/msg_text",
+    "ja": "馬鹿なこと言うなよ！\nおま、お前の、お前の妹の名前だろ！？\nレムだぞ？　レムだ。ふざけてる場合じゃ",
+    "en": "Don't be stupid! Y-your little sister, that's who! Rem! You know, Rem! This isn't the time to joke—"
+  },
+  {
+    "id": "section/4062/line/66/msg_text",
+    "ja": "ラムがふざけているわけでないことくらいは\n理解できた。――この姉が妹のことで\nそんなふざけ方はあり得ない。",
+    "en": "He knew Ram wasn't joking. This sister could never joke about Rem that way."
+  },
+  {
+    "id": "section/4062/line/66274/msg_character",
+    "ja": "地竜",
+    "en": "Ground Dragon"
+  },
+  {
+    "id": "section/4062/line/66274/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4062/line/67/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/67/msg_text",
+    "ja": "――ラムに妹なんていないわ",
+    "en": "—Ram has no sister."
+  },
+  {
+    "id": "section/4062/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/68/msg_text",
+    "ja": "ふざけるな！　レムがいなけりゃ……",
+    "en": "Don't give me that! Without Rem..."
+  },
+  {
+    "id": "section/4062/line/68/option/0/msg_quote",
+    "ja": "屋敷の掃除や、料理はどうやってんだよ！\nレムがいなけりゃ、この屋敷はまともに\n回らねぇじゃねぇか！？",
+    "en": "Who cleans the manor and cooks the meals? This place couldn't run properly without Rem!"
+  },
+  {
+    "id": "section/4062/line/68/option/0/msg_quote_subject",
+    "ja": "屋敷の仕事は？",
+    "en": "What about the housework?"
+  },
+  {
+    "id": "section/4062/line/68/option/1/msg_quote",
+    "ja": "そうだ！\n魔獣の森の騒ぎはどういう話になるんだ！\n俺と、レムとお前とで、魔獣を……",
+    "en": "That's it! What do you remember about the attack in the forest? You, Rem, and I fought the mabeasts..."
+  },
+  {
+    "id": "section/4062/line/68/option/1/msg_quote_subject",
+    "ja": "魔獣の件は？",
+    "en": "What about the mabeasts?"
+  },
+  {
+    "id": "section/4062/line/69/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/69/msg_text",
+    "ja": "本当にどうかしているわよ、バルス。\n癪に障るけれど、ウルガルムの群れを\n撲滅できたのはバルスの手柄が半分",
+    "en": "There is something seriously wrong with you, Barusu. It pains me to say it, but you deserve half the credit for wiping out the pack of Wolgarms."
+  },
+  {
+    "id": "section/4062/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/7/msg_text",
+    "ja": "……あいつは、オットーは？",
+    "en": "...Where is he? Where's Otto?"
+  },
+  {
+    "id": "section/4062/line/70/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/70/msg_text",
+    "ja": "あとはラムの努力とロズワール様の\nお力が全て。……その、レムとかいう名前の\n生き別れの妹の滑り込む隙間なんてないわ",
+    "en": "The rest was entirely due to Ram's efforts and Lord Roswaal's power. There's no room in that story for some long-lost sister named Rem."
+  },
+  {
+    "id": "section/4062/line/71/msg_text",
+    "ja": "スバルの抗弁を聞いても、ラムは頑なに\n妹の存在を認めようとはしない。",
+    "en": "Whatever Subaru said in protest, Ram refused to acknowledge the existence of a sister."
+  },
+  {
+    "id": "section/4062/line/72/msg_text",
+    "ja": "屋敷で起こった繰り返しの日々の顛末も、\nラムの中では違う話とすり替わっている。",
+    "en": "In Ram's mind, even the outcome of those repeated days at the manor had been replaced by a different story."
+  },
+  {
+    "id": "section/4062/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/73/msg_text",
+    "ja": "冗談にも、なってない……\n悪夢にしたって、\n出来が悪すぎるだろうが……",
+    "en": "It's not even funny... Even a nightmare should make more sense than this..."
+  },
+  {
+    "id": "section/4062/line/74/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/74/msg_text",
+    "ja": "ラムはいつだって本気でいるわ。\n夢を見ているのはバルスの方でしょう",
+    "en": "Ram is always perfectly serious. Barusu is the one who seems to be dreaming."
+  },
+  {
+    "id": "section/4062/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/75/msg_text",
+    "ja": "夢……夢？　夢だと！？　ふざけるな！",
+    "en": "Dreaming... A dream? A dream?! Don't give me that!"
+  },
+  {
+    "id": "section/4062/line/76/msg_text",
+    "ja": "スバルはベッドから飛び起きる。\n足がふらつき、全身は痛みで軋むが、\n激情が彼を歩かせ続けた。",
+    "en": "Subaru sprang out of bed. His legs buckled and his body groaned with pain, but anger kept him moving."
+  },
+  {
+    "id": "section/4062/line/77/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/77/msg_text",
+    "ja": "バルス、まだ立ち上がったら……",
+    "en": "Barusu, if you get up now..."
+  },
+  {
+    "id": "section/4062/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/78/msg_text",
+    "ja": "うるせぇ！　黙って……黙って見てろ！",
+    "en": "Shut up! Just... shut up and watch!"
+  },
+  {
+    "id": "section/4062/line/78593/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/78593/msg_text",
+    "ja": "ぐ……",
+    "en": "Ngh..."
+  },
+  {
+    "id": "section/4062/line/79/msg_text",
+    "ja": "屋敷三階の通路を真っ直ぐに抜け、\n幾度も通った部屋の前に立った。\nスバルは、レムの部屋のドアノブを掴み、",
+    "en": "He went straight down the third-floor corridor to the room he'd visited so often. Subaru took hold of Rem's doorknob..."
+  },
+  {
+    "id": "section/4062/line/8/msg_text",
+    "ja": "だが、その車上にはスバルを突き落とした\n青年の姿は見当たらない。",
+    "en": "There was no sign of the young man who'd pushed him off the carriage."
+  },
+  {
+    "id": "section/4062/line/80/msg_text",
+    "ja": "一気にその部屋へと押し入る。\n踏み込んだ部屋の内装は簡素だが、\n慎ましやかに少女らしい装飾がされて――",
+    "en": "...and burst inside. He expected the plain furnishings, and the modest little touches she'd added."
+  },
+  {
+    "id": "section/4062/line/80415/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/80415/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4062/line/81/msg_text",
+    "ja": "いなかった。",
+    "en": "There were none."
+  },
+  {
+    "id": "section/4062/line/82/msg_text",
+    "ja": "そこには何もなかった。\nただの殺風景な空き部屋だ。",
+    "en": "There was nothing there. Just a bare, empty room."
+  },
+  {
+    "id": "section/4062/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/83/msg_text",
+    "ja": "……嘘、だろ",
+    "en": "...This can't be happening."
+  },
+  {
+    "id": "section/4062/line/84/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/84/msg_text",
+    "ja": "バルス、満足した？",
+    "en": "Satisfied, Barusu?"
+  },
+  {
+    "id": "section/4062/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/85/msg_text",
+    "ja": "レムは……ここには……",
+    "en": "Rem... She was here..."
+  },
+  {
+    "id": "section/4062/line/86/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/86/msg_text",
+    "ja": "――そんな人は、この屋敷には\n最初からいなかったわ",
+    "en": "—No such person has ever lived in this house."
+  },
+  {
+    "id": "section/4062/line/86763/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/86763/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4062/line/87/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/87/msg_text",
+    "ja": "どうしてしまったの、バルス。\nこの屋敷の使用人は、今はラムとバルスの\n二人でしょう",
+    "en": "What has happened to you, Barusu? There are two servants working here now. Ram and Barusu."
+  },
+  {
+    "id": "section/4062/line/87735/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/87735/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4062/line/88/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/88/msg_text",
+    "ja": "バルスが転がり込んでくる前は、\nラムが一人で全部やっていたわ",
+    "en": "Before Barusu came tumbling in, Ram did all of it herself."
+  },
+  {
+    "id": "section/4062/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/89/msg_text",
+    "ja": "そんな……そんなわけねぇ！\nできるわきゃねぇんだ！\nレムが、おまえの妹がいないと……！",
+    "en": "No... There's no way! You couldn't have! Without Rem, your sister..."
+  },
+  {
+    "id": "section/4062/line/9/msg_text",
+    "ja": "御者台にはいくつも十字架を模した短剣が\n突き刺さり、血痕が残されている。",
+    "en": "Several cross-shaped daggers stuck out of the driver's bench. Blood stained the wood."
+  },
+  {
+    "id": "section/4062/line/90/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/90/msg_text",
+    "ja": "いい加減にしなさい、バルス",
+    "en": "That's enough, Barusu."
+  },
+  {
+    "id": "section/4062/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4062/line/91/msg_text",
+    "ja": "俺、には……",
+    "en": "I don't even..."
+  },
+  {
+    "id": "section/4062/line/92/msg_text",
+    "ja": "レムの命を嘆く資格も、\n許しを請う資格すらもないというのか。",
+    "en": "Did he not even have the right to grieve for Rem, or beg forgiveness?"
+  },
+  {
+    "id": "section/4062/line/93/msg_text",
+    "ja": "レムの唯一の家族であるラムでさえ、\n自分を責めてくれない。\n罪を背負うことすら許されない。",
+    "en": "Even Ram, Rem's only family, wouldn't blame him. He wasn't allowed so much as to carry the guilt."
+  },
+  {
+    "id": "section/4062/line/94/msg_text",
+    "ja": "どうして世界は\nこんなにも自分に冷たいのか――",
+    "en": "Why was the world so cold to him?"
+  },
+  {
+    "id": "section/4062/line/95/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/95/msg_text",
+    "ja": "部屋に戻って、寝ていなさい。\n疲れて色々と混乱してるんでしょう",
+    "en": "Go back to your room and lie down. You're exhausted. It must all be getting muddled in your head."
+  },
+  {
+    "id": "section/4062/line/96/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4062/line/96/msg_text",
+    "ja": "眠れば、悪い夢なんて忘れるわ",
+    "en": "Sleep, and you'll forget your bad dream."
+  },
+  {
+    "id": "section/4062/line/97/msg_text",
+    "ja": "そうだ、悪い夢なのだ。観測できぬ現実など\n夢と、どれだけ違うというのか。\n忘れる――逃げることも、彼にはできる。",
+    "en": "Right. A bad dream. What difference was there between a dream and a reality no one else could see? He could forget. He could run from it."
+  },
+  {
+    "id": "section/4062/line/98/msg_text",
+    "ja": "逃げて、逃げて、逃げてしまえば――",
+    "en": "If he just ran, and ran, and kept running..."
+  },
+  {
+    "id": "section/4062/line/99/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4062/line/99/msg_text",
+    "ja": "大丈夫です。レムはずっと、\nスバルくんの後ろで見守っていますから",
+    "en": "It's all right. I'll always be behind you, watching over you, Subaru."
+  },
+  {
+    "id": "section/4062/scene/30/name",
+    "ja": "霧晴れて",
+    "en": "The Fog Lifts"
+  },
+  {
+    "id": "section/4062/scene/30/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

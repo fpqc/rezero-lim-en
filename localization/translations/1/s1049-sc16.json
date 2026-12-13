@@ -1,0 +1,457 @@
+[
+  {
+    "id": "section/1049/line/25/msg_text",
+    "ja": "――『剣聖』ラインハルトと『腸狩り』エル\nザの、規格外の戦いが始まった。その間、倒\nれたロム爺と銀髪少女に駆け寄るスバル。",
+    "en": "Reinhard and Elsa clash.\nSubaru runs to fallen Rom\nand the silver-haired girl."
+  },
+  {
+    "id": "section/1049/line/26/msg_text",
+    "ja": "――盗品蔵の隅・夜",
+    "en": "Corner of the Loot House — Night"
+  },
+  {
+    "id": "section/1049/line/27/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1049/line/27/msg_text",
+    "ja": "うぅ……",
+    "en": "Ugh…"
+  },
+  {
+    "id": "section/1049/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1049/line/28/msg_text",
+    "ja": "ロム爺、生きてたのか！",
+    "en": "Old Man Rom, you’re alive!"
+  },
+  {
+    "id": "section/1049/line/29/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1049/line/29/msg_text",
+    "ja": "まだ安心はできない。\nすぐに治療しないと……",
+    "en": "He’s not out of danger yet. He needs treatment right away…"
+  },
+  {
+    "id": "section/1049/line/29/option/0/msg_quote",
+    "ja": "いいのか？\nこの爺さん、お前の徽章を盗んだ一味だぜ？",
+    "en": "You sure about that? This old guy was with the thief who took your insignia."
+  },
+  {
+    "id": "section/1049/line/29/option/0/msg_quote_subject",
+    "ja": "忠告する",
+    "en": "Caution her"
+  },
+  {
+    "id": "section/1049/line/29/option/1/msg_quote",
+    "ja": "いつもそうやって\n誰にでも辻ヒールしてんの？",
+    "en": "Do you always go around casting heals on everybody you meet?"
+  },
+  {
+    "id": "section/1049/line/29/option/1/msg_quote_subject",
+    "ja": "呆れる",
+    "en": "Marvel at her"
+  },
+  {
+    "id": "section/1049/line/30/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1049/line/30/msg_text",
+    "ja": "だからよ。無事に治ってもらって、\nその恩を逆手に情報を聞き出すの",
+    "en": "Exactly. I’ll make sure he recovers, then use him owing me a favor to get information."
+  },
+  {
+    "id": "section/1049/line/31/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1049/line/31/msg_text",
+    "ja": "命の恩人相手なら\n嘘なんてきっとつかないわ。\nこれも私のための行為よ",
+    "en": "I’m sure he wouldn’t lie to someone who saved his life. I’m doing this for my own sake, too."
+  },
+  {
+    "id": "section/1049/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1049/line/32/msg_text",
+    "ja": "はは……",
+    "en": "Ha ha…"
+  },
+  {
+    "id": "section/1049/line/33/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1049/line/33/msg_text",
+    "ja": "言っておくけど、この人のためじゃなくて、\n私のためよ。無事に治ってもらって、\nその恩を逆手に徽章の情報を聞き出すの",
+    "en": "I’ll have you know I’m doing this for myself. I’ll make sure he recovers, then use him owing me a favor to find out about my insignia."
+  },
+  {
+    "id": "section/1049/line/34/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1049/line/34/msg_text",
+    "ja": "命の恩人相手なら\n嘘なんてきっとつかないわ",
+    "en": "I’m sure he wouldn’t lie to someone who saved his life."
+  },
+  {
+    "id": "section/1049/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1049/line/35/msg_text",
+    "ja": "はは……",
+    "en": "Ha ha…"
+  },
+  {
+    "id": "section/1049/line/36/msg_text",
+    "ja": "――盗品蔵の中央・夜",
+    "en": "Center of the Loot House — Night"
+  },
+  {
+    "id": "section/1049/line/37/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1049/line/37/msg_text",
+    "ja": "――しっ！",
+    "en": "Hah!"
+  },
+  {
+    "id": "section/1049/line/39/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1049/line/39/msg_text",
+    "ja": "――！？\n噂通り……いえ、\n噂以上の存在なのね、あなたは",
+    "en": "—?! Just like they say… No, you’re even better than the rumors."
+  },
+  {
+    "id": "section/1049/line/40/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/40/msg_text",
+    "ja": "ご期待にそえるかどうか……",
+    "en": "I wonder whether I’ll live up to your expectations…"
+  },
+  {
+    "id": "section/1049/line/41/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1049/line/41/msg_text",
+    "ja": "その腰の剣は使わないのかしら。\n伝説の切れ味、味わってみたいのだけれど",
+    "en": "Aren’t you going to use the sword at your hip? I’d love to taste that legendary blade."
+  },
+  {
+    "id": "section/1049/line/42/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/42/msg_text",
+    "ja": "この剣は抜くべきとき以外は\n抜けないようになっている",
+    "en": "This sword cannot be drawn except at a time when it ought to be drawn."
+  },
+  {
+    "id": "section/1049/line/43/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/43/msg_text",
+    "ja": "鞘から刀身が出ていないということは、\nそのときではないということです。\nですから――",
+    "en": "The fact it hasn’t left its sheath means that time has not come. And so…"
+  },
+  {
+    "id": "section/1049/line/44/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/44/msg_text",
+    "ja": "――こちらの剣でお相手させてもらいます。\nご不満ですか？",
+    "en": "I’ll face you with this sword. Do you have any objection?"
+  },
+  {
+    "id": "section/1049/line/45/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1049/line/45/msg_text",
+    "ja": "――いいえ。素敵。素敵だわ。\n楽しませてちょうだい、ね！",
+    "en": "…None. Lovely. Very lovely. Now, please do entertain me!"
+  },
+  {
+    "id": "section/1049/line/46/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1049/line/46/msg_text",
+    "ja": "――――！",
+    "en": "—!"
+  },
+  {
+    "id": "section/1049/line/47/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/47/msg_text",
+    "ja": "……武器を失ったのなら、\n投降をお勧めします",
+    "en": "…Now that you’ve lost your weapon, I suggest you surrender."
+  },
+  {
+    "id": "section/1049/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1049/line/48/msg_text",
+    "ja": "二本目があるぞ、ラインハルト！",
+    "en": "She’s got a second blade, Reinhard!"
+  },
+  {
+    "id": "section/1049/line/49/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/49/msg_text",
+    "ja": "――――！",
+    "en": "—!"
+  },
+  {
+    "id": "section/1049/line/50/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1049/line/50/msg_text",
+    "ja": "よくわかったわね",
+    "en": "You knew, did you?"
+  },
+  {
+    "id": "section/1049/line/50/option/0/msg_quote",
+    "ja": "実体験があったんでな！",
+    "en": "I’ve seen it firsthand!"
+  },
+  {
+    "id": "section/1049/line/50/option/0/msg_quote_subject",
+    "ja": "誇る",
+    "en": "Boast about it"
+  },
+  {
+    "id": "section/1049/line/50/option/1/msg_quote",
+    "ja": "お前に種明かしするつもりはねぇよ！",
+    "en": "I’m not giving away my secrets to you!"
+  },
+  {
+    "id": "section/1049/line/50/option/1/msg_quote_subject",
+    "ja": "濁す",
+    "en": "Keep it to yourself"
+  },
+  {
+    "id": "section/1049/line/51/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1049/line/51/msg_text",
+    "ja": "ただし、牙は二本だけではないの。\n……仕切り直しに付き合っていただける？",
+    "en": "But I have more than two fangs. …Would you be so kind as to start again with me?"
+  },
+  {
+    "id": "section/1049/line/52/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/52/msg_text",
+    "ja": "全ての武器を切り落とせば、\n満足してもらえるかな？",
+    "en": "Would it satisfy you if I cut down every weapon you have?"
+  },
+  {
+    "id": "section/1049/line/53/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1049/line/53/msg_text",
+    "ja": "牙がなくなれば爪で。爪がなくなれば骨で。\n骨がなくなるのならば命で。\n――それが『腸狩り』のやり方よ",
+    "en": "If I lose my fangs, I’ll use my claws. If I lose those, I’ll use my bones. If I lose my bones, I’ll give it my life. That’s how the Bowel Hunter fights."
+  },
+  {
+    "id": "section/1049/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1049/line/54/msg_text",
+    "ja": "まさかラインハルトですら、\n決め手に欠けるってんじゃねぇだろうな……？",
+    "en": "Don’t tell me even Reinhard can’t finish this…?"
+  },
+  {
+    "id": "section/1049/line/55/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1049/line/55/msg_text",
+    "ja": "私が精霊術を使ってるから、\nラインハルトは本気が出せないの",
+    "en": "Reinhard can’t fight at full strength while I’m using spirit arts."
+  },
+  {
+    "id": "section/1049/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1049/line/56/msg_text",
+    "ja": "どういう因果関係？",
+    "en": "How does that work?"
+  },
+  {
+    "id": "section/1049/line/57/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1049/line/57/msg_text",
+    "ja": "ラインハルトが本当に戦うつもりになれば、\n大気中のマナは私にそっぽ向くもの……",
+    "en": "If Reinhard really starts fighting, the mana in the air will turn away from me…"
+  },
+  {
+    "id": "section/1049/line/58/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1049/line/58/msg_text",
+    "ja": "……そろそろ治療が終わる。\n合図したら、彼に声をかけて",
+    "en": "…I’m almost done treating him. When I give you the signal, call to him."
+  },
+  {
+    "id": "section/1049/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1049/line/59/msg_text",
+    "ja": "あ、ああ",
+    "en": "R-right."
+  },
+  {
+    "id": "section/1049/line/60/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1049/line/60/msg_text",
+    "ja": "……もう大丈夫。合図をお願い",
+    "en": "…I’m done. Please tell him."
+  },
+  {
+    "id": "section/1049/line/60/option/0/msg_quote",
+    "ja": "ラインハルト！\nよくわからんが、やっちまえ！",
+    "en": "Reinhard! I don’t really get it, but go get her!"
+  },
+  {
+    "id": "section/1049/line/60/option/0/msg_quote_subject",
+    "ja": "ざっくり",
+    "en": "Keep it simple"
+  },
+  {
+    "id": "section/1049/line/60/option/1/msg_quote",
+    "ja": "今から全力を出していいぞ、ラインハルト！",
+    "en": "You can go all out now, Reinhard!"
+  },
+  {
+    "id": "section/1049/line/60/option/1/msg_quote_subject",
+    "ja": "細かく",
+    "en": "Be specific"
+  },
+  {
+    "id": "section/1049/line/61/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/61/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/1049/line/62/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1049/line/62/msg_text",
+    "ja": "――何を見せてくれるの？",
+    "en": "…What will you show me?"
+  },
+  {
+    "id": "section/1049/line/63/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/63/msg_text",
+    "ja": "――承知した",
+    "en": "Understood."
+  },
+  {
+    "id": "section/1049/line/64/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1049/line/64/msg_text",
+    "ja": "――何を見せてくれるの？",
+    "en": "…What will you show me?"
+  },
+  {
+    "id": "section/1049/line/65/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1049/line/65/msg_text",
+    "ja": "アストレア家の剣撃を――",
+    "en": "A sword strike of House Astrea—"
+  },
+  {
+    "id": "section/1049/scene/16/name",
+    "ja": "剣聖の威力",
+    "en": "The Sword Saint’s Power"
+  },
+  {
+    "id": "section/1049/scene/16/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

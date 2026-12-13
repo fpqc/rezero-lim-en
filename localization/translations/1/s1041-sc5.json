@@ -1,0 +1,262 @@
+[
+  {
+    "id": "section/1041/line/1/msg_text",
+    "ja": "――あっさりとチンピラ三人組を追い払っ\nた、赤髪の騎士ラインハルトに、スバルが丁\n重に感謝を伝えると……",
+    "en": "The red-haired knight Reinhard drives off the three thugs with ease. Subaru offers him his most formal thanks…"
+  },
+  {
+    "id": "section/1041/line/10/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/10/msg_text",
+    "ja": "仕方のないことだよ。\n多くの人にとって、彼らのような相手と\n反目する危険は避けたいはずだからね",
+    "en": "It can’t be helped. Most people would rather avoid the danger of making enemies of men like those three."
+  },
+  {
+    "id": "section/1041/line/11/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/11/msg_text",
+    "ja": "その点、衛兵を呼んだ君の判断は\n正しかったよ",
+    "en": "With that in mind, you were right to call for the guards."
+  },
+  {
+    "id": "section/1041/line/11/option/0/msg_quote",
+    "ja": "ラインハルトって、衛兵なの？\n全然そうは見えないけど",
+    "en": "Are you a guard, Reinhard? You sure don’t look like one."
+  },
+  {
+    "id": "section/1041/line/11/option/0/msg_quote_subject",
+    "ja": "問い返す",
+    "en": "Ask him directly"
+  },
+  {
+    "id": "section/1041/line/11/option/1/msg_quote",
+    "ja": "まぁ、いつの時代、どこの世界でも、\n犯罪者は公権力を恐れるってこったな",
+    "en": "Well, no matter the age or the world, crooks are scared of the law."
+  },
+  {
+    "id": "section/1041/line/11/option/1/msg_quote_subject",
+    "ja": "納得する",
+    "en": "See his point"
+  },
+  {
+    "id": "section/1041/line/12/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/12/msg_text",
+    "ja": "まぁ、似たようなものだよ。\n今日は非番で制服を着ていないし、\n厳つさが足りない自覚はあるけどね",
+    "en": "Well, something like that. I’m off duty, so I’m out of uniform. I realize I don’t look especially imposing."
+  },
+  {
+    "id": "section/1041/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/13/msg_text",
+    "ja": "そういえば……\n『剣聖』とか呼ばれてた気がするけど",
+    "en": "Come to think of it… Didn’t they call you the Sword Saint?"
+  },
+  {
+    "id": "section/1041/line/14/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/14/msg_text",
+    "ja": "ああ……家が少しだけ特殊でね",
+    "en": "Ah… My family is a little unusual."
+  },
+  {
+    "id": "section/1041/line/14/option/0/msg_quote",
+    "ja": "『剣聖』って、\n家柄か何かを表してるのか？",
+    "en": "Does “Sword Saint” have something to do with your family lineage?"
+  },
+  {
+    "id": "section/1041/line/14/option/0/msg_quote_subject",
+    "ja": "話題を進める",
+    "en": "Ask about the title"
+  },
+  {
+    "id": "section/1041/line/14/option/1/msg_quote",
+    "ja": "ひょっとして、\n悪いこと聞いちゃったか？",
+    "en": "Sorry, did I touch a sore spot?"
+  },
+  {
+    "id": "section/1041/line/14/option/1/msg_quote_subject",
+    "ja": "表情を気にする",
+    "en": "Notice his expression"
+  },
+  {
+    "id": "section/1041/line/15/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/15/msg_text",
+    "ja": "君は……そうか、知らないのか。\nそうだね、家柄ではないけど、\n役柄には近いかもしれない",
+    "en": "You… Oh, of course, you don’t know. Well, it’s not so much a lineage. It’s closer to a role."
+  },
+  {
+    "id": "section/1041/line/16/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/16/msg_text",
+    "ja": "まぁ、かけられた期待の重さに\n潰れそうな日々だとも。",
+    "en": "Some days it feels as if the weight of those expectations might crush me, though."
+  },
+  {
+    "id": "section/1041/line/2/msg_text",
+    "ja": "――王都の裏通り・昼",
+    "en": "Royal Capital, Back Alley — Day"
+  },
+  {
+    "id": "section/1041/line/3/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/3/msg_text",
+    "ja": "そんなに畏まる必要はないよ。\n実際、戦いにはならなかったんだ",
+    "en": "No need to be so formal. It didn’t even come to a fight."
+  },
+  {
+    "id": "section/1041/line/4/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/4/msg_text",
+    "ja": "向こうも3対2になって、\n優位性を確保できなくなってのことだ。\n僕一人じゃ、こうはいかなかった",
+    "en": "Once it was three against two, they no longer had enough of an advantage. It wouldn’t have gone this way if I’d been alone."
+  },
+  {
+    "id": "section/1041/line/4/option/0/msg_quote",
+    "ja": "それ、謙遜しすぎじゃねぇの？\n俺なんか戦力になんねぇし",
+    "en": "Aren’t you being a little TOO modest? I’m no help in a fight."
+  },
+  {
+    "id": "section/1041/line/4/option/0/msg_quote_subject",
+    "ja": "すごいのに",
+    "en": "You’re stronger than that"
+  },
+  {
+    "id": "section/1041/line/4/option/1/msg_quote",
+    "ja": "なんだそれ、謙虚すぎるだろ。\nなのに嫌味に聞こえないのがすげぇよ",
+    "en": "Wow, that’s modest. The impressive part is you actually sound sincere."
+  },
+  {
+    "id": "section/1041/line/4/option/1/msg_quote_subject",
+    "ja": "すごいから",
+    "en": "That’s what makes you impressive"
+  },
+  {
+    "id": "section/1041/line/5/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/5/msg_text",
+    "ja": "そんなことはない、僕はそう思うけどね",
+    "en": "I don’t think that’s true. That’s how I see it, anyway."
+  },
+  {
+    "id": "section/1041/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/6/msg_text",
+    "ja": "……あ、えーっと、\nラインハルトさん……でいいんスか？",
+    "en": "…Ah, um, Mr. Reinhard… Is that right?"
+  },
+  {
+    "id": "section/1041/line/7/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/7/msg_text",
+    "ja": "呼び捨てで構わないよ、スバル",
+    "en": "Just Reinhard is fine, Subaru."
+  },
+  {
+    "id": "section/1041/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/8/msg_text",
+    "ja": "さらっと距離詰めてきたな。\nえっと、改めてありがとう、ラインハルト",
+    "en": "Wow, first-name basis already. Well, thanks again, Reinhard."
+  },
+  {
+    "id": "section/1041/line/82/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/82/msg_text",
+    "ja": "いや、構わないよ\n聞かれて困ることじゃないからね",
+    "en": "No, it’s quite all right. It’s no trouble to be asked."
+  },
+  {
+    "id": "section/1041/line/83/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/83/msg_text",
+    "ja": "なかなか強かだね。\nこれは、僕は必要なかったかな？",
+    "en": "You’re rather shrewd. Perhaps you didn’t need me after all?"
+  },
+  {
+    "id": "section/1041/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/84/msg_text",
+    "ja": "そいつはさすがに買い被りだと思うぜ……",
+    "en": "Okay, now you’re definitely giving me too much credit…"
+  },
+  {
+    "id": "section/1041/line/85/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/85/msg_text",
+    "ja": "そうかな？\n褒め言葉と受け取っておくよ",
+    "en": "Do I? I’ll take that as a compliment."
+  },
+  {
+    "id": "section/1041/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/9/msg_text",
+    "ja": "俺の叫びを聞いて駆けつけてくれたのは\nお前だけだぜ、マジ寂しい",
+    "en": "You were the only one who came when I called. Seriously, it’s lonely out here."
+  },
+  {
+    "id": "section/1041/scene/5/name",
+    "ja": "剣聖ラインハルト",
+    "en": "Reinhard the Sword Saint"
+  },
+  {
+    "id": "section/1041/scene/5/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

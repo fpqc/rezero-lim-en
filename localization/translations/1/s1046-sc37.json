@@ -1,0 +1,372 @@
+[
+  {
+    "id": "section/1046/line/1/msg_text",
+    "ja": "――蔵の中へと場所を替え話を続けるも、耳\nを貸してもらえずに歯痒い思いをするスバ\nル。いたずらに時間だけが過ぎ、やがて……",
+    "en": "They moved inside the loot house to keep talking, but Subaru grew frustrated when no one would hear him out. Precious time slipped away until, at last…"
+  },
+  {
+    "id": "section/1046/line/10/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1046/line/10/msg_text",
+    "ja": "なら話は早いじゃねーか。\nこいつがお目当ての徽章だ。\nおっと、直接触らずに確かめな",
+    "en": "Why didn’t you say so? Here’s the insignia you’re after. Ah-ah, look all you like, but keep your hands to yourself."
+  },
+  {
+    "id": "section/1046/line/11/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1046/line/11/msg_text",
+    "ja": "うーん、にゃるほど。\nこれはもう、決定的だねえ……",
+    "en": "Hmm, I see. That just about settles it, then…"
+  },
+  {
+    "id": "section/1046/line/12/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1046/line/12/msg_text",
+    "ja": "依頼主は、聖金貨十枚出すって言ってる。\nさて、兄ちゃんはどれくらい……",
+    "en": "My client offered ten holy gold coins. Now, how much are you…?"
+  },
+  {
+    "id": "section/1046/line/13/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1046/line/13/msg_text",
+    "ja": "スバル殿、\nどうやら刻限のようです――",
+    "en": "Master Subaru, it appears our time is up—"
+  },
+  {
+    "id": "section/1046/line/14/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1046/line/14/msg_text",
+    "ja": "……驚いたわ。\n気配は殺していたつもりなのだけれど",
+    "en": "…I’m surprised. I thought I’d concealed my presence."
+  },
+  {
+    "id": "section/1046/line/15/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1046/line/15/msg_text",
+    "ja": "闇に紛れたつもりでも、\nその殺気までは隠しようがありませんな",
+    "en": "You may have blended into the dark, but there is no hiding that killing intent."
+  },
+  {
+    "id": "section/1046/line/16/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1046/line/16/msg_text",
+    "ja": "気配？　それに殺気だ？\nいったい、何の話をしてやがんだよ",
+    "en": "Presence? Killing intent? What the hell are you talking about?"
+  },
+  {
+    "id": "section/1046/line/16/option/0/msg_quote",
+    "ja": "つまりこの女は、\nまともな商談以外も\n選択肢に入れてたってことだろ？",
+    "en": "He means a fair deal wasn’t the only option this woman had in mind, right?"
+  },
+  {
+    "id": "section/1046/line/16/option/0/msg_quote_subject",
+    "ja": "論証する",
+    "en": "Explain the reasoning"
+  },
+  {
+    "id": "section/1046/line/16/option/1/msg_quote",
+    "ja": "店側も客は選んだ方がいいってことだな",
+    "en": "It means you ought to be more careful who you do business with."
+  },
+  {
+    "id": "section/1046/line/16/option/1/msg_quote_subject",
+    "ja": "断言する",
+    "en": "Say it outright"
+  },
+  {
+    "id": "section/1046/line/17/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1046/line/17/msg_text",
+    "ja": "あら、それは心外だわ。\n元々はちゃんと、依頼した品を\n買い取るつもりでやってきたのだから",
+    "en": "Oh, I’m offended. I did come here with every intention of paying for the item I commissioned."
+  },
+  {
+    "id": "section/1046/line/174/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1046/line/174/msg_text",
+    "ja": "自分の力量を弁えてるからでしょ。\nだったら、\n恥じることなんてないんじゃない？",
+    "en": "You knew your limits. Nothing to be embarrassed about there, is there?"
+  },
+  {
+    "id": "section/1046/line/175/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1046/line/175/msg_text",
+    "ja": "自分の判断にずいぶんと自信があるのね。\nそんな風に言われると、少し傷付くわ",
+    "en": "You seem quite sure of yourself. I’m a little hurt to hear you put it that way."
+  },
+  {
+    "id": "section/1046/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1046/line/18/msg_text",
+    "ja": "それで、あんたは一体\nこの状況をどうするつもりなんだ？",
+    "en": "And what are you planning to do about things as they stand?"
+  },
+  {
+    "id": "section/1046/line/19/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1046/line/19/msg_text",
+    "ja": "そうね……あなたたちがいる以上、\nまともな商談にはなりそうにないわ。\nだから……",
+    "en": "Let me see… With you here, I doubt we’ll be able to do business properly. So…"
+  },
+  {
+    "id": "section/1046/line/2/msg_text",
+    "ja": "――盗品蔵内・夜",
+    "en": "Inside the Loot House — Night"
+  },
+  {
+    "id": "section/1046/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1046/line/20/msg_text",
+    "ja": "だから……？",
+    "en": "So…?"
+  },
+  {
+    "id": "section/1046/line/21/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1046/line/21/msg_text",
+    "ja": "消えてもらうことにするわ",
+    "en": "I’ll have you disappear."
+  },
+  {
+    "id": "section/1046/line/22/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1046/line/22/msg_text",
+    "ja": "――！！\nこの状況を想定して、\n私たちに同行を頼んだ……ってこと？",
+    "en": "…!! You asked us to come along because you knew this might happen…?"
+  },
+  {
+    "id": "section/1046/line/22/option/0/msg_quote",
+    "ja": "そういうことだ。\n頼りにしてるぜ、お二人さん",
+    "en": "That’s about the size of it. I’m counting on you two."
+  },
+  {
+    "id": "section/1046/line/22/option/0/msg_quote_subject",
+    "ja": "相違ない",
+    "en": "Exactly"
+  },
+  {
+    "id": "section/1046/line/22/option/1/msg_quote",
+    "ja": "情けない話だが、その通り。\n本当は俺一人で、\nカッコよく解決したかったんだけどな",
+    "en": "Pathetic, but yeah. I wanted to handle it all myself and look cool doing it."
+  },
+  {
+    "id": "section/1046/line/22/option/1/msg_quote_subject",
+    "ja": "面目ない",
+    "en": "I’m embarrassed to admit it"
+  },
+  {
+    "id": "section/1046/line/23/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1046/line/23/msg_text",
+    "ja": "うーわー、他力本願〜。\nま、直接戦うのはヴィル爺だし、自分の\n力量を弁えてるのは嫌いじゃないけどネ",
+    "en": "Woooow, just leave it all to someone else, huh? Well, Old Man Wil’s doing the fighting anyway. And I like a guy who knows his limits."
+  },
+  {
+    "id": "section/1046/line/24/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1046/line/24/msg_text",
+    "ja": "おいおい、\nお前ら勝手なこと言ってんじゃねーぞ！",
+    "en": "Hey, quit talking like the rest of us aren’t here!"
+  },
+  {
+    "id": "section/1046/line/25/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1046/line/25/msg_text",
+    "ja": "よさんか、フェルト！\nお前さんまで巻き込まれるぞ！",
+    "en": "Enough, Felt! You’ll get caught up in it too!"
+  },
+  {
+    "id": "section/1046/line/26/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1046/line/26/msg_text",
+    "ja": "でもよ、ロム爺……",
+    "en": "But, Old Man Rom…"
+  },
+  {
+    "id": "section/1046/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1046/line/27/msg_text",
+    "ja": "ケンカはそこまでだ、お二人さん。\nこのために強力な助っ人についてきて\nもらったんだからな",
+    "en": "That’s enough fighting, you two. This is exactly why I brought some heavy hitters along."
+  },
+  {
+    "id": "section/1046/line/28/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1046/line/28/msg_text",
+    "ja": "あなた……まるで私が、こうすることを\nわかっていたみたい。\nどこかでお会いしていたかしら",
+    "en": "You… it’s almost as if you knew I’d do this. Have we met somewhere?"
+  },
+  {
+    "id": "section/1046/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1046/line/29/msg_text",
+    "ja": "悪い夢の中でなら、\n何度か会ってると思うぜ。\nとはいえ、こっから先は完全未知数だな",
+    "en": "I’ve met you a few times in some bad dreams, I think. What happens from here is anybody’s guess, though."
+  },
+  {
+    "id": "section/1046/line/3/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1046/line/3/msg_text",
+    "ja": "兄ちゃんの言いたいことは、\n大体わかったけどよ",
+    "en": "I more or less get what you’re saying, big bro."
+  },
+  {
+    "id": "section/1046/line/30/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1046/line/30/msg_text",
+    "ja": "おかしなことを言う子ね。\nその夢だと、結末はどうなっていたのかしら",
+    "en": "What a strange boy. How did things end in those dreams of yours?"
+  },
+  {
+    "id": "section/1046/line/4/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1046/line/4/msg_text",
+    "ja": "そんなんいちいち鵜呑みにしてたら、\nこっちは商売あがったりだぜ",
+    "en": "But if I took every story like that at face value, I’d be outta business."
+  },
+  {
+    "id": "section/1046/line/45173/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1046/line/45173/msg_text",
+    "ja": "――っ！？",
+    "en": "…?!"
+  },
+  {
+    "id": "section/1046/line/5/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1046/line/5/msg_text",
+    "ja": "アタシを説得したけりゃ、\nちゃんとした証拠を持ってくんだな",
+    "en": "You want to convince me, bring me some real proof."
+  },
+  {
+    "id": "section/1046/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1046/line/6/msg_text",
+    "ja": "――わかった。なら話を変えよう",
+    "en": "…Fine. Let’s talk about something else."
+  },
+  {
+    "id": "section/1046/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1046/line/7/msg_text",
+    "ja": "商談といこう、フェルト。\n俺は、お前が持ってる徽章を高値で買い取ろう\nと思ってる。どうだ？",
+    "en": "Let’s make a deal, Felt. I’m willing to pay a good price for that insignia you’re holding. What do you say?"
+  },
+  {
+    "id": "section/1046/line/8/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1046/line/8/msg_text",
+    "ja": "おっ、なんだよ兄ちゃん。\n要するに、アタシの依頼主より先に、\n商談を成立させたかったってことかよ",
+    "en": "Oh, is that it, big bro? You were just trying to close a deal before my client showed up."
+  },
+  {
+    "id": "section/1046/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1046/line/9/msg_text",
+    "ja": "そうしてもらえるなら、すげぇ助かるぜ",
+    "en": "It’d help me out a ton if you would."
+  },
+  {
+    "id": "section/1046/scene/37/name",
+    "ja": "覚悟完了",
+    "en": "Ready for Whatever Comes"
+  },
+  {
+    "id": "section/1046/scene/37/route",
+    "ja": "本編：ヴィルヘルムVer.",
+    "en": "Main Story: Wilhelm Version"
+  }
+]

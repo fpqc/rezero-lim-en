@@ -1,0 +1,2732 @@
+[
+  {
+    "id": "character/al01/initial",
+    "ja": "ア",
+    "en": "A"
+  },
+  {
+    "id": "character/al01/name",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "character/al01/outfit",
+    "ja": "標準",
+    "en": "Default"
+  },
+  {
+    "id": "character/alcor01/initial",
+    "ja": "ア",
+    "en": "A"
+  },
+  {
+    "id": "character/alcor01/name",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "character/alcor01/outfit",
+    "ja": "過去を捨てた者",
+    "en": "One Who Cast Away the Past"
+  },
+  {
+    "id": "character/anastasia01/initial",
+    "ja": "ア",
+    "en": "A"
+  },
+  {
+    "id": "character/anastasia01/name",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "character/anastasia01/outfit",
+    "ja": "私服",
+    "en": "Casual Wear"
+  },
+  {
+    "id": "character/anastasia_2022swimsuit01/initial",
+    "ja": "ア",
+    "en": "A"
+  },
+  {
+    "id": "character/anastasia_2022swimsuit01/name",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "character/anastasia_2022swimsuit01/outfit",
+    "ja": "水着",
+    "en": "Swimsuit"
+  },
+  {
+    "id": "character/anastasia_chocolatier01/initial",
+    "ja": "ア",
+    "en": "A"
+  },
+  {
+    "id": "character/anastasia_chocolatier01/name",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "character/anastasia_chocolatier01/outfit",
+    "ja": "ショコラティエ",
+    "en": "Chocolatier"
+  },
+  {
+    "id": "character/anastasia_dress01/initial",
+    "ja": "ア",
+    "en": "A"
+  },
+  {
+    "id": "character/anastasia_dress01/name",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "character/anastasia_dress01/outfit",
+    "ja": "ドレス",
+    "en": "Dress"
+  },
+  {
+    "id": "character/anastasia_kimono01/initial",
+    "ja": "ア",
+    "en": "A"
+  },
+  {
+    "id": "character/anastasia_kimono01/name",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "character/anastasia_kimono01/outfit",
+    "ja": "着物",
+    "en": "Kimono"
+  },
+  {
+    "id": "character/beatrice01/initial",
+    "ja": "ベ",
+    "en": "B"
+  },
+  {
+    "id": "character/beatrice01/name",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "character/beatrice01/outfit",
+    "ja": "ドレス",
+    "en": "Dress"
+  },
+  {
+    "id": "character/beatrice_2ndidle01/initial",
+    "ja": "ベ",
+    "en": "B"
+  },
+  {
+    "id": "character/beatrice_2ndidle01/name",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "character/beatrice_2ndidle01/outfit",
+    "ja": "しゃぼん玉といっしょ",
+    "en": "Among Soap Bubbles"
+  },
+  {
+    "id": "character/beatrice_after20y01/initial",
+    "ja": "ベ",
+    "en": "B"
+  },
+  {
+    "id": "character/beatrice_after20y01/name",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "character/beatrice_after20y01/outfit",
+    "ja": "取り残された者",
+    "en": "The One Left Behind"
+  },
+  {
+    "id": "character/beatrice_amusementpark01/initial",
+    "ja": "ベ",
+    "en": "B"
+  },
+  {
+    "id": "character/beatrice_amusementpark01/name",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "character/beatrice_amusementpark01/outfit",
+    "ja": "遊園地",
+    "en": "Amusement Park"
+  },
+  {
+    "id": "character/beatrice_halloween01/initial",
+    "ja": "ベ",
+    "en": "B"
+  },
+  {
+    "id": "character/beatrice_halloween01/name",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "character/beatrice_halloween01/outfit",
+    "ja": "ハロウィン",
+    "en": "Halloween"
+  },
+  {
+    "id": "character/beatrice_mizugi01/initial",
+    "ja": "ベ",
+    "en": "B"
+  },
+  {
+    "id": "character/beatrice_mizugi01/name",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "character/beatrice_mizugi01/outfit",
+    "ja": "水着",
+    "en": "Swimsuit"
+  },
+  {
+    "id": "character/beatrice_quest01/initial",
+    "ja": "ベ",
+    "en": "B"
+  },
+  {
+    "id": "character/beatrice_quest01/name",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "character/beatrice_quest01/outfit",
+    "ja": "勇者",
+    "en": "Hero"
+  },
+  {
+    "id": "character/beatrice_xmas01/initial",
+    "ja": "ベ",
+    "en": "B"
+  },
+  {
+    "id": "character/beatrice_xmas01/name",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "character/beatrice_xmas01/outfit",
+    "ja": "クリスマス",
+    "en": "Christmas"
+  },
+  {
+    "id": "character/bordeaux01/initial",
+    "ja": "ボ",
+    "en": "B"
+  },
+  {
+    "id": "character/bordeaux01/name",
+    "ja": "ボルドー",
+    "en": "Bordeaux"
+  },
+  {
+    "id": "character/bordeaux01/outfit",
+    "ja": "文官",
+    "en": "Civil Official"
+  },
+  {
+    "id": "character/carmilla01/initial",
+    "ja": "カ",
+    "en": "C"
+  },
+  {
+    "id": "character/carmilla01/name",
+    "ja": "カーミラ",
+    "en": "Carmilla"
+  },
+  {
+    "id": "character/carmilla01/outfit",
+    "ja": "色欲の魔女",
+    "en": "Witch of Lust"
+  },
+  {
+    "id": "character/chin01/initial",
+    "ja": "チ",
+    "en": "C"
+  },
+  {
+    "id": "character/chin01/name",
+    "ja": "ラチンス",
+    "en": "Rachins"
+  },
+  {
+    "id": "character/chin01/outfit",
+    "ja": "チン",
+    "en": "Chin"
+  },
+  {
+    "id": "character/crusch01/initial",
+    "ja": "ク",
+    "en": "C"
+  },
+  {
+    "id": "character/crusch01/name",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "character/crusch01/outfit",
+    "ja": "男装",
+    "en": "Menswear"
+  },
+  {
+    "id": "character/crusch_2022swimsuit01/initial",
+    "ja": "ク",
+    "en": "C"
+  },
+  {
+    "id": "character/crusch_2022swimsuit01/name",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "character/crusch_2022swimsuit01/outfit",
+    "ja": "水着",
+    "en": "Swimsuit"
+  },
+  {
+    "id": "character/crusch_armor01/initial",
+    "ja": "ク",
+    "en": "C"
+  },
+  {
+    "id": "character/crusch_armor01/name",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "character/crusch_armor01/outfit",
+    "ja": "甲冑",
+    "en": "Armor"
+  },
+  {
+    "id": "character/crusch_dress01/initial",
+    "ja": "ク",
+    "en": "C"
+  },
+  {
+    "id": "character/crusch_dress01/name",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "character/crusch_dress01/outfit",
+    "ja": "ドレス",
+    "en": "Dress"
+  },
+  {
+    "id": "character/crusch_girl_festival01/initial",
+    "ja": "ク",
+    "en": "C"
+  },
+  {
+    "id": "character/crusch_girl_festival01/name",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "character/crusch_girl_festival01/outfit",
+    "ja": "左近の桜とお雛様",
+    "en": "Festival Doll with the Left Cherry Tree"
+  },
+  {
+    "id": "character/crusch_kimono01/initial",
+    "ja": "ク",
+    "en": "C"
+  },
+  {
+    "id": "character/crusch_kimono01/name",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "character/crusch_kimono01/outfit",
+    "ja": "着物",
+    "en": "Kimono"
+  },
+  {
+    "id": "character/crusch_nemaki01/initial",
+    "ja": "ク",
+    "en": "C"
+  },
+  {
+    "id": "character/crusch_nemaki01/name",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "character/crusch_nemaki01/outfit",
+    "ja": "寝間着",
+    "en": "Nightwear"
+  },
+  {
+    "id": "character/daphne01/initial",
+    "ja": "ダ",
+    "en": "D"
+  },
+  {
+    "id": "character/daphne01/name",
+    "ja": "ダフネ",
+    "en": "Daphne"
+  },
+  {
+    "id": "character/daphne01/outfit",
+    "ja": "暴食の魔女",
+    "en": "Witch of Gluttony"
+  },
+  {
+    "id": "character/echidna01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/echidna01/name",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "character/echidna01/outfit",
+    "ja": "強欲の魔女",
+    "en": "Witch of Greed"
+  },
+  {
+    "id": "character/echidna_magical01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/echidna_magical01/name",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "character/echidna_magical01/outfit",
+    "ja": "魔法少女ホワイトグロキシニア",
+    "en": "Magical Girl White Gloxinia"
+  },
+  {
+    "id": "character/echidna_summer01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/echidna_summer01/name",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "character/echidna_summer01/outfit",
+    "ja": "眩しい夏のひととき",
+    "en": "A Dazzling Summer Moment"
+  },
+  {
+    "id": "character/echidna_valentine01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/echidna_valentine01/name",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "character/echidna_valentine01/outfit",
+    "ja": "バレンタイン",
+    "en": "Valentine"
+  },
+  {
+    "id": "character/echidna_xmas01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/echidna_xmas01/name",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "character/echidna_xmas01/outfit",
+    "ja": "クリスマス",
+    "en": "Christmas"
+  },
+  {
+    "id": "character/elsa01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/elsa01/name",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "character/elsa01/outfit",
+    "ja": "外套",
+    "en": "Cloak"
+  },
+  {
+    "id": "character/elsa_after20y01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/elsa_after20y01/name",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "character/elsa_after20y01/outfit",
+    "ja": "20年後",
+    "en": "20 Years Later"
+  },
+  {
+    "id": "character/elsa_magician01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/elsa_magician01/name",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "character/elsa_magician01/outfit",
+    "ja": "妖艶なる奇術",
+    "en": "Beguiling Magic"
+  },
+  {
+    "id": "character/elsa_nomantle01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/elsa_nomantle01/name",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "character/elsa_nomantle01/outfit",
+    "ja": "外套なし",
+    "en": "Without Cloak"
+  },
+  {
+    "id": "character/elsa_wedding01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/elsa_wedding01/name",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "character/elsa_wedding01/outfit",
+    "ja": "花嫁",
+    "en": "Bride"
+  },
+  {
+    "id": "character/elsa_xmas01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/elsa_xmas01/name",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "character/elsa_xmas01/outfit",
+    "ja": "真紅の贈り物",
+    "en": "Scarlet Gift"
+  },
+  {
+    "id": "character/emilia01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emilia01/name",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "character/emilia01/outfit",
+    "ja": "標準",
+    "en": "Default"
+  },
+  {
+    "id": "character/emilia_2022swimsuit01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emilia_2022swimsuit01/name",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "character/emilia_2022swimsuit01/outfit",
+    "ja": "水着2022",
+    "en": "2022 Swimsuit"
+  },
+  {
+    "id": "character/emilia_2ndidle01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emilia_2ndidle01/name",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "character/emilia_2ndidle01/outfit",
+    "ja": "軽やかな歌謡",
+    "en": "A Lighthearted Song"
+  },
+  {
+    "id": "character/emilia_bunny01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emilia_bunny01/name",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "character/emilia_bunny01/outfit",
+    "ja": "バニー",
+    "en": "Bunny"
+  },
+  {
+    "id": "character/emilia_dress01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emilia_dress01/name",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "character/emilia_dress01/outfit",
+    "ja": "ドレス",
+    "en": "Dress"
+  },
+  {
+    "id": "character/emilia_hood01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emilia_hood01/name",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "character/emilia_hood01/outfit",
+    "ja": "フード",
+    "en": "Hood"
+  },
+  {
+    "id": "character/emilia_kenkibanka01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emilia_kenkibanka01/name",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "character/emilia_kenkibanka01/outfit",
+    "ja": "剣鬼恋歌",
+    "en": "The Sword Devil's Love Song"
+  },
+  {
+    "id": "character/emilia_magical01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emilia_magical01/name",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "character/emilia_magical01/outfit",
+    "ja": "魔法少女シルバーリリィ",
+    "en": "Magical Girl Silver Lily"
+  },
+  {
+    "id": "character/emilia_mizugi01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emilia_mizugi01/name",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "character/emilia_mizugi01/outfit",
+    "ja": "水着",
+    "en": "Swimsuit"
+  },
+  {
+    "id": "character/emilia_nemaki03/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emilia_nemaki03/name",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "character/emilia_nemaki03/outfit",
+    "ja": "寝間着",
+    "en": "Nightwear"
+  },
+  {
+    "id": "character/emilia_pink01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emilia_pink01/name",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "character/emilia_pink01/outfit",
+    "ja": "私服",
+    "en": "Casual Wear"
+  },
+  {
+    "id": "character/emilia_queen01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emilia_queen01/name",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "character/emilia_queen01/outfit",
+    "ja": "氷雪に輝く王冠",
+    "en": "A Crown Gleaming in Ice and Snow"
+  },
+  {
+    "id": "character/emilia_quest01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emilia_quest01/name",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "character/emilia_quest01/outfit",
+    "ja": "勇者",
+    "en": "Hero"
+  },
+  {
+    "id": "character/emilia_spa01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emilia_spa01/name",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "character/emilia_spa01/outfit",
+    "ja": "温泉名物の卓球",
+    "en": "Hot Spring Ping-Pong"
+  },
+  {
+    "id": "character/emilia_wedding01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emilia_wedding01/name",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "character/emilia_wedding01/outfit",
+    "ja": "花嫁",
+    "en": "Bride"
+  },
+  {
+    "id": "character/emilia_xmas01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emilia_xmas01/name",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "character/emilia_xmas01/outfit",
+    "ja": "クリスマス",
+    "en": "Christmas"
+  },
+  {
+    "id": "character/emiliarem_girl_festival01/initial",
+    "ja": "エ",
+    "en": "E"
+  },
+  {
+    "id": "character/emiliarem_girl_festival01/name",
+    "ja": "エミリア＆レム",
+    "en": "Emilia & Rem"
+  },
+  {
+    "id": "character/emiliarem_girl_festival01/outfit",
+    "ja": "二人揃ってお雛様",
+    "en": "Festival Dolls Together"
+  },
+  {
+    "id": "character/felt01/initial",
+    "ja": "フ",
+    "en": "F"
+  },
+  {
+    "id": "character/felt01/name",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "character/felt01/outfit",
+    "ja": "標準",
+    "en": "Default"
+  },
+  {
+    "id": "character/felt_2022swimsuit01/initial",
+    "ja": "フ",
+    "en": "F"
+  },
+  {
+    "id": "character/felt_2022swimsuit01/name",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "character/felt_2022swimsuit01/outfit",
+    "ja": "水着",
+    "en": "Swimsuit"
+  },
+  {
+    "id": "character/felt_beast01/initial",
+    "ja": "フ",
+    "en": "F"
+  },
+  {
+    "id": "character/felt_beast01/name",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "character/felt_beast01/outfit",
+    "ja": "獣耳",
+    "en": "Animal Ears"
+  },
+  {
+    "id": "character/felt_dress01/initial",
+    "ja": "フ",
+    "en": "F"
+  },
+  {
+    "id": "character/felt_dress01/name",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "character/felt_dress01/outfit",
+    "ja": "ドレス",
+    "en": "Dress"
+  },
+  {
+    "id": "character/felt_girl_festival01/initial",
+    "ja": "フ",
+    "en": "F"
+  },
+  {
+    "id": "character/felt_girl_festival01/name",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "character/felt_girl_festival01/outfit",
+    "ja": "今日はお淑やかにお雛様",
+    "en": "Demure as a Festival Doll"
+  },
+  {
+    "id": "character/felt_newyear01/initial",
+    "ja": "フ",
+    "en": "F"
+  },
+  {
+    "id": "character/felt_newyear01/name",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "character/felt_newyear01/outfit",
+    "ja": "迎春",
+    "en": "New Year"
+  },
+  {
+    "id": "character/felt_sports01/initial",
+    "ja": "フ",
+    "en": "F"
+  },
+  {
+    "id": "character/felt_sports01/name",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "character/felt_sports01/outfit",
+    "ja": "野球少女",
+    "en": "Baseball Girl"
+  },
+  {
+    "id": "character/felt_tigeryear01/initial",
+    "ja": "フ",
+    "en": "F"
+  },
+  {
+    "id": "character/felt_tigeryear01/name",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "character/felt_tigeryear01/outfit",
+    "ja": "虎耳メイド",
+    "en": "Tiger-Eared Maid"
+  },
+  {
+    "id": "character/ferris01/initial",
+    "ja": "フ",
+    "en": "F"
+  },
+  {
+    "id": "character/ferris01/name",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "character/ferris01/outfit",
+    "ja": "騎士服",
+    "en": "Knight's Uniform"
+  },
+  {
+    "id": "character/ferris_after20y01/initial",
+    "ja": "フ",
+    "en": "F"
+  },
+  {
+    "id": "character/ferris_after20y01/name",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "character/ferris_after20y01/outfit",
+    "ja": "忘却の治癒術師",
+    "en": "Healer of Oblivion"
+  },
+  {
+    "id": "character/ferris_dress01/initial",
+    "ja": "フ",
+    "en": "F"
+  },
+  {
+    "id": "character/ferris_dress01/name",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "character/ferris_dress01/outfit",
+    "ja": "ドレス",
+    "en": "Dress"
+  },
+  {
+    "id": "character/ferris_kimono01/initial",
+    "ja": "フ",
+    "en": "F"
+  },
+  {
+    "id": "character/ferris_kimono01/name",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "character/ferris_kimono01/outfit",
+    "ja": "着物",
+    "en": "Kimono"
+  },
+  {
+    "id": "character/frederica01/initial",
+    "ja": "フ",
+    "en": "F"
+  },
+  {
+    "id": "character/frederica01/name",
+    "ja": "フレデリカ",
+    "en": "Frederica"
+  },
+  {
+    "id": "character/frederica01/outfit",
+    "ja": "メイド",
+    "en": "Maid"
+  },
+  {
+    "id": "character/frederica_tigeryear01/initial",
+    "ja": "フ",
+    "en": "F"
+  },
+  {
+    "id": "character/frederica_tigeryear01/name",
+    "ja": "フレデリカ",
+    "en": "Frederica"
+  },
+  {
+    "id": "character/frederica_tigeryear01/outfit",
+    "ja": "和装のメイド長",
+    "en": "Head Maid in Traditional Attire"
+  },
+  {
+    "id": "character/garfiel01/initial",
+    "ja": "ガ",
+    "en": "G"
+  },
+  {
+    "id": "character/garfiel01/name",
+    "ja": "ガーフィール",
+    "en": "Garfiel"
+  },
+  {
+    "id": "character/garfiel01/outfit",
+    "ja": "『聖域』の盾",
+    "en": "Shield of the Sanctuary"
+  },
+  {
+    "id": "character/garfiel_tigeryear01/initial",
+    "ja": "ガ",
+    "en": "G"
+  },
+  {
+    "id": "character/garfiel_tigeryear01/name",
+    "ja": "ガーフィール",
+    "en": "Garfiel"
+  },
+  {
+    "id": "character/garfiel_tigeryear01/outfit",
+    "ja": "執事兼用心棒",
+    "en": "Butler and Bodyguard"
+  },
+  {
+    "id": "character/green01/initial",
+    "ja": "プ",
+    "en": "P"
+  },
+  {
+    "id": "character/green01/name",
+    "ja": "プラム",
+    "en": "Plum"
+  },
+  {
+    "id": "character/green01/outfit",
+    "ja": "心からのお礼",
+    "en": "Heartfelt Thanks"
+  },
+  {
+    "id": "character/hetaro01/initial",
+    "ja": "ヘ",
+    "en": "H"
+  },
+  {
+    "id": "character/hetaro01/name",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "character/hetaro01/outfit",
+    "ja": "傭兵",
+    "en": "Mercenary"
+  },
+  {
+    "id": "character/hetaro_musha01/initial",
+    "ja": "ヘ",
+    "en": "H"
+  },
+  {
+    "id": "character/hetaro_musha01/name",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "character/hetaro_musha01/outfit",
+    "ja": "武者",
+    "en": "Warrior"
+  },
+  {
+    "id": "character/julius01/initial",
+    "ja": "ユ",
+    "en": "J"
+  },
+  {
+    "id": "character/julius01/name",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "character/julius01/outfit",
+    "ja": "近衛騎士",
+    "en": "Royal Guard Knight"
+  },
+  {
+    "id": "character/julius_chocolatier01/initial",
+    "ja": "ユ",
+    "en": "J"
+  },
+  {
+    "id": "character/julius_chocolatier01/name",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "character/julius_chocolatier01/outfit",
+    "ja": "ショコラティエ",
+    "en": "Chocolatier"
+  },
+  {
+    "id": "character/julius_jersey01/initial",
+    "ja": "ユ",
+    "en": "J"
+  },
+  {
+    "id": "character/julius_jersey01/name",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "character/julius_jersey01/outfit",
+    "ja": "ジャージ",
+    "en": "Tracksuit"
+  },
+  {
+    "id": "character/julius_kimono01/initial",
+    "ja": "ユ",
+    "en": "J"
+  },
+  {
+    "id": "character/julius_kimono01/name",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "character/julius_kimono01/outfit",
+    "ja": "花は桜木、人は騎士",
+    "en": "Cherry Blossoms Among Flowers, Knights Among Men"
+  },
+  {
+    "id": "character/julius_mantleoff01/initial",
+    "ja": "ユ",
+    "en": "J"
+  },
+  {
+    "id": "character/julius_mantleoff01/name",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "character/julius_mantleoff01/outfit",
+    "ja": "マントなし",
+    "en": "Without Cape"
+  },
+  {
+    "id": "character/kadomon01/initial",
+    "ja": "カ",
+    "en": "K"
+  },
+  {
+    "id": "character/kadomon01/name",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "character/kadomon01/outfit",
+    "ja": "果物屋",
+    "en": "Fruit Seller"
+  },
+  {
+    "id": "character/kan01/initial",
+    "ja": "カ",
+    "en": "K"
+  },
+  {
+    "id": "character/kan01/name",
+    "ja": "カンバリー",
+    "en": "Camberley"
+  },
+  {
+    "id": "character/kan01/outfit",
+    "ja": "カン",
+    "en": "Kan"
+  },
+  {
+    "id": "character/lilac01/initial",
+    "ja": "ラ",
+    "en": "L"
+  },
+  {
+    "id": "character/lilac01/name",
+    "ja": "ライラ",
+    "en": "Lyra"
+  },
+  {
+    "id": "character/lilac01/outfit",
+    "ja": "妖しき夢幻術師",
+    "en": "Mysterious Dream Mage"
+  },
+  {
+    "id": "character/lilac_bunny01/initial",
+    "ja": "ラ",
+    "en": "L"
+  },
+  {
+    "id": "character/lilac_bunny01/name",
+    "ja": "ライラ",
+    "en": "Lyra"
+  },
+  {
+    "id": "character/lilac_bunny01/outfit",
+    "ja": "シックな宵闇バニー",
+    "en": "Chic Twilight Bunny"
+  },
+  {
+    "id": "character/lilac_spa01/initial",
+    "ja": "ラ",
+    "en": "L"
+  },
+  {
+    "id": "character/lilac_spa01/name",
+    "ja": "ライラ",
+    "en": "Lyra"
+  },
+  {
+    "id": "character/lilac_spa01/outfit",
+    "ja": "月明かりの温泉",
+    "en": "Moonlit Hot Spring"
+  },
+  {
+    "id": "character/mary_magician01/initial",
+    "ja": "メ",
+    "en": "M"
+  },
+  {
+    "id": "character/mary_magician01/name",
+    "ja": "メィリィ",
+    "en": "Meili"
+  },
+  {
+    "id": "character/mary_magician01/outfit",
+    "ja": "魔獣召喚の奇術",
+    "en": "Mabeast Magic Show"
+  },
+  {
+    "id": "character/mary_robe01/initial",
+    "ja": "メ",
+    "en": "M"
+  },
+  {
+    "id": "character/mary_robe01/name",
+    "ja": "メィリィ",
+    "en": "Meili"
+  },
+  {
+    "id": "character/mary_robe01/outfit",
+    "ja": "小さな魔獣使い",
+    "en": "Little Mabeast Tamer"
+  },
+  {
+    "id": "character/mimi01/initial",
+    "ja": "ミ",
+    "en": "M"
+  },
+  {
+    "id": "character/mimi01/name",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "character/mimi01/outfit",
+    "ja": "傭兵",
+    "en": "Mercenary"
+  },
+  {
+    "id": "character/mimi_after20y01/initial",
+    "ja": "ミ",
+    "en": "M"
+  },
+  {
+    "id": "character/mimi_after20y01/name",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "character/mimi_after20y01/outfit",
+    "ja": "20年後",
+    "en": "20 Years Later"
+  },
+  {
+    "id": "character/mimi_halloween01/initial",
+    "ja": "ミ",
+    "en": "M"
+  },
+  {
+    "id": "character/mimi_halloween01/name",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "character/mimi_halloween01/outfit",
+    "ja": "腹ぺこ赤ずきん",
+    "en": "Hungry Red Riding Hood"
+  },
+  {
+    "id": "character/mimi_musha01/initial",
+    "ja": "ミ",
+    "en": "M"
+  },
+  {
+    "id": "character/mimi_musha01/name",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "character/mimi_musha01/outfit",
+    "ja": "武者",
+    "en": "Warrior"
+  },
+  {
+    "id": "character/minerva01/initial",
+    "ja": "ミ",
+    "en": "M"
+  },
+  {
+    "id": "character/minerva01/name",
+    "ja": "ミネルヴァ",
+    "en": "Minerva"
+  },
+  {
+    "id": "character/minerva01/outfit",
+    "ja": "憤怒の魔女",
+    "en": "Witch of Wrath"
+  },
+  {
+    "id": "character/minerva_xmas01/initial",
+    "ja": "ミ",
+    "en": "M"
+  },
+  {
+    "id": "character/minerva_xmas01/name",
+    "ja": "ミネルヴァ",
+    "en": "Minerva"
+  },
+  {
+    "id": "character/minerva_xmas01/outfit",
+    "ja": "笑顔を願う贈り物",
+    "en": "A Gift to Make You Smile"
+  },
+  {
+    "id": "character/otto01/initial",
+    "ja": "オ",
+    "en": "O"
+  },
+  {
+    "id": "character/otto01/name",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "character/otto01/outfit",
+    "ja": "行商人",
+    "en": "Traveling Merchant"
+  },
+  {
+    "id": "character/pack01/initial",
+    "ja": "パ",
+    "en": "P"
+  },
+  {
+    "id": "character/pack01/name",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "character/pack01/outfit",
+    "ja": "大精霊",
+    "en": "Great Spirit"
+  },
+  {
+    "id": "character/pack_costume01/initial",
+    "ja": "パ",
+    "en": "P"
+  },
+  {
+    "id": "character/pack_costume01/name",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "character/pack_costume01/outfit",
+    "ja": "衣装",
+    "en": "Costume"
+  },
+  {
+    "id": "character/pack_xmas01/initial",
+    "ja": "パ",
+    "en": "P"
+  },
+  {
+    "id": "character/pack_xmas01/name",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "character/pack_xmas01/outfit",
+    "ja": "クリスマス",
+    "en": "Christmas"
+  },
+  {
+    "id": "character/petelgeuse01/initial",
+    "ja": "ペ",
+    "en": "P"
+  },
+  {
+    "id": "character/petelgeuse01/name",
+    "ja": "ペテルギウス",
+    "en": "Petelgeuse"
+  },
+  {
+    "id": "character/petelgeuse01/outfit",
+    "ja": "大罪司教",
+    "en": "Sin Archbishop"
+  },
+  {
+    "id": "character/petra01/initial",
+    "ja": "ペ",
+    "en": "P"
+  },
+  {
+    "id": "character/petra01/name",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "character/petra01/outfit",
+    "ja": "村娘",
+    "en": "Village Girl"
+  },
+  {
+    "id": "character/petra_maid01/initial",
+    "ja": "ペ",
+    "en": "P"
+  },
+  {
+    "id": "character/petra_maid01/name",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "character/petra_maid01/outfit",
+    "ja": "メイド服",
+    "en": "Maid Uniform"
+  },
+  {
+    "id": "character/petra_valentine01/initial",
+    "ja": "ペ",
+    "en": "P"
+  },
+  {
+    "id": "character/petra_valentine01/name",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "character/petra_valentine01/outfit",
+    "ja": "ハッピーバレンタイン",
+    "en": "Happy Valentine's Day"
+  },
+  {
+    "id": "character/petra_xmas01/initial",
+    "ja": "ペ",
+    "en": "P"
+  },
+  {
+    "id": "character/petra_xmas01/name",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "character/petra_xmas01/outfit",
+    "ja": "クリスマス",
+    "en": "Christmas"
+  },
+  {
+    "id": "character/priscilla01/initial",
+    "ja": "プ",
+    "en": "P"
+  },
+  {
+    "id": "character/priscilla01/name",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "character/priscilla01/outfit",
+    "ja": "ドレス",
+    "en": "Dress"
+  },
+  {
+    "id": "character/priscilla_2022swimsuit01/initial",
+    "ja": "プ",
+    "en": "P"
+  },
+  {
+    "id": "character/priscilla_2022swimsuit01/name",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "character/priscilla_2022swimsuit01/outfit",
+    "ja": "水着",
+    "en": "Swimsuit"
+  },
+  {
+    "id": "character/priscilla_dress01/initial",
+    "ja": "プ",
+    "en": "P"
+  },
+  {
+    "id": "character/priscilla_dress01/name",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "character/priscilla_dress01/outfit",
+    "ja": "宴服",
+    "en": "Banquet Attire"
+  },
+  {
+    "id": "character/priscilla_halloween01/initial",
+    "ja": "プ",
+    "en": "P"
+  },
+  {
+    "id": "character/priscilla_halloween01/name",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "character/priscilla_halloween01/outfit",
+    "ja": "ハロウィン",
+    "en": "Halloween"
+  },
+  {
+    "id": "character/priscilla_nemaki01/initial",
+    "ja": "プ",
+    "en": "P"
+  },
+  {
+    "id": "character/priscilla_nemaki01/name",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "character/priscilla_nemaki01/outfit",
+    "ja": "夜半の誘惑",
+    "en": "Midnight Temptation"
+  },
+  {
+    "id": "character/priscilla_queen01/initial",
+    "ja": "プ",
+    "en": "P"
+  },
+  {
+    "id": "character/priscilla_queen01/name",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "character/priscilla_queen01/outfit",
+    "ja": "王冠",
+    "en": "Crown"
+  },
+  {
+    "id": "character/priscilla_xmas01/initial",
+    "ja": "プ",
+    "en": "P"
+  },
+  {
+    "id": "character/priscilla_xmas01/name",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "character/priscilla_xmas01/outfit",
+    "ja": "聖夜の装い",
+    "en": "Christmas Eve Attire"
+  },
+  {
+    "id": "character/ram01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/ram01/name",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "character/ram01/outfit",
+    "ja": "メイド服",
+    "en": "Maid Uniform"
+  },
+  {
+    "id": "character/ram_2ndidle01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/ram_2ndidle01/name",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "character/ram_2ndidle01/outfit",
+    "ja": "赤鬼ロックンロール",
+    "en": "Red Oni Rock 'n' Roll"
+  },
+  {
+    "id": "character/ram_amusementpark01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/ram_amusementpark01/name",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "character/ram_amusementpark01/outfit",
+    "ja": "絶叫コースター",
+    "en": "Screaming Roller Coaster"
+  },
+  {
+    "id": "character/ram_childhood01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/ram_childhood01/name",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "character/ram_childhood01/outfit",
+    "ja": "幼少期",
+    "en": "Childhood"
+  },
+  {
+    "id": "character/ram_chocolatier01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/ram_chocolatier01/name",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "character/ram_chocolatier01/outfit",
+    "ja": "姉様おすすめスイーツ",
+    "en": "Big Sister's Choice Sweets"
+  },
+  {
+    "id": "character/ram_hood01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/ram_hood01/name",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "character/ram_hood01/outfit",
+    "ja": "侵入者排除",
+    "en": "Remove the Intruder"
+  },
+  {
+    "id": "character/ram_magical01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/ram_magical01/name",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "character/ram_magical01/outfit",
+    "ja": "魔法少女レッドライム",
+    "en": "Magical Girl Red Lime"
+  },
+  {
+    "id": "character/ram_mizugi01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/ram_mizugi01/name",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "character/ram_mizugi01/outfit",
+    "ja": "水着",
+    "en": "Swimsuit"
+  },
+  {
+    "id": "character/ram_nemaki01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/ram_nemaki01/name",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "character/ram_nemaki01/outfit",
+    "ja": "寝間着",
+    "en": "Nightwear"
+  },
+  {
+    "id": "character/ram_quest01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/ram_quest01/name",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "character/ram_quest01/outfit",
+    "ja": "勇者",
+    "en": "Hero"
+  },
+  {
+    "id": "character/ram_sports01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/ram_sports01/name",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "character/ram_sports01/outfit",
+    "ja": "強気なチアガール",
+    "en": "Bold Cheerleader"
+  },
+  {
+    "id": "character/ram_valentine01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/ram_valentine01/name",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "character/ram_valentine01/outfit",
+    "ja": "バレンタイン",
+    "en": "Valentine"
+  },
+  {
+    "id": "character/ram_winter01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/ram_winter01/name",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "character/ram_winter01/outfit",
+    "ja": "防寒服",
+    "en": "Winter Wear"
+  },
+  {
+    "id": "character/ram_xmas01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/ram_xmas01/name",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "character/ram_xmas01/outfit",
+    "ja": "クリスマス",
+    "en": "Christmas"
+  },
+  {
+    "id": "character/ramrem_idol01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/ramrem_idol01/name",
+    "ja": "ラム&レム",
+    "en": "Ram & Rem"
+  },
+  {
+    "id": "character/ramrem_idol01/outfit",
+    "ja": "アイドル姉妹",
+    "en": "Idol Sisters"
+  },
+  {
+    "id": "character/regulus01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/regulus01/name",
+    "ja": "レグルス",
+    "en": "Regulus"
+  },
+  {
+    "id": "character/regulus01/outfit",
+    "ja": "無欲と言い張る強欲",
+    "en": "Greed That Claims to Want Nothing"
+  },
+  {
+    "id": "character/reinhard01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/reinhard01/name",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "character/reinhard01/outfit",
+    "ja": "近衛騎士",
+    "en": "Royal Guard Knight"
+  },
+  {
+    "id": "character/reinhard_formal01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/reinhard_formal01/name",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "character/reinhard_formal01/outfit",
+    "ja": "礼服",
+    "en": "Formal Wear"
+  },
+  {
+    "id": "character/reinhard_idle01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/reinhard_idle01/name",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "character/reinhard_idle01/outfit",
+    "ja": "卯年を飾るスター",
+    "en": "Star of the Year of the Rabbit"
+  },
+  {
+    "id": "character/reinhard_newyear01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/reinhard_newyear01/name",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "character/reinhard_newyear01/outfit",
+    "ja": "剣客・迎春",
+    "en": "New Year's Swordsman"
+  },
+  {
+    "id": "character/reinhard_sports01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/reinhard_sports01/name",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "character/reinhard_sports01/outfit",
+    "ja": "野球でも最強",
+    "en": "The Strongest at Baseball, Too"
+  },
+  {
+    "id": "character/reinhard_tigeryear01/initial",
+    "ja": "ラ",
+    "en": "R"
+  },
+  {
+    "id": "character/reinhard_tigeryear01/name",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "character/reinhard_tigeryear01/outfit",
+    "ja": "赤髪の執事",
+    "en": "Red-Haired Butler"
+  },
+  {
+    "id": "character/rem01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem01/outfit",
+    "ja": "メイド服",
+    "en": "Maid Uniform"
+  },
+  {
+    "id": "character/rem_2ndidle01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem_2ndidle01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem_2ndidle01/outfit",
+    "ja": "噴き上がる喝采",
+    "en": "A Roar of Applause"
+  },
+  {
+    "id": "character/rem_amusementpark01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem_amusementpark01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem_amusementpark01/outfit",
+    "ja": "至福の観覧車",
+    "en": "Ferris Wheel Bliss"
+  },
+  {
+    "id": "character/rem_childhood01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem_childhood01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem_childhood01/outfit",
+    "ja": "幼少期",
+    "en": "Childhood"
+  },
+  {
+    "id": "character/rem_chocolatier01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem_chocolatier01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem_chocolatier01/outfit",
+    "ja": "ショコラティエ",
+    "en": "Chocolatier"
+  },
+  {
+    "id": "character/rem_dress01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem_dress01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem_dress01/outfit",
+    "ja": "ドレス",
+    "en": "Dress"
+  },
+  {
+    "id": "character/rem_kenkibanka01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem_kenkibanka01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem_kenkibanka01/outfit",
+    "ja": "過去をなぎ払う鉄球",
+    "en": "A Morning Star to Sweep Away the Past"
+  },
+  {
+    "id": "character/rem_magical01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem_magical01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem_magical01/outfit",
+    "ja": "魔法少女",
+    "en": "Magical Girl"
+  },
+  {
+    "id": "character/rem_mizugi01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem_mizugi01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem_mizugi01/outfit",
+    "ja": "水着",
+    "en": "Swimsuit"
+  },
+  {
+    "id": "character/rem_nemaki01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem_nemaki01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem_nemaki01/outfit",
+    "ja": "寝間着",
+    "en": "Nightwear"
+  },
+  {
+    "id": "character/rem_ogre01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem_ogre01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem_ogre01/outfit",
+    "ja": "鬼化",
+    "en": "Oni Form"
+  },
+  {
+    "id": "character/rem_quest01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem_quest01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem_quest01/outfit",
+    "ja": "楽にしてくれる僧侶",
+    "en": "Priest Who Puts You at Ease"
+  },
+  {
+    "id": "character/rem_sports01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem_sports01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem_sports01/outfit",
+    "ja": "ひたむきなチアガール",
+    "en": "Wholehearted Cheerleader"
+  },
+  {
+    "id": "character/rem_valentine01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem_valentine01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem_valentine01/outfit",
+    "ja": "バレンタイン",
+    "en": "Valentine"
+  },
+  {
+    "id": "character/rem_wedding01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem_wedding01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem_wedding01/outfit",
+    "ja": "花嫁",
+    "en": "Bride"
+  },
+  {
+    "id": "character/rem_winter01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem_winter01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem_winter01/outfit",
+    "ja": "防寒服",
+    "en": "Winter Wear"
+  },
+  {
+    "id": "character/rem_xmas01/initial",
+    "ja": "レ",
+    "en": "R"
+  },
+  {
+    "id": "character/rem_xmas01/name",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "character/rem_xmas01/outfit",
+    "ja": "クリスマス",
+    "en": "Christmas"
+  },
+  {
+    "id": "character/ricardo01/initial",
+    "ja": "リ",
+    "en": "R"
+  },
+  {
+    "id": "character/ricardo01/name",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "character/ricardo01/outfit",
+    "ja": "傭兵",
+    "en": "Mercenary"
+  },
+  {
+    "id": "character/rom01/initial",
+    "ja": "ロ",
+    "en": "R"
+  },
+  {
+    "id": "character/rom01/name",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "character/rom01/outfit",
+    "ja": "巨人族",
+    "en": "Giant"
+  },
+  {
+    "id": "character/roswaal01/initial",
+    "ja": "ロ",
+    "en": "R"
+  },
+  {
+    "id": "character/roswaal01/name",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "character/roswaal01/outfit",
+    "ja": "道化服",
+    "en": "Jester's Outfit"
+  },
+  {
+    "id": "character/roswaal_formal01/initial",
+    "ja": "ロ",
+    "en": "R"
+  },
+  {
+    "id": "character/roswaal_formal01/name",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "character/roswaal_formal01/outfit",
+    "ja": "礼服",
+    "en": "Formal Wear"
+  },
+  {
+    "id": "character/roswaal_halloween01/initial",
+    "ja": "ロ",
+    "en": "R"
+  },
+  {
+    "id": "character/roswaal_halloween01/name",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "character/roswaal_halloween01/outfit",
+    "ja": "月夜の吸血鬼",
+    "en": "Vampire by Moonlight"
+  },
+  {
+    "id": "character/roswaal_quest01/initial",
+    "ja": "ロ",
+    "en": "R"
+  },
+  {
+    "id": "character/roswaal_quest01/name",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "character/roswaal_quest01/outfit",
+    "ja": "魔王という宿業",
+    "en": "Fated to Be the Demon King"
+  },
+  {
+    "id": "character/sekhmet01/initial",
+    "ja": "セ",
+    "en": "S"
+  },
+  {
+    "id": "character/sekhmet01/name",
+    "ja": "セクメト",
+    "en": "Sekhmet"
+  },
+  {
+    "id": "character/sekhmet01/outfit",
+    "ja": "怠惰の魔女",
+    "en": "Witch of Sloth"
+  },
+  {
+    "id": "character/shion01/initial",
+    "ja": "シ",
+    "en": "S"
+  },
+  {
+    "id": "character/shion01/name",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "character/shion01/outfit",
+    "ja": "夢幻術師",
+    "en": "Dream Mage"
+  },
+  {
+    "id": "character/shion_bunny01/initial",
+    "ja": "シ",
+    "en": "S"
+  },
+  {
+    "id": "character/shion_bunny01/name",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "character/shion_bunny01/outfit",
+    "ja": "跳ね回る給仕バニー",
+    "en": "Hopping Bunny Waitress"
+  },
+  {
+    "id": "character/shion_previous01/initial",
+    "ja": "シ",
+    "en": "S"
+  },
+  {
+    "id": "character/shion_previous01/name",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "character/shion_previous01/outfit",
+    "ja": "過去",
+    "en": "Past"
+  },
+  {
+    "id": "character/shion_spa01/initial",
+    "ja": "シ",
+    "en": "S"
+  },
+  {
+    "id": "character/shion_spa01/name",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "character/shion_spa01/outfit",
+    "ja": "紅葉舞う温泉",
+    "en": "Hot Spring Under Falling Leaves"
+  },
+  {
+    "id": "character/subaru01/initial",
+    "ja": "ス",
+    "en": "S"
+  },
+  {
+    "id": "character/subaru01/name",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "character/subaru01/outfit",
+    "ja": "ジャージ",
+    "en": "Tracksuit"
+  },
+  {
+    "id": "character/subaru_after20y01/initial",
+    "ja": "ス",
+    "en": "S"
+  },
+  {
+    "id": "character/subaru_after20y01/name",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "character/subaru_after20y01/outfit",
+    "ja": "20年後",
+    "en": "20 Years Later"
+  },
+  {
+    "id": "character/subaru_butler01/initial",
+    "ja": "ス",
+    "en": "S"
+  },
+  {
+    "id": "character/subaru_butler01/name",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "character/subaru_butler01/outfit",
+    "ja": "執事服",
+    "en": "Butler Uniform"
+  },
+  {
+    "id": "character/subaru_gown01/initial",
+    "ja": "ス",
+    "en": "S"
+  },
+  {
+    "id": "character/subaru_gown01/name",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "character/subaru_gown01/outfit",
+    "ja": "ガウン",
+    "en": "Gown"
+  },
+  {
+    "id": "character/subaru_quest01/initial",
+    "ja": "ス",
+    "en": "S"
+  },
+  {
+    "id": "character/subaru_quest01/name",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "character/subaru_quest01/outfit",
+    "ja": "制御不能の遊び心",
+    "en": "Uncontrollable Playfulness"
+  },
+  {
+    "id": "character/subaru_robe01/initial",
+    "ja": "ス",
+    "en": "S"
+  },
+  {
+    "id": "character/subaru_robe01/name",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "character/subaru_robe01/outfit",
+    "ja": "ローブ",
+    "en": "Robe"
+  },
+  {
+    "id": "character/subaru_shirt01/initial",
+    "ja": "ス",
+    "en": "S"
+  },
+  {
+    "id": "character/subaru_shirt01/name",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "character/subaru_shirt01/outfit",
+    "ja": "白シャツ",
+    "en": "White Shirt"
+  },
+  {
+    "id": "character/subaru_tshirt01/initial",
+    "ja": "ス",
+    "en": "S"
+  },
+  {
+    "id": "character/subaru_tshirt01/name",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "character/subaru_tshirt01/outfit",
+    "ja": "Tシャツ",
+    "en": "T-Shirt"
+  },
+  {
+    "id": "character/subaru_winter01/initial",
+    "ja": "ス",
+    "en": "S"
+  },
+  {
+    "id": "character/subaru_winter01/name",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "character/subaru_winter01/outfit",
+    "ja": "防寒服",
+    "en": "Winter Wear"
+  },
+  {
+    "id": "character/subarubeatrice01/initial",
+    "ja": "ス",
+    "en": "S"
+  },
+  {
+    "id": "character/subarubeatrice01/name",
+    "ja": "スバル&ベアトリス",
+    "en": "Subaru & Beatrice"
+  },
+  {
+    "id": "character/subarubeatrice01/outfit",
+    "ja": "花火見物の妙案",
+    "en": "A Bright Idea for the Fireworks"
+  },
+  {
+    "id": "character/tarco01/initial",
+    "ja": "タ",
+    "en": "T"
+  },
+  {
+    "id": "character/tarco01/name",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "character/tarco01/outfit",
+    "ja": "犬鬼",
+    "en": "Dog Devil"
+  },
+  {
+    "id": "character/tesera01/initial",
+    "ja": "テ",
+    "en": "T"
+  },
+  {
+    "id": "character/tesera01/name",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "character/tesera01/outfit",
+    "ja": "可能性を広げる精霊",
+    "en": "Spirit Who Expands Possibilities"
+  },
+  {
+    "id": "character/theresia01/initial",
+    "ja": "テ",
+    "en": "T"
+  },
+  {
+    "id": "character/theresia01/name",
+    "ja": "テレシア",
+    "en": "Theresia"
+  },
+  {
+    "id": "character/theresia01/outfit",
+    "ja": "剣聖",
+    "en": "Sword Saint"
+  },
+  {
+    "id": "character/theresia_armor01/initial",
+    "ja": "テ",
+    "en": "T"
+  },
+  {
+    "id": "character/theresia_armor01/name",
+    "ja": "テレシア",
+    "en": "Theresia"
+  },
+  {
+    "id": "character/theresia_armor01/outfit",
+    "ja": "甲冑",
+    "en": "Armor"
+  },
+  {
+    "id": "character/theresia_halloween/initial",
+    "ja": "テ",
+    "en": "T"
+  },
+  {
+    "id": "character/theresia_halloween/name",
+    "ja": "テレシア",
+    "en": "Theresia"
+  },
+  {
+    "id": "character/theresia_halloween/outfit",
+    "ja": "はじらう小悪魔",
+    "en": "Shy Little Devil"
+  },
+  {
+    "id": "character/theresia_wedding01/initial",
+    "ja": "テ",
+    "en": "T"
+  },
+  {
+    "id": "character/theresia_wedding01/name",
+    "ja": "テレシア",
+    "en": "Theresia"
+  },
+  {
+    "id": "character/theresia_wedding01/outfit",
+    "ja": "白無垢",
+    "en": "White Wedding Kimono"
+  },
+  {
+    "id": "character/theresia_xmas01/initial",
+    "ja": "テ",
+    "en": "T"
+  },
+  {
+    "id": "character/theresia_xmas01/name",
+    "ja": "テレシア",
+    "en": "Theresia"
+  },
+  {
+    "id": "character/theresia_xmas01/outfit",
+    "ja": "気持ちを込めた贈り物",
+    "en": "A Gift from the Heart"
+  },
+  {
+    "id": "character/tibby01/initial",
+    "ja": "ティ",
+    "en": "T"
+  },
+  {
+    "id": "character/tibby01/name",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "character/tibby01/outfit",
+    "ja": "傭兵",
+    "en": "Mercenary"
+  },
+  {
+    "id": "character/ton01/initial",
+    "ja": "ト",
+    "en": "T"
+  },
+  {
+    "id": "character/ton01/name",
+    "ja": "ガストン",
+    "en": "Gaston"
+  },
+  {
+    "id": "character/ton01/outfit",
+    "ja": "トン",
+    "en": "Ton"
+  },
+  {
+    "id": "character/typhon01/initial",
+    "ja": "テ",
+    "en": "T"
+  },
+  {
+    "id": "character/typhon01/name",
+    "ja": "テュフォン",
+    "en": "Typhon"
+  },
+  {
+    "id": "character/typhon01/outfit",
+    "ja": "傲慢の魔女",
+    "en": "Witch of Pride"
+  },
+  {
+    "id": "character/wilhelm01/initial",
+    "ja": "ヴ",
+    "en": "W"
+  },
+  {
+    "id": "character/wilhelm01/name",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "character/wilhelm01/outfit",
+    "ja": "執事",
+    "en": "Butler"
+  },
+  {
+    "id": "character/wilhelm_kenkibanka01/initial",
+    "ja": "ヴ",
+    "en": "W"
+  },
+  {
+    "id": "character/wilhelm_kenkibanka01/name",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "character/wilhelm_kenkibanka01/outfit",
+    "ja": "過去と対峙する剣鬼",
+    "en": "Sword Devil Facing His Past"
+  },
+  {
+    "id": "character/wilhelm_weapon02/initial",
+    "ja": "ヴ",
+    "en": "W"
+  },
+  {
+    "id": "character/wilhelm_weapon02/name",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "character/wilhelm_weapon02/outfit",
+    "ja": "抜刀",
+    "en": "Sword Drawn"
+  },
+  {
+    "id": "character/wilhelm_young01/initial",
+    "ja": "ヴ",
+    "en": "W"
+  },
+  {
+    "id": "character/wilhelm_young01/name",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "character/wilhelm_young01/outfit",
+    "ja": "青年期",
+    "en": "Youth"
+  },
+  {
+    "id": "character/zelga01/initial",
+    "ja": "ゼ",
+    "en": "Z"
+  },
+  {
+    "id": "character/zelga01/name",
+    "ja": "ゼルガ",
+    "en": "Zelga"
+  },
+  {
+    "id": "character/zelga01/outfit",
+    "ja": "商人",
+    "en": "Merchant"
+  }
+]

@@ -1,0 +1,327 @@
+[
+  {
+    "id": "section/1007/line/1/msg_text",
+    "ja": "――王都を出て、捜索の手から逃れたと考え\nていたスバルたち。しかし、遠く離れた港町\nにはすでに『剣聖』の姿があった。",
+    "en": "Subaru and Felt thought they’d escaped the search when they left the capital. Yet the Sword Saint is already in this distant port town."
+  },
+  {
+    "id": "section/1007/line/10/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/10/msg_text",
+    "ja": "つーことは……？",
+    "en": "Meaning…?"
+  },
+  {
+    "id": "section/1007/line/10/option/0/msg_quote",
+    "ja": "喜べ、フェルト。\n竜車の旅、延長戦だぜ",
+    "en": "Good news, Felt! Our dragon carriage trip’s going into overtime!"
+  },
+  {
+    "id": "section/1007/line/10/option/0/msg_quote_subject",
+    "ja": "強がる",
+    "en": "Put on a brave face"
+  },
+  {
+    "id": "section/1007/line/10/option/1/msg_quote",
+    "ja": "残念ながら、\nまた黴臭いマントを被って竜車だな",
+    "en": "Bad news. It’s back to the musty cloak and the dragon carriage."
+  },
+  {
+    "id": "section/1007/line/10/option/1/msg_quote_subject",
+    "ja": "落胆する",
+    "en": "Show your dismay"
+  },
+  {
+    "id": "section/1007/line/11/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/11/msg_text",
+    "ja": "よく言うよ。\n顔がひきつってんぜ、兄ちゃん",
+    "en": "Big talk. Your face is twitching, big bro."
+  },
+  {
+    "id": "section/1007/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/12/msg_text",
+    "ja": "とりあえず、一刻も早く\nこの街を離れるぞ",
+    "en": "First things first. We get out of town as fast as possible."
+  },
+  {
+    "id": "section/1007/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/13/msg_text",
+    "ja": "一番出発の早い竜車を探そう。\nすぐに乗り込んで、ここからおさらばだ",
+    "en": "Let’s find the first carriage leaving. We’ll get aboard and get the hell out of here."
+  },
+  {
+    "id": "section/1007/line/14/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/14/msg_text",
+    "ja": "了解……んじゃ、さっさといこーぜ",
+    "en": "Got it… Then let’s move."
+  },
+  {
+    "id": "section/1007/line/15/msg_text",
+    "ja": "――隣町・昼",
+    "en": "Neighboring Town — Day"
+  },
+  {
+    "id": "section/1007/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/16/msg_text",
+    "ja": "ふう……。\n運よく、すぐ出る竜車があってよかった",
+    "en": "Phew… Lucky there was a carriage leaving right away."
+  },
+  {
+    "id": "section/1007/line/17/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/17/msg_text",
+    "ja": "休む間もなく、ってヤツだったな。\n今度こそ、宿でも取って――、",
+    "en": "We haven’t had a second to breathe. This time, let’s get a room at an inn and—"
+  },
+  {
+    "id": "section/1007/line/18/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/18/msg_text",
+    "ja": "あ、あいつ……！\n嘘だろ……！？",
+    "en": "Th-that guy…! No way…?!"
+  },
+  {
+    "id": "section/1007/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/19/msg_text",
+    "ja": "な、なんでこの街に！？\n俺たちは竜車で移動したんだぞ……！？",
+    "en": "H-how’d he get here?! We took a dragon carriage!"
+  },
+  {
+    "id": "section/1007/line/2/msg_text",
+    "ja": "――港町の路地・昼",
+    "en": "Port Town, Alley — Day"
+  },
+  {
+    "id": "section/1007/line/20/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/20/msg_text",
+    "ja": "に、兄ちゃん？",
+    "en": "B-big bro?"
+  },
+  {
+    "id": "section/1007/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/21/msg_text",
+    "ja": "ビビってる場合じゃねぇ！\nとにかく、ここからも逃げるんだ！",
+    "en": "No time to panic! We’ve gotta run from here too!"
+  },
+  {
+    "id": "section/1007/line/22/msg_text",
+    "ja": "――東の宿場町・昼",
+    "en": "Eastern Post Town — Day"
+  },
+  {
+    "id": "section/1007/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/23/msg_text",
+    "ja": "はぁ、はぁ、はぁ……\nここまでくりゃあ……",
+    "en": "Hah, hah, hah… We’re this far now…"
+  },
+  {
+    "id": "section/1007/line/24/msg_character",
+    "ja": "赤髪の騎士",
+    "en": "Red-Haired Knight"
+  },
+  {
+    "id": "section/1007/line/24/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/1007/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/25/msg_text",
+    "ja": "なんでいるんだよ！？",
+    "en": "Why are you here?!"
+  },
+  {
+    "id": "section/1007/line/26/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/26/msg_text",
+    "ja": "こうなりゃ次だ！　次！",
+    "en": "Next town, then! Next one!"
+  },
+  {
+    "id": "section/1007/line/27/msg_text",
+    "ja": "――北の街・昼",
+    "en": "Northern Town — Day"
+  },
+  {
+    "id": "section/1007/line/273/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/273/msg_text",
+    "ja": "うげー、やっぱそうなるよなー……",
+    "en": "Ugh, I figured that’s what you’d say…"
+  },
+  {
+    "id": "section/1007/line/28/msg_character",
+    "ja": "赤髪の騎士",
+    "en": "Red-Haired Knight"
+  },
+  {
+    "id": "section/1007/line/28/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/1007/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/29/msg_text",
+    "ja": "ど、どこにいっても追いつかれる……。\nあいつ、化け物かよ……！",
+    "en": "H-he catches up no matter where we go… What is he, a monster?!"
+  },
+  {
+    "id": "section/1007/line/3/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/3/msg_text",
+    "ja": "ふう……\nとりあえずは、やり過ごしたみてーだな",
+    "en": "Phew… Looks like we gave him the slip for now."
+  },
+  {
+    "id": "section/1007/line/30/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/30/msg_text",
+    "ja": "こんなん、\n逃げ切れっこねーじゃねーか……！",
+    "en": "There’s no way we can outrun him like this…!"
+  },
+  {
+    "id": "section/1007/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/4/msg_text",
+    "ja": "にしたって、よくわからねぇ。\n検問も問題なく抜けてきたのに、\nいったいどうして……？",
+    "en": "I still don’t get it. We got through the checkpoint without any trouble. How on earth…?"
+  },
+  {
+    "id": "section/1007/line/5/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/5/msg_text",
+    "ja": "手当たり次第に探し回ってんのかもな",
+    "en": "Maybe he’s just looking everywhere he can think of."
+  },
+  {
+    "id": "section/1007/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/6/msg_text",
+    "ja": "ピンポイントで追われてるよりは、\nそっちのがまだマシだな……。\nそれでも、どんな山勘だよって話だが",
+    "en": "That’s a little better than him knowing exactly where to follow us… But even then, what a wild guess."
+  },
+  {
+    "id": "section/1007/line/7/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/7/msg_text",
+    "ja": "で、兄ちゃん。\nこれからどうすんだ？",
+    "en": "So, big bro. What do we do now?"
+  },
+  {
+    "id": "section/1007/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/8/msg_text",
+    "ja": "そうだな……",
+    "en": "Let’s see…"
+  },
+  {
+    "id": "section/1007/line/84974/msg_character",
+    "ja": "赤髪の騎士",
+    "en": "Red-Haired Knight"
+  },
+  {
+    "id": "section/1007/line/84974/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/1007/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/9/msg_text",
+    "ja": "ここまで捜索の手が伸びてる以上、\nこの街にも長居はできなくなったわけだ",
+    "en": "If the search has reached this far, we can’t stay in this town for long either."
+  },
+  {
+    "id": "section/1007/scene/1/name",
+    "ja": "ここにも『剣聖』！？",
+    "en": "The Sword Saint’s Here Too?!"
+  },
+  {
+    "id": "section/1007/scene/1/route",
+    "ja": "IFルート：フェルト",
+    "en": "IF Route: Felt"
+  }
+]

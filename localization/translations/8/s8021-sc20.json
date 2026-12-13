@@ -1,0 +1,827 @@
+[
+  {
+    "id": "section/8021/line/100/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/100/msg_text",
+    "ja": "ひとまずは、\nここら辺に身を潜めましょうか",
+    "en": "Shall we keep out of sight around here for now?"
+  },
+  {
+    "id": "section/8021/line/101/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/101/msg_text",
+    "ja": "ヴィルヘルムさん、もしも知っていたら。\nロボス高地の全体の地形がどんな風に\nなってるか教えてもらっていいですか？",
+    "en": "Wilhelm, if you know the area, could you tell us what the Lobos Highlands look like as a whole?"
+  },
+  {
+    "id": "section/8021/line/102/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/102/msg_text",
+    "ja": "それがわかれば、レムがどこに\n避難してるかわかるかもしれないわね",
+    "en": "That might help us figure out where Rem went to take shelter."
+  },
+  {
+    "id": "section/8021/line/103/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/103/msg_text",
+    "ja": "……わかりました。\n拙い略図になりますが、ご容赦ください",
+    "en": "…Certainly. Forgive the roughness of my sketch."
+  },
+  {
+    "id": "section/8021/line/104/msg_text",
+    "ja": "ヴィルヘルムは手頃な木の棒を拾うと、\n地面にロボス高地の簡単な鳥瞰図を描いた。",
+    "en": "Wilhelm picked up a suitable stick and drew a simple bird’s-eye view of the Lobos Highlands in the dirt."
+  },
+  {
+    "id": "section/8021/line/105/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/105/msg_text",
+    "ja": "もしもレム殿が戦いに巻き込まれることを\n嫌って避難しているとしたら、東西どちらか\nの森林地帯に逃れているものと思います",
+    "en": "If Rem wanted to keep out of the fighting, I imagine she’d have fled to the wooded area on either the east or the west."
+  },
+  {
+    "id": "section/8021/line/106/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/106/msg_text",
+    "ja": "なるほど、こんな感じか",
+    "en": "I see. So that’s what it looks like."
+  },
+  {
+    "id": "section/8021/line/107/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/107/msg_text",
+    "ja": "レムが私たちと同じ場所に下りたなら、\nこの辺りにいてもよさそうだけど……",
+    "en": "If Rem arrived where we did, it would make sense for her to be around here…"
+  },
+  {
+    "id": "section/8021/line/108/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/108/msg_text",
+    "ja": "レム――っ！",
+    "en": "Reeem!"
+  },
+  {
+    "id": "section/8021/line/109/msg_text",
+    "ja": "エミリアが声を張り上げて呼ぶも、\n透明感のある声がこだまするばかりで\n返事はない。",
+    "en": "Emilia raised her clear voice in a shout. Only her echo came back."
+  },
+  {
+    "id": "section/8021/line/110/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/110/msg_text",
+    "ja": "エミリアたん、あんまり大きな声は\n出さない方がいいかも……",
+    "en": "Emilia-tan, maybe don’t shout quite so loud…"
+  },
+  {
+    "id": "section/8021/line/111/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/111/msg_text",
+    "ja": "そ、そうね……\n私も今、そう思いました……",
+    "en": "R-Right… I did just think that myself…"
+  },
+  {
+    "id": "section/8021/line/112/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/112/msg_text",
+    "ja": "そろそろ、日が暮れます。\nそうすれば戦闘は中断されるはずですから、\nもう少し大胆に動き回ることも可能かと",
+    "en": "The sun will set soon. The fighting should stop then, so we may be able to move around more freely."
+  },
+  {
+    "id": "section/8021/line/113/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/113/msg_text",
+    "ja": "それなんですが、ヴィルヘルムさん……",
+    "en": "About that, Wilhelm…"
+  },
+  {
+    "id": "section/8021/line/114/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/114/msg_text",
+    "ja": "スバル殿の予想が的中しました。\n日が沈んでからも、\n亜人連合の一部が行軍しています",
+    "en": "You were right, Master Subaru. Even after sundown, part of the Demi-Human Alliance is on the move."
+  },
+  {
+    "id": "section/8021/line/115/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/115/msg_text",
+    "ja": "俺には見えねぇけど、\nそうでしたか……",
+    "en": "I can’t see it myself, but I see…"
+  },
+  {
+    "id": "section/8021/line/116/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/116/msg_text",
+    "ja": "影が動いています。\nおそらく今晩中に、\n少人数で砦を落とす腹づもりでしょう",
+    "en": "There are shadows moving. I suspect they intend to take the fortress tonight with a small force."
+  },
+  {
+    "id": "section/8021/line/117/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/117/msg_text",
+    "ja": "まさか、このようなことになるとは……。\nスバル殿の判断に従って正解だったようです。",
+    "en": "I never imagined this would happen… It seems we were right to follow your judgment, Master Subaru."
+  },
+  {
+    "id": "section/8021/line/118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/118/msg_text",
+    "ja": "たまたま勘が当たっただけですよ。\nこっから先、どうすればいいのか……",
+    "en": "Just a lucky guess. I don’t know what we’re supposed to do from here, though…"
+  },
+  {
+    "id": "section/8021/line/119/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/119/msg_text",
+    "ja": "確かに、あまり喜ばしい事態では、\nありませんな",
+    "en": "Indeed, it’s hardly a welcome development."
+  },
+  {
+    "id": "section/8021/line/120/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/120/msg_text",
+    "ja": "ここは、敵味方に暗黙の了解があった\n私の知るロボス高地ではない",
+    "en": "This isn’t the Lobos Highlands I know, where both sides had an unspoken understanding."
+  },
+  {
+    "id": "section/8021/line/121/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/121/msg_text",
+    "ja": "レムを見付けて帰るには、\n慎重に行動した方がよさそうね",
+    "en": "If we’re going to find Rem and get home, we’ll have to be careful."
+  },
+  {
+    "id": "section/8021/line/122/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/122/msg_text",
+    "ja": "ヴィルヘルムさん……経験的に、\n次に起こるとしたら、何でしょうか？",
+    "en": "Wilhelm, in your experience, what’s likely to happen next?"
+  },
+  {
+    "id": "section/8021/line/123/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/123/msg_text",
+    "ja": "頂上の砦を逃れた王国軍が\n反対側の麓に逃れて、砦を奪還すべく\n部隊を再編成するはずですが……",
+    "en": "The Royal Army survivors will flee to the foot of the mountain on the opposite side and regroup to take back the fortress…"
+  },
+  {
+    "id": "section/8021/line/124/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/124/msg_text",
+    "ja": "もしも奇襲により\n王国軍の司令官が倒されていたとしたら、\nそれにも時間がかかることでしょう",
+    "en": "But if the Royal Army commander was killed in the surprise attack, that will take time."
+  },
+  {
+    "id": "section/8021/line/125/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/125/msg_text",
+    "ja": "そうすることによる\n亜人連合の利点は……？",
+    "en": "What would the Demi-Human Alliance gain from that?"
+  },
+  {
+    "id": "section/8021/line/126/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/126/msg_text",
+    "ja": "時間稼ぎが成功したら、それだけ砦の守りを\n固められて有利になるんじゃない？",
+    "en": "Buying time would let them strengthen the fortress defenses. Wouldn’t that give them an advantage?"
+  },
+  {
+    "id": "section/8021/line/127/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/127/msg_text",
+    "ja": "だよな……亜人連合の行動は\n陣取り合戦をするって観点から\n理にかなってる",
+    "en": "Right… If the aim is to take and hold ground, the Demi-Human Alliance is making a sensible move."
+  },
+  {
+    "id": "section/8021/line/128/msg_text",
+    "ja": "そのとき、頂上の方角から、\n爆発音のようなものが聞こえてきた。",
+    "en": "Just then, something like an explosion sounded from the direction of the summit."
+  },
+  {
+    "id": "section/8021/line/129/msg_text",
+    "ja": "あの一撃だ――反射的にスバルの全身の\n毛がぞわりと逆立った。",
+    "en": "That blow. The hair all over Subaru’s body stood on end."
+  },
+  {
+    "id": "section/8021/line/130/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/130/msg_text",
+    "ja": "我々の目的は、レム殿を見付け出し、\n全員で無事に辺境伯様の屋敷に戻ること",
+    "en": "Our goal is to find Rem and bring everyone back to the margrave’s mansion safely."
+  },
+  {
+    "id": "section/8021/line/131/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/131/msg_text",
+    "ja": "戦闘に干渉する必要性がない以上、\n大きく状況が遷移する中で\n行動を起こすのは得策ではないでしょう",
+    "en": "Since we have no cause to interfere in the battle, it would be unwise to act while the situation is changing so rapidly."
+  },
+  {
+    "id": "section/8021/line/132/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/132/msg_text",
+    "ja": "一挙手一投足が命を左右しかねない\n場所ならば、もう少し、\n何が起こっているのか情報が必要です",
+    "en": "In a place where each move could be a matter of life or death, we must know a little more about what’s happening."
+  },
+  {
+    "id": "section/8021/line/133/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/133/msg_text",
+    "ja": "――俺もそう思います",
+    "en": "—I agree."
+  },
+  {
+    "id": "section/8021/line/134/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/134/msg_text",
+    "ja": "レムのことは、心配だけど……",
+    "en": "I’m worried about Rem, though…"
+  },
+  {
+    "id": "section/8021/line/135/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/135/msg_text",
+    "ja": "あいつのことを信じよう。\n同じように考えて、どこかに隠れている\n可能性が一番高いと思う",
+    "en": "Let’s trust her. Most likely she thought the same thing we did and is hiding somewhere."
+  },
+  {
+    "id": "section/8021/line/136/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/136/msg_text",
+    "ja": "俺はともかくレムなら、逃げ回ってりゃ\nやられるようなことはない",
+    "en": "I don’t know about me, but if all Rem has to do is stay out of their way, they won’t get her."
+  },
+  {
+    "id": "section/8021/line/137/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/137/msg_text",
+    "ja": "ふふ……そうね。レムはきっと、\nスバルが迎えにくるのを待ってるわ",
+    "en": "Hee-hee… Yes. I’m sure she’s waiting for you to come get her, Subaru."
+  },
+  {
+    "id": "section/8021/line/138/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/138/msg_text",
+    "ja": "ああ……その期待に応えるためにも、\n今はちょっとだけ\nタイミングってやつを見計らおう",
+    "en": "Yeah… And if I’m going to live up to that, I have to wait just a little longer for the right moment."
+  },
+  {
+    "id": "section/8021/line/139/msg_text",
+    "ja": "自分自身にも言い聞かせるように\nスバルは拳を握りしめて、\n逸る気持ちを抑え込んだ。",
+    "en": "As if saying it to himself, Subaru clenched his fists and held back his impatience."
+  },
+  {
+    "id": "section/8021/line/140/msg_text",
+    "ja": "話はまとまり、スバルとエミリアは\n戦場の監視をヴィルヘルムに託して\n体力の温存に努めた。",
+    "en": "They settled on a plan. Subaru and Emilia conserved their strength while Wilhelm watched the battlefield."
+  },
+  {
+    "id": "section/8021/line/141/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/141/msg_text",
+    "ja": "――そういえば",
+    "en": "—Come to think of it…"
+  },
+  {
+    "id": "section/8021/line/141/option/0/msg_quote",
+    "ja": "エミリアたん、わりと落ちついてるね？",
+    "en": "You’re taking this pretty well, Emilia-tan."
+  },
+  {
+    "id": "section/8021/line/141/option/0/msg_quote_subject",
+    "ja": "エミリアのこと",
+    "en": "Ask about Emilia"
+  },
+  {
+    "id": "section/8021/line/141/option/1/msg_quote",
+    "ja": "飯食ってからだいぶ経つけど、\n腹は減りませんね……",
+    "en": "It’s been a while since we ate, but I’m not hungry…"
+  },
+  {
+    "id": "section/8021/line/141/option/1/msg_quote_subject",
+    "ja": "食事のこと",
+    "en": "Ask about food"
+  },
+  {
+    "id": "section/8021/line/142/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/142/msg_text",
+    "ja": "確かに、スバル殿のおっしゃる通りですね",
+    "en": "Now that you mention it, you’re quite right, Master Subaru."
+  },
+  {
+    "id": "section/8021/line/143/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/143/msg_text",
+    "ja": "もしかして、『夢幻写本』の中って、\nおなかが空かないのかしら……？",
+    "en": "Could it be you don’t get hungry inside the Dream Codex…?"
+  },
+  {
+    "id": "section/8021/line/144/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/144/msg_text",
+    "ja": "それはありそうだな。外と時間の流れが\n違う上に、何の説明もなくこんな服に\n着替えさせられてることを考えても",
+    "en": "It’s possible. Time flows differently here, and we all wound up in these outfits without a word of explanation."
+  },
+  {
+    "id": "section/8021/line/145/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/145/msg_text",
+    "ja": "外の世界にいるときの体とは、\n勝手が違うのかも",
+    "en": "Maybe our bodies don’t work the way they do outside."
+  },
+  {
+    "id": "section/8021/line/146/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/146/msg_text",
+    "ja": "食事の心配をしなくてもいいのは\n朗報ですな",
+    "en": "It’s good news if we needn’t worry about food."
+  },
+  {
+    "id": "section/8021/line/147/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/147/msg_text",
+    "ja": "戦場で夜営する際の食事当番は\n持ち回りだったのですが\n私の料理はどうにも隊では不評でした",
+    "en": "We used to take turns cooking while camped on the battlefield. My cooking was never popular with the men."
+  },
+  {
+    "id": "section/8021/line/148/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/148/msg_text",
+    "ja": "木の実でも蛇でも兎でも、腹に入って\nしまえば全て同じと考えていたのですが",
+    "en": "Nuts, snake, rabbit. I thought they were all the same once they were in your belly."
+  },
+  {
+    "id": "section/8021/line/149/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/149/msg_text",
+    "ja": "そのことについて\n妻に延々とたしなめられたのは\n苦い思い出です……",
+    "en": "It’s a bitter memory, how my wife went on and on scolding me over that…"
+  },
+  {
+    "id": "section/8021/line/150/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/150/msg_text",
+    "ja": "私の不精な料理と妻の料理、\n交互に食べさせられ、\nすごい剣幕で詰め寄られ……",
+    "en": "She insisted I alternate bites of my halfhearted cooking and hers, and gave me quite a dressing-down…"
+  },
+  {
+    "id": "section/8021/line/151/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/151/msg_text",
+    "ja": "砂を吐きそうなほど\n甘い思い出に聞こえるんですが",
+    "en": "Sounds so sweet I’m about to spit sugar."
+  },
+  {
+    "id": "section/8021/line/152/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/152/msg_text",
+    "ja": "思っても口に出しちゃダメよ、スバル",
+    "en": "You can think that, Subaru, but you mustn’t say it out loud."
+  },
+  {
+    "id": "section/8021/line/153/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/153/msg_text",
+    "ja": "――そう？\nすごーくびっくりしてたと思うんだけど",
+    "en": "—Am I? I thought I was reeeally startled."
+  },
+  {
+    "id": "section/8021/line/154/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/154/msg_text",
+    "ja": "いや、びっくりはしてたんだけどさ……",
+    "en": "Well, yes, you were startled, but…"
+  },
+  {
+    "id": "section/8021/line/155/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/155/msg_text",
+    "ja": "すぐに消えちまったとはいえ、\nあんなグロいのとか見たら、\n悲鳴の一つも上げてもいいんじゃないかなと",
+    "en": "It disappeared right away, but it was pretty gruesome. Nobody would blame you for screaming at a sight like that."
+  },
+  {
+    "id": "section/8021/line/156/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/156/msg_text",
+    "ja": "あのときは、スバルが真っ白な顔色を\nしてる方が放っておけなかったもの",
+    "en": "You’d gone white as a sheet, Subaru. I couldn’t leave you like that."
+  },
+  {
+    "id": "section/8021/line/157/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/157/msg_text",
+    "ja": "いや、その返しは超うれしいんだけどさ……",
+    "en": "Well, that makes me incredibly happy to hear, but…"
+  },
+  {
+    "id": "section/8021/line/158/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/158/msg_text",
+    "ja": "スバルが動揺してたら、私がしっかり\nしなくちゃって思うのも、普通でしょ",
+    "en": "If you’re shaken up, it’s natural for me to think I need to keep it together, isn’t it?"
+  },
+  {
+    "id": "section/8021/line/159/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/159/msg_text",
+    "ja": "まぁ、そう言われてみると、\nそうかもな……",
+    "en": "Well, when you put it like that, I suppose so…"
+  },
+  {
+    "id": "section/8021/line/160/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/160/msg_text",
+    "ja": "亜人連合が、頂上の砦に入るべく\n動いています。王国軍が逃れるのは\n反対側の麓になりますので、",
+    "en": "The Demi-Human Alliance is moving into the summit fortress. The Royal Army will retreat down the opposite slope."
+  },
+  {
+    "id": "section/8021/line/161/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/161/msg_text",
+    "ja": "今こちらの戦場は\n比較的安全になったと見てよいでしょう",
+    "en": "So it’s fair to say this side of the battlefield is relatively safe now."
+  },
+  {
+    "id": "section/8021/line/162/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/162/msg_text",
+    "ja": "レムを探すなら、\n今のうちってことか",
+    "en": "Then now’s our chance to look for Rem."
+  },
+  {
+    "id": "section/8021/line/163/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/163/msg_text",
+    "ja": "戦闘を逃れて森の中にいると考え、\nまずはこの西側の森から\n捜索していきましょう",
+    "en": "Assuming she fled the fighting and took cover in the woods, let’s search the west woods here first."
+  },
+  {
+    "id": "section/8021/line/164/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/164/msg_text",
+    "ja": "我々がはぐれたら\n元も子もありませんので\n手分けはせずに一塊で動きます",
+    "en": "It would defeat the purpose if we got separated ourselves, so let’s move together."
+  },
+  {
+    "id": "section/8021/line/165/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/165/msg_text",
+    "ja": "そうですね。それがいいと思います",
+    "en": "Yes. That sounds like a good idea."
+  },
+  {
+    "id": "section/8021/line/166/msg_text",
+    "ja": "スバルたちは、レムを見付けるべく、\n夜の森の捜索を開始する――。",
+    "en": "Subaru and the others set out to search the woods for Rem in the dark."
+  },
+  {
+    "id": "section/8021/line/168/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/168/msg_text",
+    "ja": "こ、これは……！",
+    "en": "Th-This is…!"
+  },
+  {
+    "id": "section/8021/line/169/msg_text",
+    "ja": "森の中に身を潜めながら戦場の様子を観察\nしていたヴィルヘルムが驚きの声を上げた。",
+    "en": "Watching the battlefield from cover in the woods, Wilhelm let out an exclamation of surprise."
+  },
+  {
+    "id": "section/8021/line/170/msg_text",
+    "ja": "――ロボス高地西側の森・夕刻",
+    "en": "—Woods west of the Lobos Highlands. Evening."
+  },
+  {
+    "id": "section/8021/line/171/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/171/msg_text",
+    "ja": "どうかしましたか、ヴィルヘルムさん？",
+    "en": "What is it, Wilhelm?"
+  },
+  {
+    "id": "section/8021/line/172/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/172/msg_text",
+    "ja": "どうかしましたか、ヴィルヘルムさん？",
+    "en": "What is it, Wilhelm?"
+  },
+  {
+    "id": "section/8021/line/48437/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/48437/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8021/line/82401/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/82401/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8021/line/87/msg_text",
+    "ja": "――『犬鬼』と呼ばれた男タルコの情報を得\nるも、この戦場の全容はまだ掴めない。スバ\nルは、戦場から逃げることを提案する……",
+    "en": "—They learn about Tarco, the man called the Dog Devil, but still don’t understand this battlefield. Subaru suggests they leave it behind…"
+  },
+  {
+    "id": "section/8021/line/88/msg_text",
+    "ja": "――ロボス高地西側の森・夕刻",
+    "en": "—Woods west of the Lobos Highlands. Evening."
+  },
+  {
+    "id": "section/8021/line/89/msg_text",
+    "ja": "戦場から西側に逃れたスバルたちは\n谷を一つ越えて鬱蒼とした森林の中にいた。",
+    "en": "Subaru and the others fled west from the battlefield, crossed a valley, and found themselves in a dense forest."
+  },
+  {
+    "id": "section/8021/line/90/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/90/msg_text",
+    "ja": "おや――",
+    "en": "Oh…"
+  },
+  {
+    "id": "section/8021/line/91/msg_text",
+    "ja": "先頭を歩いていた\nヴィルヘルムが足を止める。",
+    "en": "Wilhelm, who had been leading the way, stopped."
+  },
+  {
+    "id": "section/8021/line/92/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/92/msg_text",
+    "ja": "どうかしましたか、ヴィルヘルムさん？",
+    "en": "What is it, Wilhelm?"
+  },
+  {
+    "id": "section/8021/line/93/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/93/msg_text",
+    "ja": "ここから先に進めません",
+    "en": "I can’t go any farther."
+  },
+  {
+    "id": "section/8021/line/94/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/94/msg_text",
+    "ja": "――ホントだわ。\n前に歩こうとしても、進めない……",
+    "en": "—You’re right. I try to walk forward, but I can’t get anywhere…"
+  },
+  {
+    "id": "section/8021/line/95/msg_text",
+    "ja": "スバルも試してみると、二人の言う通り\nだった。景色は向こうまで続いているのに",
+    "en": "Subaru tried, too. It was just as they’d said. The woods stretched on before him…"
+  },
+  {
+    "id": "section/8021/line/96/msg_text",
+    "ja": "歩こうとしても先に進むことができず、\nその場で足踏みをするばかりになる。",
+    "en": "But however he tried to walk forward, his legs just moved in place."
+  },
+  {
+    "id": "section/8021/line/97/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/97/msg_text",
+    "ja": "――『夢幻写本』が作る世界は、\n範囲が限定されてるってことか",
+    "en": "—So there’s a limit to how much world the Dream Codex can make."
+  },
+  {
+    "id": "section/8021/line/98/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/98/msg_text",
+    "ja": "ドンパチから逃れられないことを\n残念がるべきか、レムがどっか遠くまで\nいっちまってないことを喜ぶべきか……",
+    "en": "Should I be upset we can’t get away from all the shooting, or glad Rem couldn’t have gone too far…?"
+  },
+  {
+    "id": "section/8021/line/99/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/99/msg_text",
+    "ja": "まぁ、ここまでくれば戦場の流れ矢が\n飛んでくるということはまずないでしょう",
+    "en": "Well, at this distance, we’re exceedingly unlikely to be struck by a stray arrow."
+  },
+  {
+    "id": "section/8021/scene/20/name",
+    "ja": "傍観",
+    "en": "Watching from Afar"
+  },
+  {
+    "id": "section/8021/scene/20/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

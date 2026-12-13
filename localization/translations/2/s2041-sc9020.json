@@ -1,0 +1,592 @@
+[
+  {
+    "id": "section/2041/line/133/msg_text",
+    "ja": "――心に強い恐怖を刻み込まれたスバルは、\nその恐怖から逃れるべく、エミリアに助けを\n求めた……",
+    "en": "Terrified by what had happened, Subaru turned to Emilia to keep him safe…"
+  },
+  {
+    "id": "section/2041/line/134/msg_text",
+    "ja": "――エミリアの部屋・朝",
+    "en": "Emilia’s Room — Morning"
+  },
+  {
+    "id": "section/2041/line/135/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/135/msg_text",
+    "ja": "はい。これで大丈夫。\nお部屋に結界を張ったから、\n誰もスバルに危害を加えることはないわ",
+    "en": "There. We’re all right now. I’ve put a barrier around the room, so nobody can hurt you."
+  },
+  {
+    "id": "section/2041/line/136/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/136/msg_text",
+    "ja": "スバルの言ってた五日後の朝まで、\nここにいれば安全よ",
+    "en": "You’ll be safe if you stay here until the fifth morning you told me about."
+  },
+  {
+    "id": "section/2041/line/137/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/137/msg_text",
+    "ja": "ありがとう……",
+    "en": "Thank you…"
+  },
+  {
+    "id": "section/2041/line/138/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/138/msg_text",
+    "ja": "ね、スバル。そろそろ教えてくれない？\nいったい何にそんなに怯えているの？",
+    "en": "Subaru, will you tell me now? What is it that scares you so much?"
+  },
+  {
+    "id": "section/2041/line/139/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/139/msg_text",
+    "ja": "……言えない",
+    "en": "…I can’t say."
+  },
+  {
+    "id": "section/2041/line/140/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/140/msg_text",
+    "ja": "（俺だって、できるもんなら、\n　全部吐き出して、楽になりてぇ……）",
+    "en": "(If I could, I’d spill everything and get it off my chest…)"
+  },
+  {
+    "id": "section/2041/line/141/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/141/msg_text",
+    "ja": "スバル……",
+    "en": "Subaru…"
+  },
+  {
+    "id": "section/2041/line/142/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/142/msg_text",
+    "ja": "……わかったわ。もう何も聞かない。\n私がスバルを守るから、安心して",
+    "en": "…All right. I won’t ask any more. I’ll protect you, so you can relax."
+  },
+  {
+    "id": "section/2041/line/143/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2041/line/143/msg_text",
+    "ja": "正直、ボクはあんまりおすすめしないなあ",
+    "en": "To be honest, I’m not sure I’d recommend this."
+  },
+  {
+    "id": "section/2041/line/144/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/144/msg_text",
+    "ja": "パック？",
+    "en": "Puck?"
+  },
+  {
+    "id": "section/2041/line/145/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2041/line/145/msg_text",
+    "ja": "年頃の娘が、どこの馬の骨ともわからない\n男の子と同じ部屋で、寝起きするって\nいうのは感心しないよ",
+    "en": "A girl your age sleeping and waking in the same room as some boy whose background you don’t even know? I can’t say I approve."
+  },
+  {
+    "id": "section/2041/line/146/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/146/msg_text",
+    "ja": "パックだって、スバルがいい子なのは\n知ってるでしょ？\nそんな心配いりません",
+    "en": "You know Subaru’s a good boy. There’s nothing to worry about."
+  },
+  {
+    "id": "section/2041/line/147/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2041/line/147/msg_text",
+    "ja": "うーん……まぁ、リアならそう言うよね。\nそればっかりが気になるってわけでも\nないんだけど……",
+    "en": "Hmm… I knew you’d say that, Lia. It’s not the only thing that concerns me, though…"
+  },
+  {
+    "id": "section/2041/line/147/option/0/msg_quote",
+    "ja": "……パックが気にしてんのは\nひょっとして、魔女の臭い、ってやつか？",
+    "en": "…Puck, are you worried about something called the Witch’s scent?"
+  },
+  {
+    "id": "section/2041/line/147/option/0/msg_quote_subject",
+    "ja": "直接的に",
+    "en": "Ask directly"
+  },
+  {
+    "id": "section/2041/line/147/option/1/msg_quote",
+    "ja": "あのさ、俺って、\n怪しい臭いとか、するのかな？",
+    "en": "Hey, do I… smell suspicious, or something?"
+  },
+  {
+    "id": "section/2041/line/147/option/1/msg_quote_subject",
+    "ja": "間接的に",
+    "en": "Ask indirectly"
+  },
+  {
+    "id": "section/2041/line/148/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/148/msg_text",
+    "ja": "え？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/2041/line/149/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2041/line/149/msg_text",
+    "ja": "臭いのことはわからないけど……\nスバルはどこでそのことを？",
+    "en": "I don’t know about a scent, but… Where did you hear about that, Subaru?"
+  },
+  {
+    "id": "section/2041/line/150/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/150/msg_text",
+    "ja": "前に、言われたことがあるんだよ。\n俺から魔女の臭いがするって",
+    "en": "Somebody mentioned it before. They said I smelled like the Witch."
+  },
+  {
+    "id": "section/2041/line/151/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/151/msg_text",
+    "ja": "なぁ、魔女の臭いって、なんなんだ？",
+    "en": "Hey, what is the Witch’s scent?"
+  },
+  {
+    "id": "section/2041/line/152/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2041/line/152/msg_text",
+    "ja": "具体的にはボクもわからないけどね。\nただ、ぼんやりとそういう表現されてる\nことってなると、あれかな",
+    "en": "I don’t know exactly. If you mean the thing people tend to describe that way, it might be…"
+  },
+  {
+    "id": "section/2041/line/153/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2041/line/153/msg_text",
+    "ja": "わかりやすく言うなら、『嫉妬の魔女』に\n魅入られた人間が漂わせている瘴気、かな？",
+    "en": "Simply put, the miasma that clings to a person the Witch of Jealousy has taken a fancy to."
+  },
+  {
+    "id": "section/2041/line/154/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/154/msg_text",
+    "ja": "魅入られてるって……。\n顔も知らない相手から、どうして……",
+    "en": "Taken a fancy to…? Why would someone whose face I’ve never even seen…?"
+  },
+  {
+    "id": "section/2041/line/155/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2041/line/155/msg_text",
+    "ja": "理由はボクにもわからないけどね",
+    "en": "I don’t know why, either."
+  },
+  {
+    "id": "section/2041/line/156/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/156/msg_text",
+    "ja": "とにかく、\nスバルからそんな変な臭いはしません。\n少なくとも、私は感じないもの",
+    "en": "Anyway, Subaru doesn’t smell strange. At least, I don’t sense anything."
+  },
+  {
+    "id": "section/2041/line/157/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/157/msg_text",
+    "ja": "だから、遠慮しないでここにいて",
+    "en": "So you can stay here without worrying about putting us out."
+  },
+  {
+    "id": "section/2041/line/158/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/158/msg_text",
+    "ja": "スバルは私の恩人……その恩人が\n頼ってくれたんだから、\nきっちりと応えたいの",
+    "en": "You saved me, Subaru. You turned to me when you needed help, and I want to be there for you."
+  },
+  {
+    "id": "section/2041/line/159/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/159/msg_text",
+    "ja": "それに、恩人一人助けられなくて、\n王選を勝ち抜けるとは思えないもの",
+    "en": "Besides, if I can’t help one person who saved me, how could I ever win the Royal Selection?"
+  },
+  {
+    "id": "section/2041/line/160/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2041/line/160/msg_text",
+    "ja": "……しょうがないなあ。\nリアの頑固さには負けるよ",
+    "en": "…I know when I’m beaten. There’s no changing your mind, Lia."
+  },
+  {
+    "id": "section/2041/line/161/msg_text",
+    "ja": "――エミリアの部屋・昼",
+    "en": "Emilia’s Room — Day"
+  },
+  {
+    "id": "section/2041/line/162/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/162/msg_text",
+    "ja": "うわあああああ！！",
+    "en": "Aaaaaaaaah!!"
+  },
+  {
+    "id": "section/2041/line/163/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/163/msg_text",
+    "ja": "はぁ、はぁ、はぁ……",
+    "en": "Hah, hah, hah…"
+  },
+  {
+    "id": "section/2041/line/164/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/164/msg_text",
+    "ja": "スバル！　大丈夫？",
+    "en": "Subaru! Are you all right?"
+  },
+  {
+    "id": "section/2041/line/165/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/165/msg_text",
+    "ja": "はぁ……はぁ……あ、ああ……。\n夢、か……はぁ、はぁ……",
+    "en": "Hah… hah… Y-yeah… A dream… Hah, hah…"
+  },
+  {
+    "id": "section/2041/line/166/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/166/msg_text",
+    "ja": "怖い夢を見たの？",
+    "en": "Did you have a bad dream?"
+  },
+  {
+    "id": "section/2041/line/167/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/167/msg_text",
+    "ja": "ああ……はは……\nちょっと情けねぇってレベルじゃねぇな",
+    "en": "Yeah… Haha… I’m a lot more than just a little pathetic."
+  },
+  {
+    "id": "section/2041/line/168/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/168/msg_text",
+    "ja": "そんなこと……。\nすごい汗よ。お水、飲む？",
+    "en": "That’s not true… You’re covered in sweat. Want some water?"
+  },
+  {
+    "id": "section/2041/line/169/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/169/msg_text",
+    "ja": "あ、ああ……",
+    "en": "Y-yeah…"
+  },
+  {
+    "id": "section/2041/line/170/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/170/msg_text",
+    "ja": "はい、どうぞ",
+    "en": "Here you go."
+  },
+  {
+    "id": "section/2041/line/171/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/171/msg_text",
+    "ja": "ありが……っ！",
+    "en": "Thank y—!"
+  },
+  {
+    "id": "section/2041/line/172/msg_text",
+    "ja": "エミリアが渡そうとしたグラスをスバルは\n掴み損ない、床に落として割ってしまう。",
+    "en": "Subaru missed the glass Emilia held out. It fell and shattered."
+  },
+  {
+    "id": "section/2041/line/173/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/173/msg_text",
+    "ja": "きゃ！",
+    "en": "Eek!"
+  },
+  {
+    "id": "section/2041/line/174/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/174/msg_text",
+    "ja": "ご、ごめん！",
+    "en": "S-sorry!"
+  },
+  {
+    "id": "section/2041/line/175/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/175/msg_text",
+    "ja": "ううん、私が手を離すの早かったから。\n大丈夫だった？　ケガとかしてない？",
+    "en": "No, I let go too soon. Are you all right? Are you hurt?"
+  },
+  {
+    "id": "section/2041/line/176/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/176/msg_text",
+    "ja": "あ、ああ、大丈夫……",
+    "en": "Y-yeah, I’m okay…"
+  },
+  {
+    "id": "section/2041/line/177/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/177/msg_text",
+    "ja": "待ってて。拭くものと\n新しいグラスを持ってくるから",
+    "en": "Wait here. I’ll get something to wipe it up and bring you another glass."
+  },
+  {
+    "id": "section/2041/line/178/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/178/msg_text",
+    "ja": "くそっ……！！\n何やってんだ、俺は……",
+    "en": "Shit…!! What am I doing…?"
+  },
+  {
+    "id": "section/2041/line/179/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/179/msg_text",
+    "ja": "ビビって、逃げて、匿われて……",
+    "en": "I got scared, ran away, and let her hide me…"
+  },
+  {
+    "id": "section/2041/line/180/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/180/msg_text",
+    "ja": "こんなに、心配かけて――",
+    "en": "I’ve made her worry so much—"
+  },
+  {
+    "id": "section/2041/line/181/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/181/msg_text",
+    "ja": "なのに、何も、できない",
+    "en": "And I can’t do anything."
+  },
+  {
+    "id": "section/2041/line/182/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/182/msg_text",
+    "ja": "エミリアはきっと、俺から事情を話して\nくれるのを待ってるのに",
+    "en": "Emilia’s probably waiting for me to tell her what happened."
+  },
+  {
+    "id": "section/2041/line/183/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/183/msg_text",
+    "ja": "なんでだ！\nなんで言えねぇんだよ！！",
+    "en": "Why?! Why can’t I just say it?!"
+  },
+  {
+    "id": "section/2041/line/184/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/184/msg_text",
+    "ja": "俺がいったい、何したってんだ！",
+    "en": "What the hell did I do to deserve this?!"
+  },
+  {
+    "id": "section/2041/line/185/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/185/msg_text",
+    "ja": "言いたい……助かりたい。\n……死にたくない……",
+    "en": "I want to tell her… I want someone to save me. I don’t want to die…"
+  },
+  {
+    "id": "section/2041/line/186/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/186/msg_text",
+    "ja": "助けてくれよぉ、誰か――",
+    "en": "Somebody… help me, please…"
+  },
+  {
+    "id": "section/2041/line/252/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/252/msg_text",
+    "ja": "臭いって……\nそんなことはないと思うけど",
+    "en": "Smell…? I don’t think so."
+  },
+  {
+    "id": "section/2041/line/253/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/253/msg_text",
+    "ja": "そうじゃなくて、その……魔女の臭い、とか",
+    "en": "I don’t mean that. I mean… like the Witch’s scent."
+  },
+  {
+    "id": "section/2041/line/254/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2041/line/254/msg_text",
+    "ja": "なんで、そう思うのかな？",
+    "en": "What makes you think that?"
+  },
+  {
+    "id": "section/2041/line/74454/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/74454/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/2041/scene/9020/name",
+    "ja": "エミリアの庇護",
+    "en": "Emilia’s Protection"
+  },
+  {
+    "id": "section/2041/scene/9020/route",
+    "ja": "本編：エミリアVer.",
+    "en": "Main Story: Emilia Version"
+  }
+]

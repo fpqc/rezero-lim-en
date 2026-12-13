@@ -1,0 +1,762 @@
+[
+  {
+    "id": "section/914030/line/1/msg_text",
+    "ja": "――平和な大瀑布に轟く男の悲鳴。スバルた\nちが見たものは……！？",
+    "en": "A man's scream echoes across the peaceful Great Waterfall. What will Subaru and his friends find?"
+  },
+  {
+    "id": "section/914030/line/10/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/914030/line/10/msg_text",
+    "ja": "ちくしょう！　金に物言わせて\n少ない客を総取りしやがって！",
+    "en": "Damn them! Throwing their money around and stealing every last one of the few customers we had!"
+  },
+  {
+    "id": "section/914030/line/11/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/914030/line/11/msg_text",
+    "ja": "恨んでやるー！\n化けて出てやるぞー！",
+    "en": "I'll never forgive them! I'll come back to haunt them!"
+  },
+  {
+    "id": "section/914030/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/12/msg_text",
+    "ja": "こりゃまた……冬のとき以上に\nこじらせてるな……",
+    "en": "Oh boy... He's even further gone than he was in winter."
+  },
+  {
+    "id": "section/914030/line/13/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/914030/line/13/msg_text",
+    "ja": "ごめんな。父ちゃん、\nまた売上不振でおかしくなってるんだ",
+    "en": "Sorry. Dad's losing it over poor sales again."
+  },
+  {
+    "id": "section/914030/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/14/msg_text",
+    "ja": "お前もホント、苦労するな……",
+    "en": "You really don't have it easy, do you...?"
+  },
+  {
+    "id": "section/914030/line/15/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/914030/line/15/msg_text",
+    "ja": "でも、俺もいきなりあんな本格的な競合店が\nできるなんて想像してなかったよ",
+    "en": "But I never dreamed a serious competitor like that would set up out of nowhere, either."
+  },
+  {
+    "id": "section/914030/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/16/msg_text",
+    "ja": "競合店？",
+    "en": "A competitor?"
+  },
+  {
+    "id": "section/914030/line/17/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/914030/line/17/msg_text",
+    "ja": "あれだよ！　俺と女房の思い出の場所に\nよくもあんな感じのいい店出しやがって！",
+    "en": "That one! How dare they put such a lovely place right where my wife and I made all those memories?!"
+  },
+  {
+    "id": "section/914030/line/18/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/914030/line/18/msg_text",
+    "ja": "毎日通うぞ、ちくしょう！！",
+    "en": "I'll go there every day, damn it!"
+  },
+  {
+    "id": "section/914030/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/19/msg_text",
+    "ja": "文句言ってるんだか感謝してるんだか\nわけわかんなくなってるぞ……",
+    "en": "I can't tell if you're complaining or thanking them anymore."
+  },
+  {
+    "id": "section/914030/line/2/msg_text",
+    "ja": "――大瀑布のほとり・昼",
+    "en": "The shore of the Great Waterfall, daytime"
+  },
+  {
+    "id": "section/914030/line/20/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914030/line/20/msg_text",
+    "ja": "でも、遠目に見ても今風で\n洒落ているのがわかるわね",
+    "en": "Even from here, you can see it's modern and stylish."
+  },
+  {
+    "id": "section/914030/line/21/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914030/line/21/msg_text",
+    "ja": "お客さんもたくさんいらっしゃいます",
+    "en": "And they have a great many customers."
+  },
+  {
+    "id": "section/914030/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/22/msg_text",
+    "ja": "確かにな……オッチャンには悪いけど、\n俺も入るんなら迷わずあっちにいくわ",
+    "en": "Yeah... Sorry, pops, but if I had to choose, I'd go over there in a heartbeat."
+  },
+  {
+    "id": "section/914030/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/23/msg_text",
+    "ja": "ていうか、ちょうど昼飯時で\n小腹も空いたし、いってみるか？",
+    "en": "In fact, it's lunchtime and I'm getting a little hungry. Should we go?"
+  },
+  {
+    "id": "section/914030/line/24/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/914030/line/24/msg_text",
+    "ja": "ままままま待ってくれ！\nうちの店のオクタヤキを見捨てるのかよ！",
+    "en": "W-w-w-wait! Are you turning your back on our octayaki?!"
+  },
+  {
+    "id": "section/914030/line/25/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/914030/line/25/msg_text",
+    "ja": "あの女の子の屋台で食べた味を再現しようと\n中に蜂蜜を詰めたこの新作を――",
+    "en": "I stuffed these new ones with honey, trying to recreate the flavor I tasted at that girl's stall—"
+  },
+  {
+    "id": "section/914030/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/26/msg_text",
+    "ja": "絶対ゲテモノ料理だろそれ！",
+    "en": "That has to taste awful!"
+  },
+  {
+    "id": "section/914030/line/27/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/914030/line/27/msg_text",
+    "ja": "んん？　なーんか聞き覚えのある声が\nするなぁと思たら、やっぱり――",
+    "en": "Hm? Thought I heard a familiar voice. I was right, then."
+  },
+  {
+    "id": "section/914030/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/28/msg_text",
+    "ja": "――ん？",
+    "en": "Hm?"
+  },
+  {
+    "id": "section/914030/line/29/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914030/line/29/msg_text",
+    "ja": "こんなところで会うなんて、\n奇遇やねえ",
+    "en": "Fancy meeting you here!"
+  },
+  {
+    "id": "section/914030/line/3/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/914030/line/3/msg_text",
+    "ja": "うおおおおおおおおんっっ！！",
+    "en": "WOOOOOAAAAAAAH!!"
+  },
+  {
+    "id": "section/914030/line/30/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914030/line/30/msg_text",
+    "ja": "アナスタシアさん！\nどうしてここに？",
+    "en": "Anastasia! Why are you here?"
+  },
+  {
+    "id": "section/914030/line/31/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914030/line/31/msg_text",
+    "ja": "ホーシン商会で新規に開店した\n瀑布の家の視察にきたんよ",
+    "en": "The Hoshin Company just opened a new waterfall hut. I came to see how it's doing."
+  },
+  {
+    "id": "section/914030/line/32/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914030/line/32/msg_text",
+    "ja": "で、色々口出ししてたら\n手が足らんくなって、\nウチも店の手伝いをし始めたところに、",
+    "en": "I started telling them what to do, and we ran short of hands, so I'd just started pitching in myself..."
+  },
+  {
+    "id": "section/914030/line/33/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914030/line/33/msg_text",
+    "ja": "なんや聞き覚えある声が\n聞こえるなぁて――",
+    "en": "...when I heard a voice I recognized."
+  },
+  {
+    "id": "section/914030/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/34/msg_text",
+    "ja": "なるほど……ってことは、\nその水着は瀑布の家の制服？\nなんか、むちゃくちゃよく似合ってるけど",
+    "en": "I see... So is that swimsuit the waterfall hut uniform? It looks really good on you, by the way."
+  },
+  {
+    "id": "section/914030/line/35/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914030/line/35/msg_text",
+    "ja": "お上手やねえ。そないまっすぐ褒められたら\n商人としてはきちんと勉強せな\nあかんくなるやないの",
+    "en": "Aren't you a charmer? Compliment a merchant that plainly and she'll have to give you a proper deal."
+  },
+  {
+    "id": "section/914030/line/36/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914030/line/36/msg_text",
+    "ja": "かき氷にオクタヤキ、焼きペグヤン、\nウチの特製ダイスキヤキと、\n色々勉強するから、寄っていってや",
+    "en": "Shaved ice, octayaki, fried Peg-yan, and my own daisukiyaki. I'll give you a good price on whatever you fancy."
+  },
+  {
+    "id": "section/914030/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/37/msg_text",
+    "ja": "おお、そいつはぜひお言葉に甘えて――\nと、いきたいところだけど、その前に",
+    "en": "Oh, in that case we'd love to take you up on it... is what I'd say, but first..."
+  },
+  {
+    "id": "section/914030/line/38/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/914030/line/38/msg_text",
+    "ja": "――ごくり",
+    "en": "Gulp."
+  },
+  {
+    "id": "section/914030/line/39/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/914030/line/39/msg_text",
+    "ja": "ほ、ホーシン商会……！？",
+    "en": "Th-the Hoshin Company?!"
+  },
+  {
+    "id": "section/914030/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/4/msg_text",
+    "ja": "な、なんだ！？",
+    "en": "Wh-what was that?!"
+  },
+  {
+    "id": "section/914030/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/40/msg_text",
+    "ja": "オッチャン……悪いことは言わねぇ。\nさすがに相手が悪すぎるぜ。今年はもう――",
+    "en": "Pops... Take my advice. You're way out of your league here. Maybe this year you ought to—"
+  },
+  {
+    "id": "section/914030/line/41/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/914030/line/41/msg_text",
+    "ja": "――って、なんだっけ？",
+    "en": "What's that again?"
+  },
+  {
+    "id": "section/914030/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/43/msg_text",
+    "ja": "――ズルゥッ！\nえ！？　知らねぇのかよ！！",
+    "en": "Thud! What?! You don't know them?!"
+  },
+  {
+    "id": "section/914030/line/44/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/914030/line/44/msg_text",
+    "ja": "いや、なんか、\n頭の奥に引っかかってるんだが……！",
+    "en": "Well, something about it sounds familiar..."
+  },
+  {
+    "id": "section/914030/line/45/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914030/line/45/msg_text",
+    "ja": "これまでの奇行を思えば\n不思議でもない反応ね",
+    "en": "After all the strange things he's done, that response hardly surprises me."
+  },
+  {
+    "id": "section/914030/line/46/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914030/line/46/msg_text",
+    "ja": "ナツキくん、今のズッコケ方完璧やったわぁ\nウチが太鼓判押したげるわ",
+    "en": "That fall was perfectly timed, Mr. Natsuki. You've got my seal of approval."
+  },
+  {
+    "id": "section/914030/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/47/msg_text",
+    "ja": "こっちはこっちで変なとこが\nツボに入ってるし……！",
+    "en": "And she's cracking up at the weirdest part...!"
+  },
+  {
+    "id": "section/914030/line/48/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/914030/line/48/msg_text",
+    "ja": "――あ、あの！",
+    "en": "U-um, excuse me!"
+  },
+  {
+    "id": "section/914030/line/49/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914030/line/49/msg_text",
+    "ja": "ん、どないしたん。\nウチに何か用？",
+    "en": "Hm? What is it? Did you need me for something?"
+  },
+  {
+    "id": "section/914030/line/5/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914030/line/5/msg_text",
+    "ja": "あっちの方から声がしました",
+    "en": "The voice came from over there."
+  },
+  {
+    "id": "section/914030/line/50/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/914030/line/50/msg_text",
+    "ja": "あ、アナスタシア・ホーシンさん……\n俺、将来、ちゃんとした、\nいっぱしの商人になりたくって……！",
+    "en": "M-Miss Anastasia Hoshin... I want to be a real merchant when I grow up!"
+  },
+  {
+    "id": "section/914030/line/51/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/914030/line/51/msg_text",
+    "ja": "商人としての心得とか、\nイロハを習いたいんですが！",
+    "en": "Could you teach me the basics? What a merchant needs to know?"
+  },
+  {
+    "id": "section/914030/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/52/msg_text",
+    "ja": "――おお、弟子志願！？",
+    "en": "Oh, he wants to be your apprentice?!"
+  },
+  {
+    "id": "section/914030/line/53/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914030/line/53/msg_text",
+    "ja": "怖いもの知らずね",
+    "en": "He doesn't know fear."
+  },
+  {
+    "id": "section/914030/line/54/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/914030/line/54/msg_text",
+    "ja": "若さの特権だねえ",
+    "en": "The privilege of youth."
+  },
+  {
+    "id": "section/914030/line/55/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914030/line/55/msg_text",
+    "ja": "利発そうな、ええ目をしてるやないの",
+    "en": "You've got bright eyes, haven't you?"
+  },
+  {
+    "id": "section/914030/line/56/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914030/line/56/msg_text",
+    "ja": "さすがにウチが手ずから教えるわけには\nいかんけど、ホントにその気があるんなら\nこの場所にいってみるとええと思うわ",
+    "en": "I can't teach you myself, but if you're really interested, you should try going here."
+  },
+  {
+    "id": "section/914030/line/57/msg_text",
+    "ja": "アナスタシアは紙を取り出すと、\nさらさらとメモ書きをして少年に渡した。",
+    "en": "Anastasia took out some paper, scribbled a note, and handed it to the boy."
+  },
+  {
+    "id": "section/914030/line/58/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914030/line/58/msg_text",
+    "ja": "あんたみたいな、\nゆくゆくは商人になりたいって子なんかに\nホーシン商会のやり方を教えてる場所や",
+    "en": "It's where we teach the Hoshin Company's way of doing business to children like you who want to be merchants one day."
+  },
+  {
+    "id": "section/914030/line/58100/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/914030/line/58100/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/914030/line/59/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914030/line/59/msg_text",
+    "ja": "これからは人に投資する時代やからね",
+    "en": "Investing in people is the way of the future, you see."
+  },
+  {
+    "id": "section/914030/line/6/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914030/line/6/msg_text",
+    "ja": "どこか聞き覚えのある声ね。\nこんな展開、前にもなかった？",
+    "en": "That voice sounds familiar. Hasn't this happened before?"
+  },
+  {
+    "id": "section/914030/line/60/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/914030/line/60/msg_text",
+    "ja": "あ、ありがとうございます……！",
+    "en": "Th-thank you so much...!"
+  },
+  {
+    "id": "section/914030/line/61/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/914030/line/61/msg_text",
+    "ja": "いこう、父ちゃん！　こんなところで\n油を売ってる場合じゃないよ！",
+    "en": "Come on, Dad! We've got no time to stand around here!"
+  },
+  {
+    "id": "section/914030/line/62/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/914030/line/62/msg_text",
+    "ja": "おお、待ってくれ息子よ！\n置いてかないでえええ！",
+    "en": "Oh, wait for me, son! Don't leave me behiiind!"
+  },
+  {
+    "id": "section/914030/line/63/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914030/line/63/msg_text",
+    "ja": "いってしまいました……",
+    "en": "There they go..."
+  },
+  {
+    "id": "section/914030/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/64/msg_text",
+    "ja": "相変わらず、忙しない親子だったな",
+    "en": "That father and son were as frantic as ever."
+  },
+  {
+    "id": "section/914030/line/65/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914030/line/65/msg_text",
+    "ja": "でも、あの男の子、\n目をキラキラさせてたわ",
+    "en": "But the boy's eyes were shining."
+  },
+  {
+    "id": "section/914030/line/66/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914030/line/66/msg_text",
+    "ja": "せやね。夢や目標があるんは、\nええことやとウチも思う",
+    "en": "They were. I think it's good to have a dream or a goal."
+  },
+  {
+    "id": "section/914030/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/67/msg_text",
+    "ja": "アナスタシアさんにも、\nあんな風に商人を目指した頃が？",
+    "en": "Was there a time when you were like him, dreaming of being a merchant, Anastasia?"
+  },
+  {
+    "id": "section/914030/line/68/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914030/line/68/msg_text",
+    "ja": "ウチの創業者物語を話すとなったら、\nタダというわけにはいかんねえ。\nそれと、けっこうながあくなるよ？",
+    "en": "If you want the story of how I founded the company, I can't give that away for free. And it's a looong story, mind."
+  },
+  {
+    "id": "section/914030/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/69/msg_text",
+    "ja": "かなり興味はあるけど、\n今は遠慮しておきます",
+    "en": "I'm pretty curious, but I'll pass for now."
+  },
+  {
+    "id": "section/914030/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/7/msg_text",
+    "ja": "奇遇だな。\n俺も同じことを思ったところだ",
+    "en": "Funny. I was just thinking the same thing."
+  },
+  {
+    "id": "section/914030/line/70/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914030/line/70/msg_text",
+    "ja": "それがええ。エミリアさんたちを\nウチの瀑布の家に招待する途中やったしね",
+    "en": "Good idea. I was in the middle of inviting you and your friends to my waterfall hut, Emilia."
+  },
+  {
+    "id": "section/914030/line/71/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914030/line/71/msg_text",
+    "ja": "さ、五名様ご招待や",
+    "en": "Come on, then. A table for five, my treat."
+  },
+  {
+    "id": "section/914030/line/72/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/914030/line/72/msg_text",
+    "ja": "愛娘の膝があるから、\nボクの席はいらないよ",
+    "en": "I've got my precious daughter's lap, so I don't need a seat."
+  },
+  {
+    "id": "section/914030/line/73/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914030/line/73/msg_text",
+    "ja": "まったくもう……\nパックったら、しょうがないわね",
+    "en": "Goodness... What am I going to do with you, Puck?"
+  },
+  {
+    "id": "section/914030/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/74/msg_text",
+    "ja": "（クソ……！\n羨ましくなんかねぇぞ……！）",
+    "en": "(Damn it...! I'm not jealous at all...!)"
+  },
+  {
+    "id": "section/914030/line/75/msg_text",
+    "ja": "アナスタシアの案内で\nホーシン商会の瀑布の家に入った一行。\n彼らを出迎えたのは――。",
+    "en": "Anastasia led the group into the Hoshin Company's waterfall hut. The one who greeted them was..."
+  },
+  {
+    "id": "section/914030/line/76/msg_text",
+    "ja": "ホーシン商会の瀑布の家・昼",
+    "en": "The Hoshin Company's waterfall hut, daytime"
+  },
+  {
+    "id": "section/914030/line/77/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914030/line/77/msg_text",
+    "ja": "いらっしゃいませ――",
+    "en": "Welcome..."
+  },
+  {
+    "id": "section/914030/line/8/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/914030/line/8/msg_text",
+    "ja": "もう終わりだあ！\nおしまいなんだあ！",
+    "en": "It's all over! I'm finished!"
+  },
+  {
+    "id": "section/914030/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914030/line/9/msg_text",
+    "ja": "ああ、やっぱり……！",
+    "en": "Oh, I knew it...!"
+  },
+  {
+    "id": "section/914030/name",
+    "ja": "第2話　大瀑布の商い",
+    "en": "Episode 2 · Business at the Great Waterfall"
+  },
+  {
+    "id": "section/914030/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/914030/summary",
+    "ja": "第2話　大瀑布の商い",
+    "en": "Episode 2 · Business at the Great Waterfall"
+  }
+]

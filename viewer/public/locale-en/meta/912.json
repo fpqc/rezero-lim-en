@@ -1,0 +1,674 @@
+{
+  "data/index.json": {
+    "12": {
+      "name": [
+        "追憶郷クエスト (Quest Mode)",
+        "Realm of Recollection Quests (Quest Mode)"
+      ],
+      "title": [
+        "追憶郷クエスト (Quest Mode)",
+        "Realm of Recollection Quests (Quest Mode)"
+      ],
+      "sections": {
+        "27": {
+          "name": [
+            "第五節　5-30　夢の後先",
+            "Section 5 · 5-30 · Before and After the Dream"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第五節　5-30　夢の後先",
+            "Section 5 · 5-30 · Before and After the Dream"
+          ]
+        },
+        "22": {
+          "name": [
+            "第四節　4-30　シオン",
+            "Section 4 · 4-30 · Shion"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第四節　4-30　シオン",
+            "Section 4 · 4-30 · Shion"
+          ]
+        },
+        "33": {
+          "name": [
+            "第六節　6-24　同化",
+            "Section 6 · 6-24 · Assimilation"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第六節　6-24　同化",
+            "Section 6 · 6-24 · Assimilation"
+          ]
+        },
+        "42": {
+          "name": [
+            "第八節　8-10　過激な遊び",
+            "Section 8 · 8-10 · Rough Play"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第八節　8-10　過激な遊び",
+            "Section 8 · 8-10 · Rough Play"
+          ]
+        },
+        "5": {
+          "name": [
+            "第一節　1-30　謎の男",
+            "Section 1 · 1-30 · A Mysterious Man"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第一節　1-30　謎の男",
+            "Section 1 · 1-30 · A Mysterious Man"
+          ]
+        },
+        "32": {
+          "name": [
+            "第六節　6-18",
+            "Section 6 · 6-18"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第六節　6-18",
+            "Section 6 · 6-18"
+          ]
+        },
+        "44": {
+          "name": [
+            "第八節　8-20　第一次追憶郷大戦2～怒りのアルコル～",
+            "Section 8 · 8-20 · The First Great Realm of Recollection War 2: Alcor's Fury"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第八節　8-20　第一次追憶郷大戦2～怒りのアルコル～",
+            "Section 8 · 8-20 · The First Great Realm of Recollection War 2: Alcor's Fury"
+          ]
+        },
+        "15": {
+          "name": [
+            "第三節　3-26　仮面の下",
+            "Section 3 · 3-26 · Behind the Mask"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第三節　3-26　仮面の下",
+            "Section 3 · 3-26 · Behind the Mask"
+          ]
+        },
+        "40": {
+          "name": [
+            "第八節　8-1　戦場",
+            "Section 8 · 8-1 · Battlefield"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第八節　8-1　戦場",
+            "Section 8 · 8-1 · Battlefield"
+          ]
+        },
+        "21": {
+          "name": [
+            "第四節　4-24",
+            "Section 4 · 4-24"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第四節　4-24",
+            "Section 4 · 4-24"
+          ]
+        },
+        "31": {
+          "name": [
+            "第六節　6-14",
+            "Section 6 · 6-14"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第六節　6-14",
+            "Section 6 · 6-14"
+          ]
+        },
+        "45": {
+          "name": [
+            "第八節　8-25　守りたかったもの",
+            "Section 8 · 8-25 · What I Wanted to Protect"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第八節　8-25　守りたかったもの",
+            "Section 8 · 8-25 · What I Wanted to Protect"
+          ]
+        },
+        "28": {
+          "name": [
+            "第六節　6-1　謎の少女",
+            "Section 6 · 6-1 · A Mysterious Girl"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第六節　6-1　謎の少女",
+            "Section 6 · 6-1 · A Mysterious Girl"
+          ]
+        },
+        "24": {
+          "name": [
+            "第五節　5-4",
+            "Section 5 · 5-4"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第五節　5-4",
+            "Section 5 · 5-4"
+          ]
+        },
+        "36": {
+          "name": [
+            "第七節　7-8　逃亡",
+            "Section 7 · 7-8 · Flight"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第七節　7-8　逃亡",
+            "Section 7 · 7-8 · Flight"
+          ]
+        },
+        "29": {
+          "name": [
+            "第六節　6-4",
+            "Section 6 · 6-4"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第六節　6-4",
+            "Section 6 · 6-4"
+          ]
+        },
+        "39": {
+          "name": [
+            "第七節　7-30　一歩ずつ",
+            "Section 7 · 7-30 · One Step at a Time"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第七節　7-30　一歩ずつ",
+            "Section 7 · 7-30 · One Step at a Time"
+          ]
+        },
+        "13": {
+          "name": [
+            "第三節　3-4",
+            "Section 3 · 3-4"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第三節　3-4",
+            "Section 3 · 3-4"
+          ]
+        },
+        "6": {
+          "name": [
+            "第二節　2-1　ロズワール邸の記憶",
+            "Section 2 · 2-1 · Memories of Roswaal's Mansion"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第二節　2-1　ロズワール邸の記憶",
+            "Section 2 · 2-1 · Memories of Roswaal's Mansion"
+          ]
+        },
+        "11": {
+          "name": [
+            "第二節　2-30　アルコル、再び",
+            "Section 2 · 2-30 · Alcor Returns"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第二節　2-30　アルコル、再び",
+            "Section 2 · 2-30 · Alcor Returns"
+          ]
+        },
+        "19": {
+          "name": [
+            "第四節　4-14",
+            "Section 4 · 4-14"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第四節　4-14",
+            "Section 4 · 4-14"
+          ]
+        },
+        "14": {
+          "name": [
+            "第三節　3-14　コーヒーの入れ方",
+            "Section 3 · 3-14 · How to Make Coffee"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第三節　3-14　コーヒーの入れ方",
+            "Section 3 · 3-14 · How to Make Coffee"
+          ]
+        },
+        "17": {
+          "name": [
+            "第四節　4-4",
+            "Section 4 · 4-4"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第四節　4-4",
+            "Section 4 · 4-4"
+          ]
+        },
+        "38": {
+          "name": [
+            "第七節　7-22　インターミッション",
+            "Section 7 · 7-22 · Intermission"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第七節　7-22　インターミッション",
+            "Section 7 · 7-22 · Intermission"
+          ]
+        },
+        "4": {
+          "name": [
+            "第一節　1-22",
+            "Section 1 · 1-22"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第一節　1-22",
+            "Section 1 · 1-22"
+          ]
+        },
+        "30": {
+          "name": [
+            "第六節　6-11　可能性の領域",
+            "Section 6 · 6-11 · Domain of Possibility"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第六節　6-11　可能性の領域",
+            "Section 6 · 6-11 · Domain of Possibility"
+          ]
+        },
+        "2": {
+          "name": [
+            "第一節　1-11　再現者",
+            "Section 1 · 1-11 · Re-creations"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第一節　1-11　再現者",
+            "Section 1 · 1-11 · Re-creations"
+          ]
+        },
+        "41": {
+          "name": [
+            "第八節　8-5　『亜人戦争』の記憶",
+            "Section 8 · 8-5 · Memories of the Demi-Human War"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第八節　8-5　『亜人戦争』の記憶",
+            "Section 8 · 8-5 · Memories of the Demi-Human War"
+          ]
+        },
+        "0": {
+          "name": [
+            "第一節　1-1　記憶",
+            "Section 1 · 1-1 · Memory"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第一節　1-1　記憶",
+            "Section 1 · 1-1 · Memory"
+          ]
+        },
+        "9": {
+          "name": [
+            "第二節　2-19　追憶郷と素朴な疑問",
+            "Section 2 · 2-19 · A Question About the Realm"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第二節　2-19　追憶郷と素朴な疑問",
+            "Section 2 · 2-19 · A Question About the Realm"
+          ]
+        },
+        "12": {
+          "name": [
+            "第三節　3-1　鉄格子の記憶",
+            "Section 3 · 3-1 · Memories Behind Bars"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第三節　3-1　鉄格子の記憶",
+            "Section 3 · 3-1 · Memories Behind Bars"
+          ]
+        },
+        "35": {
+          "name": [
+            "第七節　7-1　気まずい時間",
+            "Section 7 · 7-1 · An Awkward Silence"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第七節　7-1　気まずい時間",
+            "Section 7 · 7-1 · An Awkward Silence"
+          ]
+        },
+        "1": {
+          "name": [
+            "第一節　1-3",
+            "Section 1 · 1-3"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第一節　1-3",
+            "Section 1 · 1-3"
+          ]
+        },
+        "46": {
+          "name": [
+            "第八節　8-30　ゼロから、二人で",
+            "Section 8 · 8-30 · Together, from Zero"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第八節　8-30　ゼロから、二人で",
+            "Section 8 · 8-30 · Together, from Zero"
+          ]
+        },
+        "25": {
+          "name": [
+            "第五節　5-11　夢喰らい",
+            "Section 5 · 5-11 · Dream Eater"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第五節　5-11　夢喰らい",
+            "Section 5 · 5-11 · Dream Eater"
+          ]
+        },
+        "10": {
+          "name": [
+            "第二節　2-22",
+            "Section 2 · 2-22"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第二節　2-22",
+            "Section 2 · 2-22"
+          ]
+        },
+        "8": {
+          "name": [
+            "第二節　2-11",
+            "Section 2 · 2-11"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第二節　2-11",
+            "Section 2 · 2-11"
+          ]
+        },
+        "43": {
+          "name": [
+            "第八節　8-15　第一次追憶郷大戦",
+            "Section 8 · 8-15 · The First Great Realm of Recollection War"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第八節　8-15　第一次追憶郷大戦",
+            "Section 8 · 8-15 · The First Great Realm of Recollection War"
+          ]
+        },
+        "3": {
+          "name": [
+            "第一節　1-19　忘霊",
+            "Section 1 · 1-19 · Oblivion Spirit"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第一節　1-19　忘霊",
+            "Section 1 · 1-19 · Oblivion Spirit"
+          ]
+        },
+        "16": {
+          "name": [
+            "第四節　4-1　交渉",
+            "Section 4 · 4-1 · Negotiation"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第四節　4-1　交渉",
+            "Section 4 · 4-1 · Negotiation"
+          ]
+        },
+        "23": {
+          "name": [
+            "第五節　5-1　再交渉",
+            "Section 5 · 5-1 · Renegotiation"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第五節　5-1　再交渉",
+            "Section 5 · 5-1 · Renegotiation"
+          ]
+        },
+        "20": {
+          "name": [
+            "第四節　4-21　ライラ〈2〉",
+            "Section 4 · 4-21 · Lyra (2)"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第四節　4-21　ライラ〈2〉",
+            "Section 4 · 4-21 · Lyra (2)"
+          ]
+        },
+        "26": {
+          "name": [
+            "第五節　5-14",
+            "Section 5 · 5-14"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第五節　5-14",
+            "Section 5 · 5-14"
+          ]
+        },
+        "7": {
+          "name": [
+            "第二節　2-8　焦る気持ち",
+            "Section 2 · 2-8 · Restless Feelings"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第二節　2-8　焦る気持ち",
+            "Section 2 · 2-8 · Restless Feelings"
+          ]
+        },
+        "37": {
+          "name": [
+            "第七節　7-15　再会",
+            "Section 7 · 7-15 · Reunions"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第七節　7-15　再会",
+            "Section 7 · 7-15 · Reunions"
+          ]
+        },
+        "34": {
+          "name": [
+            "第六節　6-30　アルコルの可能性",
+            "Section 6 · 6-30 · Alcor's Possibility"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第六節　6-30　アルコルの可能性",
+            "Section 6 · 6-30 · Alcor's Possibility"
+          ]
+        },
+        "18": {
+          "name": [
+            "第四節　4-11　ライラ〈1〉",
+            "Section 4 · 4-11 · Lyra (1)"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第四節　4-11　ライラ〈1〉",
+            "Section 4 · 4-11 · Lyra (1)"
+          ]
+        }
+      }
+    }
+  }
+}

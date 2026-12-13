@@ -1,0 +1,562 @@
+[
+  {
+    "id": "section/3042/line/251/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/251/msg_text",
+    "ja": "あんた、本当にそれで、いいのかよ！",
+    "en": "Are you really okay with that?!"
+  },
+  {
+    "id": "section/3042/line/48/msg_text",
+    "ja": "――ラムとレムからイグレシア公の情報を得\nたスバル。改めて牢名主に、脱獄の相談を持\nちかける。",
+    "en": "With what he’s learned about Duke Iglesia from Ram and Rem, Subaru asks the cell boss once more about breaking out."
+  },
+  {
+    "id": "section/3042/line/49/msg_text",
+    "ja": "――スバルの監房・昼",
+    "en": "—Subaru’s cell, daytime"
+  },
+  {
+    "id": "section/3042/line/49540/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/49540/msg_text",
+    "ja": "――？",
+    "en": "—?"
+  },
+  {
+    "id": "section/3042/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/50/msg_text",
+    "ja": "――改めて、\n昨日の件であんたと話がしたい",
+    "en": "—I want to talk to you again about what I brought up yesterday."
+  },
+  {
+    "id": "section/3042/line/51/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/51/msg_text",
+    "ja": "――。まだ諦めてなかったのか。\n俺は馬鹿なことを考えるな、と言ったぞ",
+    "en": "—You still haven’t given up? I told you to drop that foolish idea."
+  },
+  {
+    "id": "section/3042/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/52/msg_text",
+    "ja": "ああ、言ってたな。言われた。\nだけど、その馬鹿な考えを手放せないって\n状況が目の前に差し迫ってるんだよ",
+    "en": "Yeah, you told me. I heard you. But something’s coming that won’t let me drop it, foolish or not."
+  },
+  {
+    "id": "section/3042/line/52841/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/52841/msg_text",
+    "ja": "――――。",
+    "en": "——."
+  },
+  {
+    "id": "section/3042/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/53/msg_text",
+    "ja": "でも、これはあんたも無関係じゃない。\nあんただけじゃなく、\nこの監獄にいる囚人全員が、だ",
+    "en": "It concerns you, too. And it concerns every prisoner in here."
+  },
+  {
+    "id": "section/3042/line/54/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/54/msg_text",
+    "ja": "なんだと？　お前の無謀な計画と、\nこの監獄に何の関係が――、",
+    "en": "What? What’s your reckless scheme got to do with the rest of this prison—"
+  },
+  {
+    "id": "section/3042/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/55/msg_text",
+    "ja": "――イグレシア公の命令で、\n監獄の囚人を皆殺しにする計画がある",
+    "en": "—There’s a plan to kill every prisoner here on Duke Iglesia’s orders."
+  },
+  {
+    "id": "section/3042/line/56/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/56/msg_text",
+    "ja": "な……っ！？",
+    "en": "Wh—?!"
+  },
+  {
+    "id": "section/3042/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/57/msg_text",
+    "ja": "ここまで聞いたら、\nさすがにあんたも興味が出てきただろ？",
+    "en": "I’ve got your attention now, don’t I?"
+  },
+  {
+    "id": "section/3042/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/58/msg_text",
+    "ja": "さっきの驚きは、計画のことと、\nイグレシア公のことと、どっちの驚きだ？",
+    "en": "What surprised you just then? The plan, or Duke Iglesia?"
+  },
+  {
+    "id": "section/3042/line/59/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/59/msg_text",
+    "ja": "……お前、何をどこまで知っている？\nどういうつもりでこの監獄へ入ってきた？",
+    "en": "…What do you know, and how much? What did you come to this prison for?"
+  },
+  {
+    "id": "section/3042/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/60/msg_text",
+    "ja": "もし、俺をあんたの敵の回し者だと\n思ってるんなら、それは勘違いだぜ",
+    "en": "If you think one of your enemies sent me, you’ve got the wrong idea."
+  },
+  {
+    "id": "section/3042/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/61/msg_text",
+    "ja": "何度も言ってる通り、俺は冤罪だ。\nこの監獄から無事に出たい。\nそれだけなんだよ",
+    "en": "I’ve been telling you from the start that I was framed. I just want to get out of this prison alive. That’s it."
+  },
+  {
+    "id": "section/3042/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/62/msg_text",
+    "ja": "……まぁ、できれば俺たちを嵌めた真犯人\nには報いを受けさせたいと思ってるけど",
+    "en": "…Well, if I can, I’d like to make the real killer pay for framing us, too."
+  },
+  {
+    "id": "section/3042/line/63/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/63/msg_text",
+    "ja": "それで、脱獄を計画か",
+    "en": "And that’s why you’re planning to break out."
+  },
+  {
+    "id": "section/3042/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/64/msg_text",
+    "ja": "ああ、そうだ。あんたは仲間も多いし、\n看守連中からも一目置かれてる。\nあんたが力を貸してくれると助かる",
+    "en": "Yeah. You’ve got a lot of people on your side, and even the guards respect you. It’d be a big help if you joined us."
+  },
+  {
+    "id": "section/3042/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/65/msg_text",
+    "ja": "どうだ？　協力してくれないか？",
+    "en": "Well? Will you help?"
+  },
+  {
+    "id": "section/3042/line/66/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/66/msg_text",
+    "ja": "……イグレシア公、それに囚人の皆殺しか。\nずいぶんと思い切ったことをしやがる",
+    "en": "…Duke Iglesia. And a plan to kill every prisoner. He doesn’t do things by halves, does he?"
+  },
+  {
+    "id": "section/3042/line/67/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/67/msg_text",
+    "ja": "悪いが、俺は脱獄には加わらん。\nお前たちが逃げるのは止めないがな",
+    "en": "Sorry, but I won’t join the escape. I won’t stop you from going, though."
+  },
+  {
+    "id": "section/3042/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/68/msg_text",
+    "ja": "な……なんでだよ！？\nここにいたら殺されるんだぞ？\nまだ嘘だと思ってるのか！？",
+    "en": "Wh… why?! If you stay here, they’ll kill you! You still think I’m lying?!"
+  },
+  {
+    "id": "section/3042/line/69/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/69/msg_text",
+    "ja": "いいや、嘘だとは思っちゃいない。\nだが、たとえ殺されたとしても、\nそれが俺の末路なんだと受け止めてるだけだ",
+    "en": "No, I don’t think you’re lying. But even if they kill me, I’m prepared to accept that this is how I end."
+  },
+  {
+    "id": "section/3042/line/69306/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/69306/msg_text",
+    "ja": "――――。",
+    "en": "——."
+  },
+  {
+    "id": "section/3042/line/69910/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/69910/msg_text",
+    "ja": "この――ッ",
+    "en": "You—!"
+  },
+  {
+    "id": "section/3042/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/70/msg_text",
+    "ja": "ふざ……っ！\nそんな馬鹿な真似、見過ごせるかよ！\nなんで、あんたは何を知ってんだ！",
+    "en": "The hell—! You think I can just watch you throw your life away?! Why? What do you know?"
+  },
+  {
+    "id": "section/3042/line/71/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/71/msg_text",
+    "ja": "……その虐殺の計画はおそらく、\nルダール・イグレシアの過去を知る、\n俺の口封じが目的だ",
+    "en": "…They’re probably planning to massacre the prisoners to silence me. I know about Rudar Iglesia’s past."
+  },
+  {
+    "id": "section/3042/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/72/msg_text",
+    "ja": "――ッ。\nルダール・イグレシアの過去……？",
+    "en": "—! Rudar Iglesia’s past…?"
+  },
+  {
+    "id": "section/3042/line/73/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/73/msg_text",
+    "ja": "俺の入っている監獄にルダールが関与してる\nとなれば、虐殺計画はあるんだろう。\nそこを疑う気にはならん。ただし――、",
+    "en": "If Rudar is involved with the prison I’m in, the plan to kill us is real enough. I don’t doubt that. The thing is—"
+  },
+  {
+    "id": "section/3042/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/74/msg_text",
+    "ja": "ただし？",
+    "en": "What?"
+  },
+  {
+    "id": "section/3042/line/75/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/75/msg_text",
+    "ja": "俺がギルモア監獄に入って何年も経って、\nどうして今さら動くのかはわからんがな",
+    "en": "I’ve been in Gilmore Prison for years. I don’t know why he’d make a move now, of all times."
+  },
+  {
+    "id": "section/3042/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/76/msg_text",
+    "ja": "……それは確かにそうだな。\n相手の狙いがオッサンの口封じなら、\nなんで何年も経った今なんだ？",
+    "en": "…That’s true. If all he wanted was to shut you up, why wait years to do it?"
+  },
+  {
+    "id": "section/3042/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/77/msg_text",
+    "ja": "いや、今じゃなきゃいけない理由がある？\n何か特別な事情があって、オッサンと監獄の\n囚人を皆殺しにする必要が……",
+    "en": "No, what if there’s a reason it has to be now? Something that makes him need to kill you and everybody else in here…"
+  },
+  {
+    "id": "section/3042/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/78/msg_text",
+    "ja": "あ。",
+    "en": "Oh."
+  },
+  {
+    "id": "section/3042/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/79/msg_text",
+    "ja": "……俺じゃん",
+    "en": "…It’s me."
+  },
+  {
+    "id": "section/3042/line/80/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/80/msg_text",
+    "ja": "なに？",
+    "en": "What?"
+  },
+  {
+    "id": "section/3042/line/80541/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/80541/msg_text",
+    "ja": "――――。",
+    "en": "——."
+  },
+  {
+    "id": "section/3042/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/81/msg_text",
+    "ja": "そのイグレシア公にとって、邪魔な政敵が\n殺された。その事件の濡れ衣を着せられたの\nが俺たちなんだ。だから……",
+    "en": "A political rival Duke Iglesia wanted out of the way was murdered. And we’re the ones who got framed for it. So…"
+  },
+  {
+    "id": "section/3042/line/82/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/82/msg_text",
+    "ja": "俺とお前、ルダールにとって邪魔な\n生き証人をまとめて消せる機会というわけだ",
+    "en": "It’s his chance to get rid of two inconvenient witnesses at once. You and me."
+  },
+  {
+    "id": "section/3042/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/83/msg_text",
+    "ja": "だ、だからって、\nそのために囚人を皆殺しにまでするか！？",
+    "en": "Y-yeah, but does that really mean killing every prisoner here?!"
+  },
+  {
+    "id": "section/3042/line/84/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/84/msg_text",
+    "ja": "ルダールならばやりかねん。\n奴にとって都合のいい人間ばかりが死ねば、\n足がついてしまうだろうしな",
+    "en": "I wouldn’t put it past Rudar. If the only people who died were the ones he wanted dead, it’d lead straight back to him."
+  },
+  {
+    "id": "section/3042/line/85/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/85/msg_text",
+    "ja": "所長のゴドロフも、ルダールの甘言に\n乗せられているとみて間違いない。\n俺はその後、奴も口封じされると思うがな",
+    "en": "The warden swallowed whatever sweet promises Rudar made him, I’m sure. I’d bet he’ll be silenced afterward, too."
+  },
+  {
+    "id": "section/3042/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/86/msg_text",
+    "ja": "なぁ、あんたが握ってる弱みってやつを\nぶちまければ、ルダールたちの凶行を、\nとめられるんじゃないか？",
+    "en": "Hey, if you tell people what you know about Rudar, couldn’t we stop him before he does it?"
+  },
+  {
+    "id": "section/3042/line/87/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/87/msg_text",
+    "ja": "駄目だ、俺がここで明かしても効果がない。\nそれに……俺はこのことを、\n公にするつもりもない",
+    "en": "No. It wouldn’t do any good coming from me in here. Besides… I have no intention of making it public."
+  },
+  {
+    "id": "section/3042/line/87/option/0/msg_quote",
+    "ja": "なんでだよ！？",
+    "en": "Why the hell not?!"
+  },
+  {
+    "id": "section/3042/line/87/option/0/msg_quote_subject",
+    "ja": "なんでだよ！？",
+    "en": "Ask why"
+  },
+  {
+    "id": "section/3042/line/87/option/1/msg_quote",
+    "ja": "それって、\n諦めちまってるってことか？",
+    "en": "You mean you’ve given up?"
+  },
+  {
+    "id": "section/3042/line/87/option/1/msg_quote_subject",
+    "ja": "諦めてるのか？",
+    "en": "Ask if he’s given up"
+  },
+  {
+    "id": "section/3042/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/88/msg_text",
+    "ja": "自分を殺そうとしてる奴を\n庇う義理があるのか！？",
+    "en": "What do you owe a guy who’s trying to kill you?!"
+  },
+  {
+    "id": "section/3042/line/89/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/89/msg_text",
+    "ja": "お前には、関係のないことだ",
+    "en": "It’s none of your concern."
+  },
+  {
+    "id": "section/3042/line/90/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/90/msg_text",
+    "ja": "関係なくねぇよ！\n俺とオッサンが理由で、監獄の奴らが\n皆殺しにされようとしてんだぞ！",
+    "en": "Of course it concerns me! They’re going to kill everyone in this prison because of you and me!"
+  },
+  {
+    "id": "section/3042/line/91/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/91/msg_text",
+    "ja": "……だとしても、だ",
+    "en": "…Even so."
+  },
+  {
+    "id": "section/3042/line/92/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/92/msg_text",
+    "ja": "お前たちの脱獄計画には協力する。\nルダールがこちらの排除に動くなら、\n時間的な余裕はほとんどあるまい",
+    "en": "I’ll help you with your escape plan. If Rudar’s already moving to get rid of us, we don’t have much time."
+  },
+  {
+    "id": "section/3042/line/93/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/93/msg_text",
+    "ja": "お前たちは生き延びろ。\n俺は、ここで全てを受け入れる",
+    "en": "You and your friends survive. I’ll stay here and take what comes."
+  },
+  {
+    "id": "section/3042/line/94/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3042/line/94/msg_text",
+    "ja": "何考えてんだか、\nさっぱりわからねぇよ……",
+    "en": "I don’t have a clue what’s going through your head…"
+  },
+  {
+    "id": "section/3042/line/95/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3042/line/95/msg_text",
+    "ja": "これは……俺のケジメだ",
+    "en": "This is… how I take responsibility."
+  },
+  {
+    "id": "section/3042/scene/20/name",
+    "ja": "秘密を知る男",
+    "en": "The Man Who Knows the Secret"
+  },
+  {
+    "id": "section/3042/scene/20/route",
+    "ja": "本編：True",
+    "en": "Main Story: True"
+  }
+]

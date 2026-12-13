@@ -1,0 +1,442 @@
+[
+  {
+    "id": "ui/text.json/local_push_arena_stamina",
+    "ja": "アリーナの対戦権が全回復しました",
+    "en": "Your Arena entries are fully restored."
+  },
+  {
+    "id": "ui/text.json/local_push_free_gacha",
+    "ja": "エミリア「無料で『がちゃ』が引けるみたい。一緒に見にいきましょう」",
+    "en": "Emilia: \"It looks like there's a free 'summon' draw. Let's go see it together.\""
+  },
+  {
+    "id": "ui/text.json/local_push_grand_arena_stamina",
+    "ja": "グランドアリーナの対戦権が全回復しました",
+    "en": "Your Grand Arena entries are fully restored."
+  },
+  {
+    "id": "ui/text.json/local_push_stamina",
+    "ja": "エミリア「『すたみな』が全回復したの？　だからって無茶したらダメなんだからね」",
+    "en": "Emilia: \"Your 'stamina' is all filled up? Don't go pushing yourself too hard just because it is.\""
+  },
+  {
+    "id": "ui/text.json/local_push_stamina_mission",
+    "ja": "エミリア「『すたみな』が配られたわ。23:59まで受け取れるから、忘れちゃダメよ」",
+    "en": "Emilia: \"They handed out some 'stamina.' You have until 23:59 to claim it, so don't forget.\""
+  },
+  {
+    "id": "ui/text.json/local_push_tower_reset",
+    "ja": "強者の塔がリセットされます。本日中に挑戦しましょう。",
+    "en": "The Tower of Champions is resetting. Take it on before the end of today."
+  },
+  {
+    "id": "ui/text.json/review_contact_cancel",
+    "ja": "プレイを続ける",
+    "en": "Keep Playing"
+  },
+  {
+    "id": "ui/text.json/review_contact_msg",
+    "ja": "今後の改善につなげるため、\nよろしければ\nご不満に感じた点について\nご意見・ご要望をお聞かせください。",
+    "en": "If you'd like, please tell us what you felt could be better so we can improve the game."
+  },
+  {
+    "id": "ui/text.json/review_contact_title",
+    "ja": "ご意見・ご要望について",
+    "en": "Feedback"
+  },
+  {
+    "id": "ui/text.json/review_dialog_cancel",
+    "ja": "プレイを続ける",
+    "en": "Keep Playing"
+  },
+  {
+    "id": "ui/text.json/review_dialog_decide",
+    "ja": "レビューで応援！",
+    "en": "Leave a Review"
+  },
+  {
+    "id": "ui/text.json/review_dialog_msg",
+    "ja": "よろしければ\nストアでレビューいただき、\nリゼロスを応援お願いします。\n\n<color=#ff3287>リゼロファンの熱いメッセージで、\n今後もリゼロスの世界が\n広がり続けます。</color>",
+    "en": "If you'd like to support Lost in Memories, please leave a review in the store.\n\n<color=#ff3287>With the support of passionate Re:ZERO fans, the world of Lost in Memories can keep growing.</color>"
+  },
+  {
+    "id": "ui/text.json/review_dialog_title",
+    "ja": "レビューのお願い",
+    "en": "Leave a Review"
+  },
+  {
+    "id": "ui/text.json/review_os_cancel",
+    "ja": "プレイを続ける",
+    "en": "Keep Playing"
+  },
+  {
+    "id": "ui/text.json/review_os_decide",
+    "ja": "レビューへ",
+    "en": "Go to Reviews"
+  },
+  {
+    "id": "ui/text.json/review_os_msg",
+    "ja": "よろしければ、ストアのレビューで\n応援をお願いします。",
+    "en": "If you'd like to support us, please leave a review in the store."
+  },
+  {
+    "id": "ui/text.json/review_os_title",
+    "ja": "レビューで応援！",
+    "en": "Leave a Review"
+  },
+  {
+    "id": "ui/text.json/review_urge_cancel",
+    "ja": "意見要望を送る",
+    "en": "Send Feedback"
+  },
+  {
+    "id": "ui/text.json/review_urge_decide",
+    "ja": "満足！",
+    "en": "Love It!"
+  },
+  {
+    "id": "ui/text.json/review_urge_msg",
+    "ja": "『リゼロス』をプレイいただき\nありがとうございます。\n\n<color=#ff3287>リゼロの世界を\n楽しんでいただけていますか？</color>",
+    "en": "Thank you for playing Lost in Memories.\n\n<color=#ff3287>Are you enjoying the world of Re:ZERO?</color>"
+  },
+  {
+    "id": "ui/text.json/review_urge_title",
+    "ja": "プレイへの感謝",
+    "en": "Thank You for Playing"
+  },
+  {
+    "id": "ui/text.json/total_btl_deckedit_own_chara",
+    "ja": "手持ちのキャラ",
+    "en": "Owned Characters"
+  },
+  {
+    "id": "ui/text.json/total_btl_deckedit_rear",
+    "ja": "後衛",
+    "en": "Back Row"
+  },
+  {
+    "id": "ui/text.json/total_btl_deckedit_rear_ldskl",
+    "ja": "後衛ＬＳ",
+    "en": "Back Row Leader Skill"
+  },
+  {
+    "id": "ui/text.json/total_btl_deckedit_rear_rental_ldskl",
+    "ja": "後衛レンタルＬＳ",
+    "en": "Rental Back Row Leader Skill"
+  },
+  {
+    "id": "ui/text.json/total_btl_deckedit_rental",
+    "ja": "レンタル",
+    "en": "Rental"
+  },
+  {
+    "id": "ui/text.json/total_btl_deckedit_rental_list",
+    "ja": "レンタルリスト",
+    "en": "Rental List"
+  },
+  {
+    "id": "ui/text.json/total_btl_deckedit_title",
+    "ja": "総力戦イベント編成画面",
+    "en": "All-Out Battle Party"
+  },
+  {
+    "id": "ui/text.json/total_btl_deckedit_van",
+    "ja": "前衛",
+    "en": "Front Row"
+  },
+  {
+    "id": "ui/text.json/total_btl_deckedit_van_ldskl",
+    "ja": "前衛ＬＳ",
+    "en": "Front Row Leader Skill"
+  },
+  {
+    "id": "ui/text.json/total_btl_deckedit_van_rental_ldskl",
+    "ja": "前衛レンタルＬＳ",
+    "en": "Rental Front Row Leader Skill"
+  },
+  {
+    "id": "ui/text.json/total_btl_medal_title",
+    "ja": "総力戦メダル",
+    "en": "All-Out Battle Medal"
+  },
+  {
+    "id": "ui/text.json/total_btl_profile_btn",
+    "ja": "プロフィールへ",
+    "en": "Go to Profile"
+  },
+  {
+    "id": "ui/text.json/total_btl_profile_desc",
+    "ja": "総力戦では他のユーザーに\n自身のキャラクターを貸し出しし、\n報酬を得ることができます。\n\nプロフィール画面の\n「イベント支援セット」に\n貸し出したいキャラクターと\n記憶結晶をセットしましょう。",
+    "en": "In All-Out Battle, you can lend your characters to other players for rewards.\n\nUnder Event Support Team on your profile, select the character and Memory Crystal you'd like to lend."
+  },
+  {
+    "id": "ui/text.json/total_btl_profile_title",
+    "ja": "イベント支援設定",
+    "en": "Event Support Settings"
+  },
+  {
+    "id": "ui/text.json/total_btl_rental_reward_desc",
+    "ja": "あなたのサポートキャラが\n{0}回レンタルされました",
+    "en": "Your support character was rented {0} times."
+  },
+  {
+    "id": "ui/text.json/total_btl_rental_reward_nice_count",
+    "ja": "[いいね]×{0}",
+    "en": "[Like] ×{0}"
+  },
+  {
+    "id": "ui/text.json/total_btl_rental_reward_title",
+    "ja": "レンタル報酬",
+    "en": "Rental Rewards"
+  },
+  {
+    "id": "ui/text.json/total_btl_research",
+    "ja": "再検索",
+    "en": "Search Again"
+  },
+  {
+    "id": "ui/text.json/total_btl_send_nice_message",
+    "ja": "レンタルで協力してくれた\nプレイヤーにいいねを送る",
+    "en": "Send a like to the player who lent you their character."
+  },
+  {
+    "id": "ui/text.json/total_btl_send_nice_message_short",
+    "ja": "いいねを送る",
+    "en": "Send Like"
+  },
+  {
+    "id": "ui/text.json/total_btl_ticket_title",
+    "ja": "イベント挑戦券",
+    "en": "Event Entry Ticket"
+  },
+  {
+    "id": "ui/text.json/total_btl_top_drop_reward",
+    "ja": "今シーズンのボスドロップ報酬",
+    "en": "This Season's Boss Drops"
+  },
+  {
+    "id": "ui/text.json/total_btl_top_title",
+    "ja": "総力戦イベント",
+    "en": "All-Out Battle Event"
+  },
+  {
+    "id": "ui/text.json/tutorial_ask_to_story",
+    "ja": "ストーリーへすすみますか？",
+    "en": "Go to Story Mode?"
+  },
+  {
+    "id": "ui/text.json/tutorial_continue_quest",
+    "ja": "クエストを続ける",
+    "en": "Continue Quest"
+  },
+  {
+    "id": "ui/text.json/tutorial_deckedit_recommend",
+    "ja": "パーティ編成には\n「おすすめ編成」が便利です。\n早速使ってみましょう。",
+    "en": "Recommended Party makes assembling a party easy. Give it a try."
+  },
+  {
+    "id": "ui/text.json/tutorial_open_story",
+    "ja": "ストーリーモードが\n開放されました。\nスバルの「追体験」を\n行うことができます。",
+    "en": "Story Mode is now available. You can re-enact Subaru's memories."
+  },
+  {
+    "id": "ui/text.json/tutorial_skit_next_btn",
+    "ja": "次へ",
+    "en": "Next"
+  },
+  {
+    "id": "ui/text.json/tutorial_skit_prev_btn",
+    "ja": "前へ",
+    "en": "Previous"
+  },
+  {
+    "id": "ui/text.json/tutorial_step1_battle_gauge",
+    "ja": "ここの<color=#ff3287>黄色いゲージ</color>が溜まったキャラから\nターンを獲得します",
+    "en": "A character takes their turn once their <color=#ff3287>yellow gauge</color> fills."
+  },
+  {
+    "id": "ui/text.json/tutorial_step1_battle_skill_intro",
+    "ja": "バトルが始まり、スバルのターンになりました\n敵を攻撃してみましょう",
+    "en": "The battle has begun, and it's Subaru's turn. Try attacking an enemy."
+  },
+  {
+    "id": "ui/text.json/tutorial_step1_battle_skill_select",
+    "ja": "バトルスキルを選択しましょう",
+    "en": "Select a battle skill."
+  },
+  {
+    "id": "ui/text.json/tutorial_step1_battle_sp_skill_intro",
+    "ja": "バトルキャラクターは\nそれぞれ<color=#ff3287>3つのスキル</color>を持っています",
+    "en": "Each battle character has <color=#ff3287>three skills</color>."
+  },
+  {
+    "id": "ui/text.json/tutorial_step1_battle_sp_skill_select",
+    "ja": "一番右のスキルは戦局を左右する\n強力な必殺スキルです",
+    "en": "The skill on the far right is a powerful finishing skill that can turn the battle around."
+  },
+  {
+    "id": "ui/text.json/tutorial_step1_battle_sp_skill_select_2",
+    "ja": "使うスキルを変更する場合は\n攻撃前に使いたいスキルを選択します\n早速使ってみましょう",
+    "en": "To switch skills, choose the one you want before attacking. Give it a try."
+  },
+  {
+    "id": "ui/text.json/tutorial_step1_battle_target_select",
+    "ja": "敵をタップすると\nスキルを使って攻撃します",
+    "en": "Tap an enemy to attack with the selected skill."
+  },
+  {
+    "id": "ui/text.json/tutorial_step1_branch",
+    "ja": "左右に<color=#ff3287>スワイプ</color>して<color=#ff3287>決断</color>をしてください\nあなたの決断でスバルの行動が決まります",
+    "en": "<color=#ff3287>Swipe</color> left or right to <color=#ff3287>choose</color>. Your choice determines what Subaru does."
+  },
+  {
+    "id": "ui/text.json/tutorial_step3__chartmap_desc2",
+    "ja": "第1話を選択します",
+    "en": "Select Episode 1."
+  },
+  {
+    "id": "ui/text.json/tutorial_step3_branch",
+    "ja": "選択肢を選ぶことで物語の通過ルートが\n変化する場合があります",
+    "en": "Some choices change the route the story follows."
+  },
+  {
+    "id": "ui/text.json/tutorial_step3_chartmap_decide",
+    "ja": "ストーリーを開始します\n<color=#ff3287>１話プレイするには精神力を１つ消費します</color>",
+    "en": "Start the story. <color=#ff3287>Playing an episode costs 1 Spirit.</color>"
+  },
+  {
+    "id": "ui/text.json/tutorial_step3_click_chapter1",
+    "ja": "『<color=#ff3287>ストーリー</color>』で\nスバルの失われた記憶を『<color=#ff3287>追体験</color>』しましょう！\nストーリーを進めれば、追憶郷のクエストも開放されていきます",
+    "en": "Use <color=#ff3287>Story</color> to <color=#ff3287>re-enact</color> Subaru's lost memories. Progress through the story to unlock quests in the Realm of Recollection."
+  },
+  {
+    "id": "ui/text.json/tutorial_step3_click_chapter2",
+    "ja": "『<color=#ff3287>ストーリー</color>』を進めて記憶を取り戻すと\n『<color=#ff3287>クエスト</color>』の先が開放されます\n1章を選んでみましょう",
+    "en": "Recovering memories in <color=#ff3287>Story</color> unlocks more <color=#ff3287>Quests</color>. Try selecting Chapter 1."
+  },
+  {
+    "id": "ui/text.json/tutorial_step3_home_to_advselect",
+    "ja": "『<color=#ff3287>ストーリー</color>』で\nスバルの失われた記憶を『<color=#ff3287>追体験</color>』しましょう！\nストーリーを進めれば、追憶郷のクエストも開放されていきます",
+    "en": "Use <color=#ff3287>Story</color> to <color=#ff3287>re-enact</color> Subaru's lost memories. Progress through the story to unlock quests in the Realm of Recollection."
+  },
+  {
+    "id": "ui/text.json/tutorial_step3_select",
+    "ja": "今回ここでは<color=#ff3287>探索する</color>を選んでみましょう",
+    "en": "For now, try choosing <color=#ff3287>Explore</color>."
+  },
+  {
+    "id": "ui/text.json/tutorial_step4_battle_element_desc",
+    "ja": "バトルでは、敵との属性の相性が重要です\n有利な属性に攻撃するように心がけましょう",
+    "en": "Attribute matchups are important in battle. Target enemies you have an advantage against."
+  },
+  {
+    "id": "ui/text.json/tutorial_step4_battle_element_intro",
+    "ja": "プレイヤーキャラクターと敵キャラクターには\n「<color=#ff3287>属性</color>」が設定されています",
+    "en": "Player characters and enemies both have an <color=#ff3287>attribute</color>."
+  },
+  {
+    "id": "ui/text.json/tutorial_step5_click_section1",
+    "ja": "最初の追体験を行ったことで、<color=#ff3287>追憶郷のクエスト</color>が\n開放されました！シオンとともに追憶郷を探索し、\n記憶を奪われた原因を探しましょう",
+    "en": "Completing the first re-enactment has unlocked <color=#ff3287>quests in the Realm of Recollection</color>! Explore with Shion and find out what took Subaru's memories."
+  },
+  {
+    "id": "ui/text.json/tutorial_step5_deckedit_chara",
+    "ja": "クエストではバトルが発生します\nここは編成画面です\n先ほど得た<color=#ff3287>キャラクター</color>を編成しましょう",
+    "en": "Quests involve battles. This is the party formation screen. Add the <color=#ff3287>character</color> you received earlier."
+  },
+  {
+    "id": "ui/text.json/tutorial_step5_deckedit_support",
+    "ja": "<color=#ff3287>記憶結晶</color>も装備させましょう\nキャラクターを強化させる重要アイテムです",
+    "en": "Equip a <color=#ff3287>Memory Crystal</color> as well. These important items make your characters stronger."
+  },
+  {
+    "id": "ui/text.json/tutorial_step5_finish",
+    "ja": "以上で基本操作の説明は終了です\nスバルの記憶を取り戻す旅はここから始まります",
+    "en": "That covers the basics. Your journey to recover Subaru's memories begins here."
+  },
+  {
+    "id": "ui/text.json/tutorial_step5_home_to_battleselect",
+    "ja": "(バトル選択画面へ誘導)",
+    "en": "(Guide to the Battle Select screen)"
+  },
+  {
+    "id": "ui/text.json/tutorial_step5_mainmission",
+    "ja": "ゲームのガイドとして<color=#ff3287>メインミッション</color>を\n参考にすることをおすすめします\nゲームを学びながら報酬を得られます",
+    "en": "Use the <color=#ff3287>Main Missions</color> as a guide. You'll earn rewards as you learn the game."
+  },
+  {
+    "id": "ui/text.json/tutorial_step5_present",
+    "ja": "たくさんのプレゼントも届いているようです。\n受け取ってプレゼントボックスも\n確認してみましょう",
+    "en": "It looks like lots of gifts have arrived. Claim them and take a look in your Gift Box."
+  },
+  {
+    "id": "ui/text.json/tutorial_step9_board1",
+    "ja": "ストーリーで獲得した<color=#ff3287>メモリーPT</color>を\n使用することで<color=#ff3287>メモリーボード</color>を開放し、\nキャラクターを大きく強化することができます。",
+    "en": "Spend <color=#ff3287>Memory Points</color> earned in the story to unlock spaces on a <color=#ff3287>Memory Board</color> and make your characters much stronger."
+  },
+  {
+    "id": "ui/text.json/tutorial_step9_board2",
+    "ja": "ホームの「キャラクター強化」で\n育成したいキャラクターを選び、\n「<color=#ff3287>メモリーボード</color>」から育成してみましょう",
+    "en": "Go to Character Enhancement on the Home screen and select the character you want to train. Then train them from their <color=#ff3287>Memory Board</color>."
+  },
+  {
+    "id": "ui/text.json/tutorial_step9_chartmap_chapter1",
+    "ja": "これは第1章のストーリーチャート図です\nこの図が示している通り\n<color=#ff3287>物語の進み方は一つではありません</color>",
+    "en": "This is the story flowchart for Chapter 1. As you can see, <color=#ff3287>the story can play out in more than one way</color>."
+  },
+  {
+    "id": "ui/text.json/tutorial_step9_chartmap_desc",
+    "ja": "あなたの物語の選択次第では\n<color=#ff3287>原作でスバルが体験しなかった別の結末</color>\nを体験することもできます",
+    "en": "Depending on your choices, you can <color=#ff3287>reach endings Subaru never experienced in the original story</color>."
+  },
+  {
+    "id": "ui/text.json/tutorial_step9_finish",
+    "ja": "このように、ストーリーで記憶を取り戻すことで\n新しいクエストが開放されていきます",
+    "en": "Recovering memories in the story unlocks new quests, just like this."
+  },
+  {
+    "id": "ui/text.json/tutorial_step9_point1",
+    "ja": "画面上部のポイントはスバルが記憶を\n辿る過程で得ることができる人々からの\n「評価(<color=#ff3287>メモリーPT</color>)」です",
+    "en": "The <color=#ff3287>Memory Points</color> at the top of the screen reflect how people see Subaru as he revisits his memories."
+  },
+  {
+    "id": "ui/text.json/tutorial_step9_point2",
+    "ja": "得た「<color=#ff3287>メモリーPT</color>」は\nストーリークリア後、キャラクターの育成に\n使用することができます",
+    "en": "After clearing the story, you can spend earned <color=#ff3287>Memory Points</color> to train your characters."
+  },
+  {
+    "id": "ui/text.json/tutorial_step9_point3",
+    "ja": "場合によっては、複数のメモリーPTが\n変動することがあります",
+    "en": "Some choices change more than one kind of Memory Points."
+  },
+  {
+    "id": "ui/text.json/tutorial_step9_point4",
+    "ja": "ここでは<color=#ff3287>ノリ</color>と<color=#ff3287>魅力</color>が\n同時に変動する選択があるようです\nよく考えて決断してみましょう",
+    "en": "It looks like one of these choices will change both <color=#ff3287>Spirit</color> and <color=#ff3287>Charm</color>. Think it over before deciding."
+  },
+  {
+    "id": "ui/text.json/tutorial_to_story",
+    "ja": "ストーリーへ",
+    "en": "Go to Story"
+  },
+  {
+    "id": "ui/text.json/tutorial_unlock_dialog_msg",
+    "ja": "以下のコンテンツが開放されました\n\n\n{0}\n",
+    "en": "The following content is now available.\n\n\n{0}\n"
+  },
+  {
+    "id": "ui/text.json/tutorial_unlock_dialog_quest",
+    "ja": "クエスト　1-4",
+    "en": "Quest 1-4"
+  },
+  {
+    "id": "ui/text.json/tutorial_unlock_dialog_story",
+    "ja": "ストーリーモード",
+    "en": "Story Mode"
+  },
+  {
+    "id": "ui/text.json/tutorial_unlock_dialog_title",
+    "ja": "コンテンツアンロック",
+    "en": "New Content Unlocked"
+  }
+]

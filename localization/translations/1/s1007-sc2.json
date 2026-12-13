@@ -1,0 +1,952 @@
+[
+  {
+    "id": "section/1007/line/100/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/100/msg_text",
+    "ja": "ふふ、最高の展開ね……",
+    "en": "Hehe. I couldn’t have asked for more…"
+  },
+  {
+    "id": "section/1007/line/101/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/101/msg_text",
+    "ja": "おい、兄ちゃん。\nなんかやべー雰囲気だぞ……？",
+    "en": "Hey, big bro. This looks like it’s about to turn ugly…"
+  },
+  {
+    "id": "section/1007/line/101/option/0/msg_quote",
+    "ja": "……あの、二人。まさか、\nここでやり合うつもりなのか……？",
+    "en": "…Um, you two. You aren’t planning to fight right here, are you?"
+  },
+  {
+    "id": "section/1007/line/101/option/0/msg_quote_subject",
+    "ja": "確認する",
+    "en": "Ask what they intend"
+  },
+  {
+    "id": "section/1007/line/101/option/1/msg_quote",
+    "ja": "……や、やり合うんでしたら、\n別の場所の方がいいのでは……？",
+    "en": "…If you’re going to f-fight, wouldn’t somewhere else be better?"
+  },
+  {
+    "id": "section/1007/line/101/option/1/msg_quote_subject",
+    "ja": "提案する",
+    "en": "Suggest moving"
+  },
+  {
+    "id": "section/1007/line/102/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1007/line/102/msg_text",
+    "ja": "僕も、できれば戦いは避けたい。\nでも、彼女はやる気十分のようだね",
+    "en": "I’d prefer to avoid a fight if I could. But she seems quite eager."
+  },
+  {
+    "id": "section/1007/line/103/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/103/msg_text",
+    "ja": "いやでも、さすがに\nこんな街中じゃあ……",
+    "en": "Come on, though, right in the middle of town…?"
+  },
+  {
+    "id": "section/1007/line/104/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1007/line/104/msg_text",
+    "ja": "大丈夫だよ。\n周囲に被害が及ばないようにするからね",
+    "en": "It’s all right. I’ll make sure no harm comes to our surroundings."
+  },
+  {
+    "id": "section/1007/line/105/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/105/msg_text",
+    "ja": "それは助かるわ。だって、\nわざわざ場所を変えるだなんて……",
+    "en": "How helpful. After all, going to the trouble of changing venues…"
+  },
+  {
+    "id": "section/1007/line/106/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/106/msg_text",
+    "ja": "この状況を前にして、\nとても時間が惜しいもの！",
+    "en": "With a moment like this before us, what a waste of time that would be!"
+  },
+  {
+    "id": "section/1007/line/107/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1007/line/107/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/1007/line/108/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/108/msg_text",
+    "ja": "うわっ！　ホントに\nおっぱじめちまいやがったぞ！？",
+    "en": "Whoa! They really went ahead and started?!"
+  },
+  {
+    "id": "section/1007/line/109/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/109/msg_text",
+    "ja": "な、なんて超人戦闘だよ！？\nこんなのとても……",
+    "en": "Wh-what kind of superhuman fight is this?! There’s no way we can…"
+  },
+  {
+    "id": "section/1007/line/110/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/110/msg_text",
+    "ja": "馬鹿！　ボーッとしてる場合かよ！\n今のうちにアタシたちは逃げんぞ！",
+    "en": "Idiot! This isn’t the time to stand and stare! We’re getting away while we can!"
+  },
+  {
+    "id": "section/1007/line/111/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/111/msg_text",
+    "ja": "え！？\nでも、エルザさんが……",
+    "en": "Huh?! But Miss Elsa…"
+  },
+  {
+    "id": "section/1007/line/112/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/112/msg_text",
+    "ja": "せっかくねーさんが引き受けてくれてんだ。\nほら、いくぞ！！",
+    "en": "She’s doing this for us. Come on, move!"
+  },
+  {
+    "id": "section/1007/line/113/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/113/msg_text",
+    "ja": "わ、悪い、エルザさん！\nあとは頼んだ！",
+    "en": "S-sorry, Miss Elsa! We’ll leave the rest to you!"
+  },
+  {
+    "id": "section/1007/line/269/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/269/msg_text",
+    "ja": "あら、まだいたの？\n邪魔だから下がっていてもらえるかしら",
+    "en": "Oh, you’re still here? You’re in the way. Would you step back?"
+  },
+  {
+    "id": "section/1007/line/270/msg_character",
+    "ja": "赤髪の騎士",
+    "en": "Red-Haired Knight"
+  },
+  {
+    "id": "section/1007/line/270/msg_text",
+    "ja": "大丈夫、時間は取らせないよ",
+    "en": "It’s all right. I won’t take up much of your time."
+  },
+  {
+    "id": "section/1007/line/271/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/271/msg_text",
+    "ja": "いいのよ。\n私が好きで言っていることなのだから",
+    "en": "It’s all right. I offered because I want to do it."
+  },
+  {
+    "id": "section/1007/line/272/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/272/msg_text",
+    "ja": "本当にまた会うことになるなんて……ね",
+    "en": "To think we really would meet again…"
+  },
+  {
+    "id": "section/1007/line/31/msg_text",
+    "ja": "――いくら場所を変えようとも現れる『剣\n聖』。絶望しかけるスバルたちの前に現れた\nのは、意外な人物だった。",
+    "en": "No matter where they go, the Sword Saint is there. Subaru and Felt are nearly out of hope when an unexpected person appears."
+  },
+  {
+    "id": "section/1007/line/32/msg_text",
+    "ja": "――北の街・昼",
+    "en": "Northern Town — Day"
+  },
+  {
+    "id": "section/1007/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/33/msg_text",
+    "ja": "はぁ、はぁ……。\nどこまで逃げても、あいつが出てくる",
+    "en": "Hah, hah… No matter how far we run, there he is."
+  },
+  {
+    "id": "section/1007/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/34/msg_text",
+    "ja": "これが釈迦の掌ってやつか。\n孫悟空になった気分だぜ……。\n頭の輪っかがない分、まだマシなのか？",
+    "en": "So this is what it’s like in the palm of the Buddha. I feel like the Monkey King… Guess I’m better off without the headband?"
+  },
+  {
+    "id": "section/1007/line/35/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/35/msg_text",
+    "ja": "兄ちゃん、落ち着け。\n何言ってんのかわかんねーぞ……",
+    "en": "Calm down, big bro. I haven’t got a clue what you’re saying…"
+  },
+  {
+    "id": "section/1007/line/36/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/36/msg_text",
+    "ja": "けど、このままじゃ手詰まりだ。\n何とかして『剣聖』を振り切らねーと……",
+    "en": "But we’re stuck if this goes on. We’ve gotta find some way to shake the Sword Saint…"
+  },
+  {
+    "id": "section/1007/line/37/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/1007/line/37/msg_text",
+    "ja": "あら？\n面白い話をしているわね",
+    "en": "Oh? That sounds interesting."
+  },
+  {
+    "id": "section/1007/line/38/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/38/msg_text",
+    "ja": "今、『剣聖』って話していなかった？\nとても興味があるのだけれど",
+    "en": "Did I hear you say “Sword Saint”? I’m very interested."
+  },
+  {
+    "id": "section/1007/line/38/option/0/msg_quote",
+    "ja": "あんたは……",
+    "en": "You’re…"
+  },
+  {
+    "id": "section/1007/line/38/option/0/msg_quote_subject",
+    "ja": "驚く",
+    "en": "Recognize her in surprise"
+  },
+  {
+    "id": "section/1007/line/38/option/1/msg_quote",
+    "ja": "え……？\nな、なんであんたがここに……？",
+    "en": "Huh…? Wh-why are you here…?"
+  },
+  {
+    "id": "section/1007/line/38/option/1/msg_quote_subject",
+    "ja": "動揺する",
+    "en": "Get flustered"
+  },
+  {
+    "id": "section/1007/line/39/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/39/msg_text",
+    "ja": "あら。よく見たら、見覚えのある顔ね",
+    "en": "Oh. Now that I look, I recognize those faces."
+  },
+  {
+    "id": "section/1007/line/40/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/40/msg_text",
+    "ja": "アンタ、\nあのときのねーさんじゃねーか！",
+    "en": "You’re that lady from before!"
+  },
+  {
+    "id": "section/1007/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/41/msg_text",
+    "ja": "確か、エルザさんだったよな？\nなんでこんなとこに……",
+    "en": "Miss Elsa, right? What are you doing here of all places…?"
+  },
+  {
+    "id": "section/1007/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/42/msg_text",
+    "ja": "はっ！\nまさか、エルザさんも俺たちを……？",
+    "en": "Ah! Don’t tell me you’re after us too, Miss Elsa?!"
+  },
+  {
+    "id": "section/1007/line/43/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/43/msg_text",
+    "ja": "だったら面白かったけれど、\n生憎、今日は仕事でこの街へきていただけ。\nあなたたちは……",
+    "en": "That would have been interesting, but I’m afraid I only came here for work. You two, on the other hand…"
+  },
+  {
+    "id": "section/1007/line/44/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/44/msg_text",
+    "ja": "ずいぶんとお困りのようね。\n手配書、出回っているのを見たわよ",
+    "en": "You seem to be in quite a predicament. I saw the wanted posters going around."
+  },
+  {
+    "id": "section/1007/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/45/msg_text",
+    "ja": "うぐ……やっぱり見たのか。\nそりゃあんだけ大々的に指名手配されたら\n当然なんだけど",
+    "en": "Urk… You saw them too. I guess that’s only natural when they put them up all over the place."
+  },
+  {
+    "id": "section/1007/line/46/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/46/msg_text",
+    "ja": "じゃあ、ねーさんもアタシを捕まえる気か？",
+    "en": "So what, you’re gonna try to catch me too, lady?"
+  },
+  {
+    "id": "section/1007/line/47/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/47/msg_text",
+    "ja": "それも悪くないかもしれないわね。\nだけど、それよりもっと私の興味をそそる\n話を、あなたたちは持っているみたいね？",
+    "en": "That might not be such a bad idea. But it seems you have something to tell me that I’d find even more interesting."
+  },
+  {
+    "id": "section/1007/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/48/msg_text",
+    "ja": "興味をそそるって……。\nさっきも気にしてた『剣聖』、か？",
+    "en": "Something more interesting… You mean the Sword Saint you just asked about?"
+  },
+  {
+    "id": "section/1007/line/49/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/49/msg_text",
+    "ja": "ええ、そう。\nどうして、その名前が出てきたのかしら？",
+    "en": "Yes, precisely. Why did you bring him up?"
+  },
+  {
+    "id": "section/1007/line/50/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/50/msg_text",
+    "ja": "どうもこうもねーよ。\n手配書見たならわかってんだろ？\nその『剣聖』がアタシを追ってきてんだ",
+    "en": "Why else? If you saw the posters, you can guess. That Sword Saint’s after me."
+  },
+  {
+    "id": "section/1007/line/51/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/51/msg_text",
+    "ja": "あぁ、やっぱり……！\nそれは、それはとても素敵な状況ね",
+    "en": "Ah, just as I thought…! What a lovely situation. Truly lovely."
+  },
+  {
+    "id": "section/1007/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/52/msg_text",
+    "ja": "はい？",
+    "en": "Excuse me?"
+  },
+  {
+    "id": "section/1007/line/53/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/53/msg_text",
+    "ja": "ねえ、どうかしら？",
+    "en": "Now, what do you think?"
+  },
+  {
+    "id": "section/1007/line/54/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/54/msg_text",
+    "ja": "あなたたちさえよければ、\n格安で用心棒を引き受けましょうか？",
+    "en": "If you’ll have me, I could be your bodyguard for a very reasonable price."
+  },
+  {
+    "id": "section/1007/line/54/option/0/msg_quote",
+    "ja": "よ、用心棒！？　マジで！？\n頼めるならすげぇ助かるけども！",
+    "en": "A b-bodyguard?! You mean it?! We could really use the help!"
+  },
+  {
+    "id": "section/1007/line/54/option/0/msg_quote_subject",
+    "ja": "飛びつく",
+    "en": "Jump at the offer"
+  },
+  {
+    "id": "section/1007/line/54/option/1/msg_quote",
+    "ja": "いや、気持ちは嬉しいけど、\nこんな厄介事を頼むわけには……",
+    "en": "I appreciate the offer, but we can’t ask you to get mixed up in this mess…"
+  },
+  {
+    "id": "section/1007/line/54/option/1/msg_quote_subject",
+    "ja": "躊躇する",
+    "en": "Hesitate"
+  },
+  {
+    "id": "section/1007/line/55/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/55/msg_text",
+    "ja": "ええ、問題ないわ。\n安心してちょうだい",
+    "en": "Yes, it’s quite all right. Please don’t worry."
+  },
+  {
+    "id": "section/1007/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/56/msg_text",
+    "ja": "けど、俺たち、\nエルザさんに金が払える懐具合じゃ……",
+    "en": "But we aren’t exactly in a position to pay you, Miss Elsa…"
+  },
+  {
+    "id": "section/1007/line/57/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/57/msg_text",
+    "ja": "格安でと言ったでしょう？\n『剣聖』と剣を交わす機会だなんて、\n逃す方がもったいないわ",
+    "en": "I did say a very reasonable price. It would be a shame to pass up the chance to cross blades with the Sword Saint."
+  },
+  {
+    "id": "section/1007/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/58/msg_text",
+    "ja": "まさかの戦闘狂キャラ！？",
+    "en": "I didn’t peg you as the battle-crazed character type?!"
+  },
+  {
+    "id": "section/1007/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/59/msg_text",
+    "ja": "いや、でも、とにかく！\nやってくれんならありがとう！\n頼んでいいか？",
+    "en": "Wait, whatever! Thanks if you’re willing to do it! Can we count on you?"
+  },
+  {
+    "id": "section/1007/line/60/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/60/msg_text",
+    "ja": "だ、大丈夫なのか、兄ちゃん",
+    "en": "I-is this gonna be okay, big bro?"
+  },
+  {
+    "id": "section/1007/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/61/msg_text",
+    "ja": "正直わからねぇ！\nけど、どこまで逃げてもあいつが出てくる\nんだ。こうする以外、道はねぇよ",
+    "en": "Honestly, I don’t know! But no matter where we run, he shows up. I don’t see another way."
+  },
+  {
+    "id": "section/1007/line/62/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/62/msg_text",
+    "ja": "ぐ……そりゃそーだな。\nねーさんもただ者じゃなさそうだし、\n任せて平気……だよな？",
+    "en": "Ngh… Yeah, you’re right. She doesn’t look like an ordinary fighter either. It’s okay to leave this to her… right?"
+  },
+  {
+    "id": "section/1007/line/63/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/63/msg_text",
+    "ja": "心配してくれてありがとう。\nでも、仮に死んだらそれまでのお話よ。\nあなたたちは気にしなくて大丈夫",
+    "en": "Thank you for worrying. If I die, that’s all there is to it. You don’t have to concern yourselves."
+  },
+  {
+    "id": "section/1007/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/64/msg_text",
+    "ja": "いや、気にするわ！\nお願いだから死なないでね！",
+    "en": "Of course we’re gonna worry! Please don’t die, okay?!"
+  },
+  {
+    "id": "section/1007/line/65/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/65/msg_text",
+    "ja": "――。ええ、せいぜい頑張るわ。\nそれじゃ、私はあなたたちを追ってくる\n『剣聖』を足止めすればいいのね？",
+    "en": "…Very well. I’ll try my best. So all I have to do is hold back the Sword Saint when he comes after you?"
+  },
+  {
+    "id": "section/1007/line/66/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/66/msg_text",
+    "ja": "あ、ああ、それで頼む。\nひとまず、アタシらと一緒にいてくれさえ\nすれば、『剣聖』の奴からこっちに……",
+    "en": "Y-yeah, please. Just stick with us for a bit and the Sword Saint’ll come to us…"
+  },
+  {
+    "id": "section/1007/line/67/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/67/msg_text",
+    "ja": "――素敵。\nあなたの言った通りになったみたい",
+    "en": "…Lovely. It seems you were right."
+  },
+  {
+    "id": "section/1007/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/68/msg_text",
+    "ja": "へ？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/1007/line/69/msg_character",
+    "ja": "赤髪の騎士",
+    "en": "Red-Haired Knight"
+  },
+  {
+    "id": "section/1007/line/69/msg_text",
+    "ja": "君、ちょっといいかな？",
+    "en": "Excuse me, could I have a moment?"
+  },
+  {
+    "id": "section/1007/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/70/msg_text",
+    "ja": "――！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/1007/line/71/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/71/msg_text",
+    "ja": "やばっ！",
+    "en": "Crap!"
+  },
+  {
+    "id": "section/1007/line/72/msg_character",
+    "ja": "赤髪の騎士",
+    "en": "Red-Haired Knight"
+  },
+  {
+    "id": "section/1007/line/72/msg_text",
+    "ja": "驚かせてすまない。\nただ、人を探していてね。\n聞きたいことがあるだけなんだ",
+    "en": "I’m sorry I startled you. I’m looking for someone, and I just have a question."
+  },
+  {
+    "id": "section/1007/line/73/msg_character",
+    "ja": "赤髪の騎士",
+    "en": "Red-Haired Knight"
+  },
+  {
+    "id": "section/1007/line/73/msg_text",
+    "ja": "この手配書なんだけど、\nこの少女にどこかで見覚えはないかな？",
+    "en": "It’s about this wanted poster. Do you recognize the girl pictured here at all?"
+  },
+  {
+    "id": "section/1007/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/74/msg_text",
+    "ja": "い、いやぁ、わっかんねぇなぁ！\nどこにでもあるようなモブ顔だろ？\nそんな特徴のない顔見せられても……痛い！",
+    "en": "N-no, can’t say I do! She’s got a background character face you’d see anywhere, right? Nothing stands ou—Ow!"
+  },
+  {
+    "id": "section/1007/line/75/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/75/msg_text",
+    "ja": "――ッ！",
+    "en": "—!"
+  },
+  {
+    "id": "section/1007/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/76/msg_text",
+    "ja": "ば、馬鹿、ただの方便だろ……。\nいきなり足を踏むんじゃねぇ……！",
+    "en": "I-idiot, it’s just a cover story… Don’t go stomping on my foot outta nowhere…!"
+  },
+  {
+    "id": "section/1007/line/77/msg_character",
+    "ja": "赤髪の騎士",
+    "en": "Red-Haired Knight"
+  },
+  {
+    "id": "section/1007/line/77/msg_text",
+    "ja": "もし。大丈夫かい？\n急に悲鳴を上げたみたいだけど……",
+    "en": "Excuse me. Are you all right? You seemed to cry out just now…"
+  },
+  {
+    "id": "section/1007/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/78/msg_text",
+    "ja": "何でもない何でもない全然大丈夫！\nありがとう優しい騎士よ僕の友達！",
+    "en": "Nothing, nothing, I’m totally fine! Thank you, kind knight, my friend!"
+  },
+  {
+    "id": "section/1007/line/79/msg_character",
+    "ja": "赤髪の騎士",
+    "en": "Red-Haired Knight"
+  },
+  {
+    "id": "section/1007/line/79/msg_text",
+    "ja": "――？　それならいいんだ。\nでは、そちらの方はどうでしょう？",
+    "en": "…? As long as you’re all right. How about the person beside you?"
+  },
+  {
+    "id": "section/1007/line/80/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/80/msg_text",
+    "ja": "あ、アタシか？",
+    "en": "M-me?"
+  },
+  {
+    "id": "section/1007/line/81/msg_character",
+    "ja": "赤髪の騎士",
+    "en": "Red-Haired Knight"
+  },
+  {
+    "id": "section/1007/line/81/msg_text",
+    "ja": "はい。\nそれと、無礼を承知の上で、\nお願いしたいのですが……",
+    "en": "Yes. And if you’ll forgive me for asking something rather rude…"
+  },
+  {
+    "id": "section/1007/line/82/msg_character",
+    "ja": "赤髪の騎士",
+    "en": "Red-Haired Knight"
+  },
+  {
+    "id": "section/1007/line/82/msg_text",
+    "ja": "外套の下の顔を拝見させて\nいただいてもよろしいでしょうか？",
+    "en": "Might I see your face beneath that cloak?"
+  },
+  {
+    "id": "section/1007/line/82/option/0/msg_quote",
+    "ja": "いやいや、悪いな。\nこいつはちょっと脱げないんだ。\nそういう、悪い病気でね",
+    "en": "No, no, sorry. She can’t take that off. She’s got a, uh, serious condition."
+  },
+  {
+    "id": "section/1007/line/82/option/0/msg_quote_subject",
+    "ja": "助け船を出す",
+    "en": "Give her a way out"
+  },
+  {
+    "id": "section/1007/line/82/option/1/msg_quote",
+    "ja": "ちょっと先を急いでいてな。\n悪いが、今は時間がねぇんだ",
+    "en": "We’re kinda in a hurry. Sorry, we don’t have time right now."
+  },
+  {
+    "id": "section/1007/line/82/option/1/msg_quote_subject",
+    "ja": "はぐらかす",
+    "en": "Brush him off"
+  },
+  {
+    "id": "section/1007/line/83/msg_character",
+    "ja": "赤髪の騎士",
+    "en": "Red-Haired Knight"
+  },
+  {
+    "id": "section/1007/line/83/msg_text",
+    "ja": "なるほど、病気。\n少しだけでも、譲歩できないかな",
+    "en": "I see. A condition. Could you oblige me just for a moment?"
+  },
+  {
+    "id": "section/1007/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/84/msg_text",
+    "ja": "そ、そう言われても無理なんだよ。\nそろそろいかせてもらえないか？",
+    "en": "I-I’m telling you, it’s not possible. Can you let us go already?"
+  },
+  {
+    "id": "section/1007/line/85/msg_character",
+    "ja": "赤髪の騎士",
+    "en": "Red-Haired Knight"
+  },
+  {
+    "id": "section/1007/line/85/msg_text",
+    "ja": "困ったな……\nどうにかならないかい？",
+    "en": "That’s a problem… Are you sure there’s nothing you can do?"
+  },
+  {
+    "id": "section/1007/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/86/msg_text",
+    "ja": "ならない！\nさあ、わかっただろ。俺たちはー",
+    "en": "There isn’t! Now you get it, right? We’re gonna—"
+  },
+  {
+    "id": "section/1007/line/87/msg_character",
+    "ja": "赤髪の騎士",
+    "en": "Red-Haired Knight"
+  },
+  {
+    "id": "section/1007/line/87/msg_text",
+    "ja": "――では、仕方がないな。\n手荒な真似はしたくなかったんだが",
+    "en": "…Then it can’t be helped. I was hoping I wouldn’t have to be rough."
+  },
+  {
+    "id": "section/1007/line/88/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1007/line/88/msg_text",
+    "ja": "――ッ！　兄ちゃん！！",
+    "en": "—! Big bro!!"
+  },
+  {
+    "id": "section/1007/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/89/msg_text",
+    "ja": "んな！？",
+    "en": "What?!"
+  },
+  {
+    "id": "section/1007/line/90/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/90/msg_text",
+    "ja": "（フェルトが俺に飛びついて、\n　俺がさっきまでいた場所に――）",
+    "en": "(Felt threw herself at me, and right where I’d been standing—)"
+  },
+  {
+    "id": "section/1007/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1007/line/91/msg_text",
+    "ja": "エルザさんが、短剣！？",
+    "en": "Miss Elsa?! A dagger?!"
+  },
+  {
+    "id": "section/1007/line/92/msg_character",
+    "ja": "赤髪の騎士",
+    "en": "Red-Haired Knight"
+  },
+  {
+    "id": "section/1007/line/92/msg_text",
+    "ja": "ずいぶんと乱暴な横槍だ。\n味方を諸共に、とは感心しないな",
+    "en": "What a violent interruption. You nearly took your own ally with me. I don’t approve."
+  },
+  {
+    "id": "section/1007/line/93/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/93/msg_text",
+    "ja": "そのわりには、\nあっさりと受け止めてくれたようだけれど",
+    "en": "And yet you seem to have stopped it quite easily."
+  },
+  {
+    "id": "section/1007/line/94/msg_character",
+    "ja": "赤髪の騎士",
+    "en": "Red-Haired Knight"
+  },
+  {
+    "id": "section/1007/line/94/msg_text",
+    "ja": "――君は？",
+    "en": "…Who are you?"
+  },
+  {
+    "id": "section/1007/line/95/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/95/msg_text",
+    "ja": "この子たちの用心棒よ、\n騎士の中の騎士……",
+    "en": "These children’s bodyguard, O knight among knights…"
+  },
+  {
+    "id": "section/1007/line/96/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/96/msg_text",
+    "ja": "『剣聖』――ラインハルト",
+    "en": "Reinhard the Sword Saint."
+  },
+  {
+    "id": "section/1007/line/97/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1007/line/97/msg_text",
+    "ja": "退いてはもらえないかな？\n僕にはやらなくてはならないことがあるんだ",
+    "en": "Would you step aside? There’s something I must do."
+  },
+  {
+    "id": "section/1007/line/98/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1007/line/98/msg_text",
+    "ja": "それは無理な相談ね",
+    "en": "I’m afraid I can’t oblige."
+  },
+  {
+    "id": "section/1007/line/99/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1007/line/99/msg_text",
+    "ja": "そうか、それは残念だな",
+    "en": "I see. That’s a shame."
+  },
+  {
+    "id": "section/1007/scene/2/name",
+    "ja": "再会",
+    "en": "Reunion"
+  },
+  {
+    "id": "section/1007/scene/2/route",
+    "ja": "IFルート：フェルト",
+    "en": "IF Route: Felt"
+  }
+]

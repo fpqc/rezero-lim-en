@@ -1,0 +1,1267 @@
+[
+  {
+    "id": "section/2056/line/1/msg_text",
+    "ja": "――村に到着したスバルとエミリアとレム。\n案の定、アーラム村では子どもたちが行方不\n明になり、大騒ぎになっていた……",
+    "en": "Subaru, Emilia, and Rem arrived in Arlam Village to find it in an uproar. Just as Subaru feared, the children had gone missing…"
+  },
+  {
+    "id": "section/2056/line/10/msg_text",
+    "ja": "――アーラム村の外れ・夜",
+    "en": "Outskirts of Arlam Village — Night"
+  },
+  {
+    "id": "section/2056/line/100/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/100/msg_text",
+    "ja": "俺は、ペトラの意気を酌みたい。\n拾うなら、全部拾い切る努力をするべきだ",
+    "en": "I want to honor that. If we’re saving them, we need to try to save every one."
+  },
+  {
+    "id": "section/2056/line/101/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/101/msg_text",
+    "ja": "欲張りすぎて、\n拾って戻れるはずだったものまで\nこぼれ落とすかもしれませんよ",
+    "en": "If you try to save too much, you may lose the ones you could have brought back safely."
+  },
+  {
+    "id": "section/2056/line/102/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/102/msg_text",
+    "ja": "そうはならないわ",
+    "en": "That isn’t going to happen."
+  },
+  {
+    "id": "section/2056/line/103/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/103/msg_text",
+    "ja": "エミリア様？",
+    "en": "Lady Emilia?"
+  },
+  {
+    "id": "section/2056/line/104/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/104/msg_text",
+    "ja": "ここは私に任せて、レムはそのままスバルと\n一緒にもう一人の子を探しにいって",
+    "en": "Leave the children here with me. Rem, go with Subaru and look for the other girl."
+  },
+  {
+    "id": "section/2056/line/105/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/105/msg_text",
+    "ja": "それは……",
+    "en": "But…"
+  },
+  {
+    "id": "section/2056/line/106/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2056/line/106/msg_text",
+    "ja": "ボクがいるから大丈夫だよ。\nどんな魔獣が出てこようが、\nリアには指一本触れさせないからね",
+    "en": "I’m here, so we’ll be fine. Whatever mabeast shows up, I won’t let it lay a finger on Lia."
+  },
+  {
+    "id": "section/2056/line/107/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/107/msg_text",
+    "ja": "頼りにしてるわね、パック",
+    "en": "I’m counting on you, Puck."
+  },
+  {
+    "id": "section/2056/line/108/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2056/line/108/msg_text",
+    "ja": "えっへん！\n頼りにされちゃうよ！",
+    "en": "Ahem! And you can count on me!"
+  },
+  {
+    "id": "section/2056/line/109/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/109/msg_text",
+    "ja": "――。\nわかりました。\nスバルくんと一緒に探してきます",
+    "en": "…Very well. I’ll search with Subaru."
+  },
+  {
+    "id": "section/2056/line/11/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/11/msg_text",
+    "ja": "これは……。\nエミリア様！",
+    "en": "This is… Lady Emilia!"
+  },
+  {
+    "id": "section/2056/line/110/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/110/msg_text",
+    "ja": "ええ、スバルのこと、よろしくね",
+    "en": "Yes. Please watch over him."
+  },
+  {
+    "id": "section/2056/line/111/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/111/msg_text",
+    "ja": "はい",
+    "en": "I will."
+  },
+  {
+    "id": "section/2056/line/112/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/112/msg_text",
+    "ja": "よし、レムがついてきて\nくれるんなら、心強いぜ",
+    "en": "Great. I’ll feel a lot safer with you there, Rem."
+  },
+  {
+    "id": "section/2056/line/113/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/113/msg_text",
+    "ja": "むしろスバルくんこそ、ここに残った方が、\nいいような気もしますが……",
+    "en": "I was thinking it might be better if you were the one to stay here, Subaru…"
+  },
+  {
+    "id": "section/2056/line/114/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/114/msg_text",
+    "ja": "いえ、そうするとエミリア様の\n邪魔をしそうなので\nやはりレムについてきてください",
+    "en": "No, you’d probably only get in Lady Emilia’s way. You’d better come with Rem after all."
+  },
+  {
+    "id": "section/2056/line/115/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/115/msg_text",
+    "ja": "抜群の信頼感！\nつか、いつの間にか立場が逆転してね！？",
+    "en": "Such incredible faith in me! Wait, how did you end up giving me orders?!"
+  },
+  {
+    "id": "section/2056/line/116/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2056/line/116/msg_text",
+    "ja": "しょうがないよね、スバルなんだから",
+    "en": "It can’t be helped. You’re Subaru, after all."
+  },
+  {
+    "id": "section/2056/line/117/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/117/msg_text",
+    "ja": "この子たちの容態が落ち着いたら、\n私たちもすぐに追いつくから！",
+    "en": "When these children are stable, we’ll catch up with you right away!"
+  },
+  {
+    "id": "section/2056/line/118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/118/msg_text",
+    "ja": "ああ！\n……待ってろよ、絶対に助けてやるからな！",
+    "en": "Yeah! …Hold on. I swear we’re coming for you!"
+  },
+  {
+    "id": "section/2056/line/119/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2056/line/119/msg_text",
+    "ja": "へえ、よく覚えてたもんだね。\nでも、そこはフレキシブルにやってくよ",
+    "en": "Oh, you remembered. But we can be flexible about that."
+  },
+  {
+    "id": "section/2056/line/12/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/12/msg_text",
+    "ja": "ええ、誰かに結界が切られたみたい……",
+    "en": "Yes. It looks like someone broke the barrier…"
+  },
+  {
+    "id": "section/2056/line/120/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/120/msg_text",
+    "ja": "無駄になんて……そんな言い方しないの。\nきっと子どもたちには、\nスバルのいいところがわかったのよ",
+    "en": "Don’t say they like you more than they need to. I’m sure they saw something good in you, Subaru."
+  },
+  {
+    "id": "section/2056/line/121/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/121/msg_text",
+    "ja": "私も、そう思ってもらえるようになりたいな",
+    "en": "I’d like to be someone they feel that way about, too."
+  },
+  {
+    "id": "section/2056/line/13/msg_character",
+    "ja": "若者",
+    "en": "Young Man"
+  },
+  {
+    "id": "section/2056/line/13/msg_text",
+    "ja": "ええっ！？",
+    "en": "What?!"
+  },
+  {
+    "id": "section/2056/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/14/msg_text",
+    "ja": "結界が切れてると、どうなる？",
+    "en": "What happens if the barrier’s broken?"
+  },
+  {
+    "id": "section/2056/line/15/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/15/msg_text",
+    "ja": "魔獣が、この境界線を越えて\nこっち側に入ってきちゃうの",
+    "en": "Mabeasts can cross the boundary and come in on this side."
+  },
+  {
+    "id": "section/2056/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/16/msg_text",
+    "ja": "魔獣？",
+    "en": "Mabeasts?"
+  },
+  {
+    "id": "section/2056/line/17/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/17/msg_text",
+    "ja": "魔獣は、魔女が生み出した生物で、\n魔力を持つ人類の外敵です。\n森は、魔獣の群生地帯ですから",
+    "en": "Creatures the Witch created. They have magical power and prey on humanity. There are large numbers of them in this forest."
+  },
+  {
+    "id": "section/2056/line/18/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/18/msg_text",
+    "ja": "だから、この辺りには魔獣よけの結界が\nたくさん張られているの",
+    "en": "That’s why there are so many barriers here to keep them away."
+  },
+  {
+    "id": "section/2056/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/19/msg_text",
+    "ja": "そうか、それで……うん？\nこれ、足跡だ……！",
+    "en": "I see. So that’s why… Hm? These are footprints!"
+  },
+  {
+    "id": "section/2056/line/2/msg_text",
+    "ja": "――アーラム村の入口・夜",
+    "en": "Entrance to Arlam Village — Night"
+  },
+  {
+    "id": "section/2056/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/20/msg_text",
+    "ja": "ってことは、やっぱり間違いない。\n子どもたちは森の中だ！\nそうみんなに伝えてくれ！",
+    "en": "That settles it. The kids are in the forest! Tell everyone!"
+  },
+  {
+    "id": "section/2056/line/21/msg_character",
+    "ja": "若者",
+    "en": "Young Man"
+  },
+  {
+    "id": "section/2056/line/21/msg_text",
+    "ja": "――！？\nは、はい！　わかりました！",
+    "en": "…?! Y-yes! All right!"
+  },
+  {
+    "id": "section/2056/line/21864/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/21864/msg_text",
+    "ja": "――っ！！",
+    "en": "…!!"
+  },
+  {
+    "id": "section/2056/line/22/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/22/msg_text",
+    "ja": "――！　スバルくん、何を！？",
+    "en": "…! Subaru, what are you doing?!"
+  },
+  {
+    "id": "section/2056/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/23/msg_text",
+    "ja": "ガキ共を助けにいかねぇと",
+    "en": "We have to go save those kids."
+  },
+  {
+    "id": "section/2056/line/24/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/24/msg_text",
+    "ja": "待ってください。そんな判断を勝手に……",
+    "en": "Wait. You can’t make that decision on your own…"
+  },
+  {
+    "id": "section/2056/line/25/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/25/msg_text",
+    "ja": "――いいえ。いきましょう",
+    "en": "No. Let’s go."
+  },
+  {
+    "id": "section/2056/line/26/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/26/msg_text",
+    "ja": "エミリア様！？",
+    "en": "Lady Emilia?!"
+  },
+  {
+    "id": "section/2056/line/27/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/27/msg_text",
+    "ja": "もし、これがロズワールがいないときを\n狙った罠だとしても、狙いは私だと思うの",
+    "en": "Even if someone waited for Roswaal to leave to spring a trap, I think I’m the one they’re after."
+  },
+  {
+    "id": "section/2056/line/28/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/28/msg_text",
+    "ja": "その私がここにいる以上、\n相手の思い通りにはいかないわ",
+    "en": "With me here, things aren’t going to go the way they planned."
+  },
+  {
+    "id": "section/2056/line/29/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/29/msg_text",
+    "ja": "それに、子どもたちを見捨てることなんて、\n絶対にできない！",
+    "en": "And we absolutely cannot leave those children to die!"
+  },
+  {
+    "id": "section/2056/line/3/msg_character",
+    "ja": "青年団長",
+    "en": "Youth Group Leader"
+  },
+  {
+    "id": "section/2056/line/3/msg_text",
+    "ja": "ダインーッ！　カインーッ！\nメイーナッ！　リュカーッ！",
+    "en": "Dain! Cain! Meina! Luca!"
+  },
+  {
+    "id": "section/2056/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/30/msg_text",
+    "ja": "エミリアたんの言う通りだ",
+    "en": "Emilia-tan’s right."
+  },
+  {
+    "id": "section/2056/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/31/msg_text",
+    "ja": "それにガキ共だけの問題じゃないんだ。\nこのままだと村全体が危ねぇ",
+    "en": "And it’s not just the kids. The whole village is in danger if this goes on."
+  },
+  {
+    "id": "section/2056/line/32/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/32/msg_text",
+    "ja": "いきましょう、レム。\n私たちはこのためにきたんだわ",
+    "en": "Come on, Rem. This is what we came here for."
+  },
+  {
+    "id": "section/2056/line/33/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/33/msg_text",
+    "ja": "エミリア様はともかく、どうして、スバルく\nんがそこまでしようとするんですか？",
+    "en": "I understand Lady Emilia’s reasons, but why go so far, Subaru?"
+  },
+  {
+    "id": "section/2056/line/34/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/34/msg_text",
+    "ja": "スバルくんに、この村がどれほど関係が……",
+    "en": "What does this village mean to you…?"
+  },
+  {
+    "id": "section/2056/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/35/msg_text",
+    "ja": "――ペトラはな、\n大きくなったら都で\n服を作る仕事がしたいんだ",
+    "en": "Petra wants to make clothes in the capital when she grows up."
+  },
+  {
+    "id": "section/2056/line/36/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/36/msg_text",
+    "ja": "……え？",
+    "en": "…Huh?"
+  },
+  {
+    "id": "section/2056/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/37/msg_text",
+    "ja": "リュカは村一番の木こりの親父の跡を\n継ぐって言ってるし、",
+    "en": "Luca says he’s following in his father’s footsteps. His dad’s the best woodcutter in the village."
+  },
+  {
+    "id": "section/2056/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/38/msg_text",
+    "ja": "ミルドは花畑で集めた花で冠作って、\n母ちゃんにプレゼントしたいんだと",
+    "en": "Mildo wants to gather flowers from the meadow and make his mom a crown."
+  },
+  {
+    "id": "section/2056/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/39/msg_text",
+    "ja": "メイーナはもうすぐ弟か妹が\n生まれるって喜んでたし、",
+    "en": "Meina was excited about getting a little brother or sister soon."
+  },
+  {
+    "id": "section/2056/line/4/msg_character",
+    "ja": "若者",
+    "en": "Young Man"
+  },
+  {
+    "id": "section/2056/line/4/msg_text",
+    "ja": "ミルドーッ！　ペトラーッ！\n返事をしてくれーっ！！",
+    "en": "Mildo! Petra! Please answer us!!"
+  },
+  {
+    "id": "section/2056/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/40/msg_text",
+    "ja": "ダインとカインの兄弟は、\nどっちがペトラをお嫁さんにするかで\n張り合ってやがる",
+    "en": "And Dain and Cain are brothers who can’t stop fighting over which one gets to marry Petra."
+  },
+  {
+    "id": "section/2056/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/41/msg_text",
+    "ja": "関係なくなんかねぇよ。俺はあいつらの顔\nも名前も、明日やりたいことも知ってんだ",
+    "en": "Of course it matters to me. I know their faces, their names, and what they want to do tomorrow."
+  },
+  {
+    "id": "section/2056/line/42/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/42/msg_text",
+    "ja": "スバル……",
+    "en": "Subaru…"
+  },
+  {
+    "id": "section/2056/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/43/msg_text",
+    "ja": "それに、ラジオ体操、\nまた明日やろうぜって約束しちまった",
+    "en": "Besides, I promised we’d do radio calisthenics again tomorrow."
+  },
+  {
+    "id": "section/2056/line/43731/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/43731/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/2056/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/44/msg_text",
+    "ja": "俺は約束を守るし、守らせるタチなんだ",
+    "en": "When I make a promise, I keep it. And I make sure the other person does too."
+  },
+  {
+    "id": "section/2056/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/45/msg_text",
+    "ja": "――俺はあのガキ共と、\nまたラジオ体操を必ずする。\nだから、奥へ向かうぜ",
+    "en": "I’m doing radio calisthenics with those kids again. So I’m going deeper into the forest."
+  },
+  {
+    "id": "section/2056/line/46/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/46/msg_text",
+    "ja": "……仕方、ありませんね",
+    "en": "…I suppose there’s no helping it."
+  },
+  {
+    "id": "section/2056/line/47/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/47/msg_text",
+    "ja": "レムが命じられている仕事は、\nエミリア様の護衛ですが……",
+    "en": "Rem was ordered to protect Lady Emilia, but…"
+  },
+  {
+    "id": "section/2056/line/48/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/48/msg_text",
+    "ja": "他ならぬ、エミリア様が\n望むことをするのも、レムの仕事ですから",
+    "en": "It’s also Rem’s job to do what Lady Emilia wishes."
+  },
+  {
+    "id": "section/2056/line/49/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/49/msg_text",
+    "ja": "レム……ありがとう",
+    "en": "Rem… Thank you."
+  },
+  {
+    "id": "section/2056/line/5/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/5/msg_text",
+    "ja": "何かあったんですか？",
+    "en": "Has something happened?"
+  },
+  {
+    "id": "section/2056/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/50/msg_text",
+    "ja": "ああ、もちろん、俺も微力ながら\nエミリアたんを守ってみせる！",
+    "en": "Of course, I’ll do whatever little I can to protect Emilia-tan too!"
+  },
+  {
+    "id": "section/2056/line/51/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/51/msg_text",
+    "ja": "いえ、スバルくんは無理しなくていいです",
+    "en": "No, there’s no need to push yourself, Subaru."
+  },
+  {
+    "id": "section/2056/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/52/msg_text",
+    "ja": "すげぇごついの持ち出してきた！",
+    "en": "Whoa, that thing is huge!"
+  },
+  {
+    "id": "section/2056/line/53/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/53/msg_text",
+    "ja": "護身用です",
+    "en": "For self-defense."
+  },
+  {
+    "id": "section/2056/line/54/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/54/msg_text",
+    "ja": "うん、すごーく心強い！\nいきましょう！",
+    "en": "Yes, that makes me feel veeery safe! Let’s go!"
+  },
+  {
+    "id": "section/2056/line/55/msg_text",
+    "ja": "――森の中・夜",
+    "en": "Forest — Night"
+  },
+  {
+    "id": "section/2056/line/56/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/56/msg_text",
+    "ja": "それにしても、\nスバルって、子どもたちのこと\nすごーくよく知ってるのね",
+    "en": "You know, Subaru, you really do know a lot about those children."
+  },
+  {
+    "id": "section/2056/line/56/option/0/msg_quote",
+    "ja": "領民との関係構築も、\n使用人の仕事の一つだからな",
+    "en": "Getting to know the people of the domain is part of a servant’s job, too."
+  },
+  {
+    "id": "section/2056/line/56/option/0/msg_quote_subject",
+    "ja": "仕事のうち",
+    "en": "Call it part of the job"
+  },
+  {
+    "id": "section/2056/line/56/option/1/msg_quote",
+    "ja": "なんでか、昔からガキには、\n無駄に好かれるんだよな……",
+    "en": "For some reason kids have always liked me more than they need to…"
+  },
+  {
+    "id": "section/2056/line/56/option/1/msg_quote_subject",
+    "ja": "なんでか、昔からガキには、",
+    "en": "Mention your way with kids"
+  },
+  {
+    "id": "section/2056/line/57/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/57/msg_text",
+    "ja": "ふふ……本当にそんな態度だったら、\n子どもたちはすぐに見抜いちゃうと思う",
+    "en": "Hehe. If you really thought of it that way, I think the children would see through you right away."
+  },
+  {
+    "id": "section/2056/line/57451/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/57451/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/2056/line/58/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/58/msg_text",
+    "ja": "私も、スバルを見習わなくっちゃ",
+    "en": "I should learn from you too, Subaru."
+  },
+  {
+    "id": "section/2056/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/59/msg_text",
+    "ja": "エミリアたんにそう言われると、\nちょっと照れるな……",
+    "en": "It’s a little embarrassing hearing that from you, Emilia-tan…"
+  },
+  {
+    "id": "section/2056/line/6/msg_character",
+    "ja": "若者",
+    "en": "Young Man"
+  },
+  {
+    "id": "section/2056/line/6/msg_text",
+    "ja": "お屋敷の……！　はい！\n村の子どもが何人か見当たらなくて。\n大人連中で探し回ってるとこでして",
+    "en": "You’re from the manor…! Yes! We can’t find some of the village children. The adults are all out looking for them."
+  },
+  {
+    "id": "section/2056/line/60/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/60/msg_text",
+    "ja": "お二人とも、気を抜かないでください。\nいつ魔獣と遭遇してもおかしく\nありませんので",
+    "en": "Stay alert, both of you. We might come across a mabeast at any moment."
+  },
+  {
+    "id": "section/2056/line/61/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/61/msg_text",
+    "ja": "すん……\n――近い、生き物の臭いがします",
+    "en": "Sniff… Something living is nearby. I can smell it."
+  },
+  {
+    "id": "section/2056/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/62/msg_text",
+    "ja": "子どもたちか？",
+    "en": "Is it the kids?"
+  },
+  {
+    "id": "section/2056/line/63/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/63/msg_text",
+    "ja": "わかりませんが、獣臭くはありません。\nあっちです",
+    "en": "I can’t tell, but it doesn’t smell like an animal. This way."
+  },
+  {
+    "id": "section/2056/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/64/msg_text",
+    "ja": "よし！",
+    "en": "All right!"
+  },
+  {
+    "id": "section/2056/line/65/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/65/msg_text",
+    "ja": "待ってスバル！　焦る気持ちはわかるけど\n一人で先走っちゃダメ！",
+    "en": "Wait, Subaru! I know you want to hurry, but you can’t run off on your own!"
+  },
+  {
+    "id": "section/2056/line/66/msg_text",
+    "ja": "――森の中の丘・夜",
+    "en": "Hill in the Forest — Night"
+  },
+  {
+    "id": "section/2056/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/67/msg_text",
+    "ja": "見つけた！\n子どもたちだ！",
+    "en": "Found them! It’s the kids!"
+  },
+  {
+    "id": "section/2056/line/68/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2056/line/68/msg_text",
+    "ja": "う、うう……",
+    "en": "U-uhh…"
+  },
+  {
+    "id": "section/2056/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/69/msg_text",
+    "ja": "生きてる。――生きてるぞ！",
+    "en": "They’re alive. They’re alive!"
+  },
+  {
+    "id": "section/2056/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/7/msg_text",
+    "ja": "遅かったか……！",
+    "en": "We’re too late…!"
+  },
+  {
+    "id": "section/2056/line/70/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/70/msg_text",
+    "ja": "いえ、今はまだ息がありますが、\n衰弱がひどいです。このままじゃ……",
+    "en": "They’re still breathing, but they’re terribly weak. If they stay like this…"
+  },
+  {
+    "id": "section/2056/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/71/msg_text",
+    "ja": "衰弱……呪いか！",
+    "en": "Weak… It’s a curse!"
+  },
+  {
+    "id": "section/2056/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/72/msg_text",
+    "ja": "予想はしてたが、さっそくかよ……！",
+    "en": "I was expecting it, but already…?!"
+  },
+  {
+    "id": "section/2056/line/72976/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/72976/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/2056/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/73/msg_text",
+    "ja": "エミリアたん、頼めるか？",
+    "en": "Emilia-tan, can you do something?"
+  },
+  {
+    "id": "section/2056/line/74/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/74/msg_text",
+    "ja": "ええ、任せて！",
+    "en": "Yes, leave it to me!"
+  },
+  {
+    "id": "section/2056/line/75/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/75/msg_text",
+    "ja": "パック、お願い！",
+    "en": "Puck, please!"
+  },
+  {
+    "id": "section/2056/line/76/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2056/line/76/msg_text",
+    "ja": "はいはいはーい。\n思ったより早い出番だね",
+    "en": "Here I aaam! Got called a little sooner than I thought."
+  },
+  {
+    "id": "section/2056/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/77/msg_text",
+    "ja": "何をもったいぶった登場を……",
+    "en": "Quite an entrance you’re making…"
+  },
+  {
+    "id": "section/2056/line/77/option/0/msg_quote",
+    "ja": "あ！　そういえばパックの就業時間！\nこの時間じゃ呼べないんじゃ？",
+    "en": "Oh, right! Your working hours! Isn’t it too late to summon you?"
+  },
+  {
+    "id": "section/2056/line/77/option/0/msg_quote_subject",
+    "ja": "パックのこと",
+    "en": "Ask about Puck"
+  },
+  {
+    "id": "section/2056/line/77/option/1/msg_quote",
+    "ja": "待てよ？　たしか、この時間にパックを\n呼ぼうとすると、エミリアたんに負担が\nかかるんじゃ？",
+    "en": "Wait. Won’t summoning Puck at this hour take a lot out of you, Emilia-tan?"
+  },
+  {
+    "id": "section/2056/line/77/option/1/msg_quote_subject",
+    "ja": "エミリアのこと",
+    "en": "Ask about Emilia"
+  },
+  {
+    "id": "section/2056/line/78/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2056/line/78/msg_text",
+    "ja": "心配ご無用〜",
+    "en": "No worries."
+  },
+  {
+    "id": "section/2056/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/79/msg_text",
+    "ja": "ええ？\nちょま、就業時間はどうなったんだよ？",
+    "en": "Huh? Hold on. What happened to your working hours?"
+  },
+  {
+    "id": "section/2056/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/8/msg_text",
+    "ja": "あそこだ！",
+    "en": "Over there!"
+  },
+  {
+    "id": "section/2056/line/80/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2056/line/80/msg_text",
+    "ja": "あれはあくまでも目安。\nいざというときのために、\n余力は残しておくものだよ",
+    "en": "They’re a rule of thumb. You keep a little in reserve for emergencies, you know."
+  },
+  {
+    "id": "section/2056/line/81/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/81/msg_text",
+    "ja": "パック、どう？　何とかできそう？",
+    "en": "What do you think, Puck? Can you help them?"
+  },
+  {
+    "id": "section/2056/line/82/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2056/line/82/msg_text",
+    "ja": "うーん、どれどれ？\nなるほど、そういうやつかぁ……。\n難しくはないけど、数が多いね",
+    "en": "Hmm, let’s see. Ah, I know this kind. They’re not hard to deal with, but there are a lot of them."
+  },
+  {
+    "id": "section/2056/line/83/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2056/line/83/msg_text",
+    "ja": "これはちょっと時間がかかりそう",
+    "en": "This might take a little while."
+  },
+  {
+    "id": "section/2056/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/84/msg_text",
+    "ja": "何でもいい！　助けてやってくれ！",
+    "en": "Whatever it takes! Please help them!"
+  },
+  {
+    "id": "section/2056/line/85/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2056/line/85/msg_text",
+    "ja": "お任せあれ〜",
+    "en": "Leave it to meee."
+  },
+  {
+    "id": "section/2056/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/86/msg_text",
+    "ja": "よし、これでなんとか……",
+    "en": "Okay. This ought to do it…"
+  },
+  {
+    "id": "section/2056/line/87/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2056/line/87/msg_text",
+    "ja": "すば、る……？",
+    "en": "Suba… ru…?"
+  },
+  {
+    "id": "section/2056/line/88/msg_text",
+    "ja": "魔法による治療を進めていると、\nペトラが薄っすらと瞼を開く。",
+    "en": "As the treatment continued, Petra’s eyes opened a sliver."
+  },
+  {
+    "id": "section/2056/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/89/msg_text",
+    "ja": "起きたか、ペトラ！\nよし、いい子だ強い子だ。でも無理すんな",
+    "en": "You’re awake, Petra! That’s a good girl. You’re so strong. But don’t push yourself."
+  },
+  {
+    "id": "section/2056/line/9/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2056/line/9/msg_text",
+    "ja": "スバル？",
+    "en": "Subaru?"
+  },
+  {
+    "id": "section/2056/line/90/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/90/msg_text",
+    "ja": "すぐに楽になるからな？\n今は大人しく寝てろ",
+    "en": "You’ll feel better soon. Just lie still for now."
+  },
+  {
+    "id": "section/2056/line/91/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2056/line/91/msg_text",
+    "ja": "一人、奥……まだ、奥に……",
+    "en": "One of us… farther in… still in there…"
+  },
+  {
+    "id": "section/2056/line/92/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/92/msg_text",
+    "ja": "おい、なんてった？　ペトラ？",
+    "en": "Hey, what’d you say? Petra?"
+  },
+  {
+    "id": "section/2056/line/93/msg_text",
+    "ja": "ペトラの言葉を聞いたスバルは、\n焦ったように周囲を確認する。",
+    "en": "Subaru searched their surroundings in alarm as Petra’s words sank in."
+  },
+  {
+    "id": "section/2056/line/94/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/94/msg_text",
+    "ja": "ああ、クソ……マジだ。\nおさげの子が見当たらねぇ",
+    "en": "Ah, dammit… She’s right. The girl with the braids isn’t here."
+  },
+  {
+    "id": "section/2056/line/95/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/95/msg_text",
+    "ja": "奥って言ったな……。\n探しにいかねぇと",
+    "en": "She said deeper in… I’ve gotta go look."
+  },
+  {
+    "id": "section/2056/line/96/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2056/line/96/msg_text",
+    "ja": "ま、待ってください。危険すぎます。\nそれに魔獣に連れていかれたなら、もう……。",
+    "en": "W-wait. It’s too dangerous. Besides, if the mabeasts took her, then she’s already…"
+  },
+  {
+    "id": "section/2056/line/97/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/97/msg_text",
+    "ja": "お前の言いたいことはわかる。\nわかってる",
+    "en": "I understand what you’re saying. I do."
+  },
+  {
+    "id": "section/2056/line/98/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/98/msg_text",
+    "ja": "でもな、レム。\nペトラは、もう一人連れていかれたって、\n言ったんだ",
+    "en": "But Rem, Petra just said they took one more."
+  },
+  {
+    "id": "section/2056/line/99/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2056/line/99/msg_text",
+    "ja": "助けてって言うより先に\n友達のことを心配して。\n自分のことよりも友達のことを優先したんだ",
+    "en": "She worried about her friend before she even asked for help. She put her friend before herself."
+  },
+  {
+    "id": "section/2056/scene/9110/name",
+    "ja": "子どもたちの行方",
+    "en": "The Missing Children"
+  },
+  {
+    "id": "section/2056/scene/9110/route",
+    "ja": "本編：エミリアVer.",
+    "en": "Main Story: Emilia Version"
+  }
+]

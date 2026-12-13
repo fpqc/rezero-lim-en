@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "section/3059/line/100/msg_text",
+    "ja": "――脱獄の大詰めである跳ね橋の制御盤に向\nかう、スバルとリカード。その前に立ちはだ\nかったのは……",
+    "en": "—Subaru and Ricardo head for the drawbridge controls, the last hurdle in their escape. But someone is already standing in their way..."
+  },
+  {
+    "id": "section/3059/line/101/msg_text",
+    "ja": "――ギルモア監獄の廊下・朝",
+    "en": "—A corridor in Gilmore Prison, morning"
+  },
+  {
+    "id": "section/3059/line/102/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/102/msg_text",
+    "ja": "オッサンの推測どおりなら、この先に……",
+    "en": "If the old man's guess was right, it's just ahead..."
+  },
+  {
+    "id": "section/3059/line/103/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/103/msg_text",
+    "ja": "ゴドロフ！\nな、なんでこないなところに……",
+    "en": "Godorov! Wh-what are you doin' here?"
+  },
+  {
+    "id": "section/3059/line/104/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/104/msg_text",
+    "ja": "「所長」を付けんか、クズどもが",
+    "en": "That's Warden Godorov, you scum."
+  },
+  {
+    "id": "section/3059/line/105/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/105/msg_text",
+    "ja": "くそっ、先回りされてたか",
+    "en": "Damn it. He got here first."
+  },
+  {
+    "id": "section/3059/line/106/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/106/msg_text",
+    "ja": "貴様らの考えることなど、\n手に取るようにわかるわ",
+    "en": "I can read you fools like an open book."
+  },
+  {
+    "id": "section/3059/line/107/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/107/msg_text",
+    "ja": "てめぇ、何を――",
+    "en": "What the hell did you—"
+  },
+  {
+    "id": "section/3059/line/108/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/108/msg_text",
+    "ja": "焦ることないで兄ちゃん。\nどうやら、今オッサンが操作したあれが、\nお目当てのもんみたいや",
+    "en": "Easy, lad. Looks like that thing he just worked is what we're after."
+  },
+  {
+    "id": "section/3059/line/109/msg_text",
+    "ja": "――ギルモア監獄への橋・朝",
+    "en": "—The bridge to Gilmore Prison, morning"
+  },
+  {
+    "id": "section/3059/line/110/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/110/msg_text",
+    "ja": "ああ！　跳ね橋が！",
+    "en": "Ah! The drawbridge!"
+  },
+  {
+    "id": "section/3059/line/111/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3059/line/111/msg_text",
+    "ja": "まずいです！\n向こうから看守たちが！",
+    "en": "This is bad! Guards coming from the far side!"
+  },
+  {
+    "id": "section/3059/line/112/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/112/msg_text",
+    "ja": "ええー！！",
+    "en": "Whaaat?!"
+  },
+  {
+    "id": "section/3059/line/113/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3059/line/113/msg_text",
+    "ja": "は！　首輪さえなけりゃ、\n看守の一人や二人、物の数じゃねえんだよ！",
+    "en": "Ha! With the collars off, a guard or two won't give us any trouble!"
+  },
+  {
+    "id": "section/3059/line/114/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3059/line/114/msg_text",
+    "ja": "おらっ！　かかってこいや！",
+    "en": "Come on, then! Let's see what you've got!"
+  },
+  {
+    "id": "section/3059/line/115/msg_character",
+    "ja": "看守たち",
+    "en": "Guards"
+  },
+  {
+    "id": "section/3059/line/115/msg_text",
+    "ja": "おおおおおおおおっ！",
+    "en": "Raaaaaaah!"
+  },
+  {
+    "id": "section/3059/line/116/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/116/msg_text",
+    "ja": "ちょ！　多すぎやしませんか！？",
+    "en": "Wait! Aren't there rather a lot of them?!"
+  },
+  {
+    "id": "section/3059/line/117/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3059/line/117/msg_text",
+    "ja": "てめえら、数で攻めてくるなんて卑怯だぞ！",
+    "en": "You bastards! Ganging up on us is cheating!"
+  },
+  {
+    "id": "section/3059/line/118/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3059/line/118/msg_text",
+    "ja": "そーだそーだ！",
+    "en": "Yeah, what he said!"
+  },
+  {
+    "id": "section/3059/line/119/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3059/line/119/msg_text",
+    "ja": "はぁー！",
+    "en": "Hyaaah!"
+  },
+  {
+    "id": "section/3059/line/120/msg_character",
+    "ja": "青髪の看守",
+    "en": "Blue-Haired Guard"
+  },
+  {
+    "id": "section/3059/line/120/msg_text",
+    "ja": "ぐあああっ！",
+    "en": "Gwaaaaah!"
+  },
+  {
+    "id": "section/3059/line/121/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3059/line/121/msg_text",
+    "ja": "ここは僕たちに任せてくださいです",
+    "en": "Leave this to us, please."
+  },
+  {
+    "id": "section/3059/line/122/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3059/line/122/msg_text",
+    "ja": "団長が戻ってくるまで、\nぼ、ボクたちがみんなを守ります",
+    "en": "W-we'll keep you all safe until the captain gets back."
+  },
+  {
+    "id": "section/3059/line/123/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3059/line/123/msg_text",
+    "ja": "す、すげぇ……",
+    "en": "A-amazing..."
+  },
+  {
+    "id": "section/3059/line/124/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3059/line/124/msg_text",
+    "ja": "あのチビども、あんなに強かったのか！？",
+    "en": "Those little guys were that strong all along?!"
+  },
+  {
+    "id": "section/3059/line/125/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/125/msg_text",
+    "ja": "さすが『鉄の牙』……！\nこれなら、ナツキさんたちがくるまで\n持ちこたえられ――",
+    "en": "That's the Iron Fang for you...! At this rate, we can hold out until Mr. Natsuki and—"
+  },
+  {
+    "id": "section/3059/line/126/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3059/line/126/msg_text",
+    "ja": "オオオオオオオオオオオッ！",
+    "en": "ROOOOOOOOAR!"
+  },
+  {
+    "id": "section/3059/line/127/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/127/msg_text",
+    "ja": "ななな……。\nなんですか、あの化け物は――――っ。",
+    "en": "Wh-wh-wh... What is that monster?!"
+  },
+  {
+    "id": "section/3059/line/128/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3059/line/128/msg_text",
+    "ja": "嘘だろ？\nあんな馬鹿でかいの、どうしろってんだ？",
+    "en": "You've gotta be kidding. What are we supposed to do about something that big?"
+  },
+  {
+    "id": "section/3059/line/129/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3059/line/129/msg_text",
+    "ja": "な、なあ、ひとつ、聞くんだが、お前ら、\nこいつもどうにかできたりとか？",
+    "en": "H-hey, can I ask you something? You two can take care of this thing too, right?"
+  },
+  {
+    "id": "section/3059/line/130/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3059/line/130/msg_text",
+    "ja": "こ、これは、団長がいないと\nちょっと危ないかも……？",
+    "en": "Th-this could be a little dangerous without the captain..."
+  },
+  {
+    "id": "section/3059/line/131/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/131/msg_text",
+    "ja": "こんなの聞いてませんよーーー！！",
+    "en": "Nobody told me about this!"
+  },
+  {
+    "id": "section/3059/line/132/msg_text",
+    "ja": "――ギルモア監獄の廊下・朝",
+    "en": "—A corridor in Gilmore Prison, morning"
+  },
+  {
+    "id": "section/3059/line/133/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/133/msg_text",
+    "ja": "何の声や？",
+    "en": "What was that noise?"
+  },
+  {
+    "id": "section/3059/line/134/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/134/msg_text",
+    "ja": "ああ、どうやらお仲間が湖の番人に\n出くわしてしまったようだな",
+    "en": "Ah. Sounds like your friends ran into the guardian of the lake."
+  },
+  {
+    "id": "section/3059/line/135/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/135/msg_text",
+    "ja": "番人やと？",
+    "en": "The guardian?"
+  },
+  {
+    "id": "section/3059/line/136/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/136/msg_text",
+    "ja": "あの湖は、水竜が守っておる。\n跳ね橋以外の方法で渡ろうとすれば\n――パクリだ！",
+    "en": "A water dragon guards that lake. Anyone who tries to cross without using the drawbridge gets swallowed in one gulp!"
+  },
+  {
+    "id": "section/3059/line/137/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/137/msg_text",
+    "ja": "くっ！",
+    "en": "Damn!"
+  },
+  {
+    "id": "section/3059/line/138/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/138/msg_text",
+    "ja": "今からいったところで間に合うものか。\nどちらにせよ、いかせるつもりはないがな",
+    "en": "You'd be too late even if you left this instant. And I have no intention of letting you leave."
+  },
+  {
+    "id": "section/3059/line/139/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/139/msg_text",
+    "ja": "兄ちゃん、ここは任せい",
+    "en": "Leave him to me, lad."
+  },
+  {
+    "id": "section/3059/line/140/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/140/msg_text",
+    "ja": "ほお、貴様が相手をしてくれるのか",
+    "en": "Oh? You'll be my opponent, will you?"
+  },
+  {
+    "id": "section/3059/line/141/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/141/msg_text",
+    "ja": "貴様には特別、目をかけていたのだぞ。\nその鍛え上げられた体、\nただの囚人にしておくには惜しい逸材",
+    "en": "I've had my eye on you in particular. With a body honed like yours, you're wasted as an ordinary prisoner."
+  },
+  {
+    "id": "section/3059/line/142/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/142/msg_text",
+    "ja": "どうだ？　私のもとで働かんか？\n悪い話ではないと思うがな",
+    "en": "Well? Why not work for me? It's a fair offer."
+  },
+  {
+    "id": "section/3059/line/143/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/143/msg_text",
+    "ja": "美味い話とも思えんがな！",
+    "en": "Doesn't sound all that sweet to me!"
+  },
+  {
+    "id": "section/3059/line/144/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/144/msg_text",
+    "ja": "そもそも、ワイがついていくと決めとんのは\n後にも先にも、お嬢一人だけや！",
+    "en": "There's only one person I've ever chosen to follow, and that's the missus!"
+  },
+  {
+    "id": "section/3059/line/145/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/145/msg_text",
+    "ja": "ならば屈服させてやろう。\n誰が主人で、誰がペットなのか……",
+    "en": "Then I'll make you submit. I'll show you who's the master and who's the pet..."
+  },
+  {
+    "id": "section/3059/line/146/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/146/msg_text",
+    "ja": "体でわからせてやる！",
+    "en": "You'll learn it the hard way!"
+  },
+  {
+    "id": "section/3059/line/147/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/147/msg_text",
+    "ja": "遅いわ！",
+    "en": "Too slow!"
+  },
+  {
+    "id": "section/3059/line/148/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/148/msg_text",
+    "ja": "ごふっ",
+    "en": "Guh!"
+  },
+  {
+    "id": "section/3059/line/149/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/149/msg_text",
+    "ja": "そらぁっ！",
+    "en": "Take that!"
+  },
+  {
+    "id": "section/3059/line/150/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/150/msg_text",
+    "ja": "おごっ、ふぐ……あが……ごっ！！",
+    "en": "Oof! Ngh... agh... guh!"
+  },
+  {
+    "id": "section/3059/line/151/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/151/msg_text",
+    "ja": "もう一発、おまけや！！",
+    "en": "Here's another one, on the house!"
+  },
+  {
+    "id": "section/3059/line/152/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/152/msg_text",
+    "ja": "んっがぁっ！！",
+    "en": "N-gaaah!"
+  },
+  {
+    "id": "section/3059/line/153/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/153/msg_text",
+    "ja": "ば、馬鹿な……ごっ、無抵抗の囚人とは、\nか、格が違……っ",
+    "en": "I-impossible... gh... you're in a d-different league from those helpless prisoners..."
+  },
+  {
+    "id": "section/3059/line/154/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/154/msg_text",
+    "ja": "やっぱ、もう一周いこかぁっ！",
+    "en": "On second thought, let's go another round!"
+  },
+  {
+    "id": "section/3059/line/155/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/155/msg_text",
+    "ja": "おご、うげ、ぎょぉ、ほがぁっ！",
+    "en": "Oof! Ugh! Gyeh! Ghaaah!"
+  },
+  {
+    "id": "section/3059/line/156/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/156/msg_text",
+    "ja": "あぐっ、ぜぇっ、ひぃっ、ぐぅうっ！",
+    "en": "Agh! Hah! Eek! Ngggh!"
+  },
+  {
+    "id": "section/3059/line/157/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/157/msg_text",
+    "ja": "ひぎえあっっ！",
+    "en": "Gyeaaagh!"
+  },
+  {
+    "id": "section/3059/line/158/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3059/line/158/msg_text",
+    "ja": "ぐほぉぉぉっ！",
+    "en": "Gwooooh!"
+  },
+  {
+    "id": "section/3059/line/159/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/159/msg_text",
+    "ja": "アホが。\nくぐってきた修羅場の数が違うわ！",
+    "en": "You fool. I've come through a hell of a lot more fights than you have!"
+  },
+  {
+    "id": "section/3059/line/160/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/160/msg_text",
+    "ja": "人間としての尊厳とは……",
+    "en": "So much for human dignity..."
+  },
+  {
+    "id": "section/3059/line/161/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/161/msg_text",
+    "ja": "兄ちゃん、何呆けとるんや",
+    "en": "What're you gawkin' at, lad?"
+  },
+  {
+    "id": "section/3059/line/162/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/162/msg_text",
+    "ja": "わ、悪ぃ。あまりに一方的っつーか、\nスカッとしすぎて、\nインナーユニバースに入りかけてたわ……",
+    "en": "S-sorry. It was so one-sided, and so satisfying to watch, I almost slipped into my own inner universe..."
+  },
+  {
+    "id": "section/3059/line/163/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/163/msg_text",
+    "ja": "なに言うとんねん、意味わからんわ。\n――跳ね橋、動かさんでええんか？",
+    "en": "What're you on about? You're makin' no sense. Anyway, shouldn't we lower the bridge?"
+  },
+  {
+    "id": "section/3059/line/164/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/164/msg_text",
+    "ja": "そ、そうだった！\nえっと、こいつか？",
+    "en": "R-right! Uh, is this it?"
+  },
+  {
+    "id": "section/3059/line/165/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/165/msg_text",
+    "ja": "このまましばらく動かせないように\n固定してっと",
+    "en": "There. That should hold it in place for a while."
+  },
+  {
+    "id": "section/3059/line/166/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/166/msg_text",
+    "ja": "そうだ、リカード。\nちょっと手間なんだけど、\nそこでのびてる奴を運んでもらっていいか？",
+    "en": "Oh, Ricardo. I know it's a bit of a hassle, but could you carry the guy you just laid out?"
+  },
+  {
+    "id": "section/3059/line/167/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/167/msg_text",
+    "ja": "おう、せやな。\n兄ちゃんたちの冤罪を晴らす証人やし、\n丁重に扱わんとな！",
+    "en": "Oh, right. He's the witness we need to clear your names. We'd better handle him with care!"
+  },
+  {
+    "id": "section/3059/line/168/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/168/msg_text",
+    "ja": "ああ、頼むぜ",
+    "en": "Yeah. Thanks."
+  },
+  {
+    "id": "section/3059/line/169/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/169/msg_text",
+    "ja": "よし、じゃあ跳ね橋へ急ごう。\nあっちもどうなってるかわからねぇし",
+    "en": "All right, let's hurry to the drawbridge. Who knows what's going on over there."
+  },
+  {
+    "id": "section/3059/line/170/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/170/msg_text",
+    "ja": "ほな行くで！",
+    "en": "Then let's move!"
+  },
+  {
+    "id": "section/3059/line/171/msg_text",
+    "ja": "――ギルモア監獄への橋・朝",
+    "en": "—The bridge to Gilmore Prison, morning"
+  },
+  {
+    "id": "section/3059/line/172/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/172/msg_text",
+    "ja": "うわーーー！",
+    "en": "Waaaaah!"
+  },
+  {
+    "id": "section/3059/line/173/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3059/line/173/msg_text",
+    "ja": "えーい！",
+    "en": "Hyaaah!"
+  },
+  {
+    "id": "section/3059/line/174/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3059/line/174/msg_text",
+    "ja": "むむ！",
+    "en": "Ngh!"
+  },
+  {
+    "id": "section/3059/line/175/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3059/line/175/msg_text",
+    "ja": "グアアアアアアアアアアッ！",
+    "en": "GRAAAAAAAAR!"
+  },
+  {
+    "id": "section/3059/line/176/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/176/msg_text",
+    "ja": "あ、跳ね橋が……",
+    "en": "Ah, the drawbridge is..."
+  },
+  {
+    "id": "section/3059/line/177/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3059/line/177/msg_text",
+    "ja": "よっしゃ！　これで逃げ道が出来た！",
+    "en": "Yeah! We've got a way out now!"
+  },
+  {
+    "id": "section/3059/line/178/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3059/line/178/msg_text",
+    "ja": "だが、水竜が邪魔で跳ね橋を渡れねえぞ？",
+    "en": "But how are we supposed to cross with a water dragon in the way?"
+  },
+  {
+    "id": "section/3059/line/179/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3059/line/179/msg_text",
+    "ja": "所長の水竜に足止めされてるうちに、\n一人でも多く取り押さえろ！",
+    "en": "While the warden's water dragon has them pinned down, seize as many of them as you can!"
+  },
+  {
+    "id": "section/3059/line/180/msg_character",
+    "ja": "黒髪の看守",
+    "en": "Black-Haired Guard"
+  },
+  {
+    "id": "section/3059/line/180/msg_text",
+    "ja": "わかりました！",
+    "en": "Yes, sir!"
+  },
+  {
+    "id": "section/3059/line/181/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3059/line/181/msg_text",
+    "ja": "くぅ……みなさんを守りつつ、\n水竜と看守の相手をするのは\nさすがにそろそろ限界です……",
+    "en": "Ngh... We can barely keep the water dragon and the guards at bay while protecting everyone..."
+  },
+  {
+    "id": "section/3059/line/182/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3059/line/182/msg_text",
+    "ja": "も、もうすこしだよ！\nもうすこし頑張れば、きっと団長が――！",
+    "en": "J-just a little longer! If we can hold on a little longer, the captain will—"
+  },
+  {
+    "id": "section/3059/line/183/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3059/line/183/msg_text",
+    "ja": "――つっ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/3059/line/184/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/3059/line/184/msg_text",
+    "ja": "はぁっ！",
+    "en": "Hyaaah!"
+  },
+  {
+    "id": "section/3059/line/185/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3059/line/185/msg_text",
+    "ja": "ガァァアアアアアアッ！？",
+    "en": "GRAAAAAAAAR?!"
+  },
+  {
+    "id": "section/3059/line/186/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3059/line/186/msg_text",
+    "ja": "今のは……",
+    "en": "That was..."
+  },
+  {
+    "id": "section/3059/line/187/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3059/line/187/msg_text",
+    "ja": "団長！",
+    "en": "Captain!"
+  },
+  {
+    "id": "section/3059/line/188/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/188/msg_text",
+    "ja": "おう、待たせたわ！",
+    "en": "Yep. Sorry to keep you waitin'!"
+  },
+  {
+    "id": "section/3059/line/189/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/189/msg_text",
+    "ja": "みんな、無事か？",
+    "en": "Is everyone all right?"
+  },
+  {
+    "id": "section/3059/line/190/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/190/msg_text",
+    "ja": "ナツキさん！　はい、なんとか無事です！",
+    "en": "Mr. Natsuki! Yes, we've managed so far!"
+  },
+  {
+    "id": "section/3059/line/191/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/191/msg_text",
+    "ja": "おらぁああ！\n邪魔やっ！",
+    "en": "Raaaaah! Outta the way!"
+  },
+  {
+    "id": "section/3059/line/192/msg_character",
+    "ja": "黒髪の看守",
+    "en": "Black-Haired Guard"
+  },
+  {
+    "id": "section/3059/line/192/msg_text",
+    "ja": "おごぉ！！",
+    "en": "Oof!"
+  },
+  {
+    "id": "section/3059/line/193/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3059/line/193/msg_text",
+    "ja": "ぐふっ！！",
+    "en": "Guh!"
+  },
+  {
+    "id": "section/3059/line/194/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/194/msg_text",
+    "ja": "こいつはいろいろ世話になった礼や！",
+    "en": "That's for all the hospitality!"
+  },
+  {
+    "id": "section/3059/line/195/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/195/msg_text",
+    "ja": "みんな、走れ！\nそのまま跳ね橋を突っ切るんだ！",
+    "en": "Everyone, run! Straight across the drawbridge!"
+  },
+  {
+    "id": "section/3059/line/196/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/196/msg_text",
+    "ja": "は、はい！",
+    "en": "Y-yes!"
+  },
+  {
+    "id": "section/3059/line/197/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3059/line/197/msg_text",
+    "ja": "ひぃい、お、おっかねえ！",
+    "en": "Eeeek! Th-that's terrifying!"
+  },
+  {
+    "id": "section/3059/line/198/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3059/line/198/msg_text",
+    "ja": "こんなとこ突っ切れってのかよ！",
+    "en": "You want us to run through this?!"
+  },
+  {
+    "id": "section/3059/line/199/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3059/line/199/msg_text",
+    "ja": "水竜は僕たちが引き受けます！\n今のうちに急ぐです！",
+    "en": "We'll deal with the water dragon! Hurry while you can!"
+  },
+  {
+    "id": "section/3059/line/200/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3059/line/200/msg_text",
+    "ja": "わ、わかった",
+    "en": "G-got it."
+  },
+  {
+    "id": "section/3059/line/201/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3059/line/201/msg_text",
+    "ja": "いくよ、ティビー",
+    "en": "Let's go, Tivey."
+  },
+  {
+    "id": "section/3059/line/202/msg_character",
+    "ja": "ティビーとヘータロー",
+    "en": "Tivey and Hetaro"
+  },
+  {
+    "id": "section/3059/line/202/msg_text",
+    "ja": "はぁーーー！！",
+    "en": "Hyaaaaaah!"
+  },
+  {
+    "id": "section/3059/line/203/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3059/line/203/msg_text",
+    "ja": "ガアアアアアッ！",
+    "en": "GRAAAAR!"
+  },
+  {
+    "id": "section/3059/line/204/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/204/msg_text",
+    "ja": "ちょっとだけ、寝とけや！！",
+    "en": "Time for a little nap!"
+  },
+  {
+    "id": "section/3059/line/205/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3059/line/205/msg_text",
+    "ja": "グオオオオオ……",
+    "en": "Groooaaar..."
+  },
+  {
+    "id": "section/3059/line/206/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/206/msg_text",
+    "ja": "倒しちゃいました……",
+    "en": "They actually took it down..."
+  },
+  {
+    "id": "section/3059/line/207/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/207/msg_text",
+    "ja": "やっぱ、あの三人は別格だな……",
+    "en": "Those three really are in a class of their own..."
+  },
+  {
+    "id": "section/3059/line/208/msg_text",
+    "ja": "――ギルモア監獄周辺の森・昼",
+    "en": "—The woods near Gilmore Prison, daytime"
+  },
+  {
+    "id": "section/3059/line/209/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/209/msg_text",
+    "ja": "よし、対岸だ。\nここまでくれば俺たちは自由だぜ",
+    "en": "All right, we're on the far shore. We made it. We're free."
+  },
+  {
+    "id": "section/3059/line/210/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3059/line/210/msg_text",
+    "ja": "やったぜ！　脱獄成功だ！",
+    "en": "We did it! We broke out!"
+  },
+  {
+    "id": "section/3059/line/211/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3059/line/211/msg_text",
+    "ja": "いやっほー――！",
+    "en": "Yahoooo!"
+  },
+  {
+    "id": "section/3059/line/212/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3059/line/212/msg_text",
+    "ja": "スバル！",
+    "en": "Subaru!"
+  },
+  {
+    "id": "section/3059/line/213/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/213/msg_text",
+    "ja": "エミリア！",
+    "en": "Emilia!"
+  },
+  {
+    "id": "section/3059/line/214/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/214/msg_text",
+    "ja": "氷の橋、ありがとな！\nきてくれてホントに助かったぜ！",
+    "en": "Thanks for the ice bridge! You really saved us by coming!"
+  },
+  {
+    "id": "section/3059/line/215/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3059/line/215/msg_text",
+    "ja": "ううん、力になるっていったでしょ。\n役に立てて、よかったわ",
+    "en": "Of course. I said I'd help, didn't I? I'm glad I could."
+  },
+  {
+    "id": "section/3059/line/216/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/216/msg_text",
+    "ja": "エミリア……！",
+    "en": "Emilia...!"
+  },
+  {
+    "id": "section/3059/line/217/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/217/msg_text",
+    "ja": "やっぱエミリアたんは自由の女神！\nリバティーゴッテス！\nマイフェイバリットヒロイン！",
+    "en": "Emilia-tan really is the goddess of liberty! Lady Liberty herself! My favorite heroine!"
+  },
+  {
+    "id": "section/3059/line/218/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3059/line/218/msg_text",
+    "ja": "ごめん、ちょっと何言ってるのか\nわかんない",
+    "en": "Sorry, I don't quite follow."
+  },
+  {
+    "id": "section/3059/line/219/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3059/line/219/msg_text",
+    "ja": "スバルくん……！\n本当によかったです……！",
+    "en": "Subaru...! I'm so glad you're safe...!"
+  },
+  {
+    "id": "section/3059/line/220/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/220/msg_text",
+    "ja": "心配かけて悪かったな。\nレムの励ましも、すっげー助かった",
+    "en": "Sorry I worried you. Having you there to cheer me on helped more than you know, Rem."
+  },
+  {
+    "id": "section/3059/line/221/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/221/msg_text",
+    "ja": "リカード！\nまったく世話を焼かせるんやから……",
+    "en": "Ricardo! You really do make me run around after you..."
+  },
+  {
+    "id": "section/3059/line/222/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/222/msg_text",
+    "ja": "おう、お嬢もきとったんか！",
+    "en": "Oh, you came too, missus!"
+  },
+  {
+    "id": "section/3059/line/223/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/223/msg_text",
+    "ja": "きとったんか！　やないわ！\nまったくいろいろ無茶するんやから……",
+    "en": "“You came too,” he says! Honestly, the things you get yourself into..."
+  },
+  {
+    "id": "section/3059/line/224/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3059/line/224/msg_text",
+    "ja": "お嬢……",
+    "en": "Miss Anastasia..."
+  },
+  {
+    "id": "section/3059/line/225/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3059/line/225/msg_text",
+    "ja": "ご迷惑をおかけしました",
+    "en": "We're sorry for all the trouble."
+  },
+  {
+    "id": "section/3059/line/226/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/226/msg_text",
+    "ja": "ああ、あんたたちはええのよ。\nホンマにお疲れさま。\n無事で安心したわあ",
+    "en": "Oh, you two are fine. You've worked so hard. I'm just glad you're safe."
+  },
+  {
+    "id": "section/3059/line/227/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3059/line/227/msg_text",
+    "ja": "えっと……お姉ちゃんは……？",
+    "en": "Um... Where's Big Sis...?"
+  },
+  {
+    "id": "section/3059/line/228/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/228/msg_text",
+    "ja": "ミミは謹慎中でお留守番や。\nこないなとこ連れてきたら、\n余計に騒ぎを大きくしそうやからね",
+    "en": "Mimi's grounded, so she's back at home. I figured if I brought her along, she'd only make an even bigger commotion."
+  },
+  {
+    "id": "section/3059/line/229/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/229/msg_text",
+    "ja": "ところで、リカードが担いでる\nそのボロ雑巾はなんやの？",
+    "en": "By the way, what's that filthy old rag you're carrying, Ricardo?"
+  },
+  {
+    "id": "section/3059/line/230/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/230/msg_text",
+    "ja": "ん？　お嬢なら顔を見れば\nわからん――わからんな、これは",
+    "en": "Hm? You'll know him by his fa—no, I guess you won't."
+  },
+  {
+    "id": "section/3059/line/231/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/231/msg_text",
+    "ja": "二目と見られない顔って、\nホンマにあるんやねぇ。\nもしかして……所長さんなん？",
+    "en": "I never knew a face could really be that hard to look at. Is that... the warden?"
+  },
+  {
+    "id": "section/3059/line/232/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/232/msg_text",
+    "ja": "正解。\nこいつがいないと俺とオットーの\n冤罪を晴らせないからな",
+    "en": "That's him. We need him if we're going to prove Otto and I were framed."
+  },
+  {
+    "id": "section/3059/line/233/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/233/msg_text",
+    "ja": "そらそうやね。\nいろいろ手間が省けて助かったわ",
+    "en": "Makes sense. You've saved me a lot of trouble there."
+  },
+  {
+    "id": "section/3059/line/234/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/234/msg_text",
+    "ja": "早速知り合いの、信頼できる捜査関係者へ\n引き渡そう思てるけど――それでええ？",
+    "en": "I was thinking I'd hand him straight over to someone I trust on the investigation. Is that all right with you?"
+  },
+  {
+    "id": "section/3059/line/235/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3059/line/235/msg_text",
+    "ja": "スバルが悪い子じゃないって\nみんなにわかってもらえるなら、\n私からは何もないわ",
+    "en": "As long as everyone finds out Subaru's done nothing wrong, I'm happy with that."
+  },
+  {
+    "id": "section/3059/line/236/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/236/msg_text",
+    "ja": "そうだな。俺にはそんなコネもねぇし、\n大助かりかも",
+    "en": "Yeah, I don't have contacts like that. That'd help a lot."
+  },
+  {
+    "id": "section/3059/line/237/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/237/msg_text",
+    "ja": "そしたらそのボロ雑巾、このまま\nウチの方で預からせてもらうわ",
+    "en": "Then I'll take that old rag off your hands."
+  },
+  {
+    "id": "section/3059/line/238/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/238/msg_text",
+    "ja": "はー、これでやっと解放されるんですね。\n一刻も早く、ここから離れたいですよ",
+    "en": "Ahh, we're finally free. I'd like to get as far from here as possible, as fast as possible."
+  },
+  {
+    "id": "section/3059/line/239/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3059/line/239/msg_text",
+    "ja": "俺たちはここでずらかるぜ？",
+    "en": "This is where we make ourselves scarce, all right?"
+  },
+  {
+    "id": "section/3059/line/240/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/240/msg_text",
+    "ja": "ああ、色々と助かった。\nもう捕まるんじゃねぇぞ？",
+    "en": "Yeah. Thanks for all your help. Don't get caught again, okay?"
+  },
+  {
+    "id": "section/3059/line/241/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3059/line/241/msg_text",
+    "ja": "へへ、しばらくは身を潜めるさ",
+    "en": "Heh. We'll lie low for a while."
+  },
+  {
+    "id": "section/3059/line/242/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/242/msg_text",
+    "ja": "さて、ウチらもいこか。このままやと、\n王都の騎士がきて面倒なことになるやろし",
+    "en": "Come on, we'd best get going too. Once the knights from the capital show up, things'll get messy."
+  },
+  {
+    "id": "section/3059/line/243/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/243/msg_text",
+    "ja": "せやな！　そしたら\n兄ちゃんたちともここでお別れや！",
+    "en": "Right! In that case, this is where we say goodbye, lad!"
+  },
+  {
+    "id": "section/3059/line/244/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/244/msg_text",
+    "ja": "ああ、気をつけろよ！",
+    "en": "Yeah. Take care!"
+  },
+  {
+    "id": "section/3059/line/245/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/245/msg_text",
+    "ja": "お世話になりましたー！\nお礼はまた後日うかがいますのでー！",
+    "en": "Thank you for everything! I'll come by another day to thank you properly!"
+  },
+  {
+    "id": "section/3059/line/246/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/246/msg_text",
+    "ja": "がははははっ！\n気にせんでええて！",
+    "en": "Gahahaha! Don't worry about it!"
+  },
+  {
+    "id": "section/3059/line/247/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/247/msg_text",
+    "ja": "そういや、お嬢",
+    "en": "Oh, by the way, missus."
+  },
+  {
+    "id": "section/3059/line/248/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/248/msg_text",
+    "ja": "ん、なんやの？",
+    "en": "Hm? What is it?"
+  },
+  {
+    "id": "section/3059/line/249/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/249/msg_text",
+    "ja": "いや、言い忘れとったわ。\n見てのとおり、ちゃんと首輪、外してきたで",
+    "en": "I forgot to tell you. See? I got that collar off."
+  },
+  {
+    "id": "section/3059/line/250/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/250/msg_text",
+    "ja": "はぁ……何得意げに言うとるん。\nそんなん当たり前や",
+    "en": "Honestly, what are you so proud of? Of course you took it off."
+  },
+  {
+    "id": "section/3059/line/251/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/251/msg_text",
+    "ja": "まったく、何年もかけて取ったー思うたら、\nまーた似たような首輪付けられて",
+    "en": "It took years to get the last one off, and then you go and let them put another one just like it on you."
+  },
+  {
+    "id": "section/3059/line/252/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/252/msg_text",
+    "ja": "……ほんま、手のかかる番犬やなぁ",
+    "en": "...You really are a handful for a watchdog."
+  },
+  {
+    "id": "section/3059/line/253/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/253/msg_text",
+    "ja": "こうして、ちゃんとお嬢のとこに\n戻ったんやから、堪忍したってや！",
+    "en": "Come on, I made it back to you safe and sound. Cut me some slack!"
+  },
+  {
+    "id": "section/3059/line/254/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/254/msg_text",
+    "ja": "堪忍はせえへんよ。\n帰ったらなんや罰を考えんといかんわ",
+    "en": "You'll get no slack from me. I'll have to think up a punishment when we get home."
+  },
+  {
+    "id": "section/3059/line/255/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3059/line/255/msg_text",
+    "ja": "団長は少しお酒を控えるべきです",
+    "en": "The captain should cut back on his drinking a little."
+  },
+  {
+    "id": "section/3059/line/256/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/256/msg_text",
+    "ja": "な！？",
+    "en": "What?!"
+  },
+  {
+    "id": "section/3059/line/257/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/257/msg_text",
+    "ja": "あ、それええね！\nやっぱティビーは賢いわー",
+    "en": "Oh, that's a good one! You're a clever boy, Tivey."
+  },
+  {
+    "id": "section/3059/line/258/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/258/msg_text",
+    "ja": "ちょ、ティビー！　副団長の分際で、\n団長のワイを売りよって！",
+    "en": "Hey, Tivey! You're my second-in-command! How could you sell out your own captain?"
+  },
+  {
+    "id": "section/3059/line/259/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/259/msg_text",
+    "ja": "監獄におる間、\n一滴も飲んどらへんのやぞ！",
+    "en": "I haven't had a drop the whole time I've been in prison!"
+  },
+  {
+    "id": "section/3059/line/260/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/260/msg_text",
+    "ja": "監獄でお酒が飲めないのは当然やん？",
+    "en": "Of course you couldn't drink in prison."
+  },
+  {
+    "id": "section/3059/line/261/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/261/msg_text",
+    "ja": "それに、これから忙しくなるんやから、\nお酒飲んで酔っ払ってる暇なんかあらへんよ。",
+    "en": "And we're about to get busy. There'll be no time to go getting drunk."
+  },
+  {
+    "id": "section/3059/line/262/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/262/msg_text",
+    "ja": "慌てて逃げ出すイグレシア公を\n捕まえなあかんし、その前に、\nナツキくんの無実を証明して、",
+    "en": "We've got to catch Duke Iglesia before he panics and runs, and before that we have to prove Mr. Natsuki's innocent..."
+  },
+  {
+    "id": "section/3059/line/263/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/263/msg_text",
+    "ja": "メイザース辺境伯からいろいろ\n感謝の気持ちをいただかんとね",
+    "en": "...and make sure Margrave Mathers shows us just how grateful he is."
+  },
+  {
+    "id": "section/3059/line/264/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/264/msg_text",
+    "ja": "もう頭の中で損得勘定始めとるんか",
+    "en": "Already countin' up the profits and losses in your head, are you?"
+  },
+  {
+    "id": "section/3059/line/265/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/265/msg_text",
+    "ja": "当たり前やん。特にイグレシア公には\n補填してもらいたいもんがたくさんあるもん",
+    "en": "Of course I am. And there's plenty I want Duke Iglesia to make good on, in particular."
+  },
+  {
+    "id": "section/3059/line/266/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/266/msg_text",
+    "ja": "まずはリカードとミミが壊した店の\n修繕費と飲食代",
+    "en": "For starters, the repair bill for the place you and Mimi wrecked, plus the food and drinks."
+  },
+  {
+    "id": "section/3059/line/267/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/267/msg_text",
+    "ja": "それから、リカードが監獄にいる間に本当は\nこなすはずやった依頼の違約金とかやね",
+    "en": "And the penalties for the jobs you should've been doing while you were sitting in prison, that sort of thing."
+  },
+  {
+    "id": "section/3059/line/268/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/268/msg_text",
+    "ja": "それ、イグレシア公、\nまったく関係あれへんやん",
+    "en": "Duke Iglesia had nothin' to do with any of that."
+  },
+  {
+    "id": "section/3059/line/269/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/269/msg_text",
+    "ja": "別にリカードが払うてくれてもええんよ？\n違約金",
+    "en": "You can pay those penalties yourself if you like, Ricardo."
+  },
+  {
+    "id": "section/3059/line/270/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/270/msg_text",
+    "ja": "あかん。藪をつついたら、\n蛇やのうで、鬼が出てきてもうた",
+    "en": "Uh-oh. Poked a bush expectin' a snake, and out comes an ogre."
+  },
+  {
+    "id": "section/3059/line/271/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3059/line/271/msg_text",
+    "ja": "とにかく！　保守派だかなんだか知らん\nけど、ウチらにケチ付けようとした分は、\nきっちり払ってもらわんと",
+    "en": "Anyway! Hardliner or whatever else he calls himself, he's going to pay every coin for the trouble he tried to cause us."
+  },
+  {
+    "id": "section/3059/line/272/msg_text",
+    "ja": "後日、復讐に燃えるアナスタシア陣営は\nイグレシア公爵家に対して血も涙もない",
+    "en": "In the days that followed, Anastasia's camp, burning for revenge, showed the ducal House of Iglesia no mercy."
+  },
+  {
+    "id": "section/3059/line/273/msg_text",
+    "ja": "経済制裁を加えて没落まで追い込むことに\nなるのだが、それはまた別の物語である。",
+    "en": "They imposed economic sanctions that drove the house to ruin. But that is another story."
+  },
+  {
+    "id": "section/3059/line/274/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3059/line/274/msg_text",
+    "ja": "オオオオオオオオオオオッ！",
+    "en": "ROOOOOOOOAR!"
+  },
+  {
+    "id": "section/3059/line/275/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3059/line/275/msg_text",
+    "ja": "グオオオオオオオオオオ\nオッ！",
+    "en": "GROOOOOOOOAR!"
+  },
+  {
+    "id": "section/3059/line/276/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3059/line/276/msg_text",
+    "ja": "グオオオオオオオオオッ！！",
+    "en": "GROOOOOOOAR!!"
+  },
+  {
+    "id": "section/3059/scene/8070/name",
+    "ja": "大乱闘[♪]",
+    "en": "All-Out Brawl[♪]"
+  },
+  {
+    "id": "section/3059/scene/8070/route",
+    "ja": "本編：リカードver.",
+    "en": "Main Story: Ricardo Version"
+  }
+]

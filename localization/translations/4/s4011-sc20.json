@@ -1,0 +1,902 @@
+[
+  {
+    "id": "section/4011/line/100/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/4011/line/100/msg_text",
+    "ja": "にゃーんにも聞かされてないみたいだねえ。\nそっかそっかー",
+    "en": "Sounds like nobody's told you a thing. I see, I see."
+  },
+  {
+    "id": "section/4011/line/101/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/4011/line/101/msg_text",
+    "ja": "ま、それにゃらそれでいいけどね。\nそれじゃ、いこっか、ヴィル爺",
+    "en": "Well, that's fine by me. Shall we go, Old Man Wil?"
+  },
+  {
+    "id": "section/4011/line/102/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/102/msg_text",
+    "ja": "ええ、かしこまりました",
+    "en": "Yes, of course."
+  },
+  {
+    "id": "section/4011/line/103/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/4011/line/103/msg_text",
+    "ja": "じゃあねー、スバルきゅん。\n王都で会おうネ",
+    "en": "Bye, Subaru sweetie. See you in the capital!"
+  },
+  {
+    "id": "section/4011/line/104/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/104/msg_text",
+    "ja": "王都で？\nおいおい、何の話なんだよ",
+    "en": "In the capital? Hey, what are you talking about?"
+  },
+  {
+    "id": "section/4011/line/105/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/4011/line/105/msg_text",
+    "ja": "詳しいことは自分で聞いたら？\nそんじゃね〜",
+    "en": "Why don't you ask them yourself? Bye-bye!"
+  },
+  {
+    "id": "section/4011/line/106/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/106/msg_text",
+    "ja": "お茶、ごちそう様でした。\nご壮健で",
+    "en": "Thank you for the tea. Take care of yourself."
+  },
+  {
+    "id": "section/4011/line/107/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/107/msg_text",
+    "ja": "い、いっちまった……。\nクソ、手掛かりなし……いや、\n最後に気になることだけ言ってた！",
+    "en": "Th-they left... Damn it, no leads... Wait, that last thing she said did sound important!"
+  },
+  {
+    "id": "section/4011/line/108/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/108/msg_text",
+    "ja": "あれがどういう意味なのか、\nエミリアたちに聞きにいこう！",
+    "en": "I'll go ask Emilia and the others what she meant!"
+  },
+  {
+    "id": "section/4011/line/165/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/165/msg_text",
+    "ja": "この国の女王になるってのが\nどれほどの苦難の連続になるか",
+    "en": "I have no idea how many hurdles you'd have to clear to become queen of this country..."
+  },
+  {
+    "id": "section/4011/line/166/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/166/msg_text",
+    "ja": "そんなの俺にはわからないですけどね",
+    "en": "That's beyond anything I can imagine."
+  },
+  {
+    "id": "section/4011/line/167/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/167/msg_text",
+    "ja": "エミリアは俺が支えてみせる。\n何があっても、どんなときでも",
+    "en": "But I'll stand by Emilia. Whatever happens, whenever she needs me."
+  },
+  {
+    "id": "section/4011/line/168/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/168/msg_text",
+    "ja": "御者さんだって、奥さんと結婚するまで\nには色々あったんじゃないですか？",
+    "en": "Didn't you and your wife go through plenty before you got married?"
+  },
+  {
+    "id": "section/4011/line/169/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/169/msg_text",
+    "ja": "――ええ、それはもう",
+    "en": "—Yes. A great deal, indeed."
+  },
+  {
+    "id": "section/4011/line/170/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/170/msg_text",
+    "ja": "お気遣い、痛み入ります",
+    "en": "Your concern is much appreciated."
+  },
+  {
+    "id": "section/4011/line/171/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/171/msg_text",
+    "ja": "しかしこの程度で疲れるほど\nやわな鍛え方はしておりません",
+    "en": "But it would take more than this to tire me. I trained rather harder than that."
+  },
+  {
+    "id": "section/4011/line/172/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/172/msg_text",
+    "ja": "まぁ、そう言わずに。\n俺が慣れない手つきで淹れてきたんです。\n飲んでみてくださいよ〜",
+    "en": "Oh, come on. I don't know the first thing about brewing tea, but I made it myself. At least try it."
+  },
+  {
+    "id": "section/4011/line/173/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/173/msg_text",
+    "ja": "なるほど。\nそれは無碍にはできませんな",
+    "en": "I see. In that case, it would be rude to refuse."
+  },
+  {
+    "id": "section/4011/line/174/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/174/msg_text",
+    "ja": "ふむ……確かにいい味です",
+    "en": "Hmm... It really is quite good."
+  },
+  {
+    "id": "section/4011/line/175/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/175/msg_text",
+    "ja": "おっ、マジですか？\n俺の淹れ方が鬼がかってた？\nいやー、気合入れて淹れた甲斐あったなぁ",
+    "en": "Oh, really? Did I brew it demonically well? Guess it paid off to put my heart into it!"
+  },
+  {
+    "id": "section/4011/line/37/msg_text",
+    "ja": "――ロズワール邸に王都からの使者が……。\n状況は大きく動き出す。",
+    "en": "—An envoy from the capital has arrived at Roswaal Manor. Things are about to change."
+  },
+  {
+    "id": "section/4011/line/38/msg_text",
+    "ja": "――ロズワール邸の玄関ホール・朝",
+    "en": "—Roswaal Manor entrance hall, morning"
+  },
+  {
+    "id": "section/4011/line/39/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4011/line/39/msg_text",
+    "ja": "お帰りなさいませ、エミリア様",
+    "en": "Welcome home, Lady Emilia."
+  },
+  {
+    "id": "section/4011/line/40/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4011/line/40/msg_text",
+    "ja": "先ほどより、王都から\n使者の方がお見えになっています",
+    "en": "An envoy from the capital arrived a short while ago."
+  },
+  {
+    "id": "section/4011/line/41/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4011/line/41/msg_text",
+    "ja": "ロズワール様が応対なさっていますが、\nエミリア様もご同席ください",
+    "en": "Lord Roswaal is receiving the envoy now, but please join them, Lady Emilia."
+  },
+  {
+    "id": "section/4011/line/42/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/42/msg_text",
+    "ja": "ええ、外で聞いたわ。\n王都からの使者ってことは……",
+    "en": "Yes, I heard outside. An envoy from the capital must mean..."
+  },
+  {
+    "id": "section/4011/line/43/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4011/line/43/msg_text",
+    "ja": "はい",
+    "en": "Yes."
+  },
+  {
+    "id": "section/4011/line/44/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4011/line/44/msg_text",
+    "ja": "王選に関してのことかと",
+    "en": "I believe it concerns the Royal Selection."
+  },
+  {
+    "id": "section/4011/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/45/msg_text",
+    "ja": "やっぱり、ついにきたか……！",
+    "en": "I knew it! It's finally happening...!"
+  },
+  {
+    "id": "section/4011/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/46/msg_text",
+    "ja": "うし！\nさすがに事が事だけにドキドキすんな\n馬鹿やらねぇようにしねぇと",
+    "en": "All right! No wonder my heart's pounding with something this big going on. I'd better not do anything stupid."
+  },
+  {
+    "id": "section/4011/line/47/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/47/msg_text",
+    "ja": "えっと……",
+    "en": "Um..."
+  },
+  {
+    "id": "section/4011/line/48/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/48/msg_text",
+    "ja": "スバルには悪いんだけど、\nここから先は大事なお話の場所だから……",
+    "en": "I'm sorry, Subaru. This is a very important conversation, so from here on..."
+  },
+  {
+    "id": "section/4011/line/48279/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/48279/msg_text",
+    "ja": "え",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/4011/line/49/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/4011/line/49/msg_text",
+    "ja": "エミリア様、こちらへ",
+    "en": "This way, Lady Emilia."
+  },
+  {
+    "id": "section/4011/line/50/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/50/msg_text",
+    "ja": "ごめんね、スバル",
+    "en": "Sorry, Subaru."
+  },
+  {
+    "id": "section/4011/line/50471/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4011/line/50471/msg_text",
+    "ja": "そう……",
+    "en": "I see..."
+  },
+  {
+    "id": "section/4011/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/51/msg_text",
+    "ja": "うそーん……",
+    "en": "No way..."
+  },
+  {
+    "id": "section/4011/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/52/msg_text",
+    "ja": "俺、蚊帳の外？",
+    "en": "I'm being left out?"
+  },
+  {
+    "id": "section/4011/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/53/msg_text",
+    "ja": "なんだよ、エミリアたん、冷てぇよ",
+    "en": "Come on, Emilia-tan. That's cold."
+  },
+  {
+    "id": "section/4011/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/54/msg_text",
+    "ja": "そりゃ、異世界知識のしょぼい俺が\nいたとこで、何の役にも立たねぇ\nだろうけどさ",
+    "en": "I barely know anything about this world, so I guess I wouldn't be much help anyway."
+  },
+  {
+    "id": "section/4011/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/55/msg_text",
+    "ja": "でも、能力不足で納得することと\n諦めることは、話が違うんだぜ",
+    "en": "But admitting I'm out of my depth and giving up are two different things."
+  },
+  {
+    "id": "section/4011/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/56/msg_text",
+    "ja": "さて、どうしたもんか。\nって言っても、俺の選択肢は少ない。\nそうなると――、",
+    "en": "So what do I do? I haven't got many options. Which leaves..."
+  },
+  {
+    "id": "section/4011/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/57/msg_text",
+    "ja": "さっきの御者の爺さんか……",
+    "en": "The old carriage driver from before..."
+  },
+  {
+    "id": "section/4011/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/58/msg_text",
+    "ja": "――ティンときた",
+    "en": "—Got it."
+  },
+  {
+    "id": "section/4011/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/59/msg_text",
+    "ja": "もしもし、すいません。\n今、ちょっといいッスか？",
+    "en": "Hello? Excuse me. Do you have a minute?"
+  },
+  {
+    "id": "section/4011/line/60/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/60/msg_text",
+    "ja": "何かご用ですかな？",
+    "en": "Is there something you need?"
+  },
+  {
+    "id": "section/4011/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/61/msg_text",
+    "ja": "ずーっと表で待ってるのも退屈しません？\nお茶でも一服いかがかなって",
+    "en": "Doesn't it get boring waiting out here all this time? I thought you might like a cup of tea."
+  },
+  {
+    "id": "section/4011/line/61/option/0/msg_quote",
+    "ja": "どうです？",
+    "en": "What do you think?"
+  },
+  {
+    "id": "section/4011/line/61/option/0/msg_quote_subject",
+    "ja": "高級茶です",
+    "en": "Offer the finest tea"
+  },
+  {
+    "id": "section/4011/line/61/option/1/msg_quote",
+    "ja": "どぞどぞ",
+    "en": "Go on, have some."
+  },
+  {
+    "id": "section/4011/line/61/option/1/msg_quote_subject",
+    "ja": "心を込めました",
+    "en": "Offer tea made with care"
+  },
+  {
+    "id": "section/4011/line/62/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/62/msg_text",
+    "ja": "お言葉に甘えましょう。\n確かに少々、喉が渇いておりましたので",
+    "en": "Then I shall take you up on your offer. I was beginning to feel a little thirsty."
+  },
+  {
+    "id": "section/4011/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/63/msg_text",
+    "ja": "どぞどぞ",
+    "en": "Go on, have some."
+  },
+  {
+    "id": "section/4011/line/63894/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/63894/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4011/line/64/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/64/msg_text",
+    "ja": "ふむ……いい味です。\nかなり奮発されたものと思いますが",
+    "en": "Hmm... Excellent flavor. I suspect you went to some expense."
+  },
+  {
+    "id": "section/4011/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/65/msg_text",
+    "ja": "マジにこの屋敷で一番高い茶ですから",
+    "en": "Seriously, it's the most expensive tea in the house."
+  },
+  {
+    "id": "section/4011/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/66/msg_text",
+    "ja": "勝手に飲んだのがバレたら桃色の髪の\nメイドがマジギレするぐらい",
+    "en": "If a certain pink-haired maid found out I'd taken some without permission, she'd go ballistic."
+  },
+  {
+    "id": "section/4011/line/67/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/67/msg_text",
+    "ja": "それで、このお茶を撒餌に\nこの老骨に何をお求めですかな？",
+    "en": "And what do you hope to get from these old bones by baiting me with this tea?"
+  },
+  {
+    "id": "section/4011/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/68/msg_text",
+    "ja": "今日の訪問の理由が知りたいんです！\n触りだけでも結構ですので……",
+    "en": "I'd like to know why you're visiting today! Even a hint would do..."
+  },
+  {
+    "id": "section/4011/line/69/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/69/msg_text",
+    "ja": "そう言われましても",
+    "en": "Be that as it may..."
+  },
+  {
+    "id": "section/4011/line/70/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/70/msg_text",
+    "ja": "あなたがこちらで\nどんな立場にあるのかわからない私には\n迂闊なことを口にすることはできませんな",
+    "en": "I do not know what position you hold here. It would be unwise of me to speak carelessly."
+  },
+  {
+    "id": "section/4011/line/71/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/71/msg_text",
+    "ja": "ご理解を",
+    "en": "I hope you understand."
+  },
+  {
+    "id": "section/4011/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/72/msg_text",
+    "ja": "うぐぐ、そうですか……",
+    "en": "Urgh. Fair enough..."
+  },
+  {
+    "id": "section/4011/line/73/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/73/msg_text",
+    "ja": "ただ……\nあなたがエミリア様と親しい間柄なのは\n窺えましたな",
+    "en": "I could tell, however, that you and Lady Emilia are close."
+  },
+  {
+    "id": "section/4011/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/74/msg_text",
+    "ja": "おっ、おっ、ホントですか？",
+    "en": "Oh? Oh?! You really think so?"
+  },
+  {
+    "id": "section/4011/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/75/msg_text",
+    "ja": "俺とエミリアたんが\nただならぬ関係に見えました？",
+    "en": "Did it look like there's something special between me and Emilia-tan?"
+  },
+  {
+    "id": "section/4011/line/76/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/76/msg_text",
+    "ja": "たん？",
+    "en": "Tan?"
+  },
+  {
+    "id": "section/4011/line/77/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/77/msg_text",
+    "ja": "なるほど、そういう……。\nしかし、険しい道を行きますな",
+    "en": "Ah, I see... You've chosen a difficult road."
+  },
+  {
+    "id": "section/4011/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/78/msg_text",
+    "ja": "へ？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/4011/line/79/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/79/msg_text",
+    "ja": "相手はルグニカの次期女王に\nなるかもしれないお方ですよ？",
+    "en": "She may be the next queen of Lugunica, you know."
+  },
+  {
+    "id": "section/4011/line/79/option/0/msg_quote",
+    "ja": "いやいや、関係ないですって",
+    "en": "Nah, that doesn't change a thing."
+  },
+  {
+    "id": "section/4011/line/79/option/0/msg_quote_subject",
+    "ja": "関係ない",
+    "en": "It makes no difference"
+  },
+  {
+    "id": "section/4011/line/79/option/1/msg_quote",
+    "ja": "恋は障害が多いほど\n燃え上がるっていうじゃないですか",
+    "en": "They say the more obstacles love has, the brighter it burns, don't they?"
+  },
+  {
+    "id": "section/4011/line/79/option/1/msg_quote_subject",
+    "ja": "むしろ燃える",
+    "en": "It makes me more determined"
+  },
+  {
+    "id": "section/4011/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/80/msg_text",
+    "ja": "現状はただの超可愛い女の子と\n冴えない使用人ってだけです",
+    "en": "Right now she's just a really cute girl and I'm just an unimpressive servant."
+  },
+  {
+    "id": "section/4011/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/81/msg_text",
+    "ja": "御者さんは、奥さんは世界一可愛いかも\nしれないって思いながら",
+    "en": "Didn't you ever look at your wife and think she might be the cutest woman in the world..."
+  },
+  {
+    "id": "section/4011/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/82/msg_text",
+    "ja": "結婚を申し込んだりしなかったんですか？",
+    "en": "...and ask her to marry you anyway?"
+  },
+  {
+    "id": "section/4011/line/83/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/83/msg_text",
+    "ja": "妻は――",
+    "en": "My wife..."
+  },
+  {
+    "id": "section/4011/line/84/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/84/msg_text",
+    "ja": "なるほど、あなたの言う通りだ。\n私も、妻が世界一美しいと思っていました",
+    "en": "I see. You're quite right. I, too, thought my wife the most beautiful woman in the world."
+  },
+  {
+    "id": "section/4011/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/85/msg_text",
+    "ja": "でしょ？",
+    "en": "See?"
+  },
+  {
+    "id": "section/4011/line/86/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/86/msg_text",
+    "ja": "面白いお方だ。\nあなたとは、\nもう少し話していたい気もしましたが",
+    "en": "You are an interesting young man. I would have liked to speak with you a while longer, but..."
+  },
+  {
+    "id": "section/4011/line/87/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/87/msg_text",
+    "ja": "――どうやら、時間切れのようです",
+    "en": "—It seems our time is up."
+  },
+  {
+    "id": "section/4011/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/88/msg_text",
+    "ja": "時間切れ？",
+    "en": "Time's up?"
+  },
+  {
+    "id": "section/4011/line/89/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/4011/line/89/msg_text",
+    "ja": "――ただいま〜、ヴィル爺〜",
+    "en": "—I'm baaack, Old Man Wil!"
+  },
+  {
+    "id": "section/4011/line/90/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/90/msg_text",
+    "ja": "うお！？　新キャラ！？",
+    "en": "Whoa! A new character?!"
+  },
+  {
+    "id": "section/4011/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/91/msg_text",
+    "ja": "な、謎のネコミミ美少女……。\n思い出したようなファンタジー感だ！",
+    "en": "A mysterious cutie with cat ears... Suddenly this place remembers it's a fantasy world!"
+  },
+  {
+    "id": "section/4011/line/92/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/4011/line/92/msg_text",
+    "ja": "ヴィル爺、外で待たせてごめんネ。\n退屈だったでしょ？",
+    "en": "Sorry I left you waiting out here, Old Man Wil. You must have been bored."
+  },
+  {
+    "id": "section/4011/line/93/msg_character",
+    "ja": "竜車の御者",
+    "en": "Dragon Carriage Driver"
+  },
+  {
+    "id": "section/4011/line/93/msg_text",
+    "ja": "いえいえ、こちらの方が老骨の\n話相手になってくださいましたので",
+    "en": "Not at all. This young man was kind enough to keep an old man company."
+  },
+  {
+    "id": "section/4011/line/94/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/4011/line/94/msg_text",
+    "ja": "ふみゅ？",
+    "en": "Hmm?"
+  },
+  {
+    "id": "section/4011/line/95/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/4011/line/95/msg_text",
+    "ja": "ふにゅにゅー？　ふみゅ？",
+    "en": "Hmmm? Mrr?"
+  },
+  {
+    "id": "section/4011/line/96/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/96/msg_text",
+    "ja": "な、なんだよ。\nじろじろと、ネコミミ美少女が……",
+    "en": "Wh-what? Why's the cat-eared cutie staring at me...?"
+  },
+  {
+    "id": "section/4011/line/97/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/4011/line/97/msg_text",
+    "ja": "あー、にゃるほど、そっかそっか",
+    "en": "Ah, now I get it. I see, I see."
+  },
+  {
+    "id": "section/4011/line/98/msg_character",
+    "ja": "猫耳の少女",
+    "en": "Cat-Eared Girl"
+  },
+  {
+    "id": "section/4011/line/98/msg_text",
+    "ja": "君がエミリア様の言ってた男の子なのね",
+    "en": "You're the boy Lady Emilia told me about."
+  },
+  {
+    "id": "section/4011/line/99/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4011/line/99/msg_text",
+    "ja": "エミリアが？",
+    "en": "Emilia told you about me?"
+  },
+  {
+    "id": "section/4011/scene/20/name",
+    "ja": "王都からの使い[♪]",
+    "en": "An Envoy from the Capital[♪]"
+  },
+  {
+    "id": "section/4011/scene/20/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

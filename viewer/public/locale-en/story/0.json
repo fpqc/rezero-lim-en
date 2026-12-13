@@ -1,0 +1,884 @@
+{
+  "data/scenario/ch000_s1.json": {
+    "0": {
+      "msg_text": [
+        "――鬱蒼とした森の中で、スバルは目を覚ま\nした。ここは一体、どこなのだろう？",
+        "Subaru woke in a dense forest. Where on earth was he?"
+      ]
+    },
+    "9": {
+      "msg_character": [
+        "???",
+        "???"
+      ],
+      "msg_text": [
+        "……俺の名前はナツキ・スバル。\n天地不動の一文無し",
+        "…My name is Subaru Natsuki. Come hell or high water, I’m flat broke."
+      ]
+    },
+    "10": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "って、なんだよ、この口上！\n人のこと馬鹿にしてんのか！",
+        "What the hell kind of introduction is that?! Am I making fun of myself?!"
+      ]
+    },
+    "11": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "いや、とにかく落ち着け……。\n名前は出てきたんだ。あとは生い立ちから\n辿っていけば、自然と状況の把握は可能",
+        "Okay, just calm down… I remembered my name. All I have to do is start at birth and work my way forward. I’m bound to figure out what’s going on."
+      ]
+    },
+    "12": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "ちょっと気が長すぎる作戦だから、\n近道できるなら大歓迎だけども――、",
+        "That plan calls for a little more patience than I’ve got, though. If there’s a shortcut, I’m all ears—"
+      ]
+    },
+    "13": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "――！　今の音は！\nもしかして、困った俺を助けてくれる\n救世主的な美少女の登場……",
+        "Huh?! What was that sound? Could it be? A beautiful girl, here to save me in my hour of need…"
+      ]
+    },
+    "14": {
+      "msg_character": [
+        "???",
+        "???"
+      ],
+      "msg_text": [
+        "――――！",
+        "—!"
+      ]
+    },
+    "15": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "……じゃ、なさそう。\nっていうか、こっちにくる――！？",
+        "…Guess not. Wait, is that thing coming right at me?!"
+      ],
+      "branch_list": {
+        "0": {
+          "msg_quote": [
+            "ちょ、待て待て待て！\n冗談じゃねぇ！　こっちにくるな！",
+            "Whoa, wait, wait, wait! You’ve gotta be kidding me! Stay back!"
+          ],
+          "msg_quote_subject": [
+            "逃げる",
+            "Run away"
+          ]
+        },
+        "1": {
+          "msg_quote": [
+            "おいおいおい、なんだよ！？\nだ、誰か！　誰かいないのか！？\n助けてくれ――っ！！",
+            "Hey, hey, hey! What the hell?! S-somebody! Is anyone there?! Help me!"
+          ],
+          "msg_quote_subject": [
+            "助けを呼ぶ",
+            "Call for help"
+          ]
+        }
+      }
+    },
+    "16": {
+      "msg_character": [
+        "???",
+        "???"
+      ],
+      "msg_text": [
+        "――――！！",
+        "—!!"
+      ]
+    },
+    "17": {
+      "msg_character": [
+        "???",
+        "???"
+      ],
+      "msg_text": [
+        "――伏せて！　スバルさん！",
+        "Get down, Subaru!"
+      ]
+    },
+    "1": {
+      "msg_text": [
+        "――森の中",
+        "In the Forest"
+      ]
+    },
+    "18": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "え、あ、うお――！？",
+        "Huh? Ah, whoa—?!"
+      ]
+    },
+    "19": {
+      "msg_character": [
+        "???",
+        "???"
+      ],
+      "msg_text": [
+        "――――！",
+        "—!"
+      ]
+    },
+    "20": {
+      "msg_character": [
+        "緑髪の少女",
+        "Green-Haired Girl"
+      ],
+      "msg_text": [
+        "ご無事ですか、スバルさん！\nああ！　大変！　顔がめちゃくちゃです！",
+        "Are you all right, Subaru? Oh, no! Your face is a mess!"
+      ]
+    },
+    "21": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "何もされてねぇよ！　デフォルトだよ！\nいや、そんなことより、君は……",
+        "Nothing hit me! My face came like this! More importantly, who are you…?"
+      ]
+    },
+    "22": {
+      "msg_character": [
+        "???",
+        "???"
+      ],
+      "msg_text": [
+        "――――！",
+        "—!"
+      ]
+    },
+    "23": {
+      "msg_character": [
+        "緑髪の少女",
+        "Green-Haired Girl"
+      ],
+      "msg_text": [
+        "話はあとです！　まずはあいつを、\nズバーン！　と倒してからにしましょう！",
+        "We can talk later! First let’s give that thing one good WHAM and finish it off!"
+      ]
+    },
+    "24": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "倒す！？　倒すっつったって、\n俺と君でどうやって！？　愛と勇気！？",
+        "Finish it off?! How are the two of us supposed to do that?! With love and courage?!"
+      ]
+    },
+    "25": {
+      "msg_character": [
+        "緑髪の少女",
+        "Green-Haired Girl"
+      ],
+      "msg_text": [
+        "もっと具体的なやり方でです！\n力を貸してください！　スバルさん",
+        "I had something a little more concrete in mind! Please, Subaru, lend me a hand!"
+      ]
+    },
+    "26": {
+      "msg_character": [
+        "緑髪の少女",
+        "Green-Haired Girl"
+      ],
+      "msg_text": [
+        "さっすがー！\n記憶がなくても適応力バッチシですね！",
+        "That’s our Subaru! Even without your memories, you sure catch on fast!"
+      ]
+    },
+    "2": {
+      "msg_character": [
+        "???",
+        "???"
+      ],
+      "msg_text": [
+        "――――。",
+        "…"
+      ]
+    },
+    "27": {
+      "msg_character": [
+        "緑髪の少女",
+        "Green-Haired Girl"
+      ],
+      "msg_text": [
+        "では、ババーンとかましましょう！",
+        "Now let’s hit it with a great big KABOOM!"
+      ]
+    },
+    "29": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "はぁ、はぁ、ぜはぁ……。\nた、倒したのか……？",
+        "Hah… hah… whew… D-did we get it…?"
+      ]
+    },
+    "30": {
+      "msg_character": [
+        "緑髪の少女",
+        "Green-Haired Girl"
+      ],
+      "msg_text": [
+        "はい、ご覧の通りです！\nシュワァーって、塵にしてやりましたよ！",
+        "Yes! See for yourself! Pssshhh! We turned it to dust!"
+      ]
+    },
+    "31": {
+      "msg_character": [
+        "緑髪の少女",
+        "Green-Haired Girl"
+      ],
+      "msg_text": [
+        "けど、ここにとどまるのは危険です。\nさあさ、ササーッと安全な場所まで\n移動しましょう！",
+        "It’s dangerous to stay here, though. Come on, quick as a wink! Let’s get somewhere safe!"
+      ]
+    },
+    "32": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "え、あ、ちょ……！\nそんな引っ張らなくてもついてくから！",
+        "Huh? Ah, hang on…! I’ll come with you! You don’t have to drag me!"
+      ]
+    },
+    "33": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "なんだ、この子……。\nいや、なんなんだ、ここは……！",
+        "What’s with this girl…? Heck, what is this place…?!"
+      ]
+    },
+    "34": {
+      "msg_text": [
+        "――追憶郷",
+        "The Realm of Recollection"
+      ]
+    },
+    "35": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "……周りの雰囲気が変わった？\nなぁ、ここって……",
+        "…Something feels different around here. Hey, where are we…?"
+      ]
+    },
+    "36": {
+      "msg_character": [
+        "緑髪の少女",
+        "Green-Haired Girl"
+      ],
+      "msg_text": [
+        "ここまでくれば、もう安心安全です。\nようやく本物のスバルさんに会えました！",
+        "We’re safe and sound now that we’re here. I’ve finally met the real Subaru!"
+      ]
+    },
+    "3": {
+      "msg_character": [
+        "???",
+        "???"
+      ],
+      "msg_text": [
+        "――――。\n――――――――。",
+        "…\n……"
+      ]
+    },
+    "37": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "本物？　俺に会えた……？\n待て待て、混乱に混乱を重ねてくるな",
+        "The real me? You’ve finally met me…? Whoa, whoa. I was confused enough already."
+      ]
+    },
+    "38": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "一個ずつ整理していこう。\nまず、一番気になってるのは――",
+        "Let’s take this one thing at a time. First, what I really want to know is—"
+      ]
+    },
+    "39": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "あ、私の名前はシオンと申します。\n不束者ですが、よろしくお願いしますね",
+        "Oh! My name is Shion. I still have a lot to learn, but I hope we’ll get along."
+      ]
+    },
+    "40": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "そうじゃねぇよ！\nいや、それも気になってたけども！",
+        "That wasn’t my question! I mean, yeah, I wanted to know that too!"
+      ]
+    },
+    "41": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "ガーン……！\nどうでもよい答えでしたか……？",
+        "Ouch…! You didn’t care about the answer…?"
+      ]
+    },
+    "42": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "違う違う違う！　ごめんね！\nいい名前だね！　シオン！　覚えたから！",
+        "No, no, no! I’m sorry! It’s a nice name! Shion! See? I’ll remember!"
+      ]
+    },
+    "43": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "――ありがとうございます。\n名前、褒めてもらって嬉しいです",
+        "…Thank you. I’m glad you like my name."
+      ]
+    },
+    "44": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "――？　まぁ、誤解が解けたなら……。\nそれで、あー、話ぶった切ってごめん。\n続きを話してくれ",
+        "…Huh? Well, as long as we’re good… Anyway, uh, sorry I cut you off. Go on."
+      ]
+    },
+    "4": {
+      "msg_character": [
+        "???",
+        "???"
+      ],
+      "msg_text": [
+        "……う、ん？\nあ？　あ、あ、あー",
+        "…Mm, huh? Ah? Ah, ah, aaah."
+      ]
+    },
+    "45": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "はい、お任せあれ。\nそれで、ひとまず第一歩なんですが、\nスバルさんはご自分の名前を覚えてますか？",
+        "Of course. Leave it to me. First things first, Subaru. Do you remember your name?"
+      ]
+    },
+    "46": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "おかしな質問……じゃないんだろうな。\n俺のさっきまでのもにょり感からすると",
+        "Weird question… Actually, I guess it makes sense, considering how fuzzy my head was a minute ago."
+      ]
+    },
+    "47": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "はい。それで、お答えは。\nもしや、名前までスッポーンと\n抜けちゃってるなんてことは……",
+        "Yes. So, your answer? Please don’t tell me even your name went whoosh, right out of your head…"
+      ]
+    },
+    "48": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "はーっ、よかったぁ。\nそれも忘れられちゃってたら、\nどこから説明するか悩みどころでした！",
+        "Whew! What a relief. If you’d forgotten that too, I wouldn’t have known where to start!"
+      ]
+    },
+    "49": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "……けど、思い出せるのはそれだけだ。\nあとのことは、何にも出てこねぇ……",
+        "…But that’s all I remember. Anything else, and I just draw a blank…"
+      ]
+    },
+    "50": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "――。仕方ない、と思います",
+        "…I think that’s only to be expected."
+      ]
+    },
+    "51": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "仕方ない？　そんなことあるか？\nシオン、君は何を知ってる？\nここはどこなんだ？",
+        "To be expected? How do you figure? Shion, what do you know? Where are we?"
+      ]
+    },
+    "52": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "はい、順番に説明しますね。\nでも、驚かないでください",
+        "All right. I’ll explain everything in order. Just don’t be too shocked."
+      ]
+    },
+    "53": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "ごくり……",
+        "Gulp…"
+      ]
+    },
+    "54": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "まず、この場所ですが……\nここはスバルさんの記憶の中の世界、です",
+        "First, about this place… Subaru, this is the world inside your memories."
+      ]
+    },
+    "5": {
+      "msg_character": [
+        "???",
+        "???"
+      ],
+      "msg_text": [
+        "あー。……なんだ？\nここ、どこだ？\n俺はこんなとこで何を……――",
+        "Aaah. …Huh? Where am I? What am I doing out here—"
+      ]
+    },
+    "55": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "――――。",
+        "…"
+      ]
+    },
+    "56": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "……あれ？　驚かない。\nもしかして、鋼の心の持ち主ですか？",
+        "…Huh? No reaction. Do you have nerves of steel or something?"
+      ]
+    },
+    "57": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "驚いて声も出なかったんだよ！\nあと、見た目より余裕ないからね、俺！",
+        "I was too shocked to speak! And if you think I’m handling this well, believe me, looks can be deceiving!"
+      ]
+    },
+    "58": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "ごめんなさいごめんなさい！\nだったら、えーと、説明続けますね？",
+        "Sorry, sorry! In that case, um, shall I go on?"
+      ]
+    },
+    "59": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "もう気付いてると思いますけど、\n周りを見てみてください。\nたくさんの鏡の欠片が浮かんでいます",
+        "You’ve probably noticed them already, but take a look around. See all those shards of mirror floating there?"
+      ]
+    },
+    "60": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "あれは、スバルさんの記憶。\nそれをわかりやすく視覚化したものです",
+        "Those are your memories, Subaru. They’ve taken a form you can see and make sense of."
+      ]
+    },
+    "61": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "イメージは湧くけど、\nずいぶんバキバキなんだな？",
+        "I get the picture, but they’re kind of smashed to bits, huh?"
+      ]
+    },
+    "62": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "いえ、本来はバキバキじゃないんです。\n本当ならここは、バキバキしていない記憶や\n思い出でいっぱいのはずなんですよ",
+        "Oh, they aren’t usually smashed to bits. This place should be full of memories, of moments from your life, and none of them should be smashed to bits."
+      ]
+    },
+    "63": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "でも、今はほんのわずかな思い出が、\nバキバキな状態で浮いているだけです……",
+        "But now there are only a handful of memories floating around, and they’re all smashed to bits…"
+      ]
+    },
+    "6": {
+      "msg_character": [
+        "???",
+        "???"
+      ],
+      "msg_text": [
+        "……思い出せねぇ",
+        "…I can’t remember."
+      ]
+    },
+    "64": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "ごめん、バキバキ言うのやめてもらえる？\n緊張感が削がれる……",
+        "Sorry, could you stop saying “smashed to bits”? It’s kind of killing the mood…"
+      ]
+    },
+    "65": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "とにかく！\n鏡が、思い出が、記憶が割れてるんです！",
+        "Anyway! The mirrors are broken! Those moments, your memories, they’re broken!"
+      ]
+    },
+    "66": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "それはつまり、この世界の主である\nスバルさんの記憶が失われていることを\n意味しています",
+        "This is your world, Subaru. What you’re seeing means you’ve lost your memories."
+      ]
+    },
+    "67": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "このスカスカ状態が、俺の記憶……",
+        "All this empty space… That’s my memory?"
+      ]
+    },
+    "68": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "はい。スバルさんは、とある人物の力で\n記憶を消されてしまったんです",
+        "Yes. Someone used their power to erase your memories, Subaru."
+      ]
+    },
+    "69": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "それも、実は今もギュンギュンと\n失い続けている真っ最中なんです！",
+        "And the thing is, you’re still losing them! Zip, zip, zip, even as we speak!"
+      ]
+    },
+    "70": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "今もギュンギュンと！？",
+        "Even now?! Zip, zip, zip?!"
+      ]
+    },
+    "71": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "はい！　……驚きました？\nはい！",
+        "Yes! …Are you surprised? Yes!"
+      ]
+    },
+    "72": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "驚いてるよ！　渾身の驚愕だよ！\nそれ、大丈夫なのか！？",
+        "Of course I’m surprised! I’m surprised with every fiber of my being! Am I gonna be okay?!"
+      ]
+    },
+    "7": {
+      "msg_character": [
+        "???",
+        "???"
+      ],
+      "msg_text": [
+        "あれ？　ちょっと待て、なんでだ？\nここにくるまで何してた？\nいや、そもそも俺はどこのどちら様……",
+        "Huh? Hang on. Why can’t I remember? What was I doing before I got here? Hell, who am I and where am I from…?"
+      ]
+    },
+    "73": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "いえ、全然ダメです！\nこのままだと命に関わります！",
+        "No, you’re in real trouble! If this keeps up, your life is in danger!"
+      ]
+    },
+    "74": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "だよね！？",
+        "Thought so?!"
+      ]
+    },
+    "75": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "ですから、一刻も早く、\n失った記憶を取り戻さなくちゃなんです！",
+        "That’s why we have to get your lost memories back as quickly as we can!"
+      ]
+    },
+    "76": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "よし、わかった！　取り戻そう！\n……それって、どうしたらいいの？",
+        "Okay, got it! Let’s get ’em back! …How exactly do we do that?"
+      ]
+    },
+    "77": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "そこで重要になるのが『追体験』……。\n私の力で、失った記憶にアクセスすることで\nその記憶を取り戻せるはずです！",
+        "That’s where “reliving” comes in… With my power, we can reach the memories you’ve lost. Then you should be able to get them back!"
+      ]
+    },
+    "78": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "安心してください。\nこう見えて私、夢幻術師としては\nちょっとしたものなんですよ？",
+        "Don’t worry. I may not look it, but I’m quite the dream mage, you know?"
+      ]
+    },
+    "79": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "へ、へえ、そうなのか……",
+        "O-oh. You are, huh…?"
+      ]
+    },
+    "80": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "ちょっとしたものなんですよ？",
+        "I’m quite the dream mage, you know?"
+      ]
+    },
+    "81": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "ぐいぐいくるなよ！　悪かったよ！\n知らない職業だから反応しづらかったの！",
+        "Okay, okay, quit leaning on me! Sorry! I’ve never heard of that job. I didn’t know what to say!"
+      ]
+    },
+    "82": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "あ〜、そうですよね。\n夢幻術師ってマイナーですから……",
+        "Ahh, of course. Dream mages are pretty obscure, after all…"
+      ]
+    },
+    "8": {
+      "msg_character": [
+        "???",
+        "???"
+      ],
+      "msg_text": [
+        "――――。",
+        "…"
+      ]
+    },
+    "83": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "と、とにかくあれだな。\n俺のバキバキな記憶がギュンギュンと消され\nる前に、シオンの力でそれを取り戻すと",
+        "A-anyway, let’s see if I’ve got this. My memories are smashed to bits, and before they all go zip, zip, zip, we use your power to get them back."
+      ]
+    },
+    "84": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "はい！　そうです！",
+        "Yes! Exactly!"
+      ]
+    },
+    "85": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "正直、腑に落ちないことだらけだが……\n頼む、シオン。君しか頼れる相手がいない",
+        "Honestly, there’s still a lot that doesn’t add up… But please, Shion. You’re the only one I can turn to."
+      ]
+    },
+    "86": {
+      "msg_character": [
+        "スバル",
+        "Subaru"
+      ],
+      "msg_text": [
+        "その『追体験』とやらを試してくれ！",
+        "Try that “reliving” thing on me!"
+      ]
+    },
+    "87": {
+      "msg_character": [
+        "シオン",
+        "Shion"
+      ],
+      "msg_text": [
+        "――。はいっ！",
+        "…Yes!"
+      ]
+    }
+  }
+}

@@ -1,0 +1,262 @@
+[
+  {
+    "id": "ui/text.json/downloading_already_calc",
+    "ja": "データをダウンロードします。\n\nデータサイズ：{0}MB\n\nWi-Fiなど安定した通信環境での\nダウンロードを推奨します。",
+    "en": "The game will download additional data.\n\nDownload size: {0}MB\n\nWe recommend a stable connection such as Wi-Fi."
+  },
+  {
+    "id": "ui/text.json/downloading_calculation",
+    "ja": "計測しています…",
+    "en": "Calculating…"
+  },
+  {
+    "id": "ui/text.json/downloading_desc_10101001",
+    "ja": "微精霊の子たちが、\nすごーくよくしてくれてるの\n\n微精霊との語らいは、精霊術師であるエミリアにとって重要な日課。彼らの力を借りるために必要な手順だが、そんな約束と無関係に、エミリアは微精霊との対話を楽しんでいる。",
+    "en": "The little spirits are all sooo good to me.\n\nTalking to lesser spirits is an important daily ritual for Emilia as a spirit arts user. It's a necessary step for borrowing their power, but she'd enjoy talking with them even without that agreement."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_10201001",
+    "ja": "儲け話なら聞いてやるぜ？\n\nがめつくたくましい少女だが、そうした思想の裏側には、貧民街の人間には持ち得ない強い反骨心がある。飽くなき上昇志向は、今に満足していないことの証左であり、もっと高みへ、もっと良い結果へ。それが彼女の原動力。とはいえ、盗みは悪いことなので、早めに足を洗ってほしいところ。",
+    "en": "If there's money in it, I'm listening.\n\nA tough, grasping girl whose outlook hides a rebellious streak unusual for someone from the slums. Her drive to rise never lets her settle for where she is. Always higher, always better. That's what keeps her going. Theft is still wrong, though, so here's hoping she gives it up soon."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_10301001",
+    "ja": "俺の目標は一日一善！\nそれをこなしてレッツゴー天国！\n\n無知無能、無力無謀と四拍子欠けたこの物語の主人公。持ち前の図々しさで、逆境に弱音を吐きつつ抗う性格。命の危機を救ってくれたエミリアに好意を抱き、死して時間を巻き戻す能力『死に戻り』で彼女の幸せを守ろうと懸命に足掻く。",
+    "en": "My goal is one good deed a day!\nKeep that up and it's straight to heaven!\n\nThe hero of this story has four things going against him: he's ignorant, inept, powerless, and reckless. His natural nerve keeps him fighting back against adversity, even as he complains. He falls for Emilia after she saves his life and struggles to protect her happiness with Return by Death, the power to turn back time by dying."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_10401002",
+    "ja": "強引なのも嫌いじゃありません\nスバルくんの場合だけ、ですけど\n\n基本的には多くを望まないレムだが、たまにスバルと出かけたりすると、あちこち寄り道したくなることもある。大概、スバルもそれを断らないので、二人で歩く散歩道は、いつもの道でもレムには輝いて見える。王都の賑やかさも手伝って、今日はどこへいきましょうかと足が弾むのも当然だった。",
+    "en": "I don't mind a little pushiness.\nOnly when it's you, Subaru, though.\n\nRem usually asks for very little, but when she goes out with Subaru, she sometimes wants to take all sorts of detours. He rarely says no. With him beside her, even the familiar roads seem to shine. With the capital bustling around them, how could she help walking with a spring in her step as she wonders where they'll go today?"
+  },
+  {
+    "id": "ui/text.json/downloading_desc_10501001",
+    "ja": "仲間のためなら、仕方ねえ\n一肌脱ぐとしようじゃねえか\n\n王都の裏路地でスバルに絡んだ三人組の一人で、大柄なチンピラ。スバルに心の中でトンチンカンの「トン」と名付けられているが、本名はガストン。ごつい体格と強面に反して、仲間思いで慎重な一面があり、ラチンスの暴走を止める役目も果たしている。こう見えて料理が得意。",
+    "en": "Well, if it's for my pals, I guess I've got no choice.\nTime to roll up my sleeves.\n\nA big street thug and one of the three who accosted Subaru in a back alley in the capital. Subaru calls him \"Ton\" in his head, one of his three stooges. His real name is Gaston. Beneath the burly frame and fearsome face, he's cautious and looks out for his friends, often reining in Rachins. He's also a surprisingly good cook."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_10601001",
+    "ja": "魔法使いだろうがなんだろうが\n邪魔すんならぶっ殺す！\n\n王都の裏路地でスバルに絡んだ三人組の一人で、ナイフを持った痩せぎすなチンピラ。スバルに心の中でトンチンカンの「チン」と名付けられているが、本名はラチンス。三人の中では最も警戒心が強いが、キレやすい一面もあり、ガストンとカンバリーに支えられている。意外と育ちがいい。",
+    "en": "Mage or whatever the hell you are,\nget in my way and I'll kill you!\n\nA wiry street thug with a knife, one of the three who accosted Subaru in a back alley in the capital. Subaru calls him \"Chin\" in his head, one of his three stooges. His real name is Rachins. He's the most wary of the three, though he has a short temper and relies on Gaston and Camberley to back him up. He had a surprisingly good upbringing."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_10701001",
+    "ja": "なんなら、オイラの子分にして\nやってもいいんだぜ？\n\n王都の裏路地でスバルに絡んだ三人組の一人で、小柄なチンピラ。スバルに心の中でトンチンカンの「カン」と名付けられているが、本名はカンバリー。なにかと調子に乗った発言をしがちだが、小物感を隠しきれておらず憎めない性格。貴重な加護の保有者でもある。",
+    "en": "Tell ya what. I might even let you be my henchman.\n\nA small street thug and one of the three who accosted Subaru in a back alley in the capital. Subaru calls him \"Kan\" in his head, one of his three stooges. His real name is Camberley. He tends to get carried away and talk big, but there's something endearing about how poorly he hides what a small fry he is. He also possesses a rare Divine Protection."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_10901001",
+    "ja": "挽肉にして\n大ネズミの餌にしてやるわ！\n\n豪快な見た目と違い、どちらかといえば穏やかな性格の持ち主。かつては気性の荒い頃もあったそうだが、フェルトを孫のように可愛がっている間にすっかり丸くなったらしい。盗品蔵の主として、貧民街では知られた存在であり、『クロムウェル』と呼ぶものもいる。",
+    "en": "I'll mince you up and feed you to the giant rats!\n\nFor all his imposing looks, Rom is rather gentle. He apparently had quite a temper once, but doting on Felt like a granddaughter has mellowed him out. He's well known in the slums as the keeper of the loot house, and some call him \"Cromwell.\""
+  },
+  {
+    "id": "ui/text.json/downloading_desc_11001001",
+    "ja": "もてるオスの辛いところだね\n\nエミリアと契約している精霊。掌に乗るサイズで二足歩行。体長と同程度の長い尻尾を揺らし、のどかなマイペースさを崩さない。エミリアの行動に口出ししたりしなかったり、保護者目線で付き合っている。スバルに口撃が厳しかったりする一面も。",
+    "en": "It's tough being such a popular guy.\n\nA spirit contracted to Emilia. He fits in the palm of a hand and walks on two legs. He sways a tail about as long as his body and takes everything at his own leisurely pace. He watches over Emilia like a parent, weighing in on her actions when he feels like it. His verbal jabs at Subaru can be pretty sharp, too."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_11101001",
+    "ja": "ラムに任せておきなさい。\n面倒だけれど\n\nレムと比べて能力不足、と思われがちなラムだが、かつては鬼族の神童と謳われた存在で、当時の実力は角と共になくしたものの、その知見や思考力は今も健在。その察しの良さや洞察力は尋常ではなく、スバルの下手な隠し事を即座に見抜いては、彼女らしい白い目でその無様さを嘲弄している。",
+    "en": "Leave it to Ram.\nWhat a bother, though.\n\nPeople tend to underestimate Ram next to Rem, but she was once hailed as a prodigy among the oni. She lost her old powers with her horn, but her knowledge and judgment are as sharp as ever. Her almost uncanny insight lets her see through Subaru's clumsy secrets at once and mock his sorry attempts with her trademark withering look."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_11201001",
+    "ja": "お互い無事でよかった\nケガはないかい？\n\n王国の近衛騎士にして、当代『剣聖』である世界最強の人物。燃えるような赤毛と、空を閉じ込めた青い瞳を持つ美青年で、性格は誠実かつ温厚、他者への思いやりに溢れた完璧超人。スバルを助けたことを切っ掛けにフェルトと出会い、彼女を王選へ推薦、その騎士として仕えている。",
+    "en": "I'm glad we're both safe. Are you hurt?\n\nA knight of the Royal Guard and the current Sword Saint, the strongest person in the world. He's a handsome young man with flame-red hair and eyes as blue as the sky. Kind, sincere, and considerate, he's practically perfect. Helping Subaru led to his meeting Felt, whom he endorsed for the Royal Selection and now serves as her knight."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_11301002",
+    "ja": "そろそろベティーも限界なのよ\nちょっと、思い知らせてやるかしら\n\nベアトリスの得意とするマナドレインは、相手のマナを奪い取り、体力気力を吸い取るちょっとした裏技。もちろん、痛くしない方法もあるのだが、スバルにはお仕置きとして使うので、あえて手加減はしてあげていない。",
+    "en": "Betty's patience is running out, I suppose.\nPerhaps it's time to teach you a little lesson.\n\nBeatrice excels at Mana Drain, a little trick that steals another person's mana and saps their strength and spirit. She can do it painlessly, of course. Since she uses it to punish Subaru, she deliberately chooses to go a little harder on him."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_11401001",
+    "ja": "リンガ、買うのか買わねえのか？\n\n王都にある果物屋の主人。屈強な体格と刀傷の残る強面、それが織りなす精一杯の営業スマイルが客足を遠のかせている。実際は情深く、大変な家族思い。異世界でスバルが初めて話した相手であり、その後もたびたび顔を合わせることになる。",
+    "en": "You buying an appa or ain't you?\n\nThe owner of a fruit stall in the capital. His powerful build and scarred, intimidating face make his very best sales smile drive customers away. He's actually kindhearted and devoted to his family. He was the first person Subaru spoke to in this world, and their paths keep crossing after that."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_11501001",
+    "ja": "仲良くやって\nいきたいものだーぁね？\n\nルグニカ王国の西方辺境伯にして、筆頭宮廷魔導師。立派な肩書きと溢れる才能を、奇行で台無しにする変わり者。好んでまとった道化の化粧と、他人をおちょくる言動が多く、王選ではエミリアの後ろ盾を務めるが、その真意は謎に包まれている。",
+    "en": "I do hope we can all get alooong, don't you?\n\nThe Kingdom of Lugunica's western margrave and foremost court mage. An eccentric who undermines his grand titles and abundant talent with bizarre antics. He likes to dress up in clown makeup and needle people with his words and deeds. He backs Emilia in the Royal Selection, though his true intentions remain a mystery."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_11601001",
+    "ja": "やだもう、\nフェリちゃんったらメロメロ～\n\n王国の近衛騎士団の一員にして、クルシュに絶対の忠誠を誓う一の騎士。あざとさが持ち味の『男の娘』で、剣の腕はからっきしだが、王国最高の治癒魔法の使い手。シビアな死生観の持ち主である反面、誰よりも命の尊さを知っている。",
+    "en": "Oh, stop! Ferri's just smitten~\n\nA member of the Royal Guard and Crusch's foremost knight, he is utterly loyal to her. A boy with a feminine appearance and a knack for playing coy, he's hopeless with a sword but the kingdom's finest healer. He has a hard-nosed view of life and death, yet understands the value of life better than anyone."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_12001001",
+    "ja": "誰もが正しく、己らしく\n恥じず、生きられればいい\n\n整った顔立ちに優雅な振舞い、高貴な家柄とそれに相応しい実力を兼ね備えた『最優の騎士』。近衛騎士団でも信頼の篤い実力者で、騎士道を侮辱するものには決して容赦しない。王選ではアナスタシアの一の騎士を拝命する。",
+    "en": "May everyone live uprightly,\ntrue to themselves and without shame.\n\nKnown as the Finest Knight, Julius combines handsome features and graceful manners with a noble pedigree and the skill to do it justice. A capable and trusted member of the Royal Guard, he has no mercy for those who insult chivalry. He serves as Anastasia's foremost knight in the Royal Selection."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_12101001",
+    "ja": "戦うと、そう決めたのであれば\n全身全霊で戦いなさい\n\nクルシュに仕える老剣士。亡き妻への思慕は一切変わらず、その惚気はスバルさえたじろがせるほどストレート。『剣鬼』の異名を持ち、鍛え上げられた肉体と、身にまとう覇気は常人のものではない。さる近衛騎士とは何やら因縁がある様子。",
+    "en": "If you have decided to fight,\nthen fight with all your heart and soul.\n\nAn elderly swordsman in Crusch's service. His devotion to his late wife has never waned, and he's so frank in his affection that even Subaru is taken aback. Known as the Sword Demon, he has a battle-honed body and an aura far beyond an ordinary man's. He seems to have some history with a certain knight of the Royal Guard."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_12201002",
+    "ja": "一息つこうと思っていたところだ\n少し付き合わないか？ \n\n公爵家の当主としての振舞いを求められるクルシュだが、そうした立場から一歩離れれば、一人の美しい女性である。花を愛でるより剣を振る方を好むが、フェリスの淹れてくれたお茶を飲むのも大事なひと時。温かなお茶に頬を緩める姿は、普段の凛とした彼女と違い、年相応の柔らかさが垣間見える。",
+    "en": "I was about to take a break. Would you join me?\n\nCrusch is expected to conduct herself as the head of a ducal house, but away from her duties she's a beautiful young woman in her own right. She'd rather swing a sword than admire flowers, though she also treasures the time she spends drinking tea brewed by Ferris. Her face softens over a warm cup, and for a moment the usually dignified Crusch shows a gentleness befitting her age."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_12701001",
+    "ja": "やいやい言いながらも\n妾の傍にいたいのであろう、凡愚？\n\n『血染めの花嫁』の名で知られる、ルグニカ王国の王選候補者の一人。傲岸不遜、大胆不敵、唯我独尊の言葉が似合う覇道の美少女で、稀有な豪運と大きな胸の持ち主。騎士ではなく、道化としてアルを傍に置いている。",
+    "en": "Protest all you like. You still wish to remain at my side, do you not, fool?\n\nOne of Lugunica's Royal Selection candidates, known as the Bloodstained Bride. This beautiful young woman is imperious, fearless, and self-absorbed, with extraordinary luck and a full bosom. She keeps Al by her side as her jester instead of her knight."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_12801001",
+    "ja": "かなりネジ飛んでんな\n大丈夫かよ？\n\nスバルと同じく、別の世界からやってきたと標榜する風来坊。その言動をプリシラに気に入られた傾奇者で、色々と文句を言いながらも、プリシラのことは気に入り、支えたいと思って行動している模様。ただし、彼女の美貌がストライクというのもあるようだ。",
+    "en": "You've got more than a few screws loose. You doing okay?\n\nA wanderer who claims to come from another world like Subaru. An oddball whose words and deeds caught Priscilla's fancy. He complains a lot, but seems fond of her and acts like he wants to support her. Then again, a beauty like her is just his type."
+  },
+  {
+    "id": "ui/text.json/downloading_desc_12901001",
+    "ja": "ウチは欲深やから、何でも欲しい\n国もお金もなんもかんもぜーんぶ！\n\n隣国の出身者でありながら、王選候補者としての資格を有する変わり種。ユリウスとはホーシン商会の王国進出を目的とした話し合いで出会い、その資質に一目惚れした彼に口説き落とされる形で王選へ参加した経緯がある。もちろん、参加するからには勝利以外は狙っていない。何もかもが欲しい。それは勝利も、王座も、何もかも。",
+    "en": "I'm greedy, y'know. I want it all.\nThe kingdom, the money, every last bit!\n\nAn unusual candidate in the Royal Selection, as she's from a neighboring country. She met Julius in talks about bringing the Hoshin Company into Lugunica. He recognized her potential at once and persuaded her to enter the Royal Selection. Of course, if she's taking part, she means to win. She wants it all: the victory, the throne, every last bit."
+  },
+  {
+    "id": "ui/text.json/downloading_dialog_title",
+    "ja": "ダウンロード",
+    "en": "Download"
+  },
+  {
+    "id": "ui/text.json/downloading_done_msg",
+    "ja": "ダウンロードが完了しました。",
+    "en": "Download complete."
+  },
+  {
+    "id": "ui/text.json/downloading_error",
+    "ja": "通信に失敗しました。",
+    "en": "Connection failed."
+  },
+  {
+    "id": "ui/text.json/downloading_is_downloading",
+    "ja": "データダウンロード中…",
+    "en": "Downloading data…"
+  },
+  {
+    "id": "ui/text.json/downloading_name_10101001",
+    "ja": "【夕闇の幻想】エミリア",
+    "en": "[Twilight Fantasy] Emilia"
+  },
+  {
+    "id": "ui/text.json/downloading_name_10201001",
+    "ja": "【王都を駆ける】フェルト",
+    "en": "[Racing Through the Capital] Felt"
+  },
+  {
+    "id": "ui/text.json/downloading_name_10301001",
+    "ja": "【主人公】スバル",
+    "en": "[The Protagonist] Subaru"
+  },
+  {
+    "id": "ui/text.json/downloading_name_10401002",
+    "ja": "【弾む喜び】レム",
+    "en": "[Heart Leaping with Joy] Rem"
+  },
+  {
+    "id": "ui/text.json/downloading_name_10501001",
+    "ja": "【気は優しくて力持ち】ガストン",
+    "en": "[Gentle and Strong] Gaston"
+  },
+  {
+    "id": "ui/text.json/downloading_name_10601001",
+    "ja": "【危うい刃】ラチンス",
+    "en": "[A Dangerous Blade] Rachins"
+  },
+  {
+    "id": "ui/text.json/downloading_name_10701001",
+    "ja": "【子分募集中】カンバリー",
+    "en": "[Looking for Henchmen] Camberley"
+  },
+  {
+    "id": "ui/text.json/downloading_name_10901001",
+    "ja": "【巨人族の怪力】ロム爺",
+    "en": "[A Giant's Strength] Old Man Rom"
+  },
+  {
+    "id": "ui/text.json/downloading_name_11001001",
+    "ja": "【大精霊の遊び心】パック",
+    "en": "[A Great Spirit's Playfulness] Puck"
+  },
+  {
+    "id": "ui/text.json/downloading_name_11101001",
+    "ja": "【才女の品格】ラム",
+    "en": "[Dignity of a Gifted Woman] Ram"
+  },
+  {
+    "id": "ui/text.json/downloading_name_11201001",
+    "ja": "【剣聖の助力】ラインハルト",
+    "en": "[The Sword Saint's Aid] Reinhard"
+  },
+  {
+    "id": "ui/text.json/downloading_name_11301002",
+    "ja": "【陰魔法の熟練者】ベアトリス",
+    "en": "[Master of Yin Magic] Beatrice"
+  },
+  {
+    "id": "ui/text.json/downloading_name_11401001",
+    "ja": "【不器用な接客】カドモン",
+    "en": "[Awkward Customer Service] Kadomon"
+  },
+  {
+    "id": "ui/text.json/downloading_name_11501001",
+    "ja": "【辺境伯の実力】ロズワール",
+    "en": "[The Margrave's True Strength] Roswaal"
+  },
+  {
+    "id": "ui/text.json/downloading_name_11601001",
+    "ja": "【治癒術師の矜持】フェリス",
+    "en": "[A Healer's Pride] Ferris"
+  },
+  {
+    "id": "ui/text.json/downloading_name_12001001",
+    "ja": "【信念の剣舞】ユリウス",
+    "en": "[Sword Dance of Conviction] Julius"
+  },
+  {
+    "id": "ui/text.json/downloading_name_12101001",
+    "ja": "【老剣士の風格】ヴィルヘルム",
+    "en": "[Bearing of a Veteran Swordsman] Wilhelm"
+  },
+  {
+    "id": "ui/text.json/downloading_name_12201002",
+    "ja": "【執務の合間に】クルシュ",
+    "en": "[A Break from Duties] Crusch"
+  },
+  {
+    "id": "ui/text.json/downloading_name_12701001",
+    "ja": "【鷹揚な太陽姫】プリシラ",
+    "en": "[The Magnanimous Sun Princess] Priscilla"
+  },
+  {
+    "id": "ui/text.json/downloading_name_12801001",
+    "ja": "【隻腕の風来坊】アル",
+    "en": "[One-Armed Wanderer] Al"
+  },
+  {
+    "id": "ui/text.json/downloading_name_12901001",
+    "ja": "【商会長の野心】アナスタシア",
+    "en": "[A Company President's Ambition] Anastasia"
+  },
+  {
+    "id": "ui/text.json/downloading_per_data",
+    "ja": "{0}MB/{1}MB",
+    "en": "{0}MB/{1}MB"
+  },
+  {
+    "id": "ui/text.json/downloading_resume",
+    "ja": "中断する",
+    "en": "Pause"
+  },
+  {
+    "id": "ui/text.json/downloading_resume_msg",
+    "ja": "ダウンロードを中断しました。\n\nいつでも再開できます。",
+    "en": "Download paused.\n\nYou can resume at any time."
+  },
+  {
+    "id": "ui/text.json/downloading_unneed_msg",
+    "ja": "すべてのデータは最新です。",
+    "en": "All data is up to date."
+  }
+]

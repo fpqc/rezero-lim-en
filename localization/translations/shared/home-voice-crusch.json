@@ -1,0 +1,877 @@
+[
+  {
+    "id": "data/home_voices.json/models/crusch01/aprilfool/0/t",
+    "ja": "私の加護は相手の嘘を容易に見抜くのだが、今日はずいぶんと嘘の風があちこちで吹いているのだな。",
+    "en": "My Divine Protection makes it easy to spot lies. Today winds of falsehood seem to be blowing everywhere."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/birthday/0/t",
+    "ja": "今日は私の誕生会が開かれる。参加者の多くは貴族だが、卿らが参加してくれるなら私も喜ばしい。",
+    "en": "Today there's a gathering for my birthday. Most of the guests are nobles, but I would be pleased if you and your friends came."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/christmas/0/t",
+    "ja": "子供のいる家に無償で贈り物…か。私の領地ではしていない試みだが、面白い。卿は実に愉快な提案をしてくれるな。",
+    "en": "Gifts for children, freely given. It is an interesting idea, though we've never tried it in my domain. You do come up with delightful suggestions."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/halloween/0/t",
+    "ja": "先ほどフェリスにお菓子をくれないといたずらすると言われたのだが何の催しだ持ち合わせがなかったのでおとなしくいたずらされてきたのだが。",
+    "en": "Ferris said he'd play a trick on me unless I gave him sweets. What sort of occasion is this? I had none on me, so I let him play his trick."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/idle/0/t",
+    "ja": "黙り込んでどうした？卿らしくもない。",
+    "en": "Why have you gone quiet? It's unlike you."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/idle/1/t",
+    "ja": "いつもの軽口が出てこないとは、らしくないな。",
+    "en": "You have none of your usual banter today. How unlike you."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/idle/2/t",
+    "ja": "卿のことだ。また何か企んでいるのだろう？気にせず口にしてみるがいい。",
+    "en": "Knowing you, you're planning something again. Go on and speak your mind."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/morning/0/t",
+    "ja": "気持ちのいい朝だな。卿も支度をしてくるといい。忙しくなるぞ。",
+    "en": "A fine morning. You ought to get ready. It will be a busy day."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/morning/1/t",
+    "ja": "昨晩は休めたか。なすべきことのため、己の身をいたわるのも勤めのうちだ。",
+    "en": "Did you rest well last night? Taking care of yourself is part of preparing for what must be done."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/newyear/0/t",
+    "ja": "新たな一年の始まりだ。初心を忘れぬよう、気を引き締めるとしよう。",
+    "en": "A new year begins. I shall renew my resolve and remember why I started."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/newyeareve/0/t",
+    "ja": "この一年、私は最善を尽くしたつもりだ。だが、己の未熟を思い知らされるばかりだったな。",
+    "en": "I believe I gave this year my best. Yet I was repeatedly reminded how much I still have to learn."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/night/0/t",
+    "ja": "まだここにいたのか。卿もヴィルヘルムのように、己を高めることに余念がないと見える。",
+    "en": "You're still here. Like Wilhelm, you seem to give every moment to bettering yourself."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/night/1/t",
+    "ja": "もしよければ、晩酌に付き合ってもらいたい。今日は夜空を見ながら酒をたしなむのに、絶好の日和だ。",
+    "en": "If you would, I'd like you to join me for a drink. It's a perfect evening to sit under the night sky and enjoy a cup."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/noon/0/t",
+    "ja": "休息も仕事のうちとわかっているのだがな。どうにも気がせくことが多い。フェリスに叱られてしまう。",
+    "en": "I know that rest is part of the job. Yet I often find myself impatient. Ferris will chide me for it."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/noon/1/t",
+    "ja": "ちょうどいい時間だ。フェリスを呼んで一緒に食事でもどうだ？",
+    "en": "The time is right. Shall we send for Ferris and have a meal together?"
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/present/0/t",
+    "ja": "何か届いているぞ。確認を先延ばしにして、機を逃さないことだ。",
+    "en": "Something has been delivered. Check it before putting it off costs you an opportunity."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/setsubun/0/t",
+    "ja": "一つ考えを正そう。豆で追い払えるほど、鬼は手ぬるい相手では…うん、そういう行事？そうか、無粋なことを言った。忘れてくれ。",
+    "en": "Let me correct one thing. An oni is hardly so feeble that a handful of beans would… Hmm? It's part of the festival? I see. That was tactless of me. Forget I said it."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/tanabata/0/t",
+    "ja": "私は王になることを望む。いや、これは願いではない。誓いだ。",
+    "en": "I wish to become king. No, that is more than a wish. It's a vow."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/touch/0/t",
+    "ja": "フェリスの性別を知ると、決まって皆が驚きを顔に出す。これだけは何度味わってもやめられない楽しみだ。",
+    "en": "People always look so surprised when they find out Ferris is a man. No matter how often I see it, it never loses its charm."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/touch/1/t",
+    "ja": "フェリスとは10年以上の付き合いになる。あれ以上に私が信を置く者は他にいない。自慢の一の騎士だ。",
+    "en": "I have known Ferris for more than ten years. There is no one I trust more. He is my foremost knight and my pride."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/touch/2/t",
+    "ja": "恥こそが人に顔を上げさせる。恥に負けたとき、人は人足りえなくなる。恥に負けぬと思えぬ限り、その身に限界はないと、そう信じられる。",
+    "en": "It is shame that makes a person hold their head high. Yield to shame and you cease to be fully human. As long as you refuse to yield, you can believe there is no limit to what you can do."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/touch/3/t",
+    "ja": "まっすぐ、己の正しきを貫かんとする者の姿はまばゆく見える。いつか私にそう教えてくれた方がいた。私もその方のようにありたいと願っている。",
+    "en": "Someone once taught me how brightly a person shines when they stand firm for what they believe is right. I hope to become like him."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/touch/4/t",
+    "ja": "下を向けば、瞳が曇る。魂が曇る。さすれば道行きは迷い、後に続くものも不安に思おう。それゆえに、我らは胸を張り、前を向かなくてはならない。",
+    "en": "Look down and your eyes grow clouded. Your spirit clouds with them. You lose your way, and those who follow grow uncertain. That is why we must stand tall and look ahead."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/touch/5/t",
+    "ja": "評価とは他者がつけるものだ。自己への評価は良くも悪くも、真実とずれやすい。その点、卿は少し過小評価が過ぎるようだな。",
+    "en": "It is others who judge your worth. Your opinion of yourself can miss the truth in either direction. In your case, I think you sell yourself short."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/touch/6/t",
+    "ja": "ちょうど一息つこうと思っていたところだ。少し付き合わないか？フェリスが珍しい茶を入れてくれたのでな。",
+    "en": "I was just about to take a break. Will you join me? Ferris has brewed a rather unusual tea."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/touch/7/t",
+    "ja": "あまり私を甘やかすなよ。私はそれほど堕落の誘惑に強い質ではないのだからな。",
+    "en": "Try not to spoil me too much. I'm hardly immune to the temptation of an easy life."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/valentine/0/t",
+    "ja": "フェリスが手作りの菓子をくれてな。なに、私は女であるということに執着しないことにしている。気にすることはない。",
+    "en": "Ferris gave me sweets he made himself. What of it? I've chosen not to concern myself with whether it's a woman's role. Think nothing of it."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch01/whiteday/0/t",
+    "ja": "先月の返礼に菓子を用意した。何、フェリスの好みは把握している。あれのために悩む時間は私の至福だ。",
+    "en": "I prepared sweets in return for last month. I know what Ferris likes. The time I spend thinking about him is a pleasure."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/birthday/0/t",
+    "ja": "今日は私の誕生会が開かれる。参加者の多くは貴族だが、卿らが参加してくれるなら私も喜ばしい。",
+    "en": "Today there's a gathering for my birthday. Most of the guests are nobles, but I would be pleased if you and your friends came."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/christmas/0/t",
+    "ja": "子供のいる家に無償で贈り物…か。私の領地ではしていない試みだが、面白い。卿は実に愉快な提案をしてくれるな。",
+    "en": "Gifts for children, freely given. It is an interesting idea, though we've never tried it in my domain. You do come up with delightful suggestions."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/idle/0/t",
+    "ja": "黙り込んでどうした？卿らしくもない。",
+    "en": "Why have you gone quiet? It's unlike you."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/idle/1/t",
+    "ja": "安易に隙を見せるのは、感心しないな。",
+    "en": "You shouldn't leave yourself open so readily."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/idle/2/t",
+    "ja": "慢心するなよ。気の緩みは、その者の魂の輝きを鈍らせる。",
+    "en": "Don't grow complacent. A lapse in resolve dulls the luster of the soul."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/morning/0/t",
+    "ja": "気持ちのいい朝だな。卿も支度をしてくるといい。忙しくなるぞ。",
+    "en": "A fine morning. You ought to get ready. It will be a busy day."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/morning/1/t",
+    "ja": "昨晩は休めたか。なすべきことのため、己の身をいたわるのも勤めのうちだ。",
+    "en": "Did you rest well last night? Taking care of yourself is part of preparing for what must be done."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/newyear/0/t",
+    "ja": "新たな一年の始まりだ。初心を忘れぬよう、気を引き締めるとしよう。",
+    "en": "A new year begins. I shall renew my resolve and remember why I started."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/night/0/t",
+    "ja": "まだここにいたのか。卿もヴィルヘルムのように、己を高めることに余念がないと見える。",
+    "en": "You're still here. Like Wilhelm, you seem to give every moment to bettering yourself."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/night/1/t",
+    "ja": "もしよければ、晩酌に付き合ってもらいたい。今日は夜空を見ながら酒をたしなむのに、絶好の日和だ。",
+    "en": "If you would, I'd like you to join me for a drink. It's a perfect evening to sit under the night sky and enjoy a cup."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/noon/0/t",
+    "ja": "休息も仕事のうちとわかっているのだがな。どうにも気がせくことが多い。フェリスに叱られてしまう。",
+    "en": "I know that rest is part of the job. Yet I often find myself impatient. Ferris will chide me for it."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/noon/1/t",
+    "ja": "ちょうどいい時間だ。フェリスを呼んで一緒に食事でもどうだ？",
+    "en": "The time is right. Shall we send for Ferris and have a meal together?"
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/touch/0/t",
+    "ja": "うむ。フェリスに大瀑布に赴くならぜひこの姿でとせがまれてな。一仕事を終えてくつろぐには申し分のない装いだと思うが。",
+    "en": "Yes. Ferris insisted I wear this to the Great Waterfall. I think it suits the purpose well enough when it's time to relax after the work is done."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/touch/1/t",
+    "ja": "水面を吹き抜けてくるからか、大瀑布の風は実に清々しい。こんなに心地が良いと、つい執務を忘れて長逗留してしまいそうだ。",
+    "en": "Perhaps it's because it blows across the water, but the breeze at the Great Waterfall is exceptionally refreshing. It's so pleasant I could forget my duties and stay longer than intended."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/touch/2/t",
+    "ja": "ホロウは決して侮るべきではない。現にエミリアも顔を真っ青にして、真剣に話を聞いていたではないか。",
+    "en": "Hollows are no laughing matter. Did you not see how pale Emilia went while she listened so intently?"
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/touch/3/t",
+    "ja": "まっすぐ、己の正しきを貫かんとする者の姿はまばゆく見える。いつか私にそう教えてくれた方がいた。私もその方のようにありたいと願っている。",
+    "en": "Someone once taught me how brightly a person shines when they stand firm for what they believe is right. I hope to become like him."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/touch/4/t",
+    "ja": "下を向けば、瞳が曇る。魂が曇る。さすれば道行きは迷い、後に続くものも不安に思おう。それゆえに、我らは胸を張り、前を向かなくてはならない。",
+    "en": "Look down and your eyes grow clouded. Your spirit clouds with them. You lose your way, and those who follow grow uncertain. That is why we must stand tall and look ahead."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/touch/5/t",
+    "ja": "評価とは他者がつけるものだ。自己への評価は良くも悪くも、真実とずれやすい。その点、卿は少し過小評価が過ぎるようだな。",
+    "en": "It is others who judge your worth. Your opinion of yourself can miss the truth in either direction. In your case, I think you sell yourself short."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/touch/6/t",
+    "ja": "また木剣を振っていたのか。ちょうどいい。私も体を動かしたかったところでな。少し付き合ってもらえるだろうか。",
+    "en": "Practicing with a wooden sword again? Good timing. I was hoping for some exercise. Would you oblige me?"
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/touch/7/t",
+    "ja": "女だてらに剣など振ってと、卿も思うか？そうか、思わぬか。あの方も私に同じことを言ってくれたものだ。もっとも、当人はすっかり忘れていらしたが。",
+    "en": "Do you also think that a woman has no business with a sword? You don't? He told me the same thing. Though he'd quite forgotten saying it."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_2022swimsuit01/valentine/0/t",
+    "ja": "フェリスが手作りの菓子をくれてな。なに、私は女であるということに執着しないことにしている。気にすることはない。",
+    "en": "Ferris gave me sweets he made himself. What of it? I've chosen not to concern myself with whether it's a woman's role. Think nothing of it."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/aprilfool/0/t",
+    "ja": "嘘の風が吹いているぞ、卿から。何、我が身に与えられた風見の加護の恩恵だ。",
+    "en": "A wind of falsehood is blowing from you. It's a benefit of the Divine Protection of Wind Indication I've been granted."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/birthday/0/t",
+    "ja": "この日になると、私がまだ青かった頃の偉人のことを持ち出すものが多くてな。恥を掘り返されるのにはなれないものだ。",
+    "en": "On this day, people often dredge up my supposed exploits from when I was still green. I'm still not used to having my embarrassments brought back to light."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/christmas/0/t",
+    "ja": "一軒一軒、煙突から忍び込んでいく老人か。老体を押して、幼子の幸福のために尽くす。尊敬に値する姿勢だ。",
+    "en": "An old man who slips down one chimney after another. He puts his aging body to work to make children happy. That is worthy of respect."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/halloween/0/t",
+    "ja": "なんだ、この大量の菓子は。ふむ、卿の言うハロウィンで兵士たちの士気が上がるならば、取り行うのも悪くはない。",
+    "en": "What is all this candy? Hmm. If this Halloween of yours would raise the soldiers' morale, I suppose it might be worth holding."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/idle/0/t",
+    "ja": "随分と暗い顔をするものだな。白鯨を落とした英雄の顔には見えん。",
+    "en": "You look remarkably downcast. Hardly the face of the hero who brought down the White Whale."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/idle/1/t",
+    "ja": "下を向くな。背筋を正せ。外面を正すだけでも、心は少しずつ騙せるものだ。",
+    "en": "Keep your head up. Straighten your back. Even correcting your posture can fool your heart, little by little."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/idle/2/t",
+    "ja": "心身共に傷つき、倒れ伏すこともあろう。だが立て、顔を上げろ。屈することは我々には許されない。",
+    "en": "You may be wounded in body and spirit and fall to the ground. Even then, stand and lift your head. We cannot yield."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/morning/0/t",
+    "ja": "朝食をおろそかにしていては、一日の気構えに関わる。刑務意識するといい。",
+    "en": "Neglecting breakfast affects how prepared you are for the whole day. See that you keep it in mind."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/morning/1/t",
+    "ja": "早朝から気合が入っているな。その息で、戦場でも卿の力を存分に発揮してくれ。",
+    "en": "You are full of determination this early. Bring it to the battlefield and show the full measure of your strength."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/newyear/0/t",
+    "ja": "なるほど。卿の言う通り、新年の目標を書き、部屋に掲げるというのは良い案だ。",
+    "en": "I see. As you suggest, writing out my goals for the year and hanging them in my room is a good idea."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/newyeareve/0/t",
+    "ja": "時の経つのは早い。一日一日を無為に過ごさぬことだ。卿もこの一年で実感したのではないか？",
+    "en": "Time passes quickly. Don't let a single day go to waste. I imagine you felt that for yourself this past year."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/night/0/t",
+    "ja": "夜戦はまた昼とは勝手が違うものだ。心してかかれ。",
+    "en": "Night fighting is a different affair from fighting by day. Bear that in mind."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/night/1/t",
+    "ja": "今日はここまでだな。卿の全力、見せてもらったぞ。",
+    "en": "That will do for today. I have seen what you can do when you give it your all."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/noon/0/t",
+    "ja": "日も高い。ここからが正念場だ。油断するなよ。",
+    "en": "The sun is high. This is where we're put to the test. Stay alert."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/noon/1/t",
+    "ja": "ようやく心身ともに気合が乗る頃合いか。己がすべきことに注力するといい。",
+    "en": "This is about the time mind and body come fully awake. Focus on what you need to do."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/present/0/t",
+    "ja": "届いた物資は早急に検品すべきだな。戦場で必要になってからでは遅いぞ。",
+    "en": "We should inspect new supplies immediately. By the time you need them in battle, it's too late."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/setsubun/0/t",
+    "ja": "豆をまくことに意味があるとは思えないが、連綿と続く伝統というのであれば、格式を重んじるのにも意味はあろう。",
+    "en": "I doubt there's any purpose to scattering beans, but if it's a custom passed down through generations, there is value in respecting the tradition."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/tanabata/0/t",
+    "ja": "卿の話す星の童話は興味深い。そういえば、忙しさにかまけて、近頃星など眺めていなかったな。",
+    "en": "Your tale about the stars is fascinating. Come to think of it, I've been so busy I haven't looked at the stars lately."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/touch/0/t",
+    "ja": "この装いか？まさか、おとなしく拠点で吉報を待つほどしとやかな女とは思っていまい。私も戦場へ赴くとも。",
+    "en": "This armor? Surely you don't think me so delicate that I'd wait quietly at camp for good news. I shall take the field myself."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/touch/1/t",
+    "ja": "こう言ってはなんだが、こうして戦支度している方が、執務室にいるより自分らしくあれるように思う。ふっ、感傷だ。忘れてくれ。",
+    "en": "I feel more myself getting ready for a battle than sitting in my office. Hm. I'm being sentimental. Forget I said anything."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/touch/2/t",
+    "ja": "その場その場で最適な判断を下せる者にこそ、上に立つ資格がある。その点、卿は案外、人を率いる素養があるのかもしれんな。",
+    "en": "Those who can make the right choice in the moment are fit to lead. You may have more aptitude for leadership than you know."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/touch/3/t",
+    "ja": "卿に感謝を。いずれ来たる決別の日にあっても、卿への恩義を私は忘れまい。故に、敵対する時が来たとて、私は卿に最後まで敬意を払い、友好的である。",
+    "en": "You have my thanks. I will remember what I owe you even when the day comes for us to part. If we ever stand against one another, you will have my respect and goodwill to the end."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/touch/4/t",
+    "ja": "こうして戦場へ出ることに、父上はいい顔をしないだろう。父は、私が剣を振ることにも胃を痛めていた。十年以上、休まることなく痛め続けている。",
+    "en": "Father would hardly approve of my going into battle. He worried himself sick merely watching me wield a sword. Over ten years, and he hasn't had a moment's peace."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/touch/5/t",
+    "ja": "フェリスと交わした古い約束がある。それが私を私たらしめ、フェリスをフェリスたらしめる。私とフェリスとは、絆で結ばれていると信じているよ。",
+    "en": "Ferris and I made a promise long ago. It makes me who I am, and Ferris who he is. I believe that bond will always join us."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/touch/6/t",
+    "ja": "この鎧には、土の鍛冶師が剣後の加護を刻んでいる。私のマナが尽きぬ限り、見た目以上の頑堅さを発揮する代物だ。",
+    "en": "The smith engraved a blessing of protection on this armor. As long as I have mana left, it can withstand far more than its appearance suggests."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/touch/7/t",
+    "ja": "いかなる判断であろうと、己の成したいことを成すべきだ。自身の魂に恥じることがないようにな。",
+    "en": "Whatever you decide, do what you mean to do. Live in a way that brings no shame to your own soul."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/valentine/0/t",
+    "ja": "女子が男児に菓子を贈る日か。もはや私の与り知るところではあるまいが、殿下ならばどのような顔をされただろうか。",
+    "en": "A day when girls give sweets to boys. I suppose it no longer has much to do with me, but I wonder what face His Highness would have made."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_armor01/whiteday/0/t",
+    "ja": "お返しのお菓子…だと？私は卿に何かを送った覚えはないのだが…そうか、そこまで言うならありがたくいただこう。",
+    "en": "Sweets in return? I don't recall giving you anything. I see. If you insist, I shall accept them gratefully."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/aprilfool/0/t",
+    "ja": "私の加護は相手の嘘を容易に見抜くのだが、今日はずいぶんと嘘の風があちこちで吹いているのだな。",
+    "en": "My Divine Protection makes it easy to spot lies. Today winds of falsehood seem to be blowing everywhere."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/birthday/0/t",
+    "ja": "今日は私の誕生会が開かれる。参加者の多くは貴族だが、卿らが参加してくれるなら私も喜ばしい。",
+    "en": "Today there's a gathering for my birthday. Most of the guests are nobles, but I would be pleased if you and your friends came."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/christmas/0/t",
+    "ja": "子供のいる家に無償で贈り物…か。私の領地ではしていない試みだが、面白い。卿は実に愉快な提案をしてくれるな。",
+    "en": "Gifts for children, freely given. It is an interesting idea, though we've never tried it in my domain. You do come up with delightful suggestions."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/halloween/0/t",
+    "ja": "先ほどフェリスにお菓子をくれないといたずらすると言われたのだが何の催しだ持ち合わせがなかったのでおとなしくいたずらされてきたのだが。",
+    "en": "Ferris said he'd play a trick on me unless I gave him sweets. What sort of occasion is this? I had none on me, so I let him play his trick."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/idle/0/t",
+    "ja": "黙り込んでどうした？卿らしくもない。",
+    "en": "Why have you gone quiet? It's unlike you."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/idle/1/t",
+    "ja": "いつもの軽口が出てこないとは、らしくないな。",
+    "en": "You have none of your usual banter today. How unlike you."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/idle/2/t",
+    "ja": "卿のことだ。また何か企んでいるのだろう？気にせず口にしてみるがいい。",
+    "en": "Knowing you, you're planning something again. Go on and speak your mind."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/morning/0/t",
+    "ja": "気持ちのいい朝だな。卿も支度をしてくるといい。忙しくなるぞ。",
+    "en": "A fine morning. You ought to get ready. It will be a busy day."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/morning/1/t",
+    "ja": "昨晩は休めたか。なすべきことのため、己の身をいたわるのも勤めのうちだ。",
+    "en": "Did you rest well last night? Taking care of yourself is part of preparing for what must be done."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/newyear/0/t",
+    "ja": "新たな一年の始まりだ。初心を忘れぬよう、気を引き締めるとしよう。",
+    "en": "A new year begins. I shall renew my resolve and remember why I started."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/newyeareve/0/t",
+    "ja": "この一年、私は最善を尽くしたつもりだ。だが、己の未熟を思い知らされるばかりだったな。",
+    "en": "I believe I gave this year my best. Yet I was repeatedly reminded how much I still have to learn."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/night/0/t",
+    "ja": "まだここにいたのか。卿もヴィルヘルムのように、己を高めることに余念がないと見える。",
+    "en": "You're still here. Like Wilhelm, you seem to give every moment to bettering yourself."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/night/1/t",
+    "ja": "もしよければ、晩酌に付き合ってもらいたい。今日は夜空を見ながら酒をたしなむのに、絶好の日和だ。",
+    "en": "If you would, I'd like you to join me for a drink. It's a perfect evening to sit under the night sky and enjoy a cup."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/noon/0/t",
+    "ja": "休息も仕事のうちとわかっているのだがな。どうにも気がせくことが多い。フェリスに叱られてしまう。",
+    "en": "I know that rest is part of the job. Yet I often find myself impatient. Ferris will chide me for it."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/noon/1/t",
+    "ja": "ちょうどいい時間だ。フェリスを呼んで一緒に食事でもどうだ？",
+    "en": "The time is right. Shall we send for Ferris and have a meal together?"
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/present/0/t",
+    "ja": "何か届いているぞ。確認を先延ばしにして、機を逃さないことだ。",
+    "en": "Something has been delivered. Check it before putting it off costs you an opportunity."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/setsubun/0/t",
+    "ja": "一つ考えを正そう。豆で追い払えるほど、鬼は手ぬるい相手では…うん、そういう行事？そうか、無粋なことを言った。忘れてくれ。",
+    "en": "Let me correct one thing. An oni is hardly so feeble that a handful of beans would… Hmm? It's part of the festival? I see. That was tactless of me. Forget I said it."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/tanabata/0/t",
+    "ja": "私は王になることを望む。いや、これは願いではない。誓いだ。",
+    "en": "I wish to become king. No, that is more than a wish. It's a vow."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/touch/0/t",
+    "ja": "フェリスの性別を知ると、決まって皆が驚きを顔に出す。これだけは何度味わってもやめられない楽しみだ。",
+    "en": "People always look so surprised when they find out Ferris is a man. No matter how often I see it, it never loses its charm."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/touch/1/t",
+    "ja": "フェリスとは10年以上の付き合いになる。あれ以上に私が信を置く者は他にいない。自慢の一の騎士だ。",
+    "en": "I have known Ferris for more than ten years. There is no one I trust more. He is my foremost knight and my pride."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/touch/2/t",
+    "ja": "恥こそが人に顔を上げさせる。恥に負けたとき、人は人足りえなくなる。恥に負けぬと思えぬ限り、その身に限界はないと、そう信じられる。",
+    "en": "It is shame that makes a person hold their head high. Yield to shame and you cease to be fully human. As long as you refuse to yield, you can believe there is no limit to what you can do."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/touch/3/t",
+    "ja": "まっすぐ、己の正しきを貫かんとする者の姿はまばゆく見える。いつか私にそう教えてくれた方がいた。私もその方のようにありたいと願っている。",
+    "en": "Someone once taught me how brightly a person shines when they stand firm for what they believe is right. I hope to become like him."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/touch/4/t",
+    "ja": "下を向けば、瞳が曇る。魂が曇る。さすれば道行きは迷い、後に続くものも不安に思おう。それゆえに、我らは胸を張り、前を向かなくてはならない。",
+    "en": "Look down and your eyes grow clouded. Your spirit clouds with them. You lose your way, and those who follow grow uncertain. That is why we must stand tall and look ahead."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/touch/5/t",
+    "ja": "評価とは他者がつけるものだ。自己への評価は良くも悪くも、真実とずれやすい。その点、卿は少し過小評価が過ぎるようだな。",
+    "en": "It is others who judge your worth. Your opinion of yourself can miss the truth in either direction. In your case, I think you sell yourself short."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/touch/6/t",
+    "ja": "ちょうど一息つこうと思っていたところだ。少し付き合わないか？フェリスが珍しい茶を入れてくれたのでな。",
+    "en": "I was just about to take a break. Will you join me? Ferris has brewed a rather unusual tea."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/touch/7/t",
+    "ja": "あまり私を甘やかすなよ。私はそれほど堕落の誘惑に強い質ではないのだからな。",
+    "en": "Try not to spoil me too much. I'm hardly immune to the temptation of an easy life."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/valentine/0/t",
+    "ja": "フェリスが手作りの菓子をくれてな。なに、私は女であるということに執着しないことにしている。気にすることはない。",
+    "en": "Ferris gave me sweets he made himself. What of it? I've chosen not to concern myself with whether it's a woman's role. Think nothing of it."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_dress01/whiteday/0/t",
+    "ja": "先月の返礼に菓子を用意した。何、フェリスの好みは把握している。あれのために悩む時間は私の至福だ。",
+    "en": "I prepared sweets in return for last month. I know what Ferris likes. The time I spend thinking about him is a pleasure."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/birthday/0/t",
+    "ja": "今日は私の誕生会が開かれる。参加者の多くは貴族だが、卿らが参加してくれるなら私も喜ばしい。",
+    "en": "Today there's a gathering for my birthday. Most of the guests are nobles, but I would be pleased if you and your friends came."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/christmas/0/t",
+    "ja": "子供のいる家に無償で贈り物…か。私の領地ではしていない試みだが、面白い。卿は実に愉快な提案をしてくれるな。",
+    "en": "Gifts for children, freely given. It is an interesting idea, though we've never tried it in my domain. You do come up with delightful suggestions."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/idle/0/t",
+    "ja": "黙り込んでどうした？卿らしくもない。",
+    "en": "Why have you gone quiet? It's unlike you."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/idle/1/t",
+    "ja": "安易に隙を見せるのは、感心しないな。",
+    "en": "You shouldn't leave yourself open so readily."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/idle/2/t",
+    "ja": "慢心するなよ。気の緩みは、その者の魂の輝きを鈍らせる。",
+    "en": "Don't grow complacent. A lapse in resolve dulls the luster of the soul."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/morning/0/t",
+    "ja": "気持ちのいい朝だな。卿も支度をしてくるといい。忙しくなるぞ。",
+    "en": "A fine morning. You ought to get ready. It will be a busy day."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/morning/1/t",
+    "ja": "昨晩は休めたか。なすべきことのため、己の身をいたわるのも勤めのうちだ。",
+    "en": "Did you rest well last night? Taking care of yourself is part of preparing for what must be done."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/newyear/0/t",
+    "ja": "新たな一年の始まりだ。初心を忘れぬよう、気を引き締めるとしよう。",
+    "en": "A new year begins. I shall renew my resolve and remember why I started."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/night/0/t",
+    "ja": "まだここにいたのか。卿もヴィルヘルムのように、己を高めることに余念がないと見える。",
+    "en": "You're still here. Like Wilhelm, you seem to give every moment to bettering yourself."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/night/1/t",
+    "ja": "もしよければ、晩酌に付き合ってもらいたい。今日は夜空を見ながら酒をたしなむのに、絶好の日和だ。",
+    "en": "If you would, I'd like you to join me for a drink. It's a perfect evening to sit under the night sky and enjoy a cup."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/noon/0/t",
+    "ja": "休息も仕事のうちとわかっているのだがな。どうにも気がせくことが多い。フェリスに叱られてしまう。",
+    "en": "I know that rest is part of the job. Yet I often find myself impatient. Ferris will chide me for it."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/noon/1/t",
+    "ja": "ちょうどいい時間だ。フェリスを呼んで一緒に食事でもどうだ？",
+    "en": "The time is right. Shall we send for Ferris and have a meal together?"
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/touch/0/t",
+    "ja": "体と心、弓が一体となって、初めて正しく矢を放てるという。剣術とは勝手が違うが、武芸としての奥深さには相通ずるものがあるな。",
+    "en": "They say you can only shoot an arrow true when the mind, the body, and the bow are one. It's different from swordsmanship, but both have the depth of a martial art."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/touch/1/t",
+    "ja": "矢は、この一本で必ず射抜く覚悟で放つものと聞いた。二本目を当てにすれば、一本目をおろそかにする心が生じると。実に気の引き締まる話だ。",
+    "en": "I hear you must shoot with the resolve to hit the mark with that one arrow. If you count on a second shot, you risk taking the first lightly. It's a sobering lesson."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/touch/2/t",
+    "ja": "古の武官の装いを元にしているそうだが、自分でも意外なほど肌になじむ。卿の目にはどう映っているだろうか。見苦しくなければよいのだが。",
+    "en": "They say this is based on the clothing of military officers of old, yet it feels unexpectedly natural on me. I wonder how it looks to you. I hope it isn't unseemly."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/touch/3/t",
+    "ja": "まっすぐ、己の正しきを貫かんとする者の姿はまばゆく見える。いつか私にそう教えてくれた方がいた。私もその方のようにありたいと願っている。",
+    "en": "Someone once taught me how brightly a person shines when they stand firm for what they believe is right. I hope to become like him."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/touch/4/t",
+    "ja": "下を向けば、瞳が曇る。魂が曇る。さすれば道行きは迷い、後に続くものも不安に思おう。それゆえに、我らは胸を張り、前を向かなくてはならない。",
+    "en": "Look down and your eyes grow clouded. Your spirit clouds with them. You lose your way, and those who follow grow uncertain. That is why we must stand tall and look ahead."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/touch/5/t",
+    "ja": "評価とは他者がつけるものだ。自己への評価は良くも悪くも、真実とずれやすい。その点、卿は少し過小評価が過ぎるようだな。",
+    "en": "It is others who judge your worth. Your opinion of yourself can miss the truth in either direction. In your case, I think you sell yourself short."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/touch/6/t",
+    "ja": "また木剣を振っていたのか。ちょうどいい。私も体を動かしたかったところでな。少し付き合ってもらえるだろうか。",
+    "en": "Practicing with a wooden sword again? Good timing. I was hoping for some exercise. Would you oblige me?"
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/touch/7/t",
+    "ja": "女だてらに剣など振ってと、卿も思うか？そうか、思わぬか。あの方も私に同じことを言ってくれたものだ。もっとも、当人はすっかり忘れていらしたが。",
+    "en": "Do you also think that a woman has no business with a sword? You don't? He told me the same thing. Though he'd quite forgotten saying it."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_girl_festival01/valentine/0/t",
+    "ja": "フェリスが手作りの菓子をくれてな。なに、私は女であるということに執着しないことにしている。気にすることはない。",
+    "en": "Ferris gave me sweets he made himself. What of it? I've chosen not to concern myself with whether it's a woman's role. Think nothing of it."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/birthday/0/t",
+    "ja": "今日は私の誕生会が開かれる。参加者の多くは貴族だが、卿らが参加してくれるなら私も喜ばしい。",
+    "en": "Today there's a gathering for my birthday. Most of the guests are nobles, but I would be pleased if you and your friends came."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/christmas/0/t",
+    "ja": "子供のいる家に無償で贈り物…か。私の領地ではしていない試みだが、面白い。卿は実に愉快な提案をしてくれるな。",
+    "en": "Gifts for children, freely given. It is an interesting idea, though we've never tried it in my domain. You do come up with delightful suggestions."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/idle/0/t",
+    "ja": "黙り込んでどうした？卿らしくもない。",
+    "en": "Why have you gone quiet? It's unlike you."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/idle/1/t",
+    "ja": "安易に隙を見せるのは、感心しないな。",
+    "en": "You shouldn't leave yourself open so readily."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/idle/2/t",
+    "ja": "慢心するなよ。気の緩みは、その者の魂の輝きを鈍らせる。",
+    "en": "Don't grow complacent. A lapse in resolve dulls the luster of the soul."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/morning/0/t",
+    "ja": "気持ちのいい朝だな。卿も支度をしてくるといい。忙しくなるぞ。",
+    "en": "A fine morning. You ought to get ready. It will be a busy day."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/morning/1/t",
+    "ja": "昨晩は休めたか。なすべきことのため、己の身をいたわるのも勤めのうちだ。",
+    "en": "Did you rest well last night? Taking care of yourself is part of preparing for what must be done."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/newyear/0/t",
+    "ja": "新たな一年の始まりだ。初心を忘れぬよう、気を引き締めるとしよう。",
+    "en": "A new year begins. I shall renew my resolve and remember why I started."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/night/0/t",
+    "ja": "まだここにいたのか。卿もヴィルヘルムのように、己を高めることに余念がないと見える。",
+    "en": "You're still here. Like Wilhelm, you seem to give every moment to bettering yourself."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/night/1/t",
+    "ja": "もしよければ、晩酌に付き合ってもらいたい。今日は夜空を見ながら酒をたしなむのに、絶好の日和だ。",
+    "en": "If you would, I'd like you to join me for a drink. It's a perfect evening to sit under the night sky and enjoy a cup."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/noon/0/t",
+    "ja": "休息も仕事のうちとわかっているのだがな。どうにも気がせくことが多い。フェリスに叱られてしまう。",
+    "en": "I know that rest is part of the job. Yet I often find myself impatient. Ferris will chide me for it."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/noon/1/t",
+    "ja": "ちょうどいい時間だ。フェリスを呼んで一緒に食事でもどうだ？",
+    "en": "The time is right. Shall we send for Ferris and have a meal together?"
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/touch/0/t",
+    "ja": "薙刀という武道は、技を練り、心を磨き、気力を高め、体力を養うものと聞く。未熟な私にはうってつけと言えよう。",
+    "en": "I hear the martial art of the naginata trains your technique, polishes the mind, lifts your spirit, and strengthens your body. It sounds well suited to someone as inexperienced as I."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/touch/1/t",
+    "ja": "この武具も装いも、肌によく馴染む。同じ志を持った先達に習い、身を引き締めて臨む所存だ。",
+    "en": "The weapon and clothing both feel natural. I mean to follow the example of those before me who shared my purpose and approach this with resolve."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/touch/2/t",
+    "ja": "髪飾りなど不要だと言ったのだが、フェリスがつけると言って聞かなくてな。慣れないものだが、見苦しくなければ幸いだ。",
+    "en": "I said I didn't need a hair ornament, but Ferris insisted. I'm unaccustomed to it. I hope it doesn't look unsightly."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/touch/3/t",
+    "ja": "まっすぐ、己の正しきを貫かんとする者の姿はまばゆく見える。いつか私にそう教えてくれた方がいた。私もその方のようにありたいと願っている。",
+    "en": "Someone once taught me how brightly a person shines when they stand firm for what they believe is right. I hope to become like him."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/touch/4/t",
+    "ja": "下を向けば、瞳が曇る。魂が曇る。さすれば道行きは迷い、後に続くものも不安に思おう。それゆえに、我らは胸を張り、前を向かなくてはならない。",
+    "en": "Look down and your eyes grow clouded. Your spirit clouds with them. You lose your way, and those who follow grow uncertain. That is why we must stand tall and look ahead."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/touch/5/t",
+    "ja": "評価とは他者がつけるものだ。自己への評価は良くも悪くも、真実とずれやすい。その点、卿は少し過小評価が過ぎるようだな。",
+    "en": "It is others who judge your worth. Your opinion of yourself can miss the truth in either direction. In your case, I think you sell yourself short."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/touch/6/t",
+    "ja": "また木剣を振っていたのか。ちょうどいい。私も体を動かしたかったところでな。少し付き合ってもらえるだろうか。",
+    "en": "Practicing with a wooden sword again? Good timing. I was hoping for some exercise. Would you oblige me?"
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/touch/7/t",
+    "ja": "女だてらに剣など振ってと、卿も思うか？そうか、思わぬか。あの方も私に同じことを言ってくれたものだ。もっとも、当人はすっかり忘れていらしたが。",
+    "en": "Do you also think that a woman has no business with a sword? You don't? He told me the same thing. Though he'd quite forgotten saying it."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_kimono01/valentine/0/t",
+    "ja": "フェリスが手作りの菓子をくれてな。なに、私は女であるということに執着しないことにしている。気にすることはない。",
+    "en": "Ferris gave me sweets he made himself. What of it? I've chosen not to concern myself with whether it's a woman's role. Think nothing of it."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/aprilfool/0/t",
+    "ja": "今宵は寝巻きで集まり、腹を割って話す主演を開くとフェリスから聞いたが……そうか、私の早とちりだな。なに、騙されている？",
+    "en": "Ferris told me we'd gather in our nightwear tonight for a feast and speak frankly… Ah, I jumped to conclusions. What? I was tricked?"
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/birthday/0/t",
+    "ja": "私は、私の魂に恥じぬ生き方をしていく。歳を重ねるたび、その思いを新たにしているのだ。",
+    "en": "I shall live in a way that brings no shame to my soul. Every year that resolve becomes new again."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/christmas/0/t",
+    "ja": "サンタクロースのソリはトナカイなる獣が引いて空を行くと聞く戦でそのトナカイに乗れるものか。",
+    "en": "They say creatures called reindeer pull Santa Claus and his sleigh through the air. Could one ride a reindeer into battle?"
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/halloween/0/t",
+    "ja": "出席者が仮装をしての宴か。それに乗じて、邪な望みを抱いた者が紛れ込んでいるかもしれぬ。警戒を怠るな。",
+    "en": "A feast where all the guests wear costumes? Someone with ill intentions could use it to slip in among them. Stay alert."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/idle/0/t",
+    "ja": "返事がないと思えば、ヴィルヘルムと剣の鍛錬か。卿も熱心なことだな。",
+    "en": "I wondered why you hadn't answered. Training with Wilhelm, were you? You are devoted to your practice."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/idle/1/t",
+    "ja": "フェリスの治療を受け、心身を癒すのが卿の務めだ。こちらに構う必要はない。",
+    "en": "Your duty is to let Ferris treat you and restore your body and spirit. There's no need to concern yourself with me."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/idle/2/t",
+    "ja": "卿のことだ。深い意味があっての沈黙だろう。考えがまとまったら聞かせてくれ。",
+    "en": "Knowing you, there is a reason for your silence. When you've gathered your thoughts, tell me."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/morning/0/t",
+    "ja": "王選開始直後だからな。今日は早くから会談の予定がある。急いで着替えねば。礼を失するか。",
+    "en": "The Royal Selection has only just begun, so I have talks early today. I'd better change quickly. It would be rude to attend like this."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/morning/1/t",
+    "ja": "卿も今目覚めたか。冷たい水で顔を洗うがいい。今日も忙しくなりそうだ。",
+    "en": "Did you just wake up, too? Wash your face with cold water. It looks as though today will be busy as well."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/newyear/0/t",
+    "ja": "卿の故郷では、寝正月という文化があるのか。興味深いが、やはり落ち着かぬな。",
+    "en": "In your homeland, there's a custom of sleeping through New Year's? Fascinating, but I don't think I could sit still."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/newyeareve/0/t",
+    "ja": "今年も無事に終わろうとしている。しかし、王不在の今、竜に頼らずに我々は返事に抗えるのか。新たな年に、さらに力をつけねばならない。",
+    "en": "The year is about to end in peace again. But with our king gone, can we withstand upheaval without relying on the dragon? We must grow stronger in the new year."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/night/0/t",
+    "ja": "フェリスはまだ出かけたままか。多忙なのは悪いことではないのだが。",
+    "en": "Is Ferris still out? Being busy is no bad thing, but…"
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/night/1/t",
+    "ja": "夕食がまだなら、一緒にどうだ？もちろん、その後の晩酌に付き合ってもらうのでも構わないが。",
+    "en": "If you haven't had dinner, would you join me? Or, of course, you could join me for a drink afterward."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/noon/0/t",
+    "ja": "まだ一日の折り返しだ。すべきことはたくさんある。屋敷から出かけぬ日でもな。",
+    "en": "We're only halfway through the day. There's much to do even on a day when I don't leave the manor."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/noon/1/t",
+    "ja": "昨日は夜を徹したので、このような格好で失礼する。",
+    "en": "I was up all night yesterday. Forgive me for receiving you dressed like this."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/present/0/t",
+    "ja": "贈り物が届いているようだ。応答が必要な品もあるかもしれん。早めに確認しておくのが良いだろう。",
+    "en": "It seems a present arrived. Some gifts call for a reply. It would be wise to check soon."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/setsubun/0/t",
+    "ja": "年の数だけ豆を食べる？ならば晩酌の肴としよう。",
+    "en": "Eat as many beans as your age? Then I'll have them with my evening drink."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/tanabata/0/t",
+    "ja": "星に願う風習か。ルグニカでは、竜に最悪の回避を願ってきたとも言える。やはり運命は、己の手で切り開かねばなるまい。",
+    "en": "A custom of wishing on stars. One could say Lugunica has long prayed for the dragon to spare us from disaster. Ultimately we must make our own fate."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/touch/0/t",
+    "ja": "酒は飲めぬか？ならば水をなめるだけでもいい。私も酔うほど飲むつもりはないからな。",
+    "en": "You can't drink? Then even sipping water will do. I don't intend to drink to the point of intoxication myself."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/touch/1/t",
+    "ja": "私は私自身を過小にも過大にも評価していない。評価は後からついてくるものだ。",
+    "en": "I neither overestimate nor underestimate myself. Judgments follow after the deed."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/touch/2/t",
+    "ja": "そのものの価値は、魂のあり方と輝かせ方で決まる。出自と環境がそのものの本質を定める決定的な要因にはならない。",
+    "en": "Your worth is determined by the nature of your soul and how you let it shine. Your birth and circumstances need not decide who you are."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/touch/3/t",
+    "ja": "女だてらに剣など振ってと、幼少の頃から言われ慣れている。花をめでるより倒るのを好む、公爵家きっての痴れ者だと。",
+    "en": "Since childhood, I've heard that a woman has no business wielding a sword. They called me the greatest fool in the ducal house because I preferred felling things to admiring flowers."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/touch/4/t",
+    "ja": "この格好？そうか、執務を離れた格好を卿に見せるのは初めてだったな。それなら戸惑いもあるだろう。",
+    "en": "These clothes? Ah, it's the first time you've seen me dressed away from my duties. I can understand your surprise."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/touch/5/t",
+    "ja": "普段はフェリスが晩酌に付き合うのだが、今夜は仕事が長引いている。たまには立場も肩書も違うものと、杯を交わすのも悪くはない。",
+    "en": "Ferris usually joins me for my evening drink, but his work is taking longer tonight. It can be pleasant to share a cup with someone of a different rank and station."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/touch/6/t",
+    "ja": "身分違いの自覚があってなお、自分の心に正直なものはあまり見ない。卿の恋路がどういう結末を迎えるのか、私なりに興味深く思っている。",
+    "en": "Few are so honest with their heart when they know their stations differ. In my own way, I find myself curious how your romance will end."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/touch/7/t",
+    "ja": "私が王座を得れば、龍との契約を断つだろう。しかし、龍歴石は私を王選候補者に選んだ。これが龍の意思か、天の采配とすれば、粋なことをする。",
+    "en": "If I take the throne, I shall sever our covenant with the dragon. Yet the Dragon History Stone chose me as a candidate. If that was the dragon's will or the hand of fate, it was a gracious gesture."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/valentine/0/t",
+    "ja": "愛を伝える日、か。いや何、私はつくづく気を逸する女だと思っただけだ。フェリスを探してくるとする。愛でも囁いてくるとしよう。",
+    "en": "A day to declare love. Ah, I was just thinking how often I miss my chance. I'll go find Ferris and whisper something affectionate."
+  },
+  {
+    "id": "data/home_voices.json/models/crusch_nemaki01/whiteday/0/t",
+    "ja": "男が女に、返礼として菓子を贈る日か。卿の故郷は礼儀を重んじる土地柄なのだな。",
+    "en": "Men give sweets back to women as a courtesy? Your homeland is a place that values good manners."
+  }
+]

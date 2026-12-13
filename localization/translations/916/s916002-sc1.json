@@ -1,0 +1,612 @@
+[
+  {
+    "id": "section/916002/line/1/msg_text",
+    "ja": "――カジノの街を後にし、次の街へと歩みを\n進める勇者エミリア一行。その途中で意外な\n人物と出会い……",
+    "en": "Hero Emilia and her party leave the casino town behind and head for the next town. On the way, they run into someone they hadn't expected..."
+  },
+  {
+    "id": "section/916002/line/10/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916002/line/10/msg_text",
+    "ja": "バルスからの礼なんていらないわ。遊んで\nいたらチップが勝手に増えただけだもの",
+    "en": "Ram doesn't need thanks from Barusu. The chips just piled up while I played."
+  },
+  {
+    "id": "section/916002/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/11/msg_text",
+    "ja": "ぐぬぬ、勝ったからって\n好き放題言いやがって",
+    "en": "Grr... You win once and suddenly you can say whatever you want."
+  },
+  {
+    "id": "section/916002/line/12/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916002/line/12/msg_text",
+    "ja": "ハッ、負け犬の遠吠えね",
+    "en": "Hah. The yapping of a beaten dog."
+  },
+  {
+    "id": "section/916002/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/13/msg_text",
+    "ja": "耳元でキャンキャン吠えてやろうか",
+    "en": "Want me to yap right in your ear?"
+  },
+  {
+    "id": "section/916002/line/14/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916002/line/14/msg_text",
+    "ja": "聞くに耐えないわね。\nはぁ……ほらバルス、\nこれでも装備しておきなさい",
+    "en": "Spare me. Sigh... Here, Barusu. Equip this."
+  },
+  {
+    "id": "section/916002/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/15/msg_text",
+    "ja": "ん、腕輪か？　なんだよぉ姉様――\n俺のために景品取っててくれたなんて、\n案外優しいところあんじゃねぇか",
+    "en": "Hm? A bracelet? Aww, big sis... You got a prize just for me. You do have a soft spot after all."
+  },
+  {
+    "id": "section/916002/line/16/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916002/line/16/msg_text",
+    "ja": "気持ち悪い絡み方をしないで。\nバルスの姉になった覚えはないわよ",
+    "en": "Don't be creepy. I don't recall ever becoming Barusu's sister."
+  },
+  {
+    "id": "section/916002/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/17/msg_text",
+    "ja": "わかったわかった。\nじゃ、さっそく着けてみて、と――",
+    "en": "Okay, okay. Let me try it on, then..."
+  },
+  {
+    "id": "section/916002/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/18/msg_text",
+    "ja": "ん、別に何も起きな……っぷ、うひゃひゃ\nひゃひゃ！　これなんひゃひゃひゃひゃ！",
+    "en": "Huh, nothing's happen... Pfft! Ahahaha! What is thihihis?!"
+  },
+  {
+    "id": "section/916002/line/19/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916002/line/19/msg_text",
+    "ja": "スバルくん！？",
+    "en": "Subaru?!"
+  },
+  {
+    "id": "section/916002/line/2/msg_text",
+    "ja": "――街道・昼",
+    "en": "Highway, Day"
+  },
+  {
+    "id": "section/916002/line/20/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916002/line/20/msg_text",
+    "ja": "よかった、スバル。\n元気になったみたい",
+    "en": "I'm so glad, Subaru. You look like you're feeling better."
+  },
+  {
+    "id": "section/916002/line/21/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916002/line/21/msg_text",
+    "ja": "はい、レムもホッとしました",
+    "en": "Yes, I'm relieved too."
+  },
+  {
+    "id": "section/916002/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/22/msg_text",
+    "ja": "わひゃひゃ！　しな、しないでって！\n好きで笑ってるわけひゃひゃひゃ！",
+    "en": "Ahaha! I'm n-not! I can't help lahahahaing!"
+  },
+  {
+    "id": "section/916002/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/23/msg_text",
+    "ja": "ぜぇ……ぜぇ……よ、ようやく取れた",
+    "en": "Hah... Hah... I f-finally got it off."
+  },
+  {
+    "id": "section/916002/line/24/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916002/line/24/msg_text",
+    "ja": "バルスの反応を見る限り、予想通りね",
+    "en": "Judging by Barusu's reaction, it works as expected."
+  },
+  {
+    "id": "section/916002/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/25/msg_text",
+    "ja": "予想通り！？　ラム、なんなんだよこれ！",
+    "en": "As expected?! Ram, what is this thing?!"
+  },
+  {
+    "id": "section/916002/line/26/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916002/line/26/msg_text",
+    "ja": "微笑みの腕輪というそうよ。\n妙に安く交換できるからおかしいと思ったの",
+    "en": "It's called the Bracelet of Smiles, apparently. It seemed odd that it cost so few chips."
+  },
+  {
+    "id": "section/916002/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/27/msg_text",
+    "ja": "微笑みってレベルじゃねぇだろ！\nあとおかしいのは\nそれを装備させようとする方だよ！",
+    "en": "That's way past a smile! And what's odd is making someone equip it!"
+  },
+  {
+    "id": "section/916002/line/28/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916002/line/28/msg_text",
+    "ja": "ラムからの贈り物よ。\n素直に受け取りなさい",
+    "en": "It's a gift from Ram. Accept it graciously."
+  },
+  {
+    "id": "section/916002/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/29/msg_text",
+    "ja": "呪いの装備を素直に受け取れるかよ！",
+    "en": "Who graciously accepts cursed gear?!"
+  },
+  {
+    "id": "section/916002/line/3/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916002/line/3/msg_text",
+    "ja": "カジノ、すごーく楽しかったわね！",
+    "en": "The casino was reeeally fun, wasn't it?"
+  },
+  {
+    "id": "section/916002/line/30/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916002/line/30/msg_text",
+    "ja": "ふふ、ラムは\nスバルを元気づけようとしてくれたのよね",
+    "en": "Hehe. You were trying to cheer Subaru up, weren't you, Ram?"
+  },
+  {
+    "id": "section/916002/line/31/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916002/line/31/msg_text",
+    "ja": "いえ、純粋に使い道が思いつかなかったので\nバルスに押し付けただけです",
+    "en": "No, I honestly couldn't think of a use for it. I just foisted it on Barusu."
+  },
+  {
+    "id": "section/916002/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/32/msg_text",
+    "ja": "まぁ、この装備はともかくとして……\nとにかく下を向いてちゃ始まんねぇ。\nくよくよすんのはもう終わりにするよ",
+    "en": "Well, cursed gear aside... Moping around won't get me anywhere. I'm done feeling sorry for myself."
+  },
+  {
+    "id": "section/916002/line/33/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916002/line/33/msg_text",
+    "ja": "始めからそうなさい。バルスは\nギャーギャー騒ぐことしかできないんだから",
+    "en": "You should have done that to begin with. All Barusu knows how to do is make a racket."
+  },
+  {
+    "id": "section/916002/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/34/msg_text",
+    "ja": "ああ、わかった、わかりましたよ。\nいつも通りギャーギャー騒ぐ\nナツキ・スバルに戻りますよ",
+    "en": "Yeah, okay, I get it. I'll go back to being Subaru Natsuki, making a racket as usual."
+  },
+  {
+    "id": "section/916002/line/35/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916002/line/35/msg_text",
+    "ja": "わかったならいいわ。帰りなさい",
+    "en": "Good. Go home."
+  },
+  {
+    "id": "section/916002/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/36/msg_text",
+    "ja": "結局！？",
+    "en": "I'm still supposed to leave?!"
+  },
+  {
+    "id": "section/916002/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/37/msg_text",
+    "ja": "次の街が魔王城に続く最後の街……だっけ？",
+    "en": "The next town's the last stop before the Demon King's Castle, right?"
+  },
+  {
+    "id": "section/916002/line/38/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916002/line/38/msg_text",
+    "ja": "はい、ルグニカシティですね。\n魔王軍勢力への防波堤、\n最前線と言われてる街です",
+    "en": "Yes, Lugunica City. They say it's the front line, a bulwark against the Demon King's army."
+  },
+  {
+    "id": "section/916002/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/39/msg_text",
+    "ja": "その街で魔王城に入るための結晶ってのが\n発見されたって話だったよな",
+    "en": "That's where they found the crystal we need to enter the Demon King's Castle, right?"
+  },
+  {
+    "id": "section/916002/line/4/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916002/line/4/msg_text",
+    "ja": "今度は他の台でも遊んでみたいですね。\nスバルくんがやっていたぽーかーも\n興味があります",
+    "en": "I'd like to try the other tables next time. I'm curious about that poker game you played, Subaru."
+  },
+  {
+    "id": "section/916002/line/40/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916002/line/40/msg_text",
+    "ja": "そうね。街に着いたら\n結晶についての話を聞いてみましょう",
+    "en": "Yes. Let's ask about the crystal when we get there."
+  },
+  {
+    "id": "section/916002/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/41/msg_text",
+    "ja": "いよいよ魔王城に近付いてきたってわけだ。\n気合い入れねぇとな",
+    "en": "The Demon King's Castle is finally getting close. Time to get fired up."
+  },
+  {
+    "id": "section/916002/line/42/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/916002/line/42/msg_text",
+    "ja": "おーい！　そちらの方々ー！",
+    "en": "Hello! You people over there!"
+  },
+  {
+    "id": "section/916002/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/43/msg_text",
+    "ja": "お、なんだ？",
+    "en": "Oh? What is it?"
+  },
+  {
+    "id": "section/916002/line/44/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/916002/line/44/msg_text",
+    "ja": "行商人みたいですね",
+    "en": "He looks like a traveling merchant."
+  },
+  {
+    "id": "section/916002/line/45/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916002/line/45/msg_text",
+    "ja": "何かあったみたいね。\n少し話を聞いてみましょうか",
+    "en": "It looks like something happened. Shall we hear him out?"
+  },
+  {
+    "id": "section/916002/line/46/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/916002/line/46/msg_text",
+    "ja": "大変です！　大変なことが起きました",
+    "en": "It's terrible! Something terrible's happened!"
+  },
+  {
+    "id": "section/916002/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/47/msg_text",
+    "ja": "大変って何が――オットーじゃねぇか",
+    "en": "What's so terrible...? Wait, Otto?"
+  },
+  {
+    "id": "section/916002/line/48/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916002/line/48/msg_text",
+    "ja": "そういうあなたはナツキさん！",
+    "en": "Why, if it isn't Mr. Natsuki!"
+  },
+  {
+    "id": "section/916002/line/49/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916002/line/49/msg_text",
+    "ja": "スバル、知り合いなの？",
+    "en": "You know him, Subaru?"
+  },
+  {
+    "id": "section/916002/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/5/msg_text",
+    "ja": "二人は楽しめたみたいでよかったよ。\nカジノにいった甲斐があったってもんだ",
+    "en": "I'm glad you two had fun. I guess it was worth going to the casino after all."
+  },
+  {
+    "id": "section/916002/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/50/msg_text",
+    "ja": "ああ、俺の記憶だと\n商人をやってたはずだけど……",
+    "en": "Yeah, if memory serves, he's a merchant..."
+  },
+  {
+    "id": "section/916002/line/51/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916002/line/51/msg_text",
+    "ja": "はい。僕は行商人をやっている\nオットー・スーウェンと申します",
+    "en": "That's right. I'm Otto Suwen, a traveling merchant."
+  },
+  {
+    "id": "section/916002/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/52/msg_text",
+    "ja": "珍しく職業が元から一切変わってねぇ。\nつーか、冷静に考えるとこの世界の\nオットーと俺って、どう知り合ったんだ？",
+    "en": "For once someone's class hasn't changed a bit. Come to think of it, how did the Otto in this world and I meet?"
+  },
+  {
+    "id": "section/916002/line/53/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916002/line/53/msg_text",
+    "ja": "細かいことを気にしちゃいけませんよ。\n僕とナツキさんの出会いは、そう――",
+    "en": "Let's leave the details aside. You and I met when, well..."
+  },
+  {
+    "id": "section/916002/line/54/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916002/line/54/msg_text",
+    "ja": "ちょっと前に精霊がわーっとなって積荷が\nドサーッとなったときのことです。確か",
+    "en": "It was a little while ago. A spirit went whoosh and my cargo went crash. I think."
+  },
+  {
+    "id": "section/916002/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/55/msg_text",
+    "ja": "みんなちょいちょい\n設定がフワフワしてんな……",
+    "en": "Nobody's backstory is very solid around here..."
+  },
+  {
+    "id": "section/916002/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/56/msg_text",
+    "ja": "でもまぁ、お前は職業が元と変わってなくて\n安心したよ。俺の知ってるオットーなんだな。",
+    "en": "Still, I'm glad your job hasn't changed. You're the Otto I know."
+  },
+  {
+    "id": "section/916002/line/57/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916002/line/57/msg_text",
+    "ja": "――あ、ナツキさん。僕に触ると",
+    "en": "Oh, Mr. Natsuki. If you touch me..."
+  },
+  {
+    "id": "section/916002/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/58/msg_text",
+    "ja": "は？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/916002/line/59/msg_text",
+    "ja": "オットー　が　あらわれた！",
+    "en": "Otto appeared!"
+  },
+  {
+    "id": "section/916002/line/6/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/916002/line/6/msg_text",
+    "ja": "……スバル、やっぱりまだ落ち込んでる？",
+    "en": "...Subaru, are you still upset?"
+  },
+  {
+    "id": "section/916002/line/60/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/916002/line/60/msg_text",
+    "ja": "やりましょうか、ナツキさん",
+    "en": "Shall we, Mr. Natsuki?"
+  },
+  {
+    "id": "section/916002/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/61/msg_text",
+    "ja": "なんで敵判定なんだよお前！？",
+    "en": "Why are you flagged as an enemy?!"
+  },
+  {
+    "id": "section/916002/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/7/msg_text",
+    "ja": "いや、大丈夫だ。\n無事に景品は交換できたわけだし。\n挽回してくれたラムには礼を言わねぇとな",
+    "en": "No, I'm fine. We got our prizes in the end. I should thank Ram for turning things around."
+  },
+  {
+    "id": "section/916002/line/8/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/916002/line/8/msg_text",
+    "ja": "そう。じゃあバルス、最初の街に帰る？",
+    "en": "I see. So, Barusu, are you going back to the starting town?"
+  },
+  {
+    "id": "section/916002/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/916002/line/9/msg_text",
+    "ja": "帰らねぇよ！？\nじゃあってなんだよじゃあって。\nせっかく礼を言おうと思ってたのに",
+    "en": "Of course not! What do you mean, \"so\"?! I was just about to thank you!"
+  },
+  {
+    "id": "section/916002/name",
+    "ja": "第15話-1　旅路と行商人・1　一部フルボイス",
+    "en": "Episode 15-1: A Merchant on the Road, Part 1 (Partially Voiced)"
+  },
+  {
+    "id": "section/916002/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/916002/summary",
+    "ja": "第15話-1　旅路と行商人・1　一部フルボイス",
+    "en": "Episode 15-1: A Merchant on the Road, Part 1 (Partially Voiced)"
+  }
+]

@@ -1,0 +1,587 @@
+[
+  {
+    "id": "section/1004/line/484/msg_text",
+    "ja": "盗品蔵に到着すると、やはり蔵主のロム\n爺は生きていた。スバルはフェルトを待って\n交渉しようと考える……",
+    "en": "At the loot house, Subaru finds Old Man Rom alive, as he expected. He plans to wait for Felt and negotiate…"
+  },
+  {
+    "id": "section/1004/line/485/msg_text",
+    "ja": "――盗品蔵前・昼",
+    "en": "Outside the Loot House — Day"
+  },
+  {
+    "id": "section/1004/line/486/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/486/msg_text",
+    "ja": "なるほど……事情は理解した。\n話の通りならば、\nそれは『腸狩り』のエルザだろう",
+    "en": "I see… I understand the situation. If your account is accurate, that would be Elsa the Bowel Hunter."
+  },
+  {
+    "id": "section/1004/line/487/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/487/msg_text",
+    "ja": "『腸狩り』……。\n改めて聞いても、物騒な異名だな……。",
+    "en": "The Bowel Hunter… It sounds just as nasty hearing it again…"
+  },
+  {
+    "id": "section/1004/line/488/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/488/msg_text",
+    "ja": "他者の腹を切り裂いて殺す。\nその殺人の手口から付いた異名だよ",
+    "en": "She kills by cutting open her victims’ stomachs. That is how she earned the name."
+  },
+  {
+    "id": "section/1004/line/489/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/489/msg_text",
+    "ja": "ああ、恐ろしく腕の立つ女だったからな。\n人を殺すのを何とも思ってねぇ",
+    "en": "Yeah, she was frighteningly good. Killing people doesn’t bother her at all."
+  },
+  {
+    "id": "section/1004/line/490/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/490/msg_text",
+    "ja": "……不安は隠せないようだね",
+    "en": "…You can’t quite hide how anxious you are, can you?"
+  },
+  {
+    "id": "section/1004/line/491/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/491/msg_text",
+    "ja": "とんでもなくヤバい奴がいるところに、\nわざわざいくってんだから、当然だろ……",
+    "en": "I’m going out of my way to meet someone that dangerous. Of course I’m anxious…"
+  },
+  {
+    "id": "section/1004/line/492/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/492/msg_text",
+    "ja": "だが、それを承知で、\n君は私を案内している。\nその行為は、素直に賞賛に値する",
+    "en": "Even knowing that, you are taking me there. That is genuinely worthy of praise."
+  },
+  {
+    "id": "section/1004/line/493/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/493/msg_text",
+    "ja": "そう言ってくれると、助かる。\nっと、ここが盗品蔵だ",
+    "en": "Thanks. It helps to hear you say that. Oh, this is the loot house."
+  },
+  {
+    "id": "section/1004/line/494/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/494/msg_text",
+    "ja": "いかにも、といったところだな\nさて、『腸狩り』はこの近くに？",
+    "en": "It certainly looks the part. Now, is the Bowel Hunter somewhere near here?"
+  },
+  {
+    "id": "section/1004/line/495/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/495/msg_text",
+    "ja": "ここで取引するって話らしい。\n先に店の中で待たせてもらおうぜ",
+    "en": "The deal’s supposed to go down here. Let’s see if they’ll let us wait inside."
+  },
+  {
+    "id": "section/1004/line/496/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/496/msg_text",
+    "ja": "「大鼠に」",
+    "en": "“To a giant rat.”"
+  },
+  {
+    "id": "section/1004/line/497/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/497/msg_text",
+    "ja": "む？　今なんと言った？",
+    "en": "Hm? What was that you said?"
+  },
+  {
+    "id": "section/1004/line/498/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/498/msg_text",
+    "ja": "ああ、間違えた。「毒」だよな",
+    "en": "Ah, my mistake. It’s “poison,” right?"
+  },
+  {
+    "id": "section/1004/line/499/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/499/msg_text",
+    "ja": "「白鯨に」",
+    "en": "“To the White Whale.”"
+  },
+  {
+    "id": "section/1004/line/500/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/500/msg_text",
+    "ja": "「大鼠に」",
+    "en": "“To a giant rat.”"
+  },
+  {
+    "id": "section/1004/line/501/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/501/msg_text",
+    "ja": "「白鯨に」",
+    "en": "“To the White Whale.”"
+  },
+  {
+    "id": "section/1004/line/501/option/0/msg_quote",
+    "ja": "「釣り針」",
+    "en": "“A fishhook.”"
+  },
+  {
+    "id": "section/1004/line/501/option/0/msg_quote_subject",
+    "ja": "「釣り針」",
+    "en": "“A fishhook”"
+  },
+  {
+    "id": "section/1004/line/501/option/1/msg_quote",
+    "ja": "「くそったれ」",
+    "en": "“Damn it.”"
+  },
+  {
+    "id": "section/1004/line/501/option/1/msg_quote_subject",
+    "ja": "くそったれ」",
+    "en": "“Damn it”"
+  },
+  {
+    "id": "section/1004/line/502/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/502/msg_text",
+    "ja": "「我らが貴きドラゴン様に」",
+    "en": "“To our noble dragon.”"
+  },
+  {
+    "id": "section/1004/line/502/option/0/msg_quote",
+    "ja": "「毒」",
+    "en": "“Poison.”"
+  },
+  {
+    "id": "section/1004/line/502/option/0/msg_quote_subject",
+    "ja": "A",
+    "en": "A"
+  },
+  {
+    "id": "section/1004/line/502/option/1/msg_quote",
+    "ja": "「くそったれ」",
+    "en": "“Damn it.”"
+  },
+  {
+    "id": "section/1004/line/502/option/1/msg_quote_subject",
+    "ja": "くそったれ」",
+    "en": "“Damn it”"
+  },
+  {
+    "id": "section/1004/line/503/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/503/msg_text",
+    "ja": "「白鯨に」",
+    "en": "“To the White Whale.”"
+  },
+  {
+    "id": "section/1004/line/504/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/504/msg_text",
+    "ja": "なんじゃと？　もういっぺん言うてみい",
+    "en": "What was that? Say it again."
+  },
+  {
+    "id": "section/1004/line/505/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/505/msg_text",
+    "ja": "悪い、えっと「釣り針」だっけ？",
+    "en": "Sorry, uh, was it “a fishhook”?"
+  },
+  {
+    "id": "section/1004/line/506/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/506/msg_text",
+    "ja": "お前さん、ふざけとるんじゃなかろうな？",
+    "en": "You’re not playing games with me, are you?"
+  },
+  {
+    "id": "section/1004/line/507/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/507/msg_text",
+    "ja": "ち、違うって。\nえ、ええと「くそったれ」だよな？",
+    "en": "N-no! Uh, let’s see, it’s “damn it,” right?"
+  },
+  {
+    "id": "section/1004/line/508/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/508/msg_text",
+    "ja": "……なんじゃ？\n合言葉を知っとるのに見ない顔じゃな",
+    "en": "…What’s this? You know the password, but I’ve never seen you before."
+  },
+  {
+    "id": "section/1004/line/509/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/509/msg_text",
+    "ja": "よう、爺さん。\nちょっと上がらせてもらうぜ",
+    "en": "Hey, old man. Mind if we come in?"
+  },
+  {
+    "id": "section/1004/line/510/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/510/msg_text",
+    "ja": "ええい、待たんか。\nお前さん、いったい何者じゃ？",
+    "en": "Whoa, hold on. Who exactly are you?"
+  },
+  {
+    "id": "section/1004/line/511/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/511/msg_text",
+    "ja": "名乗るほどのものじゃねぇよ。\nだが心配すんな、取引にきただけだ",
+    "en": "Nobody worth naming. Don’t worry, though. I just came to make a deal."
+  },
+  {
+    "id": "section/1004/line/512/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/512/msg_text",
+    "ja": "ふむ……取引、か。\nいささか怪しい風体じゃが……。\nまぁ、いいじゃろう。入れ",
+    "en": "Hmm… A deal, eh? A rather suspicious-looking pair, but… Ah, very well. Come in."
+  },
+  {
+    "id": "section/1004/line/513/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/513/msg_text",
+    "ja": "恩に着るぜ。\nほら、いくぞ、ユーリ",
+    "en": "I owe you one. Come on, Juli."
+  },
+  {
+    "id": "section/1004/line/514/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/514/msg_text",
+    "ja": "ああ、わかった。\nすまないな、ご老人",
+    "en": "Very well. Forgive the intrusion, sir."
+  },
+  {
+    "id": "section/1004/line/515/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/515/msg_text",
+    "ja": "……妙な連中じゃな",
+    "en": "…What a strange pair."
+  },
+  {
+    "id": "section/1004/line/516/msg_text",
+    "ja": "――盗品蔵・昼",
+    "en": "The Loot House — Day"
+  },
+  {
+    "id": "section/1004/line/517/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/517/msg_text",
+    "ja": "お前さん、新顔じゃろう。\nどこでここの合言葉を聞いたんじゃ",
+    "en": "You’re new here, aren’t you? Where’d you learn the password?"
+  },
+  {
+    "id": "section/1004/line/518/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/518/msg_text",
+    "ja": "蛇の道は蛇っつーか\nそこは企業秘密ってことにしといてくれ。\nそれより、取引の話がしたい",
+    "en": "Takes a snake to know a snake, or… Let’s just call it a trade secret. Anyway, I wanna talk business."
+  },
+  {
+    "id": "section/1004/line/519/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/519/msg_text",
+    "ja": "ずいぶんと前のめりにくるもんじゃのう",
+    "en": "In an awful hurry to get your way, aren’t you?"
+  },
+  {
+    "id": "section/1004/line/519/option/0/msg_quote",
+    "ja": "ところで爺さん、\nフェルトはまだきてないのか？",
+    "en": "By the way, old man, has Felt been by yet?"
+  },
+  {
+    "id": "section/1004/line/519/option/0/msg_quote_subject",
+    "ja": "フェルトの来訪",
+    "en": "Ask whether Felt’s arrived"
+  },
+  {
+    "id": "section/1004/line/519/option/1/msg_quote",
+    "ja": "そうだ、爺さん。確認なんだが、\n銀髪の美少女、見てねぇよな？",
+    "en": "Oh, and just to check, old man, you haven’t seen a beautiful silver-haired girl, have you?"
+  },
+  {
+    "id": "section/1004/line/519/option/1/msg_quote_subject",
+    "ja": "女の子について",
+    "en": "Ask about the girl"
+  },
+  {
+    "id": "section/1004/line/520/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/520/msg_text",
+    "ja": "フェルトの知り合いじゃったか。\n今日はまだきておらん",
+    "en": "Oh, you know Felt. She hasn’t come in today."
+  },
+  {
+    "id": "section/1004/line/521/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/521/msg_text",
+    "ja": "状況は前と変わらずか。\n今度こそちゃんと手を打たねぇとな",
+    "en": "Same as before, then. This time I need to make sure I do something about it."
+  },
+  {
+    "id": "section/1004/line/522/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/522/msg_text",
+    "ja": "独り言が多い奴じゃの……。\nそしてそっちの若造は無口ときておる。\n何者じゃ？",
+    "en": "You talk to yourself an awful lot… And that young fellow won’t say a word. Who is he?"
+  },
+  {
+    "id": "section/1004/line/522/option/0/msg_quote",
+    "ja": "護衛だよ、護衛。わかるだろ？\n腕の立つ奴が必要だったんだ",
+    "en": "He’s my escort. You know, an escort. I needed a guy who could handle himself."
+  },
+  {
+    "id": "section/1004/line/522/option/0/msg_quote_subject",
+    "ja": "護衛だ",
+    "en": "Say he’s your escort"
+  },
+  {
+    "id": "section/1004/line/522/option/1/msg_quote",
+    "ja": "俺の兄貴だよ。\n変な服装でわかるだろ？",
+    "en": "He’s my big brother. Can’t you tell from the weird clothes?"
+  },
+  {
+    "id": "section/1004/line/522/option/1/msg_quote_subject",
+    "ja": "兄弟だ",
+    "en": "Say he’s your brother"
+  },
+  {
+    "id": "section/1004/line/523/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/523/msg_text",
+    "ja": "まあ、そのようなものだ。\nいないものとして扱ってくれればいい",
+    "en": "Something along those lines. Please feel free to act as though I’m not here."
+  },
+  {
+    "id": "section/1004/line/524/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/524/msg_text",
+    "ja": "お前さんら、どうにも怪しいのう……\nその袋の中身も得体が知れんが……ん？\nこりゃ食い物か？",
+    "en": "There’s something awfully suspicious about you two… I can’t make out what’s in that bag, either… Hm? Is this food?"
+  },
+  {
+    "id": "section/1004/line/525/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/525/msg_text",
+    "ja": "おっと、今度はタダじゃ食わせねぇぞ。\n今となっちゃこのコンポタ\n俺の最後の地元の味なんだからな",
+    "en": "Whoa there, you’re not eating it for free this time! At this point that corn potage is my last taste of home."
+  },
+  {
+    "id": "section/1004/line/526/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/526/msg_text",
+    "ja": "なんじゃ、ケチくさい。\nそれで、結局、何の取引が目的なんじゃ",
+    "en": "What a miser. So what is this deal you want to make, anyway?"
+  },
+  {
+    "id": "section/1004/line/527/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/527/msg_text",
+    "ja": "その話をする前に、\n一つ確認しておきたいんだが",
+    "en": "Before we get into that, there’s one thing I need to clear up."
+  },
+  {
+    "id": "section/1004/line/527/option/0/msg_quote",
+    "ja": "この取引なんだが、\nあまり時間をかけたくないんだ。\nなんで、パパっと話を進めたいんだよ",
+    "en": "I don’t wanna spend too much time on this deal. So I’d like to get right down to it."
+  },
+  {
+    "id": "section/1004/line/527/option/0/msg_quote_subject",
+    "ja": "時間のこと",
+    "en": "Talk about timing"
+  },
+  {
+    "id": "section/1004/line/527/option/1/msg_quote",
+    "ja": "この取引が済んだら、\nすぐにここを離れた方がいい。\nとんでもなくヤバい奴がくるんだ",
+    "en": "After we finish the deal, you need to get out of here right away. Someone seriously dangerous is coming."
+  },
+  {
+    "id": "section/1004/line/527/option/1/msg_quote_subject",
+    "ja": "取引後のこと",
+    "en": "Talk about what comes after"
+  },
+  {
+    "id": "section/1004/line/528/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/528/msg_text",
+    "ja": "今の段階でそんな約束なぞできん。\n早く話を進めたいなら、\nそれこそとっとと本題に入ることじゃな",
+    "en": "I can’t promise anything at this point. If you want things to go quickly, you’d best get to the point."
+  },
+  {
+    "id": "section/1004/line/529/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/529/msg_text",
+    "ja": "予想通りの反応だな……。\nまぁ、そりゃそうか",
+    "en": "About the reaction I expected… Well, of course."
+  },
+  {
+    "id": "section/1004/line/582/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/582/msg_text",
+    "ja": "ここは儂の仕事場じゃぞ。\nはいそうですかと簡単に離れられるものか。\n危ない客にも慣れておるしな",
+    "en": "This is my place of business. You expect me to just up and leave because you say so? I’m used to dangerous customers, besides."
+  },
+  {
+    "id": "section/1004/line/583/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/583/msg_text",
+    "ja": "服装は関係ないし、兄弟でもない。\n私の弟はもっと利発で、美形だ。\n私のことは護衛と思ってくれたらいい",
+    "en": "The clothes have nothing to do with it, and we aren’t brothers. My brother is cleverer and better-looking. Think of me as his escort."
+  },
+  {
+    "id": "section/1004/line/584/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/584/msg_text",
+    "ja": "銀髪……？\nそんな悪目立ちするもんは見とらんぞ",
+    "en": "Silver hair…? No, I haven’t seen anyone who’d stick out like that."
+  },
+  {
+    "id": "section/1004/scene/52/name",
+    "ja": "生きていた蔵主",
+    "en": "The Shopkeeper Lives"
+  },
+  {
+    "id": "section/1004/scene/52/route",
+    "ja": "本編：ユリウスVer.",
+    "en": "Main Story: Julius Version"
+  }
+]

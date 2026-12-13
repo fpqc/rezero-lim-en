@@ -1,0 +1,272 @@
+[
+  {
+    "id": "section/1010/line/157/msg_text",
+    "ja": "――事件対応といえば交番。現代の常識を念\n頭に置いて、衛兵に話を聞きにいこうと詰所\nを訪れたスバルだったが……",
+    "en": "Back home, you’d report a crime at a police box. With that in mind, Subaru visits a guard station to make inquiries…"
+  },
+  {
+    "id": "section/1010/line/158/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/158/msg_text",
+    "ja": "あのー、すいません。\n泥棒にあったんですけど、\n盗まれた物とか届けられてません？",
+    "en": "Um, excuse me. There’s been a theft. Has anybody turned in anything stolen?"
+  },
+  {
+    "id": "section/1010/line/159/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/1010/line/159/msg_text",
+    "ja": "だしぬけに大雑把な質問だな……。\nその、盗まれた物とやらは\nどこで盗まれたなんなんだ？",
+    "en": "That’s a rather vague question to spring on a man… What exactly was stolen, and where?"
+  },
+  {
+    "id": "section/1010/line/159/option/0/msg_quote",
+    "ja": "えっと……いわゆる大事な物というか、\n捨てたらイベントが詰むヤツというか、\n盗まれた場所は大通りのはずで……",
+    "en": "Um… It’s what you’d call a key item. The kind where you ditch it and you can’t finish the quest. It should’ve been taken on the main street…"
+  },
+  {
+    "id": "section/1010/line/159/option/0/msg_quote_subject",
+    "ja": "なるべく詳しく",
+    "en": "Go into detail"
+  },
+  {
+    "id": "section/1010/line/159/option/1/msg_quote",
+    "ja": "ほら、アレだよアレ！\nキラキラしてて、大事そうなヤツ！",
+    "en": "You know, the thing! The thing! All shiny and important-looking!"
+  },
+  {
+    "id": "section/1010/line/159/option/1/msg_quote_subject",
+    "ja": "フィーリングで",
+    "en": "Go by feel"
+  },
+  {
+    "id": "section/1010/line/160/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/1010/line/160/msg_text",
+    "ja": "うーん、何を言っているのか……。\nもっと具体的な話をしてくれ",
+    "en": "I’m not sure I follow… You’ll have to be more specific."
+  },
+  {
+    "id": "section/1010/line/161/msg_character",
+    "ja": "紫髪の騎士",
+    "en": "Purple-Haired Knight"
+  },
+  {
+    "id": "section/1010/line/161/msg_text",
+    "ja": "どうした、何かあったのかな？",
+    "en": "Is something the matter? What happened?"
+  },
+  {
+    "id": "section/1010/line/162/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/162/msg_text",
+    "ja": "ん？　誰だ？",
+    "en": "Hm? Who’s that?"
+  },
+  {
+    "id": "section/1010/line/163/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/1010/line/163/msg_text",
+    "ja": "あっ、ユリウス殿！\nいえ、騎士殿のお手を\n煩わせることでは……！",
+    "en": "Ah, Sir Julius! No, sir, this is hardly a matter to trouble a knight with…!"
+  },
+  {
+    "id": "section/1010/line/164/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1010/line/164/msg_text",
+    "ja": "困っている市民に手を差し伸べるのに、\n身分はさほど関係ないよ",
+    "en": "Rank has little bearing on extending a hand to a citizen in need."
+  },
+  {
+    "id": "section/1010/line/165/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/165/msg_text",
+    "ja": "うおっ、イケメンがきた……！",
+    "en": "Whoa. Enter Mr. Handsome…!"
+  },
+  {
+    "id": "section/1010/line/166/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1010/line/166/msg_text",
+    "ja": "漏れ聞こえた話によると、どうやら\n何か探しているようだが？",
+    "en": "From what I happened to overhear, you seem to be looking for something?"
+  },
+  {
+    "id": "section/1010/line/166/option/0/msg_quote",
+    "ja": "ああ、大事な物が盗まれたんだ。\nここは詰所って話だし、\n押収品があるなら見せてほしいんだよ",
+    "en": "Yeah, something important got stolen. They said this was a guard station, so if you’ve seized any goods, I’d like to take a look."
+  },
+  {
+    "id": "section/1010/line/166/option/0/msg_quote_subject",
+    "ja": "見せてほしい",
+    "en": "Ask to see the goods"
+  },
+  {
+    "id": "section/1010/line/166/option/1/msg_quote",
+    "ja": "衛兵なら市民の味方だろ？\n実は大事な物を取り戻したいんだ。\n協力してくれないか？",
+    "en": "The guards look out for the people, right? I need to get something important back. Can you help me out?"
+  },
+  {
+    "id": "section/1010/line/166/option/1/msg_quote_subject",
+    "ja": "協力が欲しい",
+    "en": "Ask for help"
+  },
+  {
+    "id": "section/1010/line/167/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1010/line/167/msg_text",
+    "ja": "なるほど。だが、その大事な物が、\n何かはっきりしない状況では……",
+    "en": "I see. But without knowing precisely what this important object is…"
+  },
+  {
+    "id": "section/1010/line/168/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1010/line/168/msg_text",
+    "ja": "とにかく、\n目的の品の名前や特徴も言えないようでは\n協力したくとも難しい",
+    "en": "In any case, if you can give us neither a name nor a description, it will be difficult to help, much as we might wish to."
+  },
+  {
+    "id": "section/1010/line/169/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/169/msg_text",
+    "ja": "そう言われると弱いんだが、\n困ってるのは本当なんだよ。\nなんとか、頼みを聞いてもらえねぇか？",
+    "en": "Can’t really argue with that, but I really am in a bind. Isn’t there some way you could help me out?"
+  },
+  {
+    "id": "section/1010/line/170/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1010/line/170/msg_text",
+    "ja": "どうやら言葉に嘘はないようだが、\n正式に対応するには相応の手続きが\n必要なんだ。やはり、協力はできない",
+    "en": "You seem to be telling the truth. Still, to act in an official capacity, we must follow the proper procedures. I’m afraid we cannot assist you."
+  },
+  {
+    "id": "section/1010/line/170/option/0/msg_quote",
+    "ja": "ま、普通そうなるよな……\n時間取らせて悪かったよ",
+    "en": "Well, I guess that’s how it usually goes… Sorry to take up your time."
+  },
+  {
+    "id": "section/1010/line/170/option/0/msg_quote_subject",
+    "ja": "取り下げる",
+    "en": "Withdraw the request"
+  },
+  {
+    "id": "section/1010/line/170/option/1/msg_quote",
+    "ja": "正直、食い下がりたいとこだけど、\nそっちの都合もわかる話だ。\n時間取らせて悪かったな",
+    "en": "Honestly, I’d like to keep pushing, but I get where you’re coming from. Sorry I took up your time."
+  },
+  {
+    "id": "section/1010/line/170/option/1/msg_quote_subject",
+    "ja": "引き下がる",
+    "en": "Back down"
+  },
+  {
+    "id": "section/1010/line/171/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1010/line/171/msg_text",
+    "ja": "すまないが、それで納得してもらえると\n助かる。我々にできることがあれば、\n協力は惜しまないつもりだ",
+    "en": "My apologies. I appreciate your understanding. If there is anything within our power to do, we will gladly help."
+  },
+  {
+    "id": "section/1010/line/172/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/172/msg_text",
+    "ja": "ま、ダメ元ってとこだったし、\nさっさとサテラのとこ戻るか",
+    "en": "Well, it was a long shot anyway. Better hurry back to Satella."
+  },
+  {
+    "id": "section/1010/line/173/msg_text",
+    "ja": "第1章「路地裏での邂逅」の鍵を入手",
+    "en": "Obtained the key to Chapter 1, “Encounter in the Alley.”"
+  },
+  {
+    "id": "section/1010/line/217/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1010/line/217/msg_text",
+    "ja": "今回は残念だったが、これに懲りず、\n頼ってくれるとありがたい。\n次はきっと、君の力になろう",
+    "en": "I regret how things turned out this time, but I hope you will still feel free to call on us. Next time, I trust I can be of service."
+  },
+  {
+    "id": "section/1010/line/218/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1010/line/218/msg_text",
+    "ja": "申し訳ないが、みだりに押収品を\n見せるわけにはいかないんだ",
+    "en": "I’m sorry, but we cannot show confiscated property to just anyone."
+  },
+  {
+    "id": "section/1010/line/219/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/219/msg_text",
+    "ja": "ん？　誰だ？",
+    "en": "Hm? Who’s that?"
+  },
+  {
+    "id": "section/1010/line/220/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/1010/line/220/msg_text",
+    "ja": "それだけではな……。\nどんな形をしているか、わからないのか？",
+    "en": "That’s not much to go on… Don’t you know what shape it is?"
+  },
+  {
+    "id": "section/1010/scene/19/name",
+    "ja": "おまわりさんに相談[♪]",
+    "en": "Ask a Policeman[♪]"
+  },
+  {
+    "id": "section/1010/scene/19/route",
+    "ja": "本編：ユリウスVer.",
+    "en": "Main Story: Julius Version"
+  }
+]

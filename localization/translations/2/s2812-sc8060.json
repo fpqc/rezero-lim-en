@@ -1,0 +1,402 @@
+[
+  {
+    "id": "section/2812/line/177/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2812/line/177/msg_text",
+    "ja": "だから秘密なの。\nいい？　誰にも言っちゃダメだからね",
+    "en": "That’s why it’s a secret. You have to promise not to tell anyone, okay?"
+  },
+  {
+    "id": "section/2812/line/178/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/178/msg_text",
+    "ja": "お、おう……",
+    "en": "Y-yeah…"
+  },
+  {
+    "id": "section/2812/line/179/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2812/line/179/msg_text",
+    "ja": "スバル、口が軽そうだから\nちょっと心配だな……",
+    "en": "You don’t look like you’re very good at keeping secrets, Subaru…"
+  },
+  {
+    "id": "section/2812/line/31/msg_text",
+    "ja": "――セラに花嫁衣装を贈りたいというペトラ\nに賛同したスバルは、畑仕事をするかたわ\nら、ペトラと共に花嫁衣装の相談を始める。",
+    "en": "Subaru agrees to help Petra give Sera a wedding dress. When he’s done working in the fields, they start planning it together."
+  },
+  {
+    "id": "section/2812/line/32/msg_text",
+    "ja": "――スバルの家・昼",
+    "en": "—Subaru’s house, daytime"
+  },
+  {
+    "id": "section/2812/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/33/msg_text",
+    "ja": "ふぅ……畑仕事はやっぱハードだな……\n半日で足腰ガクガクだぜ……",
+    "en": "Whew… Farm work really is brutal. Half a day and my legs are already shaking…"
+  },
+  {
+    "id": "section/2812/line/34/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2812/line/34/msg_text",
+    "ja": "おつかれさまスバル。\nえっと……大丈夫？",
+    "en": "Thanks for all your hard work, Subaru. Um… are you okay?"
+  },
+  {
+    "id": "section/2812/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/35/msg_text",
+    "ja": "ああ、走り回ったりするわけじゃねぇし、\n平気だよ。それよりも、それが例の\n花嫁衣装か？",
+    "en": "Yeah, it’s not like I have to run around anymore. I’m fine. More importantly, is that the dress?"
+  },
+  {
+    "id": "section/2812/line/36/msg_text",
+    "ja": "スバルの目の前には、ペトラが持ってきた\nアーラム村に伝わる花嫁衣装がある。",
+    "en": "Petra had brought him the wedding dress passed down in Arlam Village."
+  },
+  {
+    "id": "section/2812/line/37/msg_text",
+    "ja": "糸のほつれなどはなく、ものはしっかり\nしているようだが、飾りは少なく、\nいささかくたびれている印象を受けた。",
+    "en": "There were no loose threads, and it looked sturdily made. It had little decoration, though, and looked rather worn."
+  },
+  {
+    "id": "section/2812/line/38/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2812/line/38/msg_text",
+    "ja": "うん。ここにあることは、秘密ね",
+    "en": "Yes. It’s a secret that it’s here, okay?"
+  },
+  {
+    "id": "section/2812/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/39/msg_text",
+    "ja": "こっそり持ち出したのか……",
+    "en": "You sneaked it out, huh…"
+  },
+  {
+    "id": "section/2812/line/39/option/0/msg_quote",
+    "ja": "ペトラも意外にやんちゃなところが、\nあるんだな",
+    "en": "Who knew you had a mischievous streak, Petra?"
+  },
+  {
+    "id": "section/2812/line/39/option/0/msg_quote_subject",
+    "ja": "からかう",
+    "en": "Tease her"
+  },
+  {
+    "id": "section/2812/line/39/option/1/msg_quote",
+    "ja": "大丈夫か？\n村共用の花嫁衣装なんだろう？",
+    "en": "Is that okay? The whole village shares this wedding dress, right?"
+  },
+  {
+    "id": "section/2812/line/39/option/1/msg_quote_subject",
+    "ja": "心配する",
+    "en": "Voice a concern"
+  },
+  {
+    "id": "section/2812/line/40/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2812/line/40/msg_text",
+    "ja": "ちょ、ちょっとだけで、\nすぐに返すから",
+    "en": "I-it’s only for a little while. I’ll put it back soon."
+  },
+  {
+    "id": "section/2812/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/41/msg_text",
+    "ja": "（こいつは、並々ならぬ思い入れのある\n　一大プロジェクトっぽいな……）",
+    "en": "(This is a big project, and she’s put a lot of heart into it…)"
+  },
+  {
+    "id": "section/2812/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/42/msg_text",
+    "ja": "（勝手に衣装に手を入れるのはまずい\n　と思うけど、かといってペトラの気持ちも\n　大事にしてやりたい……）",
+    "en": "(We shouldn’t alter the dress without permission, but I don’t want to brush off how Petra feels, either…)"
+  },
+  {
+    "id": "section/2812/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/43/msg_text",
+    "ja": "（ここは俺がうまく架け橋に\n　なってやるか！）",
+    "en": "(Guess it’s up to me to smooth things over!)"
+  },
+  {
+    "id": "section/2812/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/44/msg_text",
+    "ja": "仕立て直すって言ってたけど、\nペトラにはどんな風にしたいとかあるのか？",
+    "en": "You said you wanted to remake it. What do you want it to look like?"
+  },
+  {
+    "id": "section/2812/line/45/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2812/line/45/msg_text",
+    "ja": "えっと、できたらこんな風に……",
+    "en": "Um, something like this, if we can…"
+  },
+  {
+    "id": "section/2812/line/46/msg_text",
+    "ja": "ペトラは絵に描いてきた花嫁衣装の\n完成予想図をスバルに見せた。",
+    "en": "Petra showed Subaru a drawing of how she imagined the finished dress."
+  },
+  {
+    "id": "section/2812/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/47/msg_text",
+    "ja": "お、絵を描いてあったのか。\n可愛いじゃん、才能あるぜ",
+    "en": "Oh, you drew it out! That’s cute. You’ve got talent."
+  },
+  {
+    "id": "section/2812/line/48/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2812/line/48/msg_text",
+    "ja": "えへへへ……。\nでも、できるかな？",
+    "en": "Hee hee… Can we really do it, though?"
+  },
+  {
+    "id": "section/2812/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/49/msg_text",
+    "ja": "ペトラの描いた絵と全く同じにって\nわけにはいかないが、近い感じなら\n何とかなるんじゃねぇかな",
+    "en": "We can’t make it look exactly like your drawing, but we can probably get pretty close."
+  },
+  {
+    "id": "section/2812/line/50/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2812/line/50/msg_text",
+    "ja": "ホント！？",
+    "en": "Really?!"
+  },
+  {
+    "id": "section/2812/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/51/msg_text",
+    "ja": "あぁ。ただ、所々作り替えたり、\n足したりすることになるから、\n新しい生地が必要だな",
+    "en": "Yeah. We’ll need new fabric to redo some parts and add others."
+  },
+  {
+    "id": "section/2812/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/52/msg_text",
+    "ja": "流石にこの花嫁衣装だけってなると……",
+    "en": "If all we have is this dress, then…"
+  },
+  {
+    "id": "section/2812/line/53/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2812/line/53/msg_text",
+    "ja": "やっぱり、難しいよね",
+    "en": "I thought it might be hard."
+  },
+  {
+    "id": "section/2812/line/54/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2812/line/54/msg_text",
+    "ja": "光沢のあるルシルク布を\nたくさん使って、襞を作れたらなって、\n思ってたんだけど",
+    "en": "I was hoping to make lots of folds with some shiny lusilk fabric."
+  },
+  {
+    "id": "section/2812/line/55/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2812/line/55/msg_text",
+    "ja": "そもそも、ルシルク布を扱うようなお店は、\n村にないし……",
+    "en": "But there aren’t even any shops in the village that sell lusilk…"
+  },
+  {
+    "id": "section/2812/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/56/msg_text",
+    "ja": "他に町とかは？",
+    "en": "What about another town?"
+  },
+  {
+    "id": "section/2812/line/57/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2812/line/57/msg_text",
+    "ja": "だめ。\n王都までいかないと手に入らないと思う",
+    "en": "No. I think we’d have to go all the way to the Royal Capital to get it."
+  },
+  {
+    "id": "section/2812/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/58/msg_text",
+    "ja": "王都かぁ……。\nこっからだとどんくらいあるんだ？",
+    "en": "The Royal Capital, huh… How far is that from here?"
+  },
+  {
+    "id": "section/2812/line/59/msg_text",
+    "ja": "スバルとペトラがどうしたものかと\n頭をひねっていると外の方から、\n人の声が聞こえてきた。",
+    "en": "As Subaru and Petra tried to think of a solution, they heard voices outside."
+  },
+  {
+    "id": "section/2812/line/60/msg_character",
+    "ja": "村人",
+    "en": "Villager"
+  },
+  {
+    "id": "section/2812/line/60/msg_text",
+    "ja": "おい！　早く行こうぜ！",
+    "en": "Hey! Come on, let’s go!"
+  },
+  {
+    "id": "section/2812/line/61/msg_character",
+    "ja": "村人",
+    "en": "Villager"
+  },
+  {
+    "id": "section/2812/line/61/msg_text",
+    "ja": "そんな急ぐなって！",
+    "en": "There’s no need to rush!"
+  },
+  {
+    "id": "section/2812/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/62/msg_text",
+    "ja": "ん？　なんだ、外が騒がしいな",
+    "en": "Hm? What’s all the noise out there?"
+  },
+  {
+    "id": "section/2812/line/63/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2812/line/63/msg_text",
+    "ja": "あ！　そういえば、今日は行商人が\nくる日だって、お母さんが言ってた",
+    "en": "Oh! Mom said the traveling merchants were coming today!"
+  },
+  {
+    "id": "section/2812/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/64/msg_text",
+    "ja": "ナイスタイミング！\n渡りに船じゃねぇか！",
+    "en": "Perfect timing! Just when we needed them!"
+  },
+  {
+    "id": "section/2812/line/65/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2812/line/65/msg_text",
+    "ja": "でも、ルシルク布みたいな高級品、\nあるかな？",
+    "en": "Do you think they’ll have anything as fancy as lusilk?"
+  },
+  {
+    "id": "section/2812/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2812/line/66/msg_text",
+    "ja": "たまたま仕入れてるかもしれないだろ。\n駄目で元々、いってみようぜ",
+    "en": "They might just have picked some up. We’ve got nothing to lose. Let’s go take a look."
+  },
+  {
+    "id": "section/2812/line/67/msg_character",
+    "ja": "ペトラ",
+    "en": "Petra"
+  },
+  {
+    "id": "section/2812/line/67/msg_text",
+    "ja": "そうだね",
+    "en": "Okay."
+  },
+  {
+    "id": "section/2812/scene/8060/name",
+    "ja": "花嫁衣装に足りないもの",
+    "en": "What the Wedding Dress Needs"
+  },
+  {
+    "id": "section/2812/scene/8060/route",
+    "ja": "IFルート：ペトラ",
+    "en": "IF Route: Petra"
+  }
+]

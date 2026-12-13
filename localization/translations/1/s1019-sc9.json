@@ -1,0 +1,432 @@
+[
+  {
+    "id": "section/1019/line/115/msg_text",
+    "ja": "――徽章を盗んだ相手を探して町を歩き回る\nスバルと銀髪の少女。だが手掛かりは得られ\nず、体力だけでなく精神的にも疲れ果て……",
+    "en": "Subaru and the silver-haired girl scour the city for the insignia thief. With no leads, they’re worn out in body and spirit…"
+  },
+  {
+    "id": "section/1019/line/116/msg_text",
+    "ja": "――王都の大通り・昼",
+    "en": "Royal Capital, Main Street — Day"
+  },
+  {
+    "id": "section/1019/line/117/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/117/msg_text",
+    "ja": "さっきはでかい口叩いちまったけど、\nこの街って探し物するには広すぎねぇ？",
+    "en": "I know I talked a big game earlier, but isn’t this city kinda huge for a lost-and-found search?"
+  },
+  {
+    "id": "section/1019/line/118/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/118/msg_text",
+    "ja": "だって、ここはルグニカ王国の王都だもの。\n大きくて人もたくさんなのは当然でしょ？",
+    "en": "Well, it’s the royal capital of the Kingdom of Lugunica. Of course it’s big and full of people."
+  },
+  {
+    "id": "section/1019/line/119/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/119/msg_text",
+    "ja": "……あ、まさか、\nここがどこかも知らなかったの？\nええと……",
+    "en": "…Oh. Don’t tell me you didn’t even know where you were? Um…"
+  },
+  {
+    "id": "section/1019/line/120/msg_character",
+    "ja": "喋る小猫",
+    "en": "Talking Kitten"
+  },
+  {
+    "id": "section/1019/line/120/msg_text",
+    "ja": "そういえば、\nお互いまだ名前も聞いてないよね。\n自己紹介、しておく？",
+    "en": "Come to think of it, we haven’t even asked each other’s names yet. How about introductions?"
+  },
+  {
+    "id": "section/1019/line/121/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/121/msg_text",
+    "ja": "そういやそうだな。んじゃ、ここは\n俺から名乗らせていただこう！",
+    "en": "Hey, you’re right. In that case, allow me to go first!"
+  },
+  {
+    "id": "section/1019/line/122/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/122/msg_text",
+    "ja": "俺の名前はナツキ・スバル！\n無知蒙昧にして天下不滅の無一文！\nよろしく！",
+    "en": "The name’s Subaru Natsuki! Woefully ignorant and eternally, indestructibly penniless! Nice to meet you!"
+  },
+  {
+    "id": "section/1019/line/123/msg_character",
+    "ja": "喋る小猫",
+    "en": "Talking Kitten"
+  },
+  {
+    "id": "section/1019/line/123/msg_text",
+    "ja": "それだけ聞くともう絶体絶命だよね。\nうん、そしてボクはパック。よろしくー",
+    "en": "From that introduction alone, I’d say things look pretty hopeless for you. Well, I’m Puck. Nice to meet you!"
+  },
+  {
+    "id": "section/1019/line/124/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/124/msg_text",
+    "ja": "精霊とこんなに気軽に接する人なんて\nホントに珍しい。珍しいって言ったら\n名前もだけど、黒い髪と黒い瞳も……",
+    "en": "It’s really unusual to meet someone so at ease with a spirit. Then again, your name’s unusual too, and your black hair and eyes…"
+  },
+  {
+    "id": "section/1019/line/125/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/125/msg_text",
+    "ja": "それに、服も見たことない形だけど\n作りは立派だし……。\nあなた、どこからきたの？",
+    "en": "And I’ve never seen clothes cut like yours, but they’re beautifully made… Where are you from?"
+  },
+  {
+    "id": "section/1019/line/125/option/0/msg_quote",
+    "ja": "パターンからすると、\n東の小っさい島国だな",
+    "en": "If we’re going by the usual pattern, a tiny island nation to the east."
+  },
+  {
+    "id": "section/1019/line/125/option/0/msg_quote_subject",
+    "ja": "お約束で答える",
+    "en": "Give the stock answer"
+  },
+  {
+    "id": "section/1019/line/125/option/1/msg_quote",
+    "ja": "旅人でさ、たまたま\nここに着いたっていうか",
+    "en": "I’m a traveler. I just… kinda wound up here, I guess."
+  },
+  {
+    "id": "section/1019/line/125/option/1/msg_quote_subject",
+    "ja": "率直に答える",
+    "en": "Give a straight answer"
+  },
+  {
+    "id": "section/1019/line/126/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/126/msg_text",
+    "ja": "やっぱり、旅人だったのね。\nそれにしても……",
+    "en": "So you are a traveler. Even so…"
+  },
+  {
+    "id": "section/1019/line/127/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/127/msg_text",
+    "ja": "今、自分のいる場所がわかってなくて、\nお金も持ってなくて、字が読めなくて\n頼れる人もいない",
+    "en": "You don’t know where you are, you have no money, you can’t read, and you have no one to turn to."
+  },
+  {
+    "id": "section/1019/line/128/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/128/msg_text",
+    "ja": "ひょっとして私より危ない立場なんじゃ……\nえっと、スバルって",
+    "en": "You might actually be in more trouble than I am… Um, Subaru?"
+  },
+  {
+    "id": "section/1019/line/129/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/129/msg_text",
+    "ja": "お？　おお、イエス、俺の名前",
+    "en": "Huh? Oh, yes! That’s my name!"
+  },
+  {
+    "id": "section/1019/line/130/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1019/line/130/msg_text",
+    "ja": "それはともかく、こうして見ると、\nスバルって結構体鍛えてるみたいだね",
+    "en": "Anyway, looking at you now, Subaru, I’d say you work out quite a bit."
+  },
+  {
+    "id": "section/1019/line/131/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/131/msg_text",
+    "ja": "でも、筋肉のつき方が\n仕事でついた感じじゃないわ。\nスバルってかなりいい家柄の出でしょう？",
+    "en": "But those aren’t the muscles you get from working for a living. You come from quite a good family, don’t you, Subaru?"
+  },
+  {
+    "id": "section/1019/line/132/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/132/msg_text",
+    "ja": "この指もそうだけど、すごーく綺麗。\n普通の暮らしをしてる人の手じゃないもの",
+    "en": "Your fingers, too. They’re so very lovely. These aren’t the hands of someone who lives an ordinary life."
+  },
+  {
+    "id": "section/1019/line/132/option/0/msg_quote",
+    "ja": "え、あう、ちょ……。\nそんなに触られるとドキドキしちゃう……",
+    "en": "Uh, ah, hang on… Keep touching me like that and my heart’s gonna pound right out of my chest…"
+  },
+  {
+    "id": "section/1019/line/132/option/0/msg_quote_subject",
+    "ja": "茶化して答える",
+    "en": "Make a joke"
+  },
+  {
+    "id": "section/1019/line/132/option/1/msg_quote",
+    "ja": "いや、俺はマジで普通の\n中流家庭出身だけど……",
+    "en": "No, seriously, I come from a totally ordinary middle-class family…"
+  },
+  {
+    "id": "section/1019/line/132/option/1/msg_quote_subject",
+    "ja": "謙遜して答える",
+    "en": "Answer modestly"
+  },
+  {
+    "id": "section/1019/line/133/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/133/msg_text",
+    "ja": "普通の、中流家庭……。\nホントに？　じゃあ、また見当違い……",
+    "en": "An ordinary middle-class family… Really? Then I’ve guessed wrong again…"
+  },
+  {
+    "id": "section/1019/line/134/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/134/msg_text",
+    "ja": "あ、落ち込まないで落ち込まないで。\n別に悪いこと言ったわけじゃねぇんだし",
+    "en": "Hey, don’t feel bad! Really, don’t. You didn’t say anything wrong."
+  },
+  {
+    "id": "section/1019/line/135/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/135/msg_text",
+    "ja": "そ、そういや、\n飼い猫の名前は聞いたけど、\n君の名前はまだ聞いてなかったな",
+    "en": "S-speaking of which, I got your pet cat’s name, but I still haven’t heard yours."
+  },
+  {
+    "id": "section/1019/line/136/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/136/msg_text",
+    "ja": "私の名前？",
+    "en": "My name?"
+  },
+  {
+    "id": "section/1019/line/137/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/137/msg_text",
+    "ja": "そう",
+    "en": "Yeah."
+  },
+  {
+    "id": "section/1019/line/138/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/138/msg_text",
+    "ja": "私は――",
+    "en": "I’m—"
+  },
+  {
+    "id": "section/1019/line/139/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/139/msg_text",
+    "ja": "――サテラ",
+    "en": "…Satella."
+  },
+  {
+    "id": "section/1019/line/140/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/140/msg_text",
+    "ja": "お？",
+    "en": "Oh?"
+  },
+  {
+    "id": "section/1019/line/141/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1019/line/141/msg_text",
+    "ja": "家名はないの。\nサテラと、そう呼ぶといいわ",
+    "en": "I have no family name. You can call me Satella."
+  },
+  {
+    "id": "section/1019/line/142/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/142/msg_text",
+    "ja": "そうか、サテラか。\n――うん！　いい名前だ！",
+    "en": "I see. Satella, huh? Yeah! That’s a nice name!"
+  },
+  {
+    "id": "section/1019/line/143/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1019/line/143/msg_text",
+    "ja": "え……？",
+    "en": "Huh…?"
+  },
+  {
+    "id": "section/1019/line/144/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/1019/line/144/msg_text",
+    "ja": "趣味が悪いよ……",
+    "en": "That’s in poor taste…"
+  },
+  {
+    "id": "section/1019/line/145/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/145/msg_text",
+    "ja": "どうかした？",
+    "en": "Something wrong?"
+  },
+  {
+    "id": "section/1019/line/146/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1019/line/146/msg_text",
+    "ja": "ううん、ちょっと……ビックリして",
+    "en": "No, it’s just… you surprised me."
+  },
+  {
+    "id": "section/1019/line/147/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/147/msg_text",
+    "ja": "え？\nビックリするようなこと言ったかな？",
+    "en": "Huh? Did I say something surprising?"
+  },
+  {
+    "id": "section/1019/line/148/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1019/line/148/msg_text",
+    "ja": "気にしなくて、大丈夫。\nその、大したことじゃないから",
+    "en": "It’s fine, don’t worry. It’s really nothing."
+  },
+  {
+    "id": "section/1019/line/150/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/150/msg_text",
+    "ja": "そっか……\nんじゃ、聞き込み再開しますか！",
+    "en": "Okay… Shall we get back to asking around, then?"
+  },
+  {
+    "id": "section/1019/line/151/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1019/line/151/msg_text",
+    "ja": "ええ、そうしましょう",
+    "en": "Yes, let’s."
+  },
+  {
+    "id": "section/1019/line/152/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/152/msg_text",
+    "ja": "――？\n手を触っただけで、変な子",
+    "en": "Hm? All I did was touch your hand. You’re a strange boy."
+  },
+  {
+    "id": "section/1019/line/153/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/153/msg_text",
+    "ja": "ルグニカは世界図で見て、\n一番東の国だから、\nこの国より東なんてないけど……",
+    "en": "If you look at a map, Lugunica’s the easternmost country in the world. There isn’t anything east of here…"
+  },
+  {
+    "id": "section/1019/line/154/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/154/msg_text",
+    "ja": "嘘、マジで！？\nじゃあ、ここが東の果て！？　ジパング！？",
+    "en": "No way, seriously?! Then THIS is the Far East?! Zipangu?!"
+  },
+  {
+    "id": "section/1019/scene/9/name",
+    "ja": "みんなで自己紹介？[♪]",
+    "en": "Introductions All Around?[♪]"
+  },
+  {
+    "id": "section/1019/scene/9/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

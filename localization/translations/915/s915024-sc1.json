@@ -1,0 +1,997 @@
+[
+  {
+    "id": "section/915024/line/1/msg_text",
+    "ja": "――そして甘味の祭典に向け、準備を進めて\nいくスバルたちの前に現れたのは……",
+    "en": "As Subaru and the others make ready for the Sweets Festival, a newcomer appears..."
+  },
+  {
+    "id": "section/915024/line/10/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/10/msg_text",
+    "ja": "甘味職人は停滞を恐れる生き物だ。\n意欲的に甘味を作っていれば\nそういうこともあるだろう",
+    "en": "Confectioners are creatures who fear standing still. If you're making something ambitious, these things can happen."
+  },
+  {
+    "id": "section/915024/line/10198/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/10198/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/915024/line/11/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/11/msg_text",
+    "ja": "ありえてたまるか、あんな事態！\nサワーズ、お前もそう思うだろう！？",
+    "en": "They can't possibly happen! Surely you agree with me, Sours?!"
+  },
+  {
+    "id": "section/915024/line/12/msg_character",
+    "ja": "サワーズ",
+    "en": "Sours"
+  },
+  {
+    "id": "section/915024/line/12/msg_text",
+    "ja": "古来、甘味は爆発だと言う人もいます。\n特におかしくないのでは？",
+    "en": "Some have said for generations that sweets are all about explosions. Is it particularly strange?"
+  },
+  {
+    "id": "section/915024/line/13/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/13/msg_text",
+    "ja": "物理的に爆発したと言っておるだろう！",
+    "en": "I'm telling you it literally exploded!"
+  },
+  {
+    "id": "section/915024/line/14/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/14/msg_text",
+    "ja": "……コホン、そんなことはどうでもよい。\nワシが厨房にきた意味はわかるだろう",
+    "en": "Ahem. Never mind that. You know why I've come to the kitchen."
+  },
+  {
+    "id": "section/915024/line/15/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/15/msg_text",
+    "ja": "――首尾はどうだ。\n祭典には間に合うのだろうな？",
+    "en": "How's it coming along? You'll be ready for the festival, I trust?"
+  },
+  {
+    "id": "section/915024/line/16/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/16/msg_text",
+    "ja": "問題ない、順調だ。\nこの辺りで採れる食材も、よく馴染む",
+    "en": "No trouble. It's going well. The local ingredients work quite nicely, too."
+  },
+  {
+    "id": "section/915024/line/17/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/17/msg_text",
+    "ja": "そうか、何よりだ。\n開催権を横取りされ、\nどうなるかと思っていたところだ",
+    "en": "Good. I was concerned after someone snatched the hosting rights out from under us."
+  },
+  {
+    "id": "section/915024/line/18/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/18/msg_text",
+    "ja": "忌々しいのはホーシン商会よ。\nいきなり首を突っ込んできて、\nルグニカ王国で祭典を開くなど――",
+    "en": "It's the blasted Hoshin Company. Barging in out of nowhere and putting on the festival in the Kingdom of Lugunica of all places..."
+  },
+  {
+    "id": "section/915024/line/19/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/19/msg_text",
+    "ja": "俺には関係のないことだ。\nどこであろうと、作る物は変わらん",
+    "en": "It makes no difference to me. Wherever I go, I make the same things."
+  },
+  {
+    "id": "section/915024/line/2/msg_text",
+    "ja": "――ビターの屋敷・昼",
+    "en": "Bitter's mansion, daytime"
+  },
+  {
+    "id": "section/915024/line/20/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/20/msg_text",
+    "ja": "ガハハ、心強いではないか。\nワシも練習用の材料を\nたんまり買い付けてきた甲斐がある",
+    "en": "Gahaha! That's reassuring. So it was worth buying all those ingredients for you to practice with."
+  },
+  {
+    "id": "section/915024/line/21/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/21/msg_text",
+    "ja": "先ほど少し竜車を確認したが、\nあれほど揃える必要はあったか？",
+    "en": "I took a look at the carriages earlier. Did you have to buy quite so much?"
+  },
+  {
+    "id": "section/915024/line/22/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/22/msg_text",
+    "ja": "お前が十全に力を発揮できるようにだ。\n長旅程度で鈍る腕だとは思わんが、\n多少の調整は必要だろう",
+    "en": "I want you at the top of your game. I don't expect a long journey to dull your skills, but you'll need a little time to get your bearings."
+  },
+  {
+    "id": "section/915024/line/23/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/23/msg_text",
+    "ja": "気遣いはわかるが、これでは買い占めだ。\n芳しくない風評が流れて困るのはお前だぞ",
+    "en": "I appreciate the thought, but you've bought out whole shops. If word of that gets around, it's your reputation that'll suffer."
+  },
+  {
+    "id": "section/915024/line/24/msg_character",
+    "ja": "サワーズ",
+    "en": "Sours"
+  },
+  {
+    "id": "section/915024/line/24/msg_text",
+    "ja": "聞き捨てなりませんね。\nビター様はあなたのために\n方々を駆け回ったのですよ？",
+    "en": "I can't let that pass. Lord Bitter went all over town on your behalf."
+  },
+  {
+    "id": "section/915024/line/24995/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/24995/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/915024/line/25/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/25/msg_text",
+    "ja": "よい、サワーズ。\nこれはワシが勝手にやったことだ",
+    "en": "That's enough, Sours. I did it of my own accord."
+  },
+  {
+    "id": "section/915024/line/25033/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/25033/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/915024/line/26/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/26/msg_text",
+    "ja": "それよりも、喉が渇いた。\nワシ好みの茶を入れてきてくれ",
+    "en": "Anyway, I'm thirsty. Bring me my favorite tea."
+  },
+  {
+    "id": "section/915024/line/27/msg_character",
+    "ja": "サワーズ",
+    "en": "Sours"
+  },
+  {
+    "id": "section/915024/line/27/msg_text",
+    "ja": "は、はい……すぐに",
+    "en": "Y-yes. Right away."
+  },
+  {
+    "id": "section/915024/line/28/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/28/msg_text",
+    "ja": "――よいか？\nワシは何が何でも、祭典で勝たねばならん。\n勝ち続けねばならん",
+    "en": "Listen. I must win this festival, whatever it takes. And I must keep winning."
+  },
+  {
+    "id": "section/915024/line/29/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/29/msg_text",
+    "ja": "そのために被る風評など、実に些末なことよ",
+    "en": "The damage to my reputation is of no consequence in the grand scheme of things."
+  },
+  {
+    "id": "section/915024/line/3/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/3/msg_text",
+    "ja": "はあ、はぁ……戻ったぞ。\nこんなにも仕入れに手間取るとはな",
+    "en": "Hah... Hah... I'm back. I didn't expect shopping to take so much trouble."
+  },
+  {
+    "id": "section/915024/line/30/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/30/msg_text",
+    "ja": "止めはしないが、\nほどほどにしておくことだ",
+    "en": "I won't stop you. Just don't go overboard."
+  },
+  {
+    "id": "section/915024/line/31/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/31/msg_text",
+    "ja": "ワシが甘い思いをし、敵は苦い思いをする。\nこれが商売の道理というものだ",
+    "en": "I get the sweet taste of success, and my enemies get the bitter taste of defeat. That's how business works."
+  },
+  {
+    "id": "section/915024/line/32/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/32/msg_text",
+    "ja": "俺には不要な道理だ",
+    "en": "I have no use for that way of thinking."
+  },
+  {
+    "id": "section/915024/line/33/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/33/msg_text",
+    "ja": "そう言うな。\n一つばかり、お前にものを教えてやろう",
+    "en": "Don't say that. Let me teach you a little something."
+  },
+  {
+    "id": "section/915024/line/33913/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/33913/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/915024/line/34/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/34/msg_text",
+    "ja": "――サワーズ、お茶はまだか？",
+    "en": "Sours, where's that tea?"
+  },
+  {
+    "id": "section/915024/line/35/msg_character",
+    "ja": "サワーズ",
+    "en": "Sours"
+  },
+  {
+    "id": "section/915024/line/35/msg_text",
+    "ja": "お待たせしました！\n最高の茶葉を使っております",
+    "en": "Here you are! I used only the finest leaves."
+  },
+  {
+    "id": "section/915024/line/36/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/36/msg_text",
+    "ja": "うむ、ご苦労",
+    "en": "Very good. Well done."
+  },
+  {
+    "id": "section/915024/line/37/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/37/msg_text",
+    "ja": "さて、ここに二つの茶がある。\n片方はミルクと砂糖をたっぷり入れてあり、\nもう片方はそのままだ",
+    "en": "Now, we have two cups of tea here. One has plenty of milk and sugar. The other's plain."
+  },
+  {
+    "id": "section/915024/line/38/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/38/msg_text",
+    "ja": "ワシのおすすめは前者だが、\nお前はどちらを飲みたい？",
+    "en": "I'd recommend the first myself. Which would you prefer?"
+  },
+  {
+    "id": "section/915024/line/39/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/39/msg_text",
+    "ja": "何が言いたい？\n俺が前者を選ぶのは、\nわかりきったことだろう",
+    "en": "What are you getting at? You know full well I'd take the first."
+  },
+  {
+    "id": "section/915024/line/4/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/4/msg_text",
+    "ja": "――なんだ、\nずいぶんと息が切れているな",
+    "en": "What's this? You're quite out of breath."
+  },
+  {
+    "id": "section/915024/line/40/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/40/msg_text",
+    "ja": "ワシとてそうさ。\nワシはあまーいお茶を堪能し――",
+    "en": "So would I. I'll enjoy my sweet tea..."
+  },
+  {
+    "id": "section/915024/line/41/msg_text",
+    "ja": "ビターは片方のお茶を一息に飲み干し――",
+    "en": "Bitter drained one of the cups in a single gulp."
+  },
+  {
+    "id": "section/915024/line/42/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/42/msg_text",
+    "ja": "敵には苦い茶をくれてやる",
+    "en": "...and leave the bitter tea for my enemies."
+  },
+  {
+    "id": "section/915024/line/43/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/43/msg_text",
+    "ja": "商売とて同じだ。\nホーシン商会には苦い思いを――\nワシには甘い思いを、だ",
+    "en": "Business is the same. The Hoshin Company gets the bitter taste, and I get the sweet."
+  },
+  {
+    "id": "section/915024/line/44/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/44/msg_text",
+    "ja": "要するに、俺が勝てばいいだけの話だろう",
+    "en": "So all you're asking is for me to win."
+  },
+  {
+    "id": "section/915024/line/45/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/45/msg_text",
+    "ja": "その通り。\n今回、祭典を制すれば前人未到の5連覇だ",
+    "en": "Exactly. If we take the festival this time, it will be an unprecedented five straight wins."
+  },
+  {
+    "id": "section/915024/line/46/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/46/msg_text",
+    "ja": "今回は敵地での戦いだ。しっかり頼むぞ。\nあのときの恩を甘い汁に変えて\n今こそ返してもらおう",
+    "en": "We're on enemy ground this year. I'm counting on you. It's time you repaid that old kindness with the sweet taste of victory."
+  },
+  {
+    "id": "section/915024/line/47/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/47/msg_text",
+    "ja": "……契約はすでに果たしたのだがな",
+    "en": "I already fulfilled the terms of our contract."
+  },
+  {
+    "id": "section/915024/line/48/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/48/msg_text",
+    "ja": "なんだその苦い顔は！\n不服か？　不服なのか！？",
+    "en": "What's that sour look for?! Do you have a complaint? Do you?!"
+  },
+  {
+    "id": "section/915024/line/49/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/49/msg_text",
+    "ja": "不満などない。\nお前に返すべき借りがあるのは確かだ",
+    "en": "I have no complaints. It's true I owe you a debt."
+  },
+  {
+    "id": "section/915024/line/5/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/5/msg_text",
+    "ja": "ふん、しみったれた街に驚いただけだ",
+    "en": "Hmph. That miserable town merely gave me a fright."
+  },
+  {
+    "id": "section/915024/line/50/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/50/msg_text",
+    "ja": "ふん、わかればよいのだ。\nくれぐれも油断するなよ",
+    "en": "Hmph. As long as you understand. Be sure not to let your guard down."
+  },
+  {
+    "id": "section/915024/line/51/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/51/msg_text",
+    "ja": "心配するな。\n俺の甘味に敵う者など存在せん",
+    "en": "Don't worry. No one can match my sweets."
+  },
+  {
+    "id": "section/915024/line/52/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/52/msg_text",
+    "ja": "誰がこようと、\nいかなる甘味が出されようとも――",
+    "en": "Whoever comes, whatever they serve..."
+  },
+  {
+    "id": "section/915024/line/53/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/53/msg_text",
+    "ja": "――優勝するのは、俺だ",
+    "en": "...the winner will be me."
+  },
+  {
+    "id": "section/915024/line/54/msg_text",
+    "ja": "――チュロの屋台・昼",
+    "en": "Churo's stall, daytime"
+  },
+  {
+    "id": "section/915024/line/55/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/55/msg_text",
+    "ja": "――ふぅ、おつかれさまでした！\n今日の練習はこれで終わりです",
+    "en": "Phew. Great work, everyone! That's it for today's practice."
+  },
+  {
+    "id": "section/915024/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915024/line/56/msg_text",
+    "ja": "おつかれさま\nくぅー、あと5個は作りたかったんだけどな",
+    "en": "Good job. Argh, I wanted to make five more!"
+  },
+  {
+    "id": "section/915024/line/57/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/915024/line/57/msg_text",
+    "ja": "スバルくんが作った『モンブラン』、\nすごくおいしいですよ！",
+    "en": "The Mont Blanc you made is delicious, Subaru!"
+  },
+  {
+    "id": "section/915024/line/58/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/58/msg_text",
+    "ja": "はい、最初と比べると、\nまるで別人のように見違えました。\n特に生地の出来は大したものです",
+    "en": "Yes. Compared with your first attempt, it's like someone else made it. The dough in particular is quite impressive."
+  },
+  {
+    "id": "section/915024/line/59/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/59/msg_text",
+    "ja": "献上品の\nつやつやリンガといったところですね",
+    "en": "I'd say it's like a shiny appa worthy of being presented to royalty."
+  },
+  {
+    "id": "section/915024/line/6/msg_character",
+    "ja": "秘書",
+    "en": "Secretary"
+  },
+  {
+    "id": "section/915024/line/6/msg_text",
+    "ja": "ビター様が竜車に飛び乗ってくるので、\n何事かと思いましたよ",
+    "en": "Lord Bitter, you jumped onto the dragon carriage so fast, I wondered what had happened."
+  },
+  {
+    "id": "section/915024/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915024/line/60/msg_text",
+    "ja": "相変わらずたとえが独特だけど、\n褒められてるんだよな？",
+    "en": "Your comparisons are as unusual as ever, but that was a compliment, right?"
+  },
+  {
+    "id": "section/915024/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915024/line/61/msg_text",
+    "ja": "なら、腕が痛くなるくらい\n生地を練りまくった甲斐があるってもんだ",
+    "en": "Then it was worth kneading all that dough till my arms hurt."
+  },
+  {
+    "id": "section/915024/line/62/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/62/msg_text",
+    "ja": "スバルさんの生地にレムさんが火を入れて、\nわたしが仕上げをやれば\nもう屋台に出しても戦っていけますよ",
+    "en": "If Rem bakes your dough and I do the finishing touches, we can hold our own selling those at the stall."
+  },
+  {
+    "id": "section/915024/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915024/line/63/msg_text",
+    "ja": "へへ、店に並ぶ商品に俺の努力の結晶が\n入ってるってのは、なんか感慨深いな",
+    "en": "Heh. Seeing all my hard work go into something we're actually selling feels pretty good."
+  },
+  {
+    "id": "section/915024/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915024/line/64/msg_text",
+    "ja": "姉様はどうだった？\n結構頑張ったつもりだぜ",
+    "en": "What'd you think, Sister? I feel like I did a pretty good job."
+  },
+  {
+    "id": "section/915024/line/65/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/915024/line/65/msg_text",
+    "ja": "悪くはないんじゃない。\nもちろんレムとチュロの\n支えがあってのことだけど",
+    "en": "It wasn't bad. That's only because you had Rem and Churo's help, of course."
+  },
+  {
+    "id": "section/915024/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915024/line/66/msg_text",
+    "ja": "よかった、自信が持てるってもんだぜ",
+    "en": "Great. That gives me a little confidence."
+  },
+  {
+    "id": "section/915024/line/67/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/915024/line/67/msg_text",
+    "ja": "手先が器用なのは\nバルスの唯一の取り柄だものね",
+    "en": "Being good with your hands is Barusu's one redeeming quality."
+  },
+  {
+    "id": "section/915024/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915024/line/68/msg_text",
+    "ja": "もうちょいいいとこあると思うよ！？",
+    "en": "I think I've got a couple more than that?!"
+  },
+  {
+    "id": "section/915024/line/69/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/69/msg_text",
+    "ja": "――大会まであと二日になりましたが、\nここまでこれて本当に感謝してます",
+    "en": "There are only two days till the competition. I'm truly grateful we've made it this far."
+  },
+  {
+    "id": "section/915024/line/7/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/7/msg_text",
+    "ja": "新作甘味を作っていたとぬかす輩が\n甘味を爆発させたのだぞ？\nまるで意味がわからん",
+    "en": "Some fellow claimed he was working on a new sweet, and the thing exploded! It makes no sense at all."
+  },
+  {
+    "id": "section/915024/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915024/line/70/msg_text",
+    "ja": "おいおい、まだ祭典も始まってないんだ。\n礼なら優勝まで取っておけって",
+    "en": "Whoa, the festival hasn't even started yet. Save your thanks till we've won it."
+  },
+  {
+    "id": "section/915024/line/71/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/71/msg_text",
+    "ja": "スバルさん……",
+    "en": "Subaru..."
+  },
+  {
+    "id": "section/915024/line/72/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/915024/line/72/msg_text",
+    "ja": "そういえば、チュロさんからお聞きした\n日程では、明日は前日祭があるんでしたよね。",
+    "en": "By the way, you said there was a preview event tomorrow, didn't you, Churo?"
+  },
+  {
+    "id": "section/915024/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915024/line/73/msg_text",
+    "ja": "プレオープンみたいなやつだっけか",
+    "en": "Was that the thing like a soft opening?"
+  },
+  {
+    "id": "section/915024/line/74/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/74/msg_text",
+    "ja": "前日祭というのは、祭典を盛り上げるために\n毎回行われている前哨戦です",
+    "en": "They have it before every festival to drum up excitement. It's a bit of a warm-up round."
+  },
+  {
+    "id": "section/915024/line/75/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/75/msg_text",
+    "ja": "明日は会場に屋台を出すことが許されて、\nお客さんもいっぱいくるんです",
+    "en": "We're allowed to set up our stalls at the grounds tomorrow, and plenty of customers will come."
+  },
+  {
+    "id": "section/915024/line/76/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/76/msg_text",
+    "ja": "そこで集客できれば本番で有利になるので、\nとても大事な一日です",
+    "en": "If we bring people in then, we'll have an advantage in the main festival. It's a very important day."
+  },
+  {
+    "id": "section/915024/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915024/line/77/msg_text",
+    "ja": "予選って確か売上を競うんだったよな。\nそれを考えたら、確かに外せないな",
+    "en": "We're trying to outsell everyone in the preliminaries, right? Then we really can't miss it."
+  },
+  {
+    "id": "section/915024/line/78/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/78/msg_text",
+    "ja": "はい、過去の祭典でも、前日祭で人気の店が\nそのまま予選を通過しています",
+    "en": "Yes. In past festivals, the popular stalls at the preview have gone on to qualify."
+  },
+  {
+    "id": "section/915024/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915024/line/79/msg_text",
+    "ja": "だったら、明日で勝負を決めちまうくらい\nモンブランを売り上げたいな",
+    "en": "Then I'd like to sell so many Mont Blancs tomorrow that the contest's half won before it starts."
+  },
+  {
+    "id": "section/915024/line/8/msg_character",
+    "ja": "仮面の男",
+    "en": "Masked Man"
+  },
+  {
+    "id": "section/915024/line/8/msg_text",
+    "ja": "ほう、ずいぶんと\n挑戦的な甘味職人がいる街なのだな",
+    "en": "Oh? It sounds like an ambitious sort of confectioner lives in that town."
+  },
+  {
+    "id": "section/915024/line/80/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/80/msg_text",
+    "ja": "――そうですね",
+    "en": "Yes... Of course."
+  },
+  {
+    "id": "section/915024/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915024/line/81/msg_text",
+    "ja": "チュロ？",
+    "en": "Churo?"
+  },
+  {
+    "id": "section/915024/line/82/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/82/msg_text",
+    "ja": "いえいえ、なんでもありません。\nささ、みなさんも今日は\n早めに上がってください",
+    "en": "No, no, it's nothing. Now, why don't you all call it a day a little early?"
+  },
+  {
+    "id": "section/915024/line/83/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/83/msg_text",
+    "ja": "明日は朝から会場での出店準備がありますか\nら、またお手伝いしてもらえると助かります",
+    "en": "We'll be setting up the stall at the grounds first thing tomorrow. I'd be glad of your help then."
+  },
+  {
+    "id": "section/915024/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915024/line/84/msg_text",
+    "ja": "わかった、じゃあまた明日な",
+    "en": "All right. See you tomorrow."
+  },
+  {
+    "id": "section/915024/line/85/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/915024/line/85/msg_text",
+    "ja": "チュロさんも、早めに休んでくださいね",
+    "en": "Make sure you get some rest too, Churo."
+  },
+  {
+    "id": "section/915024/line/86/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/915024/line/86/msg_text",
+    "ja": "ラムはいくところがあるから、\n先に宿所に戻っていいわ",
+    "en": "Ram has somewhere to go. You can head back to the inn without me."
+  },
+  {
+    "id": "section/915024/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915024/line/87/msg_text",
+    "ja": "ん？　なんか最近多いな。\nいいけど、姉様もあんまり夜ふかしして\n寝坊するなよ",
+    "en": "Hm? You've been doing that a lot lately. Fine, but don't stay up so late you oversleep, Sister."
+  },
+  {
+    "id": "section/915024/line/88/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/915024/line/88/msg_text",
+    "ja": "当然でしょう。\nバルスのように惰眠を貪ったりしないわ",
+    "en": "Naturally. Ram doesn't sleep away the hours like Barusu."
+  },
+  {
+    "id": "section/915024/line/89/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/89/msg_text",
+    "ja": "ふぅ……",
+    "en": "Phew..."
+  },
+  {
+    "id": "section/915024/line/9/msg_character",
+    "ja": "ビター",
+    "en": "Bitter"
+  },
+  {
+    "id": "section/915024/line/9/msg_text",
+    "ja": "なんで納得しとるの！？",
+    "en": "Why does that make sense to you?!"
+  },
+  {
+    "id": "section/915024/line/90/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/90/msg_text",
+    "ja": "あと二日……\nわたし、ようやくここまできたんだ",
+    "en": "Two more days. I've finally come this far."
+  },
+  {
+    "id": "section/915024/line/91/msg_text",
+    "ja": "チュロは懐から色あせた紙を取り出す。",
+    "en": "Churo drew a faded piece of paper from inside her clothes."
+  },
+  {
+    "id": "section/915024/line/92/msg_text",
+    "ja": "そこには幼い子どもが描いたような、\n理想を詰め込んだ店の絵が描かれていた。",
+    "en": "On it was a drawing, as if by a small child, of everything she wanted her shop to be."
+  },
+  {
+    "id": "section/915024/line/93/msg_text",
+    "ja": "『おとうさんと』。\n掠れた文字が、屋台の上で踊っている。",
+    "en": "\"With Daddy.\" The faded letters danced above the stall."
+  },
+  {
+    "id": "section/915024/line/94/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/94/msg_text",
+    "ja": "いつかきっと、こんなお店で――",
+    "en": "Someday, in a shop like this..."
+  },
+  {
+    "id": "section/915024/line/95/msg_text",
+    "ja": "遠くなる目に、現実の屋台が映る。\nガタガタの骨組み、継ぎ接ぎだらけの内装。",
+    "en": "Her gaze drifted to the stall in front of her, with its wobbly frame and patched-up interior."
+  },
+  {
+    "id": "section/915024/line/96/msg_text",
+    "ja": "チュロは紙をきれいに折りたたみ、\n懐へ戻した。",
+    "en": "Churo neatly folded the paper and put it away again."
+  },
+  {
+    "id": "section/915024/line/97/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/97/msg_text",
+    "ja": "明日の準備、頑張らなきゃ。\nもっともっと――頑張ろう",
+    "en": "I have to get ready for tomorrow. I have to work harder. Even harder."
+  },
+  {
+    "id": "section/915024/line/98/msg_text",
+    "ja": "買い込んだ材料を手に取り、\n調理台へ載せる。",
+    "en": "She took the ingredients she'd bought and placed them on the counter."
+  },
+  {
+    "id": "section/915024/line/99/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915024/line/99/msg_text",
+    "ja": "わたしに今できるのは、\nきっとこれくらいしかないから――",
+    "en": "It's probably the only thing I can do right now."
+  },
+  {
+    "id": "section/915024/name",
+    "ja": "第8話　仮面の男",
+    "en": "Episode 8 · The Masked Man"
+  },
+  {
+    "id": "section/915024/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/915024/summary",
+    "ja": "第8話　仮面の男",
+    "en": "Episode 8 · The Masked Man"
+  }
+]

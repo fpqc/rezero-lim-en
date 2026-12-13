@@ -1,0 +1,692 @@
+[
+  {
+    "id": "section/2053/line/1/msg_text",
+    "ja": "――エミリアに元気づけられたスバル。恥ず\nかしさを覚えつつも、呪術師に関する手がか\nりを得るべく、ベアトリスの元へ。",
+    "en": "Emilia had lifted Subaru’s spirits. Though he still felt embarrassed, he went to Beatrice for a lead on the shaman."
+  },
+  {
+    "id": "section/2053/line/10/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2053/line/10/msg_text",
+    "ja": "何かしらその押しつけがましい善意！\n気持ち悪いというより胸糞悪いのよ！",
+    "en": "What an obnoxious way to push your affection on someone, I suppose! It’s not merely creepy. It makes Betty sick, in fact!"
+  },
+  {
+    "id": "section/2053/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/11/msg_text",
+    "ja": "つれないこと言うなよ、ベア子",
+    "en": "Don’t be like that, Beako."
+  },
+  {
+    "id": "section/2053/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/12/msg_text",
+    "ja": "……実は切羽詰まって八方ふさがりだ",
+    "en": "…Truth is, I’m up against a wall. I’ve got nowhere left to turn."
+  },
+  {
+    "id": "section/2053/line/120/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2053/line/120/msg_text",
+    "ja": "ハッ！",
+    "en": "Hah!"
+  },
+  {
+    "id": "section/2053/line/121/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/121/msg_text",
+    "ja": "ゴミを見るような目！？",
+    "en": "Why are you looking at me like I’m trash?!"
+  },
+  {
+    "id": "section/2053/line/122/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2053/line/122/msg_text",
+    "ja": "注意してかわすことは、\n不可能ではないのよ",
+    "en": "If you’re careful, it might be possible to avoid one, in fact."
+  },
+  {
+    "id": "section/2053/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/13/msg_text",
+    "ja": "ぶっちゃけ、お前の手が借りたい。\n呪いの件だ",
+    "en": "I need your help, plain and simple. It’s the curse."
+  },
+  {
+    "id": "section/2053/line/14/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2053/line/14/msg_text",
+    "ja": "発動した呪術は、\n解除できないといったはずかしら",
+    "en": "Betty already told you a curse can’t be lifted once it takes effect, I suppose."
+  },
+  {
+    "id": "section/2053/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/15/msg_text",
+    "ja": "たしかにそれは聞いた",
+    "en": "Yeah, I heard you."
+  },
+  {
+    "id": "section/2053/line/15/option/0/msg_quote",
+    "ja": "なら、呪いが発動する前に\n術式に気付くことはできないか？",
+    "en": "Could you spot the spell formula before the curse takes effect?"
+  },
+  {
+    "id": "section/2053/line/15/option/0/msg_quote_subject",
+    "ja": "発動前に対処",
+    "en": "Catch it before it activates"
+  },
+  {
+    "id": "section/2053/line/15/option/1/msg_quote",
+    "ja": "そもそも、呪いを受けないように\nすることはできないのか？",
+    "en": "Is there a way to avoid getting cursed in the first place?"
+  },
+  {
+    "id": "section/2053/line/15/option/1/msg_quote_subject",
+    "ja": "呪いを受けない",
+    "en": "Avoid getting cursed"
+  },
+  {
+    "id": "section/2053/line/16/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2053/line/16/msg_text",
+    "ja": "発動する前の術式なら、\n見つけることはできるのよ",
+    "en": "A spell formula can be detected before it takes effect, in fact."
+  },
+  {
+    "id": "section/2053/line/16845/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2053/line/16845/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/2053/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/17/msg_text",
+    "ja": "本当か……！　呪いって、\nどうやってかけるんだ？",
+    "en": "For real…?! Then how do you put a curse on somebody?"
+  },
+  {
+    "id": "section/2053/line/18/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2053/line/18/msg_text",
+    "ja": "内容次第で変わるけれど、呪術には\n絶対に外せないルールが存在するかしら",
+    "en": "It depends on the curse, but there’s a rule you can never get around, I suppose."
+  },
+  {
+    "id": "section/2053/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/19/msg_text",
+    "ja": "外せない、ルール？",
+    "en": "A rule you can’t get around?"
+  },
+  {
+    "id": "section/2053/line/2/msg_text",
+    "ja": "――ロズワール邸の禁書庫・夜",
+    "en": "Roswaal Manor, Forbidden Library — Night"
+  },
+  {
+    "id": "section/2053/line/20/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2053/line/20/msg_text",
+    "ja": "呪術を行う対象との接触。\nこれが必須条件なのよ",
+    "en": "You need to make contact with whoever you want to curse. That’s a requirement, in fact."
+  },
+  {
+    "id": "section/2053/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/21/msg_text",
+    "ja": "誰かと接触したっていやぁ、\n屋敷の面子を除いたら……\nふもとの村しかねぇ",
+    "en": "If we’re talking about people I’ve had contact with outside the manor… there’s only the village at the foot of the hill."
+  },
+  {
+    "id": "section/2053/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/22/msg_text",
+    "ja": "……村で呪いの術式を受け、\nその夜に屋敷で発動、\n死に至るってパターンか……",
+    "en": "…They plant the curse in the village, set it off at the manor that night, and that kills me…"
+  },
+  {
+    "id": "section/2053/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/23/msg_text",
+    "ja": "だったら、前回、\nレムが呪術師の手にかかったのも\n納得できる",
+    "en": "That would explain why the shaman got Rem last time."
+  },
+  {
+    "id": "section/2053/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/24/msg_text",
+    "ja": "俺が村に行かなかったから狙いが\nレムへとずれたんだ……",
+    "en": "I didn’t go to the village, so they went after her instead…"
+  },
+  {
+    "id": "section/2053/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/25/msg_text",
+    "ja": "繋がる。全部繋がった。\nついに尻尾掴んだぜ、チキショウ！",
+    "en": "It fits. It all fits. I finally got a lead on you, you bastard!"
+  },
+  {
+    "id": "section/2053/line/26/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2053/line/26/msg_text",
+    "ja": "人に協力を求めておいて、\nその態度はどうなのかしら",
+    "en": "Is that how you act after asking someone for help, I suppose?"
+  },
+  {
+    "id": "section/2053/line/27/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2053/line/27/msg_text",
+    "ja": "今の話が役立ったのなら、\nお前からベティーに言うべきことが\nあると思うのよ",
+    "en": "If what Betty said was useful, there’s something you ought to say to her, in fact."
+  },
+  {
+    "id": "section/2053/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/28/msg_text",
+    "ja": "ああ、そうだな！",
+    "en": "Oh, right!"
+  },
+  {
+    "id": "section/2053/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/29/msg_text",
+    "ja": "助かった、お前のおかげで光が見えたぜ！\nベア子愛してる！",
+    "en": "You saved me! Thanks to you, I can see a way forward! I love you, Beako!"
+  },
+  {
+    "id": "section/2053/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/3/msg_text",
+    "ja": "意中の女の子相手に超泣き喚いて\n涙と鼻水で顔面ぐっちゃぐちゃにして\n眠りこける……",
+    "en": "I bawled my eyes out in front of the girl I like until my face was covered in tears and snot, then fell asleep…"
+  },
+  {
+    "id": "section/2053/line/30/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2053/line/30/msg_text",
+    "ja": "なーーっ！？　はなっ……下ろすかしら！",
+    "en": "Whaaat?! Let go… Put Betty down, I suppose!"
+  },
+  {
+    "id": "section/2053/line/31/msg_text",
+    "ja": "――ロズワール邸の玄関ホール・朝",
+    "en": "Roswaal Manor, Entrance Hall — Morning"
+  },
+  {
+    "id": "section/2053/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/32/msg_text",
+    "ja": "てなわけで、まあ色々あったが今日からは\n心機一転ニュー俺でいくぜ！",
+    "en": "Well, a lot happened, but from today on, you’re looking at a whole new me!"
+  },
+  {
+    "id": "section/2053/line/33/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2053/line/33/msg_text",
+    "ja": "膝枕ですね",
+    "en": "It’s because of her lap, isn’t it?"
+  },
+  {
+    "id": "section/2053/line/34/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2053/line/34/msg_text",
+    "ja": "膝枕だわね",
+    "en": "It’s because of her lap."
+  },
+  {
+    "id": "section/2053/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/35/msg_text",
+    "ja": "へ……！？\nひょっとしてみんな知ってんの？",
+    "en": "Huh…?! Wait, does everybody know?!"
+  },
+  {
+    "id": "section/2053/line/35/option/0/msg_quote",
+    "ja": "えっと、レムさん？",
+    "en": "Um, Rem?"
+  },
+  {
+    "id": "section/2053/line/35/option/0/msg_quote_subject",
+    "ja": "レムに",
+    "en": "Ask Rem"
+  },
+  {
+    "id": "section/2053/line/35/option/1/msg_quote",
+    "ja": "その、ラムさん？",
+    "en": "Uh, Ram?"
+  },
+  {
+    "id": "section/2053/line/35/option/1/msg_quote_subject",
+    "ja": "ラムに",
+    "en": "Ask Ram"
+  },
+  {
+    "id": "section/2053/line/36/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2053/line/36/msg_text",
+    "ja": "はい。",
+    "en": "Yes."
+  },
+  {
+    "id": "section/2053/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/37/msg_text",
+    "ja": "そんな穏やかな目で見ないで！",
+    "en": "Don’t look at me so kindly!"
+  },
+  {
+    "id": "section/2053/line/38/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2053/line/38/msg_text",
+    "ja": "ふぁ〜あ……\nスバル、おはよう",
+    "en": "Yaaawn… Good morning, Subaru."
+  },
+  {
+    "id": "section/2053/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/39/msg_text",
+    "ja": "エミリアたん！？",
+    "en": "Emilia-tan?!"
+  },
+  {
+    "id": "section/2053/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/4/msg_text",
+    "ja": "……どんな羞恥プレイだよ。\nダメだ、俺すげぇダメだ……",
+    "en": "…What kind of humiliation kink is that? I’m hopeless. Seriously hopeless…"
+  },
+  {
+    "id": "section/2053/line/40/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2053/line/40/msg_text",
+    "ja": "えっと、なんだか気恥ずかしいわね。\n……体調とか、大丈夫？",
+    "en": "Um. This is a little embarrassing. …Are you feeling all right?"
+  },
+  {
+    "id": "section/2053/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/41/msg_text",
+    "ja": "今、エミリアたんの声聞くまで\n危なかったけど、もう大丈夫",
+    "en": "It was touch and go until I heard your voice, Emilia-tan, but I’m okay now."
+  },
+  {
+    "id": "section/2053/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/42/msg_text",
+    "ja": "その……、なんだ、色々とごめ……",
+    "en": "Um… Well, I’m sorry about every—"
+  },
+  {
+    "id": "section/2053/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/43/msg_text",
+    "ja": "……いや、色々と、ありがとう",
+    "en": "…No. Thank you. For everything."
+  },
+  {
+    "id": "section/2053/line/44/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2053/line/44/msg_text",
+    "ja": "いいえ、どういたしまして",
+    "en": "You’re very welcome."
+  },
+  {
+    "id": "section/2053/line/45/msg_text",
+    "ja": "――ロズワール邸の厨房・朝",
+    "en": "Roswaal Manor, Kitchen — Morning"
+  },
+  {
+    "id": "section/2053/line/46/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2053/line/46/msg_text",
+    "ja": "では、そろそろ朝の仕事に入りましょうか、\nスバルくん",
+    "en": "Shall we get started on the morning’s work, Subaru?"
+  },
+  {
+    "id": "section/2053/line/47/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2053/line/47/msg_text",
+    "ja": "そろそろ朝のお勤めを始めなきゃね、\nバルス",
+    "en": "Time to get started on your morning chores, Barusu."
+  },
+  {
+    "id": "section/2053/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/48/msg_text",
+    "ja": "その前にお願いがあるんだけど",
+    "en": "Before that, there’s something I want to ask."
+  },
+  {
+    "id": "section/2053/line/49/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2053/line/49/msg_text",
+    "ja": "膝枕ですね？",
+    "en": "You want to rest your head in someone’s lap?"
+  },
+  {
+    "id": "section/2053/line/5/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2053/line/5/msg_text",
+    "ja": "……夜遅くに人の部屋に上がり込んで、\n言い出す内容がそれかしら",
+    "en": "…You barge into Betty’s room late at night, and that’s the first thing you say, I suppose?"
+  },
+  {
+    "id": "section/2053/line/50/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2053/line/50/msg_text",
+    "ja": "膝枕だわね",
+    "en": "He wants to rest his head in someone’s lap."
+  },
+  {
+    "id": "section/2053/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/51/msg_text",
+    "ja": "そんな節操ナシじゃねえよ！",
+    "en": "I’m not that shameless!"
+  },
+  {
+    "id": "section/2053/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/52/msg_text",
+    "ja": "実は村にいってみたいんだ。\n近くにあるだろ？\n買い出しの予定とかないかな",
+    "en": "Actually, I’d like to visit the village. There’s one nearby, isn’t there? Any shopping trips coming up?"
+  },
+  {
+    "id": "section/2053/line/53/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2053/line/53/msg_text",
+    "ja": "確か、香辛料が心許ないので、明日にでも\n村にいこうと思っていましたけど……",
+    "en": "Come to think of it, we’re low on spices. I was planning to go to the village tomorrow…"
+  },
+  {
+    "id": "section/2053/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/54/msg_text",
+    "ja": "じゃ、その予定ずらして今日とかどうよ。\nなくなりそうなら早いにこしたことないし",
+    "en": "What if we move it up to today? If we’re running low, sooner’s better, right?"
+  },
+  {
+    "id": "section/2053/line/55/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2053/line/55/msg_text",
+    "ja": "いいんじゃないの、それぐらい",
+    "en": "I don’t see why not."
+  },
+  {
+    "id": "section/2053/line/56/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2053/line/56/msg_text",
+    "ja": "姉様？",
+    "en": "Sister?"
+  },
+  {
+    "id": "section/2053/line/57/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2053/line/57/msg_text",
+    "ja": "買い出しにはいかなきゃならないのだし、\n急ぎの用事もない。\nバルスという荷物運びもいることだし",
+    "en": "We have to go shopping anyway, there’s nothing urgent here, and we have a pack mule named Barusu."
+  },
+  {
+    "id": "section/2053/line/58/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2053/line/58/msg_text",
+    "ja": "姉様がそう言うのなら",
+    "en": "If you say so, Sister."
+  },
+  {
+    "id": "section/2053/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/59/msg_text",
+    "ja": "よっしゃあ！",
+    "en": "Yes!"
+  },
+  {
+    "id": "section/2053/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/6/msg_text",
+    "ja": "そう言うなよ、ベア子。\n俺とお前の仲じゃんかよ",
+    "en": "Come on, Beako. We’re friends, right?"
+  },
+  {
+    "id": "section/2053/line/60/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2053/line/60/msg_text",
+    "ja": "ただし、ラムも一緒に行くわ。\n両手に花というやつよ、バルス",
+    "en": "Ram is coming along, too. You’ll have a flower on each arm, Barusu."
+  },
+  {
+    "id": "section/2053/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/61/msg_text",
+    "ja": "……その花、毒とか持ってないと\nいいですね……",
+    "en": "…Let’s hope neither flower is poisonous."
+  },
+  {
+    "id": "section/2053/line/64623/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/64623/msg_text",
+    "ja": "どろわず！？",
+    "en": "Drawers?!"
+  },
+  {
+    "id": "section/2053/line/7/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2053/line/7/msg_text",
+    "ja": "ベティーとお前にどんな関係……待つのよ。\n今、なんて呼んだかしら？",
+    "en": "What on earth makes you think Betty and you are friends…? Wait, in fact. What did you just call Betty?"
+  },
+  {
+    "id": "section/2053/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/8/msg_text",
+    "ja": "ああ、ベア子な。\n俺は親近感の表現に愛称は欠かせないと\n思うんだ",
+    "en": "Oh, Beako? I think nicknames are essential for showing someone you feel close to them."
+  },
+  {
+    "id": "section/2053/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2053/line/9/msg_text",
+    "ja": "だから、俺はお前をベア子と呼ぶよ。\nそれがお前にできる、\n俺の精いっぱいの親愛の証だ！",
+    "en": "So I’m calling you Beako. It’s the greatest token of affection I can offer!"
+  },
+  {
+    "id": "section/2053/scene/70/name",
+    "ja": "泣き止んだから",
+    "en": "Now That the Tears Have Stopped"
+  },
+  {
+    "id": "section/2053/scene/70/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

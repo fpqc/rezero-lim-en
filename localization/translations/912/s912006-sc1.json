@@ -1,0 +1,767 @@
+[
+  {
+    "id": "section/912006/line/1/msg_text",
+    "ja": "――ティセラのマナを奪った忘霊を追って、\n『夢喰らい』と遭遇したアルコルたち。二人\nは、無事に逃げ切ることができたのか……",
+    "en": "Alcor and Tisera follow the spirits that stole her mana and encounter a Dream Eater. Can they escape?"
+  },
+  {
+    "id": "section/912006/line/10/msg_text",
+    "ja": "アルコルは安堵のため息をこぼして、\n呼吸を整えた。",
+    "en": "Alcor sighed in relief and caught his breath."
+  },
+  {
+    "id": "section/912006/line/11/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/11/msg_text",
+    "ja": "大丈夫か、お前は？\n顔色がさらに悪くなってるぞ",
+    "en": "Are you okay? You look even paler now."
+  },
+  {
+    "id": "section/912006/line/12/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/12/msg_text",
+    "ja": "よくなる要素がない。\n今の魔法で、あたしの体を構成する\nマナはさらに少なくなった",
+    "en": "There's no reason I would be getting better. That spell used up more of the mana that makes up my body."
+  },
+  {
+    "id": "section/912006/line/13/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/13/msg_text",
+    "ja": "このままだと、ホントに消滅する\nちかちか点滅し始めた",
+    "en": "At this rate, I really will disappear. I've started flickering."
+  },
+  {
+    "id": "section/912006/line/14/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/14/msg_text",
+    "ja": "してない。……言葉のわりには、\n落ちついてるように見えるな",
+    "en": "No, you haven't. ...You're saying all this, but you look pretty calm."
+  },
+  {
+    "id": "section/912006/line/15/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/15/msg_text",
+    "ja": "精霊にとって死は終わりじゃないから",
+    "en": "Death isn't the end for spirits."
+  },
+  {
+    "id": "section/912006/line/16/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/16/msg_text",
+    "ja": "でも、死ぬことはいつでもできるから。\nあたしはより可能性を広げなければいけない。",
+    "en": "But I can die anytime. I have to expand my possibilities further."
+  },
+  {
+    "id": "section/912006/line/16851/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/16851/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/912006/line/17/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/17/msg_text",
+    "ja": "よくわからないが、難儀な習性だな",
+    "en": "I'm not sure I follow, but that sounds like a difficult way to live."
+  },
+  {
+    "id": "section/912006/line/18/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/18/msg_text",
+    "ja": "自己嫌悪に陥り、偽名を用意して\n仮面をかぶった男に言われるのは心外",
+    "en": "I resent hearing that from someone who hated himself so much he took a fake name and put on a mask."
+  },
+  {
+    "id": "section/912006/line/19/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/19/msg_text",
+    "ja": "俺の負けでいいから、状況を整理しよう",
+    "en": "Fine, you win. Let's get our bearings."
+  },
+  {
+    "id": "section/912006/line/2/msg_text",
+    "ja": "――治療院（追憶郷）・昼",
+    "en": "A clinic (Realm of Recollection), daytime."
+  },
+  {
+    "id": "section/912006/line/20/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/20/msg_text",
+    "ja": "どうしていきなり、\n『夢喰らい』なんて大物が登場したんだ？",
+    "en": "Why did something as big as a Dream Eater show up out of nowhere?"
+  },
+  {
+    "id": "section/912006/line/21/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/21/msg_text",
+    "ja": "お前のマナを奪ったのは、\n忘霊って話だったろう",
+    "en": "You said Oblivion Spirits had stolen your mana."
+  },
+  {
+    "id": "section/912006/line/22/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/22/msg_text",
+    "ja": "あたしのマナを吸収して\nかなり強力になっていたから、\nそのまま成長してしまった可能性大",
+    "en": "Taking in my mana made them considerably stronger. There's a high chance they just kept growing."
+  },
+  {
+    "id": "section/912006/line/23/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/23/msg_text",
+    "ja": "『夢喰らい』になるほどの\n膨大なマナだったのか",
+    "en": "Was it really enough mana to make them into a Dream Eater?"
+  },
+  {
+    "id": "section/912006/line/24/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/24/msg_text",
+    "ja": "ちょっぴり恥ずかしいんだけど――",
+    "en": "This is a little embarrassing, but..."
+  },
+  {
+    "id": "section/912006/line/25/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/25/msg_text",
+    "ja": "ナツキ・スバルの記憶の世界に\nやってきたとき、発魔期だったから",
+    "en": "It was my mana season when I came into Subaru Natsuki's world of memories."
+  },
+  {
+    "id": "section/912006/line/26/msg_text",
+    "ja": "膨大な量のマナを擁する者が\n定期的に魔力を放出する発魔期が\n恥ずかしいものなのかはともかく――。",
+    "en": "In mana season, those with vast stores of mana release it. Whether that's embarrassing is another matter."
+  },
+  {
+    "id": "section/912006/line/27/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/27/msg_text",
+    "ja": "つまり、お前が放出したマナで\nナツキ・スバルの追憶郷は拡大し、\n『可能性の領域』も数が増えてしまった",
+    "en": "So the mana you released expanded Subaru Natsuki's Realm of Recollection and produced more Domains of Possibility."
+  },
+  {
+    "id": "section/912006/line/28/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/28/msg_text",
+    "ja": "そして、それを吸収した忘霊も、\n『夢喰らい』になるほどに\n成長してしまった、ということか",
+    "en": "And the Oblivion Spirits that took it in grew enough to become a Dream Eater. Is that what happened?"
+  },
+  {
+    "id": "section/912006/line/29/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/29/msg_text",
+    "ja": "本家に負けず劣らずの適応力で助かる",
+    "en": "It's helpful that you're every bit as adaptable as the original."
+  },
+  {
+    "id": "section/912006/line/29718/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/29718/msg_text",
+    "ja": "――ん。",
+    "en": "...Mm-hm."
+  },
+  {
+    "id": "section/912006/line/3/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/3/msg_text",
+    "ja": "はぁ、はぁ、はぁ……",
+    "en": "Huff... huff... huff..."
+  },
+  {
+    "id": "section/912006/line/30/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/30/msg_text",
+    "ja": "褒め言葉として受け取っておくぞ",
+    "en": "I'll take that as a compliment."
+  },
+  {
+    "id": "section/912006/line/31/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/31/msg_text",
+    "ja": "せっかくあたしのマナを吸収したなら、\n面白い成長をしてほしかったのに",
+    "en": "If they were going to take in my mana, I was hoping they'd turn into something interesting."
+  },
+  {
+    "id": "section/912006/line/32/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/32/msg_text",
+    "ja": "『夢喰らい』になるなんて\nつまらない可能性を広げてしまった……",
+    "en": "Becoming a Dream Eater... What a boring possibility I expanded."
+  },
+  {
+    "id": "section/912006/line/33/msg_text",
+    "ja": "ガックリとその場でうなだれるティセラ。\nあまり深刻な様子には見えないが、\n彼女が依然危険な状態なのは間違いない。",
+    "en": "Tisera drooped. She didn't look particularly alarmed, but she was still in danger."
+  },
+  {
+    "id": "section/912006/line/34/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/34/msg_text",
+    "ja": "落ち込んでる場合じゃないだろ？",
+    "en": "This isn't the time to mope, is it?"
+  },
+  {
+    "id": "section/912006/line/35/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/35/msg_text",
+    "ja": "今の俺たちだけでは、\nあの『夢喰らい』は手に負えない",
+    "en": "As we are now, the two of us can't handle the Dream Eater."
+  },
+  {
+    "id": "section/912006/line/36/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/36/msg_text",
+    "ja": "助けを呼びにいってる余裕もない",
+    "en": "And we don't have time to go get help."
+  },
+  {
+    "id": "section/912006/line/37/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/37/msg_text",
+    "ja": "何か、方法はないのか？",
+    "en": "Isn't there anything we can do?"
+  },
+  {
+    "id": "section/912006/line/38/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/38/msg_text",
+    "ja": "――ある",
+    "en": "...There is."
+  },
+  {
+    "id": "section/912006/line/39/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/39/msg_text",
+    "ja": "と、思う",
+    "en": "I think."
+  },
+  {
+    "id": "section/912006/line/4/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/4/msg_text",
+    "ja": "間一髪。\nアルコルはあたしに感謝していい",
+    "en": "Just in time. You can thank me now, Alcor."
+  },
+  {
+    "id": "section/912006/line/40/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/40/msg_text",
+    "ja": "……妙な期待の持たせ方をするな",
+    "en": "...You really know how to get someone's hopes up."
+  },
+  {
+    "id": "section/912006/line/41/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/41/msg_text",
+    "ja": "理由は分からないけどあの『夢喰らい』は\nこの『可能性の領域』と深く結びついてる",
+    "en": "I don't know why, but the Dream Eater is closely tied to this Domain of Possibility."
+  },
+  {
+    "id": "section/912006/line/42/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/42/msg_text",
+    "ja": "追体験をしていけば、\n倒す手段が見つかるかも知れない",
+    "en": "If we keep reliving the memories, we might find a way to defeat it."
+  },
+  {
+    "id": "section/912006/line/43/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/43/msg_text",
+    "ja": "結局、やることは追体験しか、\nないというわけか……",
+    "en": "So in the end, all we can do is keep reliving memories..."
+  },
+  {
+    "id": "section/912006/line/44/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/44/msg_text",
+    "ja": "倒せる可能性があるだけでも、\nあたしたちは幸運",
+    "en": "We're lucky there's even a possibility of defeating it."
+  },
+  {
+    "id": "section/912006/line/45/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/45/msg_text",
+    "ja": "――わかった。\nその可能性とやらを、探ろう",
+    "en": "...All right. Let's see where that possibility takes us."
+  },
+  {
+    "id": "section/912006/line/46/msg_text",
+    "ja": "――ビシトーの街(追憶郷)・夜",
+    "en": "Bichito (Realm of Recollection), nighttime."
+  },
+  {
+    "id": "section/912006/line/47/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/47/msg_text",
+    "ja": "――すまない、少しだけ休ませてくれ",
+    "en": "...Sorry. I need to stop for a little while."
+  },
+  {
+    "id": "section/912006/line/48/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/48/msg_text",
+    "ja": "つらい？",
+    "en": "Is it hard on you?"
+  },
+  {
+    "id": "section/912006/line/49/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/49/msg_text",
+    "ja": "そう、だな……。\n想像していた以上に、ひどい世界だ",
+    "en": "It is, I suppose... This world is worse than I ever imagined."
+  },
+  {
+    "id": "section/912006/line/5/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/5/msg_text",
+    "ja": "それ以前に、誰かさんがいなけりゃ、\nこんなところにはきてないけどな……",
+    "en": "We wouldn't have been here in the first place if it wasn't for a certain someone..."
+  },
+  {
+    "id": "section/912006/line/50/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/50/msg_text",
+    "ja": "屋敷に取り残されていたベアトリスも\nそうだが、クルシュさんたちが\nあんなことになってるなんて……。",
+    "en": "Seeing Beatrice left behind at the mansion was bad enough. I never thought Crusch and the others would end up like that..."
+  },
+  {
+    "id": "section/912006/line/51/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/51/msg_text",
+    "ja": "ヴィルヘルムさん……",
+    "en": "Wilhelm..."
+  },
+  {
+    "id": "section/912006/line/52/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/52/msg_text",
+    "ja": "ここは、『可能性の領域』に過ぎない",
+    "en": "This is only a Domain of Possibility."
+  },
+  {
+    "id": "section/912006/line/53/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/53/msg_text",
+    "ja": "追体験をしてるんだからしょうがないけど、\n深刻になるだけ損",
+    "en": "You're reliving it, so of course you feel it. But it doesn't help to take it so seriously."
+  },
+  {
+    "id": "section/912006/line/54/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/54/msg_text",
+    "ja": "――そうなんだろうけどな",
+    "en": "...I suppose not."
+  },
+  {
+    "id": "section/912006/line/54750/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/54750/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/912006/line/55/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/55/msg_text",
+    "ja": "自身の復讐のために\nあんな状態のフェリスに\n足元を見た条件で協力を強要して……",
+    "en": "Using Ferris's condition against him, forcing him to help on those terms just to get revenge..."
+  },
+  {
+    "id": "section/912006/line/56/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/56/msg_text",
+    "ja": "鬼畜の所業",
+    "en": "Monstrous."
+  },
+  {
+    "id": "section/912006/line/57/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/57/msg_text",
+    "ja": "ああ、擁護しようのないクソ野郎だ",
+    "en": "Yeah. The guy's a bastard. There's no defending him."
+  },
+  {
+    "id": "section/912006/line/58/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/58/msg_text",
+    "ja": "ただ、何よりも腹立たしいのは――",
+    "en": "But the worst part is..."
+  },
+  {
+    "id": "section/912006/line/59/msg_text",
+    "ja": "アルコルは、自身がこの復讐者スバルに\n共感を覚えていることに気づいていた。",
+    "en": "Alcor knew that part of him sympathized with this Subaru who lived for vengeance."
+  },
+  {
+    "id": "section/912006/line/59098/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/59098/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/912006/line/6/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/6/msg_text",
+    "ja": "――てんきゅー",
+    "en": "...Thenk you."
+  },
+  {
+    "id": "section/912006/line/60/msg_text",
+    "ja": "ペテルギウス・ロマネコンティを倒すために\n何度も記憶の追体験をくり返し、",
+    "en": "He had relived the memories countless times, trying to defeat Petelgeuse Romanee-Conti."
+  },
+  {
+    "id": "section/912006/line/61/msg_text",
+    "ja": "失敗し続けてナツキ・スバルの運命に\n絶望したのがアルコルなのだ。",
+    "en": "He'd failed again and again and lost all hope for Subaru Natsuki's fate. That was how he became Alcor."
+  },
+  {
+    "id": "section/912006/line/62/msg_text",
+    "ja": "そして、その失敗の数だけアルコルは\nレムの死を経験した。",
+    "en": "And for each of those failures, he'd had to live through Rem's death."
+  },
+  {
+    "id": "section/912006/line/63/msg_text",
+    "ja": "エミリアやラム、アーラム村の\nみんなの死も幾度となく見ている。",
+    "en": "He'd watched Emilia, Ram, and the people of Arlam Village die time and time again, too."
+  },
+  {
+    "id": "section/912006/line/64/msg_text",
+    "ja": "胸が、心が軋む。",
+    "en": "His chest ached. His heart strained."
+  },
+  {
+    "id": "section/912006/line/65/msg_text",
+    "ja": "立てなくなるほどえぐられてきた魂が、\n呼び起こされた記憶によって\n悲鳴を上げている。",
+    "en": "The memories tore open wounds that had once left him unable to stand."
+  },
+  {
+    "id": "section/912006/line/66/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/66/msg_text",
+    "ja": "悪魔に魂を売るくらいで\nペテルギウスに勝てるなら、安いもんだよな。",
+    "en": "If you could beat Petelgeuse for the price of selling your soul to a devil, you got off cheap."
+  },
+  {
+    "id": "section/912006/line/67/msg_text",
+    "ja": "拳を震わせるアルコルの手を、\nティセラが握った。",
+    "en": "Tisera took Alcor's trembling fist in her hand."
+  },
+  {
+    "id": "section/912006/line/68/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/68/msg_text",
+    "ja": "――ティセラ？",
+    "en": "...Tisera?"
+  },
+  {
+    "id": "section/912006/line/69/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/69/msg_text",
+    "ja": "――休むときは、休む",
+    "en": "...When it's time to rest, rest."
+  },
+  {
+    "id": "section/912006/line/7/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/7/msg_text",
+    "ja": "サンキューだ",
+    "en": "It's “thank you.”"
+  },
+  {
+    "id": "section/912006/line/70/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/70/msg_text",
+    "ja": "今のアルコルには、実体はない。\n心の傷を無視して突き進んだら、\n現実よりもひどい目に遭う",
+    "en": "You don't have a physical body right now. If you push on and ignore what hurts, it'll go worse than in the real world."
+  },
+  {
+    "id": "section/912006/line/71/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/71/msg_text",
+    "ja": "追憶郷は、そういう場所",
+    "en": "That's how the Realm of Recollection works."
+  },
+  {
+    "id": "section/912006/line/72/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/72/msg_text",
+    "ja": "――ヘコんだときは、\nいつも幼女に助けられてるな",
+    "en": "...It's always a little girl who helps me when I'm down, isn't it?"
+  },
+  {
+    "id": "section/912006/line/73/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/73/msg_text",
+    "ja": "あたしは幼女じゃない。れでぃー",
+    "en": "I'm not a little girl. A laaady."
+  },
+  {
+    "id": "section/912006/line/74/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/74/msg_text",
+    "ja": "――きりっ",
+    "en": "...Very dignified."
+  },
+  {
+    "id": "section/912006/line/75/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/75/msg_text",
+    "ja": "はいはい……",
+    "en": "Yes, yes..."
+  },
+  {
+    "id": "section/912006/line/76/msg_text",
+    "ja": "アルコルの手を包むティセラの手は、\n小さいながらも温かく、柔らかい。",
+    "en": "Tisera's hand was small, but warm and soft where it wrapped around Alcor's."
+  },
+  {
+    "id": "section/912006/line/77/msg_text",
+    "ja": "人間の少女と変わらない感触だった。",
+    "en": "It felt just like a human girl's hand."
+  },
+  {
+    "id": "section/912006/line/8/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/8/msg_text",
+    "ja": "ひとまず、ここは安全だな？",
+    "en": "First things first. Is it safe here?"
+  },
+  {
+    "id": "section/912006/line/85146/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912006/line/85146/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/912006/line/87616/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/87616/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/912006/line/9/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912006/line/9/msg_text",
+    "ja": "――ん。気配は感じない",
+    "en": "...Mm-hm. I don't sense anything."
+  },
+  {
+    "id": "section/912006/name",
+    "ja": "第六節　6-18",
+    "en": "Section 6 · 6-18"
+  },
+  {
+    "id": "section/912006/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/912006/summary",
+    "ja": "第六節　6-18",
+    "en": "Section 6 · 6-18"
+  }
+]

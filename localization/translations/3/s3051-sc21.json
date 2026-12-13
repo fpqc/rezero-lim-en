@@ -1,0 +1,92 @@
+[
+  {
+    "id": "section/3051/line/168/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3051/line/168/msg_text",
+    "ja": "前回、身を挺して庇ってくれた……。\nあの想いに応えなきゃなんねぇ……！",
+    "en": "Last time he put himself in harm’s way for me… I can’t let that be for nothing…!"
+  },
+  {
+    "id": "section/3051/line/50/msg_text",
+    "ja": "――前回の失敗を踏まえ、次なる脱獄計画を\n練るスバルは、状況を打開するため協力者に\n相談を持ちかけようとする。",
+    "en": "Learning from the last failure, Subaru sets out to plan another escape. He decides to ask an ally how they might break the deadlock."
+  },
+  {
+    "id": "section/3051/line/51/msg_text",
+    "ja": "――ギルモア監獄の廊下・昼",
+    "en": "—Gilmore Prison corridor, daytime"
+  },
+  {
+    "id": "section/3051/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3051/line/52/msg_text",
+    "ja": "諦めるのをやめたはいいが、どうする？\n前回はいい線いってたが、\n最後の詰めを誤ったのが失敗の要因だ",
+    "en": "Okay, I’ve decided not to give up. Now what? We got most of it right last time, but we blew it at the very end."
+  },
+  {
+    "id": "section/3051/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3051/line/53/msg_text",
+    "ja": "待ってても虐殺計画は動く……。\nなら、やるべきことは変わらない",
+    "en": "If I just wait, the massacre will go ahead. So what I need to do hasn’t changed."
+  },
+  {
+    "id": "section/3051/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3051/line/54/msg_text",
+    "ja": "最終的にまたみんなの力を借りるとはいえ、\n最初に相談するなら……",
+    "en": "I’ll need everybody’s help again in the end. But who do I talk to first…?"
+  },
+  {
+    "id": "section/3051/line/54/option/0/msg_quote",
+    "ja": "オットーに相談してみるか。\n違う角度からの意見が欲しいとこだ",
+    "en": "I could talk to Otto. I’d like somebody to look at it from a different angle."
+  },
+  {
+    "id": "section/3051/line/54/option/0/msg_quote_subject",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3051/line/54/option/1/msg_quote",
+    "ja": "……リカードだな。\n脱獄経験者の意見は頼りになる",
+    "en": "…Ricardo. It’d help to hear from somebody who’s broken out before."
+  },
+  {
+    "id": "section/3051/line/54/option/1/msg_quote_subject",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3051/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3051/line/55/msg_text",
+    "ja": "『言霊の加護』のおかげで、\n八面六臂の活躍だったもんな。\nよし、オットーのところにいこう！",
+    "en": "His Divine Protection of Soul Language came through for us in all kinds of ways. All right, let’s go find Otto!"
+  },
+  {
+    "id": "section/3051/scene/21/name",
+    "ja": "脱獄の相談相手",
+    "en": "Who to Ask About the Escape"
+  },
+  {
+    "id": "section/3051/scene/21/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

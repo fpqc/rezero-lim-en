@@ -1,0 +1,1157 @@
+[
+  {
+    "id": "data/home_voices.json/models/elsa01/aprilfool/0/t",
+    "ja": "何のために嘘をつくのかしら？嘘をつく必要なんてないのだけれど。",
+    "en": "What would I lie for? I don't see any need to lie."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/aprilfool/1/t",
+    "ja": "何のために嘘をつくのかしら？嘘をつく必要なんてないのだけれど。",
+    "en": "What would I lie for? I don't see any need to lie."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/birthday/0/t",
+    "ja": "生まれ落ちて何も得られなかった私が得た初めての幸福、それは寒さを忘れさせてくれる血と臓物のぬくもり。",
+    "en": "I came into the world with nothing. My first happiness was the warmth of blood and entrails, enough to make me forget the cold."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/birthday/1/t",
+    "ja": "生まれ落ちて何も得られなかった私が得た初めての幸福、それは寒さを忘れさせてくれる血と臓物のぬくもり。",
+    "en": "I came into the world with nothing. My first happiness was the warmth of blood and entrails, enough to make me forget the cold."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/christmas/0/t",
+    "ja": "たまにはあの子に姉らしいことをしたいわ。何か贈ろうかしら。",
+    "en": "I'd like to do something sisterly for her once in a while. Perhaps I should give her a gift."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/christmas/1/t",
+    "ja": "たまにはあの子に姉らしいことをしたいわ。何か贈ろうかしら。",
+    "en": "I'd like to do something sisterly for her once in a while. Perhaps I should give her a gift."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/halloween/0/t",
+    "ja": "お菓子をくれなきゃいたずらだなんて、あの子が喜びそうな催しね。",
+    "en": "Give me sweets or I'll play a trick on you. That sounds like something she'd enjoy."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/halloween/1/t",
+    "ja": "お菓子をくれなきゃいたずらだなんて、あの子が喜びそうな催しね。",
+    "en": "Give me sweets or I'll play a trick on you. That sounds like something she'd enjoy."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/idle/0/t",
+    "ja": "私の前で無防備になるなんて無用心ね。お腹、撫でてみてもいいかしら。",
+    "en": "How careless to let your guard down around me. May I stroke your belly?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/idle/1/t",
+    "ja": "知っている？月の出る夜には吸血鬼が出るそうよ。怖いわね。",
+    "en": "Did you know? They say vampires come out on moonlit nights. How frightening."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/idle/2/t",
+    "ja": "武器にこだわりはないのだけれど、ナイフはよく研いでおくことにしているの。切れ味が悪くて、中身を傷つけたくないものね。",
+    "en": "I'm not attached to any particular weapon, though I do like to keep my knife sharp. I'd hate a dull blade to ruin what's inside."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/idle/3/t",
+    "ja": "私の前で無防備になるなんて無用心ね。お腹、撫でてみてもいいかしら。",
+    "en": "How careless to let your guard down around me. May I stroke your belly?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/idle/4/t",
+    "ja": "つれないわね。このままあなたのお腹の中を想像して過ごすのも悪くはないのだけれど。",
+    "en": "You're cold. Though I don't mind passing the time imagining what's inside your belly."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/idle/5/t",
+    "ja": "何もしないで過ごすのは苦痛だわ。",
+    "en": "It's painful to sit here with nothing to do."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/morning/0/t",
+    "ja": "もう少し…寝かせてくれないかしら…おぉ…",
+    "en": "Won't you let me sleep… a little longer…? Mm…"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/morning/1/t",
+    "ja": "あら、そんなに早起きして何を企んでいるのかしら？",
+    "en": "My. What are you plotting, up as early as that?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/morning/2/t",
+    "ja": "もう少し…寝かせてくれないかしら…おぉ…",
+    "en": "Won't you let me sleep… a little longer…? Mm…"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/morning/3/t",
+    "ja": "あら、そんなに早起きして何を企んでいるのかしら？",
+    "en": "My. What are you plotting, up as early as that?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/newyear/0/t",
+    "ja": "一年の始まり。何かが変わるわけでもないのに、何を祝うのかしらね。",
+    "en": "The start of a year. Nothing's really changed, so what are we celebrating, I wonder?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/newyear/1/t",
+    "ja": "一年の始まり。何かが変わるわけでもないのに、何を祝うのかしらね。",
+    "en": "The start of a year. Nothing's really changed, so what are we celebrating, I wonder?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/newyeareve/0/t",
+    "ja": "年明けまでのカウントダウン？ふふ、面白そうね。5、4、3、2、1。",
+    "en": "A countdown to the new year? Hehe, that does sound interesting. Five, four, three, two, one."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/newyeareve/1/t",
+    "ja": "年明けまでのカウントダウン？ふふ、面白そうね。5、4、3、2、1。",
+    "en": "A countdown to the new year? Hehe, that does sound interesting. Five, four, three, two, one."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/night/0/t",
+    "ja": "いい夜ね。",
+    "en": "A lovely night."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/night/1/t",
+    "ja": "まだ起きているの？精が出るわね。",
+    "en": "You're still awake? How diligent."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/night/2/t",
+    "ja": "いい夜ね。",
+    "en": "A lovely night."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/night/3/t",
+    "ja": "まだ起きているの？精が出るわね。",
+    "en": "You're still awake? How diligent."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/noon/0/t",
+    "ja": "そろそろお昼にしてもいいんじゃないかしら。",
+    "en": "Isn't it about time for lunch?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/noon/1/t",
+    "ja": "もうお昼時なのだけれど、まだ仕事を続けるつもりかしら？",
+    "en": "It's lunchtime already. Do you mean to keep working?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/noon/2/t",
+    "ja": "そろそろお昼にしてもいいんじゃないかしら。",
+    "en": "Isn't it about time for lunch?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/noon/3/t",
+    "ja": "もうお昼時なのだけれど、まだ仕事を続けるつもりかしら？",
+    "en": "It's lunchtime already. Do you mean to keep working?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/present/0/t",
+    "ja": "あら、届け物ね。開けなくていいのかしら？",
+    "en": "Oh, a delivery. Aren't you going to open it?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/present/1/t",
+    "ja": "あら、届け物ね。開けなくていいのかしら？",
+    "en": "Oh, a delivery. Aren't you going to open it?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/setsubun/0/t",
+    "ja": "鬼。鬼族の腸って、やっぱり人間とは違っていたりするのかしら。興味があるわね。",
+    "en": "Oni. I wonder if an oni's bowels are different from a human's. I'm curious."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/setsubun/1/t",
+    "ja": "鬼。鬼族の腸って、やっぱり人間とは違っていたりするのかしら。興味があるわね。",
+    "en": "Oni. I wonder if an oni's bowels are different from a human's. I'm curious."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/tanabata/0/t",
+    "ja": "夜空の星に願い事？祈るだけでは何も変わらないものよ。",
+    "en": "A wish upon a star in the night sky? It takes more than a prayer to change anything."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/tanabata/1/t",
+    "ja": "夜空の星に願い事？祈るだけでは何も変わらないものよ。",
+    "en": "A wish upon a star in the night sky? It takes more than a prayer to change anything."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/touch/0/t",
+    "ja": "そんなに怖がらなくても何もしないのだけれど。",
+    "en": "You needn't be so frightened. I'm not going to do anything."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/touch/1/t",
+    "ja": "怖がっているとき、その人からは怖がっている匂いがするものよ。",
+    "en": "Did you know frightened people have a smell? You can tell they're afraid."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/touch/10/t",
+    "ja": "依頼主のことは話せないの。そのぐらいの礼儀はわきまえているわ。",
+    "en": "I can't talk about my client. I do have that much courtesy."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/touch/11/t",
+    "ja": "この傷？ええ、とても痛いわ。だけど素敵。生きてるって感じがするもの。",
+    "en": "This wound? Yes, it hurts a great deal. But it's lovely. It makes me feel alive."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/touch/12/t",
+    "ja": "その飛び抜けた気骨だけは認めてあげる。だいぶ遅いけれど、悪くはない。",
+    "en": "I'll give you credit for that extraordinary courage, at least. You found it awfully late, but it's not bad."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/touch/13/t",
+    "ja": "あなたのその目、ぞくぞくしちゃう。",
+    "en": "That look in your eyes makes me shiver."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/touch/14/t",
+    "ja": "剣聖？噂以上だったわ。だって手も足も出なかったのよ。",
+    "en": "The Sword Saint? He outdid the rumors. I simply couldn't touch him."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/touch/15/t",
+    "ja": "いつになったらあなたのお腹の中身を見られるのかしらね。とてもきれいな色をしていると思うのだけれど。",
+    "en": "When will I get to see what's inside your belly? I imagine it's a lovely color."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/touch/2/t",
+    "ja": "依頼主のことは話せないの。そのぐらいの礼儀はわきまえているわ。",
+    "en": "I can't talk about my client. I do have that much courtesy."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/touch/3/t",
+    "ja": "この傷？ええ、とても痛いわ。だけど素敵。生きてるって感じがするもの。",
+    "en": "This wound? Yes, it hurts a great deal. But it's lovely. It makes me feel alive."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/touch/4/t",
+    "ja": "その飛び抜けた気骨だけは認めてあげる。だいぶ遅いけれど、悪くはない。",
+    "en": "I'll give you credit for that extraordinary courage, at least. You found it awfully late, but it's not bad."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/touch/5/t",
+    "ja": "あなたのその目、ぞくぞくしちゃう。",
+    "en": "That look in your eyes makes me shiver."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/touch/6/t",
+    "ja": "月がきれいに見える夜は、剣聖と戦ったことを思い出すの。彼の腸も特別な色をしているのかしら。また会いたいわ。",
+    "en": "When the moon is lovely, I remember fighting the Sword Saint. I wonder if his bowels are a special color, too. I'd like to see him again."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/touch/7/t",
+    "ja": "本当に興味深い子ね。あなたの中身は見たい。でも、それをしたら死んでしまう。私にとっては苦しい環境だわ。",
+    "en": "You really are fascinating. I'd like to see what's inside you. But if I did, you would die. That makes this quite difficult for me."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/touch/8/t",
+    "ja": "そんなに怖がらなくても何もしないのだけれど。",
+    "en": "You needn't be so frightened. I'm not going to do anything."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/touch/9/t",
+    "ja": "怖がっているとき、その人からは怖がっている匂いがするものよ。",
+    "en": "Did you know frightened people have a smell? You can tell they're afraid."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/valentine/0/t",
+    "ja": "気になる男性は、もちろん剣聖ね。あら、お菓子を渡すだけなんてつまらないわ。手合わせをお願いしたいのだけれど。",
+    "en": "Which man interests me? The Sword Saint, of course. Oh, just giving him sweets sounds dull. I'd rather ask to cross blades again."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/valentine/1/t",
+    "ja": "気になる男性は、もちろん剣聖ね。あら、お菓子を渡すだけなんてつまらないわ。手合わせをお願いしたいのだけれど。",
+    "en": "Which man interests me? The Sword Saint, of course. Oh, just giving him sweets sounds dull. I'd rather ask to cross blades again."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/whiteday/0/t",
+    "ja": "ホワイトデー？甘いものは嫌いじゃないわ。お礼なら、もっと嬉しいものでも構わないけれど。",
+    "en": "White Day? I don't mind sweets. Though if you're thanking me, something I'd like a little more would be fine as well."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa01/whiteday/1/t",
+    "ja": "ホワイトデー？甘いものは嫌いじゃないわ。お礼なら、もっと嬉しいものでも構わないけれど。",
+    "en": "White Day? I don't mind sweets. Though if you're thanking me, something I'd like a little more would be fine as well."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/aprilfool/0/t",
+    "ja": "何のために嘘をつくのかしら？嘘をつく必要なんてないのだけれど。",
+    "en": "What would I lie for? I don't see any need to lie."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/aprilfool/1/t",
+    "ja": "何のために嘘をつくのかしら？嘘をつく必要なんてないのだけれど。",
+    "en": "What would I lie for? I don't see any need to lie."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/birthday/0/t",
+    "ja": "生まれ落ちて何も得られなかった私が得た初めての幸福、それは寒さを忘れさせてくれる血と臓物のぬくもり。",
+    "en": "I came into the world with nothing. My first happiness was the warmth of blood and entrails, enough to make me forget the cold."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/birthday/1/t",
+    "ja": "生まれ落ちて何も得られなかった私が得た初めての幸福、それは寒さを忘れさせてくれる血と臓物のぬくもり。",
+    "en": "I came into the world with nothing. My first happiness was the warmth of blood and entrails, enough to make me forget the cold."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/christmas/0/t",
+    "ja": "たまにはあの子に姉らしいことをしたいわ。何か贈ろうかしら。",
+    "en": "I'd like to do something sisterly for her once in a while. Perhaps I should give her a gift."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/christmas/1/t",
+    "ja": "たまにはあの子に姉らしいことをしたいわ。何か贈ろうかしら。",
+    "en": "I'd like to do something sisterly for her once in a while. Perhaps I should give her a gift."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/halloween/0/t",
+    "ja": "お菓子をくれなきゃいたずらだなんて、あの子が喜びそうな催しね。",
+    "en": "Give me sweets or I'll play a trick on you. That sounds like something she'd enjoy."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/halloween/1/t",
+    "ja": "お菓子をくれなきゃいたずらだなんて、あの子が喜びそうな催しね。",
+    "en": "Give me sweets or I'll play a trick on you. That sounds like something she'd enjoy."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/idle/0/t",
+    "ja": "私の前で無防備になるなんて無用心ね。お腹、撫でてみてもいいかしら。",
+    "en": "How careless to let your guard down around me. May I stroke your belly?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/idle/1/t",
+    "ja": "知っている？月の出る夜には吸血鬼が出るそうよ。怖いわね。",
+    "en": "Did you know? They say vampires come out on moonlit nights. How frightening."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/idle/2/t",
+    "ja": "武器にこだわりはないのだけれど、ナイフはよく研いでおくことにしているの。切れ味が悪くて、中身を傷つけたくないものね。",
+    "en": "I'm not attached to any particular weapon, though I do like to keep my knife sharp. I'd hate a dull blade to ruin what's inside."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/idle/3/t",
+    "ja": "私の前で無防備になるなんて無用心ね。お腹、撫でてみてもいいかしら。",
+    "en": "How careless to let your guard down around me. May I stroke your belly?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/idle/4/t",
+    "ja": "つれないわね。このままあなたのお腹の中を想像して過ごすのも悪くはないのだけれど。",
+    "en": "You're cold. Though I don't mind passing the time imagining what's inside your belly."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/idle/5/t",
+    "ja": "何もしないで過ごすのは苦痛だわ。",
+    "en": "It's painful to sit here with nothing to do."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/morning/0/t",
+    "ja": "もう少し…寝かせてくれないかしら…おぉ…",
+    "en": "Won't you let me sleep… a little longer…? Mm…"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/morning/1/t",
+    "ja": "あら、そんなに早起きして何を企んでいるのかしら？",
+    "en": "My. What are you plotting, up as early as that?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/morning/2/t",
+    "ja": "もう少し…寝かせてくれないかしら…おぉ…",
+    "en": "Won't you let me sleep… a little longer…? Mm…"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/morning/3/t",
+    "ja": "あら、そんなに早起きして何を企んでいるのかしら？",
+    "en": "My. What are you plotting, up as early as that?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/newyear/0/t",
+    "ja": "一年の始まり。何かが変わるわけでもないのに、何を祝うのかしらね。",
+    "en": "The start of a year. Nothing's really changed, so what are we celebrating, I wonder?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/newyear/1/t",
+    "ja": "一年の始まり。何かが変わるわけでもないのに、何を祝うのかしらね。",
+    "en": "The start of a year. Nothing's really changed, so what are we celebrating, I wonder?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/newyeareve/0/t",
+    "ja": "年明けまでのカウントダウン？ふふ、面白そうね。5、4、3、2、1。",
+    "en": "A countdown to the new year? Hehe, that does sound interesting. Five, four, three, two, one."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/newyeareve/1/t",
+    "ja": "年明けまでのカウントダウン？ふふ、面白そうね。5、4、3、2、1。",
+    "en": "A countdown to the new year? Hehe, that does sound interesting. Five, four, three, two, one."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/night/0/t",
+    "ja": "いい夜ね。",
+    "en": "A lovely night."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/night/1/t",
+    "ja": "まだ起きているの？精が出るわね。",
+    "en": "You're still awake? How diligent."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/night/2/t",
+    "ja": "いい夜ね。",
+    "en": "A lovely night."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/night/3/t",
+    "ja": "まだ起きているの？精が出るわね。",
+    "en": "You're still awake? How diligent."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/noon/0/t",
+    "ja": "そろそろお昼にしてもいいんじゃないかしら。",
+    "en": "Isn't it about time for lunch?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/noon/1/t",
+    "ja": "もうお昼時なのだけれど、まだ仕事を続けるつもりかしら？",
+    "en": "It's lunchtime already. Do you mean to keep working?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/noon/2/t",
+    "ja": "そろそろお昼にしてもいいんじゃないかしら。",
+    "en": "Isn't it about time for lunch?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/noon/3/t",
+    "ja": "もうお昼時なのだけれど、まだ仕事を続けるつもりかしら？",
+    "en": "It's lunchtime already. Do you mean to keep working?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/present/0/t",
+    "ja": "あら、届け物ね。開けなくていいのかしら？",
+    "en": "Oh, a delivery. Aren't you going to open it?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/present/1/t",
+    "ja": "あら、届け物ね。開けなくていいのかしら？",
+    "en": "Oh, a delivery. Aren't you going to open it?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/setsubun/0/t",
+    "ja": "鬼。鬼族の腸って、やっぱり人間とは違っていたりするのかしら。興味があるわね。",
+    "en": "Oni. I wonder if an oni's bowels are different from a human's. I'm curious."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/setsubun/1/t",
+    "ja": "鬼。鬼族の腸って、やっぱり人間とは違っていたりするのかしら。興味があるわね。",
+    "en": "Oni. I wonder if an oni's bowels are different from a human's. I'm curious."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/tanabata/0/t",
+    "ja": "夜空の星に願い事？祈るだけでは何も変わらないものよ。",
+    "en": "A wish upon a star in the night sky? It takes more than a prayer to change anything."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/tanabata/1/t",
+    "ja": "夜空の星に願い事？祈るだけでは何も変わらないものよ。",
+    "en": "A wish upon a star in the night sky? It takes more than a prayer to change anything."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/touch/0/t",
+    "ja": "そんなに怖がらなくても何もしないのだけれど。",
+    "en": "You needn't be so frightened. I'm not going to do anything."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/touch/1/t",
+    "ja": "怖がっているとき、その人からは怖がっている匂いがするものよ。",
+    "en": "Did you know frightened people have a smell? You can tell they're afraid."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/touch/10/t",
+    "ja": "依頼主のことは話せないの。そのぐらいの礼儀はわきまえているわ。",
+    "en": "I can't talk about my client. I do have that much courtesy."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/touch/11/t",
+    "ja": "この傷？ええ、とても痛いわ。だけど素敵。生きてるって感じがするもの。",
+    "en": "This wound? Yes, it hurts a great deal. But it's lovely. It makes me feel alive."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/touch/12/t",
+    "ja": "その飛び抜けた気骨だけは認めてあげる。だいぶ遅いけれど、悪くはない。",
+    "en": "I'll give you credit for that extraordinary courage, at least. You found it awfully late, but it's not bad."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/touch/13/t",
+    "ja": "あなたのその目、ぞくぞくしちゃう。",
+    "en": "That look in your eyes makes me shiver."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/touch/14/t",
+    "ja": "剣聖？噂以上だったわ。だって手も足も出なかったのよ。",
+    "en": "The Sword Saint? He outdid the rumors. I simply couldn't touch him."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/touch/15/t",
+    "ja": "いつになったらあなたのお腹の中身を見られるのかしらね。とてもきれいな色をしていると思うのだけれど。",
+    "en": "When will I get to see what's inside your belly? I imagine it's a lovely color."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/touch/2/t",
+    "ja": "依頼主のことは話せないの。そのぐらいの礼儀はわきまえているわ。",
+    "en": "I can't talk about my client. I do have that much courtesy."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/touch/3/t",
+    "ja": "この傷？ええ、とても痛いわ。だけど素敵。生きてるって感じがするもの。",
+    "en": "This wound? Yes, it hurts a great deal. But it's lovely. It makes me feel alive."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/touch/4/t",
+    "ja": "その飛び抜けた気骨だけは認めてあげる。だいぶ遅いけれど、悪くはない。",
+    "en": "I'll give you credit for that extraordinary courage, at least. You found it awfully late, but it's not bad."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/touch/5/t",
+    "ja": "あなたのその目、ぞくぞくしちゃう。",
+    "en": "That look in your eyes makes me shiver."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/touch/6/t",
+    "ja": "月がきれいに見える夜は、剣聖と戦ったことを思い出すの。彼の腸も特別な色をしているのかしら。また会いたいわ。",
+    "en": "When the moon is lovely, I remember fighting the Sword Saint. I wonder if his bowels are a special color, too. I'd like to see him again."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/touch/7/t",
+    "ja": "本当に興味深い子ね。あなたの中身は見たい。でも、それをしたら死んでしまう。私にとっては苦しい環境だわ。",
+    "en": "You really are fascinating. I'd like to see what's inside you. But if I did, you would die. That makes this quite difficult for me."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/touch/8/t",
+    "ja": "そんなに怖がらなくても何もしないのだけれど。",
+    "en": "You needn't be so frightened. I'm not going to do anything."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/touch/9/t",
+    "ja": "怖がっているとき、その人からは怖がっている匂いがするものよ。",
+    "en": "Did you know frightened people have a smell? You can tell they're afraid."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/valentine/0/t",
+    "ja": "気になる男性は、もちろん剣聖ね。あら、お菓子を渡すだけなんてつまらないわ。手合わせをお願いしたいのだけれど。",
+    "en": "Which man interests me? The Sword Saint, of course. Oh, just giving him sweets sounds dull. I'd rather ask to cross blades again."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/valentine/1/t",
+    "ja": "気になる男性は、もちろん剣聖ね。あら、お菓子を渡すだけなんてつまらないわ。手合わせをお願いしたいのだけれど。",
+    "en": "Which man interests me? The Sword Saint, of course. Oh, just giving him sweets sounds dull. I'd rather ask to cross blades again."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/whiteday/0/t",
+    "ja": "ホワイトデー？甘いものは嫌いじゃないわ。お礼なら、もっと嬉しいものでも構わないけれど。",
+    "en": "White Day? I don't mind sweets. Though if you're thanking me, something I'd like a little more would be fine as well."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_after20y01/whiteday/1/t",
+    "ja": "ホワイトデー？甘いものは嫌いじゃないわ。お礼なら、もっと嬉しいものでも構わないけれど。",
+    "en": "White Day? I don't mind sweets. Though if you're thanking me, something I'd like a little more would be fine as well."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/birthday/0/t",
+    "ja": "生まれ落ちて何も得られなかった私が得た初めての幸福、それは寒さを忘れさせてくれる血と臓物のぬくもり。",
+    "en": "I came into the world with nothing. My first happiness was the warmth of blood and entrails, enough to make me forget the cold."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/christmas/0/t",
+    "ja": "たまにはあの子に姉らしいことをしたいわ。何か贈ろうかしら。",
+    "en": "I'd like to do something sisterly for her once in a while. Perhaps I should give her a gift."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/idle/0/t",
+    "ja": "私の前で無防備になるなんて無用心ね。お腹、撫でてみてもいいかしら。",
+    "en": "How careless to let your guard down around me. May I stroke your belly?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/idle/1/t",
+    "ja": "つれないわね。このままあなたのお腹の中を想像して過ごすのも悪くはないのだけれど。",
+    "en": "You're cold. Though I don't mind passing the time imagining what's inside your belly."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/idle/2/t",
+    "ja": "何もしないで過ごすのは苦痛だわ。",
+    "en": "It's painful to sit here with nothing to do."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/morning/0/t",
+    "ja": "もう少し…寝かせてくれないかしら…おぉ…",
+    "en": "Won't you let me sleep… a little longer…? Mm…"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/morning/1/t",
+    "ja": "あら、そんなに早起きして何を企んでいるのかしら？",
+    "en": "My. What are you plotting, up as early as that?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/newyear/0/t",
+    "ja": "一年の始まり。何かが変わるわけでもないのに、何を祝うのかしらね。",
+    "en": "The start of a year. Nothing's really changed, so what are we celebrating, I wonder?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/night/0/t",
+    "ja": "いい夜ね。",
+    "en": "A lovely night."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/night/1/t",
+    "ja": "まだ起きているの？精が出るわね。",
+    "en": "You're still awake? How diligent."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/noon/0/t",
+    "ja": "そろそろお昼にしてもいいんじゃないかしら。",
+    "en": "Isn't it about time for lunch?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/noon/1/t",
+    "ja": "もうお昼時なのだけれど、まだ仕事を続けるつもりかしら？",
+    "en": "It's lunchtime already. Do you mean to keep working?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/touch/0/t",
+    "ja": "少し派手だけど、動きやすい点は悪くない衣装ね。意外と獲物を隠しておく場所にも困らないくらいなのよ。",
+    "en": "A little gaudy, but I don't mind how easy it is to move in. It even has more hiding places for my tools than I expected."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/touch/1/t",
+    "ja": "技術の手伝いは目くらまし、とはいえもっと楽な方法もありそうなものだけれど、あの子はうまくやれているかしら。",
+    "en": "Helping with the magic show is a distraction. There must be an easier way. I wonder how she's getting along."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/touch/2/t",
+    "ja": "あら、ちゃんと私の手元を見てないと、大事な瞬間を見逃してしまうわよ。",
+    "en": "Oh? If you don't watch my hands carefully, you'll miss the important part."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/touch/3/t",
+    "ja": "この傷？ええ、とても痛いわ。だけど素敵。生きてるって感じがするもの。",
+    "en": "This wound? Yes, it hurts a great deal. But it's lovely. It makes me feel alive."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/touch/4/t",
+    "ja": "その飛び抜けた気骨だけは認めてあげる。だいぶ遅いけれど、悪くはない。",
+    "en": "I'll give you credit for that extraordinary courage, at least. You found it awfully late, but it's not bad."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/touch/5/t",
+    "ja": "あなたのその目、ぞくぞくしちゃう。",
+    "en": "That look in your eyes makes me shiver."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/touch/6/t",
+    "ja": "剣聖？噂以上だったわ。だって手も足も出なかったのよ。",
+    "en": "The Sword Saint? He outdid the rumors. I simply couldn't touch him."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/touch/7/t",
+    "ja": "いつになったらあなたのお腹の中身を見られるのかしらね。とてもきれいな色をしていると思うのだけれど。",
+    "en": "When will I get to see what's inside your belly? I imagine it's a lovely color."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_magician01/valentine/0/t",
+    "ja": "気になる男性は、もちろん剣聖ね。あら、お菓子を渡すだけなんてつまらないわ。手合わせをお願いしたいのだけれど。",
+    "en": "Which man interests me? The Sword Saint, of course. Oh, just giving him sweets sounds dull. I'd rather ask to cross blades again."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/aprilfool/0/t",
+    "ja": "何のために嘘をつくのかしら？嘘をつく必要なんてないのだけれど。",
+    "en": "What would I lie for? I don't see any need to lie."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/aprilfool/1/t",
+    "ja": "何のために嘘をつくのかしら？嘘をつく必要なんてないのだけれど。",
+    "en": "What would I lie for? I don't see any need to lie."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/birthday/0/t",
+    "ja": "生まれ落ちて何も得られなかった私が得た初めての幸福、それは寒さを忘れさせてくれる血と臓物のぬくもり。",
+    "en": "I came into the world with nothing. My first happiness was the warmth of blood and entrails, enough to make me forget the cold."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/birthday/1/t",
+    "ja": "生まれ落ちて何も得られなかった私が得た初めての幸福、それは寒さを忘れさせてくれる血と臓物のぬくもり。",
+    "en": "I came into the world with nothing. My first happiness was the warmth of blood and entrails, enough to make me forget the cold."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/christmas/0/t",
+    "ja": "たまにはあの子に姉らしいことをしたいわ。何か贈ろうかしら。",
+    "en": "I'd like to do something sisterly for her once in a while. Perhaps I should give her a gift."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/christmas/1/t",
+    "ja": "たまにはあの子に姉らしいことをしたいわ。何か贈ろうかしら。",
+    "en": "I'd like to do something sisterly for her once in a while. Perhaps I should give her a gift."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/halloween/0/t",
+    "ja": "お菓子をくれなきゃいたずらだなんて、あの子が喜びそうな催しね。",
+    "en": "Give me sweets or I'll play a trick on you. That sounds like something she'd enjoy."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/halloween/1/t",
+    "ja": "お菓子をくれなきゃいたずらだなんて、あの子が喜びそうな催しね。",
+    "en": "Give me sweets or I'll play a trick on you. That sounds like something she'd enjoy."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/idle/0/t",
+    "ja": "私の前で無防備になるなんて無用心ね。お腹、撫でてみてもいいかしら。",
+    "en": "How careless to let your guard down around me. May I stroke your belly?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/idle/1/t",
+    "ja": "知っている？月の出る夜には吸血鬼が出るそうよ。怖いわね。",
+    "en": "Did you know? They say vampires come out on moonlit nights. How frightening."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/idle/2/t",
+    "ja": "武器にこだわりはないのだけれど、ナイフはよく研いでおくことにしているの。切れ味が悪くて、中身を傷つけたくないものね。",
+    "en": "I'm not attached to any particular weapon, though I do like to keep my knife sharp. I'd hate a dull blade to ruin what's inside."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/idle/3/t",
+    "ja": "私の前で無防備になるなんて無用心ね。お腹、撫でてみてもいいかしら。",
+    "en": "How careless to let your guard down around me. May I stroke your belly?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/idle/4/t",
+    "ja": "つれないわね。このままあなたのお腹の中を想像して過ごすのも悪くはないのだけれど。",
+    "en": "You're cold. Though I don't mind passing the time imagining what's inside your belly."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/idle/5/t",
+    "ja": "何もしないで過ごすのは苦痛だわ。",
+    "en": "It's painful to sit here with nothing to do."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/morning/0/t",
+    "ja": "もう少し…寝かせてくれないかしら…おぉ…",
+    "en": "Won't you let me sleep… a little longer…? Mm…"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/morning/1/t",
+    "ja": "あら、そんなに早起きして何を企んでいるのかしら？",
+    "en": "My. What are you plotting, up as early as that?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/morning/2/t",
+    "ja": "もう少し…寝かせてくれないかしら…おぉ…",
+    "en": "Won't you let me sleep… a little longer…? Mm…"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/morning/3/t",
+    "ja": "あら、そんなに早起きして何を企んでいるのかしら？",
+    "en": "My. What are you plotting, up as early as that?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/newyear/0/t",
+    "ja": "一年の始まり。何かが変わるわけでもないのに、何を祝うのかしらね。",
+    "en": "The start of a year. Nothing's really changed, so what are we celebrating, I wonder?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/newyear/1/t",
+    "ja": "一年の始まり。何かが変わるわけでもないのに、何を祝うのかしらね。",
+    "en": "The start of a year. Nothing's really changed, so what are we celebrating, I wonder?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/newyeareve/0/t",
+    "ja": "年明けまでのカウントダウン？ふふ、面白そうね。5、4、3、2、1。",
+    "en": "A countdown to the new year? Hehe, that does sound interesting. Five, four, three, two, one."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/newyeareve/1/t",
+    "ja": "年明けまでのカウントダウン？ふふ、面白そうね。5、4、3、2、1。",
+    "en": "A countdown to the new year? Hehe, that does sound interesting. Five, four, three, two, one."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/night/0/t",
+    "ja": "いい夜ね。",
+    "en": "A lovely night."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/night/1/t",
+    "ja": "まだ起きているの？精が出るわね。",
+    "en": "You're still awake? How diligent."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/night/2/t",
+    "ja": "いい夜ね。",
+    "en": "A lovely night."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/night/3/t",
+    "ja": "まだ起きているの？精が出るわね。",
+    "en": "You're still awake? How diligent."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/noon/0/t",
+    "ja": "そろそろお昼にしてもいいんじゃないかしら。",
+    "en": "Isn't it about time for lunch?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/noon/1/t",
+    "ja": "もうお昼時なのだけれど、まだ仕事を続けるつもりかしら？",
+    "en": "It's lunchtime already. Do you mean to keep working?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/noon/2/t",
+    "ja": "そろそろお昼にしてもいいんじゃないかしら。",
+    "en": "Isn't it about time for lunch?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/noon/3/t",
+    "ja": "もうお昼時なのだけれど、まだ仕事を続けるつもりかしら？",
+    "en": "It's lunchtime already. Do you mean to keep working?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/present/0/t",
+    "ja": "あら、届け物ね。開けなくていいのかしら？",
+    "en": "Oh, a delivery. Aren't you going to open it?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/present/1/t",
+    "ja": "あら、届け物ね。開けなくていいのかしら？",
+    "en": "Oh, a delivery. Aren't you going to open it?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/setsubun/0/t",
+    "ja": "鬼。鬼族の腸って、やっぱり人間とは違っていたりするのかしら。興味があるわね。",
+    "en": "Oni. I wonder if an oni's bowels are different from a human's. I'm curious."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/setsubun/1/t",
+    "ja": "鬼。鬼族の腸って、やっぱり人間とは違っていたりするのかしら。興味があるわね。",
+    "en": "Oni. I wonder if an oni's bowels are different from a human's. I'm curious."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/tanabata/0/t",
+    "ja": "夜空の星に願い事？祈るだけでは何も変わらないものよ。",
+    "en": "A wish upon a star in the night sky? It takes more than a prayer to change anything."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/tanabata/1/t",
+    "ja": "夜空の星に願い事？祈るだけでは何も変わらないものよ。",
+    "en": "A wish upon a star in the night sky? It takes more than a prayer to change anything."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/touch/0/t",
+    "ja": "そんなに怖がらなくても何もしないのだけれど。",
+    "en": "You needn't be so frightened. I'm not going to do anything."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/touch/1/t",
+    "ja": "怖がっているとき、その人からは怖がっている匂いがするものよ。",
+    "en": "Did you know frightened people have a smell? You can tell they're afraid."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/touch/10/t",
+    "ja": "依頼主のことは話せないの。そのぐらいの礼儀はわきまえているわ。",
+    "en": "I can't talk about my client. I do have that much courtesy."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/touch/11/t",
+    "ja": "この傷？ええ、とても痛いわ。だけど素敵。生きてるって感じがするもの。",
+    "en": "This wound? Yes, it hurts a great deal. But it's lovely. It makes me feel alive."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/touch/12/t",
+    "ja": "その飛び抜けた気骨だけは認めてあげる。だいぶ遅いけれど、悪くはない。",
+    "en": "I'll give you credit for that extraordinary courage, at least. You found it awfully late, but it's not bad."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/touch/13/t",
+    "ja": "あなたのその目、ぞくぞくしちゃう。",
+    "en": "That look in your eyes makes me shiver."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/touch/14/t",
+    "ja": "剣聖？噂以上だったわ。だって手も足も出なかったのよ。",
+    "en": "The Sword Saint? He outdid the rumors. I simply couldn't touch him."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/touch/15/t",
+    "ja": "いつになったらあなたのお腹の中身を見られるのかしらね。とてもきれいな色をしていると思うのだけれど。",
+    "en": "When will I get to see what's inside your belly? I imagine it's a lovely color."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/touch/2/t",
+    "ja": "依頼主のことは話せないの。そのぐらいの礼儀はわきまえているわ。",
+    "en": "I can't talk about my client. I do have that much courtesy."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/touch/3/t",
+    "ja": "この傷？ええ、とても痛いわ。だけど素敵。生きてるって感じがするもの。",
+    "en": "This wound? Yes, it hurts a great deal. But it's lovely. It makes me feel alive."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/touch/4/t",
+    "ja": "その飛び抜けた気骨だけは認めてあげる。だいぶ遅いけれど、悪くはない。",
+    "en": "I'll give you credit for that extraordinary courage, at least. You found it awfully late, but it's not bad."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/touch/5/t",
+    "ja": "あなたのその目、ぞくぞくしちゃう。",
+    "en": "That look in your eyes makes me shiver."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/touch/6/t",
+    "ja": "月がきれいに見える夜は、剣聖と戦ったことを思い出すの。彼の腸も特別な色をしているのかしら。また会いたいわ。",
+    "en": "When the moon is lovely, I remember fighting the Sword Saint. I wonder if his bowels are a special color, too. I'd like to see him again."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/touch/7/t",
+    "ja": "本当に興味深い子ね。あなたの中身は見たい。でも、それをしたら死んでしまう。私にとっては苦しい環境だわ。",
+    "en": "You really are fascinating. I'd like to see what's inside you. But if I did, you would die. That makes this quite difficult for me."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/touch/8/t",
+    "ja": "そんなに怖がらなくても何もしないのだけれど。",
+    "en": "You needn't be so frightened. I'm not going to do anything."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/touch/9/t",
+    "ja": "怖がっているとき、その人からは怖がっている匂いがするものよ。",
+    "en": "Did you know frightened people have a smell? You can tell they're afraid."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/valentine/0/t",
+    "ja": "気になる男性は、もちろん剣聖ね。あら、お菓子を渡すだけなんてつまらないわ。手合わせをお願いしたいのだけれど。",
+    "en": "Which man interests me? The Sword Saint, of course. Oh, just giving him sweets sounds dull. I'd rather ask to cross blades again."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/valentine/1/t",
+    "ja": "気になる男性は、もちろん剣聖ね。あら、お菓子を渡すだけなんてつまらないわ。手合わせをお願いしたいのだけれど。",
+    "en": "Which man interests me? The Sword Saint, of course. Oh, just giving him sweets sounds dull. I'd rather ask to cross blades again."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/whiteday/0/t",
+    "ja": "ホワイトデー？甘いものは嫌いじゃないわ。お礼なら、もっと嬉しいものでも構わないけれど。",
+    "en": "White Day? I don't mind sweets. Though if you're thanking me, something I'd like a little more would be fine as well."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_nomantle01/whiteday/1/t",
+    "ja": "ホワイトデー？甘いものは嫌いじゃないわ。お礼なら、もっと嬉しいものでも構わないけれど。",
+    "en": "White Day? I don't mind sweets. Though if you're thanking me, something I'd like a little more would be fine as well."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/birthday/0/t",
+    "ja": "生まれ落ちて何も得られなかった私が得た初めての幸福、それは寒さを忘れさせてくれる血と臓物のぬくもり。",
+    "en": "I came into the world with nothing. My first happiness was the warmth of blood and entrails, enough to make me forget the cold."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/christmas/0/t",
+    "ja": "たまにはあの子に姉らしいことをしたいわ。何か贈ろうかしら。",
+    "en": "I'd like to do something sisterly for her once in a while. Perhaps I should give her a gift."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/idle/0/t",
+    "ja": "私の前で無防備になるなんて無用心ね。お腹、撫でてみてもいいかしら。",
+    "en": "How careless to let your guard down around me. May I stroke your belly?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/idle/1/t",
+    "ja": "つれないわね。このままあなたのお腹の中を想像して過ごすのも悪くはないのだけれど。",
+    "en": "You're cold. Though I don't mind passing the time imagining what's inside your belly."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/idle/2/t",
+    "ja": "何もしないで過ごすのは苦痛だわ。",
+    "en": "It's painful to sit here with nothing to do."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/morning/0/t",
+    "ja": "もう少し…寝かせてくれないかしら…おぉ…",
+    "en": "Won't you let me sleep… a little longer…? Mm…"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/morning/1/t",
+    "ja": "あら、そんなに早起きして何を企んでいるのかしら？",
+    "en": "My. What are you plotting, up as early as that?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/newyear/0/t",
+    "ja": "一年の始まり。何かが変わるわけでもないのに、何を祝うのかしらね。",
+    "en": "The start of a year. Nothing's really changed, so what are we celebrating, I wonder?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/night/0/t",
+    "ja": "いい夜ね。",
+    "en": "A lovely night."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/night/1/t",
+    "ja": "まだ起きているの？精が出るわね。",
+    "en": "You're still awake? How diligent."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/noon/0/t",
+    "ja": "そろそろお昼にしてもいいんじゃないかしら。",
+    "en": "Isn't it about time for lunch?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/noon/1/t",
+    "ja": "もうお昼時なのだけれど、まだ仕事を続けるつもりかしら？",
+    "en": "It's lunchtime already. Do you mean to keep working?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/touch/0/t",
+    "ja": "華やかな結婚式で暗殺のお仕事、あなたの腸で彩りを添えましょう。",
+    "en": "An assassination at a splendid wedding. Let me add a touch of color with your bowels."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/touch/1/t",
+    "ja": "幸福と祝福の宴に無粋だとは思うのだけれど、仕事だから仕方ないわね。ええ、仕方ないのよ。",
+    "en": "It seems tasteless at a banquet full of happiness and blessings. But work is work. Yes, it can't be helped."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/touch/2/t",
+    "ja": "結婚なんて縁がないと思っていたのだけれど、こうして花嫁衣装を着ることになるなんて、わからないものね。",
+    "en": "I never thought marriage would have anything to do with me. And yet here I am dressed as a bride. You never can tell."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/touch/3/t",
+    "ja": "この傷？ええ、とても痛いわ。だけど素敵。生きてるって感じがするもの。",
+    "en": "This wound? Yes, it hurts a great deal. But it's lovely. It makes me feel alive."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/touch/4/t",
+    "ja": "その飛び抜けた気骨だけは認めてあげる。だいぶ遅いけれど、悪くはない。",
+    "en": "I'll give you credit for that extraordinary courage, at least. You found it awfully late, but it's not bad."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/touch/5/t",
+    "ja": "あなたのその目、ぞくぞくしちゃう。",
+    "en": "That look in your eyes makes me shiver."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/touch/6/t",
+    "ja": "剣聖？噂以上だったわ。だって手も足も出なかったのよ。",
+    "en": "The Sword Saint? He outdid the rumors. I simply couldn't touch him."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/touch/7/t",
+    "ja": "いつになったらあなたのお腹の中身を見られるのかしらね。とてもきれいな色をしていると思うのだけれど。",
+    "en": "When will I get to see what's inside your belly? I imagine it's a lovely color."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_wedding01/valentine/0/t",
+    "ja": "気になる男性は、もちろん剣聖ね。あら、お菓子を渡すだけなんてつまらないわ。手合わせをお願いしたいのだけれど。",
+    "en": "Which man interests me? The Sword Saint, of course. Oh, just giving him sweets sounds dull. I'd rather ask to cross blades again."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/birthday/0/t",
+    "ja": "生まれ落ちて何も得られなかった私が得た初めての幸福、それは寒さを忘れさせてくれる血と臓物のぬくもり。",
+    "en": "I came into the world with nothing. My first happiness was the warmth of blood and entrails, enough to make me forget the cold."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/christmas/0/t",
+    "ja": "たまにはあの子に姉らしいことをしたいわ。何か贈ろうかしら。",
+    "en": "I'd like to do something sisterly for her once in a while. Perhaps I should give her a gift."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/idle/0/t",
+    "ja": "私の前で無防備になるなんて無用心ね。お腹、撫でてみてもいいかしら。",
+    "en": "How careless to let your guard down around me. May I stroke your belly?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/idle/1/t",
+    "ja": "つれないわね。このままあなたのお腹の中を想像して過ごすのも悪くはないのだけれど。",
+    "en": "You're cold. Though I don't mind passing the time imagining what's inside your belly."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/idle/2/t",
+    "ja": "何もしないで過ごすのは苦痛だわ。",
+    "en": "It's painful to sit here with nothing to do."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/morning/0/t",
+    "ja": "もう少し…寝かせてくれないかしら…おぉ…",
+    "en": "Won't you let me sleep… a little longer…? Mm…"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/morning/1/t",
+    "ja": "あら、そんなに早起きして何を企んでいるのかしら？",
+    "en": "My. What are you plotting, up as early as that?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/newyear/0/t",
+    "ja": "一年の始まり。何かが変わるわけでもないのに、何を祝うのかしらね。",
+    "en": "The start of a year. Nothing's really changed, so what are we celebrating, I wonder?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/night/0/t",
+    "ja": "いい夜ね。",
+    "en": "A lovely night."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/night/1/t",
+    "ja": "まだ起きているの？精が出るわね。",
+    "en": "You're still awake? How diligent."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/noon/0/t",
+    "ja": "そろそろお昼にしてもいいんじゃないかしら。",
+    "en": "Isn't it about time for lunch?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/noon/1/t",
+    "ja": "もうお昼時なのだけれど、まだ仕事を続けるつもりかしら？",
+    "en": "It's lunchtime already. Do you mean to keep working?"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/touch/0/t",
+    "ja": "いい子にだけ贈り物をあげるなんて、悪い子がかわいそうだと思わない？だから私は、悪い子にもあげるの。中身はともかく、ね。",
+    "en": "Don't you feel sorry for naughty children when only the good ones get presents? That's why I give the naughty ones presents, too. As for what's inside…"
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/touch/1/t",
+    "ja": "サンタクロースが何かはわからないけれど、この格好は嫌いじゃないわ。この鮮やかな赤、とっても素敵だもの。",
+    "en": "I don't know what a Santa Claus is, but I like this outfit. The bright red is quite lovely."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/touch/2/t",
+    "ja": "子供に欲しいものを届けて回る謎のおじいさん。メィリィが何かをお願いしたら、私も会えるかしら。あふふ、楽しみね。",
+    "en": "A mysterious old man who goes about bringing children what they want. If Meili asks for something, might I get to meet him too? Ahaha. How delightful."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/touch/3/t",
+    "ja": "この傷？ええ、とても痛いわ。だけど素敵。生きてるって感じがするもの。",
+    "en": "This wound? Yes, it hurts a great deal. But it's lovely. It makes me feel alive."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/touch/4/t",
+    "ja": "その飛び抜けた気骨だけは認めてあげる。だいぶ遅いけれど、悪くはない。",
+    "en": "I'll give you credit for that extraordinary courage, at least. You found it awfully late, but it's not bad."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/touch/5/t",
+    "ja": "あなたのその目、ぞくぞくしちゃう。",
+    "en": "That look in your eyes makes me shiver."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/touch/6/t",
+    "ja": "剣聖？噂以上だったわ。だって手も足も出なかったのよ。",
+    "en": "The Sword Saint? He outdid the rumors. I simply couldn't touch him."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/touch/7/t",
+    "ja": "いつになったらあなたのお腹の中身を見られるのかしらね。とてもきれいな色をしていると思うのだけれど。",
+    "en": "When will I get to see what's inside your belly? I imagine it's a lovely color."
+  },
+  {
+    "id": "data/home_voices.json/models/elsa_xmas01/valentine/0/t",
+    "ja": "気になる男性は、もちろん剣聖ね。あら、お菓子を渡すだけなんてつまらないわ。手合わせをお願いしたいのだけれど。",
+    "en": "Which man interests me? The Sword Saint, of course. Oh, just giving him sweets sounds dull. I'd rather ask to cross blades again."
+  }
+]

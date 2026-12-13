@@ -1,0 +1,662 @@
+[
+  {
+    "id": "section/1010/line/100/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/100/msg_text",
+    "ja": "あはははははははは！",
+    "en": "Ahahahahahahaha!"
+  },
+  {
+    "id": "section/1010/line/101/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/101/msg_text",
+    "ja": "え、マジ？",
+    "en": "Wait, seriously?"
+  },
+  {
+    "id": "section/1010/line/102/msg_character",
+    "ja": "大柄な犬の獣人",
+    "en": "Big Canine Beastman"
+  },
+  {
+    "id": "section/1010/line/102/msg_text",
+    "ja": "冗談言うてどないすんねや。\nま、兄ちゃんやったら、\n二秒であの世いきってところやろな",
+    "en": "Why would I kid ya? I’d give ya two seconds, lad, and it’d be off to the hereafter."
+  },
+  {
+    "id": "section/1010/line/103/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1010/line/103/msg_text",
+    "ja": "おー、二秒、二秒！\nおにーさん、ようがんばりましたなー！",
+    "en": "Oooh, two seconds, two seconds! Well done, mister!"
+  },
+  {
+    "id": "section/1010/line/104/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/104/msg_text",
+    "ja": "異世界ファンタジー超怖ぇ！",
+    "en": "Otherworld fantasy is terrifying!"
+  },
+  {
+    "id": "section/1010/line/105/msg_character",
+    "ja": "大柄な犬の獣人",
+    "en": "Big Canine Beastman"
+  },
+  {
+    "id": "section/1010/line/105/msg_text",
+    "ja": "それにしてもやぞ、ミミ！\n勝手にどっかいったらあかんって、\nお嬢にも言われとるはずやろ",
+    "en": "More to the point, Mimi! Hasn’t the lady told ya not to go wanderin’ off on yer own?"
+  },
+  {
+    "id": "section/1010/line/106/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1010/line/106/msg_text",
+    "ja": "お？　ミミ勝手してないヤツ！\nむしろ、ダンチョーが勝手に\nどっかいってたー！　ハンセー！",
+    "en": "Huh? Mimi didn’t wander off! The captain’s the one who went off somewhere! Think about what you’ve done!"
+  },
+  {
+    "id": "section/1010/line/107/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1010/line/107/msg_text",
+    "ja": "で、このおにーさん、すごーいいひと！\nミミにぽんこたくれた！",
+    "en": "And this mister here’s soooo nice! He gave Mimi pone cortage!"
+  },
+  {
+    "id": "section/1010/line/108/msg_character",
+    "ja": "大柄な犬の獣人",
+    "en": "Big Canine Beastman"
+  },
+  {
+    "id": "section/1010/line/108/msg_text",
+    "ja": "なんや、ミミ、\n初対面の相手に餌付けされよって。\nほんまにしゃあないやっちゃなぁ",
+    "en": "What’s this, Mimi? Takin’ treats from a fella ya just met? There’s really no helpin’ you."
+  },
+  {
+    "id": "section/1010/line/109/msg_character",
+    "ja": "大柄な犬の獣人",
+    "en": "Big Canine Beastman"
+  },
+  {
+    "id": "section/1010/line/109/msg_text",
+    "ja": "すまんな、兄ちゃん。\nうちのミミが面倒かけたみたいやな",
+    "en": "Sorry, lad. Looks like our Mimi’s been a handful."
+  },
+  {
+    "id": "section/1010/line/110/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1010/line/110/msg_text",
+    "ja": "ワイはリカードっちゅうねん。\nどうや、兄ちゃん、このあと用事は？\nミミが世話になった礼に飯でもいかんか？",
+    "en": "Name’s Ricardo. What d’ya say, lad? Got plans after this? Let me treat ya to a meal for lookin’ after Mimi."
+  },
+  {
+    "id": "section/1010/line/110/option/0/msg_quote",
+    "ja": "いや、悪ぃけど遠慮しとくわ。\n今ちょっと急いでるんだよ",
+    "en": "Sorry, I’ll have to pass. I’m kinda in a hurry right now."
+  },
+  {
+    "id": "section/1010/line/110/option/0/msg_quote_subject",
+    "ja": "急いでいる",
+    "en": "In a hurry"
+  },
+  {
+    "id": "section/1010/line/110/option/1/msg_quote",
+    "ja": "気持ちは嬉しいんだけど、\n人捜しの真っ最中なんだ。悪いな",
+    "en": "I appreciate the thought, but I’m in the middle of looking for someone. Sorry."
+  },
+  {
+    "id": "section/1010/line/110/option/1/msg_quote_subject",
+    "ja": "用事の最中",
+    "en": "In the middle of something"
+  },
+  {
+    "id": "section/1010/line/111/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1010/line/111/msg_text",
+    "ja": "せやったら仕方ないわ。\n世話なりっ放しなんはあれやけども",
+    "en": "Can’t be helped, then. Don’t sit right with me, leavin’ a favor unpaid, though."
+  },
+  {
+    "id": "section/1010/line/112/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1010/line/112/msg_text",
+    "ja": "ほなな。兄ちゃん。\nほれ、ミミも礼を言わんと",
+    "en": "See ya, lad. Go on, Mimi, say thank you."
+  },
+  {
+    "id": "section/1010/line/113/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1010/line/113/msg_text",
+    "ja": "おにーさん、ぽんこたありがとー。\nすごーおいしかったー！",
+    "en": "Thanks for the pone cortage, mister! It was soooo good!"
+  },
+  {
+    "id": "section/1010/line/226/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1010/line/226/msg_text",
+    "ja": "おお、そやったんか。\nしたら、しゃぁないわな！",
+    "en": "Ah, so that’s how it is. Well, can’t be helped!"
+  },
+  {
+    "id": "section/1010/line/227/msg_character",
+    "ja": "大柄な犬の獣人",
+    "en": "Big Canine Beastman"
+  },
+  {
+    "id": "section/1010/line/227/msg_text",
+    "ja": "餌付けとはよう言うわ！\nま、ミミに一番効果的な方法やけどな！",
+    "en": "“Puttin’ out treats,” he says! Mind you, that’s the best way to get Mimi’s attention!"
+  },
+  {
+    "id": "section/1010/line/228/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1010/line/228/msg_text",
+    "ja": "えー、ほしーほしー\nチョーゼツほしー。ダメー？",
+    "en": "Awww, I want some! I really, super-duper want some! Pleeease?"
+  },
+  {
+    "id": "section/1010/line/229/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/229/msg_text",
+    "ja": "ったく、しょうがねぇな……。\nちょっとだけだからな？",
+    "en": "Sheesh, what am I gonna do with you… Just a little, okay?"
+  },
+  {
+    "id": "section/1010/line/230/msg_text",
+    "ja": "子猫のような女の子",
+    "en": "Kittenlike Girl"
+  },
+  {
+    "id": "section/1010/line/231/msg_text",
+    "ja": "子猫のような女の子",
+    "en": "Kittenlike Girl"
+  },
+  {
+    "id": "section/1010/line/26063/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/26063/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1010/line/58/msg_text",
+    "ja": "――迷子の少女にコンポタスナックをあげた\nあと、サテラと別れて大通りで聞き込みをす\nるスバル、その前に現れたのは……",
+    "en": "After giving the lost girl a corn potage snack, Subaru splits up with Satella to ask around on the main street. Someone comes up to him…"
+  },
+  {
+    "id": "section/1010/line/59/msg_text",
+    "ja": "――王都の大通り・昼",
+    "en": "Royal Capital, Main Street — Day"
+  },
+  {
+    "id": "section/1010/line/60/msg_character",
+    "ja": "子猫のような女の子",
+    "en": "Kittenlike Girl"
+  },
+  {
+    "id": "section/1010/line/60/msg_text",
+    "ja": "すんすん、すんすん。\nおいしそーな匂いがしますなー！\nおにーさん、それなになにー？",
+    "en": "Sniff, sniff. Sniff, sniff. Something smells deeelicious! Hey, mister, what’s that? What’s that?"
+  },
+  {
+    "id": "section/1010/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/61/msg_text",
+    "ja": "おお？　こりゃまた\nファンタジー感満載な猫耳娘だな",
+    "en": "Oh? Now there’s a catgirl straight out of a fantasy."
+  },
+  {
+    "id": "section/1010/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/62/msg_text",
+    "ja": "これはコンポタ……\nって言ってもわかんねぇか",
+    "en": "It’s corn potage… which probably means nothing to you, huh?"
+  },
+  {
+    "id": "section/1010/line/63/msg_character",
+    "ja": "子猫のような女の子",
+    "en": "Kittenlike Girl"
+  },
+  {
+    "id": "section/1010/line/63/msg_text",
+    "ja": "ぽん、こた……？",
+    "en": "Pone… cortage…?"
+  },
+  {
+    "id": "section/1010/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/64/msg_text",
+    "ja": "惜しい！\nコンポタな、コ・ン・ポ・タ",
+    "en": "Close! Corn potage. Corn. Po. Tage."
+  },
+  {
+    "id": "section/1010/line/65/msg_character",
+    "ja": "子猫のような女の子",
+    "en": "Kittenlike Girl"
+  },
+  {
+    "id": "section/1010/line/65/msg_text",
+    "ja": "ぽんこた！　ぽんこた！",
+    "en": "Pone cortage! Pone cortage!"
+  },
+  {
+    "id": "section/1010/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/66/msg_text",
+    "ja": "いや、まあ、もうそれでいいや",
+    "en": "You know what? Good enough."
+  },
+  {
+    "id": "section/1010/line/67/msg_character",
+    "ja": "子猫のような女の子",
+    "en": "Kittenlike Girl"
+  },
+  {
+    "id": "section/1010/line/67/msg_text",
+    "ja": "おにーさん、ミミそれほしー！\nいいっしょー？",
+    "en": "Hey, mister, Mimi wants some! Can I? Can I?"
+  },
+  {
+    "id": "section/1010/line/67/option/0/msg_quote",
+    "ja": "わかったわかった。\nでも、ちょっとだけだぞ？\nこっちじゃレアものなんだからな",
+    "en": "Okay, okay. Just a little, though, all right? This stuff’s rare around here."
+  },
+  {
+    "id": "section/1010/line/67/option/0/msg_quote_subject",
+    "ja": "いいぜ",
+    "en": "Sure"
+  },
+  {
+    "id": "section/1010/line/67/option/1/msg_quote",
+    "ja": "悪ぃけど、それ無理。\nなんせ、俺の大事な非常食だし",
+    "en": "Sorry, no can do. These are my precious emergency rations."
+  },
+  {
+    "id": "section/1010/line/67/option/1/msg_quote_subject",
+    "ja": "断る",
+    "en": "Turn her down"
+  },
+  {
+    "id": "section/1010/line/68/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1010/line/68/msg_text",
+    "ja": "おー！　おにーさん、すごーいいひと！\nミミ、めちゃくちゃ感心したー！",
+    "en": "Wow! Mister, you’re soooo nice! Mimi’s super impressed!"
+  },
+  {
+    "id": "section/1010/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/69/msg_text",
+    "ja": "褒めたって、出るのはコンポタだけだぞ",
+    "en": "All that flattery’s only getting you corn potage, you know."
+  },
+  {
+    "id": "section/1010/line/70/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1010/line/70/msg_text",
+    "ja": "やたー！　はむはむはむはむ！",
+    "en": "Yaaay! Nom nom nom nom!"
+  },
+  {
+    "id": "section/1010/line/71/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1010/line/71/msg_text",
+    "ja": "うまー！　これうまー！\nチョーゼツうまし！\nまっことセンレツな味ですなー！",
+    "en": "Yuuum! This is yum! Super-duper scrumptious! Such a truly stupendous flavor!"
+  },
+  {
+    "id": "section/1010/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/72/msg_text",
+    "ja": "ははは、そんなに気に入ってくれると\nちょっと嬉しいな",
+    "en": "Hahaha. I’m kinda glad you like it that much."
+  },
+  {
+    "id": "section/1010/line/73/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1010/line/73/msg_text",
+    "ja": "ミミ、ぽんこたもっと食べたーい。\nもらっていーい？",
+    "en": "Mimi wants more pone cortage! Can I have some?"
+  },
+  {
+    "id": "section/1010/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/74/msg_text",
+    "ja": "待て待て、ちょっとって言っただろうが。\nこれ以上食われたらなくなっちまうよ",
+    "en": "Hang on, hang on. I said a little, remember? Eat any more and it’ll all be gone."
+  },
+  {
+    "id": "section/1010/line/75/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1010/line/75/msg_text",
+    "ja": "うー、そこをなんとかー。\nお金ならお嬢が……",
+    "en": "Awww, pretty pleeease? If you need money, the lady can…"
+  },
+  {
+    "id": "section/1010/line/76/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1010/line/76/msg_text",
+    "ja": "お嬢！　いなかった！",
+    "en": "My lady! She’s not here!"
+  },
+  {
+    "id": "section/1010/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/77/msg_text",
+    "ja": "悪ぃが、金の問題じゃねぇんだわ。\nいや、金と代えられるならそれもありか？",
+    "en": "Sorry, kid. Money’s not the issue. Though if I COULD trade it for money, that’s an idea…"
+  },
+  {
+    "id": "section/1010/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/79/msg_text",
+    "ja": "つか、そのお嬢ってったか？\nその人は保護者か何かなのか？\n一緒にいないみてぇだけど",
+    "en": "Wait, did you say “my lady”? Is she your guardian or something? I don’t see her here with you."
+  },
+  {
+    "id": "section/1010/line/80/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1010/line/80/msg_text",
+    "ja": "ホゴシャ？\nお嬢はお嬢だよ？",
+    "en": "Gar-dee-an? My lady’s my lady!"
+  },
+  {
+    "id": "section/1010/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/81/msg_text",
+    "ja": "いや、そうでなくて……。\nそのお嬢はどうした？　はぐれたのか？",
+    "en": "No, that’s not what I… Where’s your lady? Did you get separated?"
+  },
+  {
+    "id": "section/1010/line/82/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1010/line/82/msg_text",
+    "ja": "んんー？",
+    "en": "Hmmm?"
+  },
+  {
+    "id": "section/1010/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/83/msg_text",
+    "ja": "おいおい、迷子の迷子の子猫ちゃんか？\n俺は犬のお巡りさんじゃありませんよ？",
+    "en": "Hey, are you the lost little kitten from the song? ’Cause I’m no doggy policeman."
+  },
+  {
+    "id": "section/1010/line/84/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/1010/line/84/msg_text",
+    "ja": "――お？　おー！\nおったおった！　やっと見つけたわ！",
+    "en": "…Eh? Oi! There y’are! Finally found ya!"
+  },
+  {
+    "id": "section/1010/line/85/msg_character",
+    "ja": "大柄な犬の獣人",
+    "en": "Big Canine Beastman"
+  },
+  {
+    "id": "section/1010/line/85/msg_text",
+    "ja": "えらい探させおってからに！\nようやく見つけたわ、ミミ！",
+    "en": "Had me runnin’ all over the place! Finally tracked ya down, Mimi!"
+  },
+  {
+    "id": "section/1010/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/86/msg_text",
+    "ja": "なんだなんだ！？\nでけぇ声だな、オイ！",
+    "en": "Whoa, what the—?! Talk about an outdoor voice!"
+  },
+  {
+    "id": "section/1010/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/87/msg_text",
+    "ja": "ええっと、ミミの知り合い、\nってことでいいんだよな？",
+    "en": "Uh, I’m gonna go ahead and assume you know Mimi, right?"
+  },
+  {
+    "id": "section/1010/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/88/msg_text",
+    "ja": "あの、つかぬことお聞きしますが……。\nあなたがお嬢、ってことはないですよね？",
+    "en": "Sorry if this is a strange question… You wouldn’t happen to be her lady, would you?"
+  },
+  {
+    "id": "section/1010/line/90/msg_character",
+    "ja": "大柄な犬の獣人",
+    "en": "Big Canine Beastman"
+  },
+  {
+    "id": "section/1010/line/90/msg_text",
+    "ja": "そんなわけあるかい！\nワイのどこがお嬢やねん！\nそんな可愛げある顔に見えるか？",
+    "en": "Like hell I am! What part of me says “my lady” to ya?! Does this look like a sweet little face?"
+  },
+  {
+    "id": "section/1010/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/91/msg_text",
+    "ja": "ですよねー。\nいや、この子が連れはお嬢だって\n言うもんだから、一縷の望みにかけて……",
+    "en": "Didn’t think so. It’s just, the kid said she was with her lady, so I took a gamble on the off chance…"
+  },
+  {
+    "id": "section/1010/line/92/msg_character",
+    "ja": "大柄な犬の獣人",
+    "en": "Big Canine Beastman"
+  },
+  {
+    "id": "section/1010/line/92/msg_text",
+    "ja": "そんな目利きやったら、\n兄ちゃんは賭け事はせん方がええぞ。\n確かに、お嬢はワイらの身内やけどな！",
+    "en": "Lad, with an eye like that, you’d best stay well away from gamblin’. Mind you, the lady IS one of ours!"
+  },
+  {
+    "id": "section/1010/line/93/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/93/msg_text",
+    "ja": "なるほどなるほど……。\nで、再確認だけど、あんたはこの子の保護者\nってことでいいんだよな？",
+    "en": "Right, right… So just to double-check, you ARE this kid’s guardian?"
+  },
+  {
+    "id": "section/1010/line/94/msg_character",
+    "ja": "大柄な犬の獣人",
+    "en": "Big Canine Beastman"
+  },
+  {
+    "id": "section/1010/line/94/msg_text",
+    "ja": "ああ、それでええ、それでええ！\nそれで問題あらへんわ",
+    "en": "Aye, that’ll do, that’ll do! No problem with that."
+  },
+  {
+    "id": "section/1010/line/95/msg_character",
+    "ja": "大柄な犬の獣人",
+    "en": "Big Canine Beastman"
+  },
+  {
+    "id": "section/1010/line/95/msg_text",
+    "ja": "ところでやけど、兄ちゃんの方こそ、\nミミに悪さしとったわけやないわな？",
+    "en": "Now, lad, what about you? You weren’t up to anythin’ funny with Mimi, were ya?"
+  },
+  {
+    "id": "section/1010/line/95/option/0/msg_quote",
+    "ja": "確かにこの子は子猫っぽくて可愛いけど、\n餌付けしてただけだよ",
+    "en": "Sure, she’s cute as a kitten, but all I was doing was putting out some treats."
+  },
+  {
+    "id": "section/1010/line/95/option/0/msg_quote_subject",
+    "ja": "可愛いけど",
+    "en": "She’s cute, but…"
+  },
+  {
+    "id": "section/1010/line/95/option/1/msg_quote",
+    "ja": "確かにモフリスト的に逸材だが、\n本人の許可も得ないで\nそんなことしねぇよ",
+    "en": "As a connoisseur of fluff, I’ll admit she’s a prime specimen. But I wouldn’t pet her without asking!"
+  },
+  {
+    "id": "section/1010/line/95/option/1/msg_quote_subject",
+    "ja": "逸材だが",
+    "en": "She’s got potential, but…"
+  },
+  {
+    "id": "section/1010/line/96/msg_character",
+    "ja": "大柄な犬の獣人",
+    "en": "Big Canine Beastman"
+  },
+  {
+    "id": "section/1010/line/96/msg_text",
+    "ja": "なんやようわからん理屈やが、\n邪まな気持ちで近付いたのと\n違うみたいやな",
+    "en": "Can’t make head or tail of that logic, but it sounds like ya didn’t come near her with anythin’ nasty in mind."
+  },
+  {
+    "id": "section/1010/line/97/msg_character",
+    "ja": "大柄な犬の獣人",
+    "en": "Big Canine Beastman"
+  },
+  {
+    "id": "section/1010/line/97/msg_text",
+    "ja": "ま、ミミになんかしようとしても\n兄ちゃんやったら返り討ちってなもんやろ\nそんぐらい、腕は立つからなぁ！",
+    "en": "Anyway, if a lad like you tried anythin’ with Mimi, she’d give ya a thrashin’. She’s that good in a fight!"
+  },
+  {
+    "id": "section/1010/line/98/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1010/line/98/msg_text",
+    "ja": "はっはっは、冗談きついぜ。\nこんなちっこくて可愛い猫娘が",
+    "en": "Ha ha ha, that’s a good one. A cute little kitten like her—"
+  },
+  {
+    "id": "section/1010/line/99/msg_character",
+    "ja": "大柄な犬の獣人",
+    "en": "Big Canine Beastman"
+  },
+  {
+    "id": "section/1010/line/99/msg_text",
+    "ja": "がははははははは！",
+    "en": "Gahahahahahaha!"
+  },
+  {
+    "id": "section/1010/scene/18/name",
+    "ja": "子猫娘[♪]",
+    "en": "The Kitten Girl[♪]"
+  },
+  {
+    "id": "section/1010/scene/18/route",
+    "ja": "本編：ミミVer.",
+    "en": "Main Story: Mimi Version"
+  }
+]

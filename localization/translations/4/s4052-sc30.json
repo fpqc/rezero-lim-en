@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "section/4052/line/131/msg_text",
+    "ja": "――スバルは、王候補のアナスタシアと『偶\n然』出会って、そのまま食事に誘われること\nになり……",
+    "en": "—Subaru meets the royal candidate Anastasia “by chance” and finds himself invited to lunch..."
+  },
+  {
+    "id": "section/4052/line/132/msg_text",
+    "ja": "――大通りにある軽食屋・昼",
+    "en": "—A café on the main street, daytime"
+  },
+  {
+    "id": "section/4052/line/133/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/4052/line/133/msg_text",
+    "ja": "いただきまーす",
+    "en": "Let's eat!"
+  },
+  {
+    "id": "section/4052/line/134/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/134/msg_text",
+    "ja": "ナツキくんも、遠慮せんと食べてええんよ？",
+    "en": "Go ahead and eat, Mr. Natsuki. No need to be shy."
+  },
+  {
+    "id": "section/4052/line/135/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/135/msg_text",
+    "ja": "飯なら連れがきたら一緒に食うから\n放っておいてくれていい",
+    "en": "I'll eat when my companion gets here. You don't have to worry about me."
+  },
+  {
+    "id": "section/4052/line/136/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/136/msg_text",
+    "ja": "待ち合わせ？\n今、お連れさん何しとるん？",
+    "en": "You meeting up with her? What's she doing now?"
+  },
+  {
+    "id": "section/4052/line/137/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/137/msg_text",
+    "ja": "いろいろだよ……\n竜車の手配とか、いろいろ",
+    "en": "A few things... Arranging a carriage, that sort of thing."
+  },
+  {
+    "id": "section/4052/line/138/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/138/msg_text",
+    "ja": "ふーん、竜車。当てはあるん？",
+    "en": "A carriage, hmm? Do you know where to find one?"
+  },
+  {
+    "id": "section/4052/line/139/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/139/msg_text",
+    "ja": "今、王都で竜車ぁ確保するんは骨なんよ。\nどこぞの誰かが買い集めたとかで",
+    "en": "It's hard to get a dragon carriage in the capital right now. I hear somebody went and bought them all up."
+  },
+  {
+    "id": "section/4052/line/140/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/140/msg_text",
+    "ja": "……マジかよ",
+    "en": "...Seriously?"
+  },
+  {
+    "id": "section/4052/line/141/msg_text",
+    "ja": "これまでのループでは、スバルたちは\nクルシュから竜車を借り受けていたので、\n気付くことはなかったが、",
+    "en": "In the previous loops, Subaru and Rem had borrowed a carriage from Crusch, so he hadn't noticed."
+  },
+  {
+    "id": "section/4052/line/142/msg_text",
+    "ja": "まさか今のルグニカで、竜車の手配が\nそれほど難しいことだったとは。",
+    "en": "He hadn't imagined arranging one could be so difficult in Lugunica right now."
+  },
+  {
+    "id": "section/4052/line/143/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/143/msg_text",
+    "ja": "やっぱり、飲み物だけでも頼んでくれへん？\n店に入ったのに何も注文せぇへんのは\nアカンよ？",
+    "en": "Won't you order a drink at least? You can't pop into a place like this and order nothing, you know."
+  },
+  {
+    "id": "section/4052/line/144/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/144/msg_text",
+    "ja": "いいや、いい。\nそれより竜車のことだけど――",
+    "en": "I'm fine. About the carriage, though—"
+  },
+  {
+    "id": "section/4052/line/145/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/145/msg_text",
+    "ja": "そうやって、すぐ本題に入ろうとする。\n自分の目的ばっかり優先やと相手は喜ばんよ",
+    "en": "See how you go straight to business? No one enjoys being treated like the only thing that matters is what you want."
+  },
+  {
+    "id": "section/4052/line/146/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/146/msg_text",
+    "ja": "交渉の基本は、どんだけ\n相手の懐に入れるか。\nナツキくんはそこがあかんね",
+    "en": "First thing in negotiation is seeing how well you can get people to open up. That's where you're falling short, Mr. Natsuki."
+  },
+  {
+    "id": "section/4052/line/147/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/147/msg_text",
+    "ja": "冗談じゃないんだ。本当に困ってるんだよ。\n明日には王都から出発したい。\nだから本題に入りたいんだ",
+    "en": "I'm not joking. I'm really in trouble. I need to be out of the capital by tomorrow. That's why I want to get to the point."
+  },
+  {
+    "id": "section/4052/line/148/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/148/msg_text",
+    "ja": "情に訴えかけるんも、ウチみたいな人種が\n相手やと下策中の下策やねぇ。\nでも、頑張りは認めよか",
+    "en": "An appeal to sympathy is just about the worst move you can make with someone like me. But I'll give you credit for trying."
+  },
+  {
+    "id": "section/4052/line/149/msg_text",
+    "ja": "そう言って彼女は、パンを包んでいた紙に\n羽根ペンでさらさらと何かを書く――",
+    "en": "She took a quill and wrote something on the paper that had wrapped her bread."
+  },
+  {
+    "id": "section/4052/line/150/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/150/msg_text",
+    "ja": "ほら、ここに竜車が残ってるはずのお店の\n場所と、ウチの名前でサインしといたわ。\nこれで都合つけられる",
+    "en": "Here. That's the address of a shop that should have some carriages left. I've signed my name. You can arrange something with this."
+  },
+  {
+    "id": "section/4052/line/151/msg_text",
+    "ja": "――だが、まだ渡さない。\n書かれた中身も見えぬよう、\nわざわざ小さく折りたたむ。",
+    "en": "But she didn't hand it over yet. In fact, she folded it small enough that Subaru couldn't see what she'd written."
+  },
+  {
+    "id": "section/4052/line/152/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/152/msg_text",
+    "ja": "もったいぶるなよ",
+    "en": "Quit making a big thing of it."
+  },
+  {
+    "id": "section/4052/line/153/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/153/msg_text",
+    "ja": "もったいぶるよお。\nやって――タダで渡したら面白くないやろ？",
+    "en": "I'll make as big a thing as I like. What fun would it be to give it to you for free?"
+  },
+  {
+    "id": "section/4052/line/154/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/154/msg_text",
+    "ja": "ウチはただ、世間話に付き合ってほしいだけ",
+    "en": "All I'm asking is for you to stay and chat a little."
+  },
+  {
+    "id": "section/4052/line/155/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/155/msg_text",
+    "ja": "なんで、そこまで俺みたいなのとの\n世間話にこだわるんだよ。\n得るものなんてないだろ",
+    "en": "What's so important about making small talk with somebody like me? You aren't going to get anything out of it."
+  },
+  {
+    "id": "section/4052/line/156/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/156/msg_text",
+    "ja": "何の意味もないことなんて、\nこの世のどっこにもないとウチは思うとるよ",
+    "en": "I don't believe there's a thing in this world that can't be of some use."
+  },
+  {
+    "id": "section/4052/line/157/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/157/msg_text",
+    "ja": "どこの誰からどんな着想が\n得られるかなんてわからんもん",
+    "en": "You never know who'll give you an idea, or where it'll come from."
+  },
+  {
+    "id": "section/4052/line/158/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/158/msg_text",
+    "ja": "いけしゃあしゃあと言ってくれるぜ。\n……何を話したらいいんだ？",
+    "en": "You say that like it's nothing. ...What do you want to talk about?"
+  },
+  {
+    "id": "section/4052/line/159/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/4052/line/159/msg_text",
+    "ja": "ね、ね、お嬢、お嬢。\nミミ、さっきのもっと食べたい。\n頼んでいーい？",
+    "en": "Hey, hey, missus! Mimi wants more of what she just had. Can Mimi order some?"
+  },
+  {
+    "id": "section/4052/line/160/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/160/msg_text",
+    "ja": "ええよ、好きなだけ食べ。\nあ、でもソースでお口汚すんはダメ",
+    "en": "Sure. Eat as much as you like. Just try not to get sauce all around your mouth."
+  },
+  {
+    "id": "section/4052/line/161/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/4052/line/161/msg_text",
+    "ja": "ぐしぐし拭いてー！",
+    "en": "Wipey wipe, please!"
+  },
+  {
+    "id": "section/4052/line/162/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/162/msg_text",
+    "ja": "はいはい、ぐしぐし。\n――ほら、きれいきれい",
+    "en": "All right, wipey wipe. There, all clean."
+  },
+  {
+    "id": "section/4052/line/163/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/4052/line/163/msg_text",
+    "ja": "やたー、いってくるー！",
+    "en": "Yay! Here Mimi goes!"
+  },
+  {
+    "id": "section/4052/line/164/msg_text",
+    "ja": "口を拭いてもらったミミは\n大はしゃぎで、店員のところに駆けていく。",
+    "en": "With her mouth wiped clean, Mimi ran excitedly over to the server."
+  },
+  {
+    "id": "section/4052/line/165/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/165/msg_text",
+    "ja": "ああ見えても、あの子、\nウチの私兵団の二番手なんやから",
+    "en": "You wouldn't think it to look at her, but that girl is second-in-command of my private force."
+  },
+  {
+    "id": "section/4052/line/166/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/166/msg_text",
+    "ja": "私兵団？",
+    "en": "Private force?"
+  },
+  {
+    "id": "section/4052/line/167/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/167/msg_text",
+    "ja": "カララギやと有名なんやけどね。\nウチのホーシン商会の専属の傭兵団\n『鉄の牙』",
+    "en": "They're well known in Kararagi. The Iron Fang, a mercenary company that works exclusively for my Hoshin Company."
+  },
+  {
+    "id": "section/4052/line/168/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/168/msg_text",
+    "ja": "メチャメチャ可愛いやん？\n抱いて寝ると、もうたまらへんよ？",
+    "en": "Isn't she just adorable? You ought to try cuddling her in bed. It's the best."
+  },
+  {
+    "id": "section/4052/line/169/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/169/msg_text",
+    "ja": "そういう趣味なのかよ……",
+    "en": "That's what you're into, huh...?"
+  },
+  {
+    "id": "section/4052/line/170/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/170/msg_text",
+    "ja": "一つ、こっちのこと教えたんやから、\n今度はナツキくんのこと教えてもらおか。\n――ナツキくんは、どこの出ぇなん？",
+    "en": "I've told you something about myself. Now I'd like you to tell me something about you. Where are you from, Mr. Natsuki?"
+  },
+  {
+    "id": "section/4052/line/171/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/171/msg_text",
+    "ja": "黒い髪なんて滅多におらんし、\nその服も珍しいし",
+    "en": "Black hair's pretty uncommon. Those clothes are unusual too."
+  },
+  {
+    "id": "section/4052/line/172/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/172/msg_text",
+    "ja": "出身は地球の日本で、\nこの服はジャージってもんだ。\nたぶん世界で一着しかない",
+    "en": "I'm from Japan, on Earth. This is called a tracksuit. It's probably the only one in the world."
+  },
+  {
+    "id": "section/4052/line/173/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/173/msg_text",
+    "ja": "チキューのニッポンって、\n聞いたことないけど……どこの話？",
+    "en": "Japan on Ear-th? I've never heard of it. Where is that?"
+  },
+  {
+    "id": "section/4052/line/174/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/174/msg_text",
+    "ja": "大瀑布の向こう側だよ。\n東の東、さらに東のジパングだ",
+    "en": "Beyond the Great Waterfall. East of the east, and east again, to Zipangu."
+  },
+  {
+    "id": "section/4052/line/175/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/175/msg_text",
+    "ja": "大瀑布――\n……ふうん",
+    "en": "The Great Waterfall... I see."
+  },
+  {
+    "id": "section/4052/line/176/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/176/msg_text",
+    "ja": "――？　笑わないのか？\nラインハルトには馬鹿受けだったんだけど",
+    "en": "—Hm? You're not laughing? Reinhard thought it was hilarious."
+  },
+  {
+    "id": "section/4052/line/177/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/177/msg_text",
+    "ja": "ん。そう、やね。極々たまに、\n大瀑布の向こうからきたなんて話は\n聞いたことあるんよ",
+    "en": "Well, let's see. Every once in a great while I've heard stories about someone coming from beyond the Great Waterfall."
+  },
+  {
+    "id": "section/4052/line/178/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/178/msg_text",
+    "ja": "ユーモアのある人間が俺以外にも\nいるもんなんだな。有名人か？",
+    "en": "I guess I'm not the only person with a sense of humor. Anyone famous?"
+  },
+  {
+    "id": "section/4052/line/179/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/179/msg_text",
+    "ja": "『荒れ地のホーシン』や",
+    "en": "Hoshin of the Wastes."
+  },
+  {
+    "id": "section/4052/line/180/msg_text",
+    "ja": "その名は、前に聞いたことがある。\n王選の開幕式典のときに、彼女の口から。\nたしか、カララギの建国者――",
+    "en": "He'd heard the name before, from her own lips at the opening of the Royal Selection. If he remembered right, Hoshin founded Kararagi."
+  },
+  {
+    "id": "section/4052/line/181/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/181/msg_text",
+    "ja": "ホーシンは、別に\n先祖ってわけじゃないんだろ？\nあやかって付けたって言ってたよな",
+    "en": "Hoshin isn't actually your ancestor, right? You said you took his name for luck."
+  },
+  {
+    "id": "section/4052/line/182/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/182/msg_text",
+    "ja": "血筋でも何でもないよ。名乗ってるだけ。\n商売と出世の神様みたいなもんやし、\n縁起がええやろ",
+    "en": "No blood relation at all. I just use his name. He's practically the god of business and getting ahead. Good luck, don't you think?"
+  },
+  {
+    "id": "section/4052/line/183/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/183/msg_text",
+    "ja": "それって、すげぇ度胸いる話だな。\n失敗してたら指差されて笑われてたろ",
+    "en": "That took guts. If you'd failed, people would've pointed and laughed."
+  },
+  {
+    "id": "section/4052/line/184/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/184/msg_text",
+    "ja": "――でも、ウチはここまできた",
+    "en": "—But I made it this far."
+  },
+  {
+    "id": "section/4052/line/185/msg_text",
+    "ja": "たしかに御利益はあったらしい。\n彼女の破天荒な立身出世振りは、\nホーシンの姓に相応しかろう。",
+    "en": "Evidently the name had brought her luck. Her extraordinary rise had lived up to it."
+  },
+  {
+    "id": "section/4052/line/186/msg_text",
+    "ja": "この少女は、大人物だ。\nクルシュともプリシラとも\n異なるタイプのカリスマだ。",
+    "en": "This young woman was a force in her own right. Her charisma was quite different from Crusch's or Priscilla's."
+  },
+  {
+    "id": "section/4052/line/187/msg_text",
+    "ja": "――スバルはそんなことを考えていたが、\n店の真横で、荷車を引く地竜が\n鳴き声を上げ、現実に引き戻された。",
+    "en": "—Subaru was mulling that over when a ground dragon pulling a cart just outside the shop cried out and brought him back to the moment."
+  },
+  {
+    "id": "section/4052/line/188/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/188/msg_text",
+    "ja": "王都には、最近、いろんな人が\n集まっとる。雰囲気が前と違うやろ？\nナツキくんは気付かん？",
+    "en": "All sorts of people have been coming to the capital lately. The whole place feels different, doesn't it? Haven't you noticed?"
+  },
+  {
+    "id": "section/4052/line/189/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/189/msg_text",
+    "ja": "……そう言われれば",
+    "en": "...Now that you mention it."
+  },
+  {
+    "id": "section/4052/line/189/option/0/msg_quote",
+    "ja": "殺気立ってたような感じはあったな",
+    "en": "It has felt like people were spoiling for a fight."
+  },
+  {
+    "id": "section/4052/line/189/option/0/msg_quote_subject",
+    "ja": "殺気立ってる",
+    "en": "The city feels tense"
+  },
+  {
+    "id": "section/4052/line/189/option/1/msg_quote",
+    "ja": "前より町中、商売めいてるというか\n活気あるっていうか",
+    "en": "The town feels busier than before, like there's more business going on everywhere."
+  },
+  {
+    "id": "section/4052/line/189/option/1/msg_quote_subject",
+    "ja": "商売めいてる",
+    "en": "Business is picking up"
+  },
+  {
+    "id": "section/4052/line/190/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/190/msg_text",
+    "ja": "王選だからか？",
+    "en": "Is that because of the Royal Selection?"
+  },
+  {
+    "id": "section/4052/line/191/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/191/msg_text",
+    "ja": "上が動けば人が動く。人が動けば物が動く。\nちなみに、今の王都では色々と物の価値が\n変動しとるんやけど、",
+    "en": "When people at the top make a move, others move too. When people move, goods follow. All sorts of prices are shifting in the capital right now."
+  },
+  {
+    "id": "section/4052/line/192/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/192/msg_text",
+    "ja": "特に重宝されるんは鉄製品。\n剣やら槍やらの武器が、王都の内外から\n集められとるよ",
+    "en": "Iron goods are especially valuable. Swords, spears, weapons of all kinds are being bought up both inside and outside the capital."
+  },
+  {
+    "id": "section/4052/line/193/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/193/msg_text",
+    "ja": "鉄と武器って……\n集めてる奴は、まさか戦争でも\nする気でいるんじゃねぇだろうな",
+    "en": "Iron and weapons...? Whoever's stockpiling all that isn't planning to start a war, are they?"
+  },
+  {
+    "id": "section/4052/line/194/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/194/msg_text",
+    "ja": "目的は物そのものより\n経済を回すこと、って可能性もあるよ",
+    "en": "They might be looking to get money moving more than they want the goods themselves."
+  },
+  {
+    "id": "section/4052/line/195/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/195/msg_text",
+    "ja": "今の口振りだと、鉄を集めてる奴が\n誰なのか有名なのか？",
+    "en": "The way you say that, is it common knowledge who's buying the iron?"
+  },
+  {
+    "id": "section/4052/line/196/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/196/msg_text",
+    "ja": "ナツキくんも、よぅ知ってるお人やよ。\nクルシュ・カルステン公爵",
+    "en": "You know her quite well yourself. Duchess Crusch Karsten."
+  },
+  {
+    "id": "section/4052/line/197/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/197/msg_text",
+    "ja": "クルシュが……？\nそういえば、ひっきりなしに来客があったが",
+    "en": "Crusch...? Come to think of it, she did have a steady stream of visitors."
+  },
+  {
+    "id": "section/4052/line/198/msg_character",
+    "ja": "ラッセル",
+    "en": "Russell"
+  },
+  {
+    "id": "section/4052/line/198/msg_text",
+    "ja": "以後、お見知りおきを。\n――ナツキ・スバル殿",
+    "en": "I hope you will remember me, Mr. Subaru Natsuki."
+  },
+  {
+    "id": "section/4052/line/199/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/199/msg_text",
+    "ja": "そうか、ラッセルって男が\n顔を見せたのもそれが理由……",
+    "en": "Right, that must be why that Russell guy showed up too..."
+  },
+  {
+    "id": "section/4052/line/200/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/200/msg_text",
+    "ja": "ラッセル・フェロー？　大物やね。\n――まあまあ、参考にはなったかなぁ",
+    "en": "Russell Fellow? That's a big name. Well, well. That's useful to know."
+  },
+  {
+    "id": "section/4052/line/201/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/201/msg_text",
+    "ja": "ありがとな、ナツキくん",
+    "en": "Thanks, Mr. Natsuki."
+  },
+  {
+    "id": "section/4052/line/202/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/202/msg_text",
+    "ja": "？　どうして礼なんか？",
+    "en": "Huh? What are you thanking me for?"
+  },
+  {
+    "id": "section/4052/line/203/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/203/msg_text",
+    "ja": "なんでやと思う？",
+    "en": "What do you think?"
+  },
+  {
+    "id": "section/4052/line/203/option/0/msg_quote",
+    "ja": "……情報を得るために、\n探りを入れてたのか",
+    "en": "...You were fishing for information, weren't you?"
+  },
+  {
+    "id": "section/4052/line/203/option/0/msg_quote_subject",
+    "ja": "探りか",
+    "en": "Realize she was probing"
+  },
+  {
+    "id": "section/4052/line/203/option/1/msg_quote",
+    "ja": "いや、よくわからねぇけど……",
+    "en": "No, I have no idea..."
+  },
+  {
+    "id": "section/4052/line/203/option/1/msg_quote_subject",
+    "ja": "わからない",
+    "en": "Say you don't know"
+  },
+  {
+    "id": "section/4052/line/204/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/204/msg_text",
+    "ja": "おかげで十分、聞きたいことは聞き出せたわ",
+    "en": "Thanks to you, I've found out just about everything I wanted to know."
+  },
+  {
+    "id": "section/4052/line/205/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/205/msg_text",
+    "ja": "ケンカ別れして、クルシュさんのとこ\n出たんが昨日の夜やろ？",
+    "en": "You had a falling-out with Miss Crusch and left her place last night, right?"
+  },
+  {
+    "id": "section/4052/line/206/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/206/msg_text",
+    "ja": "今なら口も目も表情も、色んなところが\n滑らせやすいん違うかなと思うたんよ",
+    "en": "I figured your tongue might slip now, or your eyes and the look on your face might give you away."
+  },
+  {
+    "id": "section/4052/line/207/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/207/msg_text",
+    "ja": "最初から仕組んでいたのかよ！！",
+    "en": "You set this up from the beginning?!"
+  },
+  {
+    "id": "section/4052/line/208/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/208/msg_text",
+    "ja": "こ、こんなやり方して満足なのかよ！\nこんな……騙し討ちみたいなやり方で！",
+    "en": "I-is that really good enough for you?! Ambushing somebody like this?!"
+  },
+  {
+    "id": "section/4052/line/209/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/209/msg_text",
+    "ja": "自分の正しさを信じてもらいたいなら、\n相応のものを見せなあかんよ",
+    "en": "If you want someone to believe you're in the right, you need to give them something to believe in."
+  },
+  {
+    "id": "section/4052/line/210/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/210/msg_text",
+    "ja": "そしてウチはナツキくんにそれを見ない。\n評価を変えるには、\n別の評価で覆す以外にない",
+    "en": "And I don't see that in you, Mr. Natsuki. If you want to change what people think of you, give them something new to judge you by."
+  },
+  {
+    "id": "section/4052/line/211/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/211/msg_text",
+    "ja": "評価を決めるんは\nそれまでの行い……つまり過去や。\n何をどうしても過去は変わらん",
+    "en": "People judge you by what you've done. In other words, by the past. And no matter what you do, the past won't change."
+  },
+  {
+    "id": "section/4052/line/212/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/212/msg_text",
+    "ja": "やから、ウチの中の\nナツキくんの評価も変わらんまま",
+    "en": "So my opinion of you hasn't changed either."
+  },
+  {
+    "id": "section/4052/line/213/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/213/msg_text",
+    "ja": "やらかしたことは、\n絶対に消えてなくならんよ？",
+    "en": "What you've already done isn't ever going to go away, you know."
+  },
+  {
+    "id": "section/4052/line/214/msg_text",
+    "ja": "スバルは椅子から立ち上がり、\nアナスタシアに詰め寄ろうとする。\nが、そんな彼の前に立ちはだかったのは――",
+    "en": "Subaru rose from his chair and went to confront Anastasia. But somebody stepped in front of him..."
+  },
+  {
+    "id": "section/4052/line/215/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/4052/line/215/msg_text",
+    "ja": "おにーさん、お嬢にそれ以上は\nちかづいたらダメー",
+    "en": "Mister, you're not getting any closer to the missus."
+  },
+  {
+    "id": "section/4052/line/216/msg_text",
+    "ja": "この猫耳の少女だった。",
+    "en": "The cat-eared girl stood in his way."
+  },
+  {
+    "id": "section/4052/line/217/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/4052/line/217/msg_text",
+    "ja": "ミミ、ちょーつおいから",
+    "en": "Mimi's super strong."
+  },
+  {
+    "id": "section/4052/line/218/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/218/msg_text",
+    "ja": "ありがと、ミミ。\nでも、なんもせんでええよ。\nナツキくんも何もできんはずやから",
+    "en": "Thank you, Mimi. You don't need to do anything, though. Mr. Natsuki can't do anything either."
+  },
+  {
+    "id": "section/4052/line/219/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/219/msg_text",
+    "ja": "お前らは主従揃って最悪だ！\nクソ食らえだ！",
+    "en": "You and your knight are the damn worst! To hell with both of you!"
+  },
+  {
+    "id": "section/4052/line/220/msg_text",
+    "ja": "スバルは感情のまま\n竜車のメモを破り捨てようとするが――",
+    "en": "In a fit of anger, Subaru almost tore up the note about the carriage."
+  },
+  {
+    "id": "section/4052/line/221/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/221/msg_text",
+    "ja": "……ユリウスも報われんなぁ。\nウチのせいでもあるけど",
+    "en": "...Poor Julius. He deserved better. That's partly my fault, too."
+  },
+  {
+    "id": "section/4052/line/222/msg_text",
+    "ja": "悔しさで唇を噛みつつ、思いとどまる。\n今はこの紙切れ一枚が、生命線だ。",
+    "en": "Subaru bit his lip and stopped himself. Right now that scrap of paper was his lifeline."
+  },
+  {
+    "id": "section/4052/line/223/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/223/msg_text",
+    "ja": "さすがに、そこまで馬鹿はしぃひんのやね。\n安心したわ。――ミミ、いくよ",
+    "en": "Well, I'm relieved you're not quite that foolish. Come on, Mimi."
+  },
+  {
+    "id": "section/4052/line/224/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/4052/line/224/msg_text",
+    "ja": "あーい！",
+    "en": "Ooookay!"
+  },
+  {
+    "id": "section/4052/line/225/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/225/msg_text",
+    "ja": "最後に一個だけ",
+    "en": "One last thing."
+  },
+  {
+    "id": "section/4052/line/226/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/226/msg_text",
+    "ja": "交渉の秘訣は、交渉のテーブルに着く前に\nどれだけ準備できるかぁで決まる",
+    "en": "The trick to negotiating is how much you can do before you sit down at the table."
+  },
+  {
+    "id": "section/4052/line/227/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/227/msg_text",
+    "ja": "自分が知ってて、相手が欲しがるもんを\nぶら下げる。欲しい欲しいばっかりの、\nナツキくんに足らんのはそこやね",
+    "en": "Find out what the other person wants, then offer something they can't pass up. You've spent the whole time asking for things. That's what you're missing, Mr. Natsuki."
+  },
+  {
+    "id": "section/4052/line/228/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/228/msg_text",
+    "ja": "ほんなら、いこか。――みんな",
+    "en": "Well, let's go. —All of you."
+  },
+  {
+    "id": "section/4052/line/229/msg_text",
+    "ja": "ぱんぱん、とアナスタシアが手を叩くと、\n店にいた客たちが一斉に立ち上がる。\n見れば皆、揃いのフード姿であり――",
+    "en": "Anastasia clapped twice. The café's patrons rose as one. All of them wore matching hoods."
+  },
+  {
+    "id": "section/4052/line/230/msg_text",
+    "ja": "頭の不自然な膨らみから、獣の耳が\n隠れているのが察せられた。\n全員、ミミと同じく獣人であったのだろう。",
+    "en": "The odd bumps beneath their hoods suggested ears. They must all have been beastfolk, like Mimi."
+  },
+  {
+    "id": "section/4052/line/231/msg_text",
+    "ja": "アナスタシアの私兵団『鉄の牙』\n――その名がはっきりと脳裏をよぎった。",
+    "en": "Anastasia's private force, the Iron Fang. The name flashed into Subaru's mind."
+  },
+  {
+    "id": "section/4052/line/232/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/4052/line/232/msg_text",
+    "ja": "おにーさん、まったねー！",
+    "en": "See you later, mister!"
+  },
+  {
+    "id": "section/4052/line/233/msg_text",
+    "ja": "――交渉のテーブルに着く前に、\nどれだけ準備できるか。\nつまりは、そういうことだった。",
+    "en": "—How much you can do before you sit down at the table. So that was what she meant."
+  },
+  {
+    "id": "section/4052/line/234/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/234/msg_text",
+    "ja": "クソがぁ！",
+    "en": "Damn it!"
+  },
+  {
+    "id": "section/4052/line/235/msg_text",
+    "ja": "不甲斐ない自分に堪え切れず、\nスバルはテーブルに拳を叩きつけたが、\n奇しくも――",
+    "en": "Unable to stand his own helplessness, Subaru slammed his fist on the table. As luck would have it..."
+  },
+  {
+    "id": "section/4052/line/236/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4052/line/236/msg_text",
+    "ja": "――スバルくん？",
+    "en": "—Subaru?"
+  },
+  {
+    "id": "section/4052/line/237/msg_text",
+    "ja": "ちょうど待ち合わせの時間に\nなっていたようだ。\n見苦しい姿をレムに見られた。",
+    "en": "It was already the time they'd agreed to meet. Rem had caught him making a spectacle of himself."
+  },
+  {
+    "id": "section/4052/line/238/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4052/line/238/msg_text",
+    "ja": "スバルくん、どうしたんですか？\n何かあった……",
+    "en": "Subaru, what's wrong? Did something happen...?"
+  },
+  {
+    "id": "section/4052/line/239/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/239/msg_text",
+    "ja": "――なんでもない。\nレム、結果はどうだった？",
+    "en": "—Nothing. Rem, how did it go?"
+  },
+  {
+    "id": "section/4052/line/240/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4052/line/240/msg_text",
+    "ja": "騎士団詰所の方に、魔女教の暗躍を\n報告してきました。ロズワール様の\nお名前を出したのですけど……",
+    "en": "I reported the Witch's Cult's activity at the knights' barracks. I gave them Lord Roswaal's name, but..."
+  },
+  {
+    "id": "section/4052/line/241/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/241/msg_text",
+    "ja": "いい返事はもらえなかったか",
+    "en": "They didn't give you the answer we wanted."
+  },
+  {
+    "id": "section/4052/line/242/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4052/line/242/msg_text",
+    "ja": "……似たような報告が騎士団に\nいくつも上がっているみたいです",
+    "en": "...It seems the knights have received a number of reports like ours."
+  },
+  {
+    "id": "section/4052/line/243/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4052/line/243/msg_text",
+    "ja": "魔女教は背景が不鮮明ですから、\n確かめようのない密告が\n後を絶たないらしくて",
+    "en": "With so little known about the Witch's Cult, they have no end of tip-offs they can't verify."
+  },
+  {
+    "id": "section/4052/line/244/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/244/msg_text",
+    "ja": "ああ、なるほど。……それで本物が\n隠れちまってるってんなら、笑えねぇ",
+    "en": "Oh, I get it. ...If the real thing gets buried in all that, it's no laughing matter."
+  },
+  {
+    "id": "section/4052/line/245/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/245/msg_text",
+    "ja": "戦力を掻き集めるのが不可能だっていうなら\n……悔しいけど、仕方ない",
+    "en": "If there's no way to get fighters together... it kills me to say it, but we're out of options."
+  },
+  {
+    "id": "section/4052/line/246/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4052/line/246/msg_text",
+    "ja": "どう、しますか？",
+    "en": "What... will we do?"
+  },
+  {
+    "id": "section/4052/line/247/msg_character",
+    "ja": "ペテルギウス",
+    "en": "Petelgeuse"
+  },
+  {
+    "id": "section/4052/line/247/msg_text",
+    "ja": "ケタケタケタケタケタケタケタ\nケタケタケタケタケタケタ\nケタケタケタケタケタケタケタ",
+    "en": "Heh heh heh heh heh heh heh heh heh heh heh heh heh heh heh!"
+  },
+  {
+    "id": "section/4052/line/248/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/248/msg_text",
+    "ja": "屋敷に帰るんだ。\n戻って、エミリアやラムを連れ出す",
+    "en": "We'll go back to the manor. We'll get Emilia and Ram out."
+  },
+  {
+    "id": "section/4052/line/249/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/249/msg_text",
+    "ja": "王都でも、ロズワールが\n出かけてる先でもいい。\nとにかく、あの場所は危険なんだ",
+    "en": "We can take them to the capital or wherever Roswaal's gone. Either way, it's dangerous to stay there."
+  },
+  {
+    "id": "section/4052/line/250/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4052/line/250/msg_text",
+    "ja": "それなんですが、実は\n屋敷に帰るための竜車が……",
+    "en": "About that, we still haven't found a dragon carriage that'll take us back to the manor..."
+  },
+  {
+    "id": "section/4052/line/251/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/251/msg_text",
+    "ja": "この紙の店にいけば手に入る",
+    "en": "We can get one at the shop written on this paper."
+  },
+  {
+    "id": "section/4052/line/252/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4052/line/252/msg_text",
+    "ja": "本当ですか？　そんなものどこで……\nスバルくん、さすがです！",
+    "en": "Really? Where did you get that...? You're amazing, Subaru!"
+  },
+  {
+    "id": "section/4052/line/253/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/253/msg_text",
+    "ja": "さすが。さすがか。\n……はは、レムは面白いな",
+    "en": "Amazing. Oh, am I? ...Hah. You're funny, Rem."
+  },
+  {
+    "id": "section/4052/line/25320/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/25320/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4052/line/254/msg_text",
+    "ja": "お情けで恵んでもらった戦利品だ。\nレムは心からの賞賛していたのであろうが、\nスバルの口には乾いた笑いが自然と浮かぶ。",
+    "en": "It was a scrap someone had thrown him out of pity. Rem surely meant her praise, but all that came out of Subaru was a dry laugh."
+  },
+  {
+    "id": "section/4052/line/255/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/255/msg_text",
+    "ja": "時間がない。すぐにでも出よう",
+    "en": "We're out of time. Let's go right away."
+  },
+  {
+    "id": "section/4052/line/256/msg_text",
+    "ja": "苛立ちながら歩くスバルの後ろを、\n歩幅の合わないレムが\n懸命に速度を合わせてついていく――",
+    "en": "Subaru walked off in a temper. Rem hurried after him, trying her best to match his longer strides."
+  },
+  {
+    "id": "section/4052/line/257/msg_text",
+    "ja": "そんなレムの姿に、振り返ることを忘れた\nスバルはついに気付くことはなかった。",
+    "en": "Subaru never once looked over his shoulder. He never saw."
+  },
+  {
+    "id": "section/4052/line/258/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/258/msg_text",
+    "ja": "わからんなら、それでええけどな？",
+    "en": "If you don't know, that's fine too."
+  },
+  {
+    "id": "section/4052/line/259/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/line/259/msg_text",
+    "ja": "せやね",
+    "en": "Right."
+  },
+  {
+    "id": "section/4052/line/29884/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4052/line/29884/msg_text",
+    "ja": "――？",
+    "en": "—?"
+  },
+  {
+    "id": "section/4052/line/33294/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/33294/msg_text",
+    "ja": "…………？",
+    "en": "...?"
+  },
+  {
+    "id": "section/4052/line/60635/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/60635/msg_text",
+    "ja": "――――ッ",
+    "en": "—!"
+  },
+  {
+    "id": "section/4052/line/64639/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/64639/msg_text",
+    "ja": "！",
+    "en": "!"
+  },
+  {
+    "id": "section/4052/line/76900/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4052/line/76900/msg_text",
+    "ja": "…………",
+    "en": "..."
+  },
+  {
+    "id": "section/4052/scene/30/name",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/4052/scene/30/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

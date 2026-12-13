@@ -1,0 +1,1927 @@
+[
+  {
+    "id": "section/5112/line/1/msg_text",
+    "ja": "――魔女教徒ケティを捕らえたアナスタシア\nは、魔女教討伐の次の段階に向けて、布石を\n打つ。",
+    "en": "With Kety the Witch Cultist in custody, Anastasia sets the next stage of the operation in motion."
+  },
+  {
+    "id": "section/5112/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/10/msg_text",
+    "ja": "どっちにしろ、ろくでもねぇな……！",
+    "en": "Either way, that’s a hell of a thing to be planning...!"
+  },
+  {
+    "id": "section/5112/line/100/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/100/msg_text",
+    "ja": "……嘆かわしいことです",
+    "en": "...A lamentable state of affairs."
+  },
+  {
+    "id": "section/5112/line/101/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5112/line/101/msg_text",
+    "ja": "まー、魔女教はこの世界の暗部にして、\n禁忌だからネ……",
+    "en": "Well, the Witch’s Cult is the darkest corner of this world, and one best left alone."
+  },
+  {
+    "id": "section/5112/line/102/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5112/line/102/msg_text",
+    "ja": "そんなことよりも、\n力になれそうな気がするんだけど\nフェリちゃんも手を貸したほうがいい？",
+    "en": "Anyway, I think I can help. Would you like Ferri to lend a hand?"
+  },
+  {
+    "id": "section/5112/line/103/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/103/msg_text",
+    "ja": "おお！　我々としても、\n『青』と共に仕事ができるとは光栄です！",
+    "en": "Oh! It would be an honor to work alongside the Blue!"
+  },
+  {
+    "id": "section/5112/line/104/msg_text",
+    "ja": "フェリスと学者たちは、\n拘束されたケティに手のひらを当て、\n背中や顔の周りなどを調べ始める。",
+    "en": "Ferris and the scholars rested their hands on the bound Kety, examining his back, face, and the rest of his body."
+  },
+  {
+    "id": "section/5112/line/105/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/105/msg_text",
+    "ja": "何やってんの、それ",
+    "en": "What are you doing?"
+  },
+  {
+    "id": "section/5112/line/106/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/106/msg_text",
+    "ja": "水系統の魔法で体の内部から探っています。\n魔女教徒は体内に自害用の猛毒を隠している\nことがあるので、まずはその除去を",
+    "en": "We are using water magic to search inside his body. Cultists sometimes hide a deadly poison inside themselves so they can take their own lives. We’ll remove it first."
+  },
+  {
+    "id": "section/5112/line/107/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/107/msg_text",
+    "ja": "自害！？　そんなことまで……",
+    "en": "They kill themselves?! They go that far...?"
+  },
+  {
+    "id": "section/5112/line/108/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/108/msg_text",
+    "ja": "他にも、どんな仕掛けがあるか\n探ってみないとわかりません",
+    "en": "We can’t say yet what else they might have hidden in him."
+  },
+  {
+    "id": "section/5112/line/109/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/109/msg_text",
+    "ja": "おかしな部分があったら、\nなんでもいいから言ったってな",
+    "en": "If you find anything strange, tell me, no matter what it is."
+  },
+  {
+    "id": "section/5112/line/11/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/11/msg_text",
+    "ja": "魔女教徒相手にするいうんは、\nこういうことなんやろうね",
+    "en": "I suppose that’s what we can expect when we go up against Witch Cultists."
+  },
+  {
+    "id": "section/5112/line/110/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5112/line/110/msg_text",
+    "ja": "ん〜、胸にゲートの澱みっていうか、\nおかしなマナの塊がありますネ",
+    "en": "Hmm. There’s a kind of sludge around the Gate in his chest. It feels like a strange clump of mana."
+  },
+  {
+    "id": "section/5112/line/111/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/111/msg_text",
+    "ja": "ゲートの脆弱さから考えると、\n元からあるものではないですな。\n後天的に植え付けられたものと思われます",
+    "en": "His Gate is so fragile that I doubt it could have formed there naturally. It must have been put there afterward."
+  },
+  {
+    "id": "section/5112/line/112/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5112/line/112/msg_text",
+    "ja": "強いて言えば、陰系統っぽいけどネ……",
+    "en": "If I had to guess, it feels like Yin magic..."
+  },
+  {
+    "id": "section/5112/line/113/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5112/line/113/msg_text",
+    "ja": "う〜ばっちぃ。溶かして掻き混ぜて\n消しちゃいますネ！",
+    "en": "Ugh, yucky. I’ll dissolve it, stir it up, and get rid of it."
+  },
+  {
+    "id": "section/5112/line/114/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/114/msg_text",
+    "ja": "おかしなマナの塊、か。\nそれが、魔女教徒の特徴なのか……？",
+    "en": "A strange clump of mana, huh? So is that how you can tell someone’s a Witch Cultist?"
+  },
+  {
+    "id": "section/5112/line/115/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5112/line/115/msg_text",
+    "ja": "これも自殺用かな？\n毒じゃなくて、爆発しそう",
+    "en": "Maybe this is to let him kill himself, too. It doesn’t feel like poison. It feels like it would explode."
+  },
+  {
+    "id": "section/5112/line/116/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/116/msg_text",
+    "ja": "自爆テロとか最悪だな……",
+    "en": "A suicide attack? That’s awful..."
+  },
+  {
+    "id": "section/5112/line/117/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/117/msg_text",
+    "ja": "――なんやおかしない？",
+    "en": "Doesn’t something about that seem strange?"
+  },
+  {
+    "id": "section/5112/line/118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/118/msg_text",
+    "ja": "――え？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/5112/line/119/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/119/msg_text",
+    "ja": "何でさっきは自爆せずに\n短剣でウチのことを殺そうとしたんやろ",
+    "en": "Why would he try to kill me with a dagger before, instead of setting off the explosion?"
+  },
+  {
+    "id": "section/5112/line/12/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/12/msg_text",
+    "ja": "まぁ、ケティさんが魔女教徒だったんは\n残念やけど、手っ取り早く魔女教徒を\n生け捕りにできたんは不幸中の幸いや",
+    "en": "It’s a shame about Mr. Kety, but we’ve captured a Witch Cultist alive sooner than we could have hoped."
+  },
+  {
+    "id": "section/5112/line/120/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/120/msg_text",
+    "ja": "……どうやら、彼のゲートでは\nこの術式を起動させることは無理です",
+    "en": "...It seems his Gate could not possibly activate the spell."
+  },
+  {
+    "id": "section/5112/line/121/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/121/msg_text",
+    "ja": "無理？　なんだそりゃ。\n自爆できないのに自爆用の術式を\n自分の中に入れてるってのか？",
+    "en": "Couldn’t? What sense does that make? He’s got a spell inside him to blow himself up, but he can’t use it?"
+  },
+  {
+    "id": "section/5112/line/122/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5112/line/122/msg_text",
+    "ja": "おまけに、結構複雑で、\n仕込むのはかなり大変な代物だネ",
+    "en": "It’s pretty complicated, too. Putting that in someone must’ve taken a lot of work."
+  },
+  {
+    "id": "section/5112/line/123/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5112/line/123/msg_text",
+    "ja": "火力は仕込む相手のゲートに依存するし、\nあんまり効率が良くない感じがするかも",
+    "en": "The force of the spell depends on the person’s Gate. It doesn’t seem terribly efficient."
+  },
+  {
+    "id": "section/5112/line/124/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/124/msg_text",
+    "ja": "効率良くない上に、自分じゃ使えない術式\n……なんか、厄ネタって感じがしねぇか？",
+    "en": "It’s inefficient, and he can’t use it himself... Does anyone else think we’re missing something bad?"
+  },
+  {
+    "id": "section/5112/line/125/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/125/msg_text",
+    "ja": "対話鏡の入手に情報の流布……\nあるいは彼は特別な立場の\n魔女教徒であったのかもしれません",
+    "en": "Obtaining the conversation mirrors, transmitting information... Perhaps he occupied a special position in the Witch’s Cult."
+  },
+  {
+    "id": "section/5112/line/126/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/126/msg_text",
+    "ja": "ただの魔女教徒の一人ではなく、\n率いる存在にとっての特別な――、",
+    "en": "Someone of special importance to their leader, rather than an ordinary cultist..."
+  },
+  {
+    "id": "section/5112/line/127/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5112/line/127/msg_text",
+    "ja": "……スバル、今なんと？",
+    "en": "Subaru... What did you just say?"
+  },
+  {
+    "id": "section/5112/line/128/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/128/msg_text",
+    "ja": "いや、一瞬、思いついただけだ。\nただ、あいつが言った言葉の中で、\nそれがちょっと引っかかって……",
+    "en": "No, it only came to me for a second. I remembered something that guy said, and it’s been bothering me..."
+  },
+  {
+    "id": "section/5112/line/129/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/129/msg_text",
+    "ja": "あいつ？　それ、誰のことなん？\n――。まさか、魔女教の人間？",
+    "en": "That guy? Who do you mean? ...Surely you don’t mean someone in the Witch’s Cult?"
+  },
+  {
+    "id": "section/5112/line/13/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/13/msg_text",
+    "ja": "狙い通りのもんを持ってる確率は高なった。\nティビー、頼むわ",
+    "en": "That makes it more likely he’s carryin’ what we want. Tivey, if you please."
+  },
+  {
+    "id": "section/5112/line/130/msg_text",
+    "ja": "スバルは、十秒ほどの逡巡を経て、\n慎重に頷いた。",
+    "en": "Subaru considered it for ten seconds or so, then nodded carefully."
+  },
+  {
+    "id": "section/5112/line/131/msg_text",
+    "ja": "その場にいた全員が\n目を見開いて息を呑む。",
+    "en": "Everyone’s eyes went wide, and they drew a sharp breath."
+  },
+  {
+    "id": "section/5112/line/132/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/132/msg_text",
+    "ja": "ああ、そうだ。魔女教の、大罪司教。\n『怠惰』担当とか言ってた奴だ",
+    "en": "Yeah. The Witch’s Cult’s Sin Archbishop. The one who said he represented Sloth."
+  },
+  {
+    "id": "section/5112/line/133/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5112/line/133/msg_text",
+    "ja": "本当？\nスバルきゅん、嘘ついてない？",
+    "en": "Seriously? You’re not making that up, Subaru sweetie?"
+  },
+  {
+    "id": "section/5112/line/134/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/134/msg_text",
+    "ja": "僥倖やないの。この先に待ち受けるんは\n大罪司教なんやろ？　詳しく話、聞かせてや",
+    "en": "What a stroke of luck. There’s a Sin Archbishop waiting for us up ahead, then? Tell me everything."
+  },
+  {
+    "id": "section/5112/line/13449/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5112/line/13449/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5112/line/135/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/135/msg_text",
+    "ja": "嘘なんかじゃねぇよ。\n俺が見た『怠惰』は本物だ",
+    "en": "I’m not lying. The Sloth I saw was the real thing."
+  },
+  {
+    "id": "section/5112/line/13584/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/13584/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5112/line/136/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/136/msg_text",
+    "ja": "奴はガリガリに痩せた、\nぎょろ目の化け物みたいな野郎だ",
+    "en": "He’s a skinny, pop-eyed freak who looks like a monster."
+  },
+  {
+    "id": "section/5112/line/137/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/137/msg_text",
+    "ja": "変なしゃべり方して、\n同じようなことばっかり、言ってた……",
+    "en": "He talks strangely, and he kept saying the same kind of thing over and over..."
+  },
+  {
+    "id": "section/5112/line/138/msg_text",
+    "ja": "口にすれば、その幻影がはっきりと\n脳裏に蘇る。",
+    "en": "Saying it aloud brought his image vividly back to mind."
+  },
+  {
+    "id": "section/5112/line/139/msg_text",
+    "ja": "思い出しただけで吐き気を催すが\n目を背けるわけにもいかない。",
+    "en": "The memory alone nauseated him. He couldn’t let himself look away."
+  },
+  {
+    "id": "section/5112/line/14/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/5112/line/14/msg_text",
+    "ja": "はいです",
+    "en": "Yes, missus."
+  },
+  {
+    "id": "section/5112/line/140/msg_text",
+    "ja": "拳を握りしめて、スバルは\nペテルギウスの特徴を列挙した。",
+    "en": "Subaru clenched his fists and began listing everything he remembered about Petelgeuse."
+  },
+  {
+    "id": "section/5112/line/141/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/141/msg_text",
+    "ja": "おお……！",
+    "en": "Oh...!"
+  },
+  {
+    "id": "section/5112/line/142/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/142/msg_text",
+    "ja": "ここまで詳細な大罪司教の目撃証言は\nどの文献にもありません",
+    "en": "None of the documents give an eyewitness account of a Sin Archbishop in this level of detail."
+  },
+  {
+    "id": "section/5112/line/143/msg_character",
+    "ja": "学者たち",
+    "en": "Scholars"
+  },
+  {
+    "id": "section/5112/line/143/msg_text",
+    "ja": "中でも『怠惰』の大罪司教の目撃証言は、\n百年近く前から不明瞭なモノばかりで",
+    "en": "Reports about the Sin Archbishop of Sloth in particular have been indistinct for nearly a century."
+  },
+  {
+    "id": "section/5112/line/144/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/144/msg_text",
+    "ja": "百年近く前って……。\nあんなのがそんな昔からいたのかよ",
+    "en": "Nearly a century...? That thing’s been around since that far back?"
+  },
+  {
+    "id": "section/5112/line/145/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/145/msg_text",
+    "ja": "古い伝承では枯れ木のごとき老人だったり、\n別の伝承では若い女だったり、\nまぁ、代替わりをしたんでしょうな……",
+    "en": "One old account gives us an old man withered as a dead tree, another a young woman. The title must have passed between bearers."
+  },
+  {
+    "id": "section/5112/line/146/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/146/msg_text",
+    "ja": "これまでで最も詳細な『怠惰』の記録が\nこれも七十年前の魔女教討伐の従軍手記です。",
+    "en": "The most detailed account of Sloth in our possession is a soldier’s journal from a campaign against the Witch’s Cult seventy years ago."
+  },
+  {
+    "id": "section/5112/line/147/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/147/msg_text",
+    "ja": "途中までは善戦しながらも\n最後は大混乱に陥り、敗走したと",
+    "en": "It says they fought well at first, but ended in utter confusion and fled the field."
+  },
+  {
+    "id": "section/5112/line/148/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/148/msg_text",
+    "ja": "手記の最後には、こう記されていました",
+    "en": "At the end of the journal, the author wrote..."
+  },
+  {
+    "id": "section/5112/line/149/msg_character",
+    "ja": "学生リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/149/msg_text",
+    "ja": "「怠惰は不死の怪物なり」\n「討ち取っても司教は再び蘇った」",
+    "en": "“Sloth is an undying monster.” “Even when struck down, the Archbishop rose again.”"
+  },
+  {
+    "id": "section/5112/line/15/msg_text",
+    "ja": "ティビーが男の懐を漁ると、\n中から古びた本が出てくる。福音書だ。",
+    "en": "Tivey searched the man’s clothes and pulled an ancient book out of his jacket. It was a Gospel."
+  },
+  {
+    "id": "section/5112/line/150/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/150/msg_text",
+    "ja": "記した騎士は\n恐怖から自死を選んだようです",
+    "en": "The knight who wrote it appears to have taken his own life out of fear."
+  },
+  {
+    "id": "section/5112/line/151/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/151/msg_text",
+    "ja": "討ち取っても、蘇った……？",
+    "en": "He rose again after they struck him down...?"
+  },
+  {
+    "id": "section/5112/line/152/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/152/msg_text",
+    "ja": "なんか、矛盾しとらん？\n不死の怪物がお爺さんになったり\n若い女の人になったり",
+    "en": "Doesn’t that contradict what you just said? An undying monster turns out to be an old man and then a young woman?"
+  },
+  {
+    "id": "section/5112/line/153/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/153/msg_text",
+    "ja": "不死なら代替わりする必要なんか\nないやないの",
+    "en": "What need would a person who can’t die have for a successor?"
+  },
+  {
+    "id": "section/5112/line/154/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/154/msg_text",
+    "ja": "不死の怪物というのは、\n筆者による誇張と捉えるしかないでしょう",
+    "en": "I think we can only take the claim that Sloth was an undying monster as an exaggeration on the author’s part."
+  },
+  {
+    "id": "section/5112/line/155/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/155/msg_text",
+    "ja": "その周辺の記述に関しては、\n前後の文意も繋がっておらず、\n錯乱していた形跡がうかがえます",
+    "en": "The surrounding passage is badly disjointed. There are indications he was delirious."
+  },
+  {
+    "id": "section/5112/line/156/msg_text",
+    "ja": "スバルは、前回の周回を思い出した。",
+    "en": "Subaru remembered the previous loop."
+  },
+  {
+    "id": "section/5112/line/157/msg_text",
+    "ja": "ベアトリスに屋敷の外に逃がされ、\nペテルギウスと遭遇し、\n最終的にパックによって殺された顛末を。",
+    "en": "Beatrice had sent him outside the manor. He’d met Petelgeuse, and in the end Puck had killed him."
+  },
+  {
+    "id": "section/5112/line/158/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/158/msg_text",
+    "ja": "（あいつは、不死じゃない。\nあのとき、あいつも死んだ……）",
+    "en": "(That bastard isn’t immortal. He died that time, too...)"
+  },
+  {
+    "id": "section/5112/line/159/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/159/msg_text",
+    "ja": "（俺よりも先に死んでいた……！）",
+    "en": "(He was dead before I was...!)"
+  },
+  {
+    "id": "section/5112/line/16/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/5112/line/16/msg_text",
+    "ja": "これは……ひゃあっ！",
+    "en": "This is... Eek!"
+  },
+  {
+    "id": "section/5112/line/160/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/160/msg_text",
+    "ja": "（けど、何かが引っかかる……！）",
+    "en": "(But something still doesn’t fit...!)"
+  },
+  {
+    "id": "section/5112/line/161/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/161/msg_text",
+    "ja": "ナツキくん、まだなんか隠してる顔やね",
+    "en": "You’ve still got the look of a man keeping something to himself, Subaru."
+  },
+  {
+    "id": "section/5112/line/162/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/162/msg_text",
+    "ja": "――っ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/5112/line/163/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/163/msg_text",
+    "ja": "秘密があるんは構わんけど、\n今はどんな情報でも欲しい状況や",
+    "en": "You’re entitled to secrets, but right now we could use every bit of information we can get."
+  },
+  {
+    "id": "section/5112/line/164/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/164/msg_text",
+    "ja": "ウチらはナツキくんに賭けたんや。\nこっちのことも信用してええんやないかな？",
+    "en": "We’ve put our money on you. Don’t you think you can trust us a little in return?"
+  },
+  {
+    "id": "section/5112/line/165/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/165/msg_text",
+    "ja": "いや、アナスタシアさんたちのことは\n信用してるよ！",
+    "en": "No, I do trust you and your people, Anastasia!"
+  },
+  {
+    "id": "section/5112/line/166/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/166/msg_text",
+    "ja": "俺だって、あのペテルギウスの野郎の\n正体を掴みたい！　けど……",
+    "en": "I want to know what that bastard Petelgeuse really is, too! But..."
+  },
+  {
+    "id": "section/5112/line/167/msg_text",
+    "ja": "スバルは、ただあの男を殺せば\n終わりだと考えていた。",
+    "en": "Subaru had thought that once he killed the man, it would all be over."
+  },
+  {
+    "id": "section/5112/line/168/msg_text",
+    "ja": "しかし、アナスタシアの態度は、\n今得られた情報は、その楽観を否定する。",
+    "en": "Anastasia’s attitude, and the information they’d just uncovered, left him no reason for that optimism."
+  },
+  {
+    "id": "section/5112/line/169/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/169/msg_text",
+    "ja": "（まだ何か、俺の思いも寄らない仕掛けが\nあるってのか……？）",
+    "en": "(Is there some trick to it I’ve never even considered...?)"
+  },
+  {
+    "id": "section/5112/line/17/msg_text",
+    "ja": "手にしたものを確認して、\nティビーは短い悲鳴を上げて投げ捨てる。",
+    "en": "Tivey let out a little shriek when he realized what he was holding, and threw it down."
+  },
+  {
+    "id": "section/5112/line/170/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/170/msg_text",
+    "ja": "（だとすれば、それは――）",
+    "en": "(If so, then...)"
+  },
+  {
+    "id": "section/5112/line/171/msg_text",
+    "ja": "前周回……ロズワール邸でエミリアが死に、\nパックが暴走した終焉の光景",
+    "en": "He saw the end of the previous loop again. Emilia dead in Roswaal Manor. Puck out of control."
+  },
+  {
+    "id": "section/5112/line/172/msg_text",
+    "ja": "ケタケタケタ、ケタケタケタ。\nケタケタケタ、ケタケタケタ。\nケタケタケタ、ケタケタケタ。",
+    "en": "Heh heh heh, heh heh heh. Heh heh heh, heh heh heh. Heh heh heh, heh heh heh."
+  },
+  {
+    "id": "section/5112/line/173/msg_text",
+    "ja": "身体が凍てつき、殺されていく今際の際に\nどうして、自分は笑っていたのだろう？",
+    "en": "As his body froze and he drew his last breath, why had he been laughing?"
+  },
+  {
+    "id": "section/5112/line/174/msg_text",
+    "ja": "スバルの意識は死の恐怖で震えていた。\nなのに、スバルの脳は歓喜に震えていた。\nまるで、別人であるかのように。",
+    "en": "His mind had trembled with the terror of death. His brain had trembled with joy. As if he’d been someone else."
+  },
+  {
+    "id": "section/5112/line/175/msg_text",
+    "ja": "死へ至る苦痛も肉体を得た充足感と錯覚し、\nまるで、ペテルギウスのように\nケタケタと笑いながら――",
+    "en": "Even the agony of dying had felt like the satisfaction of gaining flesh, as he cackled just like Petelgeuse."
+  },
+  {
+    "id": "section/5112/line/176/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/176/msg_text",
+    "ja": "……そうだ。あのときの俺は、\n俺が俺じゃなくなったような\nメチャクチャ気持ち悪ぃ感覚だった――",
+    "en": "...That’s right. I had the most sickening feeling that I wasn’t myself anymore..."
+  },
+  {
+    "id": "section/5112/line/177/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/177/msg_text",
+    "ja": "ん、なんやの？\nもうちょい大きい声で言ってもらえん？",
+    "en": "Hm? What was that? Could you say it a bit louder?"
+  },
+  {
+    "id": "section/5112/line/178/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/178/msg_text",
+    "ja": "まるでペテルギウスにでも、\nなったみたいに……",
+    "en": "As if I’d become Petelgeuse..."
+  },
+  {
+    "id": "section/5112/line/179/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/179/msg_text",
+    "ja": "何か、わかったん？",
+    "en": "Did you work something out?"
+  },
+  {
+    "id": "section/5112/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/18/msg_text",
+    "ja": "それって、そんなにヤバい本なのか？",
+    "en": "Is that book really that dangerous?"
+  },
+  {
+    "id": "section/5112/line/180/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/180/msg_text",
+    "ja": "何かがわかりそうなんだ！\nもう少し、別の材料が……！",
+    "en": "I’m close! I just need another piece of the puzzle...!"
+  },
+  {
+    "id": "section/5112/line/181/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/181/msg_text",
+    "ja": "別の材料、と言われましても……",
+    "en": "Another piece, you say. I’m afraid..."
+  },
+  {
+    "id": "section/5112/line/182/msg_character",
+    "ja": "学者たち",
+    "en": "Scholars"
+  },
+  {
+    "id": "section/5112/line/182/msg_text",
+    "ja": "八十年前の吟遊詩人の歌の中に、\nわずかに歌われていた記録があります",
+    "en": "There is a brief mention in a ballad performed by a minstrel eighty years ago."
+  },
+  {
+    "id": "section/5112/line/183/msg_text",
+    "ja": "スバルの懇願に、\n一人の学者が声を上げる。",
+    "en": "One of the scholars spoke up at Subaru’s plea."
+  },
+  {
+    "id": "section/5112/line/184/msg_character",
+    "ja": "学者たち",
+    "en": "Scholars"
+  },
+  {
+    "id": "section/5112/line/184/msg_text",
+    "ja": "そこでは、怠惰の大罪司教は\n自傷癖のすさまじい亜人の少女だったと……",
+    "en": "It describes the Sin Archbishop of Sloth as a young demi-human girl with a terrible compulsion to hurt herself."
+  },
+  {
+    "id": "section/5112/line/185/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/185/msg_text",
+    "ja": "自傷癖がすさまじい……！？",
+    "en": "A compulsion to hurt herself...?!"
+  },
+  {
+    "id": "section/5112/line/186/msg_text",
+    "ja": "スバルの脳裏に過去の光景が蘇る。",
+    "en": "An image came back to Subaru from the past."
+  },
+  {
+    "id": "section/5112/line/187/msg_text",
+    "ja": "自らの手の指を噛み砕き、\n額が割れるほどに頭を地面に叩きつけて\n許しを請うていた男の姿が。",
+    "en": "A man who had bitten through his own fingers and begged forgiveness while dashing his head against the ground hard enough to split his forehead."
+  },
+  {
+    "id": "section/5112/line/188/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/188/msg_text",
+    "ja": "しかし、その記録に関しては、\n多くの研究者が虚偽であろうと見ています",
+    "en": "Most researchers regard that account as a fabrication."
+  },
+  {
+    "id": "section/5112/line/189/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/189/msg_text",
+    "ja": "出自が出自ですし、\n先に話しました従軍手記と年代が近いのに、",
+    "en": "Leaving aside its provenance, it comes from a time very close to the soldier’s journal I mentioned."
+  },
+  {
+    "id": "section/5112/line/19/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5112/line/19/msg_text",
+    "ja": "魔女教徒の証だからネ。\n誰だって触るのも嫌な代物だよ",
+    "en": "It’s how you know someone’s a Witch Cultist. Nobody wants to touch one."
+  },
+  {
+    "id": "section/5112/line/190/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/190/msg_text",
+    "ja": "怠惰の大罪司教の姿が\nあまりにも違いすぎる",
+    "en": "Yet the descriptions of the Sin Archbishop of Sloth are completely different."
+  },
+  {
+    "id": "section/5112/line/191/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/191/msg_text",
+    "ja": "従軍手記に描かれる『怠惰』は\n壮年の男です",
+    "en": "The soldier describes Sloth as a man in his prime."
+  },
+  {
+    "id": "section/5112/line/192/msg_character",
+    "ja": "学者たち",
+    "en": "Scholars"
+  },
+  {
+    "id": "section/5112/line/192/msg_text",
+    "ja": "魔女教徒を歌うなど、その吟遊詩人も\n正気だったとは思えません",
+    "en": "One can scarcely imagine a minstrel in his right mind writing songs about Witch Cultists."
+  },
+  {
+    "id": "section/5112/line/193/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/193/msg_text",
+    "ja": "でも……！",
+    "en": "But...!"
+  },
+  {
+    "id": "section/5112/line/194/msg_text",
+    "ja": "そこに何かがある気がするのに、\nそれが何であるのかわからない気持ち悪さ。",
+    "en": "He could feel something there. He couldn’t put his finger on it, and the uncertainty was maddening."
+  },
+  {
+    "id": "section/5112/line/195/msg_text",
+    "ja": "悩み、呻くスバルに\n差しのべられる手があった。",
+    "en": "As Subaru groaned and wrestled with it, someone reached out to him."
+  },
+  {
+    "id": "section/5112/line/196/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/196/msg_text",
+    "ja": "でもっちゅうことは、\nナツキくんはその吟遊詩人の情報が\n全くのデタラメとは思えないってことやな？",
+    "en": "“But,” you say. So you don’t think the minstrel’s story was made up out of whole cloth, do you?"
+  },
+  {
+    "id": "section/5112/line/197/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/197/msg_text",
+    "ja": "――アナスタシアさん",
+    "en": "Anastasia..."
+  },
+  {
+    "id": "section/5112/line/198/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/198/msg_text",
+    "ja": "確かに、なんか臭うわ。\nもうちょい、膝をつき合わせて詰めてみよか",
+    "en": "Something does seem fishy. Let’s put our heads together and see if we can get to the bottom of it."
+  },
+  {
+    "id": "section/5112/line/2/msg_text",
+    "ja": "――リーファウス平原・朝",
+    "en": "Lifaus Plains — Morning"
+  },
+  {
+    "id": "section/5112/line/20/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/5112/line/20/msg_text",
+    "ja": "うう……",
+    "en": "Ugh..."
+  },
+  {
+    "id": "section/5112/line/21/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/21/msg_text",
+    "ja": "堪忍な、ティビー",
+    "en": "Sorry about that, Tivey."
+  },
+  {
+    "id": "section/5112/line/22/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/5112/line/22/msg_text",
+    "ja": "いえ。お嬢にやらせるわけには……。\nこれは僕の役目ですです",
+    "en": "No. I couldn’t let you do it, missus. This is my job, yes."
+  },
+  {
+    "id": "section/5112/line/22019/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/22019/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5112/line/23/msg_text",
+    "ja": "気を取り直して\n魔女教徒の懐を探るティビーは、\n見覚えのある『ミーティア』を取り出した。",
+    "en": "Tivey pulled himself together and continued his search. This time, he pulled out a familiar metia."
+  },
+  {
+    "id": "section/5112/line/24/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/5112/line/24/msg_text",
+    "ja": "ありましたです！",
+    "en": "I found it, yes!"
+  },
+  {
+    "id": "section/5112/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/25/msg_text",
+    "ja": "対話鏡……！",
+    "en": "A conversation mirror...!"
+  },
+  {
+    "id": "section/5112/line/26/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/26/msg_text",
+    "ja": "そもそも、さっきの大捕物の最大の目的は、\nこれを手に入れるためやったわけやからね",
+    "en": "That was the main reason for the whole business back there. We needed to get our hands on this."
+  },
+  {
+    "id": "section/5112/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/27/msg_text",
+    "ja": "そうだった……この秘密兵器その一を\nこっからどう使うのかは\nまだ聞いてなかったな",
+    "en": "Right... I still haven’t heard how you plan to use secret weapon number one from here."
+  },
+  {
+    "id": "section/5112/line/27800/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/27800/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5112/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/28/msg_text",
+    "ja": "もしかして通信の履歴的な何かで、\n今魔女教の連中がいる場所を\n一網打尽に暴いたり……？",
+    "en": "Does it keep a call history or something? Can we find out where the cultists all are in one go?"
+  },
+  {
+    "id": "section/5112/line/29/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/29/msg_text",
+    "ja": "今の状況でその回答は三十点ってとこやね",
+    "en": "Given the circumstances, I’d give that answer thirty points."
+  },
+  {
+    "id": "section/5112/line/3/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5112/line/3/msg_text",
+    "ja": "――アナスタシア様、\nケティ・ムッタートの竜車を調べたところ",
+    "en": "Lady Anastasia, we inspected Kety Muttart’s dragon carriage."
+  },
+  {
+    "id": "section/5112/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/30/msg_text",
+    "ja": "何点満点で？",
+    "en": "Out of how many?"
+  },
+  {
+    "id": "section/5112/line/31/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/31/msg_text",
+    "ja": "百点",
+    "en": "A hundred."
+  },
+  {
+    "id": "section/5112/line/31882/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/31882/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5112/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/32/msg_text",
+    "ja": "ギリ赤点ライン！",
+    "en": "Just barely a failing grade!"
+  },
+  {
+    "id": "section/5112/line/33/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/33/msg_text",
+    "ja": "ケティさんが魔女教徒本人やったんやから、\nもっと欲張らなあかんよ",
+    "en": "Now that Mr. Kety’s turned out to be a Witch Cultist himself, we can afford to get a little greedier."
+  },
+  {
+    "id": "section/5112/line/34/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/34/msg_text",
+    "ja": "――技師さん、お願いしますわ",
+    "en": "Sir, your expertise, if you please."
+  },
+  {
+    "id": "section/5112/line/35/msg_character",
+    "ja": "技師",
+    "en": "Technician"
+  },
+  {
+    "id": "section/5112/line/35/msg_text",
+    "ja": "お任せを。\nすぐに『同調』させましょう",
+    "en": "Leave it with me. I’ll attune them right away."
+  },
+  {
+    "id": "section/5112/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/36/msg_text",
+    "ja": "同調？",
+    "en": "Attune them?"
+  },
+  {
+    "id": "section/5112/line/37/msg_text",
+    "ja": "技師さんと呼ばれた男は、\nケティが持っていた対話鏡を受け取り、\nその場で分解を始める。",
+    "en": "The technician took Kety’s conversation mirror and began to take it apart on the spot."
+  },
+  {
+    "id": "section/5112/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/38/msg_text",
+    "ja": "うぉ！\nそんなことして大丈夫なのかよ！",
+    "en": "Whoa! Are you sure you should be doing that?!"
+  },
+  {
+    "id": "section/5112/line/39/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/39/msg_text",
+    "ja": "大丈夫やって。\n――あ、もう終わったん？\n試してみてもええ？",
+    "en": "It’s all right. Oh, are you done already? May we try it?"
+  },
+  {
+    "id": "section/5112/line/4/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5112/line/4/msg_text",
+    "ja": "記録にはない、大量の火の魔石を\n発見しました。\n小さな集落であれば壊滅しかねない量です",
+    "en": "We found a large quantity of fire magic stones that weren’t on the manifest. Enough to destroy a small settlement."
+  },
+  {
+    "id": "section/5112/line/40/msg_character",
+    "ja": "技師",
+    "en": "Technician"
+  },
+  {
+    "id": "section/5112/line/40/msg_text",
+    "ja": "有効距離の短い実験用連絡網で\n繋ぎますから、問題はありません",
+    "en": "I’ll link it through our short-range test network. There should be no problem."
+  },
+  {
+    "id": "section/5112/line/41/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/41/msg_text",
+    "ja": "じゃあ、ナツキくん、\nこの対話鏡に喋ってみてくれん？",
+    "en": "Now, Subaru, could you speak into this conversation mirror for me?"
+  },
+  {
+    "id": "section/5112/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/42/msg_text",
+    "ja": "あ？　ああ……。\nでもこれ、どこに繋がって……",
+    "en": "Huh? Okay... But who does it go to?"
+  },
+  {
+    "id": "section/5112/line/43/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/43/msg_text",
+    "ja": "ええからええから。\n深いことは気にせんと\n言われたとおりにすればええんや",
+    "en": "Go on, go on. No need to think too hard about it. Just do as I said."
+  },
+  {
+    "id": "section/5112/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/44/msg_text",
+    "ja": "わかったよ……",
+    "en": "All right..."
+  },
+  {
+    "id": "section/5112/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/45/msg_text",
+    "ja": "あーあー……テステス。\nマイクのテスト中",
+    "en": "Testing, testing. Microphone check."
+  },
+  {
+    "id": "section/5112/line/46/msg_text",
+    "ja": "スバルがアナスタシアから受取った対話鏡に\n話しかけると、今技師が分解している\nケティの対話鏡からも同じ声が聞こえた。",
+    "en": "When Subaru spoke into the mirror Anastasia had given him, his voice came out of the one the technician was working on."
+  },
+  {
+    "id": "section/5112/line/47/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/47/msg_text",
+    "ja": "――成功やね",
+    "en": "It worked."
+  },
+  {
+    "id": "section/5112/line/48/msg_character",
+    "ja": "技師",
+    "en": "Technician"
+  },
+  {
+    "id": "section/5112/line/48/msg_text",
+    "ja": "はい。魔女教徒の対話鏡網へ\n侵入する鍵も手に入れました",
+    "en": "Yes. We also obtained the key to enter the Witch Cultists’ mirror network."
+  },
+  {
+    "id": "section/5112/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/49/msg_text",
+    "ja": "それって……え？\n要するに、もしかして……",
+    "en": "That means... Huh? Does that mean what I think it does?"
+  },
+  {
+    "id": "section/5112/line/5/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5112/line/5/msg_text",
+    "ja": "念のため、彼のこれまでの足跡も\n洗い出して調べるよう指示を出しました",
+    "en": "As a precaution, I’ve also ordered an investigation into everywhere he’s been."
+  },
+  {
+    "id": "section/5112/line/50/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/50/msg_text",
+    "ja": "ウチらはこれで、対話鏡を使った\n魔女教徒たちの会話をこっそり聞いたり、",
+    "en": "Now we can listen in on conversations the Witch Cultists have through their mirrors..."
+  },
+  {
+    "id": "section/5112/line/50658/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5112/line/50658/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5112/line/51/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/51/msg_text",
+    "ja": "そこに割り込んだりすることが、\nできるようになったってわけ",
+    "en": "...and we can even cut in if we want to."
+  },
+  {
+    "id": "section/5112/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/52/msg_text",
+    "ja": "――なるほど",
+    "en": "I get it now."
+  },
+  {
+    "id": "section/5112/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/53/msg_text",
+    "ja": "『同調』ってのはつまり、\n魔女教が使ってる方と無線のチャンネルを\n合わせたみたいなことか！",
+    "en": "Attuning them is like tuning into the radio channel the Witch’s Cult is using!"
+  },
+  {
+    "id": "section/5112/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/54/msg_text",
+    "ja": "すげぇじゃねぇか！\nよく短期間でこんなもん準備できたな！",
+    "en": "That’s incredible! How’d you get something like this ready so quickly?!"
+  },
+  {
+    "id": "section/5112/line/55/msg_character",
+    "ja": "技師",
+    "en": "Technician"
+  },
+  {
+    "id": "section/5112/line/55/msg_text",
+    "ja": "アナスタシア様が見つけた\n古文書の中にあった技術です",
+    "en": "It’s a technique from an old manuscript Lady Anastasia found."
+  },
+  {
+    "id": "section/5112/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/56/msg_text",
+    "ja": "古文書……！　そんなもんが……！",
+    "en": "An old manuscript? They have things like that in there?!"
+  },
+  {
+    "id": "section/5112/line/57/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/57/msg_text",
+    "ja": "そうそう、古文書古文書。\nこんなこともあろうかと――ってやつやな",
+    "en": "Yes, yes, an old manuscript. I’ve been saving it for just such an occasion."
+  },
+  {
+    "id": "section/5112/line/58/msg_text",
+    "ja": "そう言いながら、アナスタシアは自分の\n首元に巻いた白い襟巻きを撫でている。",
+    "en": "As she spoke, Anastasia stroked the white scarf wrapped around her neck."
+  },
+  {
+    "id": "section/5112/line/59/msg_text",
+    "ja": "スバルとしては願ったり叶ったり。\nだが、他の面々はその技術について\n違った印象を抱いたようだった。",
+    "en": "It was exactly what Subaru could have wished for. Some of the others seemed to take a less favorable view."
+  },
+  {
+    "id": "section/5112/line/6/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/6/msg_text",
+    "ja": "了解、用心して調べて正解やったね",
+    "en": "Very good. It was worth checking, then."
+  },
+  {
+    "id": "section/5112/line/60/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5112/line/60/msg_text",
+    "ja": "これって……",
+    "en": "This is..."
+  },
+  {
+    "id": "section/5112/line/61/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/5112/line/61/msg_text",
+    "ja": "怖ろしい技術ですな",
+    "en": "A frightening technique."
+  },
+  {
+    "id": "section/5112/line/62/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5112/line/62/msg_text",
+    "ja": "うん……悪いけど、フェリちゃん\nもう対話鏡を使う気なくなっちゃった",
+    "en": "Yeah... Sorry, but Ferri doesn’t feel like using a conversation mirror anymore."
+  },
+  {
+    "id": "section/5112/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/63/msg_text",
+    "ja": "ああ、そうだよな……これを悪用すれば\n対話鏡を使った会話全部が、\nアナスタシアさんに筒抜けになるのか",
+    "en": "Yeah, I see why. If you abused this, Anastasia, you could hear everything anyone said through a conversation mirror."
+  },
+  {
+    "id": "section/5112/line/64/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/64/msg_text",
+    "ja": "心配せんでもええよ。\nこの切り札を切るんは今回が初めてや",
+    "en": "No need to worry. It’s the first time I’ve played this card."
+  },
+  {
+    "id": "section/5112/line/65/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/65/msg_text",
+    "ja": "商人の信義にもとる悪手やと思て\n長いこと封印してた一手やね",
+    "en": "I’ve kept it put away for a long time. It’s the kind of move that violates the trust between merchants."
+  },
+  {
+    "id": "section/5112/line/66/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/66/msg_text",
+    "ja": "――今は外道相手の例外。\n今回限りのズルや",
+    "en": "These people are monsters. That makes this an exception. We bend the rules just this once."
+  },
+  {
+    "id": "section/5112/line/67/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/5112/line/67/msg_text",
+    "ja": "フェリス、重要なのは\nこれまでではなく、これからでしょう",
+    "en": "Ferris, what matters is what we do from here."
+  },
+  {
+    "id": "section/5112/line/68/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/5112/line/68/msg_text",
+    "ja": "今私たちの前でこれを使ってみせた\nアナスタシア様の心意気は\n信用に足るものです",
+    "en": "Lady Anastasia has used it openly, in front of all of us. I believe we can trust that decision."
+  },
+  {
+    "id": "section/5112/line/69/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5112/line/69/msg_text",
+    "ja": "――ヴィル爺が言わなくても、\nわかってるよ",
+    "en": "...I know, Old Man Wil. You don’t have to tell me."
+  },
+  {
+    "id": "section/5112/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/7/msg_text",
+    "ja": "小さな集落なら壊滅って……\nあいつ、そんなもんまで魔女教に\n横流しするつもりだったのかよ……！",
+    "en": "Enough to destroy a settlement? He was going to sell that kind of thing to the Witch’s Cult too...?!"
+  },
+  {
+    "id": "section/5112/line/70/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5112/line/70/msg_text",
+    "ja": "どのみち二度は使えない技術だろう。\n万一魔女教に知られたら、騎士団の\n対話鏡まで逆に探知される危険性がある",
+    "en": "In any event, we cannot use it twice. If the Cult found out, it might try the same thing on the Royal Guard’s mirrors."
+  },
+  {
+    "id": "section/5112/line/70338/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/70338/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5112/line/71/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5112/line/71/msg_text",
+    "ja": "今回の件が済んだら、\n私が責任を持って処分すると約束しよう",
+    "en": "When this is over, I give you my word that I’ll dispose of it myself."
+  },
+  {
+    "id": "section/5112/line/72/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5112/line/72/msg_text",
+    "ja": "責任を持ってとか言いつつ、\nユリウスもかなり興味があるくせにー",
+    "en": "Dispose of it, he says. You’re pretty interested in it yourself, Julius."
+  },
+  {
+    "id": "section/5112/line/73/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/5112/line/73/msg_text",
+    "ja": "――フェリックス",
+    "en": "Felix."
+  },
+  {
+    "id": "section/5112/line/74/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5112/line/74/msg_text",
+    "ja": "はーい。反省して口閉じまーす",
+    "en": "Yes, yes. Consider me chastened. I’m shutting up."
+  },
+  {
+    "id": "section/5112/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/75/msg_text",
+    "ja": "な、なんかちょっと剣呑だな……",
+    "en": "Th-Things are getting a little tense here."
+  },
+  {
+    "id": "section/5112/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/76/msg_text",
+    "ja": "けどまぁ、これで魔女教徒の\n居場所がわかるし、上手くやれば\n相手を撹乱することもできるってわけだ！",
+    "en": "But now we can find the Witch Cultists, and if it goes well, we can even throw them off!"
+  },
+  {
+    "id": "section/5112/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/77/msg_text",
+    "ja": "アナスタシアさん！\nさっそく連中の居場所を探って――",
+    "en": "Anastasia! Let’s start looking for their whereabouts—"
+  },
+  {
+    "id": "section/5112/line/77974/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/77974/msg_text",
+    "ja": "――『指先』",
+    "en": "...Fingers."
+  },
+  {
+    "id": "section/5112/line/78/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/78/msg_text",
+    "ja": "――待ち",
+    "en": "Wait."
+  },
+  {
+    "id": "section/5112/line/79/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/79/msg_text",
+    "ja": "まだここに情報を得る材料はある",
+    "en": "There’s something else here that might tell us more."
+  },
+  {
+    "id": "section/5112/line/8/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/8/msg_text",
+    "ja": "ケティ自身が魔女教徒やったんやから、\nもっと直接的に、",
+    "en": "Kety himself was with the Witch’s Cult. He might have intended something more direct..."
+  },
+  {
+    "id": "section/5112/line/80/msg_text",
+    "ja": "アナスタシアが指差したのは、\nいまだ気絶したまま動かないでいる\n魔女教徒ケティだった。",
+    "en": "Anastasia pointed to Kety, the Witch Cultist, still unconscious on the ground."
+  },
+  {
+    "id": "section/5112/line/81/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/81/msg_text",
+    "ja": "敵は得体の知れない連中や。\n第二幕を始める前に\n打てる手は全て打っとかんとね",
+    "en": "We don’t know what we’re dealing with. Best do everything we can before we start the second act."
+  },
+  {
+    "id": "section/5112/line/81266/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/81266/msg_text",
+    "ja": "――――！",
+    "en": "—!"
+  },
+  {
+    "id": "section/5112/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/82/msg_text",
+    "ja": "――けど、捕まえたときに\n尋問しても口は割らないだろうとか\n言ってなかった？",
+    "en": "But when we caught him, didn’t you say he wasn’t going to talk if we questioned him?"
+  },
+  {
+    "id": "section/5112/line/83/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/83/msg_text",
+    "ja": "せやね。だから、\n喋ってもらうんは口以外の部分や",
+    "en": "That’s right. We’re going to get the rest of him to do the talking."
+  },
+  {
+    "id": "section/5112/line/84/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/84/msg_text",
+    "ja": "専門家のみなさん、よろしくお願いします",
+    "en": "Ladies and gentlemen, if you please."
+  },
+  {
+    "id": "section/5112/line/85/msg_text",
+    "ja": "アナスタシアが告げると、\n学者然とした男たちがぞろぞろと\nケティを取り囲んだ。",
+    "en": "At Anastasia’s words, several scholarly-looking men gathered around Kety."
+  },
+  {
+    "id": "section/5112/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/86/msg_text",
+    "ja": "技師の次は学者！？\nどんだけ人材豊富なんだよ！",
+    "en": "First a technician, now scholars?! How many kinds of specialists have you got?"
+  },
+  {
+    "id": "section/5112/line/87/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/87/msg_text",
+    "ja": "魔女教を相手にするいうから、\nウチが頭下げて雇ったんよ",
+    "en": "When I heard we would be taking on the Witch’s Cult, I went to these people with hat in hand."
+  },
+  {
+    "id": "section/5112/line/88/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/88/msg_text",
+    "ja": "その道の権威やから、\n失礼のないようにな？",
+    "en": "They’re authorities in their field. Remember your manners."
+  },
+  {
+    "id": "section/5112/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/89/msg_text",
+    "ja": "その道って、魔女教研究？",
+    "en": "What field, Witch’s Cult studies?"
+  },
+  {
+    "id": "section/5112/line/9/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5112/line/9/msg_text",
+    "ja": "これからそれを使って\n悪さするつもりだった可能性もあるよ？",
+    "en": "...and meant to put those stones to use himself."
+  },
+  {
+    "id": "section/5112/line/90/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/90/msg_text",
+    "ja": "断じて違います！",
+    "en": "Absolutely not!"
+  },
+  {
+    "id": "section/5112/line/91/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/91/msg_text",
+    "ja": "私たちは伝説の賢者……\nシャウラの研究者であり、\n魔女教の専門家などではありません！",
+    "en": "We study Shaula, the legendary Sage. We are by no means experts on the Witch’s Cult!"
+  },
+  {
+    "id": "section/5112/line/92/msg_character",
+    "ja": "学者たち",
+    "en": "Scholars"
+  },
+  {
+    "id": "section/5112/line/92/msg_text",
+    "ja": "この討伐に参加したのもあくまで\n三英傑の一人、シャウラ研究の一環であり、",
+    "en": "We joined the expedition only in connection with our research into Shaula, one of the Three Heroes."
+  },
+  {
+    "id": "section/5112/line/93/msg_character",
+    "ja": "学者たち",
+    "en": "Scholars"
+  },
+  {
+    "id": "section/5112/line/93/msg_text",
+    "ja": "さらには研究に出資いただいている\nアナスタシア様から依頼があったからです",
+    "en": "Lady Anastasia funds our research, and she specifically requested our help."
+  },
+  {
+    "id": "section/5112/line/94/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/94/msg_text",
+    "ja": "好き好んで関わり合い、\n積極的に調べたいなどと思う者は\nその時点で、魔女教徒と変わらないのです！",
+    "en": "Anyone who would willingly seek them out and study them has already sunk to the level of a Witch Cultist!"
+  },
+  {
+    "id": "section/5112/line/95/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/95/msg_text",
+    "ja": "そ、そうなのか……悪かった",
+    "en": "I-Is that so...? Sorry about that."
+  },
+  {
+    "id": "section/5112/line/96/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/96/msg_text",
+    "ja": "……いえ、こちらも声を荒げてしまい、\n申し訳ありませんでした",
+    "en": "...No, forgive me. I should not have raised my voice."
+  },
+  {
+    "id": "section/5112/line/97/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/97/msg_text",
+    "ja": "しかし、その賢者さんと魔女教に\n何の関係があるんだ？　賢者に詳しいことと\n魔女教に詳しいこととは別だよな？",
+    "en": "What’s this Sage got to do with the Witch’s Cult, though? Knowing a lot about one isn’t the same as knowing about the other."
+  },
+  {
+    "id": "section/5112/line/98/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5112/line/98/msg_text",
+    "ja": "どちらも、四百年前の歴史と\n深く関わるものです。賢者について学ぶうち\n自然と深淵を見る機会も多く……",
+    "en": "Both are deeply entwined with the history of four hundred years ago. Studying the Sage affords one many opportunities to look into that abyss."
+  },
+  {
+    "id": "section/5112/line/99/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5112/line/99/msg_text",
+    "ja": "ひょっとして、その中でおかしくなってく\n人が出ちゃったこともある？",
+    "en": "Have some of the people doing that... gone strange?"
+  },
+  {
+    "id": "section/5112/scene/1030/name",
+    "ja": "敵の正体を探れ",
+    "en": "Know Your Enemy"
+  },
+  {
+    "id": "section/5112/scene/1030/route",
+    "ja": "IFルート：アナスタシア",
+    "en": "IF Route: Anastasia"
+  }
+]

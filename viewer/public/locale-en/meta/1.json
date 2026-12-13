@@ -1,0 +1,2822 @@
+{
+  "data/index.json": {
+    "1": {
+      "name": [
+        "第1章 王都の一日編",
+        "Chapter 1: A Day in the Capital"
+      ],
+      "title": [
+        "第1章",
+        "Chapter 1"
+      ],
+      "sections": {
+        "0": {
+          "name": [
+            "第1話[♪]",
+            "Episode 1[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "異世界召喚[♪]",
+                "Summoned to Another World[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "ラムとの出会い[♪]",
+                "Meeting Ram[♪]"
+              ],
+              "route": [
+                "本編：ラムVer.",
+                "Main Story: Ram Version"
+              ]
+            },
+            "2": {
+              "name": [
+                "プロローグ",
+                "Prologue"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "突然異世界に召喚されたスバル。\n異世界ネタの知識と照らし合わせながら町を見て\n回るが……",
+            "Whisked to another world, Subaru tours the city, comparing it to the stories he knows, but…"
+          ]
+        },
+        "1": {
+          "name": [
+            "第6話[♪]",
+            "Episode 6[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "再び果物屋？",
+                "Back at the Fruit Stall?"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "4": {
+              "name": [
+                "銀髪を探せ？[♪]",
+                "Look for Silver Hair?[♪]"
+              ],
+              "route": [
+                "本編：ラムVer.",
+                "Main Story: Ram Version"
+              ]
+            },
+            "5": {
+              "name": [
+                "ラムの思惑[♪]",
+                "What Ram Has in Mind[♪]"
+              ],
+              "route": [
+                "本編：ラムVer.",
+                "Main Story: Ram Version"
+              ]
+            },
+            "6": {
+              "name": [
+                "貴人と徽章",
+                "A Person of Rank and an Insignia"
+              ],
+              "route": [
+                "本編：ラムVer.",
+                "Main Story: Ram Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "小さな勝利",
+                "A Small Victory"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "7": {
+              "name": [
+                "飛び出し危険[♪]",
+                "Look Before You Run[♪]"
+              ],
+              "route": [
+                "本編：ヴィルヘルムVer.",
+                "Main Story: Wilhelm Version"
+              ]
+            },
+            "8": {
+              "name": [
+                "正当防衛",
+                "Self-Defense"
+              ],
+              "route": [
+                "本編：ヴィルヘルムVer.",
+                "Main Story: Wilhelm Version"
+              ]
+            },
+            "9": {
+              "name": [
+                "ひょんなところで[♪]",
+                "An Unexpected Encounter[♪]"
+              ],
+              "route": [
+                "本編：ヴィルヘルムVer.",
+                "Main Story: Wilhelm Version"
+              ]
+            },
+            "2": {
+              "name": [
+                "盗品蔵の主[♪]",
+                "The Master of the Loot House[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "10": {
+              "name": [
+                "ミミ再び",
+                "Mimi Again"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "11": {
+              "name": [
+                "盗品蔵へ",
+                "To the Loot House"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "12": {
+              "name": [
+                "盗品蔵の主",
+                "The Master of the Loot House"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "13": {
+              "name": [
+                "異世界の味",
+                "A Taste of Another World"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "14": {
+              "name": [
+                "きけんなにおい",
+                "A Whiff of Danger"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "3": {
+              "name": [
+                "異世界の味",
+                "A Taste of Another World"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "15": {
+              "name": [
+                "路地裏での邂逅",
+                "Encounter in the Alley"
+              ],
+              "route": [
+                "本編：ユリウスVer.",
+                "Main Story: Julius Version"
+              ]
+            },
+            "16": {
+              "name": [
+                "はじめてのジャージ[♪]",
+                "First Time in a Tracksuit[♪]"
+              ],
+              "route": [
+                "本編：ユリウスVer.",
+                "Main Story: Julius Version"
+              ]
+            },
+            "17": {
+              "name": [
+                "疑いの目",
+                "A Suspicious Eye"
+              ],
+              "route": [
+                "本編：ユリウスVer.",
+                "Main Story: Julius Version"
+              ]
+            }
+          },
+          "summary": [
+            "盗品蔵にいたはずなのに、気づけば昼間話した\n果物屋の前に立っていたスバル。その場を離れて\n辺りを見回すが……",
+            "Subaru was in the loot house. Now he’s standing in front of the fruit seller he spoke to earlier that day. He walks away and takes a look around…"
+          ]
+        },
+        "2": {
+          "name": [
+            "第8話[♪]",
+            "Episode 8[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "サテラとの再会？",
+                "Reunited with Satella?"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "またもチンピラと[♪]",
+                "Those Thugs Again[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "……生きてる？[♪]",
+                "…I’m Alive?[♪]"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            },
+            "3": {
+              "name": [
+                "クルシュ邸にて",
+                "At Crusch’s Mansion"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            }
+          },
+          "summary": [
+            "エルザに殺されたはずが、\n再び無傷で目覚めたスバル。再会したサテラに\n冷たい視線を浴びせられ、茫然自失となるが……",
+            "Elsa killed Subaru, yet he’s woken up without a scratch. When he sees Satella again, her cold look leaves him reeling…"
+          ]
+        },
+        "3": {
+          "name": [
+            "第9話[♪]",
+            "Episode 9[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "四度目の果物屋",
+                "Fourth Visit to the Fruit Stall"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "エルザへの対処法",
+                "What to Do About Elsa"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "4": {
+              "name": [
+                "チンピラと再々会",
+                "Those Thugs, Yet Again"
+              ],
+              "route": [
+                "本編：ラムVer.",
+                "Main Story: Ram Version"
+              ]
+            },
+            "5": {
+              "name": [
+                "ラムとも再々会",
+                "Ram, Yet Again"
+              ],
+              "route": [
+                "本編：ラムVer.",
+                "Main Story: Ram Version"
+              ]
+            },
+            "6": {
+              "name": [
+                "フェルトの家",
+                "Felt’s House"
+              ],
+              "route": [
+                "本編：ラムVer.",
+                "Main Story: Ram Version"
+              ]
+            },
+            "2": {
+              "name": [
+                "四度目の正直",
+                "Fourth Time’s the Charm"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "7": {
+              "name": [
+                "出会いの再演",
+                "Replaying an Encounter"
+              ],
+              "route": [
+                "本編：ヴィルヘルムVer.",
+                "Main Story: Wilhelm Version"
+              ]
+            },
+            "8": {
+              "name": [
+                "不和と警告",
+                "Discord and a Warning"
+              ],
+              "route": [
+                "本編：ヴィルヘルムVer.",
+                "Main Story: Wilhelm Version"
+              ]
+            },
+            "3": {
+              "name": [
+                "正義の騎士参上[♪]",
+                "A Knight to the Rescue[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "9": {
+              "name": [
+                "誘引力",
+                "An Irresistible Scent"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "10": {
+              "name": [
+                "ミミとフェルト[♪]",
+                "Mimi and Felt[♪]"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "11": {
+              "name": [
+                "頼れる騎士",
+                "A Knight You Can Count On"
+              ],
+              "route": [
+                "本編：ユリウスVer.",
+                "Main Story: Julius Version"
+              ]
+            },
+            "12": {
+              "name": [
+                "生きていた蔵主",
+                "The Shopkeeper Lives"
+              ],
+              "route": [
+                "本編：ユリウスVer.",
+                "Main Story: Julius Version"
+              ]
+            },
+            "13": {
+              "name": [
+                "今度こそ取り戻す",
+                "This Time, I’ll Get It Back"
+              ],
+              "route": [
+                "本編：ユリウスVer.",
+                "Main Story: Julius Version"
+              ]
+            }
+          },
+          "summary": [
+            "自分の身に起きている現象について、ある仮定が\n芽生えるスバル。が、チンピラに刺され、\n気付けばまたも果物屋の前に……",
+            "Subaru starts to piece together what’s happening to him. The thugs stabbed him, but here he is in front of the fruit stall again…"
+          ]
+        },
+        "4": {
+          "name": [
+            "第8話[♪]",
+            "Episode 8[♪]"
+          ],
+          "route": [
+            "IFルート：フェルト",
+            "IF Route: Felt"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "新生活[♪]",
+                "A New Life[♪]"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            },
+            "1": {
+              "name": [
+                "いつか一緒に",
+                "Together Someday"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            },
+            "2": {
+              "name": [
+                "半分こ[♪]",
+                "Half and Half[♪]"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            }
+          },
+          "summary": [
+            "ロム爺の仕事を手伝いながら、\n身を置かせてもらうスバル。\n自らの有用性を証明すべく、はりきって働く。",
+            "Old Man Rom lets Subaru stay in exchange for helping around the shop. Eager to prove he can be useful, Subaru throws himself into the work."
+          ]
+        },
+        "5": {
+          "name": [
+            "第9話",
+            "Episode 9"
+          ],
+          "route": [
+            "IFルート：フェルト",
+            "IF Route: Felt"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "出発",
+                "Departure"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            },
+            "1": {
+              "name": [
+                "竜車の旅",
+                "A Dragon Carriage Journey"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            },
+            "2": {
+              "name": [
+                "到着、港町",
+                "Arrival at the Port Town"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            },
+            "3": {
+              "name": [
+                "大きな船",
+                "A Big Ship"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            }
+          },
+          "summary": [
+            "商業街で、何故か騎士に声を掛けられた\nスバルたち。一夜が明け、普段通りの日常が\n始まるかに思えたが……",
+            "A knight stopped Subaru and Felt in the shopping district for reasons they couldn’t fathom. By morning it seems like an ordinary day is about to begin, but…"
+          ]
+        },
+        "6": {
+          "name": [
+            "第10話[♪]",
+            "Episode 10[♪]"
+          ],
+          "route": [
+            "IFルート：フェルト",
+            "IF Route: Felt"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ここにも『剣聖』！？",
+                "The Sword Saint’s Here Too?!"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            },
+            "1": {
+              "name": [
+                "再会",
+                "Reunion"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            },
+            "2": {
+              "name": [
+                "終着[♪]",
+                "The End of the Road[♪]"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            },
+            "3": {
+              "name": [
+                "帰還",
+                "Return"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            },
+            "4": {
+              "name": [
+                "そして、約束[♪]",
+                "And Then, a Promise[♪]"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            }
+          },
+          "summary": [
+            "王都を出て、捜索の手から逃れたと\n考えていたスバルたち。しかし、遠く離れた港町\nにはすでに『剣聖』の姿があった。",
+            "Subaru and Felt thought they’d escaped the search when they left the capital. Yet the Sword Saint is already in this distant port town."
+          ]
+        },
+        "7": {
+          "name": [
+            "第5話[♪]",
+            "Episode 5[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "精霊の休息",
+                "A Spirit’s Rest"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "サテラと微精霊",
+                "Satella and the Lesser Spirits"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "初めての死[♪]",
+                "The First Death[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "盗みの現場に戻ったスバルたちは、運よく\n果物屋の店主から犯人が貧民街のフェルトだと\n教えてもらい、貧民街に向かったが……",
+            "Back at the scene of the theft, Subaru and his companions get lucky. The fruit seller names the thief as Felt from the slums. They head there, but…"
+          ]
+        },
+        "8": {
+          "name": [
+            "第4話[♪]",
+            "Episode 4[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "迷子の女の子",
+                "The Lost Little Girl"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "ハーフエルフ",
+                "Half-Elf"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "貧民街へと",
+                "To the Slums"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "3": {
+              "name": [
+                "子猫娘[♪]",
+                "The Kitten Girl[♪]"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "4": {
+              "name": [
+                "おまわりさんに相談[♪]",
+                "Ask a Policeman[♪]"
+              ],
+              "route": [
+                "本編：ユリウスVer.",
+                "Main Story: Julius Version"
+              ]
+            }
+          },
+          "summary": [
+            "互いの自己紹介が終わり、捜索を再開した\nスバルとサテラ。なかなか成果が出ない中、\nサテラは小さな女の子に目を留め……",
+            "Introductions over, Subaru and Satella resume their search. They’re getting nowhere when a little girl catches Satella’s eye…"
+          ]
+        },
+        "9": {
+          "name": [
+            "第11話[♪]",
+            "Episode 11[♪]"
+          ],
+          "route": [
+            "IFルート：オットー",
+            "IF Route: Otto"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "問答無用の災難[♪]",
+                "Trouble, No Questions Asked[♪]"
+              ],
+              "route": [
+                "IFルート：オットー",
+                "IF Route: Otto"
+              ]
+            },
+            "1": {
+              "name": [
+                "当然の反感",
+                "Understandable Resentment"
+              ],
+              "route": [
+                "IFルート：オットー",
+                "IF Route: Otto"
+              ]
+            }
+          },
+          "summary": [
+            "エルザを口車に乗せ、盗品蔵から遠ざけることに\n成功したスバル。これで安心して\n徽章買取の交渉に臨めると意気込む。",
+            "Subaru talks Elsa into staying away from the loot house. Sure he can finally negotiate in peace, he sets out to buy back the insignia."
+          ]
+        },
+        "10": {
+          "name": [
+            "第12話[♪]",
+            "Episode 12[♪]"
+          ],
+          "route": [
+            "IFルート：オットー",
+            "IF Route: Otto"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "アレの密売[♪]",
+                "Dealing in the Stuff[♪]"
+              ],
+              "route": [
+                "IFルート：オットー",
+                "IF Route: Otto"
+              ]
+            },
+            "1": {
+              "name": [
+                "オットーの夢",
+                "Otto’s Dream"
+              ],
+              "route": [
+                "IFルート：オットー",
+                "IF Route: Otto"
+              ]
+            },
+            "2": {
+              "name": [
+                "マヨネーズ風呂[♪]",
+                "A Mayonnaise Bath[♪]"
+              ],
+              "route": [
+                "IFルート：オットー",
+                "IF Route: Otto"
+              ]
+            }
+          },
+          "summary": [
+            "『ケータイ』を売り払い、それを元手に\n異世界ウハウハライフを送ろうと画策する\nスバル。あれから、数ヶ月が経ち……",
+            "Subaru plans to sell his cell phone and use the money to live the good life in another world. Several months have passed…"
+          ]
+        },
+        "11": {
+          "name": [
+            "第13話[♪]",
+            "Episode 13[♪]"
+          ],
+          "route": [
+            "IFルート：オットー",
+            "IF Route: Otto"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "強化される取り締まり",
+                "The Crackdown Tightens"
+              ],
+              "route": [
+                "IFルート：オットー",
+                "IF Route: Otto"
+              ]
+            },
+            "1": {
+              "name": [
+                "盗品蔵、再び",
+                "Back to the Loot House"
+              ],
+              "route": [
+                "IFルート：オットー",
+                "IF Route: Otto"
+              ]
+            },
+            "2": {
+              "name": [
+                "悪い予感はよく当たる",
+                "Bad Feelings Usually Pan Out"
+              ],
+              "route": [
+                "IFルート：オットー",
+                "IF Route: Otto"
+              ]
+            },
+            "3": {
+              "name": [
+                "アナスタシア・ホーシン[♪]",
+                "Anastasia Hoshin[♪]"
+              ],
+              "route": [
+                "IFルート：オットー",
+                "IF Route: Otto"
+              ]
+            },
+            "4": {
+              "name": [
+                "ゼロから始まるウハウハ生活[♪]",
+                "The Good Life from Zero[♪]"
+              ],
+              "route": [
+                "IFルート：オットー",
+                "IF Route: Otto"
+              ]
+            }
+          },
+          "summary": [
+            "オットーと共に『マヨネーズ』を売り捌く日々。\nそんな中、スバルはオットーとの絆が\n深まっていくのを感じていた。",
+            "Subaru and Otto spend their days selling mayonnaise. As they work, Subaru feels the bond between them growing stronger."
+          ]
+        },
+        "12": {
+          "name": [
+            "第2話[♪]",
+            "Episode 2[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "少女との出会い[♪]",
+                "Meeting a Girl[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "魔法と精霊[♪]",
+                "Magic and Spirits[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "果物屋の店先を離れたスバルは、\n情報収集のつもりで街中を歩き回る。しかし、\n無知かつ無一文のスバルに人々は冷たく……",
+            "Subaru leaves the fruit stall to ask around town. But people have little time for a clueless boy without a cent…"
+          ]
+        },
+        "13": {
+          "name": [
+            "第9話[♪]",
+            "Episode 9[♪]"
+          ],
+          "route": [
+            "IFルート：クルシュ",
+            "IF Route: Crusch"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "恩返しのきっかけ[♪]",
+                "A Chance to Repay Them[♪]"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            },
+            "1": {
+              "name": [
+                "花壇の世話",
+                "Tending the Flower Bed"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            },
+            "2": {
+              "name": [
+                "植える花の色は……[♪]",
+                "The Color of the Flowers…[♪]"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            },
+            "3": {
+              "name": [
+                "変化と違和感",
+                "A Change and a Nagging Feeling"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            }
+          },
+          "summary": [
+            "歩ける程度には傷が回復したスバルは、\n助けられた恩返しに何かをしたいと考える。",
+            "Once his wounds have healed enough for him to walk, Subaru looks for a way to repay the people who saved him."
+          ]
+        },
+        "14": {
+          "name": [
+            "第10話",
+            "Episode 10"
+          ],
+          "route": [
+            "IFルート：クルシュ",
+            "IF Route: Crusch"
+          ],
+          "scenes": {
+            "3": {
+              "name": [
+                "花畑",
+                "The Flower Field"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            },
+            "4": {
+              "name": [
+                "悪夢の再来",
+                "The Nightmare Returns"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            },
+            "0": {
+              "name": [
+                "貧民街の記憶",
+                "Memories of the Slums"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            },
+            "1": {
+              "name": [
+                "盗品蔵",
+                "The Loot House"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            },
+            "2": {
+              "name": [
+                "エルザとの遭遇",
+                "An Encounter with Elsa"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            }
+          },
+          "summary": [
+            "植えた種は順調に育ち、花壇作りも一段落\nついたスバルは、食料の買い出しを頼まれ、\n引き受けることとなった。",
+            "The seeds are growing nicely, and the flower bed is coming along. When Subaru is asked to do the grocery shopping, he agrees."
+          ]
+        },
+        "15": {
+          "name": [
+            "第11話[♪]",
+            "Episode 11[♪]"
+          ],
+          "route": [
+            "IFルート：クルシュ",
+            "IF Route: Crusch"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "二度目の花畑",
+                "Back in the Flower Field"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            },
+            "1": {
+              "name": [
+                "決断",
+                "A Decision"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            },
+            "2": {
+              "name": [
+                "変化する未来[♪]",
+                "Changing the Future[♪]"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            }
+          },
+          "summary": [
+            "エミリアの下へ向かう道中、エルザの襲撃を\n受けたスバル。迫る凶刃に命を脅かされ、\n意識が途切れた直後……",
+            "Elsa attacks Subaru on his way to see Emilia. With his life at the mercy of her blade, his consciousness slips away. Then…"
+          ]
+        },
+        "16": {
+          "name": [
+            "第12話[♪]",
+            "Episode 12[♪]"
+          ],
+          "route": [
+            "IFルート：クルシュ",
+            "IF Route: Crusch"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "不意打ち",
+                "A Surprise Attack"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            },
+            "1": {
+              "name": [
+                "エルザとの戦い[♪]",
+                "The Battle with Elsa[♪]"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            }
+          },
+          "summary": [
+            "問題を一人で抱えようとしたスバルを、\nクルシュ邸の面々は優しく引き止める。\n全てを乗り越える戦いが、今、始まる……",
+            "When Subaru tries to shoulder the problem alone, the residents of Crusch’s mansion gently urge him to stay. Now begins the battle to put it all behind them…"
+          ]
+        },
+        "17": {
+          "name": [
+            "第3話[♪]",
+            "Episode 3[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "5": {
+              "name": [
+                "猫の聴覚[♪]",
+                "A Cat’s Ears[♪]"
+              ],
+              "route": [
+                "本編：ヴィルヘルムVer.",
+                "Main Story: Wilhelm Version"
+              ]
+            },
+            "0": {
+              "name": [
+                "治癒魔法のその後で",
+                "After the Healing Spell"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "徽章を探しに",
+                "In Search of the Insignia"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "聞き込み開始",
+                "Asking Around"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "3": {
+              "name": [
+                "読めない文字",
+                "Letters He Can’t Read"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "4": {
+              "name": [
+                "みんなで自己紹介？[♪]",
+                "Introductions All Around?[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "銀髪の少女と小猫がチンピラを撃退したあと、\nホッとしたように気を失ったスバル。\nそして、ようやく意識が戻ってくると……",
+            "Once the silver-haired girl and the kitten drove off the thugs, Subaru passed out, seemingly from relief. Now he finally comes to…"
+          ]
+        },
+        "18": {
+          "name": [
+            "第13話[♪]",
+            "Episode 13[♪]"
+          ],
+          "route": [
+            "IFルート：クルシュ",
+            "IF Route: Crusch"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ロズワール邸[♪]",
+                "Roswaal Manor[♪]"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            },
+            "1": {
+              "name": [
+                "帰り道[♪]",
+                "The Road Home[♪]"
+              ],
+              "route": [
+                "IFルート：クルシュ",
+                "IF Route: Crusch"
+              ]
+            }
+          },
+          "summary": [
+            "エルザを撃退したスバル一行は、その後\n襲撃されることもなく、無事に目的地である\nロズワール邸に到着した。",
+            "After driving off Elsa, Subaru and the others reach Roswaal Manor without further incident."
+          ]
+        },
+        "19": {
+          "name": [
+            "第7話-前編",
+            "Episode 7, Part 1"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "異世界deプレゼン",
+                "A Sales Pitch in Another World"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "切り札の価値は",
+                "What the Trump Card Is Worth"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "麗しき依頼人",
+                "The Lovely Client"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "盗品蔵の蔵主と打ち解けたスバルは、蔵の外で\nフェルトを待つことに。",
+            "Having smoothed things over with the loot house owner, Subaru waits outside for Felt."
+          ]
+        },
+        "20": {
+          "name": [
+            "第7話-後編[♪]",
+            "Episode 7, Part 2[♪]"
+          ],
+          "route": [
+            "本編：ミミVer.",
+            "Main Story: Mimi Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "最悪の失言",
+                "The Worst Thing to Say"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "スバルは二度死ぬ？",
+                "Subaru Dies Twice?"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "2": {
+              "name": [
+                "牙と牙[♪]",
+                "Fang Against Fang[♪]"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "3": {
+              "name": [
+                "不死身",
+                "Unkillable"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            }
+          },
+          "summary": [
+            "交渉で聖金貨二十枚を出したエルザに勝ち、\n徽章を買う権利を手に入れたスバル。\nそんなスバルに、エルザは……",
+            "Subaru wins the right to buy the insignia, beating Elsa’s bid of twenty holy gold coins. But Elsa still has something to ask him…"
+          ]
+        },
+        "21": {
+          "name": [
+            "第7話[♪]",
+            "Episode 7[♪]"
+          ],
+          "route": [
+            "本編：ユリウスVer.",
+            "Main Story: Julius Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "犯人登場[♪]",
+                "The Thief Arrives[♪]"
+              ],
+              "route": [
+                "本編：ユリウスVer.",
+                "Main Story: Julius Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "陰からの一撃[♪]",
+                "A Strike from the Shadows[♪]"
+              ],
+              "route": [
+                "本編：ユリウスVer.",
+                "Main Story: Julius Version"
+              ]
+            },
+            "2": {
+              "name": [
+                "盗品蔵での攻防",
+                "Battle at the Loot House"
+              ],
+              "route": [
+                "本編：ユリウスVer.",
+                "Main Story: Julius Version"
+              ]
+            }
+          },
+          "summary": [
+            "怪しまれながらも盗品について交渉を始める\nスバル。しかしユリウスがいるため\n妙に話はこじれて……",
+            "Despite the suspicion he’s drawn, Subaru starts bargaining for the stolen goods. With Julius there, the conversation takes an awkward turn…"
+          ]
+        },
+        "22": {
+          "name": [
+            "第7話[♪]",
+            "Episode 7[♪]"
+          ],
+          "route": [
+            "本編：ヴィルヘルムVer.",
+            "Main Story: Wilhelm Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "交渉",
+                "Negotiations"
+              ],
+              "route": [
+                "本編：ヴィルヘルムVer.",
+                "Main Story: Wilhelm Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "切り札",
+                "The Trump Card"
+              ],
+              "route": [
+                "本編：ヴィルヘルムVer.",
+                "Main Story: Wilhelm Version"
+              ]
+            },
+            "2": {
+              "name": [
+                "危険な来訪者",
+                "A Dangerous Visitor"
+              ],
+              "route": [
+                "本編：ヴィルヘルムVer.",
+                "Main Story: Wilhelm Version"
+              ]
+            },
+            "3": {
+              "name": [
+                "戦いの結末[♪]",
+                "The Battle’s End[♪]"
+              ],
+              "route": [
+                "本編：ヴィルヘルムVer.",
+                "Main Story: Wilhelm Version"
+              ]
+            }
+          },
+          "summary": [
+            "盗品蔵の主との話がいっこうにはかどらない\nことに、焦りを感じ始めるスバル。\nそこへやってきたのは……",
+            "Subaru is getting worried. The conversation with the loot house owner is going nowhere. Then someone arrives…"
+          ]
+        },
+        "23": {
+          "name": [
+            "第7話-前編",
+            "Episode 7, Part 1"
+          ],
+          "route": [
+            "本編：ミミVer.",
+            "Main Story: Mimi Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "異世界deプレゼン",
+                "A Sales Pitch in Another World"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "切り札の価値は",
+                "What the Trump Card Is Worth"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "2": {
+              "name": [
+                "麗しき依頼人",
+                "The Lovely Client"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "3": {
+              "name": [
+                "タフ・ネゴシエーション",
+                "Tough Negotiations"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            }
+          },
+          "summary": [
+            "徽章を取り戻すため、盗品蔵の外でフェルトの\n到着を待つスバル。暫くすると……",
+            "To get the insignia back, Subaru waits for Felt outside the loot house. A little while later…"
+          ]
+        },
+        "24": {
+          "name": [
+            "第7話[♪]",
+            "Episode 7[♪]"
+          ],
+          "route": [
+            "本編：ラムVer.",
+            "Main Story: Ram Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "フリフリ[♪]",
+                "Frills[♪]"
+              ],
+              "route": [
+                "本編：ラムVer.",
+                "Main Story: Ram Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "黒衣の女性登場[♪]",
+                "Enter the Woman in Black[♪]"
+              ],
+              "route": [
+                "本編：ラムVer.",
+                "Main Story: Ram Version"
+              ]
+            },
+            "2": {
+              "name": [
+                "攻防戦",
+                "The Battle Rages On"
+              ],
+              "route": [
+                "本編：ラムVer.",
+                "Main Story: Ram Version"
+              ]
+            },
+            "3": {
+              "name": [
+                "戦いの結末[♪]",
+                "The Battle’s End[♪]"
+              ],
+              "route": [
+                "本編：ラムVer.",
+                "Main Story: Ram Version"
+              ]
+            }
+          },
+          "summary": [
+            "ラムと一緒に盗品蔵で待っていると、\nやがてフェルトが現れる。ところが、彼女は\nスバルのことを覚えていなかった。",
+            "Subaru and Ram wait at the loot house until Felt turns up. But she doesn’t remember Subaru."
+          ]
+        },
+        "25": {
+          "name": [
+            "第7話-後編[♪]",
+            "Episode 7, Part 2[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "2": {
+              "name": [
+                "スバルは二度死ぬ[♪]",
+                "Subaru Dies Twice[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "3": {
+              "name": [
+                "念願叶って",
+                "Wish Granted"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            },
+            "4": {
+              "name": [
+                "すれ違い[♪]",
+                "A Misunderstanding[♪]"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            },
+            "5": {
+              "name": [
+                "お世話になります[♪]",
+                "I’m in Your Care[♪]"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            },
+            "0": {
+              "name": [
+                "タフ・ネゴシエーション",
+                "Tough Negotiations"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "最悪の失言",
+                "The Worst Thing to Say"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "エルザと名乗る黒衣の女性と、徽章を競り合う\nことになったスバル。交渉に不慣れなスバルは、\nロム爺の見立てを信じて……",
+            "Subaru must outbid Elsa, the woman in black, for the insignia. New to bargaining, he puts his faith in Old Man Rom’s appraisal…"
+          ]
+        },
+        "26": {
+          "name": [
+            "第10話",
+            "Episode 10"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "剣聖ラインハルト",
+                "Reinhard the Sword Saint"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "伝言",
+                "A Message"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "3": {
+              "name": [
+                "足止め",
+                "Buying Time"
+              ],
+              "route": [
+                "IFルート：オットー",
+                "IF Route: Otto"
+              ]
+            },
+            "2": {
+              "name": [
+                "遭遇",
+                "An Encounter"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "あっさりとチンピラ三人組を追い払った、\n赤髪の騎士ラインハルトに、スバルが丁重に感謝を\n伝えると……",
+            "The red-haired knight Reinhard drives off the three thugs with ease. Subaru offers him his most formal thanks…"
+          ]
+        },
+        "27": {
+          "name": [
+            "第11話[♪]",
+            "Episode 11[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "2": {
+              "name": [
+                "三つ巴",
+                "Three-Way Standoff"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "3": {
+              "name": [
+                "急襲[♪]",
+                "Ambush[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "0": {
+              "name": [
+                "フェルトの家[♪]",
+                "Felt’s House[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "盗品蔵での交渉",
+                "Negotiations at the Loot House"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "エルザがすでに貧民街にいることに恐怖しつつも、\nどうにかフェルトの住処へとたどり着くスバル。",
+            "Knowing Elsa is already in the slums terrifies Subaru, but he manages to reach Felt’s place."
+          ]
+        },
+        "28": {
+          "name": [
+            "第12話[♪]",
+            "Episode 12[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "外套の力",
+                "The Power of the Cloak"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "攻防戦",
+                "The Battle Rages On"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "ここにいる理由[♪]",
+                "Why I’m Here[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "大量の氷柱が放たれ、白煙が巻き上がる。\n強力な精霊パックと、人外じみた技量を持つ\n美女エルザの、勝敗の行方は……",
+            "A volley of icicles sends up a cloud of white mist. Who will prevail, the powerful spirit Puck or Elsa, the beauty with inhuman skill?"
+          ]
+        },
+        "29": {
+          "name": [
+            "第10話[♪]",
+            "Episode 10[♪]"
+          ],
+          "route": [
+            "本編：ユリウスVer.",
+            "Main Story: Julius Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "殺意の一撃",
+                "A Killing Blow"
+              ],
+              "route": [
+                "本編：ユリウスVer.",
+                "Main Story: Julius Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "借りは返す",
+                "Paying Back the Favor"
+              ],
+              "route": [
+                "本編：ユリウスVer.",
+                "Main Story: Julius Version"
+              ]
+            },
+            "2": {
+              "name": [
+                "力を合わせて[♪]",
+                "Joining Forces[♪]"
+              ],
+              "route": [
+                "本編：ユリウスVer.",
+                "Main Story: Julius Version"
+              ]
+            },
+            "3": {
+              "name": [
+                "待望の出会い",
+                "The Long-Awaited Meeting"
+              ],
+              "route": [
+                "本編：ユリウスVer.",
+                "Main Story: Julius Version"
+              ]
+            },
+            "4": {
+              "name": [
+                "君の名前は[♪]",
+                "Your Name Is…[♪]"
+              ],
+              "route": [
+                "本編：ユリウスVer.",
+                "Main Story: Julius Version"
+              ]
+            }
+          },
+          "summary": [
+            "エルザを避けるために素早く交渉し、徽章を\n取り戻そうとしたスバルだったが、\nやはり事はうまく運ばず時は過ぎる……",
+            "Subaru tries to get the insignia back by negotiating quickly enough to avoid Elsa. Things still don’t go to plan, and time slips away…"
+          ]
+        },
+        "30": {
+          "name": [
+            "第10話[♪]",
+            "Episode 10[♪]"
+          ],
+          "route": [
+            "本編：ヴィルヘルムVer.",
+            "Main Story: Wilhelm Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "覚悟完了",
+                "Ready for Whatever Comes"
+              ],
+              "route": [
+                "本編：ヴィルヘルムVer.",
+                "Main Story: Wilhelm Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "決着",
+                "The Decisive Fight"
+              ],
+              "route": [
+                "本編：ヴィルヘルムVer.",
+                "Main Story: Wilhelm Version"
+              ]
+            },
+            "2": {
+              "name": [
+                "予想外の客[♪]",
+                "An Unexpected Visitor[♪]"
+              ],
+              "route": [
+                "本編：ヴィルヘルムVer.",
+                "Main Story: Wilhelm Version"
+              ]
+            },
+            "3": {
+              "name": [
+                "俺の願いは[♪]",
+                "My One Wish[♪]"
+              ],
+              "route": [
+                "本編：ヴィルヘルムVer.",
+                "Main Story: Wilhelm Version"
+              ]
+            }
+          },
+          "summary": [
+            "蔵の中へと場所を替え話を続けるも、\n耳を貸してもらえずに歯痒い思いをするスバル。\nいたずらに時間だけが過ぎ、やがて……",
+            "They move inside the loot house to keep talking, but Subaru grows frustrated when no one will hear him out. Precious time slips away until, at last…"
+          ]
+        },
+        "31": {
+          "name": [
+            "第10話[♪]",
+            "Episode 10[♪]"
+          ],
+          "route": [
+            "本編：ミミVer.",
+            "Main Story: Mimi Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "盗品蔵の主",
+                "The Proprietor of the Loot House"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "黒衣の女",
+                "The Woman in Black"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "2": {
+              "name": [
+                "死闘[♪]",
+                "A Fight to the Death[♪]"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            },
+            "3": {
+              "name": [
+                "銀髪の少女、到着[♪]",
+                "The Silver-Haired Girl Arrives[♪]"
+              ],
+              "route": [
+                "本編：ミミVer.",
+                "Main Story: Mimi Version"
+              ]
+            }
+          },
+          "summary": [
+            "先回りしフェルトと直接交渉しようとした\nスバルであったが、\n結局、盗品蔵へとやってくることになり……",
+            "Subaru tries to get ahead of Elsa by negotiating directly with Felt, but he ends up at the loot house all the same…"
+          ]
+        },
+        "32": {
+          "name": [
+            "第10話[♪]",
+            "Episode 10[♪]"
+          ],
+          "route": [
+            "本編：ラムVer.",
+            "Main Story: Ram Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "対峙",
+                "A Standoff"
+              ],
+              "route": [
+                "本編：ラムVer.",
+                "Main Story: Ram Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "銀髪の少女[♪]",
+                "The Silver-Haired Girl[♪]"
+              ],
+              "route": [
+                "本編：ラムVer.",
+                "Main Story: Ram Version"
+              ]
+            },
+            "2": {
+              "name": [
+                "貧民街での戦い",
+                "Battle in the Slums"
+              ],
+              "route": [
+                "本編：ラムVer.",
+                "Main Story: Ram Version"
+              ]
+            },
+            "3": {
+              "name": [
+                "最後の戦い[♪]",
+                "The Final Battle[♪]"
+              ],
+              "route": [
+                "本編：ラムVer.",
+                "Main Story: Ram Version"
+              ]
+            },
+            "4": {
+              "name": [
+                "君の名前は[♪]",
+                "Your Name Is…[♪]"
+              ],
+              "route": [
+                "本編：ラムVer.",
+                "Main Story: Ram Version"
+              ]
+            }
+          },
+          "summary": [
+            "徽章の奪い合いになったラムとフェルト。\n戦いの直後、貧民街の中を逃げるフェルトを\nラムは追いかけて……",
+            "Ram and Felt fight over the insignia. Immediately afterward, Felt flees through the slums with Ram hot on her heels…"
+          ]
+        },
+        "33": {
+          "name": [
+            "第13話[♪]",
+            "Episode 13[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ラインハルト",
+                "Reinhard"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "剣聖の威力",
+                "The Sword Saint’s Power"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "幕引き[♪]",
+                "The Curtain Falls[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "3": {
+              "name": [
+                "君の名前は[♪]",
+                "Your Name[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "4": {
+              "name": [
+                "エピローグ",
+                "Epilogue"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "エルザによって絶体絶命の窮地に\n追い込まれたスバルを救ったのは、\n『剣聖』ラインハルトだった。",
+            "Elsa has Subaru cornered with no way out. It’s Reinhard the Sword Saint who comes to his rescue."
+          ]
+        }
+      }
+    }
+  },
+  "data/progression.json": {
+    "keys": {
+      "100901": {
+        "challenge": {
+          "text": [
+            "本編：ユリウスver.でクリアする",
+            "Clear Main Story: Julius Version"
+          ]
+        },
+        "how": [
+          "本編：ユリウスVer.  第7話[♪] チャレンジ「本編：ユリウスver.でクリアする」をクリアで鍵入手",
+          "Complete the “Clear Main Story: Julius Version” challenge in Episode 7[♪] (Julius Version) to earn the key"
+        ],
+        "name": [
+          "第1章 「頼れる騎士」の鍵",
+          "Chapter 1 Key: A Knight You Can Count On"
+        ]
+      },
+      "101401": {
+        "challenge": {
+          "text": [
+            "本編：ミミver.でクリアする",
+            "Clear Main Story: Mimi Version"
+          ]
+        },
+        "how": [
+          "本編：ミミVer.  第7話-後編[♪] チャレンジ「本編：ミミver.でクリアする」をクリアで鍵入手",
+          "Complete the “Clear Main Story: Mimi Version” challenge in Episode 7, Part 2[♪] (Mimi Version) to earn the key"
+        ],
+        "name": [
+          "第1章 「誘引力」の鍵",
+          "Chapter 1 Key: An Irresistible Scent"
+        ]
+      },
+      "101801": {
+        "challenge": {
+          "text": [
+            "ラムと出会う",
+            "Meet Ram"
+          ]
+        },
+        "how": [
+          "本編  第1話[♪] チャレンジ「ラムと出会う」をクリアで鍵入手",
+          "Complete the “Meet Ram” challenge in Main Story Episode 1[♪] to earn the key"
+        ],
+        "name": [
+          "第1章 「銀髪を探せ？[♪]」の鍵",
+          "Chapter 1 Key: Look for Silver Hair?[♪]"
+        ]
+      },
+      "101901": {
+        "challenge": {
+          "text": [
+            "本編：ヴィルヘルムver.でクリアする",
+            "Clear Main Story: Wilhelm Version"
+          ]
+        },
+        "how": [
+          "本編：ヴィルヘルムVer.  第7話[♪] チャレンジ「本編：ヴィルヘルムver.でクリアする」をクリアで鍵入手",
+          "Complete the “Clear Main Story: Wilhelm Version” challenge in Episode 7[♪] (Wilhelm Version) to earn the key"
+        ],
+        "name": [
+          "第1章 「出会いの再演」の鍵",
+          "Chapter 1 Key: Replaying an Encounter"
+        ]
+      },
+      "102401": {
+        "challenge": {
+          "text": [
+            "ユリウスと出会う",
+            "Meet Julius"
+          ]
+        },
+        "how": [
+          "本編  第4話[♪] チャレンジ「ユリウスと出会う」をクリアで鍵入手",
+          "Complete the “Meet Julius” challenge in Main Story Episode 4[♪] to earn the key"
+        ],
+        "name": [
+          "第1章 「路地裏での邂逅」の鍵",
+          "Chapter 1 Key: Encounter in the Alley"
+        ]
+      },
+      "102402": {
+        "challenge": {
+          "text": [
+            "本編：ラムver.でクリアする",
+            "Clear Main Story: Ram Version"
+          ]
+        },
+        "how": [
+          "本編：ラムVer.  第7話[♪] チャレンジ「本編：ラムver.でクリアする」をクリアで鍵入手",
+          "Complete the “Clear Main Story: Ram Version” challenge in Episode 7[♪] (Ram Version) to earn the key"
+        ],
+        "name": [
+          "第1章 「チンピラと再々会」の鍵",
+          "Chapter 1 Key: Those Thugs, Yet Again"
+        ]
+      },
+      "102501": {
+        "how": [
+          "リゼロスメダル交換所で鍵入手",
+          "Obtain the key at the Lost in Memories Medal Exchange"
+        ],
+        "name": [
+          "第1章 「……生きてる？[♪]」の鍵",
+          "Chapter 1 Key: …I’m Alive?[♪]"
+        ]
+      },
+      "102701": {
+        "how": [
+          "リゼロスメダル交換所で鍵入手",
+          "Obtain the key at the Lost in Memories Medal Exchange"
+        ],
+        "name": [
+          "第1章 「念願叶って」の鍵",
+          "Chapter 1 Key: Wish Granted"
+        ]
+      },
+      "102902": {
+        "challenge": {
+          "text": [
+            "フェリスと出会う",
+            "Meet Ferris"
+          ]
+        },
+        "how": [
+          "本編  第3話[♪] チャレンジ「フェリスと出会う」をクリアで鍵入手",
+          "Complete the “Meet Ferris” challenge in Main Story Episode 3[♪] to earn the key"
+        ],
+        "name": [
+          "第1章 「飛び出し危険[♪]」の鍵",
+          "Chapter 1 Key: Look Before You Run[♪]"
+        ]
+      },
+      "103101": {
+        "how": [
+          "魅力 40以上で選択可能",
+          "This choice requires at least 40 Charm"
+        ]
+      },
+      "103302": {
+        "challenge": {
+          "text": [
+            "ミミと出会う",
+            "Meet Mimi"
+          ]
+        },
+        "how": [
+          "本編  第4話[♪] チャレンジ「ミミと出会う」をクリアで鍵入手",
+          "Complete the “Meet Mimi” challenge in Main Story Episode 4[♪] to earn the key"
+        ],
+        "name": [
+          "第1章 「ミミ再び」の鍵",
+          "Chapter 1 Key: Mimi Again"
+        ]
+      }
+    },
+    "sections": {
+      "1001": {
+        "challenges": {
+          "0": {
+            "text": [
+              "ラムと出会う",
+              "Meet Ram"
+            ]
+          }
+        }
+      },
+      "1002": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第5話[♪]をクリアする",
+              "Clear Main Story Episode 5[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "合計100pt以上でクリアする",
+              "Clear with at least 100 total points"
+            ]
+          }
+        }
+      },
+      "1003": {
+        "all": {
+          "0": {
+            "text": [
+              "『本編  第7話-後編[♪]「本編」』『本編  第7話-後編[♪]「本編：ミミVer.」』『本編  第7話[♪]「本編：ヴィルヘルムVer.」』『本編  第7話[♪]「本編：ユリウスVer.」』『本編  第7話[♪]「本編：ラムVer.」』のいずれかをクリアする",
+              "Clear any of these routes: Episode 7, Part 2[♪] (Main Story), Episode 7, Part 2[♪] (Mimi Version), Episode 7[♪] (Wilhelm Version), Episode 7[♪] (Julius Version), or Episode 7[♪] (Ram Version)"
+            ]
+          }
+        }
+      },
+      "1004": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第8話[♪]をクリアする",
+              "Clear Main Story Episode 8[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "知識95pt以上でクリアする ※記憶結晶が必要",
+              "Clear with at least 95 Knowledge points (Memory Crystals required)"
+            ]
+          }
+        }
+      },
+      "1005": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第7話-後編[♪]を「IFルート：フェルト」でクリアする",
+              "Clear Episode 7, Part 2[♪] on IF Route: Felt"
+            ]
+          }
+        }
+      },
+      "1006": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：フェルト  第8話[♪]をクリアする",
+              "Clear Episode 8[♪] on IF Route: Felt"
+            ]
+          }
+        }
+      },
+      "1007": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：フェルト  第9話をクリアする",
+              "Clear Episode 9 on IF Route: Felt"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "勇気90pt以上でクリアする",
+              "Clear with at least 90 Courage points"
+            ]
+          }
+        }
+      },
+      "1009": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第4話[♪]をクリアする",
+              "Clear Main Story Episode 4[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "魅力90pt以上でクリアする",
+              "Clear with at least 90 Charm points"
+            ]
+          }
+        }
+      },
+      "1010": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第3話[♪]をクリアする",
+              "Clear Main Story Episode 3[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "手品を披露した",
+              "Performed a magic trick"
+            ]
+          },
+          "1": {
+            "text": [
+              "ユリウスと出会う",
+              "Meet Julius"
+            ]
+          },
+          "2": {
+            "text": [
+              "ミミと出会う",
+              "Meet Mimi"
+            ]
+          }
+        }
+      },
+      "1011": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第10話を「IFルート：オットー」でクリアする",
+              "Clear Episode 10 on IF Route: Otto"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "知識30pt以上でクリアする",
+              "Clear with at least 30 Knowledge points"
+            ]
+          }
+        }
+      },
+      "1012": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：オットー  第11話[♪]をクリアする",
+              "Clear Episode 11[♪] on IF Route: Otto"
+            ]
+          }
+        }
+      },
+      "1013": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：オットー  第12話[♪]をクリアする",
+              "Clear Episode 12[♪] on IF Route: Otto"
+            ]
+          }
+        }
+      },
+      "1014": {
+        "all": {
+          "0": {
+            "text": [
+              "メインクエスト「1-3」をクリアする",
+              "Clear Main Quest 1-3"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "ノリ40pt以上でクリアする",
+              "Clear with at least 40 Enthusiasm points"
+            ]
+          }
+        }
+      },
+      "1015": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第8話[♪]を「IFルート：クルシュ」でクリアする",
+              "Clear Main Story Episode 8[♪] on IF Route: Crusch"
+            ]
+          }
+        }
+      },
+      "1016": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：クルシュ  第9話[♪]をクリアする",
+              "Clear Episode 9[♪] on IF Route: Crusch"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "合計120pt以上でクリアする",
+              "Clear with at least 120 total points"
+            ]
+          }
+        }
+      },
+      "1017": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：クルシュ  第10話をクリアする",
+              "Clear Episode 10 on IF Route: Crusch"
+            ]
+          }
+        }
+      },
+      "1018": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：クルシュ  第11話[♪]をクリアする",
+              "Clear Episode 11[♪] on IF Route: Crusch"
+            ]
+          }
+        }
+      },
+      "1019": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第2話[♪]をクリアする",
+              "Clear Main Story Episode 2[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "鉄兜の男に話を聞く",
+              "Speak to the man in the iron helmet"
+            ]
+          },
+          "1": {
+            "text": [
+              "フェリスと出会う",
+              "Meet Ferris"
+            ]
+          },
+          "2": {
+            "text": [
+              "騎士服の男に話を聞く",
+              "Speak to the man in the knight’s uniform"
+            ]
+          }
+        }
+      },
+      "1020": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：クルシュ  第12話[♪]をクリアする",
+              "Clear Episode 12[♪] on IF Route: Crusch"
+            ]
+          }
+        }
+      },
+      "1021": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第6話[♪]を「本編」でクリアする",
+              "Clear Episode 6[♪] on the Main Story route"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "合計95pt以上でクリアする",
+              "Clear with at least 95 total points"
+            ]
+          }
+        }
+      },
+      "1024": {
+        "all": {
+          "0": {
+            "text": [
+              "本編：ミミVer.  第7話-前編をクリアする",
+              "Clear Episode 7, Part 1 (Main Story: Mimi Version)"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "本編：ミミver.でクリアする",
+              "Clear Main Story: Mimi Version"
+            ]
+          }
+        }
+      },
+      "1025": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第6話[♪]を「本編：ユリウスVer.」でクリアする",
+              "Clear Episode 6[♪] on the Main Story: Julius Version route"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "本編：ユリウスver.でクリアする",
+              "Clear Main Story: Julius Version"
+            ]
+          }
+        }
+      },
+      "1026": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第6話[♪]を「本編：ヴィルヘルムVer.」でクリアする",
+              "Clear Episode 6[♪] on the Main Story: Wilhelm Version route"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "本編：ヴィルヘルムver.でクリアする",
+              "Clear Main Story: Wilhelm Version"
+            ]
+          },
+          "1": {
+            "text": [
+              "ノリ70pt以上でクリアする",
+              "Clear with at least 70 Enthusiasm points"
+            ]
+          }
+        }
+      },
+      "1027": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第6話[♪]を「本編：ミミVer.」でクリアする",
+              "Clear Episode 6[♪] on the Main Story: Mimi Version route"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "勇気70pt以上でクリアする",
+              "Clear with at least 70 Courage points"
+            ]
+          }
+        }
+      },
+      "1028": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第6話[♪]を「本編：ラムVer.」でクリアする",
+              "Clear Episode 6[♪] on the Main Story: Ram Version route"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "本編：ラムver.でクリアする",
+              "Clear Main Story: Ram Version"
+            ]
+          }
+        }
+      },
+      "1029": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第7話-前編をクリアする",
+              "Clear Main Story Episode 7, Part 1"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "敵に蹴りを入れることができた",
+              "Land a kick on the enemy"
+            ]
+          }
+        }
+      },
+      "1041": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第9話[♪]を「本編」でクリアする",
+              "Clear Episode 9[♪] on the Main Story route"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "魅力40pt以上でクリアする ※記憶結晶が必要",
+              "Clear with at least 40 Charm points (Memory Crystals required)"
+            ]
+          },
+          "1": {
+            "text": [
+              "合計100pt以上でクリアする ※記憶結晶が必要",
+              "Clear with at least 100 total points (Memory Crystals required)"
+            ]
+          }
+        }
+      },
+      "1042": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第10話の本編ルートをクリアする",
+              "Clear Episode 10 on the Main Story route"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "勇気50pt以上でクリアする",
+              "Clear with at least 50 Courage points"
+            ]
+          }
+        }
+      },
+      "1043": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第11話[♪]をクリアする",
+              "Clear Main Story Episode 11[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "ノリ75pt以上でクリアする",
+              "Clear with at least 75 Enthusiasm points"
+            ]
+          }
+        }
+      },
+      "1045": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第9話[♪]を「本編：ユリウスVer.」でクリアする",
+              "Clear Main Story Episode 9[♪] on Main Story: Julius Version"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "魅力65pt以上でクリアする",
+              "Clear with at least 65 Charm points"
+            ]
+          }
+        }
+      },
+      "1046": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第9話[♪]を「本編：ヴィルヘルムVer.」でクリアする",
+              "Clear Main Story Episode 9[♪] on Main Story: Wilhelm Version"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "ノリ60pt以上でクリアする",
+              "Clear with at least 60 Enthusiasm points"
+            ]
+          }
+        }
+      },
+      "1047": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第9話[♪]を「本編：ミミVer.」でクリアする",
+              "Clear Main Story Episode 9[♪] on Main Story: Mimi Version"
+            ]
+          }
+        }
+      },
+      "1048": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第9話[♪]を「本編：ラムVer.」でクリアする",
+              "Clear Main Story Episode 9[♪] on Main Story: Ram Version"
+            ]
+          }
+        }
+      },
+      "1049": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第12話[♪]をクリアする",
+              "Clear Main Story Episode 12[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "魅力45pt以上でクリアする",
+              "Clear with at least 45 Charm points"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

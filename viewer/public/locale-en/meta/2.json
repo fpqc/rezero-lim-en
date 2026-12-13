@@ -1,0 +1,2630 @@
+{
+  "data/index.json": {
+    "2": {
+      "name": [
+        "第2章 屋敷の一週間編",
+        "Chapter 2: A Week at the Mansion"
+      ],
+      "title": [
+        "第2章",
+        "Chapter 2"
+      ],
+      "sections": {
+        "0": {
+          "name": [
+            "第1話[♪]",
+            "Episode 1[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ロズワール邸での目覚め[♪]",
+                "Waking at Roswaal Manor [♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "ロズワール邸での目覚め2[♪]",
+                "Waking at Roswaal Manor, Part 2 [♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "ラジオ体操第二",
+                "Radio Calisthenics No. 2"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "王都で徽章を取り戻すのに一役買うも、\n意識を失ってしまったスバル。\n目覚めた彼の前に広がった光景は……",
+            "Subaru helped recover the insignia in the capital, then lost consciousness. When he awoke, before him lay…"
+          ]
+        },
+        "1": {
+          "name": [
+            "第2話[♪]",
+            "Episode 2[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ロズワール邸の面々[♪]",
+                "The Residents of Roswaal Manor[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "使用人の日々",
+                "Life as a Servant"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "捗る妄想",
+                "An Overactive Imagination"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "3": {
+              "name": [
+                "ロズワールからの褒美[♪]",
+                "A Reward from Roswaal[♪]"
+              ],
+              "route": [
+                "IFルート：ロズワール",
+                "IF Route: Roswaal"
+              ]
+            }
+          },
+          "summary": [
+            "食堂に呼ばれたスバルは、そこで巨大な\n屋敷に住まう面々と顔を合わせる。",
+            "Summoned to the dining room, Subaru meets the people who live in the enormous manor."
+          ]
+        },
+        "2": {
+          "name": [
+            "第3話[♪]",
+            "Episode 3[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "使用人の日々2",
+                "Life as a Servant 2"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "ラムの報告",
+                "Ram's Report"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "明日の約束[♪]",
+                "A Promise for Tomorrow[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "ロズワール邸での一日を終えたスバル。\n労働の苛酷さをかみしめる矢先に、\n訪ねてきたのは……",
+            "Subaru has finished a day at Roswaal Manor. Just as the rigors of honest work sink in, he has a visitor…"
+          ]
+        },
+        "3": {
+          "name": [
+            "第4話[♪]",
+            "Episode 4[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "混乱の朝[♪]",
+                "A Morning of Confusion[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "持ち直すスバル",
+                "Subaru Pulls Himself Together"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "使用人再び[♪]",
+                "A Servant Once More[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "3": {
+              "name": [
+                "専属執事スバル[♪]",
+                "Subaru, Personal Butler[♪]"
+              ],
+              "route": [
+                "本編：エミリアVer.",
+                "Main Story: Emilia Version"
+              ]
+            },
+            "4": {
+              "name": [
+                "王の理由[♪]",
+                "Why Become Ruler?[♪]"
+              ],
+              "route": [
+                "本編：エミリアVer.",
+                "Main Story: Emilia Version"
+              ]
+            }
+          },
+          "summary": [
+            "眠っている間に、いつの間にか『死に戻り』を\nしてしまっていたスバル。混乱は加速する。",
+            "Without realizing it, Subaru had Returned by Death in his sleep. He only grew more confused."
+          ]
+        },
+        "4": {
+          "name": [
+            "第5話[♪]",
+            "Episode 5[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "文字の勉強[♪]",
+                "Learning to Read[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "レムの視線",
+                "Rem's Gaze"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "前回の再現をしようとするも、思い通り\nにいかないスバル。そんな折、\nラムに部屋で話があると言われ……",
+            "Subaru tries to repeat what he did last time, but nothing goes to plan. Then Ram tells him she wants to speak to him in his room…"
+          ]
+        },
+        "5": {
+          "name": [
+            "第6話[♪]",
+            "Episode 6[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "アーラム村での買い出し[♪]",
+                "Shopping in Arlam Village[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "再び約束[♪]",
+                "A Promise Made Again[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "レムとともにロズワール邸の近くのアーラム村に\nやってきたスバル。エミリアとのデートの\n下見にもなると意気込むが……",
+            "Rem and Subaru head to Arlam Village near Roswaal Manor. Subaru is eager to use the trip to scout out places for his date with Emilia, but…"
+          ]
+        },
+        "6": {
+          "name": [
+            "第5話",
+            "Episode 5"
+          ],
+          "route": [
+            "本編：エミリアVer.",
+            "Main Story: Emilia Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "裸の付き合い",
+                "No Room for Formalities"
+              ],
+              "route": [
+                "本編：エミリアVer.",
+                "Main Story: Emilia Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "文字の勉強",
+                "Learning to Read"
+              ],
+              "route": [
+                "本編：エミリアVer.",
+                "Main Story: Emilia Version"
+              ]
+            },
+            "2": {
+              "name": [
+                "レムの視線",
+                "Rem’s Stare"
+              ],
+              "route": [
+                "本編：エミリアVer.",
+                "Main Story: Emilia Version"
+              ]
+            }
+          },
+          "summary": [
+            "エミリアの王選への想いを聞き、改めて\n力になりたいと考えるスバル。しかし、次第\nにずれていく状況に戸惑いは隠せず……",
+            "Hearing why Emilia cares about the Royal Selection renews Subaru’s desire to help. Still, he can’t hide his confusion as events drift farther from what he remembers…"
+          ]
+        },
+        "7": {
+          "name": [
+            "第6話",
+            "Episode 6"
+          ],
+          "route": [
+            "本編：エミリアVer.",
+            "Main Story: Emilia Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "アーラム村での買い出し",
+                "Shopping in Arlam Village"
+              ],
+              "route": [
+                "本編：エミリアVer.",
+                "Main Story: Emilia Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "再び約束",
+                "Another Promise"
+              ],
+              "route": [
+                "本編：エミリアVer.",
+                "Main Story: Emilia Version"
+              ]
+            }
+          },
+          "summary": [
+            "レムとともにアーラム村にやってきたス\nバル。エミリアとのデートの下見にもなると\n意気込むが……",
+            "Subaru comes to Arlam Village with Rem, eager to scout it out for his date with Emilia. But…"
+          ]
+        },
+        "8": {
+          "name": [
+            "第7話",
+            "Episode 7"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "三度目の初日",
+                "The Third First Day"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "ちょろいん？",
+                "An Easy Route?"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "三度、使用人に[♪]",
+                "A Servant for the Third Time[♪]"
+              ],
+              "route": [
+                "IFルート：姉妹・ペトラ共通",
+                "IF Route: Sisters and Petra"
+              ]
+            },
+            "3": {
+              "name": [
+                "貰うものは貰ったけど",
+                "He Got What He Came For, But…"
+              ],
+              "route": [
+                "IFルート：ラインハルト",
+                "IF Route: Reinhard"
+              ]
+            }
+          },
+          "summary": [
+            "鎖の音とともに命を落としたスバル。\n目覚めた彼は、ロズワール邸の平穏な日々を\n破壊する襲撃者がいると考える……",
+            "Subaru dies to the sound of a chain. When he awakes, he suspects there is an attacker bent on shattering the peace at Roswaal Manor…"
+          ]
+        },
+        "9": {
+          "name": [
+            "第8話",
+            "Episode 8"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "食客生活",
+                "Life as a Guest"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "泣いた赤鬼",
+                "The Red Ogre Who Cried"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "襲撃者の正体を暴くため、情報収集をするべく\n食客の立場になることを選択した\nスバルだったが……",
+            "Subaru chooses to stay on as a guest so he can gather information and identify his attacker, but…"
+          ]
+        },
+        "10": {
+          "name": [
+            "第9話[♪]",
+            "Episode 9[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "監視作戦[♪]",
+                "Keeping Watch[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "鎖のムコウ[♪]",
+                "Beyond the Chain[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "前回、襲撃者が現れた四日目。\nスバルは外から屋敷に侵入者がいないか\n監視する作戦に出る。",
+            "On the fourth day, when the attacker appeared last time, Subaru plans to watch the manor from outside for intruders."
+          ]
+        },
+        "11": {
+          "name": [
+            "第10話[♪]",
+            "Episode 10[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "失望の朝",
+                "A Morning of Despair"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "ベアトリスとの契約[♪]",
+                "A Contract with Beatrice[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "待ち望んだ朝1[♪]",
+                "The Long-Awaited Morning, Part 1[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "3": {
+              "name": [
+                "エミリアの庇護",
+                "Emilia’s Protection"
+              ],
+              "route": [
+                "本編：エミリアVer.",
+                "Main Story: Emilia Version"
+              ]
+            },
+            "4": {
+              "name": [
+                "発熱",
+                "A Fever"
+              ],
+              "route": [
+                "本編：エミリアVer.",
+                "Main Story: Emilia Version"
+              ]
+            }
+          },
+          "summary": [
+            "襲撃者の正体がレムだったと知って、\n打ちのめされるスバル。\n四度目の朝が幕を開ける。",
+            "Subaru is shattered to learn that Rem was the attacker. His fourth morning begins."
+          ]
+        },
+        "12": {
+          "name": [
+            "第11話[♪]",
+            "Episode 11[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "待ち望んだ朝2[♪]",
+                "The Long-Awaited Morning, Part 2[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "一か八か[♪]",
+                "A Leap of Faith[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "ついに五日目の朝を迎えたスバル。しかし、\n喜ぶのも束の間。彼の目に飛びこんできたのは、\n慟哭するラムの姿だった……",
+            "Subaru finally reaches the fifth morning. His joy is short-lived. The sight that greets him is Ram beside herself with grief…"
+          ]
+        },
+        "13": {
+          "name": [
+            "第11話-前編[♪]",
+            "Episode 11, Part 1[♪]"
+          ],
+          "route": [
+            "本編：エミリアVer.",
+            "Main Story: Emilia Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "目が覚めると天国[♪]",
+                "Waking Up in Heaven[♪]"
+              ],
+              "route": [
+                "本編：エミリアVer.",
+                "Main Story: Emilia Version"
+              ]
+            }
+          },
+          "summary": [
+            "恐怖に蝕まれたスバルは高熱を出して\n寝込んでしまい、\nラムたちに看病されるのであった。",
+            "Worn down by fear, Subaru comes down with a fever. Ram and Rem care for him while he’s bedridden."
+          ]
+        },
+        "14": {
+          "name": [
+            "第11話-後編",
+            "Episode 11, Part 2"
+          ],
+          "route": [
+            "本編：エミリアVer.",
+            "Main Story: Emilia Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "待ち望んだ朝",
+                "The Long-Awaited Morning"
+              ],
+              "route": [
+                "本編：エミリアVer.",
+                "Main Story: Emilia Version"
+              ]
+            },
+            "1": {
+              "name": [
+                "一か八か",
+                "A Leap of Faith"
+              ],
+              "route": [
+                "本編：エミリアVer.",
+                "Main Story: Emilia Version"
+              ]
+            }
+          },
+          "summary": [
+            "スバルはエミリアの部屋で、待ち望んでいた\n五日目の朝を迎えるが……",
+            "In Emilia’s room, Subaru reaches the fifth morning he’s been waiting for. But…"
+          ]
+        },
+        "15": {
+          "name": [
+            "第12話",
+            "Episode 12"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "リスタート",
+                "Starting Over"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "デバフ特化の『陰』属性",
+                "Yin Magic: All Debuffs"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "警戒するロズワール",
+                "Roswaal’s Suspicions"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "3": {
+              "name": [
+                "魔女の残り香",
+                "The Witch’s Lingering Scent"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "全てを救う。その決意を胸に、スバルは\n五度目の初日に戻ってきた。",
+            "Determined to save them all, Subaru returns to his first day for the fifth time."
+          ]
+        },
+        "16": {
+          "name": [
+            "第13話[♪]",
+            "Episode 13[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "作り笑い[♪]",
+                "A Forced Smile[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "泣いて泣き喚いて[♪]",
+                "Tears and Sobs[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "周囲の信頼を勝ち取るために、使用人の\n仕事をこなしていくスバル。誰にも理解され\nぬ戦いは彼の精神を追い込んでいく……",
+            "Subaru throws himself into his work to earn the household’s trust. The struggle no one else can understand wears him down."
+          ]
+        },
+        "17": {
+          "name": [
+            "第14話",
+            "Episode 14"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "泣き止んだから",
+                "Now That the Tears Have Stopped"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "呪術師捜索",
+                "Looking for the Shaman"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "エミリアに元気づけられたスバル。恥ず\nかしさを覚えつつも、呪術師に関する手がかり\nを得るべく、ベアトリスの元へ。",
+            "Emilia lifts Subaru’s spirits. Though he still feels embarrassed, he goes to Beatrice for a lead on the shaman."
+          ]
+        },
+        "18": {
+          "name": [
+            "第15話",
+            "Episode 15"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "1": {
+              "name": [
+                "村へ",
+                "To the Village"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "0": {
+              "name": [
+                "呪術師の正体",
+                "The Shaman’s Identity"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "エミリアとともに",
+                "With Emilia"
+              ],
+              "route": [
+                "本編：エミリアVer.",
+                "Main Story: Emilia Version"
+              ]
+            }
+          },
+          "summary": [
+            "アーラム村で買い出しと呪術師の捜索を\n終えて屋敷に帰還するスバル。これまでにな\nかった展開もあり、手応えを得る……",
+            "Subaru returns to the manor after shopping and looking for the shaman in Arlam Village. Events take a new turn, and he feels he’s getting somewhere."
+          ]
+        },
+        "19": {
+          "name": [
+            "第16話[♪]",
+            "Episode 16[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "子どもたちの行方[♪]",
+                "The Missing Children[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "青鬼[♪]",
+                "The Blue Ogre[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "村に到着したスバルとレム。案の定、\nアーラム村では子どもたちが行方不明になり、\n大騒ぎになっていた……",
+            "Subaru and Rem arrive in Arlam Village to find it in an uproar. Just as Subaru feared, the children have gone missing…"
+          ]
+        },
+        "20": {
+          "name": [
+            "第16話",
+            "Episode 16"
+          ],
+          "route": [
+            "本編：エミリアVer.",
+            "Main Story: Emilia Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "子どもたちの行方",
+                "The Missing Children"
+              ],
+              "route": [
+                "本編：エミリアVer.",
+                "Main Story: Emilia Version"
+              ]
+            }
+          },
+          "summary": [
+            "村に到着したスバルとエミリアとレム。\n案の定、アーラム村では子どもたちが行方不明\nになり、大騒ぎになっていた……",
+            "Subaru, Emilia, and Rem arrive in Arlam Village to find it in an uproar. Just as Subaru feared, the children have gone missing…"
+          ]
+        },
+        "21": {
+          "name": [
+            "第17話[♪]",
+            "Episode 17[♪]"
+          ],
+          "route": [
+            "本編：エミリアVer.",
+            "Main Story: Emilia Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ウルガルムとの激闘[♪]",
+                "Battling the Wolgarms[♪]"
+              ],
+              "route": [
+                "本編：エミリアVer.",
+                "Main Story: Emilia Version"
+              ]
+            }
+          },
+          "summary": [
+            "見当たらぬ少女を探して、森の奥深くへ\nと分け入っていくスバルとレム。\nそこで待っていたのは……",
+            "Subaru and Rem go deeper into the forest to look for the missing girl. What awaits them there is…"
+          ]
+        },
+        "22": {
+          "name": [
+            "第18話[♪]",
+            "Episode 18[♪]"
+          ],
+          "route": [
+            "本編：エミリアVer.",
+            "Main Story: Emilia Version"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "感謝感激・エミリアたん[♪]",
+                "All Thanks to Emilia-tan[♪]"
+              ],
+              "route": [
+                "本編：エミリアVer.",
+                "Main Story: Emilia Version"
+              ]
+            }
+          },
+          "summary": [
+            "魔獣を撃退したスバルたちは、無事村へ\nと戻ってくる。出迎える村の人たちは……",
+            "After driving off the mabeasts, Subaru and the others return to the village safe and sound. When the villagers come out to greet them…"
+          ]
+        },
+        "23": {
+          "name": [
+            "第17話[♪]",
+            "Episode 17[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "波乱の夜を越えて[♪]",
+                "After a Tumultuous Night[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "余命宣告[♪]",
+                "A Death Sentence[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "犬の魔獣との激闘の最中に、\nスバルは意識を失って……",
+            "Subaru loses consciousness in the middle of the fight with the dog mabeasts…"
+          ]
+        },
+        "24": {
+          "name": [
+            "第18話",
+            "Episode 18"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ナツキ・スバル囮大作戦",
+                "Operation Subaru Natsuki, Live Bait"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "鬼がかったやり方",
+                "A Devil of a Plan"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "スバルとラムは単身で森の中に入って\nいったレムを探す。",
+            "Subaru and Ram go looking for Rem, who’s gone into the forest alone."
+          ]
+        },
+        "25": {
+          "name": [
+            "第19話[♪]",
+            "Episode 19[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "レム[♪]",
+                "Rem[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "鬼族の里に生まれた双子――ラムとレム。\n優秀すぎる姉を持ってしまった妹、\nレムの記憶。",
+            "Ram and Rem were twins born in an ogre village. These are the memories of Rem, the younger sister of a girl who was too gifted for her own good."
+          ]
+        },
+        "26": {
+          "name": [
+            "第20話[♪]",
+            "Episode 20[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "オールイン[♪]",
+                "All In[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "未来の話[♪]",
+                "Talking About the Future[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "暴走するレムを止め、ウルガルムから逃げ惑う\nスバルたち。ハッピーエンドを目指して、\n最後の助走がはじまる。",
+            "With Rem back to her senses, Subaru and the sisters flee the Wolgarms. It’s their last chance at a happy ending."
+          ]
+        },
+        "27": {
+          "name": [
+            "第8話[♪]",
+            "Episode 8[♪]"
+          ],
+          "route": [
+            "IFルート：姉妹・ペトラ共通",
+            "IF Route: Sisters and Petra"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "泣いた赤鬼",
+                "The Red Ogre Who Cried"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            },
+            "1": {
+              "name": [
+                "新たな展開[♪]",
+                "An Unexpected Turn[♪]"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            },
+            "2": {
+              "name": [
+                "宣告[♪]",
+                "Ram’s Ultimatum[♪]"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            },
+            "3": {
+              "name": [
+                "鈍感さの利点[♪]",
+                "The Upside of Being Oblivious[♪]"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            },
+            "4": {
+              "name": [
+                "アーラム村",
+                "Arlam Village"
+              ],
+              "route": [
+                "IFルート：ペトラ",
+                "IF Route: Petra"
+              ]
+            }
+          },
+          "summary": [
+            "三度目の使用人として奮闘するスバル。\n夜、読み書きの勉強を見るためにやってきた\nのは意外な人物だった。",
+            "Subaru does his best on his third attempt at life as a servant. That night, he has an unexpected visitor come to help with his reading and writing."
+          ]
+        },
+        "28": {
+          "name": [
+            "第9話",
+            "Episode 9"
+          ],
+          "route": [
+            "IFルート：姉妹",
+            "IF Route: Sisters"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ラムの覚悟",
+                "Ram’s Resolve"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            },
+            "1": {
+              "name": [
+                "今できることを",
+                "What I Can Do Now"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            }
+          },
+          "summary": [
+            "スバルとともに屋敷に戻ってきたラム。\n彼女の胸中には、言い知れぬ不安が渦巻いて\nいた。",
+            "Ram returns to the manor with Subaru, a nameless anxiety churning inside her."
+          ]
+        },
+        "29": {
+          "name": [
+            "第10話[♪]",
+            "Episode 10[♪]"
+          ],
+          "route": [
+            "IFルート：姉妹",
+            "IF Route: Sisters"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "四日目の朝[♪]",
+                "The Fourth Morning[♪]"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            },
+            "1": {
+              "name": [
+                "約束[♪]",
+                "The Promise[♪]"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            }
+          },
+          "summary": [
+            "三周目で迎える四日目の朝。スバルに突\nきつけられる現実は……",
+            "The fourth morning of Subaru’s third loop arrives. What he wakes to is…"
+          ]
+        },
+        "30": {
+          "name": [
+            "第11話",
+            "Episode 11"
+          ],
+          "route": [
+            "IFルート：姉妹",
+            "IF Route: Sisters"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "リスタート",
+                "Starting Over"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            },
+            "1": {
+              "name": [
+                "デバフ特化の『陰』属性",
+                "Yin Magic: All Debuffs"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            },
+            "2": {
+              "name": [
+                "警戒するロズワール",
+                "Roswaal’s Suspicions"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            },
+            "3": {
+              "name": [
+                "魔女の残り香",
+                "The Witch’s Lingering Scent"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            }
+          },
+          "summary": [
+            "――ラムとの約束を守る。全てを救う。その\n決意を胸に、スバルは四度目の初日に戻って\nきた。",
+            "Keep his promise to Ram. Save them all. With that resolve, Subaru returns to his first day for the fourth time."
+          ]
+        },
+        "31": {
+          "name": [
+            "第12話[♪]",
+            "Episode 12[♪]"
+          ],
+          "route": [
+            "IFルート：姉妹",
+            "IF Route: Sisters"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "作り笑い[♪]",
+                "A Forced Smile[♪]"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            },
+            "1": {
+              "name": [
+                "泣いて泣き喚いて[♪]",
+                "Tears and Sobs[♪]"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            }
+          },
+          "summary": [
+            "周囲の信頼を勝ち取るために、使用人の\n仕事をこなしていくスバル。誰にも理解され\nぬ戦いは彼の精神を追い込んでいく……",
+            "Subaru throws himself into his work to earn the household’s trust. The struggle no one else can understand wears him down."
+          ]
+        },
+        "32": {
+          "name": [
+            "第13話",
+            "Episode 13"
+          ],
+          "route": [
+            "IFルート：姉妹",
+            "IF Route: Sisters"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "泣き止んだから",
+                "Now That the Tears Have Stopped"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            },
+            "1": {
+              "name": [
+                "呪術師捜索",
+                "Looking for the Shaman"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            }
+          },
+          "summary": [
+            "エミリアに元気づけられたスバル。恥ず\nかしさを覚えつつも、呪術師に関する手がか\nりを得るべく、ベアトリスの元へ。",
+            "Emilia has lifted Subaru’s spirits. Still embarrassed, he goes to Beatrice for a lead on the shaman."
+          ]
+        },
+        "33": {
+          "name": [
+            "第14話",
+            "Episode 14"
+          ],
+          "route": [
+            "IFルート：姉妹",
+            "IF Route: Sisters"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "呪術師の正体",
+                "The Shaman’s Identity"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            },
+            "1": {
+              "name": [
+                "村へ",
+                "To the Village"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            }
+          },
+          "summary": [
+            "アーラム村で買い出しと呪術師の捜索を\n終えて屋敷に帰還するスバル。これまでにな\nかった展開もあり、手応えを得る……",
+            "After buying supplies and looking for the shaman in Arlam Village, Subaru returns to the manor. This time, things are different, and he feels he’s getting somewhere."
+          ]
+        },
+        "34": {
+          "name": [
+            "第15話[♪]",
+            "Episode 15[♪]"
+          ],
+          "route": [
+            "IFルート：姉妹",
+            "IF Route: Sisters"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "子どもたちの行方[♪]",
+                "The Missing Children[♪]"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            },
+            "1": {
+              "name": [
+                "過ちを越えて[♪]",
+                "Making Up for the Past[♪]"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            }
+          },
+          "summary": [
+            "村に到着したスバルとレム。案の定とい\nうべきか、アーラム村では子どもたちが行方\n不明になり、大騒ぎになっていた。",
+            "Subaru and Rem arrive in Arlam Village. Just as Subaru feared, some of the children have gone missing, and the whole village is in an uproar."
+          ]
+        },
+        "35": {
+          "name": [
+            "第8話[♪]",
+            "Episode 8[♪]"
+          ],
+          "route": [
+            "IFルート：ラインハルト",
+            "IF Route: Reinhard"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "名前を呼べば飛んでくる [♪]",
+                "Call His Name and He Comes Running[♪]"
+              ],
+              "route": [
+                "IFルート：ラインハルト",
+                "IF Route: Reinhard"
+              ]
+            },
+            "1": {
+              "name": [
+                "もいちどメイザース領へ [♪]",
+                "Back to the Mathers Domain[♪]"
+              ],
+              "route": [
+                "IFルート：ラインハルト",
+                "IF Route: Reinhard"
+              ]
+            },
+            "2": {
+              "name": [
+                "解決[♪]",
+                "Case Closed[♪]"
+              ],
+              "route": [
+                "IFルート：ラインハルト",
+                "IF Route: Reinhard"
+              ]
+            }
+          },
+          "summary": [
+            "謎の襲撃者を倒す方法を考えるスバル。\nそこで思いついたのは、\n『剣聖』ラインハルトの存在であった。",
+            "Subaru tries to think of a way to defeat the mysterious attacker. One person comes to mind. Reinhard, the Sword Saint."
+          ]
+        },
+        "36": {
+          "name": [
+            "第3話[♪]",
+            "Episode 3[♪]"
+          ],
+          "route": [
+            "IFルート：ロズワール",
+            "IF Route: Roswaal"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "使用人の日々……？",
+                "Life as a Servant…?"
+              ],
+              "route": [
+                "IFルート：ロズワール",
+                "IF Route: Roswaal"
+              ]
+            },
+            "1": {
+              "name": [
+                "挨拶回りへ[♪]",
+                "Off to Make the Rounds[♪]"
+              ],
+              "route": [
+                "IFルート：ロズワール",
+                "IF Route: Roswaal"
+              ]
+            }
+          },
+          "summary": [
+            "ロズワール邸の使用人となったスバル。\n彼の新たな日々が幕を開ける……のだが、\n先行きは不安なものであった。",
+            "Subaru becomes a servant at Roswaal Manor. A new life lies ahead of him… though the outlook is far from promising."
+          ]
+        },
+        "37": {
+          "name": [
+            "第4話[♪]",
+            "Episode 4[♪]"
+          ],
+          "route": [
+            "IFルート：ロズワール",
+            "IF Route: Roswaal"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "愛の支援者",
+                "A Patron with Affection to Spare"
+              ],
+              "route": [
+                "IFルート：ロズワール",
+                "IF Route: Roswaal"
+              ]
+            },
+            "1": {
+              "name": [
+                "温泉",
+                "The Hot Springs"
+              ],
+              "route": [
+                "IFルート：ロズワール",
+                "IF Route: Roswaal"
+              ]
+            },
+            "2": {
+              "name": [
+                "お泊まり[♪]",
+                "Staying the Night[♪]"
+              ],
+              "route": [
+                "IFルート：ロズワール",
+                "IF Route: Roswaal"
+              ]
+            }
+          },
+          "summary": [
+            "ロズワールの飛行魔法で体力を奪われるスバル。\n休憩を挟みながら、一人目の貴族\nラヴンキル侯爵の屋敷に到着する。",
+            "Roswaal’s flight magic leaves Subaru exhausted. After a few stops, they arrive at the estate of the first noble on their list, Marquis Ravunkil."
+          ]
+        },
+        "38": {
+          "name": [
+            "第5話[♪]",
+            "Episode 5[♪]"
+          ],
+          "route": [
+            "IFルート：ロズワール",
+            "IF Route: Roswaal"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "二人は仲良し",
+                "The Best of Friends"
+              ],
+              "route": [
+                "IFルート：ロズワール",
+                "IF Route: Roswaal"
+              ]
+            },
+            "1": {
+              "name": [
+                "掘り出し物[♪]",
+                "A Lucky Find[♪]"
+              ],
+              "route": [
+                "IFルート：ロズワール",
+                "IF Route: Roswaal"
+              ]
+            }
+          },
+          "summary": [
+            "旅館で一夜を過ごしたスバルとロズワール。\n屋敷に帰還した二人は、領民との交流を\n図るべく村へと出発する。",
+            "After spending a night at the inn, Subaru and Roswaal return to the manor, then set out for the village to get to know the people of the domain."
+          ]
+        },
+        "39": {
+          "name": [
+            "第9話[♪]",
+            "Episode 9[♪]"
+          ],
+          "route": [
+            "IFルート：ペトラ",
+            "IF Route: Petra"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "問題解決？",
+                "Problem Solved?"
+              ],
+              "route": [
+                "IFルート：ペトラ",
+                "IF Route: Petra"
+              ]
+            },
+            "1": {
+              "name": [
+                "意外なスキル[♪]",
+                "An Unexpected Skill[♪]"
+              ],
+              "route": [
+                "IFルート：ペトラ",
+                "IF Route: Petra"
+              ]
+            },
+            "2": {
+              "name": [
+                "セラとロベルト",
+                "Sera and Roberto"
+              ],
+              "route": [
+                "IFルート：ペトラ",
+                "IF Route: Petra"
+              ]
+            }
+          },
+          "summary": [
+            "スバルがクビになった翌日、アーラム村\nをエミリア、ラム、そしてロズワールが訪れた。",
+            "The day after Subaru is dismissed, Emilia, Ram, and Roswaal visit Arlam Village."
+          ]
+        },
+        "40": {
+          "name": [
+            "第10話[♪]",
+            "Episode 10[♪]"
+          ],
+          "route": [
+            "IFルート：ペトラ",
+            "IF Route: Petra"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ペトラの相談と提案[♪]",
+                "Petra Has a Favor to Ask[♪]"
+              ],
+              "route": [
+                "IFルート：ペトラ",
+                "IF Route: Petra"
+              ]
+            },
+            "1": {
+              "name": [
+                "花嫁衣装に足りないもの",
+                "What the Wedding Dress Needs"
+              ],
+              "route": [
+                "IFルート：ペトラ",
+                "IF Route: Petra"
+              ]
+            },
+            "2": {
+              "name": [
+                "お目当ての物[♪]",
+                "Just What They Were Looking For[♪]"
+              ],
+              "route": [
+                "IFルート：ペトラ",
+                "IF Route: Petra"
+              ]
+            }
+          },
+          "summary": [
+            "スバルが農作業を終えて空き家に戻ると、\nタイミングを見計らったかのように、\n訪問客がやってくる。",
+            "Subaru returns to the empty house after working in the fields. As if someone had been waiting for him to get back, there’s a visitor at the door."
+          ]
+        },
+        "41": {
+          "name": [
+            "第11話[♪]",
+            "Episode 11[♪]"
+          ],
+          "route": [
+            "IFルート：ペトラ",
+            "IF Route: Petra"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "花嫁衣装作りの前に[♪]",
+                "Before the Sewing Begins[♪]"
+              ],
+              "route": [
+                "IFルート：ペトラ",
+                "IF Route: Petra"
+              ]
+            },
+            "1": {
+              "name": [
+                "手伝うのは誰のため？",
+                "Who Are We Doing This For?"
+              ],
+              "route": [
+                "IFルート：ペトラ",
+                "IF Route: Petra"
+              ]
+            },
+            "2": {
+              "name": [
+                "花嫁衣装完成[♪]",
+                "The Wedding Dress Is Ready[♪]"
+              ],
+              "route": [
+                "IFルート：ペトラ",
+                "IF Route: Petra"
+              ]
+            }
+          },
+          "summary": [
+            "必要なものを全て揃えたスバルとペトラ\nは、いよいよ花嫁衣装作りを開始しようとす\nるのだが……",
+            "With everything they need at last, Subaru and Petra are about to start on the wedding dress…"
+          ]
+        },
+        "42": {
+          "name": [
+            "第12話[♪]",
+            "Episode 12[♪]"
+          ],
+          "route": [
+            "IFルート：ペトラ",
+            "IF Route: Petra"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "結婚式[♪]",
+                "The Wedding[♪]"
+              ],
+              "route": [
+                "IFルート：ペトラ",
+                "IF Route: Petra"
+              ]
+            },
+            "1": {
+              "name": [
+                "夢みたいな日[♪]",
+                "A Day Like a Dream[♪]"
+              ],
+              "route": [
+                "IFルート：ペトラ",
+                "IF Route: Petra"
+              ]
+            }
+          },
+          "summary": [
+            "結婚式当日。セラは、スバルとペトラが\n作った花嫁衣装に袖を通す。",
+            "The wedding day arrives. Sera puts on the dress Subaru and Petra made."
+          ]
+        },
+        "43": {
+          "name": [
+            "第16話[♪]",
+            "Episode 16[♪]"
+          ],
+          "route": [
+            "IFルート：姉妹",
+            "IF Route: Sisters"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "レム[♪]",
+                "Rem[♪]"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            },
+            "1": {
+              "name": [
+                "波乱の夜を越えて[♪]",
+                "After the Night’s Ordeal[♪]"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            },
+            "2": {
+              "name": [
+                "青鬼の選択[♪]",
+                "The Blue Ogre’s Choice[♪]"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            }
+          },
+          "summary": [
+            "鬼族の里に生まれた双子、ラムとレム。\n優秀すぎる姉を持ってしまった妹、レムの記\n憶。",
+            "Ram and Rem were born twins in an ogre village. Rem remembers growing up with a sister who excelled at everything."
+          ]
+        },
+        "44": {
+          "name": [
+            "第17話[♪]",
+            "Episode 17[♪]"
+          ],
+          "route": [
+            "IFルート：姉妹",
+            "IF Route: Sisters"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "赤鬼",
+                "The Red Ogre"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            },
+            "1": {
+              "name": [
+                "姉妹[♪]",
+                "Sisters[♪]"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            }
+          },
+          "summary": [
+            "レムを救うべく、ラムは森の中に入り一\n人でウルガルムの群れに挑む。",
+            "To save Rem, Ram enters the forest and takes on the Wolgarm pack alone."
+          ]
+        },
+        "45": {
+          "name": [
+            "第18話[♪]",
+            "Episode 18[♪]"
+          ],
+          "route": [
+            "IFルート：姉妹",
+            "IF Route: Sisters"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "大団円[♪]",
+                "A Happy Ending[♪]"
+              ],
+              "route": [
+                "IFルート：姉妹",
+                "IF Route: Sisters"
+              ]
+            }
+          },
+          "summary": [
+            "魔獣殲滅に成功し眠るスバル。彼が目覚\nめると、傍らにいたのは……",
+            "The mabeasts have been wiped out, and Subaru lies asleep. When he wakes, he finds someone at his side…"
+          ]
+        }
+      }
+    }
+  },
+  "data/progression.json": {
+    "chapters": {
+      "2": {
+        "all": {
+          "0": {
+            "text": [
+              "メインクエスト「1-30 謎の男」をクリアする",
+              "Clear the main quest “1-30: The Mysterious Man”"
+            ]
+          }
+        }
+      }
+    },
+    "keys": {
+      "101001": {
+        "how": [
+          "リゼロスメダル交換所で鍵入手",
+          "Obtain the key at the Lost in Memories Medal Exchange"
+        ],
+        "name": [
+          "第2章 「ロズワールからの褒美[♪]」の鍵",
+          "Chapter 2: Key to \"A Reward from Roswaal[♪]\""
+        ]
+      },
+      "103102": {
+        "challenge": {
+          "text": [
+            "一か八かの決意をする",
+            "Take a Leap of Faith"
+          ]
+        },
+        "how": [
+          "本編：エミリアVer.  第11話-後編 チャレンジ「一か八かの決意をする」をクリアで鍵入手",
+          "Clear the “Take a Leap of Faith” challenge in Episode 11, Part 2 on Main Story: Emilia Version to earn the key"
+        ],
+        "name": [
+          "第2章 「エミリアとともに」の鍵",
+          "Chapter 2: With Emilia Key"
+        ]
+      },
+      "103701": {
+        "challenge": {
+          "text": [
+            "褒美に「ある人」を選ぶ",
+            "Choose a certain person as your reward"
+          ]
+        },
+        "how": [
+          "本編  第2話[♪] チャレンジ「褒美に「ある人」を選ぶ」をクリアで鍵入手",
+          "Obtain the key by completing the “Choose a certain person as your reward” challenge in Main Story Episode 2[♪]"
+        ],
+        "name": [
+          "第2章 「専属執事スバル[♪]」の鍵",
+          "Chapter 2: Key to \"Subaru, Personal Butler[♪]\""
+        ]
+      },
+      "104101": {
+        "challenge": {
+          "text": [
+            "エミリアと約束をする",
+            "Make a promise with Emilia"
+          ]
+        },
+        "how": [
+          "本編：エミリアVer.  第6話 チャレンジ「エミリアと約束をする」をクリアで鍵入手",
+          "Obtain the key by completing the “Make a promise with Emilia” challenge in Main Story: Emilia Version, Episode 6"
+        ],
+        "name": [
+          "第2章 「エミリアの庇護」の鍵",
+          "Chapter 2: Key to \"Emilia's Protection\""
+        ]
+      },
+      "105801": {
+        "how": [
+          "リゼロスメダル交換所で鍵入手",
+          "Obtain the key at the Lost in Memories Medal Exchange"
+        ],
+        "name": [
+          "第2章 「鈍感さの利点[♪]」の鍵",
+          "Chapter 2: The Upside of Being Oblivious[♪] Key"
+        ]
+      },
+      "108001": {
+        "how": [
+          "リゼロスメダル交換所で鍵入手",
+          "Obtain the key at the Lost in Memories Medal Exchange"
+        ],
+        "name": [
+          "第2章 「三度、使用人に[♪]」の鍵",
+          "Chapter 2: Key to \"A Servant for the Third Time[♪]\""
+        ]
+      },
+      "108601": {
+        "how": [
+          "ノリ 75以上で選択可能",
+          "Available with at least 75 Enthusiasm points"
+        ]
+      }
+    },
+    "sections": {
+      "2011": {
+        "challenges": {
+          "0": {
+            "text": [
+              "ノリ160pt以上でクリアする",
+              "Clear with at least 160 Enthusiasm points"
+            ]
+          }
+        }
+      },
+      "2012": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第1話[♪]をクリアする",
+              "Clear Main Story Episode 1[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "褒美に「ある人」を選ぶ",
+              "Choose a certain person as your reward"
+            ]
+          }
+        }
+      },
+      "2013": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第2話[♪]を「本編」でクリアする",
+              "Clear Episode 2[♪] on the Main Story route"
+            ]
+          }
+        }
+      },
+      "2021": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第3話[♪]をクリアする",
+              "Clear Main Story Episode 3[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "ノリ150pt以上でクリアする",
+              "Clear with at least 150 Enthusiasm points"
+            ]
+          }
+        }
+      },
+      "2022": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第4話[♪]を「本編」でクリアする",
+              "Clear Episode 4[♪] on the Main Story route"
+            ]
+          }
+        }
+      },
+      "2023": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第5話[♪]をクリアする",
+              "Clear Main Story Episode 5[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "魅力70pt以上でクリアする",
+              "Clear with at least 70 Charm points"
+            ]
+          }
+        }
+      },
+      "2024": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第4話[♪]を「本編：エミリアVer.」でクリアする",
+              "Clear Main Story Episode 4[♪] on Main Story: Emilia Version"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "勇気90pt以上でクリアする",
+              "Clear with at least 90 Courage points"
+            ]
+          }
+        }
+      },
+      "2025": {
+        "all": {
+          "0": {
+            "text": [
+              "本編：エミリアVer.  第5話をクリアする",
+              "Clear Episode 5 on Main Story: Emilia Version"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "エミリアと約束をする",
+              "Make a promise with Emilia"
+            ]
+          },
+          "1": {
+            "text": [
+              "魅力190pt以上でクリアする",
+              "Clear with at least 190 Charm points"
+            ]
+          }
+        }
+      },
+      "2031": {
+        "all": {
+          "0": {
+            "text": [
+              "『本編  第6話[♪]「本編」』『本編  第6話「本編：エミリアVer.」』のいずれかをクリアする",
+              "Clear either Episode 6[♪] on the Main Story route or Episode 6 on the Main Story: Emilia Version route"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "勇気100pt以上でクリアする ※記憶結晶が必要",
+              "Clear with at least 100 Courage points (Memory Crystals required)"
+            ]
+          },
+          "1": {
+            "text": [
+              "ノリ100pt以上でクリアする ※記憶結晶が必要",
+              "Clear with at least 100 Enthusiasm points (Memory Crystals required)"
+            ]
+          }
+        }
+      },
+      "2032": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第7話の本編ルートをクリアする",
+              "Clear Episode 7 on the Main Story route"
+            ]
+          }
+        }
+      },
+      "2033": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第8話をクリアする",
+              "Clear Main Story Episode 8"
+            ]
+          }
+        }
+      },
+      "2041": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第9話[♪]をクリアする",
+              "Clear Main Story Episode 9[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "魅力75pt以上でクリアする",
+              "Clear with at least 75 Charm points"
+            ]
+          }
+        }
+      },
+      "2042": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第10話[♪]を「本編」でクリアする",
+              "Clear Main Story Episode 10[♪] on the Main Story route"
+            ]
+          }
+        }
+      },
+      "2043": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第10話[♪]を「本編：エミリアVer.」でクリアする",
+              "Clear Main Story Episode 10[♪] on Main Story: Emilia Version"
+            ]
+          }
+        }
+      },
+      "2044": {
+        "all": {
+          "0": {
+            "text": [
+              "本編：エミリアVer.  第11話-前編[♪]をクリアする",
+              "Clear Episode 11, Part 1[♪] on Main Story: Emilia Version"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "一か八かの決意をする",
+              "Take a Leap of Faith"
+            ]
+          }
+        }
+      },
+      "2051": {
+        "all": {
+          "0": {
+            "text": [
+              "『本編  第11話[♪]「本編」』『本編  第11話-後編「本編：エミリアVer.」』のいずれかをクリアする",
+              "Clear Episode 11[♪] on the Main Story route or Episode 11, Part 2 on Main Story: Emilia Version"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "知識130pt以上でクリアする",
+              "Clear with at least 130 Knowledge points"
+            ]
+          }
+        }
+      },
+      "2052": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第12話をクリアする",
+              "Clear Main Story Episode 12"
+            ]
+          }
+        }
+      },
+      "2053": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第13話[♪]をクリアする",
+              "Clear Main Story Episode 13[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "ラムに「ハッ！」と言われる",
+              "Get Ram to say “Hah!”"
+            ]
+          }
+        }
+      },
+      "2054": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第14話をクリアする",
+              "Clear Main Story Episode 14"
+            ]
+          }
+        }
+      },
+      "2055": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第15話の本編ルートをクリアする",
+              "Clear Episode 15 on the Main Story route"
+            ]
+          }
+        }
+      },
+      "2056": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第15話を「本編：エミリアVer.」でクリアする",
+              "Clear Main Story Episode 15 on Main Story: Emilia Version"
+            ]
+          }
+        }
+      },
+      "2057": {
+        "all": {
+          "0": {
+            "text": [
+              "本編：エミリアVer.  第16話をクリアする",
+              "Clear Episode 16 on Main Story: Emilia Version"
+            ]
+          }
+        }
+      },
+      "2058": {
+        "all": {
+          "0": {
+            "text": [
+              "本編：エミリアVer.  第17話[♪]をクリアする",
+              "Clear Episode 17[♪] on Main Story: Emilia Version"
+            ]
+          }
+        }
+      },
+      "2061": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第16話[♪]をクリアする",
+              "Clear Main Story Episode 16[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "勇気80pt以上でクリアする",
+              "Clear with at least 80 Courage points"
+            ]
+          }
+        }
+      },
+      "2062": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第17話[♪]をクリアする",
+              "Clear Main Story Episode 17[♪]"
+            ]
+          }
+        }
+      },
+      "2063": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第18話をクリアする",
+              "Clear Main Story Episode 18"
+            ]
+          }
+        }
+      },
+      "2064": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第19話[♪]をクリアする",
+              "Clear Main Story Episode 19[♪]"
+            ]
+          }
+        }
+      },
+      "2511": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第7話を「IFルート：姉妹・ペトラ共通」でクリアする",
+              "Clear Main Story Episode 7 on IF Route: Sisters and Petra"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "ラムに「ハッ！」と言われる",
+              "Get Ram to say “Hah!”"
+            ]
+          },
+          "1": {
+            "text": [
+              "ムラオサの名前の由来を聞く",
+              "Ask where the village chief got his name"
+            ]
+          }
+        }
+      },
+      "2512": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：姉妹・ペトラ共通  第8話[♪]を「IFルート：姉妹」でクリアする",
+              "Clear the shared Sisters and Petra IF Episode 8[♪] on IF Route: Sisters"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "勇気250pt以上でクリアする※記憶結晶が必要",
+              "Clear with at least 250 Courage points (Memory Crystal required)"
+            ]
+          }
+        }
+      },
+      "2513": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：姉妹  第9話をクリアする",
+              "Clear Episode 9 on IF Route: Sisters"
+            ]
+          }
+        }
+      },
+      "2514": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：姉妹  第10話[♪]をクリアする",
+              "Clear Episode 10[♪] on IF Route: Sisters"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "合計300pt以上でクリアする※記憶結晶が必要",
+              "Clear with at least 300 total points. Requires a Memory Crystal."
+            ]
+          }
+        }
+      },
+      "2515": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：姉妹  第11話をクリアする",
+              "Clear Episode 11 on IF Route: Sisters"
+            ]
+          }
+        }
+      },
+      "2516": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：姉妹  第12話[♪]をクリアする",
+              "Clear Episode 12[♪] on IF Route: Sisters"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "ラムに「ハッ！」と言われる",
+              "Get Ram to say “Hah!”"
+            ]
+          }
+        }
+      },
+      "2517": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：姉妹  第13話をクリアする",
+              "Clear Episode 13 on IF Route: Sisters"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "知識150pt以上でクリアする※記憶結晶が必要",
+              "Clear with at least 150 Knowledge points. Requires a Memory Crystal."
+            ]
+          }
+        }
+      },
+      "2518": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：姉妹  第14話をクリアする",
+              "Clear Episode 14 on IF Route: Sisters"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "勇気200pt以上でクリアする※記憶結晶が必要",
+              "Clear with at least 200 Courage points. Requires a Memory Crystal."
+            ]
+          }
+        }
+      },
+      "2611": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第7話を「IFルート：ラインハルト」でクリアする",
+              "Clear Main Story Episode 7 by taking IF Route: Reinhard"
+            ]
+          }
+        }
+      },
+      "2711": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第2話[♪]を「IFルート：ロズワール」でクリアする",
+              "Clear Main Story Episode 2[♪] on IF Route: Roswaal"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "ベアトリスに気色悪いと言われる",
+              "Get Beatrice to call you revolting"
+            ]
+          }
+        }
+      },
+      "2712": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：ロズワール  第3話[♪]をクリアする",
+              "Clear Episode 3[♪] on IF Route: Roswaal"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "知識200pt以上でクリアする ※記憶結晶が必要",
+              "Clear with at least 200 Knowledge points (Memory Crystal required)"
+            ]
+          }
+        }
+      },
+      "2713": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：ロズワール  第4話[♪]をクリアする",
+              "Clear Episode 4[♪] on IF Route: Roswaal"
+            ]
+          }
+        }
+      },
+      "2811": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：姉妹・ペトラ共通  第8話[♪]を「IFルート：ペトラ」でクリアする",
+              "Clear Episode 8[♪] on the shared Sisters and Petra route by taking IF Route: Petra"
+            ]
+          }
+        }
+      },
+      "2812": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：ペトラ  第9話[♪]をクリアする",
+              "Clear Episode 9[♪] on IF Route: Petra"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "知識130pt以上でクリアする※記憶結晶が必要",
+              "Clear with at least 130 Knowledge points. Requires a Memory Crystal."
+            ]
+          }
+        }
+      },
+      "2813": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：ペトラ  第10話[♪]をクリアする",
+              "Clear Episode 10[♪] on IF Route: Petra"
+            ]
+          }
+        }
+      },
+      "2814": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：ペトラ  第11話[♪]をクリアする",
+              "Clear Episode 11[♪] on IF Route: Petra"
+            ]
+          }
+        }
+      },
+      "2911": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：姉妹  第15話[♪]をクリアする",
+              "Clear Episode 15[♪] on IF Route: Sisters"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "魅力150pt以上でクリアする※記憶結晶が必要",
+              "Clear with at least 150 Charm points. Requires a Memory Crystal."
+            ]
+          }
+        }
+      },
+      "2912": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：姉妹  第16話[♪]をクリアする",
+              "Clear Episode 16[♪] on IF Route: Sisters"
+            ]
+          }
+        }
+      },
+      "2913": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：姉妹  第17話[♪]をクリアする",
+              "Clear Episode 17[♪] on IF Route: Sisters"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

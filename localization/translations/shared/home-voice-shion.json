@@ -1,0 +1,422 @@
+[
+  {
+    "id": "data/home_voices.json/models/shion01/birthday/0/t",
+    "ja": "今日は私の誕生日です！祝われる気満々です！さあどうぞ！そうそう！",
+    "en": "It's my birthday today! I am entirely ready to be celebrated! Go on then! Go on!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/christmas/0/t",
+    "ja": "うーん、サンタとやらを待っているのですが、遅刻でしょうか？それとも、スバルさんこそがサンタ？",
+    "en": "Hmm, I'm waiting for this Santa person. Is he running late? Or are you Santa, Subaru?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/idle/0/t",
+    "ja": "あれ？もしかして放置？放置されてますか？",
+    "en": "Huh? Have I been left on my own? Are you ignoring me?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/idle/1/t",
+    "ja": "えーと、なんか反応してくださーい。くすぐっちゃいますよー。",
+    "en": "Um, please react somehow! I'll tickle you, you know!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/idle/2/t",
+    "ja": "ザ・ポーン放置されてしまっているので心の中の波打ち際に一人佇んでいるのですザザザザザザザー",
+    "en": "Sploosh. Since I've been left alone, I'm standing on the shore of my heart. Shhhhh, splash…"
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/morning/0/t",
+    "ja": "おはようございます。グッドモーニング！",
+    "en": "Ohayou gozaimasu. Good morning!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/morning/1/t",
+    "ja": "一日の始まりです！ズキューンと元気にいきましょう！",
+    "en": "The day's begun! Come on, full speed ahead!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/newyear/0/t",
+    "ja": "新たな年の始まりに見る夢はどんな夢になるでしょうか？",
+    "en": "I wonder what sort of dream we'll have at the start of the new year."
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/night/0/t",
+    "ja": "こんばんは、グッドイブニングスバルさんの言葉は面白いですね。",
+    "en": "Konbanwa. Good evening! Your words are fun, Subaru."
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/night/1/t",
+    "ja": "素敵な夢が見られますように。",
+    "en": "I hope you have lovely dreams."
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/noon/0/t",
+    "ja": "こんにちは！グッドアフタヌーン！使い方、合ってます？",
+    "en": "Konnichiwa! Good afternoon! Did I use that right?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/noon/1/t",
+    "ja": "ちょっと小粋なティータイムなんていかがでしょう？",
+    "en": "How about a rather elegant teatime?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/touch/0/t",
+    "ja": "追憶郷へようこそ、さあ記憶を巡る旅を始めましょう。",
+    "en": "Welcome to the Realm of Recollection! Now, let's set off on a journey through your memories."
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/touch/1/t",
+    "ja": "準備はいいですか？ババーンといきますよ！",
+    "en": "Are you ready? We're starting with a bang!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/touch/2/t",
+    "ja": "サポートはどーんとお任せくださいあ、サポートって言葉この使い方であってますよね。",
+    "en": "You can leave the support to me! Oh, I'm using the word \"support\" right, aren't I?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/touch/3/t",
+    "ja": "無限術師の力、見たいですか？むふーん、仕方ありませんねー",
+    "en": "You want to see a dream mage's power? Hmmm, I suppose I have no choice."
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/touch/4/t",
+    "ja": "そんなに見つめられたらドキドキしちゃうじゃないですか。",
+    "en": "If you stare at me like that, you'll make my heart race."
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/touch/5/t",
+    "ja": "ここは夢の中、すべてはたゆたり流れゆくのです。ザブーン、ザブーン。",
+    "en": "This is a dream. Everything drifts gently along. Splash, splash."
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/touch/6/t",
+    "ja": "ちょっとたるんだ顔をしてますねこれはそろそろあれが必要ですか？無限術師の試練！",
+    "en": "You look a little slack. Is it time for that, perhaps? A dream mage's trial!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/touch/7/t",
+    "ja": "別々に行動していると敵に狙われるかもしれません私のそばを離れないでくださいねドキドキ。",
+    "en": "If we split up, an enemy might pick us off. Please don't leave my side. Oh, my heart's pounding!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion01/valentine/0/t",
+    "ja": "ふふ、チョコが欲しいんですね。私の目はごまかせませんよ。",
+    "en": "Hehe, you want chocolate, don't you? You can't fool me."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/birthday/0/t",
+    "ja": "今日は私の誕生日です！祝われる気満々です！さあどうぞ！そうそう！",
+    "en": "It's my birthday today! I am entirely ready to be celebrated! Go on then! Go on!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/christmas/0/t",
+    "ja": "うーん、サンタとやらを待っているのですが、遅刻でしょうか？それとも、スバルさんこそがサンタ？",
+    "en": "Hmm, I'm waiting for this Santa person. Is he running late? Or are you Santa, Subaru?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/idle/0/t",
+    "ja": "あれ？もしかして放置？放置されてますか？",
+    "en": "Huh? Have I been left on my own? Are you ignoring me?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/idle/1/t",
+    "ja": "えーと、なんか反応してくださーい。くすぐっちゃいますよー。",
+    "en": "Um, please react somehow! I'll tickle you, you know!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/idle/2/t",
+    "ja": "ザ・ポーン放置されてしまっているので心の中の波打ち際に一人佇んでいるのですザザザザザザザー",
+    "en": "Sploosh. Since I've been left alone, I'm standing on the shore of my heart. Shhhhh, splash…"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/morning/0/t",
+    "ja": "おはようございます。グッドモーニング！",
+    "en": "Ohayou gozaimasu. Good morning!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/morning/1/t",
+    "ja": "一日の始まりです！ズキューンと元気にいきましょう！",
+    "en": "The day's begun! Come on, full speed ahead!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/newyear/0/t",
+    "ja": "新たな年の始まりに見る夢はどんな夢になるでしょうか？",
+    "en": "I wonder what sort of dream we'll have at the start of the new year."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/night/0/t",
+    "ja": "こんばんは、グッドイブニングスバルさんの言葉は面白いですね。",
+    "en": "Konbanwa. Good evening! Your words are fun, Subaru."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/night/1/t",
+    "ja": "素敵な夢が見られますように。",
+    "en": "I hope you have lovely dreams."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/noon/0/t",
+    "ja": "こんにちは！グッドアフタヌーン！使い方、合ってます？",
+    "en": "Konnichiwa! Good afternoon! Did I use that right?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/noon/1/t",
+    "ja": "ちょっと小粋なティータイムなんていかがでしょう？",
+    "en": "How about a rather elegant teatime?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/touch/0/t",
+    "ja": "豪華客船を貸し切りにして、飲めや歌えの大宴会。新年早々景気がいいですね。ここは私がさらに盛り上げないと。",
+    "en": "A luxury ship all to ourselves for a big party of drinking and singing. The new year is off to a roaring start! I'd better liven things up even more."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/touch/1/t",
+    "ja": "ライラにもバニー衣装を着せたんですが、どうも表情がパッとしないんですよね。私が宴会の楽しみ方というものを叩き込んでやります！",
+    "en": "I got Lyra to wear a bunny outfit too, but she hardly looks excited. I'll teach her how to enjoy a party if it's the last thing I do!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/touch/2/t",
+    "ja": "ぴょんぴょんぴょん！んふふふどうですか？あざといウサギのポーズ！ドキドキしちゃいます？",
+    "en": "Hop, hop, hop! Hehehe. Well? A cutie bunny pose! Does it make your heart race?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/touch/3/t",
+    "ja": "無限術師の力、見たいですか？むふーん、仕方ありませんねー",
+    "en": "You want to see a dream mage's power? Hmmm, I suppose I have no choice."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/touch/4/t",
+    "ja": "そんなに見つめられたらドキドキしちゃうじゃないですか。",
+    "en": "If you stare at me like that, you'll make my heart race."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/touch/5/t",
+    "ja": "ここは夢の中、すべてはたゆたり流れゆくのです。ザブーン、ザブーン。",
+    "en": "This is a dream. Everything drifts gently along. Splash, splash."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/touch/6/t",
+    "ja": "私たちもすっかり打ち解けましたね。ツーカーの中ってやつですよ。ツーカー！",
+    "en": "We've really warmed to each other, haven't we? We're on the same wavelength. The very same wavelength!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/touch/7/t",
+    "ja": "明るく元気よくをモットーにやってきたんですけど…うざがられることもあって…二人で空気読めないコンビを結成しましょうか！",
+    "en": "Being cheerful and full of energy has always been my motto. Apparently that can get on people's nerves. Shall we start a duo that never reads the room?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_bunny01/valentine/0/t",
+    "ja": "ふふ、チョコが欲しいんですね。私の目はごまかせませんよ。",
+    "en": "Hehe, you want chocolate, don't you? You can't fool me."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/birthday/0/t",
+    "ja": "今日は私の誕生日です！祝われる気満々です！さあどうぞ！そうそう！",
+    "en": "It's my birthday today! I am entirely ready to be celebrated! Go on then! Go on!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/christmas/0/t",
+    "ja": "うーん、サンタとやらを待っているのですが、遅刻でしょうか？それとも、スバルさんこそがサンタ？",
+    "en": "Hmm, I'm waiting for this Santa person. Is he running late? Or are you Santa, Subaru?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/idle/0/t",
+    "ja": "あれ？もしかして放置？放置されてますか？",
+    "en": "Huh? Have I been left on my own? Are you ignoring me?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/idle/1/t",
+    "ja": "えーと、なんか反応してくださーい。くすぐっちゃいますよー。",
+    "en": "Um, please react somehow! I'll tickle you, you know!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/idle/2/t",
+    "ja": "ザ・ポーン放置されてしまっているので心の中の波打ち際に一人佇んでいるのですザザザザザザザー",
+    "en": "Sploosh. Since I've been left alone, I'm standing on the shore of my heart. Shhhhh, splash…"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/morning/0/t",
+    "ja": "おはようございます。グッドモーニング！",
+    "en": "Ohayou gozaimasu. Good morning!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/morning/1/t",
+    "ja": "一日の始まりです！ズキューンと元気にいきましょう！",
+    "en": "The day's begun! Come on, full speed ahead!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/newyear/0/t",
+    "ja": "新たな年の始まりに見る夢はどんな夢になるでしょうか？",
+    "en": "I wonder what sort of dream we'll have at the start of the new year."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/night/0/t",
+    "ja": "こんばんは、グッドイブニングスバルさんの言葉は面白いですね。",
+    "en": "Konbanwa. Good evening! Your words are fun, Subaru."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/night/1/t",
+    "ja": "素敵な夢が見られますように。",
+    "en": "I hope you have lovely dreams."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/noon/0/t",
+    "ja": "こんにちは！グッドアフタヌーン！使い方、合ってます？",
+    "en": "Konnichiwa! Good afternoon! Did I use that right?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/noon/1/t",
+    "ja": "ちょっと小粋なティータイムなんていかがでしょう？",
+    "en": "How about a rather elegant teatime?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/touch/0/t",
+    "ja": "追憶郷へようこそ、さあ記憶を巡る旅を始めましょう。",
+    "en": "Welcome to the Realm of Recollection! Now, let's set off on a journey through your memories."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/touch/1/t",
+    "ja": "準備はいいですか？ババーンといきますよ！",
+    "en": "Are you ready? We're starting with a bang!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/touch/2/t",
+    "ja": "サポートはどーんとお任せくださいあ、サポートって言葉この使い方であってますよね。",
+    "en": "You can leave the support to me! Oh, I'm using the word \"support\" right, aren't I?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/touch/3/t",
+    "ja": "無限術師の力、見たいですか？むふーん、仕方ありませんねー",
+    "en": "You want to see a dream mage's power? Hmmm, I suppose I have no choice."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/touch/4/t",
+    "ja": "そんなに見つめられたらドキドキしちゃうじゃないですか。",
+    "en": "If you stare at me like that, you'll make my heart race."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/touch/5/t",
+    "ja": "ここは夢の中、すべてはたゆたり流れゆくのです。ザブーン、ザブーン。",
+    "en": "This is a dream. Everything drifts gently along. Splash, splash."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/touch/6/t",
+    "ja": "ちょっとたるんだ顔をしてますねこれはそろそろあれが必要ですか？無限術師の試練！",
+    "en": "You look a little slack. Is it time for that, perhaps? A dream mage's trial!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/touch/7/t",
+    "ja": "別々に行動していると敵に狙われるかもしれません私のそばを離れないでくださいねドキドキ。",
+    "en": "If we split up, an enemy might pick us off. Please don't leave my side. Oh, my heart's pounding!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_previous01/valentine/0/t",
+    "ja": "ふふ、チョコが欲しいんですね。私の目はごまかせませんよ。",
+    "en": "Hehe, you want chocolate, don't you? You can't fool me."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/birthday/0/t",
+    "ja": "今日は私の誕生日です！祝われる気満々です！さあどうぞ！そうそう！",
+    "en": "It's my birthday today! I am entirely ready to be celebrated! Go on then! Go on!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/christmas/0/t",
+    "ja": "うーん、サンタとやらを待っているのですが、遅刻でしょうか？それとも、スバルさんこそがサンタ？",
+    "en": "Hmm, I'm waiting for this Santa person. Is he running late? Or are you Santa, Subaru?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/idle/0/t",
+    "ja": "あれ？もしかして放置？放置されてますか？",
+    "en": "Huh? Have I been left on my own? Are you ignoring me?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/idle/1/t",
+    "ja": "えーと、なんか反応してくださーい。くすぐっちゃいますよー。",
+    "en": "Um, please react somehow! I'll tickle you, you know!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/idle/2/t",
+    "ja": "ザ・ポーン放置されてしまっているので心の中の波打ち際に一人佇んでいるのですザザザザザザザー",
+    "en": "Sploosh. Since I've been left alone, I'm standing on the shore of my heart. Shhhhh, splash…"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/morning/0/t",
+    "ja": "おはようございます。グッドモーニング！",
+    "en": "Ohayou gozaimasu. Good morning!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/morning/1/t",
+    "ja": "一日の始まりです！ズキューンと元気にいきましょう！",
+    "en": "The day's begun! Come on, full speed ahead!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/newyear/0/t",
+    "ja": "新たな年の始まりに見る夢はどんな夢になるでしょうか？",
+    "en": "I wonder what sort of dream we'll have at the start of the new year."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/night/0/t",
+    "ja": "こんばんは、グッドイブニングスバルさんの言葉は面白いですね。",
+    "en": "Konbanwa. Good evening! Your words are fun, Subaru."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/night/1/t",
+    "ja": "素敵な夢が見られますように。",
+    "en": "I hope you have lovely dreams."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/noon/0/t",
+    "ja": "こんにちは！グッドアフタヌーン！使い方、合ってます？",
+    "en": "Konnichiwa! Good afternoon! Did I use that right?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/noon/1/t",
+    "ja": "ちょっと小粋なティータイムなんていかがでしょう？",
+    "en": "How about a rather elegant teatime?"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/touch/0/t",
+    "ja": "湯は身着がありますので、たとえ入浴中に襲われたとしても心配無用です。そんな不遂な相手はサクッとやっつけちゃいます。",
+    "en": "I have my bathing clothes, so even if someone attacks while I'm in the bath, there's no need to worry. I'll dispatch anyone rude enough to try in a flash."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/touch/1/t",
+    "ja": "さすが人気の温泉宿。露天風呂の気持ちよさがストップ高です。ここを選んだ私の目に間違いはありませんでした。えへん。",
+    "en": "No wonder this inn is popular. The open-air bath is off the charts! I knew I was right to choose this place. Ahem."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/touch/2/t",
+    "ja": "温泉でぱかぱかしすぎて、視界がゆらゆら揺らいでます。こういうのを、のぼせるって言うんでしたっけ？ふぃー。",
+    "en": "I got so warm in the hot spring that everything's swaying before my eyes. Is this what people call getting overheated? Phew."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/touch/3/t",
+    "ja": "無限術師の力、見たいですか？むふーん、仕方ありませんねー",
+    "en": "You want to see a dream mage's power? Hmmm, I suppose I have no choice."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/touch/4/t",
+    "ja": "そんなに見つめられたらドキドキしちゃうじゃないですか。",
+    "en": "If you stare at me like that, you'll make my heart race."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/touch/5/t",
+    "ja": "ここは夢の中、すべてはたゆたり流れゆくのです。ザブーン、ザブーン。",
+    "en": "This is a dream. Everything drifts gently along. Splash, splash."
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/touch/6/t",
+    "ja": "ちょっとたるんだ顔をしてますねこれはそろそろあれが必要ですか？無限術師の試練！",
+    "en": "You look a little slack. Is it time for that, perhaps? A dream mage's trial!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/touch/7/t",
+    "ja": "別々に行動していると敵に狙われるかもしれません私のそばを離れないでくださいねドキドキ。",
+    "en": "If we split up, an enemy might pick us off. Please don't leave my side. Oh, my heart's pounding!"
+  },
+  {
+    "id": "data/home_voices.json/models/shion_spa01/valentine/0/t",
+    "ja": "ふふ、チョコが欲しいんですね。私の目はごまかせませんよ。",
+    "en": "Hehe, you want chocolate, don't you? You can't fool me."
+  }
+]

@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "section/8059/line/11020/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8059/line/11020/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8059/line/112/msg_text",
+    "ja": "――メリオたちの亜人戦争を終わらせるため\nの最後の障壁――それは、若かりし日のヴィ\nルヘルムの再現者だった。",
+    "en": "—The last obstacle to ending Melio and Tarco’s Demi-Human War is a recreation of Wilhelm as a young man."
+  },
+  {
+    "id": "section/8059/line/113/msg_text",
+    "ja": "――ロボス高地の頂上砦・朝",
+    "en": "—Summit fortress, Lobos Highlands. Morning."
+  },
+  {
+    "id": "section/8059/line/115/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8059/line/115/msg_text",
+    "ja": "――スバル殿。エミリア様に、レム殿も。\n横柄な物言いとなって恐縮ですが、\n手を貸そうとはお思いにならないでください",
+    "en": "—Master Subaru. Lady Emilia and Rem, too. Forgive me for speaking so bluntly, but please don’t try to help me."
+  },
+  {
+    "id": "section/8059/line/116/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8059/line/116/msg_text",
+    "ja": "それって――",
+    "en": "Does that mean…?"
+  },
+  {
+    "id": "section/8059/line/117/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8059/line/117/msg_text",
+    "ja": "迂闊に間合いに入れば、\n命の保証はできません。なるべく、\nこの場から動かないようにしてください",
+    "en": "If you come within range carelessly, I can’t answer for your lives. Please stay as still as you can."
+  },
+  {
+    "id": "section/8059/line/118/msg_text",
+    "ja": "そう告げるヴィルヘルムの瞳は、\n現れた再現者を見据えたまま全くぶれない。",
+    "en": "As Wilhelm spoke, his eyes never wavered from the recreation before him."
+  },
+  {
+    "id": "section/8059/line/119/msg_text",
+    "ja": "額には玉の汗が浮かび、\n状況の深刻さをスバルにも伝えていた。",
+    "en": "Beads of sweat stood on his brow. Even Subaru could see how grave the situation was."
+  },
+  {
+    "id": "section/8059/line/120/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8059/line/120/msg_text",
+    "ja": "かつてのヴィルヘルムさんが敵、か――",
+    "en": "So we’re up against the Wilhelm of the past…"
+  },
+  {
+    "id": "section/8059/line/120/option/0/msg_quote",
+    "ja": "ヴィルヘルムさん、勝算は――",
+    "en": "Wilhelm, what are your chances…?"
+  },
+  {
+    "id": "section/8059/line/120/option/0/msg_quote_subject",
+    "ja": "勝算は……？",
+    "en": "Ask about his chances"
+  },
+  {
+    "id": "section/8059/line/120/option/1/msg_quote",
+    "ja": "単体の戦闘力としては、\n俺史上最大にヤバい敵じゃねぇ……？",
+    "en": "In terms of what one man can do in a fight, isn’t this the worst enemy I’ve ever faced…?"
+  },
+  {
+    "id": "section/8059/line/120/option/1/msg_quote_subject",
+    "ja": "ヤバい",
+    "en": "Weigh the danger"
+  },
+  {
+    "id": "section/8059/line/121/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8059/line/121/msg_text",
+    "ja": "ありません。あれが全盛期の私ならば、\n勝てる確率はゼロでしょう",
+    "en": "None. If that’s me in my prime, I haven’t the slightest chance of winning."
+  },
+  {
+    "id": "section/8059/line/122/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8059/line/122/msg_text",
+    "ja": "そんな――",
+    "en": "It can’t be…"
+  },
+  {
+    "id": "section/8059/line/123/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8059/line/123/msg_text",
+    "ja": "しかし、メリオ殿もタルコも、\n全盛期の私は知らないはずです",
+    "en": "But neither Melio nor Tarco can have known me at my strongest."
+  },
+  {
+    "id": "section/8059/line/124/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8059/line/124/msg_text",
+    "ja": "そして、私は向こうの力量を\nある程度計れますが、向こうにとって\n私の力は未知数なはず",
+    "en": "I can judge his strength to some extent, while he has no idea what I’m capable of."
+  },
+  {
+    "id": "section/8059/line/125/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8059/line/125/msg_text",
+    "ja": "この差は存外馬鹿にはできないものです",
+    "en": "That gives me a greater advantage than you might think."
+  },
+  {
+    "id": "section/8059/line/126/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8059/line/126/msg_text",
+    "ja": "なるほど……！",
+    "en": "I see…!"
+  },
+  {
+    "id": "section/8059/line/12678/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/12678/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8059/line/127/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8059/line/127/msg_text",
+    "ja": "タルコが負け続けた敵ということであれば、\n実力は本物でしょう。\n純粋な力比べになればこちらが不利です",
+    "en": "If Tarco lost to him time and again, his skill is real. In a direct contest of strength, we’d be at a disadvantage."
+  },
+  {
+    "id": "section/8059/line/128/msg_text",
+    "ja": "剣を構えて、ヴィルヘルムは\n若き日の自分自身と対峙する。",
+    "en": "Sword in hand, Wilhelm faced the man he had been in his youth."
+  },
+  {
+    "id": "section/8059/line/129/msg_text",
+    "ja": "分のある読み合いを制して、\n短期決戦を狙う――。",
+    "en": "He would use his advantage in reading his opponent to end the fight quickly."
+  },
+  {
+    "id": "section/8059/line/130/msg_text",
+    "ja": "張りつめる空気の中、\nスバルは生つばを呑みこんだ。",
+    "en": "Subaru swallowed in the strained silence."
+  },
+  {
+    "id": "section/8059/line/131/msg_character",
+    "ja": "若かりしヴィルヘルム",
+    "en": "Young Wilhelm"
+  },
+  {
+    "id": "section/8059/line/131/msg_text",
+    "ja": "――しいっ！",
+    "en": "—Hssh!"
+  },
+  {
+    "id": "section/8059/line/132/msg_text",
+    "ja": "先に動いたのは再現者の方だった。",
+    "en": "The recreation made the first move."
+  },
+  {
+    "id": "section/8059/line/133/msg_text",
+    "ja": "三十歩近くあった間合いを一瞬にして詰め、\n幾筋もの剣閃がヴィルヘルムが立っていた\n空間に走る。",
+    "en": "He crossed the gap of nearly thirty paces in an instant. Several flashes of steel cut through the space where Wilhelm had stood."
+  },
+  {
+    "id": "section/8059/line/134/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8059/line/134/msg_text",
+    "ja": "――っ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/8059/line/135/msg_text",
+    "ja": "刃はもはやスバルの目で追えるものでは\nなかったが、ヴィルヘルムが紙一重で\n回避したのはわかった。",
+    "en": "Subaru’s eyes couldn’t follow the blade, but he knew Wilhelm had dodged it by a hair."
+  },
+  {
+    "id": "section/8059/line/136/msg_text",
+    "ja": "ヴィルヘルムならば、\n最初に自分がどこに打ち込んでくるのかを\n予想することも不可能ではあるまい。",
+    "en": "Wilhelm could probably predict where his younger self would strike first."
+  },
+  {
+    "id": "section/8059/line/137/msg_text",
+    "ja": "そして、渾身の斬撃を放ってすぐには\n動けない敵の、隙を突く一刀を放てる！",
+    "en": "And he could aim a blow at the opening left when his opponent couldn’t move again right after a full-force swing."
+  },
+  {
+    "id": "section/8059/line/138/msg_text",
+    "ja": "完全に相手を捉えたかに見えたヴィルヘルム\nの剣先は、しかし、虚空を切り裂いた。",
+    "en": "It looked as though Wilhelm’s sword had his opponent. The blade cut empty air."
+  },
+  {
+    "id": "section/8059/line/139/msg_text",
+    "ja": "敵の再現者は一度大きく後退して、\nヴィルヘルムを注意深く窺う。",
+    "en": "The recreation sprang back a good distance and studied Wilhelm carefully."
+  },
+  {
+    "id": "section/8059/line/140/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8059/line/140/msg_text",
+    "ja": "まさか、あの体勢から\n我が剣をかわすとは――",
+    "en": "I wouldn’t have thought he could avoid my blade from that stance…"
+  },
+  {
+    "id": "section/8059/line/141/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8059/line/141/msg_text",
+    "ja": "――くっ！",
+    "en": "—Ngh!"
+  },
+  {
+    "id": "section/8059/line/142/msg_text",
+    "ja": "再び、再現者が地を駆け\nヴィルヘルムに斬りかかる。",
+    "en": "The recreation ran in again and struck at Wilhelm."
+  },
+  {
+    "id": "section/8059/line/143/msg_text",
+    "ja": "奇を衒うことのない、\nただひたすらに速い神速の斬撃。",
+    "en": "It was a plain, unadorned stroke, as fast as lightning."
+  },
+  {
+    "id": "section/8059/line/144/msg_text",
+    "ja": "くるとわかっていても、\nヴィルヘルムは避けることができず、\n刃で受けざるを得なかった。",
+    "en": "Though Wilhelm knew it was coming, he couldn’t get clear. He had to meet it with his blade."
+  },
+  {
+    "id": "section/8059/line/145/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8059/line/145/msg_text",
+    "ja": "――ぬぅっ！",
+    "en": "—Nghh!"
+  },
+  {
+    "id": "section/8059/line/146/msg_text",
+    "ja": "力比べになれば敗れる。\nヴィルヘルムは敵の刃を一度受け流し、\nわずかに出来た隙間へ剣の柄を押し込む。",
+    "en": "A contest of strength would end in defeat. Wilhelm turned the blade aside and drove his hilt into the narrow opening."
+  },
+  {
+    "id": "section/8059/line/147/msg_character",
+    "ja": "若かりしヴィルヘルム",
+    "en": "Young Wilhelm"
+  },
+  {
+    "id": "section/8059/line/147/msg_text",
+    "ja": "――ふんっ！",
+    "en": "—Hmph!"
+  },
+  {
+    "id": "section/8059/line/148/msg_text",
+    "ja": "ヴィルヘルムの一撃を、\n再現者は掌で受け止めた。",
+    "en": "The recreation caught the blow in his palm."
+  },
+  {
+    "id": "section/8059/line/149/msg_text",
+    "ja": "相手の動きを先読みしているヴィルヘルム\nとは違う、本能による超反応。",
+    "en": "It was an astonishing, instinctive reaction. Wilhelm had to anticipate what his opponent would do."
+  },
+  {
+    "id": "section/8059/line/150/msg_text",
+    "ja": "身動きを封じられたヴィルヘルムの顎を、\n下からすくい上げるような蹴りが狙った。",
+    "en": "With Wilhelm pinned in place, a kick swept upward at his jaw."
+  },
+  {
+    "id": "section/8059/line/151/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8059/line/151/msg_text",
+    "ja": "――っ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/8059/line/152/msg_text",
+    "ja": "足が出ることを察知していたのだろう。\n老兵は背後に跳んで蹴りを紙一重でかわす。",
+    "en": "The old soldier must have sensed it coming. He leapt back, missing the kick by a hair."
+  },
+  {
+    "id": "section/8059/line/153/msg_text",
+    "ja": "またその勢いで相手の手から自分の剣を\n取り返し、再び正眼に構えて仕切り直した。",
+    "en": "The movement drew his sword out of his opponent’s grip. He brought it up before him and reset his stance."
+  },
+  {
+    "id": "section/8059/line/154/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8059/line/154/msg_text",
+    "ja": "――すごい",
+    "en": "—Incredible."
+  },
+  {
+    "id": "section/8059/line/155/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/8059/line/155/msg_text",
+    "ja": "何が起こっているのか、\n追いかけるのがやっとすぎて……",
+    "en": "I can hardly even follow what they’re doing…"
+  },
+  {
+    "id": "section/8059/line/15591/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/15591/msg_text",
+    "ja": "――っ！",
+    "en": "—!"
+  },
+  {
+    "id": "section/8059/line/156/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8059/line/156/msg_text",
+    "ja": "けど、ヴィルヘルムさんが押されてるよな",
+    "en": "But Wilhelm’s the one being pushed back, isn’t he?"
+  },
+  {
+    "id": "section/8059/line/157/msg_text",
+    "ja": "ここまでのわずかなやり取りで、\nすでにヴィルヘルムは息を乱していた。",
+    "en": "That brief exchange had already left Wilhelm breathing hard."
+  },
+  {
+    "id": "section/8059/line/158/msg_text",
+    "ja": "対するヴィルヘルムの再現者は\n顔色一つ変えることなく、対峙した老兵を\n値踏みしているように見える。",
+    "en": "His recreation hadn’t so much as blinked. He seemed to be sizing up the old soldier opposite him."
+  },
+  {
+    "id": "section/8059/line/159/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/159/msg_text",
+    "ja": "――よせ、あいつは化け物だ",
+    "en": "—Stop this. He’s a monster."
+  },
+  {
+    "id": "section/8059/line/160/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/160/msg_text",
+    "ja": "無駄死にする前に俺を殺せよ。そうすれば、\n全部お前たちのいいようになるんだ",
+    "en": "Kill me before you throw your lives away. Then you can have everything your way."
+  },
+  {
+    "id": "section/8059/line/161/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8059/line/161/msg_text",
+    "ja": "――てめぇ、\nまだそんなこと言ってるのかよ！",
+    "en": "—You bastard. Are you still talking like that?!"
+  },
+  {
+    "id": "section/8059/line/162/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/162/msg_text",
+    "ja": "――現実的な提案だ",
+    "en": "—It’s the practical thing to do."
+  },
+  {
+    "id": "section/8059/line/163/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/163/msg_text",
+    "ja": "タルコだって、あれと何度も戦って、\nいつも撤退を強いられていた",
+    "en": "Tarco fought that thing again and again. Every time, he was forced to retreat."
+  },
+  {
+    "id": "section/8059/line/164/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/164/msg_text",
+    "ja": "今見てる限りでも、タルコの方が\nいい戦いをしてたまであるぜ",
+    "en": "Going by what I’ve seen so far, even Tarco gave him more of a fight."
+  },
+  {
+    "id": "section/8059/line/165/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/165/msg_text",
+    "ja": "悪いことは言わねえ、俺を殺せ。\nお前たちの気持ちはわかったが、\n状況がそれを許さねえよ",
+    "en": "Do yourself a favor and kill me. I know how you feel, but the situation won’t let you go through with this."
+  },
+  {
+    "id": "section/8059/line/166/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/166/msg_text",
+    "ja": "あの爺さんと俺とじゃ、\n秤に掛けるまでもねえだろ",
+    "en": "Between the old man and me, there’s no question which life is worth more."
+  },
+  {
+    "id": "section/8059/line/167/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/167/msg_text",
+    "ja": "レム、お前だって俺を殺してスバルの安全が\n確保されるなら、それを選ぶはずだ",
+    "en": "Rem, if killing me would keep Subaru safe, you’d choose to do it too."
+  },
+  {
+    "id": "section/8059/line/168/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/168/msg_text",
+    "ja": "別に、投げやりになってるから言ってる\nわけじゃねえ。引き際を見誤ったら\n本当にここにいる全員殺されるんだぞ",
+    "en": "I’m not just saying it because I’ve given up. If you don’t realize when to call it quits, everyone here really will die."
+  },
+  {
+    "id": "section/8059/line/169/msg_text",
+    "ja": "メリオが口にする誘惑に\nレムはすぐさま首を左右に振った。",
+    "en": "Rem shook her head at once at Melio’s offer."
+  },
+  {
+    "id": "section/8059/line/170/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/8059/line/170/msg_text",
+    "ja": "この場にレムしかいないのであれば、\nレムはその選択をすると思います",
+    "en": "If Rem were alone here, yes, I think she would make that choice."
+  },
+  {
+    "id": "section/8059/line/171/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/8059/line/171/msg_text",
+    "ja": "けれど、スバルくんは諦めません。\nレムはスバルくんを信じています",
+    "en": "But Subaru won’t give up. Rem believes in Subaru."
+  },
+  {
+    "id": "section/8059/line/172/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/8059/line/172/msg_text",
+    "ja": "どんなに絶望的な状況だって、スバルくんが\nあなたを救うと決めたら実現するんです",
+    "en": "No matter how hopeless things seem, if Subaru decides to save you, he’ll see it done."
+  },
+  {
+    "id": "section/8059/line/173/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/8059/line/173/msg_text",
+    "ja": "だから、レムはあなたの口車には乗りません",
+    "en": "So Rem won’t be swayed by your words."
+  },
+  {
+    "id": "section/8059/line/174/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/174/msg_text",
+    "ja": "――そうかよ。\nなら、好きにしな",
+    "en": "—Is that so? Do as you like, then."
+  },
+  {
+    "id": "section/8059/line/175/msg_text",
+    "ja": "あの『剣鬼』ですらも、\nナツキ・スバルに大恩あると言っていた。",
+    "en": "Even the Sword Devil himself had said he owed Subaru Natsuki a great debt."
+  },
+  {
+    "id": "section/8059/line/176/msg_text",
+    "ja": "確かにこの男には平凡な第一印象に\n収まらない何かがあるのだろう。",
+    "en": "There was surely more to this man than his unremarkable first impression suggested."
+  },
+  {
+    "id": "section/8059/line/177/msg_text",
+    "ja": "しかし――。",
+    "en": "But…"
+  },
+  {
+    "id": "section/8059/line/178/msg_character",
+    "ja": "若かりしヴィルヘルム",
+    "en": "Young Wilhelm"
+  },
+  {
+    "id": "section/8059/line/178/msg_text",
+    "ja": "――しぃっ！",
+    "en": "—Hssh!"
+  },
+  {
+    "id": "section/8059/line/179/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8059/line/179/msg_text",
+    "ja": "――ぐうぅっ！！",
+    "en": "—Nghh!!"
+  },
+  {
+    "id": "section/8059/line/180/msg_text",
+    "ja": "ヴィルヘルムは、若き日の自分に\n明らかに押されていた。",
+    "en": "Wilhelm was plainly losing ground to his younger self."
+  },
+  {
+    "id": "section/8059/line/181/msg_text",
+    "ja": "防戦に徹してよく粘ってはいるが、\nそれも時間の問題だろう。そして――。",
+    "en": "He’d held on remarkably well by focusing on defense. That could only last so long. And…"
+  },
+  {
+    "id": "section/8059/line/182/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8059/line/182/msg_text",
+    "ja": "――クソッ！",
+    "en": "—Damn it!"
+  },
+  {
+    "id": "section/8059/line/183/msg_text",
+    "ja": "頭を抱えるスバルにも、\n突破口を見出すことはできないようだった。",
+    "en": "Subaru held his head in his hands. He didn’t seem to have found a way forward, either."
+  },
+  {
+    "id": "section/8059/line/184/msg_text",
+    "ja": "遠からず自分の願いは叶えられる――\nメリオは、そう思った。",
+    "en": "It wouldn’t be long before Melio got his wish, he thought."
+  },
+  {
+    "id": "section/8059/line/185/msg_text",
+    "ja": "手を掛けるのは、スバルだろうか？",
+    "en": "Would Subaru be the one to do it?"
+  },
+  {
+    "id": "section/8059/line/186/msg_text",
+    "ja": "そこらへんについて\n一番思い切りの良さそうなレムに声をかけて\n断られたのは、少し意外だった。",
+    "en": "He’d asked Rem because she seemed the most capable of making such a decision. It had surprised him a little when she refused."
+  },
+  {
+    "id": "section/8059/line/187/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/187/msg_text",
+    "ja": "――いや",
+    "en": "—No."
+  },
+  {
+    "id": "section/8059/line/188/msg_text",
+    "ja": "自分でケリをつけなければならなかったと\nメリオは先ほどナイフを握りしめた\n自身の決意を思い出した。",
+    "en": "He had to settle it himself. Melio remembered the resolve he’d felt taking up his knife earlier."
+  },
+  {
+    "id": "section/8059/line/189/msg_text",
+    "ja": "けじめだ。自分で撒いた種なのだ。\n後始末を、他人任せにはできない――。",
+    "en": "It was his responsibility. He’d brought it on himself. He couldn’t leave someone else to deal with it."
+  },
+  {
+    "id": "section/8059/line/190/msg_text",
+    "ja": "落としてしまったナイフはどこにいったか。\nそう考えて首を巡らしたメリオの瞳に\n一枚の紙切れが飛び込んでくる。",
+    "en": "Where had the knife gone when he dropped it? Melio turned his head to look, and a scrap of paper caught his eye."
+  },
+  {
+    "id": "section/8059/line/191/msg_text",
+    "ja": "それは昨夜タルコが破り捨てた、\nメリオが間諜行為を働いていた証拠の\n手紙の一部だった。",
+    "en": "It was part of the letter Tarco tore up the night before. The letter that proved Melio had been a spy."
+  },
+  {
+    "id": "section/8059/line/192/msg_text",
+    "ja": "もはや、見るだけでも苦しくなってくる\nその紙切れを拾い上げたのは、覚えのない\n文字が書かれているのが見えたからだった。",
+    "en": "It hurt even to look at the scrap. But he picked it up because he saw writing on it he didn’t remember."
+  },
+  {
+    "id": "section/8059/line/193/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/193/msg_text",
+    "ja": "なんだ、これ……",
+    "en": "What’s this…?"
+  },
+  {
+    "id": "section/8059/line/194/msg_text",
+    "ja": "メリオの筆跡ではなかった。\nタルコの筆跡とも違う。\n記憶の中にあるこの文字は――。",
+    "en": "It wasn’t Melio’s hand. It wasn’t Tarco’s either. This writing in his memory was…"
+  },
+  {
+    "id": "section/8059/line/195/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/195/msg_text",
+    "ja": "――マダラ、隊長",
+    "en": "—Captain… Madara."
+  },
+  {
+    "id": "section/8059/line/196/msg_text",
+    "ja": "マダラの文字で、その手紙には、\nこう書いてあった。",
+    "en": "In Madara’s hand, the letter read…"
+  },
+  {
+    "id": "section/8059/line/197/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/197/msg_text",
+    "ja": "『3・8騎士』……",
+    "en": "“3·8 Knight”…"
+  },
+  {
+    "id": "section/8059/line/19797/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8059/line/19797/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8059/line/198/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/198/msg_text",
+    "ja": "あ、ああ……あああぁっ……！",
+    "en": "Ah… Ah, aah…!"
+  },
+  {
+    "id": "section/8059/line/199/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8059/line/199/msg_text",
+    "ja": "――メリオ？",
+    "en": "—Melio?"
+  },
+  {
+    "id": "section/8059/line/200/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8059/line/200/msg_text",
+    "ja": "ど、どうしたの！？",
+    "en": "Wh-What is it?!"
+  },
+  {
+    "id": "section/8059/line/201/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/201/msg_text",
+    "ja": "隊長……隊長っっ！\nあんた、ああああぁっ！？",
+    "en": "Captain… Captain! You… Ah, aaaah?!"
+  },
+  {
+    "id": "section/8059/line/202/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/202/msg_text",
+    "ja": "こんなとこに、いたのかよ！\nわからねえよ、こんなとこに書いてたって！",
+    "en": "You were here, all along! How was I supposed to know when you wrote it in a place like this?!"
+  },
+  {
+    "id": "section/8059/line/203/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/203/msg_text",
+    "ja": "どうして！　なんで\nちゃんと、面と向かって――",
+    "en": "Why?! Why didn’t you tell me to my face…"
+  },
+  {
+    "id": "section/8059/line/204/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/204/msg_text",
+    "ja": "あ？　なんだ、この手？\nどうして、こんな場所に――",
+    "en": "Huh? What kind of move is that? Why put it there…?"
+  },
+  {
+    "id": "section/8059/line/205/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/205/msg_text",
+    "ja": "――え？",
+    "en": "—Oh."
+  },
+  {
+    "id": "section/8059/line/206/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8059/line/206/msg_text",
+    "ja": "ど、どうしたんだよメリオ！\nなんか、あったのか！？",
+    "en": "Wh-What’s going on, Melio?! What happened?!"
+  },
+  {
+    "id": "section/8059/line/207/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/207/msg_text",
+    "ja": "てめえはちょっと黙ってろ！",
+    "en": "Shut up a second!"
+  },
+  {
+    "id": "section/8059/line/208/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/208/msg_text",
+    "ja": "だって、いや、嘘だろ……！？",
+    "en": "But… No way…?!"
+  },
+  {
+    "id": "section/8059/line/209/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/209/msg_text",
+    "ja": "間違いねえ……これじゃあ、\nあと二十手で、俺の詰みだ……",
+    "en": "There’s no doubt. I’m in mate in twenty moves from here."
+  },
+  {
+    "id": "section/8059/line/210/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8059/line/210/msg_text",
+    "ja": "二十手？　詰み……？",
+    "en": "Twenty moves? Mate…?"
+  },
+  {
+    "id": "section/8059/line/211/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8059/line/211/msg_text",
+    "ja": "待て。すぐに逆転の一手を\n見付けて度肝を抜いてやるからよ",
+    "en": "Just you wait. I’ll find a move that turns the game around and knocks you flat."
+  },
+  {
+    "id": "section/8059/line/213/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/213/msg_text",
+    "ja": "ハハハハハハハハハハッ！",
+    "en": "Hahahahahahahahaha!"
+  },
+  {
+    "id": "section/8059/line/214/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/214/msg_text",
+    "ja": "嘘だろ？　信じらんねえよ。本当に……\n本当に盤面を引っ繰り返しやがった！！",
+    "en": "You’re kidding. I can’t believe it. You really… You really turned the board around!"
+  },
+  {
+    "id": "section/8059/line/215/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/215/msg_text",
+    "ja": "畜生！　ふざけんなよ！　こんなもん、\n本当に俺が何十年も待ってた一手じゃねえか",
+    "en": "Damn it! Don’t mess with me like this! That’s the move I’ve been waiting decades for!"
+  },
+  {
+    "id": "section/8059/line/216/msg_text",
+    "ja": "魂が震えた。",
+    "en": "His soul shook."
+  },
+  {
+    "id": "section/8059/line/217/msg_text",
+    "ja": "こんなことが、可能なのか？　そこに\nあったのは、紛れもない奇跡の一手だ。",
+    "en": "Was such a thing even possible? The move before him was nothing short of a miracle."
+  },
+  {
+    "id": "section/8059/line/218/msg_text",
+    "ja": "してやったりというマダラの意地の悪い\nニヤけ顔が脳裏にはっきりと映る。",
+    "en": "He could clearly see Madara’s wicked, triumphant grin in his mind."
+  },
+  {
+    "id": "section/8059/line/219/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/219/msg_text",
+    "ja": "すげえ手を思いついたからって、\nもったいぶりやがって――！",
+    "en": "You thought of a move that good and you had to hold out on me…!"
+  },
+  {
+    "id": "section/8059/line/220/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/220/msg_text",
+    "ja": "そんなんだから、俺はあんたを――",
+    "en": "It’s because you do things like that that I…"
+  },
+  {
+    "id": "section/8059/line/221/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/221/msg_text",
+    "ja": "ああ、クソ……わかってるよ！",
+    "en": "Ah, damn it… I understand!"
+  },
+  {
+    "id": "section/8059/line/222/msg_text",
+    "ja": "どうして、木箱にベスパルを入れるなんて、\nあんな遠回しな方法をとったのだろうと、\nずっと不思議に思っていた。",
+    "en": "He’d always wondered why Madara had done something so roundabout as putting a Vespal in the wooden box."
+  },
+  {
+    "id": "section/8059/line/223/msg_text",
+    "ja": "タルコからメリオが内通者だと\n聞かされていたとすれば、なおのこと――。",
+    "en": "All the more so if Tarco had already told him Melio was the informant."
+  },
+  {
+    "id": "section/8059/line/224/msg_text",
+    "ja": "この一手のせいなのだ。\nこの一手をマダラは見付けてしまったから。",
+    "en": "It was because of this move. Because Madara had found this move."
+  },
+  {
+    "id": "section/8059/line/225/msg_text",
+    "ja": "マダラが、メリオが犯人とわかっていて\nあんな遠回しな方法をとったのだと\n知っていれば、",
+    "en": "If he’d known Madara was sure who’d done it and had still chosen such an indirect warning…"
+  },
+  {
+    "id": "section/8059/line/226/msg_text",
+    "ja": "この件を大ごとにしたくないだろう\nマダラの意図を汲んで、きっとメリオは\nロボス高地から人知れず姿を消していた。",
+    "en": "He would’ve seen Madara didn’t want to make the matter public, and quietly disappeared from the Lobos Highlands."
+  },
+  {
+    "id": "section/8059/line/227/msg_text",
+    "ja": "そうすれば、きっと丸く収まっていた。",
+    "en": "That would surely have settled everything."
+  },
+  {
+    "id": "section/8059/line/228/msg_text",
+    "ja": "しかし、マダラは\nそんなことを望んではいなかった。",
+    "en": "But that wasn’t what Madara wanted."
+  },
+  {
+    "id": "section/8059/line/229/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/229/msg_text",
+    "ja": "同じような一手を返してこいって、\nそう言ってるんだろ！？",
+    "en": "You were telling me to find a move like that and play it back, weren’t you?!"
+  },
+  {
+    "id": "section/8059/line/230/msg_text",
+    "ja": "消えるな。",
+    "en": "Don’t disappear."
+  },
+  {
+    "id": "section/8059/line/231/msg_text",
+    "ja": "俺たちの前から、いなくなるな。",
+    "en": "Don’t leave us."
+  },
+  {
+    "id": "section/8059/line/232/msg_text",
+    "ja": "この一手に心を震わせて、返してこい。\nマダラは、そう言いたかったのだ。",
+    "en": "Let this move shake you. Then answer it. That was what Madara had wanted to say."
+  },
+  {
+    "id": "section/8059/line/233/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/233/msg_text",
+    "ja": "あのとき、もうちょっと慎重に、\n木箱の中に残ってる手紙を見てれば――",
+    "en": "If I’d just taken the time to look at the letter in that box more carefully that day…"
+  },
+  {
+    "id": "section/8059/line/234/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/234/msg_text",
+    "ja": "待ってたつもりが、ずいぶんと、\n待たせちまってたんだな……",
+    "en": "I thought I was waiting all that time. But I was the one keeping you waiting."
+  },
+  {
+    "id": "section/8059/line/235/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/235/msg_text",
+    "ja": "隊長、悪ぃけど、\nもうちょっとだけ、待っててくれよ",
+    "en": "Sorry, Captain. Wait for me just a little longer."
+  },
+  {
+    "id": "section/8059/line/236/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/236/msg_text",
+    "ja": "全てを清算してやる。\n清算できない分は、背負ってやる！",
+    "en": "I’ll make everything right that I can. And I’ll carry what I can’t!"
+  },
+  {
+    "id": "section/8059/line/237/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/237/msg_text",
+    "ja": "今目の前にある問題を全部片付けて、\n俺もこの盤面を引っ繰り返す一手を\n打ってやるからよぉっ！",
+    "en": "I’ll deal with everything in front of me and find my own move to turn this game around!"
+  },
+  {
+    "id": "section/8059/line/238/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8059/line/238/msg_text",
+    "ja": "メリオ――",
+    "en": "Melio…"
+  },
+  {
+    "id": "section/8059/line/239/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/239/msg_text",
+    "ja": "ナツキ・スバル！",
+    "en": "Subaru Natsuki!"
+  },
+  {
+    "id": "section/8059/line/240/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/240/msg_text",
+    "ja": "俺は、今ここで\n死ぬわけにはいかなくなった！",
+    "en": "I can’t let myself die here anymore!"
+  },
+  {
+    "id": "section/8059/line/241/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/241/msg_text",
+    "ja": "攻略するぞ。俺とお前たちで、\nあの、若き日の『剣鬼』を――",
+    "en": "We’re going to beat him. You lot and me, against the Sword Devil in his youth."
+  },
+  {
+    "id": "section/8059/line/242/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/242/msg_text",
+    "ja": "――ヴィルヘルム・トリアスを！",
+    "en": "—Against Wilhelm Trias!"
+  },
+  {
+    "id": "section/8059/line/246/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/8059/line/246/msg_text",
+    "ja": "大丈夫です！　スバルくんなら、\nたとえ相手が誰であろうと、\n倒す方法を思いつくに決まっています！",
+    "en": "It’s all right! Whoever he’s fighting, Subaru will find a way to beat him!"
+  },
+  {
+    "id": "section/8059/line/247/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8059/line/247/msg_text",
+    "ja": "さすがに買いかぶりすぎって言うか、\n俺の思いつく小手先の手が通じる\n敵には見えねぇんだけど……",
+    "en": "You might be giving me way too much credit. He doesn’t look like someone my little tricks would work on…"
+  },
+  {
+    "id": "section/8059/line/248/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8059/line/248/msg_text",
+    "ja": "あれが全盛期の私ならば、\n現状、勝つのは不可能でしょう",
+    "en": "If that’s me in my prime, I can’t possibly win as things stand."
+  },
+  {
+    "id": "section/8059/line/27957/msg_character",
+    "ja": "若かりしヴィルヘルム",
+    "en": "Young Wilhelm"
+  },
+  {
+    "id": "section/8059/line/27957/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8059/line/31133/msg_character",
+    "ja": "若かりしヴィルヘルム",
+    "en": "Young Wilhelm"
+  },
+  {
+    "id": "section/8059/line/31133/msg_text",
+    "ja": "――っ！",
+    "en": "—!"
+  },
+  {
+    "id": "section/8059/line/34579/msg_character",
+    "ja": "若かりしヴィルヘルム",
+    "en": "Young Wilhelm"
+  },
+  {
+    "id": "section/8059/line/34579/msg_text",
+    "ja": "――っ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/8059/line/38708/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/38708/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8059/line/39250/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/8059/line/39250/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8059/line/40647/msg_character",
+    "ja": "若かりしヴィルヘルム",
+    "en": "Young Wilhelm"
+  },
+  {
+    "id": "section/8059/line/40647/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8059/line/57176/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/57176/msg_text",
+    "ja": "――――――――",
+    "en": "…………"
+  },
+  {
+    "id": "section/8059/line/58984/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8059/line/58984/msg_text",
+    "ja": "――っ！",
+    "en": "—!"
+  },
+  {
+    "id": "section/8059/line/59335/msg_character",
+    "ja": "若かりしヴィルヘルム",
+    "en": "Young Wilhelm"
+  },
+  {
+    "id": "section/8059/line/59335/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8059/line/59552/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8059/line/59552/msg_text",
+    "ja": "――ッ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/8059/line/61165/msg_character",
+    "ja": "若かりしヴィルヘルム",
+    "en": "Young Wilhelm"
+  },
+  {
+    "id": "section/8059/line/61165/msg_text",
+    "ja": "――ッ！！",
+    "en": "—!!"
+  },
+  {
+    "id": "section/8059/line/64102/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/64102/msg_text",
+    "ja": "は――",
+    "en": "Ha—"
+  },
+  {
+    "id": "section/8059/line/72902/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8059/line/72902/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8059/line/80042/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8059/line/80042/msg_text",
+    "ja": "――ッ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/8059/line/84743/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/84743/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8059/line/86910/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8059/line/86910/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8059/scene/100/name",
+    "ja": "剣鬼vs.剣鬼",
+    "en": "The Sword Devil vs. the Sword Devil"
+  },
+  {
+    "id": "section/8059/scene/100/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

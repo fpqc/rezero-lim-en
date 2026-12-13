@@ -1,0 +1,937 @@
+[
+  {
+    "id": "section/917009/line/1/msg_text",
+    "ja": "――ユリウスの助言に従い、仲間を探すこと\nにしたスバルとエミリア。向かったのは……",
+    "en": "Taking Julius's advice, Subaru and Emilia set off to find companions. Their first stop is..."
+  },
+  {
+    "id": "section/917009/line/10/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917009/line/10/msg_text",
+    "ja": "もう、スバルったら。変なこと言わないで",
+    "en": "Oh, Subaru. Don't say such strange things."
+  },
+  {
+    "id": "section/917009/line/100080/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917009/line/100080/msg_text",
+    "ja": "どういう活躍をする予定なの？",
+    "en": "What exactly are you planning to do?"
+  },
+  {
+    "id": "section/917009/line/100081/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/100081/msg_text",
+    "ja": "ほら、遊び人ならではの幸運で\n皆の旅をサポートするとか……あるだろ！",
+    "en": "I mean, I can use my Gadabout luck to help everyone out on the road, or... something!"
+  },
+  {
+    "id": "section/917009/line/100082/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/100082/msg_text",
+    "ja": "いや自分で言っててフワッフワ感すげぇ！\nマジで遊び人でどうやって活躍すんだ！？",
+    "en": "Even I can hear how vague that sounds! Seriously, how am I supposed to be useful as a Gadabout?!"
+  },
+  {
+    "id": "section/917009/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/11/msg_text",
+    "ja": "――さて、王様の城を出てきたけど、\nこれからどうしようか",
+    "en": "Anyway, we've left the castle. What should we do now?"
+  },
+  {
+    "id": "section/917009/line/12/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917009/line/12/msg_text",
+    "ja": "ひとまず次の街を目指そうと思うんだけど、\nスバルは大丈夫？",
+    "en": "I thought we'd head for the next town first. Is that all right with you?"
+  },
+  {
+    "id": "section/917009/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/13/msg_text",
+    "ja": "ああ。でも二人だと人数が少ないから、\n王都を出る前に仲間を探しにいかないか？",
+    "en": "Yeah. But two people isn't much of a party. Why don't we look for allies before we leave the capital?"
+  },
+  {
+    "id": "section/917009/line/14/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917009/line/14/msg_text",
+    "ja": "なってくれる人がいるなら心強いけど……\n仲間ってどうやって集めたらいいのかしら",
+    "en": "I'd be glad for the help, if anyone would join us... But how do we find companions?"
+  },
+  {
+    "id": "section/917009/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/15/msg_text",
+    "ja": "そこは俺に考えがある。\nこういう時は酒場にいくのが一番なんだ",
+    "en": "I've got an idea. A tavern is the perfect place for times like this."
+  },
+  {
+    "id": "section/917009/line/16/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917009/line/16/msg_text",
+    "ja": "え、酒場？\nスバル、お昼からお酒？\nあんまりお金は出せないけど……",
+    "en": "A tavern? Drinking in the middle of the day, Subaru? I can't give you much money, but..."
+  },
+  {
+    "id": "section/917009/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/17/msg_text",
+    "ja": "待った待った！　罪悪感がすごい！\n俺はユリウスみたいな\n悪い遊び人じゃないよ！",
+    "en": "Wait, wait! Now I feel awful! I'm not a bad Gadabout like Julius!"
+  },
+  {
+    "id": "section/917009/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/18/msg_text",
+    "ja": "目的は酒じゃなくて、人！\nRPGだと仲間を探すなら酒場って\n相場が決まってるんだよ",
+    "en": "We're going for people, not drinks! In RPGs, everybody knows you go to a tavern to find party members."
+  },
+  {
+    "id": "section/917009/line/19/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917009/line/19/msg_text",
+    "ja": "あーるぴーじー？　よくわからないけど、\n仲間になってくれる人が酒場にいるの？",
+    "en": "An R-P-G? I still don't understand, but there will be people who might join us at a tavern?"
+  },
+  {
+    "id": "section/917009/line/2/msg_text",
+    "ja": "――王都の商い通り・昼",
+    "en": "Capital Market Street, Day"
+  },
+  {
+    "id": "section/917009/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/20/msg_text",
+    "ja": "ああ。きっと心強い戦士たちが\n待ってるはずだ",
+    "en": "Yeah. I'm sure some dependable fighters are waiting there."
+  },
+  {
+    "id": "section/917009/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/21/msg_text",
+    "ja": "エミリアたんっていう、\n世界の救世主からの誘いをな！",
+    "en": "Waiting for an invitation from Emilia-tan, savior of the world!"
+  },
+  {
+    "id": "section/917009/line/22/msg_text",
+    "ja": "――王都にある酒場・昼",
+    "en": "Capital Tavern, Day"
+  },
+  {
+    "id": "section/917009/line/23/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/917009/line/23/msg_text",
+    "ja": "おう、いらっしゃい",
+    "en": "Hey, welcome."
+  },
+  {
+    "id": "section/917009/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/24/msg_text",
+    "ja": "お、オッチャンじゃねえか。\nいつから酒場にジョブチェンジしたんだ",
+    "en": "Oh, hey, old man! When did you change classes to barkeep?"
+  },
+  {
+    "id": "section/917009/line/25/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/917009/line/25/msg_text",
+    "ja": "何言ってるかわからねえが、\nこっちは昔から酒で商売してんだよ",
+    "en": "Dunno what you're talking about. I've been selling booze since way back."
+  },
+  {
+    "id": "section/917009/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/26/msg_text",
+    "ja": "……やっぱ、俺の知ってる人が\nNPCとして配置されてるみたいだな……",
+    "en": "...Looks like people I know are filling in as NPCs after all."
+  },
+  {
+    "id": "section/917009/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/27/msg_text",
+    "ja": "この世界が完全にRPGなら、\nそれっぽいことしても許されたりして？",
+    "en": "If this world's really an RPG, maybe I can get away with doing RPG things?"
+  },
+  {
+    "id": "section/917009/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/28/msg_text",
+    "ja": "オッチャン、\nそのへんの壺とか棚開けていいか？",
+    "en": "Hey, old man, can I open the jars and cupboards around here?"
+  },
+  {
+    "id": "section/917009/line/29/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/917009/line/29/msg_text",
+    "ja": "いいわけねえだろ！\nどういう理屈で人様の物漁ろうとしてんだ",
+    "en": "Of course not! What makes you think you can go rifling through my things?"
+  },
+  {
+    "id": "section/917009/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/3/msg_text",
+    "ja": "ったく、あの野郎、ふざけやがって。\n……とはいえ、ふざけすぎだったよな？",
+    "en": "I swear, that guy was messing with me. ...But he was acting really out of character, wasn't he?"
+  },
+  {
+    "id": "section/917009/line/30/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917009/line/30/msg_text",
+    "ja": "こら、スバル\n泥棒なんて絶対しちゃダメよ",
+    "en": "Subaru! You must never steal."
+  },
+  {
+    "id": "section/917009/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/31/msg_text",
+    "ja": "こういうところはRPGじゃねぇのな！？",
+    "en": "So for this part it's not an RPG?!"
+  },
+  {
+    "id": "section/917009/line/32/msg_character",
+    "ja": "荒くれ者",
+    "en": "Ruffian"
+  },
+  {
+    "id": "section/917009/line/32/msg_text",
+    "ja": "――ずいぶん騒がしいな。ここはお前たち\nみたいな子どもがくる場所じゃねーぜ",
+    "en": "You're making quite a racket. This is no place for kids like you."
+  },
+  {
+    "id": "section/917009/line/33/msg_character",
+    "ja": "別の荒くれ者",
+    "en": "Another Ruffian"
+  },
+  {
+    "id": "section/917009/line/33/msg_text",
+    "ja": "まだ酒も飲めねえだろ。\nミルクでもおごってやろうか？",
+    "en": "You're not old enough to drink, are you? Want me to buy you some milk?"
+  },
+  {
+    "id": "section/917009/line/34/msg_character",
+    "ja": "また別の荒くれ者",
+    "en": "A Third Ruffian"
+  },
+  {
+    "id": "section/917009/line/34/msg_text",
+    "ja": "いや、こんな場所にきてるとご両親が\n心配するだろ。俺が送っていってやろう",
+    "en": "No, their parents would worry if they knew they were here. I'll take them home."
+  },
+  {
+    "id": "section/917009/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/35/msg_text",
+    "ja": "ご心配どうも！\nけど俺たちは目的があってここにきてんだ",
+    "en": "Thanks for your concern! But we've got a reason to be here."
+  },
+  {
+    "id": "section/917009/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/36/msg_text",
+    "ja": "なあ、オッチャン。\n俺たち、一緒に旅に付き合ってくれる\n仲間を探してるんだけど………",
+    "en": "Hey, old man. We're looking for people to travel with us..."
+  },
+  {
+    "id": "section/917009/line/37/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/917009/line/37/msg_text",
+    "ja": "なるほど、『そっち』のお客さんか。\n気に入った奴がいたら声かけていくといい",
+    "en": "Oh, that kind of customer. If you see someone you like, go ahead and talk to them."
+  },
+  {
+    "id": "section/917009/line/38/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/917009/line/38/msg_text",
+    "ja": "とと、そうだった。\n仲間探してんだったら、\nちょうどいい奴があっちにいるぜ",
+    "en": "Oh, right. If you're looking for companions, there are a couple over there who might suit you."
+  },
+  {
+    "id": "section/917009/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/39/msg_text",
+    "ja": "ちょうどいい奴？",
+    "en": "Who?"
+  },
+  {
+    "id": "section/917009/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/4/msg_text",
+    "ja": "酒を浴びるように飲みたいとか、俺の\n知ってるユリウスなら冗談でも言わないだろ",
+    "en": "The Julius I know wouldn't say he wanted to drink himself stupid, even as a joke."
+  },
+  {
+    "id": "section/917009/line/40/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/917009/line/40/msg_text",
+    "ja": "ああ、お前らくらいの歳で、姉妹できてる\n客がいるんだ。奥のテーブルにいたっけな",
+    "en": "Couple of sisters about your age. Think they were at a table in the back."
+  },
+  {
+    "id": "section/917009/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/41/msg_text",
+    "ja": "姉妹？　それってまさか――。",
+    "en": "Sisters? It couldn't be..."
+  },
+  {
+    "id": "section/917009/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/42/msg_text",
+    "ja": "よし、いこうぜ、エミリアたん！",
+    "en": "All right, come on, Emilia-tan!"
+  },
+  {
+    "id": "section/917009/line/43/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917009/line/43/msg_text",
+    "ja": "どうしたのスバル。\n仲間になってくれる人、見つかりそう？",
+    "en": "What's the matter, Subaru? Do you think we've found someone to join us?"
+  },
+  {
+    "id": "section/917009/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/44/msg_text",
+    "ja": "ああ、俺の考えてることが正しければな",
+    "en": "Yeah, if I'm right about this."
+  },
+  {
+    "id": "section/917009/line/45/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917009/line/45/msg_text",
+    "ja": "エミリア様！　それにスバルくんも！",
+    "en": "Lady Emilia! And Subaru, too!"
+  },
+  {
+    "id": "section/917009/line/46/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917009/line/46/msg_text",
+    "ja": "エミリア様、お待ちしておりました",
+    "en": "We've been waiting for you, Lady Emilia."
+  },
+  {
+    "id": "section/917009/line/47/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917009/line/47/msg_text",
+    "ja": "ラム！　レム！　そっか！\nスバルが言ってたのは二人のことだったのね",
+    "en": "Ram! Rem! Oh, that's who you meant, Subaru!"
+  },
+  {
+    "id": "section/917009/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/48/msg_text",
+    "ja": "まあ、ここにきて姉妹で\n俺たちと同じくらいの歳っていったらな",
+    "en": "Well, at this point, sisters about our age could only mean you two."
+  },
+  {
+    "id": "section/917009/line/49/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917009/line/49/msg_text",
+    "ja": "ラムとレムはここで仲間を探しているの？",
+    "en": "Are you looking for party members here too?"
+  },
+  {
+    "id": "section/917009/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/5/msg_text",
+    "ja": "もしかして、遊び人の職業に\n言動が引っ張られるとか、\nそういうのがあるんじゃないだろうな",
+    "en": "What if being a Gadabout makes him talk and act that way? That can't be a thing, can it?"
+  },
+  {
+    "id": "section/917009/line/50/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917009/line/50/msg_text",
+    "ja": "はい。魔王を倒すに足る勇者が現れた時。\n力を貸すよう\nロズワール様に命じられていましたので",
+    "en": "Yes. Lord Roswaal told us to lend our strength to any Hero capable of defeating the Demon King."
+  },
+  {
+    "id": "section/917009/line/51/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917009/line/51/msg_text",
+    "ja": "そうなんだ。\nじゃあ、私を待っててくれたのは………",
+    "en": "Oh, I see. So the reason you were waiting for me..."
+  },
+  {
+    "id": "section/917009/line/52/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917009/line/52/msg_text",
+    "ja": "はい、エミリア様であれば魔王を倒せる力を\n持っていると、ラムは考えています",
+    "en": "Yes. Ram believes you have the strength to defeat the Demon King, Lady Emilia."
+  },
+  {
+    "id": "section/917009/line/53/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917009/line/53/msg_text",
+    "ja": "余計なバルスがついていますが",
+    "en": "Though you do come with an extraneous Barusu."
+  },
+  {
+    "id": "section/917009/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/54/msg_text",
+    "ja": "余計なバルスってのは余計だろ！",
+    "en": "Calling me extraneous was extraneous!"
+  },
+  {
+    "id": "section/917009/line/55/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917009/line/55/msg_text",
+    "ja": "エミリア様、もしよければ姉様とレムを\n一緒に連れていってもらえませんか？",
+    "en": "Lady Emilia, if you'd have us, may my sister and I come along with you?"
+  },
+  {
+    "id": "section/917009/line/56/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917009/line/56/msg_text",
+    "ja": "ええ。私たちも仲間を探していたところ\nなの。二人が力を貸してくれるなら心強いわ",
+    "en": "Of course. We've been looking for allies ourselves. I would feel much better with your help."
+  },
+  {
+    "id": "section/917009/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/57/msg_text",
+    "ja": "ああ。二人共、よろしく頼むぜ",
+    "en": "Yeah. We're counting on you both."
+  },
+  {
+    "id": "section/917009/line/58/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917009/line/58/msg_text",
+    "ja": "はい、スバルくんのお役に立ってみせます！",
+    "en": "Yes! I'll make myself useful to you, Subaru!"
+  },
+  {
+    "id": "section/917009/line/59/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917009/line/59/msg_text",
+    "ja": "エミリア様は見た目通りの勇者で、\nバルスは見た目通りの遊び人ね",
+    "en": "Lady Emilia looks every bit the Hero, and Barusu looks every bit the Gadabout."
+  },
+  {
+    "id": "section/917009/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/6/msg_text",
+    "ja": "だとしたら俺も、遊び人みたいに金だの\n一発ギャグだの言い出すようになるのか？\nもはや職業ってより呪いじゃねぇか！",
+    "en": "Am I going to start begging for money and telling bad jokes too? That's a curse, not a class!"
+  },
+  {
+    "id": "section/917009/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/60/msg_text",
+    "ja": "ああ……そうだけど\nそういう二人の職業はなんなんだ？",
+    "en": "Yeah... I guess I do. What classes are you two, then?"
+  },
+  {
+    "id": "section/917009/line/61/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917009/line/61/msg_text",
+    "ja": "ラムは踊り子よ",
+    "en": "Ram is a Dancer."
+  },
+  {
+    "id": "section/917009/line/62/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917009/line/62/msg_text",
+    "ja": "レムは僧侶です",
+    "en": "And Rem is a Priest."
+  },
+  {
+    "id": "section/917009/line/63/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917009/line/63/msg_text",
+    "ja": "そういえば聞いたことある！\n踊らずのラム、癒やさずのレムって\n二人のことだったのね！",
+    "en": "Oh, I've heard of you! They call you Ram Who Never Dances and Rem Who Never Heals!"
+  },
+  {
+    "id": "section/917009/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/64/msg_text",
+    "ja": "踊り子と僧侶なのに！？",
+    "en": "Even though they're a Dancer and a Priest?!"
+  },
+  {
+    "id": "section/917009/line/65/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917009/line/65/msg_text",
+    "ja": "誤解しないでください、スバルくん。\nそう呼ぶ方たちもいらっしゃいますけど、\nレムはちゃんと治療もできます！",
+    "en": "Don't get the wrong idea, Subaru. Some people call us that, but Rem can heal as well!"
+  },
+  {
+    "id": "section/917009/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/66/msg_text",
+    "ja": "も？",
+    "en": "As well?"
+  },
+  {
+    "id": "section/917009/line/67/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917009/line/67/msg_text",
+    "ja": "レムは殴って治療もできる僧侶なのよ",
+    "en": "Rem is a Priest who punches people and heals them too."
+  },
+  {
+    "id": "section/917009/line/68/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917009/line/68/msg_text",
+    "ja": "はい！\n僧侶としての仕事はもちろんのこと――",
+    "en": "Yes! Of course I can do all the things a Priest should..."
+  },
+  {
+    "id": "section/917009/line/69/msg_text",
+    "ja": "レムは持っていた包帯を拳に巻き始める。",
+    "en": "Rem begins winding her bandages around her fists."
+  },
+  {
+    "id": "section/917009/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/7/msg_text",
+    "ja": "……エミリアたんも勇者になって\n何か影響出てたりすんのかな",
+    "en": "...Maybe being a Hero is affecting Emilia-tan somehow, too."
+  },
+  {
+    "id": "section/917009/line/70/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917009/line/70/msg_text",
+    "ja": "このようにして、\n敵を倒すこともできるんですよ！",
+    "en": "And I can take down enemies like this!"
+  },
+  {
+    "id": "section/917009/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/71/msg_text",
+    "ja": "包帯ってそういう使い方じゃねぇから！",
+    "en": "That's not what bandages are for!"
+  },
+  {
+    "id": "section/917009/line/72/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917009/line/72/msg_text",
+    "ja": "スバルくん、傷ついた時は言ってください。\nすぐに楽にして差し上げます！",
+    "en": "If you get hurt, just tell me, Subaru. I'll put you out of your misery in no time!"
+  },
+  {
+    "id": "section/917009/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/73/msg_text",
+    "ja": "意味が違って聞こえるぞ！？",
+    "en": "That doesn't sound like what you mean!"
+  },
+  {
+    "id": "section/917009/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/74/msg_text",
+    "ja": "――で、ラムの方は？",
+    "en": "...And what about Ram?"
+  },
+  {
+    "id": "section/917009/line/75/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917009/line/75/msg_text",
+    "ja": "さっき言った通り踊り子よ",
+    "en": "As I said, I'm a Dancer."
+  },
+  {
+    "id": "section/917009/line/76/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917009/line/76/msg_text",
+    "ja": "姉様は踊らないんですよ",
+    "en": "My sister doesn't dance, though."
+  },
+  {
+    "id": "section/917009/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/77/msg_text",
+    "ja": "踊り子なのに？",
+    "en": "Even though she's a Dancer?"
+  },
+  {
+    "id": "section/917009/line/78/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917009/line/78/msg_text",
+    "ja": "そこらの踊り子と同じ尺度で測らないで。\nラムは踊らずとも仕事ができるわ",
+    "en": "Don't judge Ram by the same standard as some ordinary Dancer. I can do my job without dancing."
+  },
+  {
+    "id": "section/917009/line/79/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917009/line/79/msg_text",
+    "ja": "そういうバルスこそ、遊び人なんて職業で\nちゃんと仕事はできるの？",
+    "en": "And what about you, Barusu? Can you do any good as a Gadabout?"
+  },
+  {
+    "id": "section/917009/line/79/option/0/msg_quote",
+    "ja": "もちろん。\n遊び人だからこそできることがあるはずだ",
+    "en": "Of course. There must be things only a Gadabout can do."
+  },
+  {
+    "id": "section/917009/line/79/option/0/msg_quote_subject",
+    "ja": "強がる",
+    "en": "Put on a brave face"
+  },
+  {
+    "id": "section/917009/line/79/option/1/msg_quote",
+    "ja": "それは……今後の俺の活躍に期待しててくれ",
+    "en": "Well... Just wait and see what I do in the future."
+  },
+  {
+    "id": "section/917009/line/79/option/1/msg_quote_subject",
+    "ja": "濁す",
+    "en": "Skirt the question"
+  },
+  {
+    "id": "section/917009/line/8/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917009/line/8/msg_text",
+    "ja": "――？\nどうしたの、スバル？",
+    "en": "...Hm? What's the matter, Subaru?"
+  },
+  {
+    "id": "section/917009/line/80/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917009/line/80/msg_text",
+    "ja": "例えば？",
+    "en": "For instance?"
+  },
+  {
+    "id": "section/917009/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/81/msg_text",
+    "ja": "なんか宝くじが当たりやすいとか、\nそういうのがあるはずなんだよ",
+    "en": "I've got to be better at winning a lottery or something like that."
+  },
+  {
+    "id": "section/917009/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/82/msg_text",
+    "ja": "あとはそうだな、\n奇行で相手の目線を釘付けにするとか",
+    "en": "And let's see... I can get people's attention by doing something ridiculous."
+  },
+  {
+    "id": "section/917009/line/83/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917009/line/83/msg_text",
+    "ja": "役に立ちそうもないわね。\n帰りなさい、バルス",
+    "en": "That hardly sounds useful. Go home, Barusu."
+  },
+  {
+    "id": "section/917009/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/84/msg_text",
+    "ja": "まだ冒険も始まってねぇよ！",
+    "en": "The adventure hasn't even started yet!"
+  },
+  {
+    "id": "section/917009/line/85/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917009/line/85/msg_text",
+    "ja": "うん。\nこのみんなならうまくやっていけそう",
+    "en": "Mm-hm. I think the four of us will do well together."
+  },
+  {
+    "id": "section/917009/line/86/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917009/line/86/msg_text",
+    "ja": "一緒に力を合わせて頑張りましょうね！",
+    "en": "Let's all give it our best and help each other!"
+  },
+  {
+    "id": "section/917009/line/87/msg_character",
+    "ja": "ラムレム",
+    "en": "Ram & Rem"
+  },
+  {
+    "id": "section/917009/line/87/msg_text",
+    "ja": "はい！",
+    "en": "Yes!"
+  },
+  {
+    "id": "section/917009/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/88/msg_text",
+    "ja": "ホントにそうかなあ！？\n主に俺のせいで不安になってきた！",
+    "en": "Are you sure about that?! I'm starting to worry, mostly about me!"
+  },
+  {
+    "id": "section/917009/line/89/msg_text",
+    "ja": "こうして勇者エミリアと冒険を共にする\n仲間が集った。",
+    "en": "And so Hero Emilia gathered the companions who would share her adventure."
+  },
+  {
+    "id": "section/917009/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917009/line/9/msg_text",
+    "ja": "いやなんかエミリアたん。\nいつも以上に凛々しくて可愛いなって",
+    "en": "Oh, I just thought you looked even more gallant and cute than usual, Emilia-tan."
+  },
+  {
+    "id": "section/917009/line/90/msg_text",
+    "ja": "勇者一行は王都を出発し、\n魔王退治の旅が幕を開けたのだった。",
+    "en": "The Hero and her party set out from the capital. Their quest to defeat the Demon King had begun."
+  },
+  {
+    "id": "section/917009/name",
+    "ja": "第3話 集いし仲間たち 一部フルボイス",
+    "en": "Episode 3: The Party Assembles (Partially Voiced)"
+  },
+  {
+    "id": "section/917009/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/917009/summary",
+    "ja": "第3話 集いし仲間たち 一部フルボイス",
+    "en": "Episode 3: The Party Assembles (Partially Voiced)"
+  }
+]

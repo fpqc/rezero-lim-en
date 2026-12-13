@@ -1,0 +1,37 @@
+[
+  {
+    "id": "keys/103101/how",
+    "ja": "魅力 40以上で選択可能",
+    "en": "This choice requires at least 40 Charm"
+  },
+  {
+    "id": "section/1041/name",
+    "ja": "第10話",
+    "en": "Episode 10"
+  },
+  {
+    "id": "section/1041/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/1041/summary",
+    "ja": "あっさりとチンピラ三人組を追い払った、\n赤髪の騎士ラインハルトに、スバルが丁重に感謝を\n伝えると……",
+    "en": "The red-haired knight Reinhard drives off the three thugs with ease. Subaru offers him his most formal thanks…"
+  },
+  {
+    "id": "sections/1041/all/0/text",
+    "ja": "本編  第9話[♪]を「本編」でクリアする",
+    "en": "Clear Episode 9[♪] on the Main Story route"
+  },
+  {
+    "id": "sections/1041/challenges/0/text",
+    "ja": "魅力40pt以上でクリアする ※記憶結晶が必要",
+    "en": "Clear with at least 40 Charm points (Memory Crystals required)"
+  },
+  {
+    "id": "sections/1041/challenges/1/text",
+    "ja": "合計100pt以上でクリアする ※記憶結晶が必要",
+    "en": "Clear with at least 100 total points (Memory Crystals required)"
+  }
+]

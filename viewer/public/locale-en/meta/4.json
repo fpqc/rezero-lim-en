@@ -1,0 +1,1934 @@
+{
+  "data/index.json": {
+    "4": {
+      "name": [
+        "第3章前編 失墜と迷走の王都",
+        "Chapter 3, Part 1: Disgrace and Disarray in the Capital"
+      ],
+      "title": [
+        "第3章前編",
+        "Chapter 3, Part 1"
+      ],
+      "sections": {
+        "0": {
+          "name": [
+            "第1話[♪]",
+            "Episode 1[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "アーラム村の朝[♪]",
+                "Morning in Arlam Village[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "王都からの使い[♪]",
+                "An Envoy from the Capital[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "王都にいこう",
+                "Let's Go to the Capital"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "平穏を取り戻したアーラム村。スバルは\n村人たちを元気づけるべく、ラジオ体操の\n普及に励んでいた。その帰り道……",
+            "Peace has returned to Arlam Village. Subaru is getting the villagers into radio calisthenics to lift their spirits. On his way home..."
+          ]
+        },
+        "1": {
+          "name": [
+            "第2話[♪]",
+            "Episode 2[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "3": {
+              "name": [
+                "大人しくお留守番[♪]",
+                "Staying Put[♪]"
+              ],
+              "route": [
+                "IFルート：共通",
+                "IF Route: Common"
+              ]
+            },
+            "0": {
+              "name": [
+                "王都、再び[♪]",
+                "Back in the Capital[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "リンガ色の少女[♪]",
+                "The Girl in Appa Red[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "4": {
+              "name": [
+                "前奏曲（プレリュード）",
+                "Prelude"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            },
+            "2": {
+              "name": [
+                "いよいよ明日は[♪]",
+                "Tomorrow at Last[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "二日後、ロズワール邸を離れ、王都に\n到着したスバル。スバルはエミリアと、\n王都で世話になった関係者を訪ねて回ることに。",
+            "Two days later, Subaru leaves Roswaal Manor and reaches the capital. He and Emilia set out to visit the people who helped him there."
+          ]
+        },
+        "2": {
+          "name": [
+            "第3話[♪]",
+            "Episode 3[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "王城への道のり[♪]",
+                "The Road to the Castle[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "玉座の間[♪]",
+                "The Throne Room[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "王城へと向かうスバル。どうやって中に\n入るか悩む彼だったが……",
+            "Subaru sets off for the castle. He still has to figure out how to get inside..."
+          ]
+        },
+        "3": {
+          "name": [
+            "第4話[♪]",
+            "Episode 4[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "開幕式典[♪]",
+                "The Opening Ceremony[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "所信表明[♪]",
+                "The Candidates' Declarations[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "ついに王選は開始された。\n候補たちが集まる中、スバルは……",
+            "The Royal Selection has finally begun. As the candidates gather, Subaru..."
+          ]
+        },
+        "4": {
+          "name": [
+            "第5話[♪]",
+            "Episode 5[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "招かれざる者[♪]",
+                "The Uninvited[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "王候補たちの所信表明は、\nついにエミリアの番となるのだが……",
+            "At last, Emilia's turn comes to address the hall..."
+          ]
+        },
+        "5": {
+          "name": [
+            "第6話[♪]",
+            "Episode 6[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "もっと招かれざる者[♪]",
+                "An Even Less Welcome Guest[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "エミリアの見事な演説で、広間の空気は\n大きく変わった。だが、そんな空気を凍て\nつかせたのは、スバルの騎士宣言であった。",
+            "Emilia's speech changes the mood in the hall. Then Subaru declares himself her knight, and the air goes cold again."
+          ]
+        },
+        "6": {
+          "name": [
+            "第7話[♪]",
+            "Episode 7[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "木剣",
+                "Wooden Swords"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "衝突[♪]",
+                "The Falling-Out[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "エミリアに拒絶されて落ち込むスバル。\nそんな彼の元に、またユリウスが現れ……",
+            "Dejected after Emilia turns him away, Subaru finds Julius before him once more..."
+          ]
+        },
+        "7": {
+          "name": [
+            "第8話[♪]",
+            "Episode 8[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "クルシュ邸での日々[♪]",
+                "Days at Crusch's Estate[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "町での評判[♪]",
+                "What the Town Is Saying[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "クルシュ邸に居候するスバル。ゲートの\n治療を受けつつヴィルヘルムに剣の稽古を\nつけてもらうが、彼の心は荒れていた。",
+            "Subaru is staying at Crusch's estate for treatment on his Gate. Wilhelm is giving him sword lessons, but Subaru is still in turmoil."
+          ]
+        },
+        "8": {
+          "name": [
+            "第9話[♪]",
+            "Episode 9[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "クルシュとの対話[♪]",
+                "A Conversation with Crusch[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "報せ",
+                "News from the Manor"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "メイザース領へ",
+                "To the Mathers Domain"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "その晩、スバルとクルシュは二人きりで\n酒を酌み交わす……",
+            "That evening, Subaru and Crusch share a drink alone..."
+          ]
+        },
+        "9": {
+          "name": [
+            "第10話[♪]",
+            "Episode 10[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "レムからの手紙[♪]",
+                "A Letter from Rem[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "一人でメイザース領へ[♪]",
+                "Alone in the Mathers Domain[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "宿場町の宿で眠るスバル。\n彼が目を覚ますと……",
+            "Subaru sleeps at an inn in a village along the road. When he wakes..."
+          ]
+        },
+        "10": {
+          "name": [
+            "第11話[♪]",
+            "Episode 11[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "惨劇のあと[♪]",
+                "After the Tragedy[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "王都を離れ……[♪]",
+                "Leaving the Capital...[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "苦難の末に屋敷へと戻ったスバル。\nだがそこで彼が目にしたのは、\nあまりにも凄惨な光景であった。",
+            "After a difficult journey, Subaru finally reaches the manor. What he sees there is more gruesome than anything he'd imagined."
+          ]
+        },
+        "11": {
+          "name": [
+            "第12話[♪]",
+            "Episode 12[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "大罪司教[♪]",
+                "The Sin Archbishop[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "幽閉[♪]",
+                "Imprisoned[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "魔女教の大罪司教を名乗る男ペテルギウス。\nなぜか彼はスバルに興味を示す……",
+            "A man named Petelgeuse calls himself a Sin Archbishop of the Witch's Cult. For some reason, he seems interested in Subaru..."
+          ]
+        },
+        "12": {
+          "name": [
+            "第13話",
+            "Episode 13"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "交渉",
+                "Negotiations"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "帰ってきたスバルは、運命を変えるために、\nある交渉をしようと心に決める。\nその相手は……",
+            "Back in the capital, Subaru resolves to negotiate a deal that could change his fate. The person he means to approach is..."
+          ]
+        },
+        "13": {
+          "name": [
+            "第14話[♪]",
+            "Episode 14[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "救援候補[♪]",
+                "Who Might Help?[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "アナスタシア",
+                "Anastasia"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "クルシュに協力を断られたスバルは、他の\n心当たりを訪ねることにするのだが……",
+            "After Crusch turns down his request for help, Subaru decides to call on someone else..."
+          ]
+        },
+        "14": {
+          "name": [
+            "第15話",
+            "Episode 15"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "絶望の街道",
+                "The Road of Despair"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "スバルとレムはアナスタシアのつてで手に\n入れた竜車で、メイザース領へと向かう。\n何の援軍もないままに……",
+            "With the dragon carriage they obtained through Anastasia, Subaru and Rem head for the Mathers domain without reinforcements..."
+          ]
+        },
+        "15": {
+          "name": [
+            "第16話",
+            "Episode 16"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "霧",
+                "The Fog"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "まだ霧の中",
+                "Still in the Fog"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "突如、靄と共に現れた怪物が、平原一帯を\n霧の海に変え始めた",
+            "A monster appears without warning, bringing a haze that starts turning the plains into a sea of fog."
+          ]
+        },
+        "16": {
+          "name": [
+            "第17話[♪]",
+            "Episode 17[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "霧晴れて",
+                "The Fog Lifts"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "螺旋階段[♪]",
+                "The Spiral Staircase[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "醜態の果てに[♪]",
+                "At the End of His Disgrace[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "何もかも失い、街道にただ一人放り出さ\nれたスバル。そんな彼の前に……",
+            "Having lost everything, Subaru is left alone on the road. Then something approaches..."
+          ]
+        },
+        "17": {
+          "name": [
+            "第18話[♪]",
+            "Episode 18[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "パック[♪]",
+                "Puck[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "迷走[♪]",
+                "Losing His Way[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "選択[♪]",
+                "The Choice[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "スバルとエミリアの亡骸に、魔女教徒の\n手が迫る。だが、そこに現れたのは\nパックであった。",
+            "The Witch Cultists close in on Subaru and Emilia's body. Then Puck appears."
+          ]
+        },
+        "18": {
+          "name": [
+            "第19話[♪]",
+            "Episode 19[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "『ゼロから』[♪]",
+                "From Zero[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "全てを諦め逃げ出したいスバル。\nだが、彼の言葉を聞いたレムは――",
+            "Subaru wants to give up and run from everything. But when Rem hears him say it..."
+          ]
+        },
+        "19": {
+          "name": [
+            "第20話[♪]",
+            "Episode 20[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "配られたカード[♪]",
+                "The Hand You're Dealt[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "決戦前夜[♪]",
+                "The Eve of Battle[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "ゼロから始めようと心機一転のスバル。\n彼の最初の交渉相手は……",
+            "Ready to start from zero, Subaru makes his first proposal."
+          ]
+        },
+        "20": {
+          "name": [
+            "第21話[♪]",
+            "Episode 21[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "出陣[♪]",
+                "The March[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "白鯨攻略戦",
+                "The Hunt for the White Whale"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "クルシュ率いる軍勢は、\nついに白鯨を討つべく王都を発つ。",
+            "At last, the forces under Crusch leave the capital to hunt the White Whale."
+          ]
+        },
+        "21": {
+          "name": [
+            "第22話[♪]",
+            "Episode 22[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "圧倒[♪]",
+                "Overwhelming Force[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "ついに白鯨と、クルシュ率いる討伐隊との\n戦いが始まった……",
+            "At last, Crusch's expedition engages the White Whale in battle..."
+          ]
+        },
+        "22": {
+          "name": [
+            "第23話[♪]",
+            "Episode 23[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "消滅の霧[♪]",
+                "The Fog of Erasure[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "ヴィルヘルム[♪]",
+                "Wilhelm[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "白鯨の真の力に圧倒される討伐隊。\nあたり一面、霧に包まれる中、\nヴィルヘルムは過去を思い出す……",
+            "The White Whale's true power overwhelms the expedition. As fog swallows the plains, Wilhelm remembers the past..."
+          ]
+        },
+        "23": {
+          "name": [
+            "第24話[♪]",
+            "Episode 24[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "絶望[♪]",
+                "Despair[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "白鯨は三体いた。しかもヴィルヘルムは\n飲み込まれ、リカードも重傷。討伐隊の士気\nは打ち砕かれる……",
+            "There are three White Whales. With Wilhelm swallowed and Ricardo badly wounded, the expedition's morale is shattered."
+          ]
+        },
+        "24": {
+          "name": [
+            "第25話[♪]",
+            "Episode 25[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "絶望に抗う賭け[♪]",
+                "A Gamble Against Despair[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "夜明け[♪]",
+                "Dawn[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "ヴィルヘルムは助け出せたが、まだ戦況\nは不利のままだ。そんな中、スバルが気づい\nたこととは――",
+            "Wilhelm has been rescued, but the battle is still going against them. Then Subaru makes a discovery..."
+          ]
+        },
+        "25": {
+          "name": [
+            "第3話",
+            "Episode 3"
+          ],
+          "route": [
+            "IFルート：共通",
+            "IF Route: Common"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "エミリアの帰館",
+                "Emilia Comes Back"
+              ],
+              "route": [
+                "IFルート：共通",
+                "IF Route: Common"
+              ]
+            }
+          },
+          "summary": [
+            "迎賓館へと帰ってきたエミリア。だが彼女は\n元気をなくしており、スバルは励ますために\n何かをしなければと考える。",
+            "Emilia comes back to the guesthouse in low spirits. Subaru looks for something he can do to cheer her up."
+          ]
+        },
+        "26": {
+          "name": [
+            "第4話[♪]",
+            "Episode 4[♪]"
+          ],
+          "route": [
+            "IFルート：共通",
+            "IF Route: Common"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "スバル薔薇色の日々[♪]",
+                "Subaru's Rosy Days[♪]"
+              ],
+              "route": [
+                "IFルート：共通",
+                "IF Route: Common"
+              ]
+            },
+            "1": {
+              "name": [
+                "薔薇色の日々、延長戦",
+                "A Few More Rosy Days"
+              ],
+              "route": [
+                "IFルート：共通",
+                "IF Route: Common"
+              ]
+            },
+            "2": {
+              "name": [
+                "意外な再会[♪]",
+                "An Unexpected Reunion[♪]"
+              ],
+              "route": [
+                "IFルート：プリシラ",
+                "IF Route: Priscilla"
+              ]
+            },
+            "3": {
+              "name": [
+                "路地裏より愛をこめて",
+                "From the Back Alley with Love"
+              ],
+              "route": [
+                "IFルート：ミミ",
+                "IF Route: Mimi"
+              ]
+            },
+            "4": {
+              "name": [
+                "事件発生！",
+                "Trouble at the Manor!"
+              ],
+              "route": [
+                "IFルート：ラインハルト",
+                "IF Route: Reinhard"
+              ]
+            }
+          },
+          "summary": [
+            "エミリアを元気づけることに成功した\nスバル。浮かれた日々が始まるが……",
+            "Subaru manages to cheer Emilia up, and his rosy days begin..."
+          ]
+        },
+        "27": {
+          "name": [
+            "第5話",
+            "Episode 5"
+          ],
+          "route": [
+            "IFルート：プリシラ",
+            "IF Route: Priscilla"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "王都散策",
+                "A Stroll Through the Capital"
+              ],
+              "route": [
+                "IFルート：プリシラ",
+                "IF Route: Priscilla"
+              ]
+            },
+            "1": {
+              "name": [
+                "宴へのいざない",
+                "An Invitation to the Banquet"
+              ],
+              "route": [
+                "IFルート：プリシラ",
+                "IF Route: Priscilla"
+              ]
+            }
+          },
+          "summary": [
+            "プリシラの暇潰しに付き合わされる\nことになったスバルは、貴族街を離れて\n商い通りへとやってきた。",
+            "Press-ganged into entertaining Priscilla, Subaru leads her out of the nobles’ quarter and into the shopping district."
+          ]
+        },
+        "28": {
+          "name": [
+            "第6話[♪]",
+            "Episode 6[♪]"
+          ],
+          "route": [
+            "IFルート：プリシラ",
+            "IF Route: Priscilla"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "リッチパーティ[♪]",
+                "A Lavish Ball[♪]"
+              ],
+              "route": [
+                "IFルート：プリシラ",
+                "IF Route: Priscilla"
+              ]
+            },
+            "1": {
+              "name": [
+                "帰宅[♪]",
+                "Coming Home[♪]"
+              ],
+              "route": [
+                "IFルート：プリシラ",
+                "IF Route: Priscilla"
+              ]
+            }
+          },
+          "summary": [
+            "まだ解放してもらえぬスバル。パーティ\nドレスに着替えたプリシラは、なおも彼を\n連れ回す。次の行き先は……",
+            "Priscilla won’t let Subaru go. Now dressed for a party, she drags him along to her next destination..."
+          ]
+        },
+        "29": {
+          "name": [
+            "第5話",
+            "Episode 5"
+          ],
+          "route": [
+            "IFルート：ミミ",
+            "IF Route: Mimi"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ダークネス・ゾーン",
+                "Darkness Zone"
+              ],
+              "route": [
+                "IFルート：ミミ",
+                "IF Route: Mimi"
+              ]
+            }
+          },
+          "summary": [
+            "ミミと共に、男たちを追うスバル。奴ら\nの目的は……",
+            "Subaru and Mimi give chase. What were those men after...?"
+          ]
+        },
+        "30": {
+          "name": [
+            "第6話[♪]",
+            "Episode 6[♪]"
+          ],
+          "route": [
+            "IFルート：ミミ",
+            "IF Route: Mimi"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "カララギの使者[♪]",
+                "An Envoy from Kararagi[♪]"
+              ],
+              "route": [
+                "IFルート：ミミ",
+                "IF Route: Mimi"
+              ]
+            }
+          },
+          "summary": [
+            "誘拐団は退治したものの、無理してシャ\nマクを使ったことで倒れてしまったスバル。\nそんな彼の前に現れたのは……",
+            "The kidnappers are beaten, but forcing himself to cast Shamak makes Subaru collapse. Then someone comes along..."
+          ]
+        },
+        "31": {
+          "name": [
+            "第5話",
+            "Episode 5"
+          ],
+          "route": [
+            "IFルート：ラインハルト",
+            "IF Route: Reinhard"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "『剣聖』ふたたび ",
+                "The Sword Saint Returns"
+              ],
+              "route": [
+                "IFルート：ラインハルト",
+                "IF Route: Reinhard"
+              ]
+            }
+          },
+          "summary": [
+            "エミリアたちを助ける方法を考えるスバル。\nそこで思い出したのは、『剣聖』ラインハルト。\n二人は彼の屋敷を訪ねるが……",
+            "Wondering how to help Emilia, Subaru thinks of Reinhard, the Sword Saint. He and Rem visit Reinhard’s estate, but..."
+          ]
+        },
+        "32": {
+          "name": [
+            "第6話",
+            "Episode 6"
+          ],
+          "route": [
+            "IFルート：ラインハルト",
+            "IF Route: Reinhard"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "再来のメイザース領",
+                "Return to the Mathers Domain"
+              ],
+              "route": [
+                "IFルート：ラインハルト",
+                "IF Route: Reinhard"
+              ]
+            }
+          },
+          "summary": [
+            "ラインハルトの小脇に抱えられ、\nメイザース領へ入ったスバルとレム。\nそこで待っていたのは……",
+            "Tucked under Reinhard’s arms, Subaru and Rem enter the Mathers domain. What awaits them there...?"
+          ]
+        },
+        "33": {
+          "name": [
+            "第7話",
+            "Episode 7"
+          ],
+          "route": [
+            "IFルート：ラインハルト",
+            "IF Route: Reinhard"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ラインハルトの勝利",
+                "Reinhard’s Victory"
+              ],
+              "route": [
+                "IFルート：ラインハルト",
+                "IF Route: Reinhard"
+              ]
+            }
+          },
+          "summary": [
+            "ラインハルトとペテルギウス、一対一の\n戦いは決着した。一方、スバルとレムを\n襲っていた魔女教徒たちも……",
+            "The duel between Reinhard and Petelgeuse is over. Meanwhile, the Witch Cultists attacking Subaru and Rem..."
+          ]
+        },
+        "34": {
+          "name": [
+            "第3話",
+            "Episode 3"
+          ],
+          "route": [
+            "IFルート：フェルト",
+            "IF Route: Felt"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "二重奏",
+                "Duet"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            }
+          },
+          "summary": [
+            "ロム爺の一件で結局、式典には\n関与できなかったスバル。\n翌日の午前中、街を歩いていると……",
+            "The incident with Old Man Rom meant Subaru never made it to the ceremony. The next morning, while walking through town..."
+          ]
+        },
+        "35": {
+          "name": [
+            "第4話",
+            "Episode 4"
+          ],
+          "route": [
+            "IFルート：フェルト",
+            "IF Route: Felt"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "三重奏",
+                "Trio"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            }
+          },
+          "summary": [
+            "無事にフェルトを逃がすことに成功した\nスバルとロム爺。しかしその行く手には……",
+            "Subaru and Old Man Rom manage to get Felt out safely. But someone is in their path..."
+          ]
+        },
+        "36": {
+          "name": [
+            "第5話",
+            "Episode 5"
+          ],
+          "route": [
+            "IFルート：フェルト",
+            "IF Route: Felt"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "狂想曲",
+                "Rhapsody"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            }
+          },
+          "summary": [
+            "裏通りで不審な男たちから、テロの計画を\n盗み聞きしたスバルたち。彼らを捕らえようと\nしたが、逆に捕まってしまい……",
+            "Subaru and the others overhear a group of suspicious men planning an attack. When they try to apprehend them, they find themselves taken prisoner instead..."
+          ]
+        },
+        "37": {
+          "name": [
+            "第6話",
+            "Episode 6"
+          ],
+          "route": [
+            "IFルート：フェルト",
+            "IF Route: Felt"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "フィナーレ",
+                "Finale"
+              ],
+              "route": [
+                "IFルート：フェルト",
+                "IF Route: Felt"
+              ]
+            }
+          },
+          "summary": [
+            "ラインハルトの活躍でテロリストたちを倒し、\n計画の阻止にも成功した。\nだが、フェルトは何故か浮かない顔で……",
+            "Thanks to Reinhard, the gang is beaten and its plan foiled. But for some reason, Felt still looks troubled..."
+          ]
+        }
+      }
+    }
+  },
+  "data/progression.json": {
+    "chapters": {
+      "4": {
+        "all": {
+          "0": {
+            "text": [
+              "メインクエスト「3-27」をクリアする",
+              "Complete Main Quest 3-27"
+            ]
+          }
+        }
+      }
+    },
+    "keys": {
+      "105501": {
+        "how": [
+          "リゼロスメダル交換所で鍵入手",
+          "Obtain the key at the Lost in Memories Medal Exchange"
+        ],
+        "name": [
+          "第3章前編 「大人しくお留守番[♪]」の鍵",
+          "Chapter 3, Part 1: Key to \"Staying Put[♪]\""
+        ]
+      },
+      "105902": {
+        "how": [
+          "リゼロスメダル交換所で鍵入手",
+          "Get the key from the Lost in Memories Medal Exchange."
+        ],
+        "name": [
+          "第3章前編 「路地裏より愛をこめて」の鍵",
+          "Chapter 3, Part 1 — From the Back Alley with Love Key"
+        ]
+      },
+      "106301": {
+        "challenge": {
+          "text": [
+            "エミリアと竜車に乗る",
+            "Ride a dragon carriage with Emilia."
+          ]
+        },
+        "how": [
+          "第3章後編 本編 第13話 チャレンジ 「エミリアと馬車に乗る」をクリアで鍵入手",
+          "Clear the “Ride a carriage with Emilia” challenge in Chapter 3, Part 2, Main Story, Episode 13 to get the key."
+        ],
+        "name": [
+          "第3章前編 「事件発生！」の鍵",
+          "Chapter 3, Part 1 — Trouble at the Manor! Key"
+        ]
+      },
+      "108301": {
+        "how": [
+          "リゼロスメダル交換所で鍵入手",
+          "Obtain the key at the Lost in Memories Medal Exchange"
+        ],
+        "name": [
+          "第3章前編 「前奏曲（プレリュード）」の鍵",
+          "Chapter 3, Part 1: Key to \"Prelude\""
+        ]
+      }
+    },
+    "sections": {
+      "4011": {
+        "challenges": {
+          "0": {
+            "text": [
+              "魅力250pt以上でクリアする",
+              "Complete with at least 250 Charm"
+            ]
+          }
+        }
+      },
+      "4012": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第1話[♪]をクリアする",
+              "Complete Main Story Episode 1[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "アルの発言であることに気づく",
+              "Recognize that Al is the one who spoke"
+            ]
+          },
+          "1": {
+            "text": [
+              "ノリ35pt以上でクリアする",
+              "Clear with at least 35 Enthusiasm points"
+            ]
+          },
+          "2": {
+            "text": [
+              "魅力220pt以上でクリアする ※記憶結晶が必要",
+              "Complete with at least 220 Charm. Requires a Memory Crystal."
+            ]
+          }
+        }
+      },
+      "4013": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第2話[♪]の本編ルートをクリアする",
+              "Complete the main route of Main Story Episode 2[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "知識350pt以上でクリアする",
+              "Complete with at least 350 Knowledge"
+            ]
+          }
+        }
+      },
+      "4021": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第3話[♪]をクリアする",
+              "Complete Main Story Episode 3[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "知識400pt以上でクリアする",
+              "Complete with at least 400 Knowledge"
+            ]
+          }
+        }
+      },
+      "4022": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第4話[♪]をクリアする",
+              "Complete Main Story Episode 4[♪]"
+            ]
+          }
+        }
+      },
+      "4023": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第5話[♪]をクリアする",
+              "Complete Main Story Episode 5[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "合計450pt以上でクリアする",
+              "Complete with a total of at least 450 points"
+            ]
+          }
+        }
+      },
+      "4024": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第6話[♪]をクリアする",
+              "Complete Main Story Episode 6[♪]"
+            ]
+          }
+        }
+      },
+      "4031": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第7話[♪]をクリアする",
+              "Complete Main Story Episode 7[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "ユリウスが受けた処分を聞く",
+              "Find out how Julius was disciplined"
+            ]
+          }
+        }
+      },
+      "4032": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第8話[♪]をクリアする",
+              "Complete Main Story Episode 8[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "合計150pt以上でクリアする ※記憶結晶が必要",
+              "Complete with a total of at least 150 points. Requires a Memory Crystal."
+            ]
+          }
+        }
+      },
+      "4033": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第9話[♪]をクリアする",
+              "Complete Main Story Episode 9[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "地竜に振り落とされずに竜車を降りる",
+              "Leave the carriage without being thrown off by the ground dragon"
+            ]
+          }
+        }
+      },
+      "4041": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第10話[♪]をクリアする",
+              "Complete Main Story Episode 10[♪]"
+            ]
+          }
+        }
+      },
+      "4042": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第11話[♪]をクリアする",
+              "Complete Main Story Episode 11[♪]"
+            ]
+          }
+        }
+      },
+      "4051": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第12話[♪]をクリアする",
+              "Complete Main Story Episode 12[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "合計460pt以上でクリアする ※記憶結晶が必要",
+              "Complete with a total of at least 460 points. Requires a Memory Crystal."
+            ]
+          }
+        }
+      },
+      "4052": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第13話をクリアする",
+              "Complete Main Story Episode 13"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "ノリ350pt以上でクリアする",
+              "Complete with at least 350 Enthusiasm"
+            ]
+          }
+        }
+      },
+      "4053": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第14話[♪]をクリアする",
+              "Complete Main Story Episode 14[♪]"
+            ]
+          }
+        }
+      },
+      "4061": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第15話をクリアする",
+              "Complete Main Story Episode 15"
+            ]
+          }
+        }
+      },
+      "4062": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第16話をクリアする",
+              "Complete Main Story Episode 16"
+            ]
+          }
+        }
+      },
+      "4071": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第17話[♪]をクリアする",
+              "Complete Main Story Episode 17[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "止血される",
+              "Have Puck stop the bleeding"
+            ]
+          }
+        }
+      },
+      "4072": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第18話[♪]をクリアする",
+              "Complete Main Story Episode 18[♪]"
+            ]
+          }
+        }
+      },
+      "4081": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第19話[♪]をクリアする",
+              "Complete Main Story Episode 19[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "合計200pt以上でクリアする ※記憶結晶が必要",
+              "Complete with a total of at least 200 points. Requires a Memory Crystal."
+            ]
+          }
+        }
+      },
+      "4082": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第20話[♪]をクリアする",
+              "Complete Main Story Episode 20[♪]"
+            ]
+          }
+        }
+      },
+      "4091": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第21話[♪]をクリアする",
+              "Complete Main Story Episode 21[♪]"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "合計150pt以上でクリアする ※記憶結晶が必要",
+              "Complete with a total of at least 150 points. Requires a Memory Crystal."
+            ]
+          }
+        }
+      },
+      "4092": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第22話[♪]をクリアする",
+              "Complete Main Story Episode 22[♪]"
+            ]
+          }
+        }
+      },
+      "4101": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第23話[♪]をクリアする",
+              "Complete Main Story Episode 23[♪]"
+            ]
+          }
+        }
+      },
+      "4102": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第24話[♪]をクリアする",
+              "Complete Main Story Episode 24[♪]"
+            ]
+          }
+        }
+      },
+      "4111": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第2話[♪]を「IFルート：共通」でクリアする",
+              "Complete Main Story Episode 2[♪] on the common IF route"
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "扉越しに会話をする",
+              "Speak to Emilia through the door"
+            ]
+          }
+        }
+      },
+      "4112": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：共通  第3話をクリアする",
+              "Clear Episode 3 of IF Route: Common."
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "プリシラの発言であることに気づく",
+              "Notice what Priscilla said."
+            ]
+          }
+        }
+      },
+      "4211": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：共通  第4話[♪]を「IFルート：プリシラ」でクリアする",
+              "Clear Episode 4[♪] of IF Route: Common via IF Route: Priscilla."
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "認識阻害ローブの効果を実感する",
+              "See the effects of the recognition-blocking robe firsthand."
+            ]
+          }
+        }
+      },
+      "4212": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：プリシラ  第5話をクリアする",
+              "Clear Episode 5 of IF Route: Priscilla."
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "無事に帰宅する",
+              "Make it home safely."
+            ]
+          }
+        }
+      },
+      "4311": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：共通  第4話[♪]を「IFルート：ミミ」でクリアする",
+              "Clear Episode 4[♪] of IF Route: Common via IF Route: Mimi."
+            ]
+          }
+        }
+      },
+      "4312": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：ミミ  第5話をクリアする",
+              "Clear Episode 5 of IF Route: Mimi."
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "王選候補者に褒められる",
+              "Earn praise from a royal candidate."
+            ]
+          },
+          "1": {
+            "text": [
+              "無事に帰宅する",
+              "Make it home safely."
+            ]
+          }
+        }
+      },
+      "4411": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：共通  第4話[♪]のIFルート：ラインハルトルートをクリアする",
+              "Clear Episode 4[♪] of IF Route: Common via IF Route: Reinhard."
+            ]
+          },
+          "1": {
+            "text": [
+              "第3章前編IFルート：ラインハルト第5話の鍵を所持\n期間限定イベントミッションで鍵入手(期間終了後は交換所で入手)",
+              "Own the key for Chapter 3, Part 1, IF Route: Reinhard, Episode 5. Get it from limited-time event missions, or from the exchange after the event."
+            ]
+          }
+        }
+      },
+      "4412": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：ラインハルト  第5話をクリアする",
+              "Clear Episode 5 of IF Route: Reinhard."
+            ]
+          }
+        }
+      },
+      "4413": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：ラインハルト  第6話をクリアする",
+              "Clear Episode 6 of IF Route: Reinhard."
+            ]
+          }
+        }
+      },
+      "4511": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第2話[♪]を「IFルート：フェルト」でクリアする",
+              "Clear Episode 2[♪] of the Main Story via IF Route: Felt."
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "ロム爺に「機を待て」と言われる",
+              "Have Old Man Rom tell you to wait for your moment."
+            ]
+          }
+        }
+      },
+      "4512": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：フェルト  第3話をクリアする",
+              "Clear Episode 3 of IF Route: Felt."
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "フェルトに「日和ってる」と言われる",
+              "Have Felt accuse you of chickening out."
+            ]
+          }
+        }
+      },
+      "4513": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：フェルト  第4話をクリアする",
+              "Clear Episode 4 of IF Route: Felt."
+            ]
+          }
+        }
+      },
+      "4514": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：フェルト  第5話をクリアする",
+              "Clear Episode 5 of IF Route: Felt."
+            ]
+          }
+        }
+      }
+    }
+  }
+}

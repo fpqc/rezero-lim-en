@@ -1,0 +1,397 @@
+[
+  {
+    "id": "ui/text.json/shop__age_attention",
+    "ja": "・13歳未満：5000円未満\n・13歳～19歳：20000円\n・20歳以上：制限なし",
+    "en": "Under 13: Less than 5,000 yen\nAges 13–19: 20,000 yen\nAge 20 and up: No limit"
+  },
+  {
+    "id": "ui/text.json/shop__age_attention_title",
+    "ja": "課金限度額（月間の購入限度額）",
+    "en": "Monthly Spending Limits"
+  },
+  {
+    "id": "ui/text.json/shop__age_ex",
+    "ja": "お客様の生年月を入力してください。",
+    "en": "Enter the year and month you were born."
+  },
+  {
+    "id": "ui/text.json/shop__age_input_done",
+    "ja": "ありがとうございます。\n年齢認証が完了しました。引き続き、\nゲームをお楽しみください。",
+    "en": "Thank you. Your age has been verified. Enjoy the game!"
+  },
+  {
+    "id": "ui/text.json/shop__age_input_ng",
+    "ja": "入力内容が不正です",
+    "en": "The information you entered is invalid."
+  },
+  {
+    "id": "ui/text.json/shop__age_month",
+    "ja": "月",
+    "en": "Month"
+  },
+  {
+    "id": "ui/text.json/shop__age_title",
+    "ja": "年齢認証",
+    "en": "Age Verification"
+  },
+  {
+    "id": "ui/text.json/shop__age_year",
+    "ja": "年",
+    "en": "Year"
+  },
+  {
+    "id": "ui/text.json/shop__button_buy",
+    "ja": "購入する",
+    "en": "Buy"
+  },
+  {
+    "id": "ui/text.json/shop__button_exchange",
+    "ja": "交換する",
+    "en": "Exchange"
+  },
+  {
+    "id": "ui/text.json/shop__button_need_item",
+    "ja": "必要アイテム",
+    "en": "Required Items"
+  },
+  {
+    "id": "ui/text.json/shop__buy",
+    "ja": "購入",
+    "en": "Buy"
+  },
+  {
+    "id": "ui/text.json/shop__buy_and_num",
+    "ja": "購入回数{0}/{1}",
+    "en": "Purchases {0}/{1}"
+  },
+  {
+    "id": "ui/text.json/shop__buy_at_normal_price",
+    "ja": "通常価格で購入",
+    "en": "Buy at Regular Price"
+  },
+  {
+    "id": "ui/text.json/shop__buy_dialog_disclaimer",
+    "ja": "オマケは、無償魔法石となります。\n魔法石の所持数は、ホーム画面 → MENU → 魔法石所持数 で確認できます。",
+    "en": "Bonus Magic Stones are free Magic Stones.\nTo see your balance, go to Home > Menu > Magic Stone Balance."
+  },
+  {
+    "id": "ui/text.json/shop__buy_dialog_item",
+    "ja": "商品名",
+    "en": "Product"
+  },
+  {
+    "id": "ui/text.json/shop__buy_dialog_law",
+    "ja": "特定商取引法に基づく表示",
+    "en": "Commercial Disclosures"
+  },
+  {
+    "id": "ui/text.json/shop__buy_dialog_open",
+    "ja": "開放する",
+    "en": "Unlock"
+  },
+  {
+    "id": "ui/text.json/shop__buy_dialog_period",
+    "ja": "期限",
+    "en": "Expires"
+  },
+  {
+    "id": "ui/text.json/shop__buy_dialog_price",
+    "ja": "価格",
+    "en": "Price"
+  },
+  {
+    "id": "ui/text.json/shop__buy_dialog_service_item_title_product",
+    "ja": "サービスアイテム",
+    "en": "Bonus Items"
+  },
+  {
+    "id": "ui/text.json/shop__buy_dialog_times",
+    "ja": "購入回数",
+    "en": "Purchases"
+  },
+  {
+    "id": "ui/text.json/shop__buy_dialog_times_num",
+    "ja": "{0}回/{1}回",
+    "en": "{0}/{1}"
+  },
+  {
+    "id": "ui/text.json/shop__buy_dialog_titem_ex",
+    "ja": "商品説明",
+    "en": "Description"
+  },
+  {
+    "id": "ui/text.json/shop__buy_dialog_title",
+    "ja": "購入確認",
+    "en": "Confirm Purchase"
+  },
+  {
+    "id": "ui/text.json/shop__buy_dialog_title_product",
+    "ja": "商品に含まれるアイテム",
+    "en": "Included Items"
+  },
+  {
+    "id": "ui/text.json/shop__caution_dialog_ex_ex_message",
+    "ja": "こちらの商品購入後にリゼロスパスを\n購入しても<color=#FF3471>割引（返品）はされません </color>",
+    "en": "If you buy the Lost in Memories Pass after this purchase, <color=#FF3471>you won't receive a discount or refund. </color>"
+  },
+  {
+    "id": "ui/text.json/shop__caution_dialog_ex_message",
+    "ja": "<color=#FF3471>リゼロスパスの有効期間中 </color>は\n特別価格で購入できます",
+    "en": "You can buy this at a special price <color=#FF3471>while your Lost in Memories Pass is active. </color>"
+  },
+  {
+    "id": "ui/text.json/shop__caution_dialog_message",
+    "ja": "リゼロスパスの\n有効期間外です",
+    "en": "Your Lost in Memories Pass is inactive."
+  },
+  {
+    "id": "ui/text.json/shop__done_message_buy",
+    "ja": "魔法石以外のアイテムは\nプレゼントボックスに送られます",
+    "en": "Items other than Magic Stones are sent to your Gift Box."
+  },
+  {
+    "id": "ui/text.json/shop__done_message_buy_title",
+    "ja": "購入が完了しました",
+    "en": "Purchase Complete"
+  },
+  {
+    "id": "ui/text.json/shop__done_message_err_buy",
+    "ja": "購入がキャンセルされました",
+    "en": "Your purchase was canceled."
+  },
+  {
+    "id": "ui/text.json/shop__done_message_err_buy_title",
+    "ja": "購入できません",
+    "en": "Purchase Unavailable"
+  },
+  {
+    "id": "ui/text.json/shop__done_message_err_item",
+    "ja": "{0}が不足しています",
+    "en": "You don't have enough {0}."
+  },
+  {
+    "id": "ui/text.json/shop__done_message_err_limit",
+    "ja": "交換期間が終了しました",
+    "en": "The exchange period has ended."
+  },
+  {
+    "id": "ui/text.json/shop__done_message_err_num",
+    "ja": "回数制限を超えています",
+    "en": "You have reached the limit."
+  },
+  {
+    "id": "ui/text.json/shop__done_message_exchange",
+    "ja": "交換しました\n交換品はプレゼントボックスに送りました",
+    "en": "Exchange complete. Your items were sent to your Gift Box."
+  },
+  {
+    "id": "ui/text.json/shop__done_message_exchange_chara",
+    "ja": "交換しました\n交換品はプレゼントボックスに送りました",
+    "en": "Exchange complete. Your items were sent to your Gift Box."
+  },
+  {
+    "id": "ui/text.json/shop__done_title_err_exchange",
+    "ja": "交換できません",
+    "en": "Exchange Unavailable"
+  },
+  {
+    "id": "ui/text.json/shop__exchange_additional_item",
+    "ja": "交換品追加",
+    "en": "New Items Added"
+  },
+  {
+    "id": "ui/text.json/shop__exchange_and_num",
+    "ja": "交換回数{0}/{1}",
+    "en": "Exchanges {0}/{1}"
+  },
+  {
+    "id": "ui/text.json/shop__exchange_dialog_Induction",
+    "ja": "{0}時のその他の事項については\nMENU内の「特商法補足事項」をご確認ください",
+    "en": "For details about making a {0}, see Additional Commercial Disclosures in the menu."
+  },
+  {
+    "id": "ui/text.json/shop__exchange_dialog_ex_chara",
+    "ja": "以下を交換しますか？",
+    "en": "Exchange for the following?"
+  },
+  {
+    "id": "ui/text.json/shop__exchange_dialog_ex_item",
+    "ja": "以下のアイテムを交換しますか？",
+    "en": "Exchange for the following items?"
+  },
+  {
+    "id": "ui/text.json/shop__exchange_dialog_get",
+    "ja": "交換する",
+    "en": "Exchange"
+  },
+  {
+    "id": "ui/text.json/shop__exchange_dialog_subtitle",
+    "ja": "消費アイテム",
+    "en": "Items Spent"
+  },
+  {
+    "id": "ui/text.json/shop__exchange_dialog_title",
+    "ja": "交換確認",
+    "en": "Confirm Exchange"
+  },
+  {
+    "id": "ui/text.json/shop__exchange_dialog_title_item",
+    "ja": "アイテム交換",
+    "en": "Item Exchange"
+  },
+  {
+    "id": "ui/text.json/shop__exchange_list_title",
+    "ja": "交換所一覧",
+    "en": "Exchanges"
+  },
+  {
+    "id": "ui/text.json/shop__exchange_new",
+    "ja": "NEW",
+    "en": "NEW"
+  },
+  {
+    "id": "ui/text.json/shop__exchange_title",
+    "ja": "キャラ交換",
+    "en": "Character Exchange"
+  },
+  {
+    "id": "ui/text.json/shop__go_present_box",
+    "ja": "取りに行く",
+    "en": "Go to Gift Box"
+  },
+  {
+    "id": "ui/text.json/shop__great_value",
+    "ja": "お得!",
+    "en": "Great Value!"
+  },
+  {
+    "id": "ui/text.json/shop__item_none",
+    "ja": "購入できるものがありません",
+    "en": "No items are available to buy."
+  },
+  {
+    "id": "ui/text.json/shop__item_none_exchange",
+    "ja": "交換できるものがありません",
+    "en": "No items are available for exchange."
+  },
+  {
+    "id": "ui/text.json/shop__no_limit",
+    "ja": "無制限",
+    "en": "Unlimited"
+  },
+  {
+    "id": "ui/text.json/shop__none",
+    "ja": "パックの販売はされていません",
+    "en": "No packs are available."
+  },
+  {
+    "id": "ui/text.json/shop__normal_price",
+    "ja": "通常価格：",
+    "en": "Regular Price:"
+  },
+  {
+    "id": "ui/text.json/shop__offer_ex",
+    "ja": "閉じた後はショップの「SPパック」タブに陳列されます",
+    "en": "After you close this, you can find the offer under Special Packs in the shop."
+  },
+  {
+    "id": "ui/text.json/shop__offer_gacha_title",
+    "ja": "特別ガチャ",
+    "en": "Special Summon"
+  },
+  {
+    "id": "ui/text.json/shop__offer_go_gacha",
+    "ja": "ガチャへ",
+    "en": "Go to Summon"
+  },
+  {
+    "id": "ui/text.json/shop__offer_limit",
+    "ja": "販売終了まで",
+    "en": "Offer Ends In"
+  },
+  {
+    "id": "ui/text.json/shop__offer_title",
+    "ja": "スペシャルパック",
+    "en": "Special Pack"
+  },
+  {
+    "id": "ui/text.json/shop__pack_continue_num",
+    "ja": "継続{0}回目",
+    "en": "Renewal {0}"
+  },
+  {
+    "id": "ui/text.json/shop__pack_dialog_buy",
+    "ja": "購入する",
+    "en": "Buy"
+  },
+  {
+    "id": "ui/text.json/shop__pack_dialog_message",
+    "ja": "月額パックを購入しますか？",
+    "en": "Buy the monthly pack?"
+  },
+  {
+    "id": "ui/text.json/shop__pack_dialog_title",
+    "ja": "月額パック",
+    "en": "Monthly Pack"
+  },
+  {
+    "id": "ui/text.json/shop__pack_limit_message",
+    "ja": "パック有効期限切れ\n{0}時間（{1}日間）",
+    "en": "Pack Expired\n{0} hours ({1} days)"
+  },
+  {
+    "id": "ui/text.json/shop__purchase_error_message",
+    "ja": "ストアアカウントを確認し、\nアプリを再起動してください",
+    "en": "Check your store account, then restart the app."
+  },
+  {
+    "id": "ui/text.json/shop__purchase_error_title",
+    "ja": "現在、購入できません",
+    "en": "Purchases Are Currently Unavailable"
+  },
+  {
+    "id": "ui/text.json/shop__special_price",
+    "ja": "特別価格：",
+    "en": "Special Price:"
+  },
+  {
+    "id": "ui/text.json/shop__support_exchange_confirm_message",
+    "ja": "<color=#FC4D83>お気に入り設定されてない記憶結晶は\nすべて売却される可能性があります。\n<color=#51505A>\n<align=\"left\">　　・覚醒の進度が低いもの\n　　・レベルが低いもの\n　　・入手時期が古いもの\n\n<align=\"center\">の順に優先的に売却されます。",
+    "en": "<color=#FC4D83>Any Memory Crystal you haven't favorited may be sold.\n<color=#51505A>\n<align=\"left\">    • Lower awakening progress\n    • Lower level\n    • Oldest first\n\n<align=\"center\">Crystals are sold in the priority order above."
+  },
+  {
+    "id": "ui/text.json/shop__support_exchange_confirm_title",
+    "ja": "注意",
+    "en": "Caution"
+  },
+  {
+    "id": "ui/text.json/shop__tab_cp",
+    "ja": "魔法石",
+    "en": "Magic Stones"
+  },
+  {
+    "id": "ui/text.json/shop__tab_item",
+    "ja": "アイテム",
+    "en": "Items"
+  },
+  {
+    "id": "ui/text.json/shop__tab_offer",
+    "ja": "SPパック",
+    "en": "Special Packs"
+  },
+  {
+    "id": "ui/text.json/shop__tab_pack",
+    "ja": "パック",
+    "en": "Packs"
+  },
+  {
+    "id": "ui/text.json/shop__title_to_exchange",
+    "ja": "交換所",
+    "en": "Exchange"
+  },
+  {
+    "id": "ui/text.json/shop__title_to_shop",
+    "ja": "ショップ",
+    "en": "Shop"
+  }
+]

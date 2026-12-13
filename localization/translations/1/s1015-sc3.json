@@ -1,0 +1,717 @@
+[
+  {
+    "id": "section/1015/line/1/msg_text",
+    "ja": "――歩ける程度には傷が回復したスバルは、\n助けられた恩返しに何かをしたいと考える。",
+    "en": "Subaru’s wounds have healed enough for him to walk. He wants to do something for the people who saved him."
+  },
+  {
+    "id": "section/1015/line/10/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1015/line/10/msg_text",
+    "ja": "それで？　ブツクサ言ってたけど、\n何か悩み事？　フェリちゃん、聞こうか？",
+    "en": "So? You were muttering. Something troubling you? Want Ferris to listen?"
+  },
+  {
+    "id": "section/1015/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/11/msg_text",
+    "ja": "あ、いや……まぁ、ちょっとした考え事だ。\nでも、なかなかまとまらなくてな",
+    "en": "Ah, no… Just something on my mind. I can’t quite get my thoughts in order."
+  },
+  {
+    "id": "section/1015/line/12/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1015/line/12/msg_text",
+    "ja": "ふーん。にゃるほど。\nそれなら、気分転換にお散歩でもする？\n屋敷の中庭とかなら問題ないでしょ",
+    "en": "Hmm. Meow I see. How about a walk to clear your head? The mansion courtyard ought to be fine."
+  },
+  {
+    "id": "section/1015/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/13/msg_text",
+    "ja": "本当か？　正直ずっと部屋の中にいると\n息が詰まりそうだったんだよ",
+    "en": "Really? Honestly, being cooped up in this room was starting to feel suffocating."
+  },
+  {
+    "id": "section/1015/line/14/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1015/line/14/msg_text",
+    "ja": "それじゃ、中庭に案内したげる",
+    "en": "Then I’ll show you to the courtyard."
+  },
+  {
+    "id": "section/1015/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/15/msg_text",
+    "ja": "サンキュー、フェリス",
+    "en": "Thanks, Ferris."
+  },
+  {
+    "id": "section/1015/line/16/msg_text",
+    "ja": "――クルシュ邸の庭・朝",
+    "en": "Crusch’s Garden — Morning"
+  },
+  {
+    "id": "section/1015/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/17/msg_text",
+    "ja": "おぉ！　すげぇ広い！\nさすが、貴族のお屋敷は綺麗なもんだ……。\n花も、色んなのが咲いてるな",
+    "en": "Whoa! It’s huge! A noble’s mansion really is something to look at… And there are all kinds of flowers in bloom."
+  },
+  {
+    "id": "section/1015/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/18/msg_text",
+    "ja": "ん？　あそこにいるのは……",
+    "en": "Hm? Who’s that over there…?"
+  },
+  {
+    "id": "section/1015/line/19/msg_character",
+    "ja": "老紳士",
+    "en": "Elderly Gentleman"
+  },
+  {
+    "id": "section/1015/line/19/msg_text",
+    "ja": "――！",
+    "en": "—!"
+  },
+  {
+    "id": "section/1015/line/2/msg_text",
+    "ja": "――クルシュ邸の客室・朝",
+    "en": "Guest Room at Crusch’s Mansion — Morning"
+  },
+  {
+    "id": "section/1015/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/20/msg_text",
+    "ja": "すげぇ剣さばきだな……達人って感じだ",
+    "en": "That’s some impressive swordsmanship… Looks like a master at work."
+  },
+  {
+    "id": "section/1015/line/21/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1015/line/21/msg_text",
+    "ja": "わお、お目が高いね、スバルきゅん。\nヴィル爺は、よくここで剣の稽古を\nしてるんだよネ",
+    "en": "Wow, good eye, Subaru sweetie. Old Man Wil often comes out here to practice with his sword."
+  },
+  {
+    "id": "section/1015/line/22/msg_character",
+    "ja": "ヴィル爺",
+    "en": "Old Man Wil"
+  },
+  {
+    "id": "section/1015/line/22/msg_text",
+    "ja": "む、フェリスですか。\nそれと、あなたは路地で倒れていた御仁",
+    "en": "Hm, Ferris. And you must be the young man we found in the alley."
+  },
+  {
+    "id": "section/1015/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/23/msg_text",
+    "ja": "あ、ナツキ・スバルっていいます",
+    "en": "Oh, my name’s Subaru Natsuki."
+  },
+  {
+    "id": "section/1015/line/24/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1015/line/24/msg_text",
+    "ja": "お加減が良くなられたようで何よりです。\n私は、この屋敷でご厄介になっている、\nヴィルヘルムと申します",
+    "en": "I’m glad to see you feeling better. My name is Wilhelm. I’m a guest in this household."
+  },
+  {
+    "id": "section/1015/line/25/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1015/line/25/msg_text",
+    "ja": "スバルきゅん、ヴィル爺に感謝しなよ？\n倒れてる君を治してあげたのはフェリちゃん\nだけど、運んだのはヴィル爺だから",
+    "en": "You should thank Old Man Wil, Subaru sweetie. Ferris healed you after you collapsed, but Old Man Wil carried you here."
+  },
+  {
+    "id": "section/1015/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/26/msg_text",
+    "ja": "え、そうだったのか？\nそれはありがとうございました。\nおかげさまで、俺も腹も何とか無事です",
+    "en": "Huh, really? Thank you very much, then. Thanks to you, my stomach and I are both in one piece."
+  },
+  {
+    "id": "section/1015/line/27/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1015/line/27/msg_text",
+    "ja": "いえ、そんな大したことは。\n感謝はフェリスと、\nその主であるクルシュ様にお伝えください",
+    "en": "No, I did very little. Please give your thanks to Ferris and to Lady Crusch, whom Ferris serves."
+  },
+  {
+    "id": "section/1015/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/28/msg_text",
+    "ja": "うーん、紳士……。\nもちろん、二人にも感謝してるけど、\nヴィルヘルムさんにも感謝ですよ",
+    "en": "Wow, what a gentleman… Of course I’m grateful to them both, but I’m grateful to you too, Mr. Wilhelm."
+  },
+  {
+    "id": "section/1015/line/29/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1015/line/29/msg_text",
+    "ja": "わかりました。\nでは、そのお言葉、ありがたく",
+    "en": "I understand. Then I will accept your thanks with gratitude."
+  },
+  {
+    "id": "section/1015/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/3/msg_text",
+    "ja": "……やっぱ何もしないで\nじっとしてるってのも落ち着かないな",
+    "en": "…Sitting still with nothing to do really makes me restless."
+  },
+  {
+    "id": "section/1015/line/30/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1015/line/30/msg_text",
+    "ja": "はー、変に強情にゃんだから。\nでも、稽古の邪魔しちゃってごめんネ",
+    "en": "Sigh, you’re stubborn about the strangest things, mew know. Sorry for interrupting your practice, though."
+  },
+  {
+    "id": "section/1015/line/31/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1015/line/31/msg_text",
+    "ja": "いえ、ちょうど終えるところでした。\n邪魔になどなっていませんよ",
+    "en": "Not at all. I was just finishing. You didn’t interrupt anything."
+  },
+  {
+    "id": "section/1015/line/32/msg_character",
+    "ja": "屋敷の使用人",
+    "en": "Mansion Servant"
+  },
+  {
+    "id": "section/1015/line/32/msg_text",
+    "ja": "――フェリス様、こちらでしたか。\n少し見てもらいたいものがありまして、\n今、お時間よろしいですか？",
+    "en": "Ah, there you are, Sir Ferris. I have something I’d like you to look at. Do you have a moment?"
+  },
+  {
+    "id": "section/1015/line/33/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1015/line/33/msg_text",
+    "ja": "うん？　見てもらいたいもの？\nは〜い、今いく〜！",
+    "en": "Hm? Something you want me to see? Okaaay, coming!"
+  },
+  {
+    "id": "section/1015/line/34/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1015/line/34/msg_text",
+    "ja": "スバルきゅんごめんネ。\nフェリちゃん呼ばれちゃったから外すよ。\nヴィル爺、あとよろしく〜",
+    "en": "Sorry, Subaru sweetie. Ferris is being called away. I’ll leave him to you, Old Man Wil!"
+  },
+  {
+    "id": "section/1015/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/35/msg_text",
+    "ja": "あ！　おい、フェリス！",
+    "en": "Ah! Hey, Ferris!"
+  },
+  {
+    "id": "section/1015/line/36/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1015/line/36/msg_text",
+    "ja": "やれやれ、フェリスにも困ったものですな",
+    "en": "Good grief. What are we to do with Ferris?"
+  },
+  {
+    "id": "section/1015/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/37/msg_text",
+    "ja": "そ、そうですね……",
+    "en": "Y-yes, well…"
+  },
+  {
+    "id": "section/1015/line/38/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1015/line/38/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/1015/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/39/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/1015/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/4/msg_text",
+    "ja": "とはいえ、今の俺に\nできることっつってもなぁ……。\nこの前はあっさり断られちまったし…",
+    "en": "Then again, what can I do right now…? They turned me down flat the other day…"
+  },
+  {
+    "id": "section/1015/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/40/msg_text",
+    "ja": "そ、そういえば、さっき見ましたけど、\nすごかったですね、ヴィルヘルムさんの\n剣技！　ズバッ！　ズビズバッって感じで！",
+    "en": "S-speaking of which, I saw you just now, Mr. Wilhelm. Your swordsmanship was incredible! Swish! Swish-swish!"
+  },
+  {
+    "id": "section/1015/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/41/msg_text",
+    "ja": "なんていうかこう……\nまさしく達人！　っていうんですか？",
+    "en": "How do I put it…? Like a true master!"
+  },
+  {
+    "id": "section/1015/line/42/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1015/line/42/msg_text",
+    "ja": "そんな大したものではありませんよ。\n私など、この歳まで剣を手放せずに、\n時を過ごしてしまっただけにすぎません",
+    "en": "It is nothing extraordinary. I’ve simply passed the years without managing to put my sword down, even at this age."
+  },
+  {
+    "id": "section/1015/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/43/msg_text",
+    "ja": "そんな謙遜しなくても……",
+    "en": "You don’t have to be so modest…"
+  },
+  {
+    "id": "section/1015/line/44/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1015/line/44/msg_text",
+    "ja": "謙遜などと、それこそ面映ゆい評価です。\n私に剣を振るより他の能がないのは、\n単なる事実に過ぎませんよ",
+    "en": "To call it modesty is rather flattering. It’s merely a fact that I have no talent for anything but swinging a sword."
+  },
+  {
+    "id": "section/1015/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/45/msg_text",
+    "ja": "（しまった。話が終わっちまった。\n　他に何か話題は……）",
+    "en": "(Crap, the conversation’s dead. What else can we talk about…?)"
+  },
+  {
+    "id": "section/1015/line/45/option/0/msg_quote",
+    "ja": "今日はいい天気ですね",
+    "en": "Nice weather today."
+  },
+  {
+    "id": "section/1015/line/45/option/0/msg_quote_subject",
+    "ja": "天気の話",
+    "en": "Talk about the weather"
+  },
+  {
+    "id": "section/1015/line/45/option/1/msg_quote",
+    "ja": "広いお庭ですね……",
+    "en": "It’s a big garden…"
+  },
+  {
+    "id": "section/1015/line/45/option/1/msg_quote_subject",
+    "ja": "庭の話",
+    "en": "Talk about the garden"
+  },
+  {
+    "id": "section/1015/line/46/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1015/line/46/msg_text",
+    "ja": "そうですな",
+    "en": "Indeed."
+  },
+  {
+    "id": "section/1015/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/47/msg_text",
+    "ja": "だああああ！\nどうすれば……！",
+    "en": "Aaaaaah! What do I do…?!"
+  },
+  {
+    "id": "section/1015/line/48/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/1015/line/48/msg_text",
+    "ja": "――ほう。\nなかなか面白い組み合わせだな",
+    "en": "Oh? What an interesting pair."
+  },
+  {
+    "id": "section/1015/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/49/msg_text",
+    "ja": "クルシュさん！\nさすが！　いいところに！",
+    "en": "Miss Crusch! Thank goodness! You’re just in time!"
+  },
+  {
+    "id": "section/1015/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/5/msg_text",
+    "ja": "フェリスもクルシュさんも、\n俺のこと微妙に警戒してるっつーか……\nいや、それは当たり前なんだろうけど……",
+    "en": "Ferris and Miss Crusch seem kinda wary of me… Well, of course they would be…"
+  },
+  {
+    "id": "section/1015/line/50/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/1015/line/50/msg_text",
+    "ja": "うん？　いいところ？",
+    "en": "Hm? Just in time?"
+  },
+  {
+    "id": "section/1015/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/51/msg_text",
+    "ja": "いやいや、こっちの話こっちの話。\nささ、どうぞ、こちらへ！",
+    "en": "No, no, just thinking out loud. Please, come join us!"
+  },
+  {
+    "id": "section/1015/line/52/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/1015/line/52/msg_text",
+    "ja": "ふ。そうか？\nおかしな男だな、卿は",
+    "en": "Heh. Is that so? You are a strange man."
+  },
+  {
+    "id": "section/1015/line/53/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1015/line/53/msg_text",
+    "ja": "これはクルシュ様。\nいかがなされましたか？",
+    "en": "Ah, Lady Crusch. What brings you here?"
+  },
+  {
+    "id": "section/1015/line/54/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/1015/line/54/msg_text",
+    "ja": "少し時間が空いたのでな。\n息抜きにと思って外の空気を吸いにきた",
+    "en": "I had a little time to spare. I thought I’d come out for some fresh air and a break."
+  },
+  {
+    "id": "section/1015/line/55/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1015/line/55/msg_text",
+    "ja": "左様でございましたかだ",
+    "en": "I see, my lady."
+  },
+  {
+    "id": "section/1015/line/56/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/1015/line/56/msg_text",
+    "ja": "それで、具合はどうだ、ナツキ・スバル。\n出歩けるようになったようだが",
+    "en": "And how are you feeling, Subaru Natsuki? I see you’re up and about."
+  },
+  {
+    "id": "section/1015/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/57/msg_text",
+    "ja": "おかげさまでこの通り、\n元気な優良男児に戻ったぜ！",
+    "en": "Thanks to you, I’m back to being a healthy, upstanding young man!"
+  },
+  {
+    "id": "section/1015/line/58/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/1015/line/58/msg_text",
+    "ja": "その代わり、やることがなく、\n時間を持て余しているといったところか",
+    "en": "With nothing to do and too much time on your hands, I take it."
+  },
+  {
+    "id": "section/1015/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/59/msg_text",
+    "ja": "お見通しのご様子で……。\n何か手伝えることはないかって聞いたけど、\nそれも断られちまったし",
+    "en": "You saw right through me… I asked if there was anything I could do to help, but I got turned down."
+  },
+  {
+    "id": "section/1015/line/6/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1015/line/6/msg_text",
+    "ja": "さっきからうんうん唸っちゃって、\nなーにをそんなに考えることがあるわけ？",
+    "en": "You’ve been groaning to yourself for a while now. What could you possibly be thinking so hard about?"
+  },
+  {
+    "id": "section/1015/line/60/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/1015/line/60/msg_text",
+    "ja": "確かに先日は断ったが……ふむ。\nそうだな。何もさせてもらえないというのも\nかえって体を鈍らせるだけか",
+    "en": "I did turn you down the other day… Hmm. True. Sitting idle may do more harm than good."
+  },
+  {
+    "id": "section/1015/line/61/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/1015/line/61/msg_text",
+    "ja": "ヴィルヘルム。\n何か、ナツキ・スバルに任せられる仕事は\n思いつくものがあるか？",
+    "en": "Wilhelm, can you think of anything we could entrust to Subaru Natsuki?"
+  },
+  {
+    "id": "section/1015/line/62/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1015/line/62/msg_text",
+    "ja": "とはいえ、スバル殿も病み上がり。\nあまり負担をかけすぎるのも……",
+    "en": "He is still recovering. We ought not give him anything too strenuous…"
+  },
+  {
+    "id": "section/1015/line/63/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1015/line/63/msg_text",
+    "ja": "……そういえば、\n庭の花壇が一つ、花を枯らしていましたな",
+    "en": "…Come to think of it, the flowers in one of the garden beds have withered."
+  },
+  {
+    "id": "section/1015/line/64/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/1015/line/64/msg_text",
+    "ja": "あぁ、暇を出している庭師に\n任せていたところか",
+    "en": "Ah, the one we left to the gardener who’s on leave."
+  },
+  {
+    "id": "section/1015/line/65/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/1015/line/65/msg_text",
+    "ja": "代わりの者を雇うつもりが\n立て込んでいて失念していたな",
+    "en": "I meant to hire someone to take over, but I got busy and forgot."
+  },
+  {
+    "id": "section/1015/line/66/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1015/line/66/msg_text",
+    "ja": "ええ。ですので、\nその花壇の手入れなどはいかがでしょう？\n大きな負担にはならずに済むかと",
+    "en": "Yes. How about putting him in charge of that flower bed? It shouldn’t prove too much of a strain."
+  },
+  {
+    "id": "section/1015/line/67/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/1015/line/67/msg_text",
+    "ja": "そうだな。\n病み上がりには適当な運動にもなるだろう",
+    "en": "Indeed. It would be suitable exercise for someone on the mend."
+  },
+  {
+    "id": "section/1015/line/68/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/1015/line/68/msg_text",
+    "ja": "それで、どうだろうか、ナツキ・スバル。\n花の世話ともなれば当家の顔、\n責任重大な役目となるが……",
+    "en": "What do you say, Subaru Natsuki? Those flowers represent our household to the world. It’s quite a responsibility…"
+  },
+  {
+    "id": "section/1015/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/69/msg_text",
+    "ja": "その言い方……。\nさすが、乗せるのがうまいね",
+    "en": "Putting it that way, huh… You sure know how to get somebody fired up."
+  },
+  {
+    "id": "section/1015/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/7/msg_text",
+    "ja": "おおっ！　ビックリした……。\nいつの間にきたんだよ",
+    "en": "Whoa! You scared me… When did you get here?"
+  },
+  {
+    "id": "section/1015/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/70/msg_text",
+    "ja": "ああ、任せてくれ！\n世話になった分、きっちりと働いて、\n返させてもらうぜ！",
+    "en": "Yeah, leave it to me! I’ll work hard and pay you back for taking such good care of me!"
+  },
+  {
+    "id": "section/1015/line/8/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1015/line/8/msg_text",
+    "ja": "声もかけたし、ノックもしたから。\n気付かにゃい方が悪いと思いまーす",
+    "en": "I called to you AND knocked. I think it’s your fault you didn’t notice, mew know."
+  },
+  {
+    "id": "section/1015/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1015/line/9/msg_text",
+    "ja": "そ、そうか。\nそりゃ悪かったな",
+    "en": "O-oh, you did. My bad."
+  },
+  {
+    "id": "section/1015/scene/3/name",
+    "ja": "恩返しのきっかけ[♪]",
+    "en": "A Chance to Repay Them[♪]"
+  },
+  {
+    "id": "section/1015/scene/3/route",
+    "ja": "IFルート：クルシュ",
+    "en": "IF Route: Crusch"
+  }
+]

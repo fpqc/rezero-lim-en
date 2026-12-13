@@ -1,0 +1,827 @@
+[
+  {
+    "id": "section/4411/line/1/msg_text",
+    "ja": "――エミリアたちを助ける方法を考えるスバ\nル。そこで思い出したのは、『剣聖』ライン\nハルト。二人は彼の屋敷を訪ねるが……",
+    "en": "Wondering how to help Emilia, Subaru thinks of Reinhard, the Sword Saint. He and Rem visit Reinhard’s estate, but..."
+  },
+  {
+    "id": "section/4411/line/10/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/10/msg_text",
+    "ja": "難しいかと……",
+    "en": "I doubt it..."
+  },
+  {
+    "id": "section/4411/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/11/msg_text",
+    "ja": "うーん……何とか連絡を取る方法は\nないもんか……伝書鳩とか――",
+    "en": "Hmm... Is there any way to get in touch with him? A carrier pigeon or something...?"
+  },
+  {
+    "id": "section/4411/line/12/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/12/msg_text",
+    "ja": "遠方と連絡を取り合う対話鏡などは、\nなかなか手に入りづらいですから……",
+    "en": "Conversation mirrors and other ways to communicate over long distances are rather difficult to come by."
+  },
+  {
+    "id": "section/4411/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/13/msg_text",
+    "ja": "ていうか、ラインハルトはなんで\n自分の領地へ戻ったんだろうな？",
+    "en": "Why’d Reinhard go back to his domain, anyway?"
+  },
+  {
+    "id": "section/4411/line/14/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/14/msg_text",
+    "ja": "フェルト様が王都に留まっているのは、\n安全面でも教育環境としても、\n望ましくないとのことで……",
+    "en": "Apparently the capital wasn’t considered ideal for Lady Felt’s safety or her education."
+  },
+  {
+    "id": "section/4411/line/15/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/15/msg_text",
+    "ja": "ひとまず、領地へ移られたようですね",
+    "en": "It seems they’ve moved her to the domain for the time being."
+  },
+  {
+    "id": "section/4411/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/16/msg_text",
+    "ja": "確かに……王都にいたら狙われることも\n多いかもしれないしな",
+    "en": "That makes sense. In the capital, there’d be plenty of chances to go after her."
+  },
+  {
+    "id": "section/4411/line/17/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/17/msg_text",
+    "ja": "はい、エミリア様が屋敷へ戻られた理由と\n同じ――なのかもしれません",
+    "en": "Yes. That may be the same reason Lady Emilia went back to the manor."
+  },
+  {
+    "id": "section/4411/line/18/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/18/msg_text",
+    "ja": "ラインハルト様ご自身は、領地との間を\n頻繁に行き来しているみたいですが、",
+    "en": "Sir Reinhard himself seems to travel back and forth from his domain quite often."
+  },
+  {
+    "id": "section/4411/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/19/msg_text",
+    "ja": "あー。王選がらみの公務とか、\n色々あるんだろうな。王都と領地、\n両方を心配する二重生活は大変そうだ……",
+    "en": "Ah. He must have a lot of official business for the Royal Selection. Sounds tough, having to look after things both here and back home."
+  },
+  {
+    "id": "section/4411/line/2/msg_text",
+    "ja": "――ラインハルト邸の前・夜",
+    "en": "Outside Reinhard’s Estate — Night"
+  },
+  {
+    "id": "section/4411/line/20/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/20/msg_text",
+    "ja": "でも、フェルト様を領地へ送り届けて、\nすぐに王都へ戻ってくるとは、\nさすがに考えにくいですよね……",
+    "en": "Even so, I don’t think he’d take Lady Felt all the way there and come straight back to the capital..."
+  },
+  {
+    "id": "section/4411/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/21/msg_text",
+    "ja": "……そうだよな。どうしたもんかな……",
+    "en": "...Yeah, you’re right. What are we gonna do?"
+  },
+  {
+    "id": "section/4411/line/21/option/0/msg_quote",
+    "ja": "やっぱり、二人でいくしかないか――",
+    "en": "Looks like it’ll have to be just the two of us..."
+  },
+  {
+    "id": "section/4411/line/21/option/0/msg_quote_subject",
+    "ja": "二人でいく",
+    "en": "Go together"
+  },
+  {
+    "id": "section/4411/line/21/option/1/msg_quote",
+    "ja": "いや、もう少し待ってみるか……",
+    "en": "Maybe we should wait a little longer..."
+  },
+  {
+    "id": "section/4411/line/21/option/1/msg_quote_subject",
+    "ja": "もう少し待つ",
+    "en": "Wait a little longer"
+  },
+  {
+    "id": "section/4411/line/22/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/22/msg_text",
+    "ja": "スバルくん、レムは一人でも、\nスバルくんを守って戦います！",
+    "en": "Subaru, even if I’m the only one who can fight, I’ll protect you!"
+  },
+  {
+    "id": "section/4411/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/23/msg_text",
+    "ja": "いや、それは嬉しいんだけど……",
+    "en": "That’s good to hear, but..."
+  },
+  {
+    "id": "section/4411/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/24/msg_text",
+    "ja": "屋敷や村が厳戒態勢ってことは、\n敵が大人数って可能性もあるよな？",
+    "en": "If the manor and the village are on high alert, there could be a lot of enemies, right?"
+  },
+  {
+    "id": "section/4411/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/25/msg_text",
+    "ja": "さすがに大人数と戦うのは、\nレムの負担が大きすぎるし、危険すぎる。",
+    "en": "Fighting a whole crowd puts too much on you, Rem. It’s too dangerous."
+  },
+  {
+    "id": "section/4411/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/26/msg_text",
+    "ja": "敵の素性がわからないなら、尚更だ",
+    "en": "Even more so when we don’t know who the enemy is."
+  },
+  {
+    "id": "section/4411/line/27/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/27/msg_text",
+    "ja": "スバルくん……",
+    "en": "Subaru..."
+  },
+  {
+    "id": "section/4411/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/28/msg_text",
+    "ja": "『剣聖』級の頼れる助っ人がいれば、\nこんな不安は感じなかったんだろうけどな",
+    "en": "I wouldn’t be this worried if we could count on someone like the Sword Saint to back us up."
+  },
+  {
+    "id": "section/4411/line/29/msg_text",
+    "ja": "――出発の時は迫っていたが、\n他に策は思いつかない……",
+    "en": "They were running out of time before they had to leave, but no other plan came to mind..."
+  },
+  {
+    "id": "section/4411/line/3/msg_text",
+    "ja": "レムは門のところにいた召使いに、\nラインハルトへの取り次ぎを頼んだ。\nしかし――",
+    "en": "Rem asked the servant at the gate if they might speak to Reinhard. However..."
+  },
+  {
+    "id": "section/4411/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/30/msg_text",
+    "ja": "クソ！　お前の力が必要なんだよ、\nラインハルト……！",
+    "en": "Damn it! We need your help, Reinhard...!"
+  },
+  {
+    "id": "section/4411/line/31/msg_text",
+    "ja": "スバルは己の不甲斐なさに憤り、\n足元の小石を派手に蹴っ飛ばす。",
+    "en": "Angry at how powerless he was, Subaru gave a pebble at his feet a vicious kick."
+  },
+  {
+    "id": "section/4411/line/32/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/32/msg_text",
+    "ja": "――呼んだかい？",
+    "en": "Did you call?"
+  },
+  {
+    "id": "section/4411/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/33/msg_text",
+    "ja": "おわぁっ！　なんで！？",
+    "en": "Whoa! How?!"
+  },
+  {
+    "id": "section/4411/line/34/msg_text",
+    "ja": "帰ってくるはずのない『剣聖』――。\nしかし、彼が差し出した掌の中には、\nスバルが蹴っ飛ばした小石があった。",
+    "en": "The Sword Saint could hardly have returned. Yet in his outstretched palm lay the pebble Subaru had just kicked."
+  },
+  {
+    "id": "section/4411/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/35/msg_text",
+    "ja": "よ、呼びはしたけども……！\n仮に今の声が聞こえたとしても、\nどんな地獄耳と早駆けなんだよ！？",
+    "en": "I-I did call, but...! Even if you heard me just now, what kind of ears do you have, and how fast can you run?!"
+  },
+  {
+    "id": "section/4411/line/35316/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/35316/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/4411/line/36/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/36/msg_text",
+    "ja": "たまたまだよ。少し気になることがあって\n戻ってきたら、君たちがいたというわけさ",
+    "en": "It was a coincidence. There was something I wanted to look into, so I came back and found you here."
+  },
+  {
+    "id": "section/4411/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/37/msg_text",
+    "ja": "そ、そうか……。\nけど、渡りに船だ！\nお前に用があったんだよ！",
+    "en": "I-Is that so...? Well, your timing couldn’t be better! I need to talk to you!"
+  },
+  {
+    "id": "section/4411/line/38/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/38/msg_text",
+    "ja": "――僕に？",
+    "en": "To me?"
+  },
+  {
+    "id": "section/4411/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/39/msg_text",
+    "ja": "ラインハルト、頼みがある。\n一緒にロズワールの屋敷にきてくれ！",
+    "en": "Reinhard, I need a favor. Come with us to Roswaal’s manor!"
+  },
+  {
+    "id": "section/4411/line/4/msg_character",
+    "ja": "召使い",
+    "en": "Servant"
+  },
+  {
+    "id": "section/4411/line/4/msg_text",
+    "ja": "そういったわけで申し訳ないのですが、\n主は今……",
+    "en": "And so I am terribly sorry, but my master is currently..."
+  },
+  {
+    "id": "section/4411/line/40/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/40/msg_text",
+    "ja": "――何か、事情があるようだね",
+    "en": "It sounds like there’s something going on."
+  },
+  {
+    "id": "section/4411/line/41/msg_text",
+    "ja": "スバルは辺境伯の屋敷周辺が厳戒態勢に\nなっていることや、現状ではまだ\n敵の正体が判然としないことを説明した。",
+    "en": "Subaru explained that the area around the margrave’s manor was on high alert, and that they still had no idea who the enemy was."
+  },
+  {
+    "id": "section/4411/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/42/msg_text",
+    "ja": "……と、いう状況なんだが……",
+    "en": "...And that’s where things stand."
+  },
+  {
+    "id": "section/4411/line/43/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/43/msg_text",
+    "ja": "――わかった、すぐいこう",
+    "en": "Understood. Let’s go at once."
+  },
+  {
+    "id": "section/4411/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/44/msg_text",
+    "ja": "……そ、即答か？\nどんな敵かもわからねぇのに――",
+    "en": "...J-Just like that? We don’t even know who we’re fighting."
+  },
+  {
+    "id": "section/4411/line/45/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/45/msg_text",
+    "ja": "その厄介な動きが何なのかを探るために\n助っ人が必要だったんじゃないかな？",
+    "en": "Didn’t you need help to find out what’s behind this suspicious activity?"
+  },
+  {
+    "id": "section/4411/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/46/msg_text",
+    "ja": "ああ、その通りだ。\n敵がもし、大人数できてたら、\n正直、俺とレムだけじゃ荷が重い",
+    "en": "Yeah, exactly. If they came in numbers, I honestly don’t think Rem and I could handle it by ourselves."
+  },
+  {
+    "id": "section/4411/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/47/msg_text",
+    "ja": "でも、お前はフェルトの騎士だろ……",
+    "en": "But you’re Felt’s knight, aren’t you...?"
+  },
+  {
+    "id": "section/4411/line/48/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/48/msg_text",
+    "ja": "なるほど。でも、これは僕個人の判断だよ",
+    "en": "I understand. But this is a decision I’m making for myself."
+  },
+  {
+    "id": "section/4411/line/49/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/49/msg_text",
+    "ja": "君が困っているなら、理由はそれで十分だ。\n――急ぐんだろう？",
+    "en": "You’re in trouble, and that’s reason enough for me. We’re in a hurry, aren’t we?"
+  },
+  {
+    "id": "section/4411/line/5/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/5/msg_text",
+    "ja": "そうでしたか……",
+    "en": "I see..."
+  },
+  {
+    "id": "section/4411/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/50/msg_text",
+    "ja": "お、おう、ありがとな……",
+    "en": "Y-Yeah. Thank you..."
+  },
+  {
+    "id": "section/4411/line/51/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/51/msg_text",
+    "ja": "お礼なら、問題を解決してからにしよう。\n友人の頼みなんだ。微力を尽くすよ",
+    "en": "You can thank me after we’ve cleared things up. A friend asked for my help. I’ll do what little I can."
+  },
+  {
+    "id": "section/4411/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/52/msg_text",
+    "ja": "微力って……って、ダメだ！\nいちいちツッコんでたら\nそれだけで夜が明けちまう！",
+    "en": "What little you... No, forget it! The sun’ll be up before we get anywhere if I stop at every one of these!"
+  },
+  {
+    "id": "section/4411/line/53/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/53/msg_text",
+    "ja": "間もなく竜車の準備ができますので、\n詳しいお話は道中で――",
+    "en": "The dragon carriage will be ready shortly. We can discuss the details on the way..."
+  },
+  {
+    "id": "section/4411/line/54/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/54/msg_text",
+    "ja": "――いや、メイザース辺境伯の屋敷となると\n竜車でいくには時間がかかるね",
+    "en": "If we’re going all the way to Margrave Mathers’s manor, a dragon carriage would take too long."
+  },
+  {
+    "id": "section/4411/line/55/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/55/msg_text",
+    "ja": "だから、僕に掴まっていてくれるかい？",
+    "en": "So could the two of you hold on to me?"
+  },
+  {
+    "id": "section/4411/line/56/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/56/msg_text",
+    "ja": "掴まる、ですか？\n「竜車でいくには時間がかかる」……？",
+    "en": "Hold on to you? “A dragon carriage would take too long”...?"
+  },
+  {
+    "id": "section/4411/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/57/msg_text",
+    "ja": "は？　いや、ちょっと待って。\nなんで俺たち、小脇に抱えられてんの？",
+    "en": "Huh? Wait a second. Why are you tucking us under your arms?"
+  },
+  {
+    "id": "section/4411/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/58/msg_text",
+    "ja": "この状況、すごく嫌な予感がするんだが？",
+    "en": "I have a really bad feeling about this."
+  },
+  {
+    "id": "section/4411/line/59/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/59/msg_text",
+    "ja": "いくよ、舌を噛まないように",
+    "en": "Here we go. Try not to bite your tongue."
+  },
+  {
+    "id": "section/4411/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/6/msg_text",
+    "ja": "レム、どうだった？",
+    "en": "How’d it go, Rem?"
+  },
+  {
+    "id": "section/4411/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/60/msg_text",
+    "ja": "い、いくって、まさか――",
+    "en": "H-Here we go? Wait, you don’t mean—"
+  },
+  {
+    "id": "section/4411/line/61/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/61/msg_text",
+    "ja": "あ、あの……",
+    "en": "U-Um..."
+  },
+  {
+    "id": "section/4411/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/62/msg_text",
+    "ja": "うわあああああああ！！",
+    "en": "WAAAAAAAAAH!"
+  },
+  {
+    "id": "section/4411/line/63/msg_text",
+    "ja": "――ラインハルトは二人を抱えたまま\n猛スピードで突っ走る。",
+    "en": "With one of them under each arm, Reinhard took off at a terrifying speed."
+  },
+  {
+    "id": "section/4411/line/64/msg_text",
+    "ja": "猛スピードで。\n街道を。荒れ野を。山道を。",
+    "en": "At a terrifying speed. Down the highway. Across open country. Up the mountain paths."
+  },
+  {
+    "id": "section/4411/line/65/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/65/msg_text",
+    "ja": "すまない、二人とも。\n困惑させてしまっているみたいだ",
+    "en": "I’m sorry, both of you. I seem to have caught you off guard."
+  },
+  {
+    "id": "section/4411/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/66/msg_text",
+    "ja": "困惑もするわ！\nなんだよ、この速度！　おかしいだろ！",
+    "en": "Of course you caught us off guard! How are you going this fast?! It doesn’t make sense!"
+  },
+  {
+    "id": "section/4411/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/67/msg_text",
+    "ja": "お前が並の人間じゃねぇことは\n知ってたけど……竜車が暴走しても\nこんな速さでは走れないぞ！？",
+    "en": "I knew you weren’t a normal guy, but a runaway dragon carriage couldn’t go this fast!"
+  },
+  {
+    "id": "section/4411/line/68/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/68/msg_text",
+    "ja": "二人とも、乗り心地が悪かったら\n言ってくれないか。善処したい",
+    "en": "If it’s an uncomfortable ride for either of you, please tell me. I’ll see what I can do."
+  },
+  {
+    "id": "section/4411/line/69/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/69/msg_text",
+    "ja": "乗り心地というか抱えられ心地というか……\nいいえ、大丈夫です……",
+    "en": "An uncomfortable ride, or an uncomfortable way to be carried, you mean... No, it’s all right."
+  },
+  {
+    "id": "section/4411/line/7/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/7/msg_text",
+    "ja": "それが――ラインハルト様は数日前、\nフェルト様と共に、ご自分の領地へ\nお戻りになられたそうで……",
+    "en": "It seems Sir Reinhard and Lady Felt returned to his domain a few days ago..."
+  },
+  {
+    "id": "section/4411/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/70/msg_text",
+    "ja": "つうか、本気で乗り心地悪くないのが\nむしろ気持ち悪ぃよ！",
+    "en": "Honestly, the fact that it’s actually comfortable is the freakiest part!"
+  },
+  {
+    "id": "section/4411/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/71/msg_text",
+    "ja": "峠の急カーブでも\nまったく揺れねぇんだからな！\nどっかの自動車マンガか！",
+    "en": "Not even a bump through those hairpins in the mountains! What is this, some kind of racing manga?!"
+  },
+  {
+    "id": "section/4411/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/72/msg_text",
+    "ja": "でも、今はその人間離れしている技が\nありがたい！",
+    "en": "Right now, though, I’m glad you can do things no normal human could!"
+  },
+  {
+    "id": "section/4411/line/73/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/73/msg_text",
+    "ja": "さすがに僕も傷付くよ、スバル",
+    "en": "I do have feelings, Subaru."
+  },
+  {
+    "id": "section/4411/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/74/msg_text",
+    "ja": "そういうとこはナイーブなのかよ！？\nま、とにかく――",
+    "en": "Oh, so that’s where you turn sensitive?! Well, whatever..."
+  },
+  {
+    "id": "section/4411/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/75/msg_text",
+    "ja": "いっけぇ、イニシャルR！\nぶっとばせ！",
+    "en": "Go, Initial R! Floor it!"
+  },
+  {
+    "id": "section/4411/line/76/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/76/msg_text",
+    "ja": "ああ、任せてくれ。\n――ここから先は近道だ",
+    "en": "Leave it to me. There’s a shortcut up ahead."
+  },
+  {
+    "id": "section/4411/line/77/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/4411/line/77/msg_text",
+    "ja": "友人の頼みで、エミリア様の危機ならば。\n――街道でなく、山の中を\n突っ切らせてもらう！",
+    "en": "You asked as my friend, and Lady Emilia is in danger. I’ll leave the road here and cut through the mountains!"
+  },
+  {
+    "id": "section/4411/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/78/msg_text",
+    "ja": "えっ……ちょ、ちょっと――",
+    "en": "Huh...? H-Hold on—"
+  },
+  {
+    "id": "section/4411/line/79/msg_text",
+    "ja": "ラインハルトは、さらに速度を上げ\nリーファウス平原をショートカットし、",
+    "en": "Reinhard picked up even more speed as he cut across the Lifaus Plains..."
+  },
+  {
+    "id": "section/4411/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/8/msg_text",
+    "ja": "こんなときに――！",
+    "en": "Of all the times...!"
+  },
+  {
+    "id": "section/4411/line/80/msg_text",
+    "ja": "予定より大幅に早く\nメイザース領ヘと到着する……",
+    "en": "...and they reached the Mathers domain far sooner than they’d expected."
+  },
+  {
+    "id": "section/4411/line/81/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/81/msg_text",
+    "ja": "スバルくん……もう少しで竜車の準備が\nできますし、これ以上遅くなると\n間に合わない可能性が――",
+    "en": "Subaru... The dragon carriage will be ready soon. If we wait any longer, we might not make it in time."
+  },
+  {
+    "id": "section/4411/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/82/msg_text",
+    "ja": "ああ、時間を浪費すれば、それだけ\nエミリアたちが危機にさらされるのは、\nわかってるけど……",
+    "en": "Yeah, I know. Every minute we waste is another minute Emilia and the others are in danger, but..."
+  },
+  {
+    "id": "section/4411/line/83/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4411/line/83/msg_text",
+    "ja": "……レムだけでは不安ですか？",
+    "en": "...Are you worried that you’ll only have me with you?"
+  },
+  {
+    "id": "section/4411/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/84/msg_text",
+    "ja": "うわあああああああ！！",
+    "en": "WAAAAAAAAAH!"
+  },
+  {
+    "id": "section/4411/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4411/line/9/msg_text",
+    "ja": "どうすりゃいい。\n急げば追いつけたりしないか？",
+    "en": "What do we do now? Could we catch up if we hurry?"
+  },
+  {
+    "id": "section/4411/scene/4020/name",
+    "ja": "『剣聖』ふたたび ",
+    "en": "The Sword Saint Returns"
+  },
+  {
+    "id": "section/4411/scene/4020/route",
+    "ja": "IFルート：ラインハルト",
+    "en": "IF Route: Reinhard"
+  }
+]

@@ -1,0 +1,652 @@
+{
+  "data/index.json": {
+    "7": {
+      "name": [
+        "OVA第1弾 Memory Snow",
+        "OVA 1: Memory Snow"
+      ],
+      "title": [
+        "OVA第1弾",
+        "OVA 1"
+      ],
+      "sections": {
+        "0": {
+          "name": [
+            "第1話[♪]",
+            "Episode 1[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "予兆[♪]",
+                "An Omen[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "いつもの朝……？",
+                "Just Another Morning…?"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "ウルガルムの群れと戦い、屋敷と村の危機を\n救ったスバル。次に果たすべき重要な\nミッションとは……？",
+            "Subaru fought off the Wolgarms and saved the mansion and village. What vital mission must he undertake next?"
+          ]
+        },
+        "1": {
+          "name": [
+            "第2話",
+            "Episode 2"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "寒波の原因",
+                "What’s Causing the Cold?"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "ロズワール邸はなぜか、\nますます寒さを増していく。",
+            "For some reason, it keeps getting colder at Roswaal’s mansion."
+          ]
+        },
+        "2": {
+          "name": [
+            "第3話",
+            "Episode 3"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "1": {
+              "name": [
+                "最強の強敵（トモダチ）作戦",
+                "Operation: Fight the Strongest"
+              ],
+              "route": [
+                "IFルート：ラインハルト",
+                "IF Route: Reinhard"
+              ]
+            },
+            "2": {
+              "name": [
+                "求む！　腕利きの対戦相手",
+                "Wanted! A Skilled Opponent"
+              ],
+              "route": [
+                "IFルート：共通",
+                "IF Route: Common"
+              ]
+            },
+            "3": {
+              "name": [
+                "強敵と書いて『トモダチ』作戦",
+                "Operation: Fight Your Way to Friendship"
+              ],
+              "route": [
+                "IFルート：共通",
+                "IF Route: Common"
+              ]
+            },
+            "0": {
+              "name": [
+                "寒いのがお好き？",
+                "Some Like It Cold"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "寒さの原因は、どうやらエミリアの部屋と\nパックにあるらしいと知ったスバルは……",
+            "Subaru learns that the cold seems to be coming from Emilia’s room, and that Puck has something to do with it…"
+          ]
+        },
+        "3": {
+          "name": [
+            "第4話[♪]",
+            "Episode 4[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "雪祭り[♪]",
+                "The Snow Festival[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "前衛芸術……？",
+                "Avant-Garde Art…?"
+              ],
+              "route": [
+                "本編：姉妹・ペトラ共通Ver.",
+                "Main Story: Sisters/Petra"
+              ]
+            },
+            "2": {
+              "name": [
+                "ふたつめの約束[♪]",
+                "A Second Promise[♪]"
+              ],
+              "route": [
+                "本編：ペトラVer.",
+                "Main Story: Petra"
+              ]
+            },
+            "3": {
+              "name": [
+                "ルグニカ芸術史の転機？[♪]",
+                "A Turning Point in Lugunican Art?[♪]"
+              ],
+              "route": [
+                "本編：姉妹Ver.",
+                "Main Story: Sisters"
+              ]
+            },
+            "4": {
+              "name": [
+                "本当の賞品は[♪]",
+                "The Real Prize[♪]"
+              ],
+              "route": [
+                "本編：姉妹Ver.",
+                "Main Story: Sisters"
+              ]
+            }
+          },
+          "summary": [
+            "パックのマナを発散させるため、さらに\n雪を降らせ『雪祭り』を開催することに。",
+            "To help Puck burn off his mana, they decide to make it snow even more and hold a snow festival."
+          ]
+        },
+        "4": {
+          "name": [
+            "第5話[♪]",
+            "Episode 5[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "名状しがたき……[♪]",
+                "An Indescribable…[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "審査員として引き続き雪像を見て回る\nスバルは、ラムとレムのところへきて……",
+            "Subaru continues judging the snow sculptures. His next stop is Ram and Rem’s entry."
+          ]
+        },
+        "5": {
+          "name": [
+            "第6話[♪]",
+            "Episode 6[♪]"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "アルコール・パニック",
+                "Panic at the Banquet"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "ベア子は",
+                "What About Beako?"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "2": {
+              "name": [
+                "デート当日[♪]",
+                "The Day of the Date[♪]"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "雪祭りも無事に閉幕となり、ロズワール邸では\nその打ち上げとして酒宴が催される。",
+            "The snow festival ends without a hitch. Roswaal’s mansion hosts a banquet to celebrate."
+          ]
+        },
+        "6": {
+          "name": [
+            "第4話[♪]",
+            "Episode 4[♪]"
+          ],
+          "route": [
+            "IFルート：ラインハルト",
+            "IF Route: Reinhard"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "赤勝て、白勝て[♪]",
+                "Go, Red! Go, White![♪]"
+              ],
+              "route": [
+                "IFルート：ラインハルト",
+                "IF Route: Reinhard"
+              ]
+            },
+            "1": {
+              "name": [
+                "おやゆびパック",
+                "Thumbelina Puck"
+              ],
+              "route": [
+                "IFルート：ラインハルト",
+                "IF Route: Reinhard"
+              ]
+            }
+          },
+          "summary": [
+            "騎士団の演習場で対峙する、パックと\nラインハルト。主人がその騎士を応援しない、\nいささか奇妙な戦いに。",
+            "Puck and Reinhard square off at the knights’ training grounds. It’s an odd contest when a lady won’t root for her own knight."
+          ]
+        },
+        "7": {
+          "name": [
+            "第4話",
+            "Episode 4"
+          ],
+          "route": [
+            "IFルート：共通",
+            "IF Route: Common"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "その人の名は",
+                "And Their Name Is…"
+              ],
+              "route": [
+                "IFルート：共通",
+                "IF Route: Common"
+              ]
+            },
+            "1": {
+              "name": [
+                "商会と最優",
+                "The Company and the Finest Knight"
+              ],
+              "route": [
+                "IFルート：ユリウス",
+                "IF Route: Julius"
+              ]
+            },
+            "2": {
+              "name": [
+                "公爵と剣鬼",
+                "The Duke and the Sword Devil"
+              ],
+              "route": [
+                "IFルート：ヴィルヘルム",
+                "IF Route: Wilhelm"
+              ]
+            }
+          },
+          "summary": [
+            "王都に向かったスバルたちは、ロズワールの\n書状にある訪問先を目指す。",
+            "Subaru and the others travel to the capital and make for the address in Roswaal’s letter."
+          ]
+        },
+        "8": {
+          "name": [
+            "第5話[♪]",
+            "Episode 5[♪]"
+          ],
+          "route": [
+            "IFルート：ユリウス",
+            "IF Route: Julius"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "カララギの流儀",
+                "The Kararagi Way"
+              ],
+              "route": [
+                "IFルート：ユリウス",
+                "IF Route: Julius"
+              ]
+            },
+            "1": {
+              "name": [
+                "最優たる所以[♪]",
+                "What Makes the Finest Knight[♪]"
+              ],
+              "route": [
+                "IFルート：ユリウス",
+                "IF Route: Julius"
+              ]
+            }
+          },
+          "summary": [
+            "アナスタシアに従って、スバルたちも\n演習場へ。そこで待っていたのは……",
+            "Subaru and the others follow Anastasia to the training grounds. What awaits them there is…"
+          ]
+        },
+        "9": {
+          "name": [
+            "第6話[♪]",
+            "Episode 6[♪]"
+          ],
+          "route": [
+            "IFルート：ユリウス",
+            "IF Route: Julius"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "決着[♪]",
+                "The Deciding Blow[♪]"
+              ],
+              "route": [
+                "IFルート：ユリウス",
+                "IF Route: Julius"
+              ]
+            }
+          },
+          "summary": [
+            "パックとユリウスの激戦が、\nついに決着する。勝負のゆくえは？",
+            "Puck and Julius’s hard-fought match finally comes to an end. How will the contest be decided?"
+          ]
+        },
+        "10": {
+          "name": [
+            "第5話[♪]",
+            "Episode 5[♪]"
+          ],
+          "route": [
+            "IFルート：ヴィルヘルム",
+            "IF Route: Wilhelm"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "老紳士vs.終末の獣",
+                "The Old Gentleman vs. the Beast of the End"
+              ],
+              "route": [
+                "IFルート：ヴィルヘルム",
+                "IF Route: Wilhelm"
+              ]
+            },
+            "1": {
+              "name": [
+                "白く沈む視界の中で[♪]",
+                "Lost in the Whiteout[♪]"
+              ],
+              "route": [
+                "IFルート：ヴィルヘルム",
+                "IF Route: Wilhelm"
+              ]
+            }
+          },
+          "summary": [
+            "王都近くの平原に場所を移し、いよいよ\nパックとヴィルヘルムが対峙する。",
+            "They move to a plain near the capital, where Puck and Wilhelm finally face off."
+          ]
+        },
+        "11": {
+          "name": [
+            "第6話[♪]",
+            "Episode 6[♪]"
+          ],
+          "route": [
+            "IFルート：ヴィルヘルム",
+            "IF Route: Wilhelm"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "雪月花[♪]",
+                "Snow, Moon, and Flowers[♪]"
+              ],
+              "route": [
+                "IFルート：ヴィルヘルム",
+                "IF Route: Wilhelm"
+              ]
+            }
+          },
+          "summary": [
+            "パックとヴィルヘルムの戦いが終わる。\nヴィルヘルムの胸に去来するのは……",
+            "Puck and Wilhelm’s fight comes to an end. What thoughts drift through Wilhelm’s mind?"
+          ]
+        }
+      }
+    }
+  },
+  "data/progression.json": {
+    "chapters": {
+      "7": {
+        "all": {
+          "0": {
+            "text": [
+              "メインクエスト「6-30 アルコルの可能性」をクリアする",
+              "Complete Main Quest 6-30: Alcor’s Potential"
+            ]
+          }
+        }
+      }
+    },
+    "keys": {
+      "101004": {
+        "how": [
+          "リゼロスメダル交換所で鍵入手",
+          "Obtain the key at the Lost in Memories Medal Exchange."
+        ],
+        "name": [
+          "OVA第1弾 「強敵と書いて『トモダチ』作戦」の鍵",
+          "OVA 1: Key to Operation: Fight Your Way to Friendship"
+        ]
+      },
+      "102601": {
+        "how": [
+          "リゼロスメダル交換所で鍵入手",
+          "Obtain the key at the Lost in Memories Medal Exchange."
+        ],
+        "name": [
+          "OVA第1弾 「商会と最優」の鍵",
+          "OVA 1: Key to The Company and the Finest Knight"
+        ]
+      },
+      "116301": {
+        "how": [
+          "リゼロスメダル交換所で鍵入手",
+          "Obtain the key at the Lost in Memories Medal Exchange."
+        ],
+        "name": [
+          "OVA第1弾 「求む！　腕利きの対戦相手」の鍵",
+          "OVA 1: Key to Wanted! A Skilled Opponent"
+        ]
+      }
+    },
+    "sections": {
+      "7012": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第1話[♪]をクリアする",
+              "Clear Episode 1[♪] of Main Story."
+            ]
+          }
+        }
+      },
+      "7013": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第2話をクリアする",
+              "Clear Episode 2 of Main Story."
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "エミリアに「食べ物を粗末にしちゃいけません」と叱られる",
+              "Get Emilia to scold you for wasting food."
+            ]
+          }
+        }
+      },
+      "7014": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第3話の本編ルートをクリアする",
+              "Clear Episode 3 on the Main Story route."
+            ]
+          }
+        },
+        "challenges": {
+          "0": {
+            "text": [
+              "ラムに「蹴るわよ」と言われる",
+              "Get Ram to say “I’ll kick you.”"
+            ]
+          }
+        }
+      },
+      "7015": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第4話[♪]の本編ルートをクリアする",
+              "Clear Episode 4[♪] on the Main Story route."
+            ]
+          }
+        }
+      },
+      "7016": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第5話[♪]をクリアする",
+              "Clear Episode 5[♪] of Main Story."
+            ]
+          }
+        }
+      },
+      "7211": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第3話のIFルート：ラインハルトルートをクリアする",
+              "Clear Episode 3 of Main Story on IF Route: Reinhard."
+            ]
+          }
+        }
+      },
+      "7311": {
+        "all": {
+          "0": {
+            "text": [
+              "本編  第3話のIFルート：共通ルートをクリアする",
+              "Clear Episode 3 of Main Story on IF Route: Common."
+            ]
+          }
+        }
+      },
+      "7411": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：共通  第4話のIFルート：ユリウスルートをクリアする",
+              "Clear Episode 4 of IF Route: Common on IF Route: Julius."
+            ]
+          }
+        }
+      },
+      "7412": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：ユリウス  第5話[♪]をクリアする",
+              "Clear Episode 5[♪] of IF Route: Julius."
+            ]
+          }
+        }
+      },
+      "7511": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：共通  第4話のIFルート：ヴィルヘルムルートをクリアする",
+              "Clear Episode 4 of IF Route: Common on IF Route: Wilhelm."
+            ]
+          }
+        }
+      },
+      "7512": {
+        "all": {
+          "0": {
+            "text": [
+              "IFルート：ヴィルヘルム  第5話[♪]をクリアする",
+              "Clear Episode 5[♪] of IF Route: Wilhelm."
+            ]
+          }
+        }
+      }
+    }
+  }
+}

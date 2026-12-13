@@ -1,0 +1,612 @@
+[
+  {
+    "id": "character/hetaro01/greetLines/0",
+    "ja": "お姉ちゃんを支えるヘータローです！よろしくね！",
+    "en": "I'm Hetaro. I look after Big Sis! Pleased to meet you!"
+  },
+  {
+    "id": "character/hetaro01/greetLines/1",
+    "ja": "ミミお姉ちゃんが迷惑かけてませんか…？",
+    "en": "Big Sis Mimi hasn't been a bother, has she…?"
+  },
+  {
+    "id": "character/hetaro01/quote",
+    "ja": "お姉ちゃんを支えるヘータローです",
+    "en": "I'm Hetaro. I look after Big Sis."
+  },
+  {
+    "id": "character/hetaro01/tapLines/0",
+    "ja": "わわっ、くすぐったいです！",
+    "en": "Whoa, that tickles!"
+  },
+  {
+    "id": "character/hetaro01/tapLines/1",
+    "ja": "僕も傭兵団の副隊長ですから、がんばります！",
+    "en": "I'm a deputy captain, too, so I'll give it my best!"
+  },
+  {
+    "id": "character/hetaro01/tapLines/2",
+    "ja": "ティビーと力を合わせて陣頭指揮を執ります！",
+    "en": "Tivey and I will join forces and lead from the front!"
+  },
+  {
+    "id": "character/hetaro_musha01/greetLines/0",
+    "ja": "武者装束を身にまとうと、気が引き締まりますね",
+    "en": "Once you put on a warrior's armor, you feel more alert."
+  },
+  {
+    "id": "character/hetaro_musha01/greetLines/1",
+    "ja": "お姉ちゃんを守るために、いざ！",
+    "en": "To protect Big Sis, here I go!"
+  },
+  {
+    "id": "character/hetaro_musha01/quote",
+    "ja": "武者装束で引き締まります",
+    "en": "A Warrior's Armor Sharpens the Mind"
+  },
+  {
+    "id": "character/hetaro_musha01/tapLines/0",
+    "ja": "采配は僕にお任せください！",
+    "en": "Leave the command to me!"
+  },
+  {
+    "id": "character/hetaro_musha01/tapLines/1",
+    "ja": "甲冑が似合っていると言ってもらえて嬉しいです",
+    "en": "I'm glad you think this armor suits me."
+  },
+  {
+    "id": "character/hetaro_musha01/tapLines/2",
+    "ja": "みんなで無事に帰りましょう！",
+    "en": "Let's all make it back safely!"
+  },
+  {
+    "id": "character/mimi01/greetLines/0",
+    "ja": "ミミだよ〜！お腹空いた〜！何かちょーだい！",
+    "en": "It's Mimi! Mimi's hungry! Gimme something to eat!"
+  },
+  {
+    "id": "character/mimi01/greetLines/1",
+    "ja": "わーい！帰ってきた〜！遊ぼう遊ぼう！",
+    "en": "Yay, you're back! Let's play, let's play!"
+  },
+  {
+    "id": "character/mimi01/quote",
+    "ja": "ミミだよ〜！お腹空いた〜！",
+    "en": "It's Mimi! Mimi's hungry!"
+  },
+  {
+    "id": "character/mimi01/tapLines/0",
+    "ja": "えへへ〜！なでなでもっと〜！",
+    "en": "Hehehe! More head pats!"
+  },
+  {
+    "id": "character/mimi01/tapLines/1",
+    "ja": "ミミ、すっごく強いんだからね！がおー！",
+    "en": "Mimi's super strong, you know! Roar!"
+  },
+  {
+    "id": "character/mimi01/tapLines/2",
+    "ja": "美味しいもの食べに連れてって！",
+    "en": "Take Mimi somewhere with good food!"
+  },
+  {
+    "id": "character/mimi_after20y01/greetLines/0",
+    "ja": "大人になったミミだよ！綺麗になったでしょ？",
+    "en": "Mimi's all grown up! Pretty now, aren't I?"
+  },
+  {
+    "id": "character/mimi_after20y01/greetLines/1",
+    "ja": "相変わらず元気いっぱいにゃ！",
+    "en": "Still full of energy, nya!"
+  },
+  {
+    "id": "character/mimi_after20y01/quote",
+    "ja": "大人になったミミだよ！",
+    "en": "Mimi, All Grown Up!"
+  },
+  {
+    "id": "character/mimi_after20y01/tapLines/0",
+    "ja": "ふふっ、頭撫でてくれるの？嬉しいな！",
+    "en": "Hehe, you're patting my head? Yay!"
+  },
+  {
+    "id": "character/mimi_after20y01/tapLines/1",
+    "ja": "昔と変わらず、みんなを守るよ！",
+    "en": "I'll protect everyone like I always did!"
+  },
+  {
+    "id": "character/mimi_after20y01/tapLines/2",
+    "ja": "美味しいご飯、奢ってね！",
+    "en": "You're buying Mimi a good meal, right?"
+  },
+  {
+    "id": "character/mimi_halloween01/greetLines/0",
+    "ja": "おかえりなさい！ミミです",
+    "en": "Welcome back! It's Mimi."
+  },
+  {
+    "id": "character/mimi_halloween01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/mimi_halloween01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles!"
+  },
+  {
+    "id": "character/mimi_halloween01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Did you call Mimi?"
+  },
+  {
+    "id": "character/mimi_musha01/greetLines/0",
+    "ja": "武者姿のミミだよ！いざ出陣にゃ！",
+    "en": "It's Warrior Mimi! To battle, nya!"
+  },
+  {
+    "id": "character/mimi_musha01/greetLines/1",
+    "ja": "兜がちょっと重いけど負けないもん！",
+    "en": "The helmet's a little heavy, but Mimi won't lose!"
+  },
+  {
+    "id": "character/mimi_musha01/quote",
+    "ja": "武者姿のミミ、かっこいい？",
+    "en": "Warrior Mimi Looks Cool, Right?"
+  },
+  {
+    "id": "character/mimi_musha01/tapLines/0",
+    "ja": "えいえいおー！勝利の雄叫びだ〜！",
+    "en": "Hip, hip, hooray! That's Mimi's victory cry!"
+  },
+  {
+    "id": "character/mimi_musha01/tapLines/1",
+    "ja": "ミミの太刀筋、見切れるかにゃ？",
+    "en": "Can you read Mimi's sword swing, nya?"
+  },
+  {
+    "id": "character/mimi_musha01/tapLines/2",
+    "ja": "へへっ、かっこいいでしょ！",
+    "en": "Heh, cool, right?"
+  },
+  {
+    "id": "character/petra01/greetLines/0",
+    "ja": "スバル様、おかえりなさい！",
+    "en": "Welcome home, Master Subaru!"
+  },
+  {
+    "id": "character/petra01/greetLines/1",
+    "ja": "村一番の美少女ペトラです！",
+    "en": "I'm Petra, the prettiest girl in the village!"
+  },
+  {
+    "id": "character/petra01/greetLines/2",
+    "ja": "今日も張り切ってお手伝いします！",
+    "en": "I'm ready to help again today!"
+  },
+  {
+    "id": "character/petra01/quote",
+    "ja": "村一番の美少女ペトラです！",
+    "en": "I'm Petra, the prettiest girl in the village!"
+  },
+  {
+    "id": "character/petra01/tapLines/0",
+    "ja": "えへへ、頭撫でてくれるんですか？",
+    "en": "Hehe, are you going to pat my head?"
+  },
+  {
+    "id": "character/petra01/tapLines/1",
+    "ja": "もう子供扱いしないでください〜！",
+    "en": "Please stop treating me like a little kid!"
+  },
+  {
+    "id": "character/petra01/tapLines/2",
+    "ja": "スバル様のために、紅茶淹れてきますね！",
+    "en": "I'll go make you some tea, Master Subaru!"
+  },
+  {
+    "id": "character/petra01/tapLines/3",
+    "ja": "ペトラ、もっともっと役に立ちたいです！",
+    "en": "I want to be even more helpful!"
+  },
+  {
+    "id": "character/petra_maid01/greetLines/0",
+    "ja": "ロズワール邸見習いメイドのペトラです！",
+    "en": "I'm Petra, a maid in training at Roswaal Manor!"
+  },
+  {
+    "id": "character/petra_maid01/greetLines/1",
+    "ja": "先輩のレム様やラム様を見習って、お掃除がんばります！",
+    "en": "I'll work hard at cleaning, just like my seniors Rem and Ram!"
+  },
+  {
+    "id": "character/petra_maid01/quote",
+    "ja": "見習いメイド、がんばります！",
+    "en": "This Maid in Training Will Do Her Best!"
+  },
+  {
+    "id": "character/petra_maid01/tapLines/0",
+    "ja": "お屋敷をピカピカにしてきました！",
+    "en": "I made the whole mansion sparkle!"
+  },
+  {
+    "id": "character/petra_maid01/tapLines/1",
+    "ja": "ふふっ、メイド服似合ってますか？",
+    "en": "Hehe, does my maid uniform suit me?"
+  },
+  {
+    "id": "character/petra_maid01/tapLines/2",
+    "ja": "スバル様のお世話はペトラにお任せください！",
+    "en": "You can count on me to look after Master Subaru!"
+  },
+  {
+    "id": "character/petra_valentine01/greetLines/0",
+    "ja": "おかえりなさい！ペトラです",
+    "en": "Welcome back! It's Petra."
+  },
+  {
+    "id": "character/petra_valentine01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/petra_valentine01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/petra_valentine01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/petra_xmas01/greetLines/0",
+    "ja": "メリークリスマス、スバル様！",
+    "en": "Merry Christmas, Master Subaru!"
+  },
+  {
+    "id": "character/petra_xmas01/greetLines/1",
+    "ja": "クリスマスの飾り付け、一緒にやりました！",
+    "en": "We put up the Christmas decorations together!"
+  },
+  {
+    "id": "character/petra_xmas01/quote",
+    "ja": "サンタさんのお手伝いです！",
+    "en": "Santa's Helper!"
+  },
+  {
+    "id": "character/petra_xmas01/tapLines/0",
+    "ja": "プレゼント、喜んでもらえるといいな",
+    "en": "I hope they like their presents."
+  },
+  {
+    "id": "character/petra_xmas01/tapLines/1",
+    "ja": "えへへ、雪が降ってきましたね！",
+    "en": "Hehe, it's starting to snow!"
+  },
+  {
+    "id": "character/petra_xmas01/tapLines/2",
+    "ja": "スバル様と過ごせて嬉しいです！",
+    "en": "I'm happy to spend this time with you, Master Subaru!"
+  },
+  {
+    "id": "character/ricardo01/greetLines/0",
+    "ja": "ガッハッハ！『鉄の牙』隊長リカード様や！",
+    "en": "Gahahaha! Ricardo himself, captain of the Iron Fang!"
+  },
+  {
+    "id": "character/ricardo01/greetLines/1",
+    "ja": "お前さんのこと、守ったるから安心しとき！",
+    "en": "I'll keep you safe. Don't you worry!"
+  },
+  {
+    "id": "character/ricardo01/quote",
+    "ja": "『鉄の牙』隊長リカードや！",
+    "en": "I'm Ricardo, captain of the Iron Fang!"
+  },
+  {
+    "id": "character/ricardo01/tapLines/0",
+    "ja": "痛快にいこうや！",
+    "en": "Let's make it a good one!"
+  },
+  {
+    "id": "character/ricardo01/tapLines/1",
+    "ja": "おっ、肩でも揉んでくれるんか？",
+    "en": "Oh, offering a shoulder rub, are you?"
+  },
+  {
+    "id": "character/ricardo01/tapLines/2",
+    "ja": "嬢ちゃんの頼みなら命懸けで応えるで！",
+    "en": "If the boss asks, I'll risk my life to get it done!"
+  },
+  {
+    "id": "character/theresia01/greetLines/0",
+    "ja": "私の名前はテレシア。『剣聖』テレシア・ヴァン・アストレアよ",
+    "en": "My name is Theresia. Theresia van Astrea, the Sword Saint."
+  },
+  {
+    "id": "character/theresia01/greetLines/1",
+    "ja": "花を見るのが好きなの。貴方は花が好き？",
+    "en": "I like looking at flowers. Do you like them?"
+  },
+  {
+    "id": "character/theresia01/greetLines/2",
+    "ja": "剣を振るうのは、大切な人を守るため…",
+    "en": "I wield a sword to protect the people I love…"
+  },
+  {
+    "id": "character/theresia01/quote",
+    "ja": "剣を厭う剣聖、テレシアよ",
+    "en": "I'm Theresia, a Sword Saint who dislikes the sword."
+  },
+  {
+    "id": "character/theresia01/tapLines/0",
+    "ja": "ふふっ、優しい手ね",
+    "en": "Hehe, yours is a gentle hand."
+  },
+  {
+    "id": "character/theresia01/tapLines/1",
+    "ja": "花冠、一緒に作ってみる？",
+    "en": "Would you like to make a crown of flowers with me?"
+  },
+  {
+    "id": "character/theresia01/tapLines/2",
+    "ja": "私は、剣が好きじゃないの…でも、守りたい人がいるから",
+    "en": "I don't like swords… But there are people I want to protect."
+  },
+  {
+    "id": "character/theresia01/tapLines/3",
+    "ja": "貴方が無事でいてくれることが、私の願いよ",
+    "en": "My wish is for you to be safe."
+  },
+  {
+    "id": "character/theresia_armor01/greetLines/0",
+    "ja": "王国を守るため、剣聖の務めを果たします",
+    "en": "I will fulfill my duty as Sword Saint and protect the kingdom."
+  },
+  {
+    "id": "character/theresia_armor01/greetLines/1",
+    "ja": "剣を取らねばならない時が来たのね",
+    "en": "The time has come to take up my sword."
+  },
+  {
+    "id": "character/theresia_armor01/quote",
+    "ja": "アストレアの剣にかけて",
+    "en": "On the Sword of the Astreas"
+  },
+  {
+    "id": "character/theresia_armor01/tapLines/0",
+    "ja": "龍剣レイドが、光を放っています",
+    "en": "The Dragon Sword Reid is shining."
+  },
+  {
+    "id": "character/theresia_armor01/tapLines/1",
+    "ja": "私にできること、全てを尽くします",
+    "en": "I will do everything I can."
+  },
+  {
+    "id": "character/theresia_armor01/tapLines/2",
+    "ja": "恐れずに進みましょう",
+    "en": "Let us go on without fear."
+  },
+  {
+    "id": "character/theresia_halloween/greetLines/0",
+    "ja": "おかえりなさい！テレシアです",
+    "en": "Welcome back. It's Theresia."
+  },
+  {
+    "id": "character/theresia_halloween/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/theresia_halloween/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/theresia_halloween/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/theresia_wedding01/greetLines/0",
+    "ja": "ヴィルヘルムに捧げる純白の花嫁衣裳よ",
+    "en": "This pure white bridal outfit is for Wilhelm."
+  },
+  {
+    "id": "character/theresia_wedding01/greetLines/1",
+    "ja": "生涯を共に歩む誓いを立てました",
+    "en": "I vowed to walk beside him all my life."
+  },
+  {
+    "id": "character/theresia_wedding01/quote",
+    "ja": "白無垢の花嫁",
+    "en": "Bride in Pure White"
+  },
+  {
+    "id": "character/theresia_wedding01/tapLines/0",
+    "ja": "貴方に見守られて、幸せです",
+    "en": "I'm happy to have you here with me."
+  },
+  {
+    "id": "character/theresia_wedding01/tapLines/1",
+    "ja": "ふふっ、少し照れくさいわね",
+    "en": "Hehe, it's a little embarrassing, isn't it?"
+  },
+  {
+    "id": "character/theresia_wedding01/tapLines/2",
+    "ja": "この幸せが、永遠に続きますように…",
+    "en": "May this happiness last forever…"
+  },
+  {
+    "id": "character/theresia_xmas01/greetLines/0",
+    "ja": "おかえりなさい！テレシアです",
+    "en": "Welcome back. It's Theresia."
+  },
+  {
+    "id": "character/theresia_xmas01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/theresia_xmas01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/theresia_xmas01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/tibby01/greetLines/0",
+    "ja": "ティビーです。帳簿の計算ならお任せください",
+    "en": "I'm Tivey. You can leave the accounts to me."
+  },
+  {
+    "id": "character/tibby01/greetLines/1",
+    "ja": "ミミ姉ちゃんたちの手綱を握るのが僕の仕事です",
+    "en": "It's my job to rein in Mimi and the others."
+  },
+  {
+    "id": "character/tibby01/quote",
+    "ja": "ティビーです。帳簿なら任せてください",
+    "en": "I'm Tivey. Leave the books to me."
+  },
+  {
+    "id": "character/tibby01/tapLines/0",
+    "ja": "計算が狂うので突かないでください…",
+    "en": "Please don't poke me. I'll lose my count…"
+  },
+  {
+    "id": "character/tibby01/tapLines/1",
+    "ja": "ふぅ、経費の計算が大変なんですよ",
+    "en": "Phew, running the numbers on expenses is hard work."
+  },
+  {
+    "id": "character/tibby01/tapLines/2",
+    "ja": "でも、家族のためならがんばれます",
+    "en": "But I can do it for my family."
+  },
+  {
+    "id": "character/wilhelm01/greetLines/0",
+    "ja": "クルシュ様に仕える執事、ヴィルヘルム・ヴァン・アストレアと申します",
+    "en": "I am Wilhelm van Astrea, butler in Lady Crusch's service."
+  },
+  {
+    "id": "character/wilhelm01/greetLines/1",
+    "ja": "剣に生き、剣に生かされてきた老骨でございます",
+    "en": "I'm an old man who has lived by the sword and been kept alive by it."
+  },
+  {
+    "id": "character/wilhelm01/greetLines/2",
+    "ja": "お帰りをお待ちしておりました",
+    "en": "I've been awaiting your return."
+  },
+  {
+    "id": "character/wilhelm01/quote",
+    "ja": "老剣士の風格",
+    "en": "Bearing of a Veteran Swordsman"
+  },
+  {
+    "id": "character/wilhelm01/tapLines/0",
+    "ja": "老骨に何かご用でしょうか",
+    "en": "Is there something you'd like from this old man?"
+  },
+  {
+    "id": "character/wilhelm01/tapLines/1",
+    "ja": "妻テレシアの面影が、今も胸に…",
+    "en": "I still hold my wife Theresia's image in my heart…"
+  },
+  {
+    "id": "character/wilhelm01/tapLines/2",
+    "ja": "剣の道に終わりはございません",
+    "en": "The way of the sword has no end."
+  },
+  {
+    "id": "character/wilhelm01/tapLines/3",
+    "ja": "ふむ、鍛錬の成果が実を結ぶことを祈っております",
+    "en": "Hm. I hope that your training will bear fruit."
+  },
+  {
+    "id": "character/wilhelm_kenkibanka01/greetLines/0",
+    "ja": "おかえりなさい！ヴィルヘルムです",
+    "en": "Welcome back. It's Wilhelm."
+  },
+  {
+    "id": "character/wilhelm_kenkibanka01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/wilhelm_kenkibanka01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hm, that tickles."
+  },
+  {
+    "id": "character/wilhelm_kenkibanka01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/wilhelm_weapon02/greetLines/0",
+    "ja": "この剣に懸けて、主をお守りいたします",
+    "en": "On this sword, I swear to protect my lady."
+  },
+  {
+    "id": "character/wilhelm_weapon02/greetLines/1",
+    "ja": "刃に迷いはございません",
+    "en": "My blade does not hesitate."
+  },
+  {
+    "id": "character/wilhelm_weapon02/quote",
+    "ja": "我が剣戟、受けてみよ",
+    "en": "Match My Blade, if You Can"
+  },
+  {
+    "id": "character/wilhelm_weapon02/tapLines/0",
+    "ja": "白鯨への一撃、魂に刻み込みました",
+    "en": "I've carved the blow that felled the White Whale into my soul."
+  },
+  {
+    "id": "character/wilhelm_weapon02/tapLines/1",
+    "ja": "妻の仇を討つまで、私は倒れぬ",
+    "en": "I will not fall until my wife is avenged."
+  },
+  {
+    "id": "character/wilhelm_weapon02/tapLines/2",
+    "ja": "研ぎ澄まされた刃の気迫をお感じくだされ",
+    "en": "Feel the strength of a finely honed blade."
+  },
+  {
+    "id": "character/wilhelm_young01/greetLines/0",
+    "ja": "俺はヴィルヘルム。剣を振るうことしか知らねえ",
+    "en": "I'm Wilhelm. All I know how to do is swing a sword."
+  },
+  {
+    "id": "character/wilhelm_young01/greetLines/1",
+    "ja": "誰であろうと、俺の前を遮る奴は斬る",
+    "en": "Anyone who stands in my way gets cut down. I don't care who."
+  },
+  {
+    "id": "character/wilhelm_young01/quote",
+    "ja": "若き剣鬼、ただ一振りの剣となりて",
+    "en": "The Young Sword Devil, a Blade and Nothing More"
+  },
+  {
+    "id": "character/wilhelm_young01/tapLines/0",
+    "ja": "馴れ合うつもりはねえよ",
+    "en": "I'm not here to make friends."
+  },
+  {
+    "id": "character/wilhelm_young01/tapLines/1",
+    "ja": "剣の腕を試したいなら相手になるぜ",
+    "en": "If you want to test your swordsmanship, I'll oblige."
+  },
+  {
+    "id": "character/wilhelm_young01/tapLines/2",
+    "ja": "…テレシア、お前はなぜ花を見るんだ",
+    "en": "…Theresia, why do you look at the flowers?"
+  }
+]

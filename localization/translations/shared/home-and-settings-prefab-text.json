@@ -1,0 +1,697 @@
+[
+  {
+    "id": "ui/prefabs/common_dialog.json/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "common dialogのタイトル",
+    "en": "Common Dialog Title"
+  },
+  {
+    "id": "ui/prefabs/common_dialog.json/children/0/children/1/children/0/children/2/children/0/components/0/m_text",
+    "ja": "ここに要件が入ります。\n文字数にあわせてダイアログが可変するように設計しています。\nanim_effのトップノードにあるrect transformに可変した際のimg_dialogのtransformのwidth、heightの値を転写することは可能でしょうか。アニメーション用の素材がそのサイズで自動可変するようにしたいと思ってます。",
+    "en": "The message goes here.\nThe dialog is designed to resize to fit the text.\nCan we copy the resized width and height of the img_dialog transform to the RectTransform at the top of anim_eff? That would let the animation assets resize automatically."
+  },
+  {
+    "id": "ui/prefabs/common_dialog.json/children/0/children/1/children/0/children/2/children/1/children/1/components/0/m_text",
+    "ja": "バトルコンテニュー時のその他の事項については\nMENU内の「特商法補足事項」をご確認ください",
+    "en": "For details on battle continues, see Additional Commercial Disclosures in the menu."
+  },
+  {
+    "id": "ui/prefabs/common_dialog.json/children/0/children/1/children/0/children/3/children/1/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "プレゼントボックスへ",
+    "en": "Go to Gift Box"
+  },
+  {
+    "id": "ui/prefabs/common_dialog.json/children/0/children/1/children/0/children/3/children/2/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "プレゼントボックスへ",
+    "en": "Go to Gift Box"
+  },
+  {
+    "id": "ui/prefabs/home_balloon_cell.json/children/0/children/1/components/0/m_text",
+    "ja": "セリフ一行に１０文字\n最大２０文字",
+    "en": "Ten characters per line\nTwenty characters total"
+  },
+  {
+    "id": "ui/prefabs/home_balloon_l.json/children/0/children/4/components/0/m_text",
+    "ja": "セリフ一行に２２文字\nああああああああああああああああああああああ\nああああああああああああああああああああああ",
+    "en": "Twenty-two characters per line\nAaaaaaaaaaaaaaaaaaaaaa\nAaaaaaaaaaaaaaaaaaaaaa"
+  },
+  {
+    "id": "ui/prefabs/home_main_btn.json/children/0/children/0/children/2/components/0/m_text",
+    "ja": "対戦一覧へ",
+    "en": "Go to Battles"
+  },
+  {
+    "id": "ui/prefabs/home_main_btn.json/children/0/children/0/children/3/components/0/m_text",
+    "ja": "growup",
+    "en": "growup"
+  },
+  {
+    "id": "ui/prefabs/home_main_btn_03.json/children/0/children/0/children/3/components/0/m_text",
+    "ja": "アリーナ",
+    "en": "Arena"
+  },
+  {
+    "id": "ui/prefabs/home_main_btn_03.json/children/0/children/0/children/4/components/0/m_text",
+    "ja": "arena",
+    "en": "arena"
+  },
+  {
+    "id": "ui/prefabs/home_main_btn_03.json/children/0/children/0/children/6/components/0/m_text",
+    "ja": "99:99:99",
+    "en": "99:99:99"
+  },
+  {
+    "id": "ui/prefabs/home_main_btn_03.json/children/0/children/0/children/7/children/1/children/0/components/0/m_text",
+    "ja": "キャンペーン開催中！",
+    "en": "Campaign Underway!"
+  },
+  {
+    "id": "ui/prefabs/home_main_s_btn.json/children/0/children/3/components/0/m_text",
+    "ja": "アイテム\n確認",
+    "en": "View\nItems"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/0/children/0/children/0/children/0/children/0/children/3/components/0/m_text",
+    "ja": "アリーナ",
+    "en": "Arena"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/0/children/0/children/0/children/0/children/0/children/4/components/0/m_text",
+    "ja": "arena",
+    "en": "arena"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/0/children/0/children/0/children/0/children/0/children/6/components/0/m_text",
+    "ja": "99:99:99",
+    "en": "99:99:99"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/0/children/0/children/0/children/0/children/0/children/7/children/1/children/0/components/0/m_text",
+    "ja": "キャンペーン開催中！",
+    "en": "Campaign Underway!"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/1/children/0/children/0/children/0/children/0/children/3/components/0/m_text",
+    "ja": "記憶結晶\n強化",
+    "en": "Enhance\nMemory Crystals"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/1/children/0/children/0/children/0/children/0/children/4/components/0/m_text",
+    "ja": "growup",
+    "en": "growup"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/1/children/0/children/1/children/0/children/0/children/3/components/0/m_text",
+    "ja": "カード\n強化",
+    "en": "Enhance\nCards"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/1/children/0/children/1/children/0/children/0/children/4/components/0/m_text",
+    "ja": "growup",
+    "en": "growup"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/1/children/0/children/2/children/0/children/0/children/3/components/0/m_text",
+    "ja": "属性\n強化",
+    "en": "Enhance\nAttributes"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/1/children/0/children/2/children/0/children/0/children/4/components/0/m_text",
+    "ja": "growup",
+    "en": "growup"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/1/children/0/children/3/children/0/children/0/children/3/components/0/m_text",
+    "ja": "アイテム\n確認",
+    "en": "View\nItems"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/1/children/0/children/4/children/0/children/0/children/3/components/0/m_text",
+    "ja": "ギャラリー",
+    "en": "Gallery"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/2/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "パックの販売はされていません",
+    "en": "No packs are available."
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/2/children/0/children/0/children/0/children/1/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "魔法石",
+    "en": "Magic Stones"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/2/children/0/children/0/children/0/children/1/children/0/children/0/children/0/children/0/children/3/components/0/m_text",
+    "ja": "魔法石",
+    "en": "Magic Stones"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/2/children/0/children/0/children/0/children/1/children/0/children/0/children/0/children/3/children/2/components/0/m_text",
+    "ja": "チケット",
+    "en": "Tickets"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/2/children/0/children/0/children/0/children/1/children/0/children/0/children/0/children/3/children/3/components/0/m_text",
+    "ja": "チケット",
+    "en": "Tickets"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/2/children/0/children/0/children/0/children/2/children/0/components/0/m_text",
+    "ja": "ガチャ一覧",
+    "en": "Summons"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/3/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "パックの販売はされていません",
+    "en": "No packs are available."
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/3/children/0/children/0/children/0/children/1/children/2/components/0/m_text",
+    "ja": "パックの販売はされていません",
+    "en": "No packs are available."
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/3/children/0/children/0/children/0/children/2/children/2/components/0/m_text",
+    "ja": "パックの販売はされていません",
+    "en": "No packs are available."
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/3/children/0/children/0/children/0/children/3/children/2/components/0/m_text",
+    "ja": "パックの販売はされていません",
+    "en": "No packs are available."
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/3/children/0/children/0/children/0/children/4/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "アイテム",
+    "en": "Items"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/3/children/0/children/0/children/0/children/4/children/0/children/0/children/0/children/0/children/3/components/0/m_text",
+    "ja": "パック",
+    "en": "Packs"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/4/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "ない場合のテキスト",
+    "en": "Empty State Text"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/4/children/0/children/0/children/0/children/1/children/0/components/0/m_text",
+    "ja": "交換所一覧",
+    "en": "Exchanges"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/4/children/1/children/0/children/1/children/0/children/0/components/0/m_text",
+    "ja": "キャラ交換",
+    "en": "Character Exchange"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/4/children/1/children/0/children/1/children/1/children/3/components/0/m_text",
+    "ja": "ない場合のテキスト",
+    "en": "Empty State Text"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/0/children/0/children/0/children/4/children/1/children/0/children/1/children/2/children/2/components/0/m_text",
+    "ja": "ない場合のテキスト",
+    "en": "Empty State Text"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/10/children/0/children/0/children/1/components/0/m_text",
+    "ja": "記憶の道標",
+    "en": "Memory Milestones"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/13/children/0/children/2/children/0/components/0/m_text",
+    "ja": "MISSION",
+    "en": "MISSION"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/13/children/0/children/2/children/2/components/0/m_text",
+    "ja": "メモリーボードパネルを開放する",
+    "en": "Unlock Memory Board Panel"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/13/children/0/children/3/children/0/components/0/m_text",
+    "ja": "MISSION",
+    "en": "MISSION"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/13/children/0/children/3/children/2/components/0/m_text",
+    "ja": "メモリーボードパネルを開放する",
+    "en": "Unlock Memory Board Panel"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/13/children/0/children/4/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "受取",
+    "en": "Claim"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/13/children/0/children/6/children/0/components/0/m_text",
+    "ja": "コンプリートで★3キャラ確定チケット",
+    "en": "Complete to earn a guaranteed 3-star character ticket"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/14/children/0/children/0/children/0/children/4/components/0/m_text",
+    "ja": "セリフ一行に２２文字\nああああああああああああああああああああああ\nああああああああああああああああああああああ",
+    "en": "Twenty-two characters per line\nAaaaaaaaaaaaaaaaaaaaaa\nAaaaaaaaaaaaaaaaaaaaaa"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/5/children/0/children/0/children/1/components/0/m_text",
+    "ja": "キャンペーン\n開催中",
+    "en": "Campaign\nUnderway"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/5/children/1/children/0/children/1/components/0/m_text",
+    "ja": "ブースト発動中",
+    "en": "Boost Active"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/6/children/0/children/0/children/1/components/0/m_text",
+    "ja": "セリフ一行に１０文字\n最大２０文字",
+    "en": "Ten characters per line\nTwenty characters total"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/8/children/0/children/1/children/2/components/0/m_text",
+    "ja": "BOX",
+    "en": "BOX"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/8/children/1/children/1/children/2/components/0/m_text",
+    "ja": "MISSION",
+    "en": "MISSION"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/8/children/2/children/1/children/2/components/0/m_text",
+    "ja": "MISSION",
+    "en": "MISSION"
+  },
+  {
+    "id": "ui/prefabs/home_ui.json/children/0/children/3/children/1/children/9/children/0/children/0/children/0/children/1/components/0/m_text",
+    "ja": "お知らせ",
+    "en": "Notices"
+  },
+  {
+    "id": "ui/prefabs/menu_cell.json/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "お知らせ",
+    "en": "Notices"
+  },
+  {
+    "id": "ui/prefabs/menu_dialog_ui.json/children/0/children/1/children/0/children/1/components/0/m_text",
+    "ja": "設定",
+    "en": "Settings"
+  },
+  {
+    "id": "ui/prefabs/menu_home_chara_cell.json/children/0/children/2/components/0/m_text",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "ui/prefabs/menu_home_chara_cell.json/children/0/children/3/children/0/components/0/m_text",
+    "ja": "親愛度",
+    "en": "Affinity"
+  },
+  {
+    "id": "ui/prefabs/menu_home_chara_cell.json/children/0/children/3/children/1/components/0/m_text",
+    "ja": "4029/9999",
+    "en": "4029/9999"
+  },
+  {
+    "id": "ui/prefabs/menu_home_chara_cell.json/children/0/children/3/children/2/children/1/children/0/components/0/m_text",
+    "ja": "1",
+    "en": "1"
+  },
+  {
+    "id": "ui/prefabs/menu_home_chara_cell.json/children/0/children/4/children/0/children/0/components/0/m_text",
+    "ja": "設定中",
+    "en": "Selected"
+  },
+  {
+    "id": "ui/prefabs/menu_home_chara_cell.json/children/0/children/4/children/1/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "設定する",
+    "en": "Select"
+  },
+  {
+    "id": "ui/prefabs/menu_home_chara_ui.json/children/0/children/1/children/1/children/0/components/0/m_text",
+    "ja": "ホームキャラ設定",
+    "en": "Home Character Settings"
+  },
+  {
+    "id": "ui/prefabs/menu_option_3slide_cell.json/children/0/children/0/components/0/m_text",
+    "ja": "低(省電力)",
+    "en": "Low (Power Saving)"
+  },
+  {
+    "id": "ui/prefabs/menu_option_3slide_cell.json/children/0/children/1/components/0/m_text",
+    "ja": "標準",
+    "en": "Standard"
+  },
+  {
+    "id": "ui/prefabs/menu_option_3slide_cell.json/children/0/children/2/components/0/m_text",
+    "ja": "最高",
+    "en": "Maximum"
+  },
+  {
+    "id": "ui/prefabs/menu_option_4slide_cell.json/children/0/children/0/components/0/m_text",
+    "ja": "低(省電力)",
+    "en": "Low (Power Saving)"
+  },
+  {
+    "id": "ui/prefabs/menu_option_4slide_cell.json/children/0/children/1/components/0/m_text",
+    "ja": "標準",
+    "en": "Standard"
+  },
+  {
+    "id": "ui/prefabs/menu_option_4slide_cell.json/children/0/children/2/components/0/m_text",
+    "ja": "高",
+    "en": "High"
+  },
+  {
+    "id": "ui/prefabs/menu_option_4slide_cell.json/children/0/children/3/components/0/m_text",
+    "ja": "最高",
+    "en": "Maximum"
+  },
+  {
+    "id": "ui/prefabs/menu_option_check_cell.json/children/0/children/2/components/0/m_text",
+    "ja": "スタミナ全回復",
+    "en": "Stamina Fully Restored"
+  },
+  {
+    "id": "ui/prefabs/menu_option_drama_dialog_ui.json/children/0/children/1/children/0/children/1/children/0/components/0/m_text",
+    "ja": "ドラマ設定",
+    "en": "Story Settings"
+  },
+  {
+    "id": "ui/prefabs/menu_option_drama_dialog_ui.json/children/0/children/1/children/0/children/2/children/0/children/0/children/0/components/0/m_text",
+    "ja": "文字送り速度",
+    "en": "Text Speed"
+  },
+  {
+    "id": "ui/prefabs/menu_option_drama_dialog_ui.json/children/0/children/1/children/0/children/2/children/0/children/1/children/0/children/0/children/0/components/0/m_text",
+    "ja": "ふつう",
+    "en": "Normal"
+  },
+  {
+    "id": "ui/prefabs/menu_option_drama_dialog_ui.json/children/0/children/1/children/0/children/2/children/0/children/1/children/0/children/0/children/1/components/0/m_text",
+    "ja": "はやい",
+    "en": "Fast"
+  },
+  {
+    "id": "ui/prefabs/menu_option_drama_dialog_ui.json/children/0/children/1/children/0/children/2/children/0/children/1/children/0/children/0/children/2/components/0/m_text",
+    "ja": "一括表示",
+    "en": "Instant"
+  },
+  {
+    "id": "ui/prefabs/menu_option_drama_dialog_ui.json/children/0/children/1/children/0/children/2/children/1/children/0/children/0/components/0/m_text",
+    "ja": "早送り設定",
+    "en": "Fast-Forward Settings"
+  },
+  {
+    "id": "ui/prefabs/menu_option_drama_dialog_ui.json/children/0/children/1/children/0/children/2/children/1/children/1/children/0/children/0/children/2/components/0/m_text",
+    "ja": "未読のセリフで停止",
+    "en": "Stop at Unread Dialogue"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/0/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "バトル設定",
+    "en": "Battle Settings"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/0/children/1/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "ドラマ設定",
+    "en": "Story Settings"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/1/children/0/children/0/components/0/m_text",
+    "ja": "画質設定",
+    "en": "Graphics Settings"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/1/children/1/children/0/children/0/children/0/components/0/m_text",
+    "ja": "低(省電力)",
+    "en": "Low (Power Saving)"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/1/children/1/children/0/children/0/children/1/components/0/m_text",
+    "ja": "標準",
+    "en": "Standard"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/1/children/1/children/0/children/0/children/2/components/0/m_text",
+    "ja": "高",
+    "en": "High"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/1/children/1/children/0/children/0/children/3/components/0/m_text",
+    "ja": "最高",
+    "en": "Maximum"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/0/children/0/components/0/m_text",
+    "ja": "サウンド設定",
+    "en": "Sound Settings"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/0/children/0/children/0/children/1/components/0/m_text",
+    "ja": "BGM",
+    "en": "BGM"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/0/children/0/children/1/children/0/components/0/m_text",
+    "ja": "0",
+    "en": "0"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/0/children/0/children/1/children/1/components/0/m_text",
+    "ja": "1",
+    "en": "1"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/0/children/0/children/1/children/2/components/0/m_text",
+    "ja": "2",
+    "en": "2"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/0/children/0/children/1/children/3/components/0/m_text",
+    "ja": "3",
+    "en": "3"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/0/children/0/children/1/children/4/components/0/m_text",
+    "ja": "4",
+    "en": "4"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/0/children/0/children/1/children/5/components/0/m_text",
+    "ja": "5",
+    "en": "5"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/0/children/0/children/1/children/6/components/0/m_text",
+    "ja": "6",
+    "en": "6"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/0/children/0/children/1/children/7/components/0/m_text",
+    "ja": "7",
+    "en": "7"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/0/children/0/children/1/children/8/components/0/m_text",
+    "ja": "8",
+    "en": "8"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/0/children/0/children/1/children/9/components/0/m_text",
+    "ja": "9",
+    "en": "9"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/1/children/0/children/0/children/1/components/0/m_text",
+    "ja": "効果音",
+    "en": "Sound Effects"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/1/children/0/children/1/children/0/components/0/m_text",
+    "ja": "0",
+    "en": "0"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/1/children/0/children/1/children/1/components/0/m_text",
+    "ja": "1",
+    "en": "1"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/1/children/0/children/1/children/2/components/0/m_text",
+    "ja": "2",
+    "en": "2"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/1/children/0/children/1/children/3/components/0/m_text",
+    "ja": "3",
+    "en": "3"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/1/children/0/children/1/children/4/components/0/m_text",
+    "ja": "4",
+    "en": "4"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/1/children/0/children/1/children/5/components/0/m_text",
+    "ja": "5",
+    "en": "5"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/1/children/0/children/1/children/6/components/0/m_text",
+    "ja": "6",
+    "en": "6"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/1/children/0/children/1/children/7/components/0/m_text",
+    "ja": "7",
+    "en": "7"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/1/children/0/children/1/children/8/components/0/m_text",
+    "ja": "8",
+    "en": "8"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/1/children/0/children/1/children/9/components/0/m_text",
+    "ja": "9",
+    "en": "9"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/2/children/0/children/0/children/1/components/0/m_text",
+    "ja": "ボイス",
+    "en": "Voice"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/2/children/0/children/1/children/0/components/0/m_text",
+    "ja": "0",
+    "en": "0"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/2/children/0/children/1/children/1/components/0/m_text",
+    "ja": "1",
+    "en": "1"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/2/children/0/children/1/children/2/components/0/m_text",
+    "ja": "2",
+    "en": "2"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/2/children/0/children/1/children/3/components/0/m_text",
+    "ja": "3",
+    "en": "3"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/2/children/0/children/1/children/4/components/0/m_text",
+    "ja": "4",
+    "en": "4"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/2/children/0/children/1/children/5/components/0/m_text",
+    "ja": "5",
+    "en": "5"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/2/children/0/children/1/children/6/components/0/m_text",
+    "ja": "6",
+    "en": "6"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/2/children/0/children/1/children/7/components/0/m_text",
+    "ja": "7",
+    "en": "7"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/2/children/0/children/1/children/8/components/0/m_text",
+    "ja": "8",
+    "en": "8"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/2/children/1/children/2/children/0/children/1/children/9/components/0/m_text",
+    "ja": "9",
+    "en": "9"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/3/children/0/children/0/components/0/m_text",
+    "ja": "通知設定",
+    "en": "Notification Settings"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/0/children/0/children/0/children/0/children/3/children/1/children/0/children/0/children/2/components/0/m_text",
+    "ja": "スタミナ全回復",
+    "en": "Stamina Fully Restored"
+  },
+  {
+    "id": "ui/prefabs/menu_option_ui.json/children/0/children/1/children/1/children/0/components/0/m_text",
+    "ja": "オプション",
+    "en": "Options"
+  },
+  {
+    "id": "ui/prefabs/menu_ui.json/children/0/children/1/children/0/children/0/children/1/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "ホームキャラ設定",
+    "en": "Home Character Settings"
+  },
+  {
+    "id": "ui/prefabs/menu_ui.json/children/0/children/1/children/0/children/0/children/1/children/1/components/0/m_text",
+    "ja": "※AppleID、Facebookで引き継ぐ際、 未連携であれば連携を開始します。",
+    "en": "Transferring with Apple ID or Facebook links the account if it isn't linked yet."
+  },
+  {
+    "id": "ui/prefabs/menu_ui.json/children/0/children/1/children/1/children/0/components/0/m_text",
+    "ja": "メニュー",
+    "en": "Menu"
+  },
+  {
+    "id": "ui/prefabs/title_ui.json/children/0/children/3/children/0/children/0/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "一括ダウンロード",
+    "en": "Download All"
+  },
+  {
+    "id": "ui/prefabs/title_ui.json/children/0/children/3/children/0/children/2/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "キャッシュクリア",
+    "en": "Clear Cache"
+  },
+  {
+    "id": "ui/prefabs/title_ui.json/children/0/children/3/children/0/children/3/children/0/children/0/children/0/children/2/components/0/m_text",
+    "ja": "データ引き継ぎ",
+    "en": "Data Transfer"
+  },
+  {
+    "id": "ui/prefabs/title_ui.json/children/0/children/3/children/1/children/1/components/0/m_text",
+    "ja": "アカウントID",
+    "en": "Account ID"
+  },
+  {
+    "id": "ui/prefabs/title_ui.json/children/0/children/3/children/1/children/2/components/0/m_text",
+    "ja": "khda56HueW344",
+    "en": "khda56HueW344"
+  },
+  {
+    "id": "ui/prefabs/title_ui.json/children/0/children/3/children/2/components/0/m_text",
+    "ja": "Ver:1.4.0.0\n",
+    "en": "Ver:1.4.0.0\n"
+  },
+  {
+    "id": "ui/prefabs/title_ui.json/children/0/children/3/children/3/children/0/components/0/m_text",
+    "ja": "Tap to Start",
+    "en": "Tap to Start"
+  },
+  {
+    "id": "ui/prefabs/title_ui.json/children/0/children/3/children/4/components/0/m_text",
+    "ja": "©長月達平・株式会社KADOKAWA 刊/Re:ゼロから始める異世界生活2製作委員会\r\n©SEGA",
+    "en": "© Tappei Nagatsuki, published by KADOKAWA CORPORATION / Re:ZERO -Starting Life in Another World- 2 Production Committee\n© SEGA"
+  },
+  {
+    "id": "ui/prefabs/title_ui.json/children/0/children/3/children/6/children/1/children/2/components/0/m_text",
+    "ja": "設定",
+    "en": "Settings"
+  },
+  {
+    "id": "ui/prefabs/title_ui.json/children/0/children/3/children/9/children/1/components/0/m_text",
+    "ja": "サービスを終了しました",
+    "en": "Service Has Ended"
+  }
+]

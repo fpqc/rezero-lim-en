@@ -1,0 +1,772 @@
+[
+  {
+    "id": "section/8021/line/1/msg_text",
+    "ja": "――王国軍の指揮官を尋問している最中に、\n謎の攻撃を受けて死んだスバル。夢の中でも\nナツキ・スバルは死ぬ……",
+    "en": "—Subaru was killed in a mysterious attack while questioning the Royal Army commander. Even in his dreams, Subaru Natsuki dies…"
+  },
+  {
+    "id": "section/8021/line/10/msg_text",
+    "ja": "傷などどこにもないのに、スバルの意識は\nあの衝撃の余韻をまだ記憶していて、\n自然と動悸が激しくなる。",
+    "en": "There wasn’t a wound anywhere, but Subaru could still feel the impact. His heart began to race."
+  },
+  {
+    "id": "section/8021/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/11/msg_text",
+    "ja": "はぁ、はっ、はっ――",
+    "en": "Hah, hah, hah…"
+  },
+  {
+    "id": "section/8021/line/12/msg_text",
+    "ja": "建物を外側から破壊する、嵐のような一撃。\n砂塵の奥に見えた、巨大な影。",
+    "en": "The gale of an attack that had torn the building apart from outside. The enormous silhouette in the dust."
+  },
+  {
+    "id": "section/8021/line/13/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/13/msg_text",
+    "ja": "――スバル？\nどうしたの？",
+    "en": "—Subaru? What’s wrong?"
+  },
+  {
+    "id": "section/8021/line/14/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/14/msg_text",
+    "ja": "顔色がよくありませんな。\n少し、座って休んだ方がよろしいでしょう",
+    "en": "You look pale. You ought to sit and rest awhile."
+  },
+  {
+    "id": "section/8021/line/15/msg_text",
+    "ja": "ヴィルヘルムが口にした――",
+    "en": "The name Wilhelm had said…"
+  },
+  {
+    "id": "section/8021/line/16/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/16/msg_text",
+    "ja": "この技はまさか――タルコ？\n何故……！？",
+    "en": "That technique… Tarco? But why…?!"
+  },
+  {
+    "id": "section/8021/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/17/msg_text",
+    "ja": "――タルコ",
+    "en": "—Tarco."
+  },
+  {
+    "id": "section/8021/line/18/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/18/msg_text",
+    "ja": "え？",
+    "en": "What?"
+  },
+  {
+    "id": "section/8021/line/19/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/19/msg_text",
+    "ja": "スバル殿、その名前を、\nいったいどこで――",
+    "en": "Master Subaru, where could you possibly have heard—"
+  },
+  {
+    "id": "section/8021/line/2/msg_text",
+    "ja": "――ロボス高地の戦場・昼",
+    "en": "—Lobos Highlands, battlefield. Day."
+  },
+  {
+    "id": "section/8021/line/20/msg_text",
+    "ja": "ヴィルヘルムの質問を遮るように\nそれは塹壕の中に放り込まれる。",
+    "en": "As if to interrupt Wilhelm’s question, something tumbled into the trench."
+  },
+  {
+    "id": "section/8021/line/21/msg_text",
+    "ja": "前回と同じ、黒く焼け焦げた、\n亜人連合の兵士の死体だった。",
+    "en": "The charred body of a Demi-Human Alliance soldier. The same as last time."
+  },
+  {
+    "id": "section/8021/line/22/msg_text",
+    "ja": "三人の視線は自ずと表情もわからない死体に\n集まり、それが光の粒子となって\n消滅するのを見届ける。",
+    "en": "All three turned at once to the body, its expression scorched beyond recognition, and watched it vanish into motes of light."
+  },
+  {
+    "id": "section/8021/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/23/msg_text",
+    "ja": "これが今回の確定イベントって、\n悪趣味すぎねぇか……？",
+    "en": "Of all the things to have to see again in this loop… That’s in pretty bad taste, isn’t it?"
+  },
+  {
+    "id": "section/8021/line/24/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/24/msg_text",
+    "ja": "スバル、本当に大丈夫？",
+    "en": "Subaru, are you really all right?"
+  },
+  {
+    "id": "section/8021/line/25/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/25/msg_text",
+    "ja": "無理もありません。\nいきなりこのような場所にきたら……",
+    "en": "It’s hardly surprising. To find yourself in a place like this so suddenly…"
+  },
+  {
+    "id": "section/8021/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/26/msg_text",
+    "ja": "すみません……\nちょっと面食らっちまったみたいで……",
+    "en": "I’m sorry… I think it just took me by surprise."
+  },
+  {
+    "id": "section/8021/line/26373/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/26373/msg_text",
+    "ja": "――――っ！",
+    "en": "—!"
+  },
+  {
+    "id": "section/8021/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/27/msg_text",
+    "ja": "たぶん、もう大丈夫です",
+    "en": "I should be fine now."
+  },
+  {
+    "id": "section/8021/line/28/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/28/msg_text",
+    "ja": "あんまり大丈夫に見えないけど……",
+    "en": "You don’t look fine to me…"
+  },
+  {
+    "id": "section/8021/line/29/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/29/msg_text",
+    "ja": "下手に動き回るのは危険な場所です。\n私が注意していますので、休んでください",
+    "en": "It’s dangerous to move about without care here. Leave the watching to me and get some rest."
+  },
+  {
+    "id": "section/8021/line/3/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/3/msg_text",
+    "ja": "――ならば、私も二人の力になれるよう\nこの老骨に鞭を打つとしましょう",
+    "en": "—Then I’ll have to put these old bones to work and be of what use I can to you both."
+  },
+  {
+    "id": "section/8021/line/30/msg_text",
+    "ja": "ヴィルヘルムの厚意に従って、\nスバルは塹壕にもたれかかるように座る。",
+    "en": "Subaru accepted Wilhelm’s kindness and sat against the wall of the trench."
+  },
+  {
+    "id": "section/8021/line/31/msg_text",
+    "ja": "考えをまとめよう。\nあのとき、頂上の砦で何が起こったのか。",
+    "en": "Time to get his thoughts straight. What had happened at the summit fortress?"
+  },
+  {
+    "id": "section/8021/line/32/msg_text",
+    "ja": "王国軍の指揮官を尋問していたところに、\n侵入者を知らせる鐘の音が響いて、\n指揮所が攻撃を受けた。",
+    "en": "They’d been questioning the Royal Army commander when a bell sounded the alarm for intruders and the command post came under attack."
+  },
+  {
+    "id": "section/8021/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/33/msg_text",
+    "ja": "あの鐘の音が知らせていたのは、\nたぶん、俺たちじゃない",
+    "en": "The bell probably wasn’t warning them about us."
+  },
+  {
+    "id": "section/8021/line/34/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/34/msg_text",
+    "ja": "夜に少数であそこを襲うのが、\nこの戦いを止める最も効率のいい方法です",
+    "en": "A small force attacking that building at night would be the quickest way to end this battle."
+  },
+  {
+    "id": "section/8021/line/35/msg_text",
+    "ja": "指揮所に侵入する直前の\nヴィルヘルムの言葉が思い出される。",
+    "en": "He remembered what Wilhelm had said just before they entered the command post."
+  },
+  {
+    "id": "section/8021/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/36/msg_text",
+    "ja": "あの言葉の通りだ……。\n同じことをやったんだ、敵は",
+    "en": "It happened just like he said. The enemy had the same idea."
+  },
+  {
+    "id": "section/8021/line/36169/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/36169/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8021/line/37/msg_text",
+    "ja": "砂煙の向こうに見えた巨大な影。\nヴィルヘルムがタルコと呼んだあれは、\n亜人連合の兵士だろう。",
+    "en": "He’d seen an enormous shadow through the dust. Whatever it was that Wilhelm had called Tarco was probably a soldier of the Demi-Human Alliance."
+  },
+  {
+    "id": "section/8021/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/38/msg_text",
+    "ja": "ヴィルヘルムさん",
+    "en": "Wilhelm."
+  },
+  {
+    "id": "section/8021/line/39/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/39/msg_text",
+    "ja": "――はい",
+    "en": "—Yes?"
+  },
+  {
+    "id": "section/8021/line/4/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/4/msg_text",
+    "ja": "それが、あの戦争で剣を振るい、\n今も生き恥をさらしている\n私の責務かもしれません",
+    "en": "Perhaps I owe that much, having wielded a sword in that war and lived on in shame to this day."
+  },
+  {
+    "id": "section/8021/line/40/msg_text",
+    "ja": "塹壕の外の危険に意識を向けながら、\nヴィルヘルムは視線だけを\nスバルの方にやった。",
+    "en": "Wilhelm turned only his eyes toward Subaru, still wary of what might happen outside the trench."
+  },
+  {
+    "id": "section/8021/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/41/msg_text",
+    "ja": "タルコって、何者なんでしょうか？",
+    "en": "Who is Tarco, exactly?"
+  },
+  {
+    "id": "section/8021/line/41359/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/41359/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8021/line/42/msg_text",
+    "ja": "ヴィルヘルムの纏う空気が、\n張り詰めていく。",
+    "en": "Wilhelm went tense."
+  },
+  {
+    "id": "section/8021/line/43/msg_text",
+    "ja": "その変化を感じ取ったエミリアは\n戸惑いつつスバルとヴィルヘルムを\n交互に見た。",
+    "en": "Emilia noticed the change and looked from Subaru to Wilhelm, puzzled."
+  },
+  {
+    "id": "section/8021/line/43592/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/43592/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8021/line/44/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/44/msg_text",
+    "ja": "スバル殿は、どこでその名前を？",
+    "en": "Where did you hear that name, Master Subaru?"
+  },
+  {
+    "id": "section/8021/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/45/msg_text",
+    "ja": "いや、なんていうか、その――",
+    "en": "Well, how do I put it… I, uh…"
+  },
+  {
+    "id": "section/8021/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/46/msg_text",
+    "ja": "――聞こえた気が、したんです",
+    "en": "—I thought I heard it."
+  },
+  {
+    "id": "section/8021/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/47/msg_text",
+    "ja": "さっき、毛無しとかガンドとか\n叫ぶ中にタルコって、呼ぶ声が……",
+    "en": "Earlier, in among the shouts of “hairless” and “gand,” I thought somebody called out for Tarco…"
+  },
+  {
+    "id": "section/8021/line/48/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/48/msg_text",
+    "ja": "――なるほど",
+    "en": "—I see."
+  },
+  {
+    "id": "section/8021/line/49/msg_text",
+    "ja": "苦しまぎれに捻り出した言い訳だったが\nヴィルヘルムは納得したように頷いた。",
+    "en": "It was an excuse Subaru had scraped together in desperation, but Wilhelm nodded as if it made sense."
+  },
+  {
+    "id": "section/8021/line/5/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/5/msg_text",
+    "ja": "――もう、さっきから二人で\nこそこそ何話してるの？",
+    "en": "—Honestly, what have you two been whispering about this whole time?"
+  },
+  {
+    "id": "section/8021/line/50/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/50/msg_text",
+    "ja": "亜人戦争の折、王国軍には私の他に\nもう一人、鬼と呼ばれた男がいました",
+    "en": "During the Demi-Human War, there was another man besides me in the Royal Army with “Devil” in his name."
+  },
+  {
+    "id": "section/8021/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/51/msg_text",
+    "ja": "――え？",
+    "en": "—Huh?"
+  },
+  {
+    "id": "section/8021/line/52/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/52/msg_text",
+    "ja": "――犬の鬼と書いて、『犬鬼』。\nそれがタルコです",
+    "en": "—He was called the Dog Devil. That was Tarco."
+  },
+  {
+    "id": "section/8021/line/53/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/53/msg_text",
+    "ja": "犬？\nそれって……",
+    "en": "Dog? Does that mean…?"
+  },
+  {
+    "id": "section/8021/line/54/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/54/msg_text",
+    "ja": "公にはされていませんが、王国軍側には\n人と亜人両方の血を引く者を集めた\nマダラ中隊という秘密部隊が存在しました",
+    "en": "The Royal Army never made it public, but it had a secret unit known as Madara Company, drawn from people of mixed human and demi-human blood."
+  },
+  {
+    "id": "section/8021/line/54711/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/54711/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8021/line/55/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/55/msg_text",
+    "ja": "タルコは、そのマダラ中隊に属していた\n亜人戦争の英雄です",
+    "en": "Tarco served in Madara Company. He was a hero of the Demi-Human War."
+  },
+  {
+    "id": "section/8021/line/56/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/56/msg_text",
+    "ja": "亜人の血を引いているのに\n王国軍として亜人連合と戦ってた……\nそんな人たちが、いたの",
+    "en": "So there really were people with demi-human blood who fought the Demi-Human Alliance on the Royal Army’s side…"
+  },
+  {
+    "id": "section/8021/line/57/msg_text",
+    "ja": "驚愕するエミリアの横で、\nスバルもまた絶句していた。",
+    "en": "Emilia was stunned. Beside her, Subaru was speechless too."
+  },
+  {
+    "id": "section/8021/line/58/msg_text",
+    "ja": "タルコは、王国軍にいた。",
+    "en": "Tarco had been in the Royal Army."
+  },
+  {
+    "id": "section/8021/line/59/msg_text",
+    "ja": "しかし、あのとき\n砦の指揮所を攻撃してきたのは――",
+    "en": "But the ones who had attacked the command post that night…"
+  },
+  {
+    "id": "section/8021/line/6/msg_text",
+    "ja": "――死んだ。",
+    "en": "—I died."
+  },
+  {
+    "id": "section/8021/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/60/msg_text",
+    "ja": "――亜人連合のはずだ",
+    "en": "—That had to be the Demi-Human Alliance."
+  },
+  {
+    "id": "section/8021/line/61/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/61/msg_text",
+    "ja": "スバル殿？",
+    "en": "Master Subaru?"
+  },
+  {
+    "id": "section/8021/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/62/msg_text",
+    "ja": "ヴィルヘルムさん、本当にタルコは、\nずっと、王国軍にいたんですか？",
+    "en": "Wilhelm, are you sure Tarco stayed with the Royal Army the whole time?"
+  },
+  {
+    "id": "section/8021/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/63/msg_text",
+    "ja": "もしかして、その――",
+    "en": "Could he have, um…"
+  },
+  {
+    "id": "section/8021/line/64/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/64/msg_text",
+    "ja": "――英雄と言ったはずです",
+    "en": "—I believe I called him a hero."
+  },
+  {
+    "id": "section/8021/line/65/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/65/msg_text",
+    "ja": "タルコはマダラ亡きあとの中隊を率いて\n終戦まで勇敢に戦い続けたと聞いています",
+    "en": "I’m told Tarco took command after Madara’s death and led the company bravely to the end of the war."
+  },
+  {
+    "id": "section/8021/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/66/msg_text",
+    "ja": "そう、だよな……。\nすみません、変なことを言って……",
+    "en": "Right… Sorry, that was an odd thing to ask."
+  },
+  {
+    "id": "section/8021/line/67/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/67/msg_text",
+    "ja": "いえ……タルコがその出自から、\n功績もろくに評価もされずに\nいるのは事実ですから",
+    "en": "No… The fact is that because of his origins, Tarco never received proper recognition for his service."
+  },
+  {
+    "id": "section/8021/line/68/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/68/msg_text",
+    "ja": "戦後、王国軍を恨んでいたとしても\nなんらおかしくはありません",
+    "en": "It would hardly be surprising if he resented the Royal Army after the war."
+  },
+  {
+    "id": "section/8021/line/69/msg_text",
+    "ja": "あれはいったい、\nどういうことだったんだろう？",
+    "en": "What on earth had happened back there?"
+  },
+  {
+    "id": "section/8021/line/69085/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/69085/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8021/line/7/msg_text",
+    "ja": "また、『死に戻り』をした。",
+    "en": "He’d Returned by Death again."
+  },
+  {
+    "id": "section/8021/line/70/msg_text",
+    "ja": "あの影はタルコではなかった？\nタルコと同じ技を使うだけの別人？",
+    "en": "Had the shadow been someone other than Tarco? Someone who just used the same technique?"
+  },
+  {
+    "id": "section/8021/line/71/msg_text",
+    "ja": "あるいは、タルコは操られている？\n再現者ならばそれも可能か？",
+    "en": "Or was someone controlling Tarco? Could they do that if he was a recreation?"
+  },
+  {
+    "id": "section/8021/line/72/msg_text",
+    "ja": "それとも今ヴィルヘルムが言った通り、\n戦後の王国軍の不義理が原因で",
+    "en": "Or, just as Wilhelm had said, had the Royal Army failed to honor its debt to him after the war?"
+  },
+  {
+    "id": "section/8021/line/72948/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/72948/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8021/line/73/msg_text",
+    "ja": "かつての英雄は王国軍を見限って、\n亜人連合側についたのか？",
+    "en": "Had its former hero turned his back on it and sided with the Demi-Human Alliance?"
+  },
+  {
+    "id": "section/8021/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/74/msg_text",
+    "ja": "――まだ、何もかも早計だ",
+    "en": "—It’s too early to say any of that."
+  },
+  {
+    "id": "section/8021/line/75/msg_text",
+    "ja": "おそらく可能性はいくらでも考えられ、\nそれを検証するにはまだ情報が足りない。",
+    "en": "There were probably any number of possible answers. He still didn’t know enough to test them."
+  },
+  {
+    "id": "section/8021/line/76/msg_text",
+    "ja": "ヴィルヘルムは、ロボス高地の攻防戦に\nついて、かなり熟知していた。",
+    "en": "Wilhelm knew the fighting for the Lobos Highlands in extraordinary detail."
+  },
+  {
+    "id": "section/8021/line/77/msg_text",
+    "ja": "なのに、そのヴィルヘルムの予想は外れた。",
+    "en": "Yet even Wilhelm’s prediction had missed the mark."
+  },
+  {
+    "id": "section/8021/line/78/msg_text",
+    "ja": "王国軍が占拠する頂上の砦は、\n今晩落とされる。",
+    "en": "The Royal Army held the fortress on the summit now. Tonight it would fall."
+  },
+  {
+    "id": "section/8021/line/79/msg_text",
+    "ja": "ここはロボス高地をかなりの精度で\n再現した場所ではあるが、過去にあった\nロボス高地の攻防戦そのものではない。",
+    "en": "This place reproduced the Lobos Highlands with remarkable accuracy. But it wasn’t one of the battles that had really been fought here."
+  },
+  {
+    "id": "section/8021/line/8/msg_text",
+    "ja": "何が起こったのかすら、\nはっきりと理解できない死。",
+    "en": "A death whose cause he hadn’t even had time to understand."
+  },
+  {
+    "id": "section/8021/line/80/msg_text",
+    "ja": "誰も経験したことのない戦場なのだ。",
+    "en": "This was a battlefield no one had ever experienced."
+  },
+  {
+    "id": "section/8021/line/81/msg_text",
+    "ja": "はっきりと断言できるのは王国軍の司令官が\n再現者であったことぐらいで、\n今はまだ動き出せる段階にはない。",
+    "en": "The only thing Subaru knew for certain was that the Royal Army commander was a recreation. He still had too little to act on."
+  },
+  {
+    "id": "section/8021/line/81213/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8021/line/81213/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8021/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/82/msg_text",
+    "ja": "エミリア、ヴィルヘルムさん――",
+    "en": "Emilia, Wilhelm…"
+  },
+  {
+    "id": "section/8021/line/83/msg_text",
+    "ja": "スバルは拳を握りしめ、\n真剣な眼差しで二人に訴えた。",
+    "en": "Subaru clenched his fists and looked at them in earnest."
+  },
+  {
+    "id": "section/8021/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/84/msg_text",
+    "ja": "この戦争は、ヤバいです",
+    "en": "There’s something wrong with this war. Seriously wrong."
+  },
+  {
+    "id": "section/8021/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8021/line/85/msg_text",
+    "ja": "一度、できる限り戦場から離れて、\n様子を見ましょう",
+    "en": "Let’s get as far away from the battlefield as we can for now and see what happens."
+  },
+  {
+    "id": "section/8021/line/86/msg_text",
+    "ja": "スバルの提案に対し、\n二人はゆっくりと首を縦に振った。",
+    "en": "They both nodded slowly at Subaru’s suggestion."
+  },
+  {
+    "id": "section/8021/line/87606/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8021/line/87606/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8021/line/9/msg_text",
+    "ja": "風穴を空けられた胸に手を当てて、\n掌に血が付いていないことを確認する。",
+    "en": "He touched his chest where the beam had gone through and checked that there was no blood on his palm."
+  },
+  {
+    "id": "section/8021/scene/10/name",
+    "ja": "再び戦場へ",
+    "en": "Back to the Battlefield"
+  },
+  {
+    "id": "section/8021/scene/10/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

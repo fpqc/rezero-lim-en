@@ -1,0 +1,612 @@
+[
+  {
+    "id": "section/5115/line/1/msg_text",
+    "ja": "――ついにペテルギウスを打ち倒したスバル\nたち。事後報告のために、ロズワール邸を訪\nれる……",
+    "en": "Petelgeuse has finally fallen. Subaru and the others visit Roswaal Manor with news of the battle."
+  },
+  {
+    "id": "section/5115/line/10/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5115/line/10/msg_text",
+    "ja": "つまり、バルスはアナスタシア様の\n犬だったということかしら。\nエミリア様に近づいたのも密偵として？",
+    "en": "So Barusu was Lady Anastasia’s dog all along. Did you approach Lady Emilia as a spy?"
+  },
+  {
+    "id": "section/5115/line/10/option/0/msg_quote",
+    "ja": "だから違うって！\nどうしてお前はそうなるんだよ！",
+    "en": "That’s not what happened! Why do you always jump to that?!"
+  },
+  {
+    "id": "section/5115/line/10/option/0/msg_quote_subject",
+    "ja": "だから違う",
+    "en": "That’s not it"
+  },
+  {
+    "id": "section/5115/line/10/option/1/msg_quote",
+    "ja": "勘違いするなって！\n俺はエミリアたんの犬だ！\nそこは断じて譲れねぇ！",
+    "en": "You’ve got it wrong! I’m Emilia-tan’s dog! I will not budge on that!"
+  },
+  {
+    "id": "section/5115/line/10/option/1/msg_quote_subject",
+    "ja": "エミリアの犬だ",
+    "en": "I’m Emilia’s dog"
+  },
+  {
+    "id": "section/5115/line/105/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/105/msg_text",
+    "ja": "だけど俺の気持ちは間違ってない。\n後悔はめちゃめちゃしたけど",
+    "en": "But I know my feelings weren’t wrong. I’ve regretted what I did more times than I can count."
+  },
+  {
+    "id": "section/5115/line/106/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/106/msg_text",
+    "ja": "アナスタシアさんは自分から戦場に立って\n直接指揮を執ったんだ。危険を顧みずな",
+    "en": "Anastasia went out on the battlefield and gave the orders herself, never mind the danger she was in."
+  },
+  {
+    "id": "section/5115/line/107/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5115/line/107/msg_text",
+    "ja": "それなら教えて差し上げられなかったの？\n上官が後ろから刺される可能性について",
+    "en": "And you didn’t see fit to teach her about the danger of being stabbed in the back by a subordinate?"
+  },
+  {
+    "id": "section/5115/line/108/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/108/msg_text",
+    "ja": "それ、遠回しに『暗殺しろ』って言ってる？\nお前、俺に何を要求してんの？",
+    "en": "Is that your way of telling me to assassinate her? What do you expect me to do here?"
+  },
+  {
+    "id": "section/5115/line/11/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5115/line/11/msg_text",
+    "ja": "そこはもうちょい志高い方が\nええんちゃう？",
+    "en": "Shouldn’t you set your sights a little higher than that?"
+  },
+  {
+    "id": "section/5115/line/12/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5115/line/12/msg_text",
+    "ja": "けどナツキくん、犬やったんやねぇ。\nもし捨てられたらうちで飼ったるわ",
+    "en": "But I didn’t know you were a dog, Subaru. If she ever puts you out, I’ll take you in."
+  },
+  {
+    "id": "section/5115/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/13/msg_text",
+    "ja": "お宅にはもうでかい犬がいるでしょ！？",
+    "en": "Don’t you have a huge dog already?!"
+  },
+  {
+    "id": "section/5115/line/14/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5115/line/14/msg_text",
+    "ja": "……とりあえず、\nまた、面倒事に首を突っ込んでいた\nことだけは分かったわ",
+    "en": "...At the very least, it’s clear you’ve gone and stuck your nose into trouble again."
+  },
+  {
+    "id": "section/5115/line/15/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/5115/line/15/msg_text",
+    "ja": "――ラム？\n森の不穏な気配って今どうなって……",
+    "en": "Ram? Did you find out what was going on in the forest...?"
+  },
+  {
+    "id": "section/5115/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/16/msg_text",
+    "ja": "その声は――",
+    "en": "That voice..."
+  },
+  {
+    "id": "section/5115/line/17/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/5115/line/17/msg_text",
+    "ja": "え、スバル……？",
+    "en": "Oh, Subaru...?"
+  },
+  {
+    "id": "section/5115/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/18/msg_text",
+    "ja": "エミリア……",
+    "en": "Emilia..."
+  },
+  {
+    "id": "section/5115/line/19/msg_text",
+    "ja": "奥から玄関ホールに出てきたエミリアは\nスバルと目が合い、\n気まずい沈黙が辺りを包む。",
+    "en": "Emilia came into the entrance hall from farther inside. When her eyes met Subaru’s, the hall fell painfully quiet."
+  },
+  {
+    "id": "section/5115/line/2/msg_text",
+    "ja": "――ロズワール邸の玄関・昼",
+    "en": "Entrance Hall, Roswaal Manor — Day"
+  },
+  {
+    "id": "section/5115/line/20/msg_text",
+    "ja": "スバルは言いたいことがたくさんあるはず\nだった。しかしいざエミリアの顔を見たら、\n何も言えなくなってしまう。",
+    "en": "Subaru had so much he meant to say. The moment he saw Emilia’s face, he couldn’t say a thing."
+  },
+  {
+    "id": "section/5115/line/21/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5115/line/21/msg_text",
+    "ja": "はいはい、ナツキくん、どいたどいた。\nお邪魔しとるよ、エミリアさん",
+    "en": "All right, Subaru, move over. Pardon the intrusion, Emilia."
+  },
+  {
+    "id": "section/5115/line/22/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/5115/line/22/msg_text",
+    "ja": "アナスタシアさんまで……。もしかして\n森からすごい音がしてたのって――",
+    "en": "Anastasia, too...? Does that mean the noise we heard in the forest was...?"
+  },
+  {
+    "id": "section/5115/line/23/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5115/line/23/msg_text",
+    "ja": "まぁ、ウチらのせいやね。\nでも、もう心配はいらんよ。\n万事問題なし、すべて解決済や",
+    "en": "Well, that was our doing. There’s no reason to worry anymore. Everything’s taken care of."
+  },
+  {
+    "id": "section/5115/line/24/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5115/line/24/msg_text",
+    "ja": "――もちろんナツキくんも、\n身体張って頑張ってくれたんよ。\n頑張ったんやから、責めたらあかんよ？",
+    "en": "Subaru put himself on the line for us, of course. He did his very best, so don’t give him a hard time, will you?"
+  },
+  {
+    "id": "section/5115/line/25/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/5115/line/25/msg_text",
+    "ja": "そう、なんだ……",
+    "en": "I... see."
+  },
+  {
+    "id": "section/5115/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/26/msg_text",
+    "ja": "俺は……",
+    "en": "I..."
+  },
+  {
+    "id": "section/5115/line/27/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5115/line/27/msg_text",
+    "ja": "それじゃエミリアさん、\nウチら戦いで疲れたし、\nこの屋敷で休ませてもらってええ？",
+    "en": "Now, Emilia, we’re tired from the fight. Would you mind if we rested at the manor for a bit?"
+  },
+  {
+    "id": "section/5115/line/28/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/5115/line/28/msg_text",
+    "ja": "あ、はい。ゆっくりしていって",
+    "en": "Oh, yes. Please make yourselves comfortable."
+  },
+  {
+    "id": "section/5115/line/29/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/5115/line/29/msg_text",
+    "ja": "ラム、お願いできる？",
+    "en": "Ram, would you see to them?"
+  },
+  {
+    "id": "section/5115/line/3/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5115/line/3/msg_text",
+    "ja": "森の方が騒がしいと思ったら\nバルスのせいだったのね。\nそして",
+    "en": "I wondered why the forest was so noisy. It was you, Barusu. And now this."
+  },
+  {
+    "id": "section/5115/line/30/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5115/line/30/msg_text",
+    "ja": "もちろんです。\n皆様、こちらへ。客室にご案内いたします",
+    "en": "Of course. This way, everyone. I’ll show you to the guest rooms."
+  },
+  {
+    "id": "section/5115/line/31/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5115/line/31/msg_text",
+    "ja": "あとでお話しよな、エミリアさん",
+    "en": "Let’s talk later, Emilia."
+  },
+  {
+    "id": "section/5115/line/32/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/5115/line/32/msg_text",
+    "ja": "ええ",
+    "en": "Yes."
+  },
+  {
+    "id": "section/5115/line/33/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5115/line/33/msg_text",
+    "ja": "ナツキくんもやで？",
+    "en": "You too, Subaru."
+  },
+  {
+    "id": "section/5115/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/34/msg_text",
+    "ja": "――ああ",
+    "en": "...Right."
+  },
+  {
+    "id": "section/5115/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/35/msg_text",
+    "ja": "アナスタシアさん！　ありがとな！",
+    "en": "Anastasia! Thank you!"
+  },
+  {
+    "id": "section/5115/line/35345/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/35345/msg_text",
+    "ja": "――――。",
+    "en": "..."
+  },
+  {
+    "id": "section/5115/line/36/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5115/line/36/msg_text",
+    "ja": "しっかり頑張り、男の子",
+    "en": "Do your best now, young man."
+  },
+  {
+    "id": "section/5115/line/37/msg_text",
+    "ja": "ラムが先導する形で、アナスタシアたちは\nぞろぞろと移動していく。",
+    "en": "Ram led the way, and Anastasia and the others followed."
+  },
+  {
+    "id": "section/5115/line/38/msg_text",
+    "ja": "残されたのはスバルとエミリアの二人のみ。",
+    "en": "Subaru and Emilia were left alone."
+  },
+  {
+    "id": "section/5115/line/39/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/5115/line/39/msg_text",
+    "ja": "スバル……",
+    "en": "Subaru..."
+  },
+  {
+    "id": "section/5115/line/4/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5115/line/4/msg_text",
+    "ja": "飼い犬に手を噛まれるとはこのことね",
+    "en": "This is what they mean by a dog biting the hand that feeds it."
+  },
+  {
+    "id": "section/5115/line/40/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/5115/line/40/msg_text",
+    "ja": "どうして？",
+    "en": "Why?"
+  },
+  {
+    "id": "section/5115/line/41/msg_text",
+    "ja": "エミリアと再会し、言葉を交わす場面を得て\n伝えたい気持ちや言葉は山のようにあった。\n星のようにあった。",
+    "en": "Reunited at last, with a chance to speak to her, he had a mountain of things he wanted to say. As many as the stars."
+  },
+  {
+    "id": "section/5115/line/42/msg_text",
+    "ja": "たくさんのたくさんの言葉が思い浮かび、\n喉の奥から込み上げては消えていく。",
+    "en": "Words came to him one after another, welling up in his throat only to fade away again."
+  },
+  {
+    "id": "section/5115/line/43/msg_text",
+    "ja": "何を話そう。何を伝えよう。\nどんな言葉を選び、\nどんな態度で向き合おう。",
+    "en": "What should he tell her? What should he try to get across? What words should he use? How should he face her?"
+  },
+  {
+    "id": "section/5115/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/44/msg_text",
+    "ja": "俺は……",
+    "en": "I..."
+  },
+  {
+    "id": "section/5115/line/44/option/0/msg_quote",
+    "ja": "反省してるよ",
+    "en": "I regret it."
+  },
+  {
+    "id": "section/5115/line/44/option/0/msg_quote_subject",
+    "ja": "反省している",
+    "en": "I regret it"
+  },
+  {
+    "id": "section/5115/line/44/option/1/msg_quote",
+    "ja": "間違ってない、正しいことをしたと思ってる",
+    "en": "I don’t think I was wrong. I think I did the right thing."
+  },
+  {
+    "id": "section/5115/line/44/option/1/msg_quote_subject",
+    "ja": "間違ってない",
+    "en": "I stand by it"
+  },
+  {
+    "id": "section/5115/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/45/msg_text",
+    "ja": "だけど反省してる。\nエミリアに、俺は謝りたい",
+    "en": "But I regret the way I acted. I want to apologize to you, Emilia."
+  },
+  {
+    "id": "section/5115/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/46/msg_text",
+    "ja": "あのときの俺は、自分のことばっかりだった",
+    "en": "I was only thinking about myself that day."
+  },
+  {
+    "id": "section/5115/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/47/msg_text",
+    "ja": "君のためって言いながら、\n「君のために頑張る自分」\nに酔ってただけだ",
+    "en": "I said I was doing it for you. I was just in love with the idea of being the guy who did everything for you."
+  },
+  {
+    "id": "section/5115/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/48/msg_text",
+    "ja": "そうすれば、君は\nそれを受け入れてくれると勝手に思ってた",
+    "en": "I figured you’d just have to accept it, as long as I did that."
+  },
+  {
+    "id": "section/5115/line/49/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/5115/line/49/msg_text",
+    "ja": "スバル……",
+    "en": "Subaru..."
+  },
+  {
+    "id": "section/5115/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/5/msg_text",
+    "ja": "なんでだよ！？",
+    "en": "How do you figure that?!"
+  },
+  {
+    "id": "section/5115/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/50/msg_text",
+    "ja": "ごめんな。\n俺は君を利用して、悦に浸ってた。\nあのときの言葉は全部正しかった。けど――",
+    "en": "I’m sorry. I used you to feel good about myself. Everything you said that day was right. But..."
+  },
+  {
+    "id": "section/5115/line/51/msg_text",
+    "ja": "それでも、譲れないことが一つだけある。\n多くの過ちと嘘の中に埋もれた、\nスバルのたった一つの揺るがぬ真実――",
+    "en": "There was one thing he couldn’t back down from. One truth that held firm beneath all his mistakes and lies."
+  },
+  {
+    "id": "section/5115/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/52/msg_text",
+    "ja": "君を助けたい。君の力になりたい。\nそれは本気で本当で、嘘じゃない",
+    "en": "I want to help you. I want to be there for you. I mean it, with all my heart."
+  },
+  {
+    "id": "section/5115/line/53/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/5115/line/53/msg_text",
+    "ja": "……うん",
+    "en": "...All right."
+  },
+  {
+    "id": "section/5115/line/54/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/5115/line/54/msg_text",
+    "ja": "聞かせて？\nこれまで、何があったのか",
+    "en": "Will you tell me? What happened up till now?"
+  },
+  {
+    "id": "section/5115/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/55/msg_text",
+    "ja": "……話すと長くなるんだけどさ",
+    "en": "...It’ll be a long story."
+  },
+  {
+    "id": "section/5115/line/56/msg_text",
+    "ja": "無茶も無謀も、すべて承知の上だ。\nスバルがエミリアに真実を伝える術は\nそれしかないのだから。",
+    "en": "Subaru knew how reckless this was. It was the only way he could tell Emilia the truth."
+  },
+  {
+    "id": "section/5115/line/57/msg_text",
+    "ja": "だから、エミリアも今回は\nスバルを責めなかった――",
+    "en": "This time, Emilia didn’t reproach Subaru."
+  },
+  {
+    "id": "section/5115/line/58/msg_text",
+    "ja": "ただ静かに、スバルの話に耳を傾け、\n最後まで遮ろうとしなかった。",
+    "en": "She simply listened quietly and didn’t interrupt him once."
+  },
+  {
+    "id": "section/5115/line/6/msg_text",
+    "ja": "スバルたち一行に事情を聞くラムだが、\nその顔は険しかった。",
+    "en": "Ram heard out the group with a grim expression."
+  },
+  {
+    "id": "section/5115/line/7/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/5115/line/7/msg_text",
+    "ja": "アナスタシア様とその軍勢を\n屋敷に連れてくるだなんて、いよいよ\n敵の露払いに成り下がったとしか思えないわ",
+    "en": "You’ve brought Lady Anastasia and her forces to the manor. I can only assume you’ve fallen so low as to clear the way for the enemy."
+  },
+  {
+    "id": "section/5115/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5115/line/8/msg_text",
+    "ja": "だーかーらー！\nさっきから説明してるだろ！\nちゃんと俺の話、聞いてる？",
+    "en": "Come on! I’ve been explaining it this whole time! Have you heard a word I’ve said?"
+  },
+  {
+    "id": "section/5115/line/9/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5115/line/9/msg_text",
+    "ja": "けど、用心深いのはええことやわ。\nウチの連中にも見習わせな",
+    "en": "Being cautious is a good thing, though. I ought to have my people take a lesson from her."
+  },
+  {
+    "id": "section/5115/scene/1080/name",
+    "ja": "スバルの決意[♪]",
+    "en": "Subaru’s Resolve[♪]"
+  },
+  {
+    "id": "section/5115/scene/1080/route",
+    "ja": "IFルート：アナスタシア",
+    "en": "IF Route: Anastasia"
+  }
+]

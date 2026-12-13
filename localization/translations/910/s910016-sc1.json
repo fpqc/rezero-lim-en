@@ -1,0 +1,612 @@
+[
+  {
+    "id": "section/910016/line/1/msg_text",
+    "ja": "――突如として現れた巨大オクタゴン。スバ\nルたちはなんとか応戦するが……",
+    "en": "A giant Octagon appeared without warning. Subaru and the others fought back as best they could, but…"
+  },
+  {
+    "id": "section/910016/line/10/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910016/line/10/msg_text",
+    "ja": "今のうちに畳みかけましょう！",
+    "en": "Let's press the attack while we can!"
+  },
+  {
+    "id": "section/910016/line/11/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910016/line/11/msg_text",
+    "ja": "待ちなさい、レム！　大きいのがくるわ！",
+    "en": "Wait, Rem! A big one's coming!"
+  },
+  {
+    "id": "section/910016/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/12/msg_text",
+    "ja": "でっけえ水の砲弾！？　やべぇぞ！",
+    "en": "A giant water cannonball?! Look out!"
+  },
+  {
+    "id": "section/910016/line/13/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910016/line/13/msg_text",
+    "ja": "手を貸して、パック！",
+    "en": "Help me, Puck!"
+  },
+  {
+    "id": "section/910016/line/14/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/910016/line/14/msg_text",
+    "ja": "任せてー！",
+    "en": "Leave it to me!"
+  },
+  {
+    "id": "section/910016/line/15/msg_text",
+    "ja": "迫ってきていた水の砲弾が、\n瞬く間に凍結し、粉々に砕け散る。",
+    "en": "The oncoming ball of water froze in an instant and shattered."
+  },
+  {
+    "id": "section/910016/line/16/msg_text",
+    "ja": "パックの魔法を警戒したのか、巨大オクタゴ\nンは水面に潜り、浜辺から離れていった。",
+    "en": "The giant Octagon slipped beneath the surface and away from the beach, perhaps wary of Puck's magic."
+  },
+  {
+    "id": "section/910016/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/17/msg_text",
+    "ja": "あ、危ねぇ。ナイス判断だ、エミリアたん",
+    "en": "Th-that was close. Good call, Emilia-tan."
+  },
+  {
+    "id": "section/910016/line/18/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910016/line/18/msg_text",
+    "ja": "うん。ありがとね、パック",
+    "en": "Yes. Thanks, Puck."
+  },
+  {
+    "id": "section/910016/line/19/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/910016/line/19/msg_text",
+    "ja": "な、なあ。\nあのでかいのはもうどっかいったのか？",
+    "en": "H-hey. Did that big one leave already?"
+  },
+  {
+    "id": "section/910016/line/2/msg_text",
+    "ja": "――大瀑布のほとり・昼",
+    "en": "By the Great Waterfall, daytime."
+  },
+  {
+    "id": "section/910016/line/20/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910016/line/20/msg_text",
+    "ja": "いえ、離れたところから\nこちらの様子を探っているみたいです",
+    "en": "No. It seems to be watching us from farther out."
+  },
+  {
+    "id": "section/910016/line/21/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/910016/line/21/msg_text",
+    "ja": "それだけじゃないのよ。あれを見るかしら",
+    "en": "And that's only the half of it, I suppose. Look there."
+  },
+  {
+    "id": "section/910016/line/22/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910016/line/22/msg_text",
+    "ja": "まだあんなに残っていたなんて……",
+    "en": "There were still that many left…?"
+  },
+  {
+    "id": "section/910016/line/23/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910016/line/23/msg_text",
+    "ja": "大きな個体が、\n他のオクタゴンを集めているみたいですね",
+    "en": "The big one seems to be gathering the other Octagons."
+  },
+  {
+    "id": "section/910016/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/24/msg_text",
+    "ja": "オクタゴンのボス、か。\nこういうのはボスを倒さないと\n解決しないってのがお約束なんだが",
+    "en": "The Octagon boss, huh? The way these things go, nothing gets fixed till you beat the boss."
+  },
+  {
+    "id": "section/910016/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/25/msg_text",
+    "ja": "エミリアたん、こっからあいつに魔法届く？",
+    "en": "Emilia-tan, can your magic reach it from here?"
+  },
+  {
+    "id": "section/910016/line/26/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910016/line/26/msg_text",
+    "ja": "……ごめんなさい。遠すぎて無理みたい",
+    "en": "…I'm sorry. I think it's too far."
+  },
+  {
+    "id": "section/910016/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/27/msg_text",
+    "ja": "了解。ってなると、どうしたもんかな",
+    "en": "Got it. What do we do, then?"
+  },
+  {
+    "id": "section/910016/line/28/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/910016/line/28/msg_text",
+    "ja": "へっ、おい兄ちゃん。こんなときこそ、\nオクタヤキ大作戦が役に立つだろ。\nおーい、この具材ども――！",
+    "en": "Heh. Hey, kid, this is the perfect time for Operation Octayaki. Yoo-hoo, you walking ingredients!"
+  },
+  {
+    "id": "section/910016/line/29/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/910016/line/29/msg_text",
+    "ja": "ひぃ！？　ダメだ兄ちゃん！\nあいつら大砲みたいに水飛ばしてきやがる！",
+    "en": "Eep?! No good, kid! They're firing water like cannons!"
+  },
+  {
+    "id": "section/910016/line/3/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910016/line/3/msg_text",
+    "ja": "その人を離して！",
+    "en": "Let him go!"
+  },
+  {
+    "id": "section/910016/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/30/msg_text",
+    "ja": "同じ手は食らわねぇか……。\nしかも、あっちの攻撃は届くのか。まずいな",
+    "en": "They won't fall for the same trick… And they can hit us from out there. That's bad."
+  },
+  {
+    "id": "section/910016/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/31/msg_text",
+    "ja": "船でこっちから近付くってのも――",
+    "en": "Maybe we could get closer in a boat…"
+  },
+  {
+    "id": "section/910016/line/32/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910016/line/32/msg_text",
+    "ja": "無理でしょうね。近付く前に沈められるわ",
+    "en": "That won't work. They'll sink us before we get close."
+  },
+  {
+    "id": "section/910016/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/33/msg_text",
+    "ja": "だよな。\n……いっそ俺の臭いを使って、\nこっちにおびき寄せる、か？",
+    "en": "Yeah. Maybe I could lure them over here with my scent…"
+  },
+  {
+    "id": "section/910016/line/33803/msg_character",
+    "ja": "オクタゴン",
+    "en": "Octagon"
+  },
+  {
+    "id": "section/910016/line/33803/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/910016/line/34/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910016/line/34/msg_text",
+    "ja": "ねえ、スバル",
+    "en": "Hey, Subaru."
+  },
+  {
+    "id": "section/910016/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/35/msg_text",
+    "ja": "どうした、エミリアたん？",
+    "en": "What's up, Emilia-tan?"
+  },
+  {
+    "id": "section/910016/line/36/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910016/line/36/msg_text",
+    "ja": "オクタゴンの親玉に近付いて、\nやっつけることができればいいのよね？",
+    "en": "All we have to do is get close to the head Octagon and take it down, right?"
+  },
+  {
+    "id": "section/910016/line/37/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910016/line/37/msg_text",
+    "ja": "――だったら私、いいこと思いついたかも",
+    "en": "In that case, I think I have an idea."
+  },
+  {
+    "id": "section/910016/line/37421/msg_character",
+    "ja": "オクタゴン",
+    "en": "Octagon"
+  },
+  {
+    "id": "section/910016/line/37421/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/910016/line/38/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910016/line/38/msg_text",
+    "ja": "――いってきます！",
+    "en": "Here I go!"
+  },
+  {
+    "id": "section/910016/line/39/msg_text",
+    "ja": "――助走を付け、砂浜を一息に駆け抜ける。",
+    "en": "She took a running start and sprinted down the beach without slowing."
+  },
+  {
+    "id": "section/910016/line/4/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910016/line/4/msg_text",
+    "ja": "斬り落とすわ。エル・フーラ！",
+    "en": "I'll cut it off. El Fura!"
+  },
+  {
+    "id": "section/910016/line/40/msg_text",
+    "ja": "そのまま大きく跳躍。狙う着地点は、\n水面から突き出ているオクタゴンの頭だ。",
+    "en": "Then she leapt, aiming to land on the head of an Octagon sticking out of the water."
+  },
+  {
+    "id": "section/910016/line/41/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910016/line/41/msg_text",
+    "ja": "ごめんなさい、ねっ！",
+    "en": "I'm sorry about this!"
+  },
+  {
+    "id": "section/910016/line/42/msg_text",
+    "ja": "オクタゴンの頭を踏み台に、エミリアは\n次のオクタゴンの頭ヘと飛び移った。",
+    "en": "Using the Octagon's head as a stepping stone, Emilia sprang onto the next one's head."
+  },
+  {
+    "id": "section/910016/line/43/msg_text",
+    "ja": "それを何度も繰り返し、視界の先に鎮座する\n巨大オクタゴンを目指す。",
+    "en": "She did it again and again, making for the giant Octagon ahead."
+  },
+  {
+    "id": "section/910016/line/44/msg_text",
+    "ja": "オクタゴンを足場に進み続けるエミリアの\n後ろから、もう一つの影が追随する――",
+    "en": "As Emilia advanced across the Octagons, another figure followed in her wake."
+  },
+  {
+    "id": "section/910016/line/45/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910016/line/45/msg_text",
+    "ja": "レム、大丈夫そう？",
+    "en": "Are you doing all right, Rem?"
+  },
+  {
+    "id": "section/910016/line/46/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910016/line/46/msg_text",
+    "ja": "はい。ですが、攻撃が飛んでくることを\n考えると、あまり長くは続かないかと",
+    "en": "Yes, but I don't think we can keep this up for long once they start attacking."
+  },
+  {
+    "id": "section/910016/line/47/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910016/line/47/msg_text",
+    "ja": "うん。急いで近付いて、\nあの親玉をやっつけちゃいましょう！",
+    "en": "Right. Let's get over there quickly and take down the big one!"
+  },
+  {
+    "id": "section/910016/line/48/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/910016/line/48/msg_text",
+    "ja": "銀髪の姉ちゃんがオクタゴンを足場にって\n言ったときは、どうかしちまったのかと\n思ったけど、実際にやっちまうとはな……",
+    "en": "When the silver-haired girl said she'd use them as stepping stones, I thought she'd lost it. And then she actually went and did it…"
+  },
+  {
+    "id": "section/910016/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/49/msg_text",
+    "ja": "あの二人ならできるかもとは思ったけど、\n実際に目にしてみると俺もびっくりだよ",
+    "en": "I thought those two might pull it off, but seeing it with my own eyes, I'm pretty surprised too."
+  },
+  {
+    "id": "section/910016/line/5/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/910016/line/5/msg_text",
+    "ja": "うわぁぁぁ――！？",
+    "en": "Aaaaaah?!"
+  },
+  {
+    "id": "section/910016/line/50/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910016/line/50/msg_text",
+    "ja": "……集まってきたオクタゴンの数が\n思っていたより多いわね",
+    "en": "…More Octagons have gathered than I expected."
+  },
+  {
+    "id": "section/910016/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/51/msg_text",
+    "ja": "ああ、そうだな。なあ、オッチャン。\nここより、もう少し\nエミリアたちに近付けるところはないか？",
+    "en": "Yeah. Hey, mister, is there anywhere we could get a little closer to Emilia and Rem?"
+  },
+  {
+    "id": "section/910016/line/52/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/910016/line/52/msg_text",
+    "ja": "一応あっちの方に桟橋があるが、\nどうするんだ？",
+    "en": "Well, there's a pier that way. What are you thinking?"
+  },
+  {
+    "id": "section/910016/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/53/msg_text",
+    "ja": "援護射撃だ！\n奥のボスには届かないかもしれねぇが、\n周りにいる雑魚になら攻撃が届くはずだ！",
+    "en": "Cover fire! We may not be able to reach the boss, but we can hit the small fry around it!"
+  },
+  {
+    "id": "section/910016/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/54/msg_text",
+    "ja": "ラム、ベアトリス！　力を貸してくれ！",
+    "en": "Ram, Beatrice! Give me a hand!"
+  },
+  {
+    "id": "section/910016/line/55/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910016/line/55/msg_text",
+    "ja": "バルスに言われなくても、\nラムは最初からそのつもりよ",
+    "en": "Ram was already going to do that without Barusu asking."
+  },
+  {
+    "id": "section/910016/line/56/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/910016/line/56/msg_text",
+    "ja": "しょうがないから、\nベティーも手伝ってやるのよ",
+    "en": "It can't be helped. Betty will lend a hand, I suppose."
+  },
+  {
+    "id": "section/910016/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/57/msg_text",
+    "ja": "よっしゃ！\nあのデカいオクタゴンで、\nダイオクタヤキ作ってやろうぜ！",
+    "en": "All right! Let's turn that giant Octagon into one giant octayaki!"
+  },
+  {
+    "id": "section/910016/line/58/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910016/line/58/msg_text",
+    "ja": "それはバルス一人で食べなさい",
+    "en": "You can eat that yourself, Barusu."
+  },
+  {
+    "id": "section/910016/line/59/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/910016/line/59/msg_text",
+    "ja": "お前一人で食べるかしら",
+    "en": "All by yourself, I suppose."
+  },
+  {
+    "id": "section/910016/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/6/msg_text",
+    "ja": "オッチャン！！",
+    "en": "Mister!!"
+  },
+  {
+    "id": "section/910016/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/60/msg_text",
+    "ja": "ノリが悪ぃ！",
+    "en": "You two are no fun!"
+  },
+  {
+    "id": "section/910016/line/60882/msg_character",
+    "ja": "オクタゴン",
+    "en": "Octagon"
+  },
+  {
+    "id": "section/910016/line/60882/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/910016/line/61244/msg_character",
+    "ja": "オクタゴン",
+    "en": "Octagon"
+  },
+  {
+    "id": "section/910016/line/61244/msg_text",
+    "ja": "――――！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/910016/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/7/msg_text",
+    "ja": "よし！　ギリギリキャッチ！\nおい、大丈夫か？",
+    "en": "Got you! Just in time! Hey, are you all right?"
+  },
+  {
+    "id": "section/910016/line/8/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/910016/line/8/msg_text",
+    "ja": "……ぽっ",
+    "en": "…Oh my."
+  },
+  {
+    "id": "section/910016/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910016/line/9/msg_text",
+    "ja": "頬赤らめんのやめてもらえる！？\n無事そうで何よりだよ！",
+    "en": "Could you not blush right now?! Glad you're all right, though!"
+  },
+  {
+    "id": "section/910016/name",
+    "ja": "第6話　夏を駆けて",
+    "en": "Episode 6: Running into Summer"
+  },
+  {
+    "id": "section/910016/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/910016/summary",
+    "ja": "第6話　夏を駆けて",
+    "en": "Episode 6: Running into Summer"
+  }
+]

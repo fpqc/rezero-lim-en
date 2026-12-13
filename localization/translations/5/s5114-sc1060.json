@@ -1,0 +1,912 @@
+[
+  {
+    "id": "section/5114/line/1/msg_text",
+    "ja": "――ついにペテルギウスと魔女教徒たちを一\n網打尽にした一行。その陰にあった、ペテル\nギウスを仕留めるための秘策とは？",
+    "en": "The expedition finally catches Petelgeuse and the Witch Cultists in one sweep. What was the secret plan to make sure he stayed down?"
+  },
+  {
+    "id": "section/5114/line/10/msg_text",
+    "ja": "沈黙の中、スバルは恐る恐る口を開く。",
+    "en": "In the silence, Subaru spoke up tentatively."
+  },
+  {
+    "id": "section/5114/line/10695/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/10695/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5114/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/12/msg_text",
+    "ja": "『憑依』……。\n俺も、その線が正しいと思う",
+    "en": "Possession... I think you’re right about that too."
+  },
+  {
+    "id": "section/5114/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/13/msg_text",
+    "ja": "ただ、なんていうかこう……\n縛りみたいなものがあって、\n何でもありってわけではないと思う",
+    "en": "But, I don’t know... It must have limits or something. It can’t just do whatever it wants."
+  },
+  {
+    "id": "section/5114/line/14418/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5114/line/14418/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5114/line/14753/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/14753/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5114/line/15/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5114/line/15/msg_text",
+    "ja": "確かに、『憑依』の予想が\n当たってたとしても",
+    "en": "True. Even if the possession theory is right..."
+  },
+  {
+    "id": "section/5114/line/16/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5114/line/16/msg_text",
+    "ja": "どこの誰にでも\n死んだ途端に乗り移れるっていうのは、\nないんじゃないかな",
+    "en": "...I doubt he can hop into just anyone the instant he dies, wherever they might be."
+  },
+  {
+    "id": "section/5114/line/17/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5114/line/17/msg_text",
+    "ja": "空間的な制約、時間的な制約は\nありそうだよネ",
+    "en": "There are probably limits to how far he can go and how long he has, right?"
+  },
+  {
+    "id": "section/5114/line/18/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/18/msg_text",
+    "ja": "せやね。例えば、乗り移れる相手が\n死んでから三十秒以内に五百歩圏内\nにいないと不可能、ということにしてみよか",
+    "en": "Right. Say that he can only jump into somebody within five hundred paces, within thirty seconds of his death."
+  },
+  {
+    "id": "section/5114/line/19/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/19/msg_text",
+    "ja": "その場合、フェリスさんやったら、\nどういう立ち振舞いをする？",
+    "en": "How would you do things under those conditions, Ferris?"
+  },
+  {
+    "id": "section/5114/line/2/msg_text",
+    "ja": "――リーファウス平原・昼",
+    "en": "Lifaus Plains — Day"
+  },
+  {
+    "id": "section/5114/line/20/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5114/line/20/msg_text",
+    "ja": "そりゃあ、事を起こすときはなるべく\n乗り移れる仲間を多めに集めて\n一緒に行動するようにしますネ",
+    "en": "Well, whenever I did something risky, I’d keep as many people as I can possess together and close to me."
+  },
+  {
+    "id": "section/5114/line/20017/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/20017/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5114/line/21/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/21/msg_text",
+    "ja": "そうやね。すぐに連絡取れるよう\n対話鏡を持たせておけばより安心や",
+    "en": "Exactly. And it would be safer if they all had conversation mirrors so they could reach each other quickly."
+  },
+  {
+    "id": "section/5114/line/22/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5114/line/22/msg_text",
+    "ja": "そうか、それが『指先』……！",
+    "en": "I see. That’s what the Fingers are...!"
+  },
+  {
+    "id": "section/5114/line/22290/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5114/line/22290/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5114/line/23/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/23/msg_text",
+    "ja": "名前的にもぴったりやね。\n複数人いれば仮に捕まっても\n自爆でまず逃げられる",
+    "en": "The name fits. If he’s got several of them, even if he’s captured, he can end his own life in an explosion and escape."
+  },
+  {
+    "id": "section/5114/line/24/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5114/line/24/msg_text",
+    "ja": "ということは、全ての『指先』を\n一箇所に集めて一網打尽にすれば、\n勝機が――！",
+    "en": "If we draw all of the Fingers together and deal with them at once, then we have a chance!"
+  },
+  {
+    "id": "section/5114/line/25/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/25/msg_text",
+    "ja": "ただし、ナツキくんのお友達のことを\n考えると、大罪司教の『憑依』先は\n『指先』だけやないと思う",
+    "en": "But if we’re taking Subaru’s friend into account, the Fingers aren’t the only people the Sin Archbishop can possess."
+  },
+  {
+    "id": "section/5114/line/26/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5114/line/26/msg_text",
+    "ja": "な……！",
+    "en": "What...?!"
+  },
+  {
+    "id": "section/5114/line/26562/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5114/line/26562/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5114/line/27/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5114/line/27/msg_text",
+    "ja": "フェリちゃん、あの話をどこまで\n真に受けていいのかわかんないんだけど",
+    "en": "Ferri doesn’t know how much of that story we ought to take at face value, though."
+  },
+  {
+    "id": "section/5114/line/28/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/28/msg_text",
+    "ja": "ナツキくんは、どう思う？　",
+    "en": "What do you think, Subaru?"
+  },
+  {
+    "id": "section/5114/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/29/msg_text",
+    "ja": "――アナスタシアさんの、\n言う通りだと思う",
+    "en": "...I think you’re right, Anastasia."
+  },
+  {
+    "id": "section/5114/line/3/msg_text",
+    "ja": "時は遡り、アナスタシアたちとの\n対ペテルギウス作戦会議にて――",
+    "en": "Earlier, as Subaru and the others planned how to deal with Petelgeuse..."
+  },
+  {
+    "id": "section/5114/line/30/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/30/msg_text",
+    "ja": "それを聞いて安心したわ……\nと、言いたいところやけど、\nここからが問題やね",
+    "en": "I’d like to say that puts me at ease... but here’s where things get difficult."
+  },
+  {
+    "id": "section/5114/line/31/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/31/msg_text",
+    "ja": "『指先』を一網打尽にするんは大前提として\nいったいどうやって、\n大罪司教の『憑依』を食い止めるか",
+    "en": "First we have to get all the Fingers in one go. After that, how do we stop the Sin Archbishop from possessing someone else?"
+  },
+  {
+    "id": "section/5114/line/32/msg_text",
+    "ja": "アナスタシアの問いかけに、\n再びその場は沈黙に包まれた。",
+    "en": "Once again, Anastasia’s question left the group silent."
+  },
+  {
+    "id": "section/5114/line/33/msg_text",
+    "ja": "スバルは、意を決したように\n拳を握りしめて告げる。",
+    "en": "Subaru clenched his fist and spoke as if he’d come to a decision."
+  },
+  {
+    "id": "section/5114/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/34/msg_text",
+    "ja": "――俺だ",
+    "en": "Me."
+  },
+  {
+    "id": "section/5114/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/35/msg_text",
+    "ja": "――俺が、ペテルギウスの『餌』になる",
+    "en": "I’ll be Petelgeuse’s bait."
+  },
+  {
+    "id": "section/5114/line/36/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/36/msg_text",
+    "ja": "『餌』……それ、\nどういう意味か教えてもろてええ？",
+    "en": "Bait, you say. Would you mind explainin’ what you mean by that?"
+  },
+  {
+    "id": "section/5114/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/37/msg_text",
+    "ja": "あえて俺が近づくことで、\nあいつの『憑依』先を俺に絞る",
+    "en": "I’ll get close to him on purpose. I’ll make sure I’m his only choice of body."
+  },
+  {
+    "id": "section/5114/line/38/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/38/msg_text",
+    "ja": "そいで？",
+    "en": "And then?"
+  },
+  {
+    "id": "section/5114/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/39/msg_text",
+    "ja": "策はある。たぶん、あいつの\n最後の命綱を断ち切ってやれる",
+    "en": "I have a plan. I think I can cut his last lifeline."
+  },
+  {
+    "id": "section/5114/line/4/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/4/msg_text",
+    "ja": "ちゃんと黒字収支になるよう\nこっからは取り返しにいく算段をせんとな",
+    "en": "Now I have to figure out how to make it back and finish in the black."
+  },
+  {
+    "id": "section/5114/line/40/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/40/msg_text",
+    "ja": "たぶん、たぶんかぁ……",
+    "en": "You think. Hmm. You think..."
+  },
+  {
+    "id": "section/5114/line/41/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/41/msg_text",
+    "ja": "ここへきて最後の最後の詰めを\nナツキくん一人に託すんはやめとけって\nウチの勘が警告してるわぁ……",
+    "en": "My instincts are telling me it would be a bad idea to leave the whole last step up to you alone, Subaru."
+  },
+  {
+    "id": "section/5114/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/42/msg_text",
+    "ja": "うぐ……！",
+    "en": "Guh...!"
+  },
+  {
+    "id": "section/5114/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/44/msg_text",
+    "ja": "けど、『憑依』先を絞るなら、\n俺一人でいくべきだ",
+    "en": "But if we want to limit who he can possess, I should go in alone."
+  },
+  {
+    "id": "section/5114/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/45/msg_text",
+    "ja": "きっと、俺にしかできないことだと思う",
+    "en": "I think I’m the only one who can do this."
+  },
+  {
+    "id": "section/5114/line/46/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/46/msg_text",
+    "ja": "――――認められん",
+    "en": "...I can’t agree to that."
+  },
+  {
+    "id": "section/5114/line/47/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/47/msg_text",
+    "ja": "ナツキくんの話が鍵やって、\nその線で進めてきたけど、\nその提案はこれまでのとは性質が違う",
+    "en": "I’ve been working under the assumption that what you told us was the crucial piece. What you’re proposing is different."
+  },
+  {
+    "id": "section/5114/line/48/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/48/msg_text",
+    "ja": "大局をナツキくん一人に\n任せるわけにはいかんわ",
+    "en": "I can’t leave the whole operation to you, Subaru."
+  },
+  {
+    "id": "section/5114/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/49/msg_text",
+    "ja": "アナスタシアさん――",
+    "en": "Anastasia—"
+  },
+  {
+    "id": "section/5114/line/5/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/5/msg_text",
+    "ja": "――それじゃ、作戦会議、続行しよか？",
+    "en": "Shall we get back to planning, then?"
+  },
+  {
+    "id": "section/5114/line/50/msg_text",
+    "ja": "アナスタシアとスバルがにらみ合い、\n三度、話し合いは中断する。",
+    "en": "Anastasia and Subaru stared each other down. The discussion came to a halt for the third time."
+  },
+  {
+    "id": "section/5114/line/51/msg_text",
+    "ja": "すると、一人の男が\nゆっくりと手を上げた。",
+    "en": "Then one man slowly raised his hand."
+  },
+  {
+    "id": "section/5114/line/52/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5114/line/52/msg_text",
+    "ja": "――私が同行しよう",
+    "en": "I’ll go with him."
+  },
+  {
+    "id": "section/5114/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/53/msg_text",
+    "ja": "――――お前、",
+    "en": "...You."
+  },
+  {
+    "id": "section/5114/line/54/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/54/msg_text",
+    "ja": "それでどないなるん？\nついてっても、結果は変わらんやろ？",
+    "en": "And how will that help? Surely the result’s the same even if you follow him."
+  },
+  {
+    "id": "section/5114/line/55/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5114/line/55/msg_text",
+    "ja": "ここまでの話を聞いて\n私なりに考えてみました",
+    "en": "I’ve come to a conclusion of my own from what I’ve heard so far."
+  },
+  {
+    "id": "section/5114/line/56/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5114/line/56/msg_text",
+    "ja": "『怠惰』の大罪司教は\n他者に『憑依』し、それをくり返すことで\n長い時を生きてきた――",
+    "en": "The Sin Archbishop of Sloth has lived for a very long time by possessing person after person."
+  },
+  {
+    "id": "section/5114/line/57/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5114/line/57/msg_text",
+    "ja": "おそらくその本質は、\n実体を持たないホロゥのようなもの",
+    "en": "I believe his true form is something like a Hollow, with no body of its own."
+  },
+  {
+    "id": "section/5114/line/58/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5114/line/58/msg_text",
+    "ja": "精霊に、極々近いものか、\nあるいは邪精霊の一種なのではないかと",
+    "en": "It might be something very close to a spirit, or a kind of malevolent spirit in its own right."
+  },
+  {
+    "id": "section/5114/line/58934/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/58934/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5114/line/59/msg_character",
+    "ja": "学者リーダー",
+    "en": "Lead Scholar"
+  },
+  {
+    "id": "section/5114/line/59/msg_text",
+    "ja": "人間に憑依する精霊など、\n聞いたこともありませんが――",
+    "en": "I have never heard of a spirit capable of possessing a person."
+  },
+  {
+    "id": "section/5114/line/6/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/6/msg_text",
+    "ja": "身体が死んでも他人に『憑依』して\n生きのびる化け物……",
+    "en": "A monster that lives on by possessing somebody else when its body dies."
+  },
+  {
+    "id": "section/5114/line/60/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5114/line/60/msg_text",
+    "ja": "私も浅学の身ながら\nその様な存在は知りません",
+    "en": "Neither have I, though I claim no great learning."
+  },
+  {
+    "id": "section/5114/line/60270/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/60270/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5114/line/61/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5114/line/61/msg_text",
+    "ja": "しかし、今のアナスタシア様の\n振る舞いに倣うのならば――",
+    "en": "But if I take my cue from Lady Anastasia..."
+  },
+  {
+    "id": "section/5114/line/62/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5114/line/62/msg_text",
+    "ja": "相手は百年以上にわたって\nこの大陸に厄災を振りまき続けた\n魔女教大罪司教――",
+    "en": "...we’re dealing with a Sin Archbishop who has brought calamity to this continent for more than a century."
+  },
+  {
+    "id": "section/5114/line/63/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5114/line/63/msg_text",
+    "ja": "常識が通用しない相手と捉えて\n然るべき敵",
+    "en": "He’s precisely the kind of enemy for whom common sense may fail us."
+  },
+  {
+    "id": "section/5114/line/63741/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/63741/msg_text",
+    "ja": "――っ！",
+    "en": "—!"
+  },
+  {
+    "id": "section/5114/line/64/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5114/line/64/msg_text",
+    "ja": "だとすれば、多少なりとも精霊術に\n覚えのある私が適任と判断しました",
+    "en": "If so, I thought my modest knowledge of the spirit arts might make me the best choice."
+  },
+  {
+    "id": "section/5114/line/64832/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5114/line/64832/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5114/line/65/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/65/msg_text",
+    "ja": "――根拠がなかったら、さすがのウチでも\n叱らなあかんとこやったけど、ユリウスが\nそこまで言うんなら一考の余地はあるわ",
+    "en": "If you’d offered without any grounds, even I would’ve had to scold you. But if that’s your thinking, Julius, it’s worth considering."
+  },
+  {
+    "id": "section/5114/line/66/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/66/msg_text",
+    "ja": "と、あかんあかん。\n今はユーリやったっけ",
+    "en": "Oh, that won’t do. Juli, wasn’t it?"
+  },
+  {
+    "id": "section/5114/line/67/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/67/msg_text",
+    "ja": "ナツキくんも、どうや？",
+    "en": "What do you think, Subaru?"
+  },
+  {
+    "id": "section/5114/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/68/msg_text",
+    "ja": "――ああ、問題ない",
+    "en": "...Yeah. I’m fine with that."
+  },
+  {
+    "id": "section/5114/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/69/msg_text",
+    "ja": "こいつがどんだけ強くて嫌な奴かは、\nよく知ってるからな",
+    "en": "I know how good he is in a fight and what a pain in the ass he can be."
+  },
+  {
+    "id": "section/5114/line/7/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/7/msg_text",
+    "ja": "その正体はわからずとも\n対処法は見つけなあかん",
+    "en": "Even if we don’t know what it is, we have to find some way to deal with it."
+  },
+  {
+    "id": "section/5114/line/70/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5114/line/70/msg_text",
+    "ja": "あのときの私が本気だったと\n見くびられては困るな",
+    "en": "I’d rather you didn’t underestimate me by assuming I was fighting in earnest that day."
+  },
+  {
+    "id": "section/5114/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/71/msg_text",
+    "ja": "嫌な奴って点でも見くびってたみてぇだよ！",
+    "en": "Apparently I underestimated how big a pain in the ass you could be, too!"
+  },
+  {
+    "id": "section/5114/line/72/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/72/msg_text",
+    "ja": "――すでに息ピッタリやね",
+    "en": "You’re already getting along splendidly."
+  },
+  {
+    "id": "section/5114/line/73/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/73/msg_text",
+    "ja": "って、和んでる場合やなかったわ",
+    "en": "Oh, but this isn’t the time to get comfortable."
+  },
+  {
+    "id": "section/5114/line/74/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/74/msg_text",
+    "ja": "――ユーリ！\n今の話を踏まえて作戦を修正！",
+    "en": "Juli! Revise the plan based on what we just discussed."
+  },
+  {
+    "id": "section/5114/line/75/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/75/msg_text",
+    "ja": "大罪司教は死と同時に他人に『憑依』して\n生き延びることまで視野に入れ、\n対策を一から練り直しや！",
+    "en": "Assume the Sin Archbishop can survive by possessing someone the instant he dies. We’ll rethink our approach from the ground up!"
+  },
+  {
+    "id": "section/5114/line/76/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5114/line/76/msg_text",
+    "ja": "――直ちに",
+    "en": "At once."
+  },
+  {
+    "id": "section/5114/line/77/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/77/msg_text",
+    "ja": "ナツキくん、\n詰めの作戦は勝算はあるんやね？",
+    "en": "And Subaru, you do have a reasonable chance of pulling off that last part?"
+  },
+  {
+    "id": "section/5114/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/78/msg_text",
+    "ja": "ああ、きっと……いや、絶対やってやる。\n俺とあいつの因縁に決着をつけるぜ",
+    "en": "Yeah, I think... No, I will do it. I’m going to settle things with him once and for all."
+  },
+  {
+    "id": "section/5114/line/79/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/79/msg_text",
+    "ja": "ん、よく言うた。\nしっかりケジメを付けられたら、\n利子は取らんといてあげるわ",
+    "en": "Good answer. If you settle your account with him, I’ll waive the interest."
+  },
+  {
+    "id": "section/5114/line/8/msg_text",
+    "ja": "アナスタシアの問いかけに対して、\n誰もすぐには口を開けない。",
+    "en": "Nobody had an immediate answer for Anastasia."
+  },
+  {
+    "id": "section/5114/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/80/msg_text",
+    "ja": "おう、任してくれ！\n――って、何かしらは取られるんですね！",
+    "en": "Yeah, leave it to me! ...Wait, I still owe you something?!"
+  },
+  {
+    "id": "section/5114/line/81/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/81/msg_text",
+    "ja": "ウチ、商人やもん。三代先まで\n借金取りに追われとうなかったら気張りや",
+    "en": "I am a merchant. Put your back into it if you don’t want debt collectors after three generations of Natsukis."
+  },
+  {
+    "id": "section/5114/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/82/msg_text",
+    "ja": "そしてえげつない取り立て！",
+    "en": "And she’s merciless about collections!"
+  },
+  {
+    "id": "section/5114/line/83/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/83/msg_text",
+    "ja": "ナツキくんみたいなんは、\n逃げ道あらへんほうが実力発揮できるやろ",
+    "en": "A fellow like you does his best work when he has no way out."
+  },
+  {
+    "id": "section/5114/line/84/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/84/msg_text",
+    "ja": "このアナスタシア・ホーシンが\n一点賭けしたんや",
+    "en": "I’m Anastasia Hoshin, and I’ve put everything on one bet."
+  },
+  {
+    "id": "section/5114/line/85/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/85/msg_text",
+    "ja": "あんたの失敗はホーシン商会の看板に\n傷をつけることになる",
+    "en": "If you fail, it’ll be a mark against the name of the Hoshin Company."
+  },
+  {
+    "id": "section/5114/line/86/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/86/msg_text",
+    "ja": "よくよく、肝に銘じてな",
+    "en": "I want you to remember that."
+  },
+  {
+    "id": "section/5114/line/86932/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5114/line/86932/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5114/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5114/line/87/msg_text",
+    "ja": "――ああ、わかった。\nきっちり、耳を揃えて払ってやるぜ！",
+    "en": "...I understand. I’ll pay you back in full, every last coin."
+  },
+  {
+    "id": "section/5114/line/9/msg_text",
+    "ja": "誰もが彼女の話を理解するのがやっとで、\nそこから発展して議論を深めるまでには\n到底追いつけない。",
+    "en": "It had taken all they had just to follow what she’d said. Taking the discussion any further seemed well beyond them."
+  },
+  {
+    "id": "section/5114/scene/1060/name",
+    "ja": "最後のピース",
+    "en": "The Last Piece"
+  },
+  {
+    "id": "section/5114/scene/1060/route",
+    "ja": "IFルート：アナスタシア",
+    "en": "IF Route: Anastasia"
+  }
+]

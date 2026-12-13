@@ -1,0 +1,542 @@
+[
+  {
+    "id": "ui/text.json/menu_account_delete_title",
+    "ja": "アカウント削除",
+    "en": "Delete Account"
+  },
+  {
+    "id": "ui/text.json/menu_account_register_notes_android",
+    "ja": "※Facebookで引き継ぐ際、 \n未連携であれば連携を開始します。",
+    "en": "If your account isn't already linked, transferring with Facebook will start the linking process."
+  },
+  {
+    "id": "ui/text.json/menu_account_register_notes_ios",
+    "ja": "※AppleID、Facebookで引き継ぐ際、 \n未連携であれば連携を開始します。",
+    "en": "If your account isn't already linked, transferring with your Apple ID or Facebook will start the linking process."
+  },
+  {
+    "id": "ui/text.json/menu_account_transfer_title",
+    "ja": "アカウント引き継ぎ",
+    "en": "Account Transfer"
+  },
+  {
+    "id": "ui/text.json/menu_adv_option_speed_title",
+    "ja": "早送り設定",
+    "en": "Fast-Forward Settings"
+  },
+  {
+    "id": "ui/text.json/menu_adv_option_title",
+    "ja": "ストーリー設定",
+    "en": "Story Settings"
+  },
+  {
+    "id": "ui/text.json/menu_adv_option_unread_branch",
+    "ja": "未読の選択肢を選んだら解除する",
+    "en": "Stop at an Unread Choice"
+  },
+  {
+    "id": "ui/text.json/menu_adv_option_unread_branch_msg",
+    "ja": "未読選択肢のため早送りを解除しました",
+    "en": "Fast-forward paused for an unread choice."
+  },
+  {
+    "id": "ui/text.json/menu_apple_account_register_title",
+    "ja": "Sign in with Apple",
+    "en": "Sign in with Apple"
+  },
+  {
+    "id": "ui/text.json/menu_apple_account_transfer_title",
+    "ja": "Sign in with Apple",
+    "en": "Sign in with Apple"
+  },
+  {
+    "id": "ui/text.json/menu_battle_auto_ai_boss",
+    "ja": "常にボスを狙う",
+    "en": "Always Target Boss"
+  },
+  {
+    "id": "ui/text.json/menu_battle_auto_title",
+    "ja": "AUTO機能設定",
+    "en": "Auto Battle Settings"
+  },
+  {
+    "id": "ui/text.json/menu_battle_bc_motion_always",
+    "ja": "常に再生する",
+    "en": "Always Play"
+  },
+  {
+    "id": "ui/text.json/menu_battle_bc_motion_atonce",
+    "ja": "各キャラ最初の一度だけ再生する",
+    "en": "Play Once per Character"
+  },
+  {
+    "id": "ui/text.json/menu_battle_bc_motion_donothing",
+    "ja": "常に再生しない",
+    "en": "Never Play"
+  },
+  {
+    "id": "ui/text.json/menu_battle_bc_motion_title",
+    "ja": "キャラクター登場演出設定",
+    "en": "Character Entrance Animation"
+  },
+  {
+    "id": "ui/text.json/menu_battle_cutin_always",
+    "ja": "常に再生する",
+    "en": "Always Play"
+  },
+  {
+    "id": "ui/text.json/menu_battle_cutin_atonce",
+    "ja": "各キャラ最初の一度だけ再生する",
+    "en": "Play Once per Character"
+  },
+  {
+    "id": "ui/text.json/menu_battle_cutin_donothing",
+    "ja": "常に再生しない",
+    "en": "Never Play"
+  },
+  {
+    "id": "ui/text.json/menu_battle_cutin_title",
+    "ja": "カットイン設定",
+    "en": "Cut-In Settings"
+  },
+  {
+    "id": "ui/text.json/menu_battle_option_title",
+    "ja": "バトル設定",
+    "en": "Battle Settings"
+  },
+  {
+    "id": "ui/text.json/menu_battle_setting_fix_always",
+    "ja": "常に引き継ぐ",
+    "en": "Always"
+  },
+  {
+    "id": "ui/text.json/menu_battle_setting_fix_arena",
+    "ja": "アリーナ以外で引き継ぐ",
+    "en": "Outside the Arena"
+  },
+  {
+    "id": "ui/text.json/menu_battle_setting_fix_donothing",
+    "ja": "引き継がない",
+    "en": "Never"
+  },
+  {
+    "id": "ui/text.json/menu_battle_setting_fix_msg",
+    "ja": "以下にチェックを入れるとバトル中に設定した\nAUTO,SPEED設定を次のバトルでも引き継ぎます。",
+    "en": "Select an option below to carry your AUTO and SPEED settings into the next battle."
+  },
+  {
+    "id": "ui/text.json/menu_battle_setting_fix_title",
+    "ja": "バトル中設定引継ぎ",
+    "en": "Keep Battle Settings"
+  },
+  {
+    "id": "ui/text.json/menu_contact_title",
+    "ja": "お問い合わせ",
+    "en": "Contact Support"
+  },
+  {
+    "id": "ui/text.json/menu_cp_free_title",
+    "ja": "無償魔法石",
+    "en": "Free Magic Stones"
+  },
+  {
+    "id": "ui/text.json/menu_cp_paid_title",
+    "ja": "有償魔法石",
+    "en": "Paid Magic Stones"
+  },
+  {
+    "id": "ui/text.json/menu_cp_sub_text",
+    "ja": "無償の魔法石から優先的に消費されます。\nまた、有償の魔法石は取得日時の古いものから消費されます。",
+    "en": "Free Magic Stones are spent first.\nPaid Magic Stones are spent in the order they were acquired, oldest first."
+  },
+  {
+    "id": "ui/text.json/menu_cp_sum_title",
+    "ja": "合計",
+    "en": "Total"
+  },
+  {
+    "id": "ui/text.json/menu_cp_title",
+    "ja": "魔法石所持数",
+    "en": "Magic Stones Owned"
+  },
+  {
+    "id": "ui/text.json/menu_credit_title",
+    "ja": "クレジット",
+    "en": "Credits"
+  },
+  {
+    "id": "ui/text.json/menu_download",
+    "ja": "一括ダウンロード",
+    "en": "Download All"
+  },
+  {
+    "id": "ui/text.json/menu_facebook_account_regist",
+    "ja": "Facebook連携",
+    "en": "Link Facebook"
+  },
+  {
+    "id": "ui/text.json/menu_facebook_account_register_title",
+    "ja": "Facebook連携",
+    "en": "Link Facebook"
+  },
+  {
+    "id": "ui/text.json/menu_facebook_account_transfer_title",
+    "ja": "Facebookで引き継ぐ",
+    "en": "Transfer with Facebook"
+  },
+  {
+    "id": "ui/text.json/menu_home_character_dearness",
+    "ja": "親愛度",
+    "en": "Affinity"
+  },
+  {
+    "id": "ui/text.json/menu_home_character_name",
+    "ja": "{0}({1})",
+    "en": "{0} ({1})"
+  },
+  {
+    "id": "ui/text.json/menu_home_character_open",
+    "ja": "開放条件",
+    "en": "Unlock Requirements"
+  },
+  {
+    "id": "ui/text.json/menu_how_to_play_title",
+    "ja": "遊び方",
+    "en": "How to Play"
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_clip",
+    "ja": "ID: {0}\nPassword: {1}",
+    "en": "ID: {0}\nPassword: {1}"
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_decide",
+    "ja": "設定する",
+    "en": "Set"
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_desc",
+    "ja": "引き継ぎIDとパスワードを設定すると\n他の端末データを引き継げます",
+    "en": "Set a transfer ID and password to move your data to another device."
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_done_copy",
+    "ja": "引き継ぎIDとパスワードをコピーしました\nメモアプリなどにペーストして保管してください",
+    "en": "Transfer ID and password copied.\nPaste them into a notes app or another safe place."
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_exec",
+    "ja": "引き継ぎ",
+    "en": "Transfer"
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_exec_desc",
+    "ja": "引き継ぎIDとパスワードを\n入力してください",
+    "en": "Enter your transfer ID and password."
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_exec_msg",
+    "ja": "引き継ぎが完了しました\nパスワードを削除しました",
+    "en": "Transfer complete.\nThe password has been deleted."
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_exec_title",
+    "ja": "引き継ぎ完了",
+    "en": "Transfer Complete"
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_failed_id_msg",
+    "ja": "引き継ぎIDが正しくありません\n半角英数字10文字で入力してください",
+    "en": "Invalid transfer ID.\nEnter a 10-character ID using letters and digits."
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_failed_msg",
+    "ja": "パスワードが正しくありません\n半角英数字6文字以上12文字以内で入力してください",
+    "en": "Invalid password.\nEnter 6–12 letters or digits."
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_id",
+    "ja": "あなたの引継ぎID",
+    "en": "Your Transfer ID"
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_pass",
+    "ja": "パスワード",
+    "en": "Password"
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_pass_copy",
+    "ja": "コピーする",
+    "en": "Copy"
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_pass_desc",
+    "ja": "※半角英数字6文字以上12文字以内",
+    "en": "Use 6–12 letters or digits."
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_pass_view",
+    "ja": "パスワードを表示する",
+    "en": "Show Password"
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_success_msg",
+    "ja": "引き継ぎ用パスワードの設定を行いました",
+    "en": "Transfer password set."
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_success_title",
+    "ja": "設定完了",
+    "en": "Setup Complete"
+  },
+  {
+    "id": "ui/text.json/menu_id_pass_transfer_title",
+    "ja": "ID/パスワード引き継ぎ",
+    "en": "Transfer by ID and Password"
+  },
+  {
+    "id": "ui/text.json/menu_licenseinfo_agreement_title",
+    "ja": "利用規約",
+    "en": "Terms of Use"
+  },
+  {
+    "id": "ui/text.json/menu_licenseinfo_copylight_title",
+    "ja": "権利表記",
+    "en": "Rights Notices"
+  },
+  {
+    "id": "ui/text.json/menu_licenseinfo_policy_title",
+    "ja": "プライバシーポリシー",
+    "en": "Privacy Policy"
+  },
+  {
+    "id": "ui/text.json/menu_licenseinfo_title",
+    "ja": "ライセンス情報",
+    "en": "License Information"
+  },
+  {
+    "id": "ui/text.json/menu_movie_title",
+    "ja": "オープニングムービー",
+    "en": "Opening Movie"
+  },
+  {
+    "id": "ui/text.json/menu_opening_1_title",
+    "ja": "Reloaded",
+    "en": "Reloaded"
+  },
+  {
+    "id": "ui/text.json/menu_opening_2_title",
+    "ja": "Mirror,Mirror,Mirror",
+    "en": "Mirror,Mirror,Mirror"
+  },
+  {
+    "id": "ui/text.json/menu_option_delete_button",
+    "ja": "アカウント削除",
+    "en": "Delete Account"
+  },
+  {
+    "id": "ui/text.json/menu_option_delete_confirm_message",
+    "ja": "アカウントを削除します\n本当によろしいですか？",
+    "en": "Your account will be deleted.\nAre you sure?"
+  },
+  {
+    "id": "ui/text.json/menu_option_delete_confirm_message_apple_id",
+    "ja": "※Sign in with Apple使用中の場合\n連携が解除されます",
+    "en": "If you use Sign in with Apple, it will be unlinked."
+  },
+  {
+    "id": "ui/text.json/menu_option_delete_confirm_ng",
+    "ja": "やめる",
+    "en": "Cancel"
+  },
+  {
+    "id": "ui/text.json/menu_option_delete_confirm_ok",
+    "ja": "削除する",
+    "en": "Delete"
+  },
+  {
+    "id": "ui/text.json/menu_option_delete_confirm_title",
+    "ja": "最終確認",
+    "en": "Final Confirmation"
+  },
+  {
+    "id": "ui/text.json/menu_option_delete_done_message",
+    "ja": "アカウントを削除しました\nタイトル画面に戻ります",
+    "en": "Account deleted.\nReturning to the title screen."
+  },
+  {
+    "id": "ui/text.json/menu_option_delete_done_title",
+    "ja": "アカウント削除",
+    "en": "Delete Account"
+  },
+  {
+    "id": "ui/text.json/menu_option_delete_input_default",
+    "ja": "テキスト入力欄",
+    "en": "Enter Text"
+  },
+  {
+    "id": "ui/text.json/menu_option_delete_mesage",
+    "ja": "アカウント削除では以下の情報が削除されます。 \n削除された情報は、お問い合わせいただいても復旧できませんのでご注意ください。\n\n ・ユーザーIDに紐づくデータ\n ・引継ぎ用ID、パスワード\n ・SNS連携したID、パスワード \n ・プレイデータ\n ・ランキングデータ\n ・所謂キャラクターのランクやクリア済みコンテンツ、所持アイテムなど\n\n<b>購入したアイテムについて</b>\n\nアカウント削除により、ご購入いただいたアイテムも削除されます。 \n削除が実行された後に、未使用の「魔法石」を払い戻すことは出来ません。予めご了承ください。\n 以上の注意事項を了承した上でアカウントの削除を希望する場合、「アカウント削除」ボタンを押してください。\n ボタンを押してからキャンセル期間を経過後、アカウントを削除します。\n\nキャンセル期間は「<color=#FF3471>[ACCOUNT_DELETE_DAY]</color>」までです。 \n「<color=#FF3471>[ACCOUNT_DELETE_DAY]</color>」までにデータ引き継ぎでアカウントを復帰した場合は、処理をキャンセルすることができます。\n「Sign in with Apple」で引き継いでいる場合、アカウント削除を行うと連携が解除され、引き継ぎができなくなりますのでご注意ください。\n\nなお、アカウント削除について質問などありましたら、下記のお問い合わせ窓口からご連絡をお願いします。",
+    "en": "Deleting your account removes the information listed below. Deleted information cannot be recovered, even if you contact us.\n\n• Data associated with your user ID\n• Transfer ID and password\n• Linked social account IDs and passwords\n• Game progress\n• Ranking data\n• Character ranks, completed content, owned items, and similar data\n\n<b>Purchased Items</b>\n\nAccount deletion also removes purchased items. Unused Magic Stones cannot be refunded after deletion. If you understand these terms and want to proceed, select Delete Account. Your account will be deleted after the cancellation period ends.\n\nYou may cancel until <color=#FF3471>[ACCOUNT_DELETE_DAY]</color>. To cancel, restore your account through data transfer by <color=#FF3471>[ACCOUNT_DELETE_DAY]</color>.\nIf you use Sign in with Apple, deleting the account unlinks it and prevents future transfers.\n\nFor questions about account deletion, please contact support below."
+  },
+  {
+    "id": "ui/text.json/menu_option_delete_notice",
+    "ja": "操作を続けたい場合以下にテキストで\n「 <color=#FF3471>DELETE </color>」\nと入力してください。",
+    "en": "To continue, enter <color=#FF3471>DELETE </color> below."
+  },
+  {
+    "id": "ui/text.json/menu_option_delete_support_web",
+    "ja": "<color=#00a000>【お問い合わせ窓口】</color>",
+    "en": "<color=#00a000>[Contact Support]</color>"
+  },
+  {
+    "id": "ui/text.json/menu_option_delete_title",
+    "ja": "アカウント削除時の注意",
+    "en": "Account Deletion Notice"
+  },
+  {
+    "id": "ui/text.json/menu_option_notification_arena_stamina",
+    "ja": "アリーナ対戦権全回復",
+    "en": "Arena Entries Fully Restored"
+  },
+  {
+    "id": "ui/text.json/menu_option_notification_free_gacha",
+    "ja": "１日１回無料ガチャの更新を通知する",
+    "en": "Notify When Daily Free Gacha Refreshes"
+  },
+  {
+    "id": "ui/text.json/menu_option_notification_grand_arena_max_time_reward",
+    "ja": "グランドアリーナタイム報酬上限",
+    "en": "Grand Arena Hourly Rewards at Cap"
+  },
+  {
+    "id": "ui/text.json/menu_option_notification_grand_arena_stamina",
+    "ja": "グランドアリーナ対戦権全回復",
+    "en": "Grand Arena Entries Fully Restored"
+  },
+  {
+    "id": "ui/text.json/menu_option_notification_midnight",
+    "ja": "深夜帯は通知しない（24:00～早朝6:59）",
+    "en": "Mute Overnight Notifications (12:00 AM–6:59 AM)"
+  },
+  {
+    "id": "ui/text.json/menu_option_notification_stamina",
+    "ja": "スタミナ全回復",
+    "en": "Stamina Fully Restored"
+  },
+  {
+    "id": "ui/text.json/menu_option_notification_stamina_mission",
+    "ja": "スタミナ入手ミッションの更新を通知する",
+    "en": "Notify When Stamina Missions Refresh"
+  },
+  {
+    "id": "ui/text.json/menu_option_notification_title",
+    "ja": "通知設定",
+    "en": "Notification Settings"
+  },
+  {
+    "id": "ui/text.json/menu_option_notification_tower_reset",
+    "ja": "強者の塔の更新を通知する",
+    "en": "Notify When Tower of the Mighty Resets"
+  },
+  {
+    "id": "ui/text.json/menu_option_resolution_high",
+    "ja": "高",
+    "en": "High"
+  },
+  {
+    "id": "ui/text.json/menu_option_resolution_low",
+    "ja": "低（省電力）",
+    "en": "Low (Power Saving)"
+  },
+  {
+    "id": "ui/text.json/menu_option_resolution_max",
+    "ja": "最高",
+    "en": "Highest"
+  },
+  {
+    "id": "ui/text.json/menu_option_resolution_middle",
+    "ja": "標準",
+    "en": "Standard"
+  },
+  {
+    "id": "ui/text.json/menu_option_resolution_title",
+    "ja": "品質設定",
+    "en": "Quality Settings"
+  },
+  {
+    "id": "ui/text.json/menu_option_sound_bgm",
+    "ja": "BGM",
+    "en": "BGM"
+  },
+  {
+    "id": "ui/text.json/menu_option_sound_se",
+    "ja": "効果音",
+    "en": "Sound Effects"
+  },
+  {
+    "id": "ui/text.json/menu_option_sound_title",
+    "ja": "サウンド設定",
+    "en": "Sound Settings"
+  },
+  {
+    "id": "ui/text.json/menu_option_title",
+    "ja": "オプション",
+    "en": "Options"
+  },
+  {
+    "id": "ui/text.json/menu_profile_title",
+    "ja": "プロフィール",
+    "en": "Profile"
+  },
+  {
+    "id": "ui/text.json/menu_return_title",
+    "ja": "タイトル画面へ戻る",
+    "en": "Return to Title"
+  },
+  {
+    "id": "ui/text.json/menu_transactions",
+    "ja": "特商法補足事項",
+    "en": "Supplementary Commerce Terms"
+  },
+  {
+    "id": "ui/text.json/menu_transfer_apple_abort",
+    "ja": "アカウント連携が中断されました。\n\n通信状況やAppleIDの登録状況をご確認の上、再度お試しください。",
+    "en": "Account linking was interrupted.\n\nCheck your connection and Apple ID registration, then try again."
+  },
+  {
+    "id": "ui/text.json/menu_transfer_apple_complete",
+    "ja": "データを引き継ぎました。",
+    "en": "Data transferred successfully."
+  },
+  {
+    "id": "ui/text.json/menu_transfer_facebook_complete_msg",
+    "ja": "アカウント連携が完了しました。",
+    "en": "Account linked successfully."
+  },
+  {
+    "id": "ui/text.json/menu_transfer_facebook_error_msg",
+    "ja": "アカウント連携が中断されました。\n\n通信状況やFacebookの登録をご確認の上、再度お試しください。",
+    "en": "Account linking was interrupted.\n\nCheck your connection and Facebook registration, then try again."
+  },
+  {
+    "id": "ui/text.json/menu_transfer_facebook_link_complete_msg",
+    "ja": "Facebookとデータ連携しました。",
+    "en": "Your data is now linked to Facebook."
+  },
+  {
+    "id": "ui/text.json/menu_transfer_setting_apple_abort",
+    "ja": "AppleIDとの連携が中断されました。\n\n通信状況やAppleIDの登録状況をご確認の上、再度お試しください。",
+    "en": "Apple ID linking was interrupted.\n\nCheck your connection and Apple ID registration, then try again."
+  },
+  {
+    "id": "ui/text.json/menu_transfer_setting_apple_complete",
+    "ja": "アカウント連携が完了しました。",
+    "en": "Account linked successfully."
+  },
+  {
+    "id": "ui/text.json/menu_trophy_title",
+    "ja": "称号一覧",
+    "en": "Titles"
+  }
+]

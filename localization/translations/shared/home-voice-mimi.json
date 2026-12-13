@@ -1,0 +1,772 @@
+[
+  {
+    "id": "data/home_voices.json/models/mimi01/aprilfool/0/t",
+    "ja": "ミミはお姉ちゃんだから、ヘータローとティビーより長生きして大王ちゃんする！嘘！嘘だといいな！",
+    "en": "Mimi's the oldest, so Mimi's gonna live longer than Hetaro and Tivey and take care of them! That's a lie! I hope it's a lie!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/aprilfool/1/t",
+    "ja": "ミミはお姉ちゃんだから、ヘータローとティビーより長生きして大王ちゃんする！嘘！嘘だといいな！",
+    "en": "Mimi's the oldest, so Mimi's gonna live longer than Hetaro and Tivey and take care of them! That's a lie! I hope it's a lie!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/birthday/0/t",
+    "ja": "今日はミミとヘータローティビーの記念日なのでした。めでたし！",
+    "en": "And that was Mimi and Hetaro and Tivey's special day. The end! Hooray!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/birthday/1/t",
+    "ja": "今日はミミとヘータローティビーの記念日なのでした。めでたし！",
+    "en": "And that was Mimi and Hetaro and Tivey's special day. The end! Hooray!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/christmas/0/t",
+    "ja": "ミミィの靴下、すっごーでかい！これでどんなでかい贈り物も大丈夫！明日が楽しみー！",
+    "en": "Mimi's stocking is huuugely big! It'll fit any present, no matter how big! Can't wait for tomorrow!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/christmas/1/t",
+    "ja": "ミミィの靴下、すっごーでかい！これでどんなでかい贈り物も大丈夫！明日が楽しみー！",
+    "en": "Mimi's stocking is huuugely big! It'll fit any present, no matter how big! Can't wait for tomorrow!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/halloween/0/t",
+    "ja": "お菓子ももらえていたずらもできる！すごい！ヨシアの部屋行こう！",
+    "en": "You get candy AND get to play tricks! Amazing! Let's go to Joshua's room!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/halloween/1/t",
+    "ja": "お菓子ももらえていたずらもできる！すごい！ヨシアの部屋行こう！",
+    "en": "You get candy AND get to play tricks! Amazing! Let's go to Joshua's room!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/idle/0/t",
+    "ja": "お兄さん、元気ないぞ。まずはお腹をいっぱいにするがよろし。",
+    "en": "You're looking down, mister. First thing you gotta do is fill your tummy."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/idle/1/t",
+    "ja": "お兄さん、大丈夫？お嬢がくれたお菓子食べる？",
+    "en": "You all right, mister? Want some sweets the boss gave Mimi?"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/idle/2/t",
+    "ja": "んー、もしかして熱とかある？風邪ひくとお嬢におかゆ作られるみんな食べたくなくて元気になる。",
+    "en": "Hmm, do you have a fever or something? The boss makes you porridge when you catch a cold. Nobody wants to eat it, so everybody gets better."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/idle/3/t",
+    "ja": "お兄さん、元気ないぞ。まずはお腹をいっぱいにするがよろし。",
+    "en": "You're looking down, mister. First thing you gotta do is fill your tummy."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/idle/4/t",
+    "ja": "言ってこなきゃ分かんないし、ユリウスみたく人助けとかしてるのと違うから。それ、老子の教えと違う。",
+    "en": "If you don't say anything, Mimi can't tell. Mimi doesn't go helping people like Julius does. That's not what our old master taught us."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/idle/5/t",
+    "ja": "ヘータローとティビーもちっちゃい頃そんな顔してミミ見てたななんか壊した？なくした？謝ったらよろしい。",
+    "en": "Hetaro and Tivey made that face at Mimi when they were little. Break something? Lose something? You should say sorry."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/morning/0/t",
+    "ja": "正義の味方の朝は早い！お腹ペコペコ戦はできない！",
+    "en": "Champins of justice get up early! Can't fight on an empty stomach!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/morning/1/t",
+    "ja": "お兄さん早起きミミ大変感心しましたすごー",
+    "en": "You're up early, mister! Mimi's super impressed! Amaaaazing!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/morning/2/t",
+    "ja": "正義の味方の朝は早い！お腹ペコペコ戦はできない！",
+    "en": "Champins of justice get up early! Can't fight on an empty stomach!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/morning/3/t",
+    "ja": "お兄さん早起きミミ大変感心しましたすごー",
+    "en": "You're up early, mister! Mimi's super impressed! Amaaaazing!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/newyear/0/t",
+    "ja": "新年が来たら古い年ってどこ行く感じ？捨てるならもらっていい？ミミの宝箱に入れとくから。",
+    "en": "If the new year's here, where does the old year go? If you're gonna throw it away, can Mimi have it? It'll go in Mimi's treasure chest."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/newyear/1/t",
+    "ja": "新年が来たら古い年ってどこ行く感じ？捨てるならもらっていい？ミミの宝箱に入れとくから。",
+    "en": "If the new year's here, where does the old year go? If you're gonna throw it away, can Mimi have it? It'll go in Mimi's treasure chest."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/newyeareve/0/t",
+    "ja": "1年終わり！はい！一周すごー！来年もよろしくー！",
+    "en": "Year's over! Yep! Once all the way around! Amazing! See you next year!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/newyeareve/1/t",
+    "ja": "1年終わり！はい！一周すごー！来年もよろしくー！",
+    "en": "Year's over! Yep! Once all the way around! Amazing! See you next year!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/night/0/t",
+    "ja": "今日もヘータローとティビーと一緒にお嬢のために頑張った！なので、ミミは寝る！眠い！",
+    "en": "Mimi worked hard for the boss with Hetaro and Tivey again today. So now Mimi sleeps! So sleepy!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/night/1/t",
+    "ja": "夜更かしはほどほど。でないとお嬢みたく悪い大人になる。お嬢めっちゃ怖がられとりますかな。",
+    "en": "Don't stay up too late. You'll turn into a bad grown-up like the boss. She's got everybody scared stiff, y'know."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/night/2/t",
+    "ja": "今日もヘータローとティビーと一緒にお嬢のために頑張った！なので、ミミは寝る！眠い！",
+    "en": "Mimi worked hard for the boss with Hetaro and Tivey again today. So now Mimi sleeps! So sleepy!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/night/3/t",
+    "ja": "夜更かしはほどほど。でないとお嬢みたく悪い大人になる。お嬢めっちゃ怖がられとりますかな。",
+    "en": "Don't stay up too late. You'll turn into a bad grown-up like the boss. She's got everybody scared stiff, y'know."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/noon/0/t",
+    "ja": "すんすん、美味しそうな匂いですな。ミミにも一口、ご招待？",
+    "en": "Sniff, sniff. That smells good. Is Mimi invited to have a bite?"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/noon/1/t",
+    "ja": "ちゃんとご飯食べないと背が伸びなくなってすごー困るミミも肩車してもらえなくてすごー困る。",
+    "en": "If you don't eat, you won't grow taller, and that'll be super bad. Mimi won't get shoulder rides, and that'll be super, super bad."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/noon/2/t",
+    "ja": "すんすん、美味しそうな匂いですな。ミミにも一口、ご招待？",
+    "en": "Sniff, sniff. That smells good. Is Mimi invited to have a bite?"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/noon/3/t",
+    "ja": "ちゃんとご飯食べないと背が伸びなくなってすごー困るミミも肩車してもらえなくてすごー困る。",
+    "en": "If you don't eat, you won't grow taller, and that'll be super bad. Mimi won't get shoulder rides, and that'll be super, super bad."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/present/0/t",
+    "ja": "なんか来たー！開けたー！ミミのじゃなかったー！すごー笑うー！",
+    "en": "Something came! Mimi opened it! It wasn't for Mimi! That's sooo funny!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/present/1/t",
+    "ja": "なんか来たー！開けたー！ミミのじゃなかったー！すごー笑うー！",
+    "en": "Something came! Mimi opened it! It wasn't for Mimi! That's sooo funny!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/setsubun/0/t",
+    "ja": "鬼が来たら豆ぶつける！ミミの豆まき、大人もなく威力！鬼もあいつからー！",
+    "en": "If an oni comes, throw beans at it! Mimi can throw hard enough to make grown-ups cry! Oni better run for it!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/setsubun/1/t",
+    "ja": "鬼が来たら豆ぶつける！ミミの豆まき、大人もなく威力！鬼もあいつからー！",
+    "en": "If an oni comes, throw beans at it! Mimi can throw hard enough to make grown-ups cry! Oni better run for it!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/tanabata/0/t",
+    "ja": "願い事いっぱいあるから全部書いた！ユリウスと一緒に釣りしに行く！",
+    "en": "Mimi had loads of wishes, so Mimi wrote them all down! We're going fishing with Julius!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/tanabata/1/t",
+    "ja": "願い事いっぱいあるから全部書いた！ユリウスと一緒に釣りしに行く！",
+    "en": "Mimi had loads of wishes, so Mimi wrote them all down! We're going fishing with Julius!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/touch/0/t",
+    "ja": "パーってやってトカーってやってズババンパーってやればいい。",
+    "en": "You go wham, and then pow, and then bada-bam, pow!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/touch/1/t",
+    "ja": "ティビーとヘータローと合体技もパクーンってできるぞ！すごー！",
+    "en": "Tivey and Hetaro and Mimi can do a combo move that goes kaboom! Sooo cool!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/touch/10/t",
+    "ja": "悪行はダメな目に遭う。この世に悪は栄えないのだ。",
+    "en": "Do bad things and you'll get what's coming! Evil doesn't get to win in this world."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/touch/11/t",
+    "ja": "ミミがんばる！超すごーがんばる！ヨワヨワさんの味方！",
+    "en": "Mimi's gonna try hard! Super-duper hard! Mimi's on the side of the weaklings!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/touch/12/t",
+    "ja": "もうお兄さんはもっと自分のこと誇っていいぞミミも頑張ってるからおあいこ。",
+    "en": "Aw, you can be prouder of yourself, mister. Mimi's trying hard too, so we're even."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/touch/13/t",
+    "ja": "ほっといたら無理して死ぬ人にはやらせないそれダメミミィにお任せ。",
+    "en": "If someone'll work themselves to death if you let them, don't let them! No good! Leave it to Mimi."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/touch/14/t",
+    "ja": "頑丈も強いけど、ミミム最強！だから鉄の牙はめっちゃ最強！",
+    "en": "The captain's strong, but Mimi's the strongest! That's why the Iron Fang is super strongest!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/touch/15/t",
+    "ja": "ミミは力、ティビーは勉強、ヘータローは真珠…臆病！",
+    "en": "Mimi's got strength, Tivey's got books, and Hetaro's got cau… cowardice!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/touch/2/t",
+    "ja": "悪行はダメな目に遭う。この世に悪は栄えないのだ。",
+    "en": "Do bad things and you'll get what's coming! Evil doesn't get to win in this world."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/touch/3/t",
+    "ja": "ミミがんばる！超すごーがんばる！ヨワヨワさんの味方！",
+    "en": "Mimi's gonna try hard! Super-duper hard! Mimi's on the side of the weaklings!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/touch/4/t",
+    "ja": "もうお兄さんはもっと自分のこと誇っていいぞミミも頑張ってるからおあいこ。",
+    "en": "Aw, you can be prouder of yourself, mister. Mimi's trying hard too, so we're even."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/touch/5/t",
+    "ja": "ほっといたら無理して死ぬ人にはやらせないそれダメミミィにお任せ。",
+    "en": "If someone'll work themselves to death if you let them, don't let them! No good! Leave it to Mimi."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/touch/6/t",
+    "ja": "ねえねえお兄さんさっきのお菓子もっと食べたい食べていい？",
+    "en": "Hey, hey, mister. Mimi wants more of the sweets from before. Can Mimi have some?"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/touch/7/t",
+    "ja": "ああ！もっとミミ褒めて褒めて！ミミすごー強いから！",
+    "en": "Ah! More praise for Mimi! C'mon! Mimi's sooo strong!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/touch/8/t",
+    "ja": "パーってやってトカーってやってズババンパーってやればいい。",
+    "en": "You go wham, and then pow, and then bada-bam, pow!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/touch/9/t",
+    "ja": "ティビーとヘータローと合体技もパクーンってできるぞ！すごー！",
+    "en": "Tivey and Hetaro and Mimi can do a combo move that goes kaboom! Sooo cool!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/valentine/0/t",
+    "ja": "お嬢からもらったお菓子、ヘータローとティビーに分けてあげたらすごい喜んでた！団長の分はなかった！",
+    "en": "Mimi shared the boss's sweets with Hetaro and Tivey, and they were sooo happy! Nothing left for the captain!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/valentine/1/t",
+    "ja": "お嬢からもらったお菓子、ヘータローとティビーに分けてあげたらすごい喜んでた！団長の分はなかった！",
+    "en": "Mimi shared the boss's sweets with Hetaro and Tivey, and they were sooo happy! Nothing left for the captain!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/whiteday/0/t",
+    "ja": "ヘータローとティビーがお菓子くれたー！すごー！やったー！団長がくれない！ケチすぎる！",
+    "en": "Hetaro and Tivey gave Mimi sweets! Amazing! Yay! The captain won't give Mimi any. What a cheapskate!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi01/whiteday/1/t",
+    "ja": "ヘータローとティビーがお菓子くれたー！すごー！やったー！団長がくれない！ケチすぎる！",
+    "en": "Hetaro and Tivey gave Mimi sweets! Amazing! Yay! The captain won't give Mimi any. What a cheapskate!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/aprilfool/0/t",
+    "ja": "ミミはお姉ちゃんだから、ヘータローとティビーより長生きして大王ちゃんする！嘘！嘘だといいな！",
+    "en": "Mimi's the oldest, so Mimi's gonna live longer than Hetaro and Tivey and take care of them! That's a lie! I hope it's a lie!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/aprilfool/1/t",
+    "ja": "ミミはお姉ちゃんだから、ヘータローとティビーより長生きして大王ちゃんする！嘘！嘘だといいな！",
+    "en": "Mimi's the oldest, so Mimi's gonna live longer than Hetaro and Tivey and take care of them! That's a lie! I hope it's a lie!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/birthday/0/t",
+    "ja": "今日はミミとヘータローティビーの記念日なのでした。めでたし！",
+    "en": "And that was Mimi and Hetaro and Tivey's special day. The end! Hooray!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/birthday/1/t",
+    "ja": "今日はミミとヘータローティビーの記念日なのでした。めでたし！",
+    "en": "And that was Mimi and Hetaro and Tivey's special day. The end! Hooray!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/christmas/0/t",
+    "ja": "ミミィの靴下、すっごーでかい！これでどんなでかい贈り物も大丈夫！明日が楽しみー！",
+    "en": "Mimi's stocking is huuugely big! It'll fit any present, no matter how big! Can't wait for tomorrow!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/christmas/1/t",
+    "ja": "ミミィの靴下、すっごーでかい！これでどんなでかい贈り物も大丈夫！明日が楽しみー！",
+    "en": "Mimi's stocking is huuugely big! It'll fit any present, no matter how big! Can't wait for tomorrow!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/halloween/0/t",
+    "ja": "お菓子ももらえていたずらもできる！すごい！ヨシアの部屋行こう！",
+    "en": "You get candy AND get to play tricks! Amazing! Let's go to Joshua's room!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/halloween/1/t",
+    "ja": "お菓子ももらえていたずらもできる！すごい！ヨシアの部屋行こう！",
+    "en": "You get candy AND get to play tricks! Amazing! Let's go to Joshua's room!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/idle/0/t",
+    "ja": "お兄さん、元気ないぞ。まずはお腹をいっぱいにするがよろし。",
+    "en": "You're looking down, mister. First thing you gotta do is fill your tummy."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/idle/1/t",
+    "ja": "お兄さん、大丈夫？お嬢がくれたお菓子食べる？",
+    "en": "You all right, mister? Want some sweets the boss gave Mimi?"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/idle/2/t",
+    "ja": "んー、もしかして熱とかある？風邪ひくとお嬢におかゆ作られるみんな食べたくなくて元気になる。",
+    "en": "Hmm, do you have a fever or something? The boss makes you porridge when you catch a cold. Nobody wants to eat it, so everybody gets better."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/idle/3/t",
+    "ja": "お兄さん、元気ないぞ。まずはお腹をいっぱいにするがよろし。",
+    "en": "You're looking down, mister. First thing you gotta do is fill your tummy."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/idle/4/t",
+    "ja": "言ってこなきゃ分かんないし、ユリウスみたく人助けとかしてるのと違うから。それ、老子の教えと違う。",
+    "en": "If you don't say anything, Mimi can't tell. Mimi doesn't go helping people like Julius does. That's not what our old master taught us."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/idle/5/t",
+    "ja": "ヘータローとティビーもちっちゃい頃そんな顔してミミ見てたななんか壊した？なくした？謝ったらよろしい。",
+    "en": "Hetaro and Tivey made that face at Mimi when they were little. Break something? Lose something? You should say sorry."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/morning/0/t",
+    "ja": "正義の味方の朝は早い！お腹ペコペコ戦はできない！",
+    "en": "Champins of justice get up early! Can't fight on an empty stomach!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/morning/1/t",
+    "ja": "お兄さん早起きミミ大変感心しましたすごー",
+    "en": "You're up early, mister! Mimi's super impressed! Amaaaazing!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/morning/2/t",
+    "ja": "正義の味方の朝は早い！お腹ペコペコ戦はできない！",
+    "en": "Champins of justice get up early! Can't fight on an empty stomach!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/morning/3/t",
+    "ja": "お兄さん早起きミミ大変感心しましたすごー",
+    "en": "You're up early, mister! Mimi's super impressed! Amaaaazing!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/newyear/0/t",
+    "ja": "新年が来たら古い年ってどこ行く感じ？捨てるならもらっていい？ミミの宝箱に入れとくから。",
+    "en": "If the new year's here, where does the old year go? If you're gonna throw it away, can Mimi have it? It'll go in Mimi's treasure chest."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/newyear/1/t",
+    "ja": "新年が来たら古い年ってどこ行く感じ？捨てるならもらっていい？ミミの宝箱に入れとくから。",
+    "en": "If the new year's here, where does the old year go? If you're gonna throw it away, can Mimi have it? It'll go in Mimi's treasure chest."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/newyeareve/0/t",
+    "ja": "1年終わり！はい！一周すごー！来年もよろしくー！",
+    "en": "Year's over! Yep! Once all the way around! Amazing! See you next year!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/newyeareve/1/t",
+    "ja": "1年終わり！はい！一周すごー！来年もよろしくー！",
+    "en": "Year's over! Yep! Once all the way around! Amazing! See you next year!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/night/0/t",
+    "ja": "今日もヘータローとティビーと一緒にお嬢のために頑張った！なので、ミミは寝る！眠い！",
+    "en": "Mimi worked hard for the boss with Hetaro and Tivey again today. So now Mimi sleeps! So sleepy!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/night/1/t",
+    "ja": "夜更かしはほどほど。でないとお嬢みたく悪い大人になる。お嬢めっちゃ怖がられとりますかな。",
+    "en": "Don't stay up too late. You'll turn into a bad grown-up like the boss. She's got everybody scared stiff, y'know."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/night/2/t",
+    "ja": "今日もヘータローとティビーと一緒にお嬢のために頑張った！なので、ミミは寝る！眠い！",
+    "en": "Mimi worked hard for the boss with Hetaro and Tivey again today. So now Mimi sleeps! So sleepy!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/night/3/t",
+    "ja": "夜更かしはほどほど。でないとお嬢みたく悪い大人になる。お嬢めっちゃ怖がられとりますかな。",
+    "en": "Don't stay up too late. You'll turn into a bad grown-up like the boss. She's got everybody scared stiff, y'know."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/noon/0/t",
+    "ja": "すんすん、美味しそうな匂いですな。ミミにも一口、ご招待？",
+    "en": "Sniff, sniff. That smells good. Is Mimi invited to have a bite?"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/noon/1/t",
+    "ja": "ちゃんとご飯食べないと背が伸びなくなってすごー困るミミも肩車してもらえなくてすごー困る。",
+    "en": "If you don't eat, you won't grow taller, and that'll be super bad. Mimi won't get shoulder rides, and that'll be super, super bad."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/noon/2/t",
+    "ja": "すんすん、美味しそうな匂いですな。ミミにも一口、ご招待？",
+    "en": "Sniff, sniff. That smells good. Is Mimi invited to have a bite?"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/noon/3/t",
+    "ja": "ちゃんとご飯食べないと背が伸びなくなってすごー困るミミも肩車してもらえなくてすごー困る。",
+    "en": "If you don't eat, you won't grow taller, and that'll be super bad. Mimi won't get shoulder rides, and that'll be super, super bad."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/present/0/t",
+    "ja": "なんか来たー！開けたー！ミミのじゃなかったー！すごー笑うー！",
+    "en": "Something came! Mimi opened it! It wasn't for Mimi! That's sooo funny!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/present/1/t",
+    "ja": "なんか来たー！開けたー！ミミのじゃなかったー！すごー笑うー！",
+    "en": "Something came! Mimi opened it! It wasn't for Mimi! That's sooo funny!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/setsubun/0/t",
+    "ja": "鬼が来たら豆ぶつける！ミミの豆まき、大人もなく威力！鬼もあいつからー！",
+    "en": "If an oni comes, throw beans at it! Mimi can throw hard enough to make grown-ups cry! Oni better run for it!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/setsubun/1/t",
+    "ja": "鬼が来たら豆ぶつける！ミミの豆まき、大人もなく威力！鬼もあいつからー！",
+    "en": "If an oni comes, throw beans at it! Mimi can throw hard enough to make grown-ups cry! Oni better run for it!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/tanabata/0/t",
+    "ja": "願い事いっぱいあるから全部書いた！ユリウスと一緒に釣りしに行く！",
+    "en": "Mimi had loads of wishes, so Mimi wrote them all down! We're going fishing with Julius!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/tanabata/1/t",
+    "ja": "願い事いっぱいあるから全部書いた！ユリウスと一緒に釣りしに行く！",
+    "en": "Mimi had loads of wishes, so Mimi wrote them all down! We're going fishing with Julius!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/touch/0/t",
+    "ja": "パーってやってトカーってやってズババンパーってやればいい。",
+    "en": "You go wham, and then pow, and then bada-bam, pow!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/touch/1/t",
+    "ja": "ティビーとヘータローと合体技もパクーンってできるぞ！すごー！",
+    "en": "Tivey and Hetaro and Mimi can do a combo move that goes kaboom! Sooo cool!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/touch/10/t",
+    "ja": "悪行はダメな目に遭う。この世に悪は栄えないのだ。",
+    "en": "Do bad things and you'll get what's coming! Evil doesn't get to win in this world."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/touch/11/t",
+    "ja": "ミミがんばる！超すごーがんばる！ヨワヨワさんの味方！",
+    "en": "Mimi's gonna try hard! Super-duper hard! Mimi's on the side of the weaklings!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/touch/12/t",
+    "ja": "もうお兄さんはもっと自分のこと誇っていいぞミミも頑張ってるからおあいこ。",
+    "en": "Aw, you can be prouder of yourself, mister. Mimi's trying hard too, so we're even."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/touch/13/t",
+    "ja": "ほっといたら無理して死ぬ人にはやらせないそれダメミミィにお任せ。",
+    "en": "If someone'll work themselves to death if you let them, don't let them! No good! Leave it to Mimi."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/touch/14/t",
+    "ja": "頑丈も強いけど、ミミム最強！だから鉄の牙はめっちゃ最強！",
+    "en": "The captain's strong, but Mimi's the strongest! That's why the Iron Fang is super strongest!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/touch/15/t",
+    "ja": "ミミは力、ティビーは勉強、ヘータローは真珠…臆病！",
+    "en": "Mimi's got strength, Tivey's got books, and Hetaro's got cau… cowardice!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/touch/2/t",
+    "ja": "悪行はダメな目に遭う。この世に悪は栄えないのだ。",
+    "en": "Do bad things and you'll get what's coming! Evil doesn't get to win in this world."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/touch/3/t",
+    "ja": "ミミがんばる！超すごーがんばる！ヨワヨワさんの味方！",
+    "en": "Mimi's gonna try hard! Super-duper hard! Mimi's on the side of the weaklings!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/touch/4/t",
+    "ja": "もうお兄さんはもっと自分のこと誇っていいぞミミも頑張ってるからおあいこ。",
+    "en": "Aw, you can be prouder of yourself, mister. Mimi's trying hard too, so we're even."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/touch/5/t",
+    "ja": "ほっといたら無理して死ぬ人にはやらせないそれダメミミィにお任せ。",
+    "en": "If someone'll work themselves to death if you let them, don't let them! No good! Leave it to Mimi."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/touch/6/t",
+    "ja": "ねえねえお兄さんさっきのお菓子もっと食べたい食べていい？",
+    "en": "Hey, hey, mister. Mimi wants more of the sweets from before. Can Mimi have some?"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/touch/7/t",
+    "ja": "ああ！もっとミミ褒めて褒めて！ミミすごー強いから！",
+    "en": "Ah! More praise for Mimi! C'mon! Mimi's sooo strong!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/touch/8/t",
+    "ja": "パーってやってトカーってやってズババンパーってやればいい。",
+    "en": "You go wham, and then pow, and then bada-bam, pow!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/touch/9/t",
+    "ja": "ティビーとヘータローと合体技もパクーンってできるぞ！すごー！",
+    "en": "Tivey and Hetaro and Mimi can do a combo move that goes kaboom! Sooo cool!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/valentine/0/t",
+    "ja": "お嬢からもらったお菓子、ヘータローとティビーに分けてあげたらすごい喜んでた！団長の分はなかった！",
+    "en": "Mimi shared the boss's sweets with Hetaro and Tivey, and they were sooo happy! Nothing left for the captain!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/valentine/1/t",
+    "ja": "お嬢からもらったお菓子、ヘータローとティビーに分けてあげたらすごい喜んでた！団長の分はなかった！",
+    "en": "Mimi shared the boss's sweets with Hetaro and Tivey, and they were sooo happy! Nothing left for the captain!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/whiteday/0/t",
+    "ja": "ヘータローとティビーがお菓子くれたー！すごー！やったー！団長がくれない！ケチすぎる！",
+    "en": "Hetaro and Tivey gave Mimi sweets! Amazing! Yay! The captain won't give Mimi any. What a cheapskate!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_after20y01/whiteday/1/t",
+    "ja": "ヘータローとティビーがお菓子くれたー！すごー！やったー！団長がくれない！ケチすぎる！",
+    "en": "Hetaro and Tivey gave Mimi sweets! Amazing! Yay! The captain won't give Mimi any. What a cheapskate!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/birthday/0/t",
+    "ja": "今日はミミとヘータローティビーの記念日なのでしためでたし。",
+    "en": "And that was Mimi and Hetaro and Tivey's special day. The end! Hooray!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/christmas/0/t",
+    "ja": "ミミィの靴下、すっごーでかい！これでどんなでかい贈り物も大丈夫！明日が楽しみー！",
+    "en": "Mimi's stocking is huuugely big! It'll fit any present, no matter how big! Can't wait for tomorrow!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/idle/0/t",
+    "ja": "お兄さん元気ないぞまずはお腹をいっぱいにするがよろし。",
+    "en": "You're looking down, mister. First thing you gotta do is fill your tummy."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/idle/1/t",
+    "ja": "お兄さん、大丈夫？お嬢がくれたお菓子食べる？",
+    "en": "You all right, mister? Want some sweets the boss gave Mimi?"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/idle/2/t",
+    "ja": "んー、もしかして熱とかある？風邪ひくとお嬢におかゆ作られるみんな食べたくなくて元気になる。",
+    "en": "Hmm, do you have a fever or something? The boss makes you porridge when you catch a cold. Nobody wants to eat it, so everybody gets better."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/morning/0/t",
+    "ja": "正義の味方の朝は早い！お腹ペコペコ戦はできない！",
+    "en": "Champins of justice get up early! Can't fight on an empty stomach!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/morning/1/t",
+    "ja": "お兄さん早起きミミ大変感心しましたすごー",
+    "en": "You're up early, mister! Mimi's super impressed! Amaaaazing!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/newyear/0/t",
+    "ja": "新年が来たら古い年ってどこ行く感じ？捨てるならもらっていい？ミミの宝箱に入れとくから。",
+    "en": "If the new year's here, where does the old year go? If you're gonna throw it away, can Mimi have it? It'll go in Mimi's treasure chest."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/night/0/t",
+    "ja": "今日もヘータローとティビーと一緒にお嬢のために頑張った！なので、ミミは寝る！眠い！",
+    "en": "Mimi worked hard for the boss with Hetaro and Tivey again today. So now Mimi sleeps! So sleepy!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/night/1/t",
+    "ja": "夜更かしはほどほど。でないとお嬢みたく悪い大人になる。お嬢めっちゃ怖がられておりますかな。",
+    "en": "Don't stay up too late. You'll turn into a bad grown-up like the boss. She's got everybody scared stiff, y'know."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/noon/0/t",
+    "ja": "すんすん、美味しそうな匂いですな。ミミにも一口、ご招待？",
+    "en": "Sniff, sniff. That smells good. Is Mimi invited to have a bite?"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/noon/1/t",
+    "ja": "ちゃんとご飯食べないと背が伸びなくなってすごー困るミミも肩車してもらえなくてすごー困る。",
+    "en": "If you don't eat, you won't grow taller, and that'll be super bad. Mimi won't get shoulder rides, and that'll be super, super bad."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/touch/0/t",
+    "ja": "ハロウィンは超いい日ですな！みんながお菓子くれる！お人よし！",
+    "en": "Halloween is a super good day! Everybody gives Mimi candy! They're such softies!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/touch/1/t",
+    "ja": "うーん、オオカミに食べられるとは凄惨ですな。ミミズキンたるもの、オオカミを喰らうべし！むしろ逆！",
+    "en": "Hmm, getting eaten by a wolf sounds awful. Little Red Mimi ought to eat the wolf! The other way round!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/touch/2/t",
+    "ja": "おばあちゃんもお母さんもいないけど、ヘータローとティビーがいるから全然平気！",
+    "en": "Mimi doesn't have a grandma or a mom, but Mimi's got Hetaro and Tivey, so it's all fine!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/touch/3/t",
+    "ja": "ミミがんばる！超すごーがんばる！ヨワヨワさんの味方！",
+    "en": "Mimi's gonna try hard! Super-duper hard! Mimi's on the side of the weaklings!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/touch/4/t",
+    "ja": "お兄さんはもっと自分のこと誇っていいぞミミも頑張ってるからおあいこ。",
+    "en": "You can be prouder of yourself, mister. Mimi's trying hard too, so we're even."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/touch/5/t",
+    "ja": "ほっといたら無理して死ぬ人にはやらせないそれダメミミィにお任せ。",
+    "en": "If someone'll work themselves to death if you let them, don't let them! No good! Leave it to Mimi."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/touch/6/t",
+    "ja": "ねえねえお兄さん、さっきのお菓子もっと食べたい。食べていい？",
+    "en": "Hey, hey, mister. Mimi wants more of the sweets from before. Can Mimi have some?"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/touch/7/t",
+    "ja": "はー！もっとミミ褒めて褒めて！ミミすごー強いから！",
+    "en": "Ah! More praise for Mimi! C'mon! Mimi's sooo strong!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_halloween01/valentine/0/t",
+    "ja": "お嬢からもらったお菓子、ヘータローとティビーに分けてあげたらすごい喜んでた！団長の分はなかった！",
+    "en": "Mimi shared the boss's sweets with Hetaro and Tivey, and they were sooo happy! Nothing left for the captain!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/birthday/0/t",
+    "ja": "今日はミミとヘータローティビーの記念日なのでしためでたし。",
+    "en": "And that was Mimi and Hetaro and Tivey's special day. The end! Hooray!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/christmas/0/t",
+    "ja": "ミミィの靴下、すっごーでかい！これでどんなでかい贈り物も大丈夫！明日が楽しみー！",
+    "en": "Mimi's stocking is huuugely big! It'll fit any present, no matter how big! Can't wait for tomorrow!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/idle/0/t",
+    "ja": "お兄さん元気ないぞまずはお腹をいっぱいにするがよろし。",
+    "en": "You're looking down, mister. First thing you gotta do is fill your tummy."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/idle/1/t",
+    "ja": "お兄さん、大丈夫？お嬢がくれたお菓子食べる？",
+    "en": "You all right, mister? Want some sweets the boss gave Mimi?"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/idle/2/t",
+    "ja": "んー、もしかして熱とかある？風邪ひくとお嬢におかゆ作られるみんな食べたくなくて元気になる。",
+    "en": "Hmm, do you have a fever or something? The boss makes you porridge when you catch a cold. Nobody wants to eat it, so everybody gets better."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/morning/0/t",
+    "ja": "正義の味方の朝は早い！お腹ペコペコ戦はできない！",
+    "en": "Champins of justice get up early! Can't fight on an empty stomach!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/morning/1/t",
+    "ja": "お兄さん早起きミミ大変感心しましたすごー",
+    "en": "You're up early, mister! Mimi's super impressed! Amaaaazing!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/newyear/0/t",
+    "ja": "新年が来たら古い年ってどこ行く感じ？捨てるならもらっていい？ミミの宝箱に入れとくから。",
+    "en": "If the new year's here, where does the old year go? If you're gonna throw it away, can Mimi have it? It'll go in Mimi's treasure chest."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/night/0/t",
+    "ja": "今日もヘータローとティビーと一緒にお嬢のために頑張った！なので、ミミは寝る！眠い！",
+    "en": "Mimi worked hard for the boss with Hetaro and Tivey again today. So now Mimi sleeps! So sleepy!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/night/1/t",
+    "ja": "夜更かしはほどほど。でないとお嬢みたく悪い大人になる。お嬢めっちゃ怖がられておりますかな。",
+    "en": "Don't stay up too late. You'll turn into a bad grown-up like the boss. She's got everybody scared stiff, y'know."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/noon/0/t",
+    "ja": "すんすん、美味しそうな匂いですな。ミミにも一口、ご招待？",
+    "en": "Sniff, sniff. That smells good. Is Mimi invited to have a bite?"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/noon/1/t",
+    "ja": "ちゃんとご飯食べないと背が伸びなくなってすごー困るミミも肩車してもらえなくてすごー困る。",
+    "en": "If you don't eat, you won't grow taller, and that'll be super bad. Mimi won't get shoulder rides, and that'll be super, super bad."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/touch/0/t",
+    "ja": "柏餅うまー！バクバク食べたいやつ！お兄さん、もっと食べていい？",
+    "en": "Oak-leaf mochi is so good! Mimi wants to gobble it up! Mister, can Mimi have more?"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/touch/1/t",
+    "ja": "子供の日？むむ、ミミは大人ですからな。残念むね。大人の日はハンバルガー食べ放題になるとよろしい。",
+    "en": "Children's Day? Hmm, Mimi's a grown-up, so that's too bad. Grown-Ups' Day ought to have all-you-can-eat hamburgers."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/touch/2/t",
+    "ja": "お嬢がこういうお祝いの日はみんなの財布のひもがゆるむって言ってた儲かりもんな。",
+    "en": "The boss said on holidays like this, people loosen their purse strings. There's money in it!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/touch/3/t",
+    "ja": "ミミがんばる！超すごーがんばる！ヨワヨワさんの味方！",
+    "en": "Mimi's gonna try hard! Super-duper hard! Mimi's on the side of the weaklings!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/touch/4/t",
+    "ja": "お兄さんはもっと自分のこと誇っていいぞミミも頑張ってるからおあいこ。",
+    "en": "You can be prouder of yourself, mister. Mimi's trying hard too, so we're even."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/touch/5/t",
+    "ja": "ほっといたら無理して死ぬ人にはやらせないそれダメミミィにお任せ。",
+    "en": "If someone'll work themselves to death if you let them, don't let them! No good! Leave it to Mimi."
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/touch/6/t",
+    "ja": "ねえねえお兄さん、さっきのお菓子もっと食べたい。食べていい？",
+    "en": "Hey, hey, mister. Mimi wants more of the sweets from before. Can Mimi have some?"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/touch/7/t",
+    "ja": "はー！もっとミミ褒めて褒めて！ミミすごー強いから！",
+    "en": "Ah! More praise for Mimi! C'mon! Mimi's sooo strong!"
+  },
+  {
+    "id": "data/home_voices.json/models/mimi_musha01/valentine/0/t",
+    "ja": "お嬢からもらったお菓子、ヘータローとティビーに分けてあげたらすごい喜んでた！団長の分はなかった！",
+    "en": "Mimi shared the boss's sweets with Hetaro and Tivey, and they were sooo happy! Nothing left for the captain!"
+  }
+]

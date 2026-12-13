@@ -1,0 +1,27 @@
+[
+  {
+    "id": "ui/text.json/campaign_icon_title_item",
+    "ja": "獲得数\n増加",
+    "en": "Increased\nDrops"
+  },
+  {
+    "id": "ui/text.json/campaign_icon_title_quest",
+    "ja": "クエスト\n開放",
+    "en": "Quest\nUnlocked"
+  },
+  {
+    "id": "ui/text.json/campaign_root_title_boost",
+    "ja": "発動中ブースト効果",
+    "en": "Active Boosts"
+  },
+  {
+    "id": "ui/text.json/campaign_root_title_campaign",
+    "ja": "開催中のキャンペーン",
+    "en": "Current Campaigns"
+  },
+  {
+    "id": "ui/text.json/campaign_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  }
+]

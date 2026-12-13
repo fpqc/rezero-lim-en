@@ -1,0 +1,987 @@
+[
+  {
+    "id": "section/3059/line/1/msg_text",
+    "ja": "――脱獄決行当日の夜。しかし、スバルには\nギルモア監獄攻略のための重要なピースがま\nだひとつ欠けていた。",
+    "en": "—The night of the escape had come, but Subaru was still missing one vital piece of the plan to break out of Gilmore Prison."
+  },
+  {
+    "id": "section/3059/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/10/msg_text",
+    "ja": "ホントか！？",
+    "en": "Really?!"
+  },
+  {
+    "id": "section/3059/line/11/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3059/line/11/msg_text",
+    "ja": "ああ。橋が正門の先にあるのならば\nそう離れてはいないだろう。\nだとすれば……",
+    "en": "Yes. If the bridge is beyond the main gate, the controls shouldn't be far from it. In that case..."
+  },
+  {
+    "id": "section/3059/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/12/msg_text",
+    "ja": "よし……！\nかなり絞り込めた！",
+    "en": "All right...! That narrows it down a lot!"
+  },
+  {
+    "id": "section/3059/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/13/msg_text",
+    "ja": "土壇場だったけど、すげぇ助かったぜ！\nいろいろと協力してくれてありがとな！",
+    "en": "We were down to the wire. You really came through for me! Thanks for everything!"
+  },
+  {
+    "id": "section/3059/line/14/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3059/line/14/msg_text",
+    "ja": "気にするな。そんなことよりも、\n一緒に脱獄する連中のことを頼んだぞ",
+    "en": "Think nothing of it. Just look after the people going with you."
+  },
+  {
+    "id": "section/3059/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/15/msg_text",
+    "ja": "それはもちろん、頼まれるけどよ",
+    "en": "Of course I will. But..."
+  },
+  {
+    "id": "section/3059/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/16/msg_text",
+    "ja": "考えは変わらねぇか？",
+    "en": "You still haven't changed your mind?"
+  },
+  {
+    "id": "section/3059/line/17/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3059/line/17/msg_text",
+    "ja": "ああ……俺はここで、\nお前らが脱獄を成功させてくれるのを\n祈っている",
+    "en": "No... I'll stay here and pray you all make it out."
+  },
+  {
+    "id": "section/3059/line/17730/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3059/line/17730/msg_text",
+    "ja": "…………待て",
+    "en": "...Wait."
+  },
+  {
+    "id": "section/3059/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/18/msg_text",
+    "ja": "ったく、肝心なところで神頼みか。\nこっちは責任重大だぜ",
+    "en": "Now you leave it up to the gods, of all times? Talk about pressure."
+  },
+  {
+    "id": "section/3059/line/19/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/19/msg_text",
+    "ja": "なんや兄ちゃん、まだこないなとこに\nおったんか。もうみんな外に向かっとるで",
+    "en": "There you are, lad. Still in here? Everyone else is already headin' out."
+  },
+  {
+    "id": "section/3059/line/2/msg_text",
+    "ja": "――スバルの監房・夜",
+    "en": "—Subaru's cell, night"
+  },
+  {
+    "id": "section/3059/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/20/msg_text",
+    "ja": "リカード！\nああ、わかった。\n……じゃあな、オッサン",
+    "en": "Ricardo! Yeah, I'm coming. ...See you, old man."
+  },
+  {
+    "id": "section/3059/line/21/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3059/line/21/msg_text",
+    "ja": "達者でな",
+    "en": "Take care of yourself."
+  },
+  {
+    "id": "section/3059/line/22/msg_text",
+    "ja": "――ギルモア監獄の監視塔・朝",
+    "en": "—Gilmore Prison watchtower, morning"
+  },
+  {
+    "id": "section/3059/line/23/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3059/line/23/msg_text",
+    "ja": "ああ、雨は止んだなあ……",
+    "en": "Ah, the rain's stopped..."
+  },
+  {
+    "id": "section/3059/line/24/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3059/line/24/msg_text",
+    "ja": "すっかり晴れてる。\n今日は暖かくなりそうだな",
+    "en": "It's cleared right up. Looks like it'll get warm today."
+  },
+  {
+    "id": "section/3059/line/25/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3059/line/25/msg_text",
+    "ja": "北……異常なし。西……異常なし。\n南……異常な――んん！？",
+    "en": "North... all clear. West... all clear. South... all cl—huh?!"
+  },
+  {
+    "id": "section/3059/line/26/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3059/line/26/msg_text",
+    "ja": "な、なんだあれは……！\n湖に、氷の橋だとぉ！？",
+    "en": "Wh-what is that...?! An ice bridge across the lake?!"
+  },
+  {
+    "id": "section/3059/line/27/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3059/line/27/msg_text",
+    "ja": "と、とにかく、\n所長に知らせないと……！",
+    "en": "I-I'd better tell the warden...!"
+  },
+  {
+    "id": "section/3059/line/28/msg_text",
+    "ja": "――ギルモア監獄の外縁部・朝",
+    "en": "—The outskirts of Gilmore Prison, morning"
+  },
+  {
+    "id": "section/3059/line/29/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3059/line/29/msg_text",
+    "ja": "知らせを受けてきてみたら、\n氷で出来た橋だと……？　囚人どもが\n外の魔術師と結託したということか？",
+    "en": "I came as soon as I heard, and it really is made of ice... Are the prisoners working with a mage on the outside?"
+  },
+  {
+    "id": "section/3059/line/3/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3059/line/3/msg_text",
+    "ja": "跳ね橋の制御盤？",
+    "en": "The drawbridge controls?"
+  },
+  {
+    "id": "section/3059/line/30/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3059/line/30/msg_text",
+    "ja": "どうします？\nここで見張っていれば、\nじきにやってくるとは思いますが",
+    "en": "What should we do? If we keep watch here, I imagine they'll show up soon."
+  },
+  {
+    "id": "section/3059/line/31/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3059/line/31/msg_text",
+    "ja": "いや、待て。\nあまりに目立ちすぎじゃないか？",
+    "en": "Wait. Doesn't it seem a little too conspicuous?"
+  },
+  {
+    "id": "section/3059/line/32/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3059/line/32/msg_text",
+    "ja": "つまり、これは囮ということですか？",
+    "en": "You mean it could be a decoy?"
+  },
+  {
+    "id": "section/3059/line/33/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3059/line/33/msg_text",
+    "ja": "その可能性はある……",
+    "en": "It's possible..."
+  },
+  {
+    "id": "section/3059/line/34/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3059/line/34/msg_text",
+    "ja": "とはいえ、そう考える我々の\n裏をかく可能性もなくはない",
+    "en": "Then again, they might be counting on us to think that."
+  },
+  {
+    "id": "section/3059/line/35/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3059/line/35/msg_text",
+    "ja": "仕方ない。二手に分かれるぞ",
+    "en": "No choice. We'll split up."
+  },
+  {
+    "id": "section/3059/line/36/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3059/line/36/msg_text",
+    "ja": "お前は向こうの橋の様子を見てこい。\n俺はこっちを見張る",
+    "en": "Go check the other bridge. I'll keep watch here."
+  },
+  {
+    "id": "section/3059/line/37/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3059/line/37/msg_text",
+    "ja": "わかりました！",
+    "en": "Yes, sir!"
+  },
+  {
+    "id": "section/3059/line/38/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3059/line/38/msg_text",
+    "ja": "すぐに応援もくるはずだ。\nなんとしても、ここで取り押さえるぞ！",
+    "en": "Reinforcements should be here soon. Whatever happens, we stop them here!"
+  },
+  {
+    "id": "section/3059/line/39/msg_text",
+    "ja": "――ギルモア監獄の外縁部・朝",
+    "en": "—The outskirts of Gilmore Prison, morning"
+  },
+  {
+    "id": "section/3059/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/4/msg_text",
+    "ja": "ああ、この監獄の唯一の入り口だ。\nそいつを上げられちまうと、即アウト。\n脱獄計画は失敗ってわけだ",
+    "en": "Yeah. It's the only way into the prison. If they raise it, that's it. The whole escape's blown."
+  },
+  {
+    "id": "section/3059/line/40/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/40/msg_text",
+    "ja": "兄ちゃん、考えたな。\n魔法で作った氷の橋の方が、\n囮とは思わんやろ！",
+    "en": "Clever thinkin', lad. Who'd expect a bridge made of magical ice to be the decoy?"
+  },
+  {
+    "id": "section/3059/line/41/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3059/line/41/msg_text",
+    "ja": "俺もてっきり、\nあの橋を渡るんだと思ってたぜ",
+    "en": "I figured we'd be crossing that bridge myself."
+  },
+  {
+    "id": "section/3059/line/42/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3059/line/42/msg_text",
+    "ja": "これで看守たちは追ってこれねえな",
+    "en": "The guards won't be able to follow us now."
+  },
+  {
+    "id": "section/3059/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/43/msg_text",
+    "ja": "いや、さすがにそこまでうまくいかねぇよ。\n良くて時間稼ぎくらいだ",
+    "en": "Nah, it won't go that smoothly. It'll buy us some time at best."
+  },
+  {
+    "id": "section/3059/line/44/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3059/line/44/msg_text",
+    "ja": "目立ちすぎて、\n逆に怪しいってことです？",
+    "en": "You mean it stands out so much that it makes them suspicious?"
+  },
+  {
+    "id": "section/3059/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/45/msg_text",
+    "ja": "ああ。だが、それでも向こうに人手を\n割かないわけにはいかないだろうしな",
+    "en": "Right. But they'll still have to send some people over there to check it out."
+  },
+  {
+    "id": "section/3059/line/46/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/46/msg_text",
+    "ja": "看守を分断できれば、\nそれだけ危険が減るってわけですね",
+    "en": "And splitting up the guards makes things safer for us."
+  },
+  {
+    "id": "section/3059/line/47/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3059/line/47/msg_text",
+    "ja": "お前ら！\nこんなところにいたのか！！",
+    "en": "You lot! There you are!"
+  },
+  {
+    "id": "section/3059/line/48/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3059/line/48/msg_text",
+    "ja": "わわ！",
+    "en": "Wah!"
+  },
+  {
+    "id": "section/3059/line/49/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3059/line/49/msg_text",
+    "ja": "げげ！　もう見つかっちまったのかよ！",
+    "en": "Crap! They found us already?!"
+  },
+  {
+    "id": "section/3059/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/5/msg_text",
+    "ja": "だから、そいつを押さえないと\n駄目なんだけど……\nどこにあるか知らねぇか？",
+    "en": "So we have to take control of it... Any idea where it is?"
+  },
+  {
+    "id": "section/3059/line/50/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3059/line/50/msg_text",
+    "ja": "なるほど。やはりあの氷の橋は囮で、\n本命は本来の橋だったということか！",
+    "en": "I see. The ice bridge was a decoy after all, and you were headed for the real one!"
+  },
+  {
+    "id": "section/3059/line/51/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3059/line/51/msg_text",
+    "ja": "これで手柄は俺のものだ",
+    "en": "I'll get all the credit for this."
+  },
+  {
+    "id": "section/3059/line/52/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3059/line/52/msg_text",
+    "ja": "ふん、たった一人で何ができるってんだ",
+    "en": "Hmph. What do you think you can do all by yourself?"
+  },
+  {
+    "id": "section/3059/line/53/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3059/line/53/msg_text",
+    "ja": "あがががががが！！",
+    "en": "G-g-g-gaaaah!"
+  },
+  {
+    "id": "section/3059/line/54/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3059/line/54/msg_text",
+    "ja": "一人で、なんだって？",
+    "en": "All by myself, what was that?"
+  },
+  {
+    "id": "section/3059/line/55/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3059/line/55/msg_text",
+    "ja": "くっ、首輪のこと、すっかり忘れてたぜ",
+    "en": "D-damn. I'd forgotten all about the collars."
+  },
+  {
+    "id": "section/3059/line/56/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/56/msg_text",
+    "ja": "兄ちゃん、どないする？",
+    "en": "What do we do, lad?"
+  },
+  {
+    "id": "section/3059/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/57/msg_text",
+    "ja": "リカード、俺が囮になる。その隙に――",
+    "en": "Ricardo, I'll distract him. When you see an opening—"
+  },
+  {
+    "id": "section/3059/line/58/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/58/msg_text",
+    "ja": "ちょい待てや兄ちゃん！\n一人で突っ込むなんて無謀にもほどがあるで",
+    "en": "Hold on, lad! Runnin' in there alone is downright reckless!"
+  },
+  {
+    "id": "section/3059/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/59/msg_text",
+    "ja": "いや、この首輪の攻略法は、これだ！\nうおおおおおっ！　どきやがれぇっ！",
+    "en": "Nah. This is how we beat the collars! Raaaaah! Get out of my way!"
+  },
+  {
+    "id": "section/3059/line/6/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3059/line/6/msg_text",
+    "ja": "すまない。そもそも俺は、\n跳ね橋があることすら知らなかった",
+    "en": "I'm sorry. I didn't even know there was a drawbridge."
+  },
+  {
+    "id": "section/3059/line/60/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3059/line/60/msg_text",
+    "ja": "ちっ！　力づくで突破するつもりか！\nそうはいかんぞ！",
+    "en": "Tch! Trying to force your way through? Not a chance!"
+  },
+  {
+    "id": "section/3059/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/61/msg_text",
+    "ja": "がああっ！！",
+    "en": "Gaaah!"
+  },
+  {
+    "id": "section/3059/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/62/msg_text",
+    "ja": "い、いまだ……リカ……！",
+    "en": "N-now... Rica...!"
+  },
+  {
+    "id": "section/3059/line/63/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/63/msg_text",
+    "ja": "ああ、そういうことかいな！",
+    "en": "Ah, so that's what you're up to!"
+  },
+  {
+    "id": "section/3059/line/64/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3059/line/64/msg_text",
+    "ja": "な、おま――や、まにあごぁぁっ！",
+    "en": "Wh—you—no, I won't make it in ti—gyaaah!"
+  },
+  {
+    "id": "section/3059/line/65/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/65/msg_text",
+    "ja": "ナツキさん！　大丈夫ですか？",
+    "en": "Mr. Natsuki! Are you all right?"
+  },
+  {
+    "id": "section/3059/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/66/msg_text",
+    "ja": "ま、まあ、な。\nいい加減、こいつにも慣れてきたぜ",
+    "en": "Y-yeah. I'm starting to get used to these things by now."
+  },
+  {
+    "id": "section/3059/line/67/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3059/line/67/msg_text",
+    "ja": "全然、そんな顔してないですよう",
+    "en": "You really don't look it..."
+  },
+  {
+    "id": "section/3059/line/68/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3059/line/68/msg_text",
+    "ja": "強がりにもほどがあるですです",
+    "en": "You're trying awfully hard to act tough, yes, you are."
+  },
+  {
+    "id": "section/3059/line/69/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/69/msg_text",
+    "ja": "まったくやで。ほれ、立てるか？",
+    "en": "Aren't you just. Here, can you stand?"
+  },
+  {
+    "id": "section/3059/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/7/msg_text",
+    "ja": "そっか……そりゃそうだよな。\n長年いるからって、監獄のすべてを知ってる\nわけじゃねぇもんな",
+    "en": "Right... Makes sense. Living here this long doesn't mean you know everything about the place."
+  },
+  {
+    "id": "section/3059/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/70/msg_text",
+    "ja": "ああ、サンキューな。\n信じてたぜ、リカード",
+    "en": "Yeah. Thanks. I knew I could count on you, Ricardo."
+  },
+  {
+    "id": "section/3059/line/71/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/71/msg_text",
+    "ja": "たまたまリカードさんが素早く\n動けたからよかったものの、\nあんな無茶はこれっきりにしてくださいね？",
+    "en": "It just so happened Mr. Ricardo could move quickly enough. Please, don't ever do anything that reckless again."
+  },
+  {
+    "id": "section/3059/line/72/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/72/msg_text",
+    "ja": "いやちゃうで。兄ちゃんは、\nわかってて飛びだしたんや。せやろ？",
+    "en": "That's where you're wrong. The lad knew what he was doin' when he rushed in, didn't you?"
+  },
+  {
+    "id": "section/3059/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/73/msg_text",
+    "ja": "絶対の確信があったわけじゃ、\nねぇけどな……",
+    "en": "I wasn't one hundred percent sure..."
+  },
+  {
+    "id": "section/3059/line/74/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/74/msg_text",
+    "ja": "え、どういうことなんですか、二人して。\nちゃんと説明してくださいよ",
+    "en": "What are you two talking about? Would you please explain?"
+  },
+  {
+    "id": "section/3059/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/75/msg_text",
+    "ja": "首輪に電撃を流せるのは、\nこいつ一台につき、ひとつだけだったんだ",
+    "en": "Each of these controllers can only shock one collar at a time."
+  },
+  {
+    "id": "section/3059/line/76/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3059/line/76/msg_text",
+    "ja": "そんなからくりだったですか！？",
+    "en": "That was the trick all along?!"
+  },
+  {
+    "id": "section/3059/line/77/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/77/msg_text",
+    "ja": "こんなハッタリにだまくらかされるなんて\nワイもすっかり目が曇っとったわ！",
+    "en": "Can't believe I fell for a bluff like that. I must be losin' my touch!"
+  },
+  {
+    "id": "section/3059/line/78/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/78/msg_text",
+    "ja": "こら、しばらくは兄ちゃんに、\n頭が上がらんわな！",
+    "en": "Looks like I'll owe you one for a while, lad!"
+  },
+  {
+    "id": "section/3059/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/79/msg_text",
+    "ja": "いーや。気づいたって、\n俺一人じゃどうにもならなかったって",
+    "en": "Nah. Even after I figured it out, I couldn't have done anything on my own."
+  },
+  {
+    "id": "section/3059/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/8/msg_text",
+    "ja": "しかし困ったな。\nそうなると、ゴタゴタの中で探すしかないか。",
+    "en": "That's a problem. Guess I'll have to look for it once the chaos starts."
+  },
+  {
+    "id": "section/3059/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/80/msg_text",
+    "ja": "（それに、気づけたのはお前のおかげだよ。\n　あのとき、身を挺して俺を\n　逃がしてくれたから気づけたことだ……）",
+    "en": "(And I only figured it out because of you. I saw you put yourself on the line to get me out that time...)"
+  },
+  {
+    "id": "section/3059/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/81/msg_text",
+    "ja": "さて、後はそいつが首輪の鍵を\n持っててくれると助かるんだが……",
+    "en": "Now, it'd be a big help if he had the key to the collars on him..."
+  },
+  {
+    "id": "section/3059/line/82/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3059/line/82/msg_text",
+    "ja": "今探してます……\nえーっと、うーんと……",
+    "en": "I'm looking for it now... Um, let's see..."
+  },
+  {
+    "id": "section/3059/line/83/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3059/line/83/msg_text",
+    "ja": "あ、ありましたー！\n首輪の鍵見つけましたー！",
+    "en": "I-I found it! I found the collar key!"
+  },
+  {
+    "id": "section/3059/line/84/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3059/line/84/msg_text",
+    "ja": "よっしゃあ！",
+    "en": "Yeah!"
+  },
+  {
+    "id": "section/3059/line/85/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3059/line/85/msg_text",
+    "ja": "ビリビリの恐怖から解放されるです",
+    "en": "We won't have to live in fear of those shocks anymore."
+  },
+  {
+    "id": "section/3059/line/86/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3059/line/86/msg_text",
+    "ja": "は、早く外してくれ！",
+    "en": "H-hurry up and get it off me!"
+  },
+  {
+    "id": "section/3059/line/87/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/87/msg_text",
+    "ja": "あー、なんかようやく自由になれた気分です",
+    "en": "Ah, it finally feels like we're free."
+  },
+  {
+    "id": "section/3059/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/88/msg_text",
+    "ja": "いやいや、\n自由を満喫するのはまだ早いって",
+    "en": "Hey, it's a little early to start enjoying our freedom."
+  },
+  {
+    "id": "section/3059/line/89/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/89/msg_text",
+    "ja": "せや！　早いとこずらかるで！\nもう橋は目と鼻の先や！",
+    "en": "Right! Let's get outta here! The bridge is just ahead!"
+  },
+  {
+    "id": "section/3059/line/9/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3059/line/9/msg_text",
+    "ja": "ただの当て推量だが、\nありそうな場所ならわかる",
+    "en": "It's only a guess, but I can think of somewhere it might be."
+  },
+  {
+    "id": "section/3059/line/90/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3059/line/90/msg_text",
+    "ja": "そういえば、跳ね橋は……",
+    "en": "Speaking of which, the drawbridge..."
+  },
+  {
+    "id": "section/3059/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/91/msg_text",
+    "ja": "そう、そこが肝心だ！\n俺とリカードで跳ね橋の制御盤に向かう！\nオットーたちはこのままいっててくれ",
+    "en": "Right, that's the important part! Ricardo and I'll go for the drawbridge controls. Otto, the rest of you keep going."
+  },
+  {
+    "id": "section/3059/line/92/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3059/line/92/msg_text",
+    "ja": "ええ？\nみんなでいった方がよくないですか？",
+    "en": "What? Wouldn't it be better if we all went together?"
+  },
+  {
+    "id": "section/3059/line/93/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/93/msg_text",
+    "ja": "橋の方にも看守達が集まってるはずだ。\nそいつらをどうにかする必要もある",
+    "en": "The guards are bound to be gathering at the bridge too. Somebody has to deal with them."
+  },
+  {
+    "id": "section/3059/line/94/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3059/line/94/msg_text",
+    "ja": "僕らが先行して、橋を押さえるですか",
+    "en": "So we go ahead and secure the bridge?"
+  },
+  {
+    "id": "section/3059/line/95/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3059/line/95/msg_text",
+    "ja": "そういうことなら任せてください",
+    "en": "In that case, leave it to us."
+  },
+  {
+    "id": "section/3059/line/96/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3059/line/96/msg_text",
+    "ja": "へっ、首輪がなきゃ、\n看守どもに負けるはずもねえぜ！",
+    "en": "Heh. With these things off, there's no way we're losing to those guards!"
+  },
+  {
+    "id": "section/3059/line/97/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3059/line/97/msg_text",
+    "ja": "今までの鬱憤を晴らしてやる",
+    "en": "Time to make them pay for everything they've put us through."
+  },
+  {
+    "id": "section/3059/line/98/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3059/line/98/msg_text",
+    "ja": "そういうことだ。リカード、頼むぜ",
+    "en": "That's the idea. Ricardo, I'm counting on you."
+  },
+  {
+    "id": "section/3059/line/99/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3059/line/99/msg_text",
+    "ja": "おう！　もうひと踏ん張りやな！\nいくで！！",
+    "en": "You got it! One last push, then! Let's go!"
+  },
+  {
+    "id": "section/3059/scene/8060/name",
+    "ja": "脱獄開始",
+    "en": "The Escape Begins"
+  },
+  {
+    "id": "section/3059/scene/8060/route",
+    "ja": "本編：リカードver.",
+    "en": "Main Story: Ricardo Version"
+  }
+]

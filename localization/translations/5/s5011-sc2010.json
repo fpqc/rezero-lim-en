@@ -1,0 +1,882 @@
+[
+  {
+    "id": "section/5011/line/210/msg_text",
+    "ja": "――ついに魔女教と対決へ。スバルたちは援\n軍と合流するが、先頭にいるのは意外なこと\nに……",
+    "en": "The time has come to face the Witch’s Cult. The reinforcements arrive, led, to Subaru’s surprise, by..."
+  },
+  {
+    "id": "section/5011/line/211/msg_text",
+    "ja": "――リーファウス平原・朝",
+    "en": "Lifaus Plains — Morning"
+  },
+  {
+    "id": "section/5011/line/212/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/5011/line/212/msg_text",
+    "ja": "おお？　なんやあれ。\nえらいけったいな娘っ子が\n先頭切って歩いてきとるやんけ",
+    "en": "Oh? What’s all this? There’s a mighty peculiar young lady leadin’ the way over here."
+  },
+  {
+    "id": "section/5011/line/213/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/5011/line/213/msg_text",
+    "ja": "まっかー！　めっちゃ美人！\nおじょーといい勝負！",
+    "en": "Bright red! Super pretty! She’s almost as pretty as the missus!"
+  },
+  {
+    "id": "section/5011/line/214/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/214/msg_text",
+    "ja": "な……！？\nあいつ、なんでここに……？",
+    "en": "Wh—?! What’s she doing here...?"
+  },
+  {
+    "id": "section/5011/line/215/msg_text",
+    "ja": "スバルたちの前に現れたのは、\nここにいるはずのない女――",
+    "en": "The woman approaching them was the last person who should have been there."
+  },
+  {
+    "id": "section/5011/line/216/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5011/line/216/msg_text",
+    "ja": "――姫さん、着いたみてぇだぜ",
+    "en": "Looks like we made it, Princess."
+  },
+  {
+    "id": "section/5011/line/21673/msg_character",
+    "ja": "一同",
+    "en": "Everyone"
+  },
+  {
+    "id": "section/5011/line/21673/msg_text",
+    "ja": "――！！",
+    "en": "—!!"
+  },
+  {
+    "id": "section/5011/line/217/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/217/msg_text",
+    "ja": "うむ",
+    "en": "Indeed."
+  },
+  {
+    "id": "section/5011/line/218/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/218/msg_text",
+    "ja": "なんでお前が……プリシラ",
+    "en": "What are you doing here... Priscilla?"
+  },
+  {
+    "id": "section/5011/line/219/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/219/msg_text",
+    "ja": "――なんじゃ、貴様",
+    "en": "And what do you want?"
+  },
+  {
+    "id": "section/5011/line/220/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/220/msg_text",
+    "ja": "妾の顔をじろじろ見おって。\n不敬であろう",
+    "en": "You’re staring at my face. How insolent."
+  },
+  {
+    "id": "section/5011/line/220/option/0/msg_quote",
+    "ja": "いやそりゃじろじろ見るだろ！",
+    "en": "Of course I’m staring at you!"
+  },
+  {
+    "id": "section/5011/line/220/option/0/msg_quote_subject",
+    "ja": "そりゃ見るわ",
+    "en": "Of course I’m staring"
+  },
+  {
+    "id": "section/5011/line/220/option/1/msg_quote",
+    "ja": "おお、そりゃ悪かったな……",
+    "en": "Oh, sorry about that..."
+  },
+  {
+    "id": "section/5011/line/220/option/1/msg_quote_subject",
+    "ja": "悪い",
+    "en": "My mistake"
+  },
+  {
+    "id": "section/5011/line/221/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/221/msg_text",
+    "ja": "ってなんで俺が謝らなきゃ\nいけねぇんだよ！？",
+    "en": "Wait, why do I have to apologize?!"
+  },
+  {
+    "id": "section/5011/line/222/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/222/msg_text",
+    "ja": "ほう、一度は自分の非を認めておきながら、\nそれを翻すとは",
+    "en": "Oh? First you admit that you are in the wrong, and then you take it back."
+  },
+  {
+    "id": "section/5011/line/223/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/223/msg_text",
+    "ja": "知っておるぞ。\nそれは『のりつっこみ』であろう？",
+    "en": "I know this one. You play along, then turn it into the punch line, do you not?"
+  },
+  {
+    "id": "section/5011/line/224/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/224/msg_text",
+    "ja": "ええい、話にならねぇ！　アル！\nなんでプリシラやお前がここにいるんだよ！",
+    "en": "Oh, for crying out loud! Al! Why are you and Priscilla here?!"
+  },
+  {
+    "id": "section/5011/line/225/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5011/line/225/msg_text",
+    "ja": "なんでも何も見ての通りだ。\n姫さんの興が乗ったってことさ、兄弟",
+    "en": "It’s exactly what it looks like, brother. The princess took an interest."
+  },
+  {
+    "id": "section/5011/line/226/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/226/msg_text",
+    "ja": "いや、説明になって……",
+    "en": "That explains precisely nothing..."
+  },
+  {
+    "id": "section/5011/line/227/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/227/msg_text",
+    "ja": "王都で悠々と過ごしておれば、\nやけに賑々しい一団が目に入った",
+    "en": "I was passing my time quite agreeably in the capital when I noticed an unusually lively gathering."
+  },
+  {
+    "id": "section/5011/line/228/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/228/msg_text",
+    "ja": "何事かと耳を立てれば、\n不作法な魔獣狩りの集団とわかった。\nその狩り見たさに足を運んだのよ",
+    "en": "I listened to see what all the commotion was, and learned it was a band of ill-mannered mabeast hunters. I came to see the hunt."
+  },
+  {
+    "id": "section/5011/line/229/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/229/msg_text",
+    "ja": "だが、どういうわけか貴様らは、\n魔獣狩りが終わっても散る様子がない。\n挙句、騎士の合流を待った",
+    "en": "And yet, for some reason, here you all are after the hunt, with no sign of going your separate ways. You even waited for a knight to join you."
+  },
+  {
+    "id": "section/5011/line/230/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/230/msg_text",
+    "ja": "――いいえ",
+    "en": "That is incorrect."
+  },
+  {
+    "id": "section/5011/line/231/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/231/msg_text",
+    "ja": "それは誤解だと、何度も申し上げたはず。\n私は騎士ではなく、流れの傭兵です",
+    "en": "As I’ve taken pains to explain, that is a misunderstanding. I’m a wandering mercenary."
+  },
+  {
+    "id": "section/5011/line/232/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/232/msg_text",
+    "ja": "お前……！",
+    "en": "You...!"
+  },
+  {
+    "id": "section/5011/line/233/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/233/msg_text",
+    "ja": "その風体と佇まいで、流れの傭兵とはな。\n貴様は今しばし、自らを客観視する術を\n身につけることを優先せよ",
+    "en": "A wandering mercenary, with that bearing and appearance? I suggest you first learn to see yourself as others see you."
+  },
+  {
+    "id": "section/5011/line/234/msg_text",
+    "ja": "怜悧な視線を向けるプリシラに、\n慇懃な態度を取る美男。",
+    "en": "Priscilla fixed the handsome man with a piercing stare. He remained the very picture of courtesy."
+  },
+  {
+    "id": "section/5011/line/235/msg_text",
+    "ja": "プリシラの背後にいた援軍たちの筆頭、\nそれはスバルとも因縁のある\nユリウス・ユークリウスに他ならなかった。",
+    "en": "The man heading the reinforcements behind her was none other than Julius Juukulius, who had a history with Subaru."
+  },
+  {
+    "id": "section/5011/line/236/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/236/msg_text",
+    "ja": "プリシラのインパクトに消されてたが……\nお前が援軍？\nアナスタシアさんも人が悪ぃ",
+    "en": "Priscilla made such an entrance I didn’t even see you... You’re the reinforcements? That’s cruel of Anastasia."
+  },
+  {
+    "id": "section/5011/line/237/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/237/msg_text",
+    "ja": "やると決めた以上、\nアナスタシア様も全力ということだよ。\nならば、私を使わない理由はない",
+    "en": "Once Lady Anastasia decides to do something, she gives it her all. It would hardly make sense to leave me out of it."
+  },
+  {
+    "id": "section/5011/line/238/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/238/msg_text",
+    "ja": "理由なら、俺とお前の間には十分……っ",
+    "en": "There’s more than enough reason when it comes to you and me..."
+  },
+  {
+    "id": "section/5011/line/239/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/239/msg_text",
+    "ja": "囀るのをやめよ、妾の前である",
+    "en": "Cease your chirping in my presence."
+  },
+  {
+    "id": "section/5011/line/240/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/240/msg_text",
+    "ja": "そして、改めて答えるがいい。\n魔獣狩りは終わり、何故に足を止める？\n貴様らはなおも何を目論んでおるのか",
+    "en": "Now, you will answer me. The hunt has ended. Why have you stayed? What do you still intend to do?"
+  },
+  {
+    "id": "section/5011/line/241/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/241/msg_text",
+    "ja": "それは……",
+    "en": "Well..."
+  },
+  {
+    "id": "section/5011/line/242/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/242/msg_text",
+    "ja": "黙れ、凡愚。\n貴様に聞いてなどおらぬ。答えよ、最優",
+    "en": "Quiet, fool. I was not asking you. Answer me, Finest of Knights."
+  },
+  {
+    "id": "section/5011/line/243/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/243/msg_text",
+    "ja": "……白鯨の討伐は為されました。\nですが、我らの戦いは終わっていません",
+    "en": "...The White Whale is dead. Our fight, however, has yet to end."
+  },
+  {
+    "id": "section/5011/line/244/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/244/msg_text",
+    "ja": "やはりじゃな",
+    "en": "As I thought."
+  },
+  {
+    "id": "section/5011/line/245/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/245/msg_text",
+    "ja": "やはり……って、知ってて聞いたのかよ？",
+    "en": "“As I thought”? Why ask if you already knew?"
+  },
+  {
+    "id": "section/5011/line/246/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/246/msg_text",
+    "ja": "誰が口を開くことを許した、凡俗。そも、\n火を見るより明らかであろう。妾とて、\nこれが足を引かなんだら間に合わせた",
+    "en": "Who gave you leave to speak, commoner? It’s plain to see. I would have arrived in time myself had this one not slowed me down."
+  },
+  {
+    "id": "section/5011/line/247/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5011/line/247/msg_text",
+    "ja": "いやいや、勘弁してくれって、姫さん。\nオレが腹痛起こさなきゃ鯨狩りに巻き込まれ\nてたってこったろ？　ファインプレーじゃん",
+    "en": "Come on, Princess, give me a break. If I hadn’t had that stomachache, we’d have gotten caught up in the whale hunt. Fine work on my part, if you ask me."
+  },
+  {
+    "id": "section/5011/line/248/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5011/line/248/msg_text",
+    "ja": "それでオレは命拾ったと思ってたのに、\nこの物々しさって……魔獣狩りのロスタイム\nにしちゃ、ちっと気張りすぎじゃね？",
+    "en": "I thought I’d saved my own skin. But look at everyone here... Isn’t this a little intense for a mabeast hunt that’s gone into overtime?"
+  },
+  {
+    "id": "section/5011/line/249/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/249/msg_text",
+    "ja": "貴様は喜ぶべきじゃな、アル。\nこれで収穫がなかったなら、妾の遊興を\n潰した腹いせに首を刎ねるところじゃった",
+    "en": "You should count yourself fortunate, Al. Had I gained nothing out of this, I would have taken your head for spoiling my fun."
+  },
+  {
+    "id": "section/5011/line/250/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5011/line/250/msg_text",
+    "ja": "おーおっかねぇ。\nそんなに怒んなって姫さん。お肌に悪いぜ？",
+    "en": "Oooh, scary. Don’t get so worked up, Princess. It’s bad for your skin."
+  },
+  {
+    "id": "section/5011/line/251/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5011/line/251/msg_text",
+    "ja": "――ってことで兄弟、\nオレにも活躍の場を与えちゃくれねぇか？",
+    "en": "Anyway, brother, how about giving me a chance to make myself useful?"
+  },
+  {
+    "id": "section/5011/line/251/option/0/msg_quote",
+    "ja": "活躍の場って、何のことだよ？",
+    "en": "A chance to make yourself useful? What are you talking about?"
+  },
+  {
+    "id": "section/5011/line/251/option/0/msg_quote_subject",
+    "ja": "何のことだ？",
+    "en": "What do you mean?"
+  },
+  {
+    "id": "section/5011/line/251/option/1/msg_quote",
+    "ja": "活躍って、俺たちがこれから\n何をしようとしてるのか、知ってるのか？",
+    "en": "Make yourself useful? Do you know what we’re about to do?"
+  },
+  {
+    "id": "section/5011/line/251/option/1/msg_quote_subject",
+    "ja": "知ってるのか？",
+    "en": "You already know?"
+  },
+  {
+    "id": "section/5011/line/252/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/252/msg_text",
+    "ja": "白鯨討伐の戦力を維持しておるということは\n白鯨に匹敵する難敵よな",
+    "en": "You’ve kept the force that killed the White Whale together. You must be facing a foe of comparable strength."
+  },
+  {
+    "id": "section/5011/line/253/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/253/msg_text",
+    "ja": "まして、その中心におるのは凡愚の貴様",
+    "en": "And what’s more, a fool such as you is at the center of it all."
+  },
+  {
+    "id": "section/5011/line/254/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/254/msg_text",
+    "ja": "――しかも、ここからほど近い\nメイザース領から漂う不穏な輩の気配",
+    "en": "In the nearby Mathers domain, some very unsavory people have made their presence felt."
+  },
+  {
+    "id": "section/5011/line/255/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/255/msg_text",
+    "ja": "お前ら、どこまで知って……",
+    "en": "How much do you two know...?"
+  },
+  {
+    "id": "section/5011/line/256/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/256/msg_text",
+    "ja": "貴様の真なる戦いはこれから始まる、\nということであろう？",
+    "en": "Your real fight is only about to begin, is it not?"
+  },
+  {
+    "id": "section/5011/line/257/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5011/line/257/msg_text",
+    "ja": "オレはともかく、\nあんまり姫さんを甘く見ねぇほうがいいぜ",
+    "en": "Never mind me, brother. You’d do well not to underestimate the princess."
+  },
+  {
+    "id": "section/5011/line/258/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5011/line/258/msg_text",
+    "ja": "姫さんの眼力は並大抵じゃねぇ。\nなんでそこまで見抜けたんだってことが、\n割と頻繁にあるんでな",
+    "en": "She sees more than the rest of us. You’d be surprised how often I wonder how she saw what was going on."
+  },
+  {
+    "id": "section/5011/line/259/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/259/msg_text",
+    "ja": "ふん、貴様ら凡俗の頭が鈍いだけのことよ。\nもっとも、凡俗がどれだけ頭を巡らせた\nところで、妾に隠し事など不可能だがな",
+    "en": "Hmph. You commoners are slow of thought. However you might strain those minds of yours, it is impossible to hide anything from me."
+  },
+  {
+    "id": "section/5011/line/260/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5011/line/260/msg_text",
+    "ja": "そんなわけで、姫さんは兄弟の戦いに\n首を突っ込まれることをご所望だ",
+    "en": "Anyway, Her Highness wishes to stick her nose into your fight, brother."
+  },
+  {
+    "id": "section/5011/line/261/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/261/msg_text",
+    "ja": "……確かに、一度決めたら\nテコでも動かないって感じだな",
+    "en": "...I guess you’re the type who won’t budge an inch once you’ve decided something."
+  },
+  {
+    "id": "section/5011/line/262/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5011/line/262/msg_text",
+    "ja": "どうよ？\n少しは戦力になると思うぜ",
+    "en": "What do you say? I figure we could help you out a little."
+  },
+  {
+    "id": "section/5011/line/263/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/263/msg_text",
+    "ja": "――確かに、戦力は少しでも欲しい。\nけど、はいそうですねとは頷けねぇ",
+    "en": "We could use every bit of help, sure. But I can’t just say yes."
+  },
+  {
+    "id": "section/5011/line/264/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5011/line/264/msg_text",
+    "ja": "へえ、命知らずな。\nその心は？",
+    "en": "Oh, you’ve got a death wish. What’s your reasoning?"
+  },
+  {
+    "id": "section/5011/line/265/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/265/msg_text",
+    "ja": "決まってんだろ。\nここにいる他の人たちと違って、\nお前とプリシラを信じる理由がねぇからだ",
+    "en": "Isn’t it obvious? The others here gave me reasons to trust them. You and Priscilla haven’t."
+  },
+  {
+    "id": "section/5011/line/266/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/5011/line/266/msg_text",
+    "ja": "スバル殿……",
+    "en": "Master Subaru..."
+  },
+  {
+    "id": "section/5011/line/267/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/267/msg_text",
+    "ja": "一緒に白鯨と戦った\nフェリスとヴィルヘルムさん、\nそれにアナスタシアさんの『鉄の牙』",
+    "en": "Ferris, Mr. Wilhelm, and Anastasia’s Iron Fang fought the White Whale with me."
+  },
+  {
+    "id": "section/5011/line/268/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/268/msg_text",
+    "ja": "利害の一致もある。\nだから、この二つの陣営とは手を組めるさ。\nでもプリシラ、お前とは……",
+    "en": "And our interests line up. I can join forces with those two camps. But you, Priscilla..."
+  },
+  {
+    "id": "section/5011/line/269/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/269/msg_text",
+    "ja": "メイザース領で魔女教と戦おうというなら\n戦力は一兵でも多い方がよかろう",
+    "en": "If you’re going to fight the Witch’s Cult in the Mathers domain, you’d do well to have every fighter you can get."
+  },
+  {
+    "id": "section/5011/line/270/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/270/msg_text",
+    "ja": "森に入った魔女教徒共を駆逐するなら、\n大罪司教と一戦交えることもあり得ような",
+    "en": "You mean to drive out the cultists in the forest. You may even find yourself fighting a Sin Archbishop."
+  },
+  {
+    "id": "section/5011/line/271/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/271/msg_text",
+    "ja": "なんで、お前……っ",
+    "en": "Why do you...?"
+  },
+  {
+    "id": "section/5011/line/272/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/272/msg_text",
+    "ja": "頭の血の巡りがまともであれば、\n誰でも推測できることであろう？",
+    "en": "Anyone with blood enough reaching his brain could work that much out."
+  },
+  {
+    "id": "section/5011/line/273/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/273/msg_text",
+    "ja": "半魔が王選に担ぎ出された以上、\n遅かれ早かれ、魔女教が動く",
+    "en": "With a half-devil up for the throne, the Witch’s Cult was bound to move sooner or later."
+  },
+  {
+    "id": "section/5011/line/274/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/274/msg_text",
+    "ja": "年端も行かぬ童でも察せられることよ",
+    "en": "Even a child could see that."
+  },
+  {
+    "id": "section/5011/line/275/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/275/msg_text",
+    "ja": "言っておくがな、凡愚。\n妾は貴様の許しなど求めておらぬ。\nしたいことを好きにする。その資格がある",
+    "en": "Understand this, fool. I have not asked your permission. I do what pleases me. That is my right."
+  },
+  {
+    "id": "section/5011/line/276/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/276/msg_text",
+    "ja": "仮に貴様らが申し出を受けずとも、\nすでに妾はこの件に介入することを決めた",
+    "en": "Even if you decline my offer, I have already decided to involve myself."
+  },
+  {
+    "id": "section/5011/line/277/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/277/msg_text",
+    "ja": "あるいは貴様らではなく、\n貴様らと対立する側に肩入れしても構わぬ",
+    "en": "I could just as easily lend my support to the people you oppose."
+  },
+  {
+    "id": "section/5011/line/278/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/278/msg_text",
+    "ja": "な……っ。\nいくら何でも、\n言っていい冗談と悪い冗談ってものが……",
+    "en": "Wh—! Even as a joke, there are some things you just can’t say..."
+  },
+  {
+    "id": "section/5011/line/279/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/279/msg_text",
+    "ja": "――冗談と、本気で思うか？",
+    "en": "Do you truly believe I jest?"
+  },
+  {
+    "id": "section/5011/line/280/msg_text",
+    "ja": "思わずスバルは押し黙る。\n冗談だと、そう言い切りたい発言だった。",
+    "en": "Subaru fell silent. He wanted to say with certainty that she was joking."
+  },
+  {
+    "id": "section/5011/line/281/msg_text",
+    "ja": "それをそう言い切れないのは、\n目の前にいるプリシラの発する威圧感が、\n微塵の乱れも見せようとしなかったから。",
+    "en": "He couldn’t. There was not the slightest wavering in Priscilla’s presence as she faced him down."
+  },
+  {
+    "id": "section/5011/line/282/msg_text",
+    "ja": "彼女ならやりかねないと、\nそうスバルの本能が理解していたからだ。",
+    "en": "Every instinct told him that she might really do it."
+  },
+  {
+    "id": "section/5011/line/283/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5011/line/283/msg_text",
+    "ja": "本気でやりかねないのが、\nプリシラ様の怖いとこだよネ……",
+    "en": "The scary thing about Lady Priscilla is, she actually might."
+  },
+  {
+    "id": "section/5011/line/284/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5011/line/284/msg_text",
+    "ja": "またまた、とぼけちまって",
+    "en": "There you go again, playing dumb."
+  },
+  {
+    "id": "section/5011/line/285/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5011/line/285/msg_text",
+    "ja": "魔獣狩りのあと、戦力を補充した。\nこのあと、しんどい戦いが待ってんだろ？",
+    "en": "You brought in more fighters when the hunt was over. You’re heading into some serious trouble next, aren’t you?"
+  },
+  {
+    "id": "section/5011/line/286/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/286/msg_text",
+    "ja": "まして、凡愚の貴様が場の中心におるのだ。\n――相手は半魔絡みの難物であろう",
+    "en": "And a fool such as you is at the center of it all. I expect some disagreeable business concerning the half-devil."
+  },
+  {
+    "id": "section/5011/line/287/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5011/line/287/msg_text",
+    "ja": "オレたちの戦いはこれからだ！！",
+    "en": "The real fight starts NOW!"
+  },
+  {
+    "id": "section/5011/line/288/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/288/msg_text",
+    "ja": "……その言い回しは不穏だからやめてくれ。\nていうか……",
+    "en": "...That sounds like the ending of a canceled manga. Don’t say it. More importantly..."
+  },
+  {
+    "id": "section/5011/line/289/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5011/line/289/msg_text",
+    "ja": "ふむ。そも妾はこの世の美の基準に留まらぬ\n天上の美姫。貴様のような凡愚が\n妾から目を逸らせぬのは道理であったな",
+    "en": "Hmm. My beauty is heavenly, beyond anything in this world. Of course a fool such as you would be unable to look away."
+  },
+  {
+    "id": "section/5011/line/290/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/290/msg_text",
+    "ja": "美人って話は否定しねぇが、\n俺が目を離せない理由はそれじゃねぇよ！",
+    "en": "I won’t argue with the beauty part, but that’s not why I can’t take my eyes off you!"
+  },
+  {
+    "id": "section/5011/line/50901/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/50901/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5011/line/52737/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/52737/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5011/line/84078/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/84078/msg_text",
+    "ja": "――！",
+    "en": "—!"
+  },
+  {
+    "id": "section/5011/line/88330/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/88330/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5011/line/89685/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/89685/msg_text",
+    "ja": "っ――",
+    "en": "—!"
+  },
+  {
+    "id": "section/5011/scene/2010/name",
+    "ja": "鷹揚な援軍",
+    "en": "A Magnanimous Ally"
+  },
+  {
+    "id": "section/5011/scene/2010/route",
+    "ja": "IFルート：プリシラ",
+    "en": "IF Route: Priscilla"
+  }
+]

@@ -1,0 +1,667 @@
+[
+  {
+    "id": "section/6011/line/100/msg_text",
+    "ja": "――ラインハルトに助けられたスバルは、彼\nの元で剣の修行をはじめる。すべては、ペテ\nルギウスに復讐するため……",
+    "en": "After Reinhard rescues Subaru, he begins teaching him the sword. Subaru trains for one reason alone: revenge on Petelgeuse."
+  },
+  {
+    "id": "section/6011/line/101/msg_text",
+    "ja": "――アストレア邸の庭・昼",
+    "en": "—The Astrea mansion, garden. Day."
+  },
+  {
+    "id": "section/6011/line/102/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/102/msg_text",
+    "ja": "あああああっ！",
+    "en": "Aaaaah!"
+  },
+  {
+    "id": "section/6011/line/103/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/103/msg_text",
+    "ja": "ぐぁぁぁっ！",
+    "en": "Gaaah!"
+  },
+  {
+    "id": "section/6011/line/104/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/104/msg_text",
+    "ja": "くそっ……！",
+    "en": "Damn it…!"
+  },
+  {
+    "id": "section/6011/line/105/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/105/msg_text",
+    "ja": "がむしゃらに突っ込みすぎだよ。\nもっと相手をよく見るんだ",
+    "en": "You’re charging in recklessly. Watch your opponent more closely."
+  },
+  {
+    "id": "section/6011/line/106/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/106/msg_text",
+    "ja": "自分の足の速さや相手との距離から\n先に打ち込むか、先に相手に振らせるかを\n感覚で掴むんだ",
+    "en": "Learn to judge from your own speed and the distance whether to strike first or let your opponent make the first move."
+  },
+  {
+    "id": "section/6011/line/107/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/107/msg_text",
+    "ja": "ただ、剣筋はとても良くなった。\n見違えたよ",
+    "en": "Your swordsmanship has improved a great deal, though. I hardly recognize you."
+  },
+  {
+    "id": "section/6011/line/107/option/0/msg_quote",
+    "ja": "――お前の教え方がいいんだろ",
+    "en": "—Guess you’re just a good teacher."
+  },
+  {
+    "id": "section/6011/line/107/option/0/msg_quote_subject",
+    "ja": "謙遜する",
+    "en": "Be modest"
+  },
+  {
+    "id": "section/6011/line/107/option/1/msg_quote",
+    "ja": "お前にそう言ってもらえると、\n鍛錬の甲斐もあるな",
+    "en": "Hearing that from you makes all the training worth it."
+  },
+  {
+    "id": "section/6011/line/107/option/1/msg_quote_subject",
+    "ja": "喜ぶ",
+    "en": "Be pleased"
+  },
+  {
+    "id": "section/6011/line/108/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/108/msg_text",
+    "ja": "努力は裏切らないよ。スバル自身も\n手応えを感じてるんじゃないかい？",
+    "en": "Hard work pays off. Can’t you feel the difference yourself, Subaru?"
+  },
+  {
+    "id": "section/6011/line/109/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/109/msg_text",
+    "ja": "スバル、どうしたんだい？",
+    "en": "Subaru, what is it?"
+  },
+  {
+    "id": "section/6011/line/110/msg_text",
+    "ja": "ラインハルトの元で剣を習いだしてから\n一ヶ月が経過していた。",
+    "en": "A month had passed since he’d started learning the sword from Reinhard."
+  },
+  {
+    "id": "section/6011/line/111/msg_text",
+    "ja": "スバルも自身の剣さばきが\n様になってきたのを実感している。\nしかし――。",
+    "en": "Subaru could feel himself getting the hang of it. And yet…"
+  },
+  {
+    "id": "section/6011/line/112/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/112/msg_text",
+    "ja": "――まだだ",
+    "en": "—It’s not enough."
+  },
+  {
+    "id": "section/6011/line/113/msg_text",
+    "ja": "腕を磨けば磨くほど、\n自分に足りないことがわかってくる。",
+    "en": "The more skill he gained, the more clearly he saw how much he lacked."
+  },
+  {
+    "id": "section/6011/line/114/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/114/msg_text",
+    "ja": "こんなもんじゃ、\nあいつの命には、届かない……！",
+    "en": "At this rate, I’ll never be able to take his life…!"
+  },
+  {
+    "id": "section/6011/line/115/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/115/msg_text",
+    "ja": "ラインハルト、もう一本だ！",
+    "en": "Reinhard, one more round!"
+  },
+  {
+    "id": "section/6011/line/116/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/116/msg_text",
+    "ja": "はあああぁっ！",
+    "en": "Haaaaah!"
+  },
+  {
+    "id": "section/6011/line/117/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/117/msg_text",
+    "ja": "がぁぁぁぁっ！",
+    "en": "Gaaaah!"
+  },
+  {
+    "id": "section/6011/line/118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/118/msg_text",
+    "ja": "はぁ、はぁ、はぁ……！",
+    "en": "Hah, hah, hah…!"
+  },
+  {
+    "id": "section/6011/line/119/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/119/msg_text",
+    "ja": "ラインハルト……も、もういち、ど……",
+    "en": "Reinhard… O-one more… time…"
+  },
+  {
+    "id": "section/6011/line/120/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/120/msg_text",
+    "ja": "――いや。\nスバル、今日はもう終わりにしよう",
+    "en": "—No. Let’s call it a day, Subaru."
+  },
+  {
+    "id": "section/6011/line/121/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/121/msg_text",
+    "ja": "大丈夫だ！　まだ、やれる！",
+    "en": "I’m fine! I can still go!"
+  },
+  {
+    "id": "section/6011/line/122/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/122/msg_text",
+    "ja": "もう立っているのもやっとじゃないか。\nそんな状態でこれ以上続けても、\n逆に体を壊してしまうだけだよ",
+    "en": "You can hardly stand. If you keep going in that condition, the only thing you’ll accomplish is hurting yourself."
+  },
+  {
+    "id": "section/6011/line/123/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/123/msg_text",
+    "ja": "体を壊すぐらいがなんだよっ！",
+    "en": "So what if I get hurt?!"
+  },
+  {
+    "id": "section/6011/line/124/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/124/msg_text",
+    "ja": "こんな、こんなんじゃダメなんだ……！",
+    "en": "This is… This still isn’t enough…!"
+  },
+  {
+    "id": "section/6011/line/125/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/125/msg_text",
+    "ja": "このままじゃ俺は、\n死ぬこともできないっ！",
+    "en": "If I go on like this, I can’t even die!"
+  },
+  {
+    "id": "section/6011/line/126/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/126/msg_text",
+    "ja": "――スバル",
+    "en": "—Subaru."
+  },
+  {
+    "id": "section/6011/line/127/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/127/msg_text",
+    "ja": "がぁっ！",
+    "en": "Gah!"
+  },
+  {
+    "id": "section/6011/line/128/msg_text",
+    "ja": "ラインハルトの木剣がスバルを打ち据え、\n彼の身体はその場にくずおれた。",
+    "en": "Reinhard struck him with his wooden sword, and Subaru crumpled on the spot."
+  },
+  {
+    "id": "section/6011/line/129/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/129/msg_text",
+    "ja": "僕は、君が死ぬために\n剣を教えているんじゃない",
+    "en": "I’m not teaching you the sword so you can die."
+  },
+  {
+    "id": "section/6011/line/130/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/130/msg_text",
+    "ja": "こうやって何かに打ち込むことで、\n以前の朗らかさを少しでも\n取り戻してくれたらと思っていた",
+    "en": "I thought if you had something to devote yourself to, you might regain a little of the cheer you used to have."
+  },
+  {
+    "id": "section/6011/line/131/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/131/msg_text",
+    "ja": "――はぁ？",
+    "en": "—What?"
+  },
+  {
+    "id": "section/6011/line/132/msg_text",
+    "ja": "ホガラカサ……？\nこの男は、何を言っているんだろう？",
+    "en": "His cheer? What on earth was this man talking about?"
+  },
+  {
+    "id": "section/6011/line/133/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/133/msg_text",
+    "ja": "そんな様子の君に、\nこれ以上剣を教えることはできない",
+    "en": "I can’t keep teaching you the sword when you’re like this."
+  },
+  {
+    "id": "section/6011/line/134/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/134/msg_text",
+    "ja": "スバル……。\n君の悲しみを理解できるとは言わない",
+    "en": "Subaru… I won’t claim I understand your grief."
+  },
+  {
+    "id": "section/6011/line/135/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/135/msg_text",
+    "ja": "それでも、死んでいった人たちは、\n君がそんな風になることを\n望んではいないはずだ",
+    "en": "Even so, I can’t imagine that the people who died would want this for you."
+  },
+  {
+    "id": "section/6011/line/136/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/136/msg_text",
+    "ja": "もう少し、君自身を\n大切にすることを考えてほしい",
+    "en": "I wish you would think about taking a little better care of yourself."
+  },
+  {
+    "id": "section/6011/line/137/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/137/msg_text",
+    "ja": "ふざ――",
+    "en": "Don’t you—"
+  },
+  {
+    "id": "section/6011/line/138/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/138/msg_text",
+    "ja": "ふざけんなよ！",
+    "en": "Don’t you give me that crap!"
+  },
+  {
+    "id": "section/6011/line/139/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/139/msg_text",
+    "ja": "俺がこんな風になることを望んでないだ？\n知った風な口きいてんじゃねぇ！",
+    "en": "They wouldn’t want this for me? Don’t talk like you know a damn thing!"
+  },
+  {
+    "id": "section/6011/line/140/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/140/msg_text",
+    "ja": "お前に！\nお前にいったい何がわかるって言うんだよ！",
+    "en": "You?! What the hell would you know about any of it?!"
+  },
+  {
+    "id": "section/6011/line/141/msg_text",
+    "ja": "満身創痍の体に鞭を打って、\nスバルはラインハルトに殴りかかった。",
+    "en": "Though he was already beaten and bruised, Subaru forced himself to lunge at Reinhard with his fist."
+  },
+  {
+    "id": "section/6011/line/142/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/142/msg_text",
+    "ja": "ああああっ！",
+    "en": "Aaaaah!"
+  },
+  {
+    "id": "section/6011/line/143/msg_text",
+    "ja": "『剣聖』は反撃することもかわすこともせず\nにスバルの拳を胸で受け、微動だにしない。",
+    "en": "The Sword Saint neither dodged nor struck back. He took Subaru’s fist to the chest without moving an inch."
+  },
+  {
+    "id": "section/6011/line/144/msg_text",
+    "ja": "それが、これ以上剣を教えることはできない\nと告げた、ラインハルトの答えだった。",
+    "en": "That was Reinhard’s answer. He’d said he could teach Subaru no more."
+  },
+  {
+    "id": "section/6011/line/145/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/145/msg_text",
+    "ja": "レムが……レムがああ言ってるのが、\nお前には、聞こえないのか……！",
+    "en": "Can’t you… can’t you hear what Rem is saying…?!"
+  },
+  {
+    "id": "section/6011/line/146/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/146/msg_text",
+    "ja": "スバル――",
+    "en": "Subaru—"
+  },
+  {
+    "id": "section/6011/line/147/msg_text",
+    "ja": "自身に向けられるラインハルトの視線。\nそこに込められた感情にスバルは気づいた。",
+    "en": "Subaru met Reinhard’s gaze and recognized the feeling in it."
+  },
+  {
+    "id": "section/6011/line/148/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/148/msg_text",
+    "ja": "憐れまれるのを、俺が望んでると思うか？",
+    "en": "Do you think I want your pity?"
+  },
+  {
+    "id": "section/6011/line/149/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/149/msg_text",
+    "ja": "ここまで、だな",
+    "en": "I guess this is it."
+  },
+  {
+    "id": "section/6011/line/150/msg_text",
+    "ja": "これ以上、彼と一緒にはいられない。\nラインハルトの言い分は、一ミリたりとも\n受け入れるわけにはいかない。",
+    "en": "He couldn’t stay with him any longer. He couldn’t give Reinhard so much as a millimeter."
+  },
+  {
+    "id": "section/6011/line/151/msg_text",
+    "ja": "たとえ少しでも譲歩してしまったら、\nスバルは今いる自分の全てを\n否定することになってしまう。",
+    "en": "If he yielded even a little, Subaru would be denying everything he was now."
+  },
+  {
+    "id": "section/6011/line/152/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/152/msg_text",
+    "ja": "スバ――",
+    "en": "Suba—"
+  },
+  {
+    "id": "section/6011/line/153/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/153/msg_text",
+    "ja": "やめろ！",
+    "en": "Stop!"
+  },
+  {
+    "id": "section/6011/line/154/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/154/msg_text",
+    "ja": "もう、お前の手は借りない。\nどこまでいっても、わかり合えないんだよ",
+    "en": "I’m done asking for your help. It doesn’t matter how far we go. We’ll never understand each other."
+  },
+  {
+    "id": "section/6011/line/155/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/155/msg_text",
+    "ja": "助けてくれて、ありがとうよ……！",
+    "en": "Thanks for saving me…!"
+  },
+  {
+    "id": "section/6011/line/156/msg_text",
+    "ja": "スバルはラインハルトに\n背を向けて歩き出した。",
+    "en": "Subaru turned his back on Reinhard and walked away."
+  },
+  {
+    "id": "section/6011/line/157/msg_text",
+    "ja": "赤髪の『剣聖』は遠ざかる背中を、\n唇を噛みしめながら\n見送ることしかできなかった。",
+    "en": "All the red-haired Sword Saint could do was bite his lip and watch him go."
+  },
+  {
+    "id": "section/6011/line/159/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/159/msg_text",
+    "ja": "いいや。毎日鍛錬を休むことなく続けた\nスバルの成果だ",
+    "en": "No. You made this progress by training every day without fail."
+  },
+  {
+    "id": "section/6011/line/160/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/160/msg_text",
+    "ja": "はは、だったらいいな",
+    "en": "Ha. I hope so."
+  },
+  {
+    "id": "section/6011/line/30999/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/30999/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6011/line/45092/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/45092/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6011/line/52396/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/52396/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6011/line/52931/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/52931/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6011/line/70991/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/70991/msg_text",
+    "ja": "――――。",
+    "en": "——."
+  },
+  {
+    "id": "section/6011/line/74361/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/74361/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6011/line/76078/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/76078/msg_text",
+    "ja": "ぐう……！",
+    "en": "Ngh…!"
+  },
+  {
+    "id": "section/6011/line/77805/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/77805/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6011/line/82453/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/82453/msg_text",
+    "ja": "――ッ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/6011/line/85824/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/6011/line/85824/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6011/line/87321/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6011/line/87321/msg_text",
+    "ja": "な――",
+    "en": "Wha—"
+  },
+  {
+    "id": "section/6011/scene/20/name",
+    "ja": "すれ違い",
+    "en": "At Cross Purposes"
+  },
+  {
+    "id": "section/6011/scene/20/route",
+    "ja": "本編：共通",
+    "en": "Main Story: Common"
+  }
+]

@@ -1,0 +1,917 @@
+[
+  {
+    "id": "section/913015/line/1/msg_text",
+    "ja": "意気消沈するクラーラ。デートの空気を\n変えるべく、スバルは二人をミラーハウスに\n案内する。",
+    "en": "Clara is crestfallen. To change the mood between her and Crusch, Subaru takes them to the Mirror House."
+  },
+  {
+    "id": "section/913015/line/10/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/913015/line/10/msg_text",
+    "ja": "ラムたちは出口で待っているわ",
+    "en": "We'll be waiting at the exit."
+  },
+  {
+    "id": "section/913015/line/11/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913015/line/11/msg_text",
+    "ja": "はい！　姉様たちは大船に乗ったつもりで\n待っていてください！",
+    "en": "Yes! You've nothing to worry about while you wait, Sister!"
+  },
+  {
+    "id": "section/913015/line/12/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/12/msg_text",
+    "ja": "わぁ……ホントに、すごい場所ですわ！",
+    "en": "Oh... It truly is an extraordinary place!"
+  },
+  {
+    "id": "section/913015/line/13/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913015/line/13/msg_text",
+    "ja": "これは確かに……まるで誰かの夢の中に\n迷い込んでしまったようだな",
+    "en": "Indeed. It feels as if we've wandered into someone's dream."
+  },
+  {
+    "id": "section/913015/line/14/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913015/line/14/msg_text",
+    "ja": "レムも、見たことのない光景です",
+    "en": "Rem has never seen anything like it either."
+  },
+  {
+    "id": "section/913015/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/15/msg_text",
+    "ja": "だろ？　俺の頭の中にあったのは、\nもうちょっと大人しめの\nミラーハウスだったんだけどさ",
+    "en": "Right? The Mirror House I had in mind was a little more subdued."
+  },
+  {
+    "id": "section/913015/line/16/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913015/line/16/msg_text",
+    "ja": "これは……もしかして、\n手を貸した魔術師というのは……",
+    "en": "This is... Could the mage who helped have been..."
+  },
+  {
+    "id": "section/913015/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/17/msg_text",
+    "ja": "ん、どうかしたか、ベア子",
+    "en": "Hm? What is it, Beako?"
+  },
+  {
+    "id": "section/913015/line/18/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913015/line/18/msg_text",
+    "ja": "このミラーハウスとやらを作るのに\n手を貸した魔術師というのが、\nベティーが想像した通りの連中だとしたら、",
+    "en": "If the mage who helped build this so-called Mirror House is from the group Betty's thinking of..."
+  },
+  {
+    "id": "section/913015/line/19/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913015/line/19/msg_text",
+    "ja": "かなり危険かしら",
+    "en": "...it could be quite dangerous, I suppose."
+  },
+  {
+    "id": "section/913015/line/19289/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/19289/msg_text",
+    "ja": "ヘッヘッヘ……\nこのミラーハウスはすごいぜ",
+    "en": "Heh heh heh... This Mirror House is something else."
+  },
+  {
+    "id": "section/913015/line/2/msg_text",
+    "ja": "――パックーランド・昼",
+    "en": "Puckoo Land, daytime"
+  },
+  {
+    "id": "section/913015/line/20/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913015/line/20/msg_text",
+    "ja": "あの連中は、こういったおかしな空間に\n連れ込んでから、こっちが気が付かない\nうちに魔術で心を操るのよ",
+    "en": "They lure you into strange places like this and use magic to take hold of your mind before you even realize it, in fact."
+  },
+  {
+    "id": "section/913015/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/21/msg_text",
+    "ja": "え、な、何それ！？　怖っ！！",
+    "en": "Wh-what?! That's terrifying!"
+  },
+  {
+    "id": "section/913015/line/22/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913015/line/22/msg_text",
+    "ja": "――ただ、おかしな気配は感じないから、\nたぶんベティーの杞憂かしら",
+    "en": "Still, Betty doesn't sense anything strange, so she's probably worrying over nothing, I suppose."
+  },
+  {
+    "id": "section/913015/line/23/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913015/line/23/msg_text",
+    "ja": "あの偏屈な連中がこんなところまで\n出てきているのも、おかしな話なのよ",
+    "en": "It would be odd for those obstinate people to come all the way out here anyway, in fact."
+  },
+  {
+    "id": "section/913015/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/24/msg_text",
+    "ja": "よかった……わざとじゃないとはいえ\nお客さんをそんなヤバいトラップに連れ込ん\nだとなっちゃ謝罪会見じゃ済まねえとこだ",
+    "en": "Thank goodness... If I'd led guests into a trap that nasty, even by accident, a press conference wouldn't cut it."
+  },
+  {
+    "id": "section/913015/line/25/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913015/line/25/msg_text",
+    "ja": "ナツキ・スバル――何か不穏な風が\n見えたが、問題はないのだな？",
+    "en": "Subaru Natsuki, I sensed an uneasy wind. There isn't a problem, is there?"
+  },
+  {
+    "id": "section/913015/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/26/msg_text",
+    "ja": "え？　ああ、大丈夫！\n俺の保証で心配なら、\nべア子も一緒に保証するぜ！",
+    "en": "Huh? Oh, it's fine! If my word isn't enough, Beako will vouch for it too!"
+  },
+  {
+    "id": "section/913015/line/27/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913015/line/27/msg_text",
+    "ja": "ベティーの保証を\nお前が勝手に請け合うなかしら！",
+    "en": "Don't go giving Betty's word on her behalf, I suppose!"
+  },
+  {
+    "id": "section/913015/line/28/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913015/line/28/msg_text",
+    "ja": "とはいえ、心配はいらないのよ。\n気にせずデートを続けるかしら",
+    "en": "Though there is nothing to worry about, in fact. Carry on with your date."
+  },
+  {
+    "id": "section/913015/line/29/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913015/line/29/msg_text",
+    "ja": "わかった、そうさせてもらおう。\nクラーラ・マロンタール",
+    "en": "Very well. Let's do that, Clara Marontale."
+  },
+  {
+    "id": "section/913015/line/3/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913015/line/3/msg_text",
+    "ja": "ミラーハウス……鏡張りの迷路か。\nまた、面白いことを思いつくものだな",
+    "en": "A Mirror House... A labyrinth lined with mirrors. You do think of the most interesting things."
+  },
+  {
+    "id": "section/913015/line/30/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/30/msg_text",
+    "ja": "はいですわ",
+    "en": "Yes, my lady."
+  },
+  {
+    "id": "section/913015/line/31/msg_text",
+    "ja": "連れ立ってミラーハウス内を進む\nクルシュとクラーラ。\nスバルたちは、そのあとを追う。",
+    "en": "Crusch and Clara made their way into the Mirror House together. Subaru and the others followed behind."
+  },
+  {
+    "id": "section/913015/line/32/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/32/msg_text",
+    "ja": "……ああ、顔をどちらに向けても\n鏡に映ったクルシュ様のお顔がありますわ",
+    "en": "Oh, whichever way I turn, I can see Lady Crusch's face reflected in a mirror."
+  },
+  {
+    "id": "section/913015/line/33/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/33/msg_text",
+    "ja": "本当にここは、\n素晴らしい場所ですわね――",
+    "en": "This really is a marvelous place..."
+  },
+  {
+    "id": "section/913015/line/34/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/34/msg_text",
+    "ja": "ハッ！？",
+    "en": "Gasp?!"
+  },
+  {
+    "id": "section/913015/line/35/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913015/line/35/msg_text",
+    "ja": "どうした？",
+    "en": "What's the matter?"
+  },
+  {
+    "id": "section/913015/line/36/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/36/msg_text",
+    "ja": "クルシュ様と一緒に、わたくしも\n鏡に映ってしまっていますわ！？\nお由々しき事態ですわ",
+    "en": "My own face is reflected next to yours, Lady Crusch! This is a calamity!"
+  },
+  {
+    "id": "section/913015/line/37/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913015/line/37/msg_text",
+    "ja": "お由々しき事態……！？\n何か問題があるのか？",
+    "en": "A calamity? Is there a problem?"
+  },
+  {
+    "id": "section/913015/line/38/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/38/msg_text",
+    "ja": "わたくし、鏡に映るときは必ず\nこれ！　といった角度を決めていますの！",
+    "en": "Whenever I look in a mirror, I always pick precisely the right angle!"
+  },
+  {
+    "id": "section/913015/line/39/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/39/msg_text",
+    "ja": "なのに、こんなに鏡があったら\nわたくしの一番美しい角度を\n維持することができませんわ！",
+    "en": "But with so many mirrors, I can't possibly show all of them my best side!"
+  },
+  {
+    "id": "section/913015/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/4/msg_text",
+    "ja": "ラヴィちゃん曰く、俺がいない間に\n通りすがりのやたら賑やかな魔術師の子が\n手を貸してくれたおかげで、",
+    "en": "According to Lovey, while I was away, some awfully lively young mage wandered by and helped out."
+  },
+  {
+    "id": "section/913015/line/40/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913015/line/40/msg_text",
+    "ja": "落ち着け。\nここにあるのは姿見ではない",
+    "en": "Calm down. These are hardly dressing mirrors."
+  },
+  {
+    "id": "section/913015/line/41/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/41/msg_text",
+    "ja": "わかってはいるんですけれど……\nなんだか落ち着きませんわ",
+    "en": "I know that, but... I can't quite put myself at ease."
+  },
+  {
+    "id": "section/913015/line/42/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/42/msg_text",
+    "ja": "わたくしにとって、鏡との対峙は\nわたくし自身との対峙",
+    "en": "Whenever I face the mirror, I face myself."
+  },
+  {
+    "id": "section/913015/line/43/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/43/msg_text",
+    "ja": "こうしていると、服の皺や\nスカートの裾のなびき具合まで\n気になってしまうのですわ……",
+    "en": "Like this, I can't help noticing every crease in my clothes and even how the hem of my skirt moves."
+  },
+  {
+    "id": "section/913015/line/44/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913015/line/44/msg_text",
+    "ja": "そこまでか……\n何か、理由があるのか？",
+    "en": "All that...? Is there a reason for it?"
+  },
+  {
+    "id": "section/913015/line/45/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/45/msg_text",
+    "ja": "それは……このドレスはわたくしの作品です\nので、目に入るとどうしても、おかしな\nところがないか気になってしまうのですわ",
+    "en": "Well... I made this dress myself. Whenever I see it, I can't help looking for something that might be wrong with it."
+  },
+  {
+    "id": "section/913015/line/46/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913015/line/46/msg_text",
+    "ja": "ほぅ……卿が自分でこのドレスを作ったとは\n驚いたな。この距離で見ても、腕の立つ\n仕立て職人の仕事と見分けがつかないが",
+    "en": "Oh? I'm surprised you made that yourself. Even this close, I can't distinguish it from the work of an accomplished tailor."
+  },
+  {
+    "id": "section/913015/line/47/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/47/msg_text",
+    "ja": "ふふーんですわ！",
+    "en": "Hee hee! Naturally!"
+  },
+  {
+    "id": "section/913015/line/48/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/48/msg_text",
+    "ja": "――ハッ！？　い、いやですわ、\nわたくしったらはしたない……",
+    "en": "Gasp! Oh, dear! How shameless of me..."
+  },
+  {
+    "id": "section/913015/line/49/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/49/msg_text",
+    "ja": "この服だけでなく、今日ベアトリスちゃんや\nラムさんレムさんが着ている服も、\nわたくしが仕立てたものなんですの",
+    "en": "And it's not just this dress. I also made the clothes Miss Beatrice, Ram, and Rem are wearing today."
+  },
+  {
+    "id": "section/913015/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/5/msg_text",
+    "ja": "俺が想定した以上のものが\n出来上がっちまってたからな",
+    "en": "That's why it turned out even more impressive than I'd planned."
+  },
+  {
+    "id": "section/913015/line/50/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913015/line/50/msg_text",
+    "ja": "ほう、いつもと違う装いとは思っていたが、\nあれも卿が仕立てたものだったとは",
+    "en": "Oh? I'd noticed they were dressed differently from usual. You made those too?"
+  },
+  {
+    "id": "section/913015/line/51/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/51/msg_text",
+    "ja": "ええ。\n手すさびでございますが……",
+    "en": "Indeed. I only dabble in it, though..."
+  },
+  {
+    "id": "section/913015/line/52/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913015/line/52/msg_text",
+    "ja": "謙遜するな。\nどれも自負するに足るものだ",
+    "en": "Don't be modest. You can take pride in every one of them."
+  },
+  {
+    "id": "section/913015/line/53/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/913015/line/53/msg_text",
+    "ja": "先ほどのように「ふふーんですわ」と\n胸を張っていればいい",
+    "en": "Go ahead. Stand a little taller and say \"hee hee, naturally,\" just as you did before."
+  },
+  {
+    "id": "section/913015/line/54/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/54/msg_text",
+    "ja": "クルシュ様――――",
+    "en": "Lady Crusch..."
+  },
+  {
+    "id": "section/913015/line/55/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/55/msg_text",
+    "ja": "い、嫌ですわ、\nそんな風にからかわれては……",
+    "en": "Oh, please... I simply can't take such teasing."
+  },
+  {
+    "id": "section/913015/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/56/msg_text",
+    "ja": "クルシュさんとクラーラさん、\nいい感じだな……！",
+    "en": "Crusch and Clara are really hitting it off...!"
+  },
+  {
+    "id": "section/913015/line/56735/msg_character",
+    "ja": "パックーニャンコ",
+    "en": "Puckoo Kitty"
+  },
+  {
+    "id": "section/913015/line/56735/msg_text",
+    "ja": "――モフ",
+    "en": "Fluff."
+  },
+  {
+    "id": "section/913015/line/57/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913015/line/57/msg_text",
+    "ja": "はい！　さすが恋の請負人が仕掛けた\nミラーハウスですね！",
+    "en": "Yes! Rem expects no less from a Mirror House set up by the matchmaker himself."
+  },
+  {
+    "id": "section/913015/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/58/msg_text",
+    "ja": "ちょ――レムさんレムさん、今鏡に向かって\n喋ってる。それ鏡に映った俺だから",
+    "en": "Wait, Rem. You're talking to a mirror. That's my reflection."
+  },
+  {
+    "id": "section/913015/line/59/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913015/line/59/msg_text",
+    "ja": "え？　スバルくんこそ、\nそっちにレムはいませんが……",
+    "en": "Huh? But Rem isn't where you're looking either, Subaru..."
+  },
+  {
+    "id": "section/913015/line/6/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/6/msg_text",
+    "ja": "お通りすがりの魔術師って……\nちょっと不用心ではありませんこと？",
+    "en": "A passing mage? Isn't that a little careless?"
+  },
+  {
+    "id": "section/913015/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/60/msg_text",
+    "ja": "――なに？",
+    "en": "What?"
+  },
+  {
+    "id": "section/913015/line/61/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/913015/line/61/msg_text",
+    "ja": "――あの二人、ちょっとずつ\n離れていってるのよ",
+    "en": "Those two are getting farther and farther apart, in fact."
+  },
+  {
+    "id": "section/913015/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/62/msg_text",
+    "ja": "――はい！？　あ、マジだ！\nクラーラさん、鏡の方についていってて\nクルシュさんもそれに気付いてない！",
+    "en": "What?! Oh, they are! Clara's following the reflection, and Crusch hasn't noticed!"
+  },
+  {
+    "id": "section/913015/line/63/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913015/line/63/msg_text",
+    "ja": "追いかけて伝えましょう！",
+    "en": "Let's catch up and tell them!"
+  },
+  {
+    "id": "section/913015/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/64/msg_text",
+    "ja": "ああ――",
+    "en": "Yeah—"
+  },
+  {
+    "id": "section/913015/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/65/msg_text",
+    "ja": "って、へぶっ！！",
+    "en": "Oof!!"
+  },
+  {
+    "id": "section/913015/line/66/msg_text",
+    "ja": "走り出したスバルは、\n透明なガラスの壁に衝突した。",
+    "en": "Subaru broke into a run and collided with a clear glass wall."
+  },
+  {
+    "id": "section/913015/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/67/msg_text",
+    "ja": "な、何だこれ……俺たちは\nクルシュさんたちのすぐ後ろを\n歩いてたつもりだったのに……",
+    "en": "Wh-what is this...? I thought we were walking right behind Crusch and Clara..."
+  },
+  {
+    "id": "section/913015/line/68/msg_text",
+    "ja": "そう口にした矢先、ガラスの壁の\n向こう側の鏡に映っていた\nクルシュとクラーラの姿が掻き消える。",
+    "en": "Just as he spoke, their reflections vanished from the mirror on the far side of the glass."
+  },
+  {
+    "id": "section/913015/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/69/msg_text",
+    "ja": "――っ！？\nあれも鏡に映った虚像……！？",
+    "en": "Gasp! Those were just reflections too?!"
+  },
+  {
+    "id": "section/913015/line/7/msg_character",
+    "ja": "クラーラ",
+    "en": "Clara"
+  },
+  {
+    "id": "section/913015/line/7/msg_text",
+    "ja": "まぁ、ラヴィなら\nさもありなんというお話ではありますけど",
+    "en": "Though I suppose it is exactly the sort of thing Lovey would do."
+  },
+  {
+    "id": "section/913015/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/70/msg_text",
+    "ja": "いったいいつから――目の前にいる\nクルシュさんたちが本物だと\n錯覚していた……！？",
+    "en": "How long have I been thinking the Crusch and Clara in front of me were real...?!"
+  },
+  {
+    "id": "section/913015/line/71/msg_character",
+    "ja": "レムの声",
+    "en": "Rem's Voice"
+  },
+  {
+    "id": "section/913015/line/71/msg_text",
+    "ja": "スバルくん、スバルくん、どこですか！",
+    "en": "Subaru! Subaru, where are you?!"
+  },
+  {
+    "id": "section/913015/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/72/msg_text",
+    "ja": "レム！？　俺はここだ！\nベア子……あれ？　ベア子もいねぇ！！　……",
+    "en": "Rem?! I'm here! Beako... Huh? Beako's gone too!"
+  },
+  {
+    "id": "section/913015/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/73/msg_text",
+    "ja": "なんだ……？\n何が起こってるんだ……！？",
+    "en": "What the...? What's going on?!"
+  },
+  {
+    "id": "section/913015/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/74/msg_text",
+    "ja": "俺は……いつの間にか\n俺が仕掛けたミラーハウスに、\n逆に囚われていたのか……！？",
+    "en": "Did I get trapped in a Mirror House I designed without even noticing?!"
+  },
+  {
+    "id": "section/913015/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/75/msg_text",
+    "ja": "って、馬鹿なこと言ってる場合じゃねぇ！\nレム！　ベア子！　クルシュさん！\nクラーラさん！",
+    "en": "This is no time to say stupid things! Rem! Beako! Crusch! Clara!"
+  },
+  {
+    "id": "section/913015/line/76/msg_text",
+    "ja": "鏡に囲まれた通路を\nスバルはとにかく走り出した――。",
+    "en": "Subaru ran, with mirrors on both sides of the passage."
+  },
+  {
+    "id": "section/913015/line/77/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913015/line/77/msg_text",
+    "ja": "ああ……そんな……クルシュ様たち\nだけでなく、スバルくんまで\n見失ってしまうなんて……！",
+    "en": "Oh no... Rem has lost sight of Lady Crusch and Lady Clara, and of Subaru too!"
+  },
+  {
+    "id": "section/913015/line/78/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913015/line/78/msg_text",
+    "ja": "こうなったら、\nこの鉄球で通路を破壊してでも――",
+    "en": "If it's come to this, even if I have to take my iron ball to the walls..."
+  },
+  {
+    "id": "section/913015/line/79/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913015/line/79/msg_text",
+    "ja": "――パックーニャンコさん！？\nえ……？　それはいけない？\nそ、そうですよね……",
+    "en": "Puckoo Kitty?! Huh? I shouldn't? Y-yes, you're right..."
+  },
+  {
+    "id": "section/913015/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/913015/line/8/msg_text",
+    "ja": "バイブスが合っちまったんだろうな……\n当然、危ないことはないか\n確認はしてるから安心してくれ",
+    "en": "They probably hit it off. I did check it for anything dangerous, of course, so don't worry."
+  },
+  {
+    "id": "section/913015/line/80/msg_character",
+    "ja": "パックーニャンコ",
+    "en": "Puckoo Kitty"
+  },
+  {
+    "id": "section/913015/line/80/msg_text",
+    "ja": "モフモフ――モフモフモフ",
+    "en": "Fluff fluff... Fluff fluff fluff."
+  },
+  {
+    "id": "section/913015/line/81/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913015/line/81/msg_text",
+    "ja": "す、すみません……。\n焦るあまり、レムが迂闊でした",
+    "en": "I-I'm sorry. Rem panicked and got careless."
+  },
+  {
+    "id": "section/913015/line/82/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913015/line/82/msg_text",
+    "ja": "そうだ！　レムなら、スバルくんの匂いが\nわかります！　それを辿っていけば――",
+    "en": "I know! Rem can pick up Subaru's scent! If I follow it..."
+  },
+  {
+    "id": "section/913015/line/83/msg_character",
+    "ja": "パックーニャンコ",
+    "en": "Puckoo Kitty"
+  },
+  {
+    "id": "section/913015/line/83/msg_text",
+    "ja": "モフモフモン",
+    "en": "Fluff fluff!"
+  },
+  {
+    "id": "section/913015/line/84/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913015/line/84/msg_text",
+    "ja": "え、スバルくんの場所にいくよりも先に\nやるべきことがある……ですか？",
+    "en": "Huh, there's something Rem should do before going to Subaru?"
+  },
+  {
+    "id": "section/913015/line/85/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913015/line/85/msg_text",
+    "ja": "そんなこと、レムには――",
+    "en": "Rem can't think of..."
+  },
+  {
+    "id": "section/913015/line/86/msg_character",
+    "ja": "パックーニャンコ",
+    "en": "Puckoo Kitty"
+  },
+  {
+    "id": "section/913015/line/86/msg_text",
+    "ja": "モフモフモフモン",
+    "en": "Fluff fluff fluff!"
+  },
+  {
+    "id": "section/913015/line/87/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913015/line/87/msg_text",
+    "ja": "恋の請負人助手として……！？",
+    "en": "As the matchmaker's assistant...?!"
+  },
+  {
+    "id": "section/913015/line/88/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913015/line/88/msg_text",
+    "ja": "わ、わかりました……！\nこの迷路を作ったスバルくんなら、\n一人でも大丈夫だと信じています",
+    "en": "I-I understand. Subaru built this maze. Rem trusts he'll be fine on his own."
+  },
+  {
+    "id": "section/913015/line/89/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/913015/line/89/msg_text",
+    "ja": "レムは恋の請負人助手としての\n務めを果たします！！",
+    "en": "Rem will do her duty as the matchmaker's assistant!"
+  },
+  {
+    "id": "section/913015/line/9/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/913015/line/9/msg_text",
+    "ja": "みんな、頑張ってね",
+    "en": "Good luck, everyone."
+  },
+  {
+    "id": "section/913015/line/90/msg_character",
+    "ja": "パックーニャンコ",
+    "en": "Puckoo Kitty"
+  },
+  {
+    "id": "section/913015/line/90/msg_text",
+    "ja": "モフー",
+    "en": "Fluff!"
+  },
+  {
+    "id": "section/913015/line/91/msg_character",
+    "ja": "レムの声",
+    "en": "Rem's Voice"
+  },
+  {
+    "id": "section/913015/line/91/msg_text",
+    "ja": "スバルくん、スバルくん、どこですか！",
+    "en": "Subaru! Subaru, where are you?!"
+  },
+  {
+    "id": "section/913015/name",
+    "ja": "第15話B　ミラーハウスでつかまえて",
+    "en": "Episode 15B · Catch Me in the Mirror House"
+  },
+  {
+    "id": "section/913015/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/913015/summary",
+    "ja": "第15話B　ミラーハウスでつかまえて",
+    "en": "Episode 15B · Catch Me in the Mirror House"
+  }
+]

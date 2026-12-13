@@ -1,0 +1,762 @@
+[
+  {
+    "id": "section/8042/line/1/msg_text",
+    "ja": "――予期せぬマダラとの遭遇で負傷したヴィ\nルヘルム。その治療のため、スバルたちはレ\nムとの合流を一時断念し、頂上砦に向かう。",
+    "en": "—Wilhelm is hurt in an unexpected encounter with Madara. The party puts off meeting Rem and heads for the summit fortress to get him treated."
+  },
+  {
+    "id": "section/8042/line/10/msg_text",
+    "ja": "そして、タルコはやはり『剣鬼』\nヴィルヘルムのことを意識しており――。",
+    "en": "The Sword Devil, Wilhelm, was on Tarco’s mind again…"
+  },
+  {
+    "id": "section/8042/line/11/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8042/line/11/msg_text",
+    "ja": "何故マダラ中隊のお二人が、\n亜人連合に鞍替えを？",
+    "en": "Why would the two of you, from Madara Company, switch to the Demi-Human Alliance?"
+  },
+  {
+    "id": "section/8042/line/12/msg_text",
+    "ja": "ヴィルヘルムは、二人が夢の世界で\n王国軍に反旗を翻していることを気にした。",
+    "en": "Wilhelm wanted to know why the two had turned against the Royal Army in the dream world."
+  },
+  {
+    "id": "section/8042/line/13/msg_text",
+    "ja": "スバルは話が変な方向に転がっていかないか\n気を揉みながら、タルコたちの応答に\n変化がないか注意していた。",
+    "en": "Subaru watched their responses carefully, nervous that the conversation would take a bad turn."
+  },
+  {
+    "id": "section/8042/line/13218/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8042/line/13218/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8042/line/14/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/14/msg_text",
+    "ja": "亜人戦争を生き延び、ロボス高地の英雄、\n『犬鬼』だともて囃されても、俺たちを\n待っていたのは、惨めな現実だけだった――",
+    "en": "I survived the Demi-Human War. They called me the hero of the Lobos Highlands, the Dog Devil. All that was waiting for us was misery."
+  },
+  {
+    "id": "section/8042/line/15/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/15/msg_text",
+    "ja": "俺と同じ収容所に入れられていた妹は\n迎えにいったらすでに死んでいた",
+    "en": "My sister had been locked up in the same camp with me. She was dead by the time I went back for her."
+  },
+  {
+    "id": "section/8042/line/16/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/16/msg_text",
+    "ja": "人買いに買われ、\n物好きの相手をさせられて自殺したそうだ",
+    "en": "I heard a slaver bought her. They made her entertain men with a taste for the unusual, and she killed herself."
+  },
+  {
+    "id": "section/8042/line/17/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/17/msg_text",
+    "ja": "人間の母さんは収容所には入れられずに\n済んだが、化け物を産んだ女として\n村八分にされていた",
+    "en": "My mother was human, so she was spared the camp. But the village shunned her for giving birth to a monster."
+  },
+  {
+    "id": "section/8042/line/18/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/18/msg_text",
+    "ja": "俺が戻っても陰湿ないじめが続いて、\n最終的には、薬を後回しにされて\n流行り病で死んだ……",
+    "en": "Even after I came back, they tormented her. In the end they put her last in line for medicine. She died in an epidemic."
+  },
+  {
+    "id": "section/8042/line/19/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/19/msg_text",
+    "ja": "俺を生んだ母さんが悪かったのか？\n俺が生まれてきたことが悪かったのか？",
+    "en": "Was my mother wrong to have me? Did I do something wrong by being born?"
+  },
+  {
+    "id": "section/8042/line/2/msg_text",
+    "ja": "――ロボス高地の戦場・夕刻",
+    "en": "—Lobos Highlands, battlefield. Evening."
+  },
+  {
+    "id": "section/8042/line/20/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/20/msg_text",
+    "ja": "違うだろう？\n狂ってるのは俺たちじゃなくて、",
+    "en": "No, right? We’re not the ones who’ve lost our minds."
+  },
+  {
+    "id": "section/8042/line/21/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/21/msg_text",
+    "ja": "俺たちが命がけで\n守り抜いてきた世界の方じゃないか！",
+    "en": "It’s the world we risked our lives to protect that’s gone mad!"
+  },
+  {
+    "id": "section/8042/line/22/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/22/msg_text",
+    "ja": "親父が亜人だからどうした！\n耳が生えてる？　毛が生えてる？\n牙が鋭い？　爪が鋭い？",
+    "en": "So what if my father was demi-human? These ears? The fur? Sharp teeth? Sharp claws?"
+  },
+  {
+    "id": "section/8042/line/23/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/23/msg_text",
+    "ja": "それで俺が何かをしたのか……？\n母さんが、エシルが、石を投げ付けられたり\n閉じこめられたりする理由になるのかよ！",
+    "en": "Did I do anything with any of that? Was that reason enough to throw stones at my mother and lock Eshir up?!"
+  },
+  {
+    "id": "section/8042/line/24/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/24/msg_text",
+    "ja": "――答えてくれ、グリム・ファウゼン！",
+    "en": "—Answer me, Grimm Fauzen!"
+  },
+  {
+    "id": "section/8042/line/249/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/249/msg_text",
+    "ja": "そうか――だとしたらお前、感じ悪いぜ？",
+    "en": "I see… In that case, you’re pretty off-putting, you know?"
+  },
+  {
+    "id": "section/8042/line/25/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/25/msg_text",
+    "ja": "『剣鬼』の近くにいたあんたなら\nわかるんじゃないのか！？",
+    "en": "You were close to the Sword Devil. Don’t you know?!"
+  },
+  {
+    "id": "section/8042/line/250/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/250/msg_text",
+    "ja": "――悪ぃ、ちょっと言いすぎだな",
+    "en": "—Sorry. That was a bit much."
+  },
+  {
+    "id": "section/8042/line/26/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/26/msg_text",
+    "ja": "同じ鬼と呼ばれながら、どうしてあいつは\n光を手に入れ、俺は何もかも失ったんだっ！",
+    "en": "They called us both devils. Why did he find his light while I lost everything?!"
+  },
+  {
+    "id": "section/8042/line/27/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/27/msg_text",
+    "ja": "――タルコ、落ち着け",
+    "en": "—Tarco, calm down."
+  },
+  {
+    "id": "section/8042/line/28/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/28/msg_text",
+    "ja": "少なくとも俺は、\n最後までお前についていくからよ",
+    "en": "Whatever happens, I’m with you to the end."
+  },
+  {
+    "id": "section/8042/line/29/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/29/msg_text",
+    "ja": "――すまない、メリオ",
+    "en": "—Sorry, Melio."
+  },
+  {
+    "id": "section/8042/line/3/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/3/msg_text",
+    "ja": "――なるほどな。お前らはあの、二日前に\n現れた女の子を探すためにここにきたのか",
+    "en": "—I see. You came here looking for that girl who showed up two days ago."
+  },
+  {
+    "id": "section/8042/line/30/msg_text",
+    "ja": "タルコが《主人公》で、間違いないだろう。\nスバルは心の内で確信した。",
+    "en": "Tarco was the “Protagonist.” Subaru was certain now."
+  },
+  {
+    "id": "section/8042/line/31/msg_text",
+    "ja": "王国軍の一員として戦いながら人間に虐げら\nれてきた絶望は、スバルには計り知れない。",
+    "en": "Subaru couldn’t begin to measure the despair of fighting for the Royal Army while humans persecuted him."
+  },
+  {
+    "id": "section/8042/line/32/msg_text",
+    "ja": "だが、こんな戦場を作り出し、終わらない戦\n争に身を投じる理由としては十分だと思う。",
+    "en": "But it was reason enough, he thought, to create this battlefield and plunge himself into an endless war."
+  },
+  {
+    "id": "section/8042/line/33/msg_text",
+    "ja": "問題は、この戦争を終わらせる方法が\nあるのかということだが――。",
+    "en": "The question was whether there was a way to bring that war to an end."
+  },
+  {
+    "id": "section/8042/line/34/msg_text",
+    "ja": "山の稜線の向こう側に日が沈んだ。",
+    "en": "The sun sank behind the ridge."
+  },
+  {
+    "id": "section/8042/line/35/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/35/msg_text",
+    "ja": "――時間だな",
+    "en": "—It’s time."
+  },
+  {
+    "id": "section/8042/line/36/msg_text",
+    "ja": "壮絶な過去を吐き出して\nうなだれていた『犬鬼』が立ち上がった。",
+    "en": "The Dog Devil had hung his head after pouring out the horrors of his past. Now he stood."
+  },
+  {
+    "id": "section/8042/line/37/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/37/msg_text",
+    "ja": "気をつけろよ。やりすぎて、\n魔石砲を壊さねぇようにな",
+    "en": "Take care. Don’t get carried away and smash the magic stone cannons."
+  },
+  {
+    "id": "section/8042/line/38/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/38/msg_text",
+    "ja": "わかってる……あの状態でも、\nもう少し加減が利くようになると\nいいんだがな……",
+    "en": "I know… I wish I could hold back a little better when I’m like that."
+  },
+  {
+    "id": "section/8042/line/39/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/39/msg_text",
+    "ja": "加減っつーか、あのときのお前、\nわりと我を忘れてるだろ",
+    "en": "Hold back? You pretty much lose yourself when you’re like that."
+  },
+  {
+    "id": "section/8042/line/4/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8042/line/4/msg_text",
+    "ja": "二日前？\nこっちだとそんなに時間が経ってるの？",
+    "en": "Two days ago? Has it really been that long in here?"
+  },
+  {
+    "id": "section/8042/line/40/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/40/msg_text",
+    "ja": "大丈夫だ。\n元に戻ろうと思えば戻れるんだからな",
+    "en": "It’ll be fine. I can change back if I decide to."
+  },
+  {
+    "id": "section/8042/line/41/msg_text",
+    "ja": "タルコはヴィルヘルムの方を一瞥してから、\n歩いていってしまう。",
+    "en": "Tarco glanced once at Wilhelm before walking away."
+  },
+  {
+    "id": "section/8042/line/41385/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8042/line/41385/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8042/line/42/msg_text",
+    "ja": "どうするのかと見守っていると、\n塹壕の中など各々の場所で休んでいた\n亜人連合の兵士に声をかけているらしい。",
+    "en": "They watched to see what he would do. He seemed to be speaking to Demi-Human Alliance soldiers resting in the trenches and elsewhere."
+  },
+  {
+    "id": "section/8042/line/43/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8042/line/43/msg_text",
+    "ja": "――何を、始めるの？",
+    "en": "—What’s he about to do?"
+  },
+  {
+    "id": "section/8042/line/43541/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8042/line/43541/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8042/line/44/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/44/msg_text",
+    "ja": "タルコと少人数の精鋭で頂上の砦を落とす",
+    "en": "Tarco’s taking the summit fortress with a handful of our best."
+  },
+  {
+    "id": "section/8042/line/45/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/45/msg_text",
+    "ja": "まぁ、少人数の精鋭っつっても、\nタルコが一人いれば済むことだけどな",
+    "en": "Then again, calling it a handful of our best is a bit much when Tarco’s all we really need."
+  },
+  {
+    "id": "section/8042/line/46/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/46/msg_text",
+    "ja": "実際の戦場なら死体の処理とか捕虜の救出で\n人手はいくらあっても足りねえけど、\nここではそういうのはないもんな",
+    "en": "On a real battlefield you’d need all the men you could get to deal with the bodies and get the prisoners out. There’s none of that here."
+  },
+  {
+    "id": "section/8042/line/47/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8042/line/47/msg_text",
+    "ja": "何故、夜に攻撃をするのですか？",
+    "en": "Why launch the attack at night?"
+  },
+  {
+    "id": "section/8042/line/48/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/48/msg_text",
+    "ja": "先々のことを考えてだよ。昼間のうちに砦を\n落とすと、王国軍の援軍の頃合いが悪くて\n亜人連合は砦を守り切れないんだ",
+    "en": "It’s about what comes after. If we took it by day, the Royal Army’s reinforcements would arrive at a bad time for us. The Alliance couldn’t hold the fortress."
+  },
+  {
+    "id": "section/8042/line/49/msg_text",
+    "ja": "以前は終わらない戦争をしていると\n言っていたが、勝つための工夫を\nしているのが、スバルには意外だった。",
+    "en": "They’d said they were fighting a war without end. Subaru hadn’t expected to find them making plans to win."
+  },
+  {
+    "id": "section/8042/line/5/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8042/line/5/msg_text",
+    "ja": "大精霊様が最後に言っていた\n中と外で時間の流れが異なるというのは、\nこういうことだったのですな",
+    "en": "So this is what the Great Spirit meant, just before we lost contact, about time passing differently inside and outside."
+  },
+  {
+    "id": "section/8042/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8042/line/50/msg_text",
+    "ja": "（惰性の戦場で、現実から逃げるために\n戦ってるけど、なんかしらの目的とか\n目標はあるってことなのか……？）",
+    "en": "(So they’re hiding from reality in a battle that’s been going on by inertia. But they do have something they’re trying to accomplish…?)"
+  },
+  {
+    "id": "section/8042/line/50036/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8042/line/50036/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8042/line/50146/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8042/line/50146/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8042/line/51/msg_text",
+    "ja": "スバルが頭を働かせる横で、ヴィルヘルムも\nタルコたちのしていることに\n気がかりを覚えて質問を重ねる。",
+    "en": "As Subaru turned it over in his mind, Wilhelm, troubled by what Tarco was doing, pressed on with his questions."
+  },
+  {
+    "id": "section/8042/line/51276/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8042/line/51276/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8042/line/52/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8042/line/52/msg_text",
+    "ja": "これは、いったい第何次の\nロボス高地攻防戦を再現しているのですか？",
+    "en": "Which Battle of the Lobos Highlands are you recreating?"
+  },
+  {
+    "id": "section/8042/line/53/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/53/msg_text",
+    "ja": "――さあな",
+    "en": "—Who knows?"
+  },
+  {
+    "id": "section/8042/line/54/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/54/msg_text",
+    "ja": "ただ、ああしてマダラ隊長がいるんだから、\n第六次なんじゃないか？",
+    "en": "But Captain Madara’s here, so I guess it has to be the sixth."
+  },
+  {
+    "id": "section/8042/line/55/msg_text",
+    "ja": "ヴィルヘルムが、静かに拳を握りしめて\nいることに、スバルは気付いた。",
+    "en": "Subaru saw Wilhelm quietly clench his fists."
+  },
+  {
+    "id": "section/8042/line/56/msg_text",
+    "ja": "第六次ロボス高地攻防戦――。",
+    "en": "The Sixth Battle of the Lobos Highlands…"
+  },
+  {
+    "id": "section/8042/line/57/msg_text",
+    "ja": "そういえば、一番最初にヴィルヘルムに\nロボス高地について聞いたときも、\n言及したのは第六次だった。",
+    "en": "That was the one Wilhelm had brought up the first time Subaru asked him about the highlands."
+  },
+  {
+    "id": "section/8042/line/58/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/58/msg_text",
+    "ja": "さて、俺たちもぼちぼち動くとするか",
+    "en": "Well, time for us to get moving, too."
+  },
+  {
+    "id": "section/8042/line/58694/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8042/line/58694/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8042/line/59/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/59/msg_text",
+    "ja": "――と、その前に、ナツキ・スバル",
+    "en": "—But first, Subaru Natsuki."
+  },
+  {
+    "id": "section/8042/line/6/msg_text",
+    "ja": "タルコ、メリオたち亜人連合と共に\n頂上の砦を目指して行軍したスバルたちは",
+    "en": "Subaru and his companions had marched toward the summit fortress with Tarco, Melio, and the Demi-Human Alliance."
+  },
+  {
+    "id": "section/8042/line/60/msg_text",
+    "ja": "メリオは、スバルの傍に寄って、\n彼にだけ聞こえる声で問う。",
+    "en": "Melio moved in close and asked a question in a voice meant for Subaru alone."
+  },
+  {
+    "id": "section/8042/line/61/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/61/msg_text",
+    "ja": "お前、外でタルコのことを\n調べてたのか？",
+    "en": "Did you look up Tarco while you were outside?"
+  },
+  {
+    "id": "section/8042/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8042/line/62/msg_text",
+    "ja": "――ッ！？\nな、なんで……？",
+    "en": "—?! Wh-Why ask that…?"
+  },
+  {
+    "id": "section/8042/line/63/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/63/msg_text",
+    "ja": "タルコの話を聞いている間のお前の反応、\nまるで内容を知ってるみたいだったからよ",
+    "en": "Watching you listen to Tarco, I could’ve sworn you already knew what he was going to say."
+  },
+  {
+    "id": "section/8042/line/63/option/0/msg_quote",
+    "ja": "いや、聞いたのは初めてだ",
+    "en": "No. That was the first I’d heard of it."
+  },
+  {
+    "id": "section/8042/line/63/option/0/msg_quote_subject",
+    "ja": "しらばっくれる",
+    "en": "Feign ignorance"
+  },
+  {
+    "id": "section/8042/line/63/option/1/msg_quote",
+    "ja": "ああ……実は、ちょっと本で読んでな",
+    "en": "Yeah… I actually read a little about it in a book."
+  },
+  {
+    "id": "section/8042/line/63/option/1/msg_quote_subject",
+    "ja": "頷く",
+    "en": "Nod along"
+  },
+  {
+    "id": "section/8042/line/64/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/64/msg_text",
+    "ja": "そうか――しかし、すげえ偶然だな。\nたまたまタルコを詳しく知ってる奴と、",
+    "en": "I see… Hell of a coincidence, though. A guy who happens to know a lot about Tarco…"
+  },
+  {
+    "id": "section/8042/line/65/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/65/msg_text",
+    "ja": "あのツェルゲフ隊のグリム・ファウゼンが\n一緒にこの世界にやってくるなんてよ",
+    "en": "…turning up in this world with Grimm Fauzen himself, from the Zergev unit."
+  },
+  {
+    "id": "section/8042/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8042/line/66/msg_text",
+    "ja": "タルコの話は、そのグリムさんから\n聞いたんだよ。『犬鬼』って呼ばれた。\nロボス高地の英雄がいたって",
+    "en": "I heard about Tarco from Grimm. He told me about the hero of the Lobos Highlands they called the Dog Devil."
+  },
+  {
+    "id": "section/8042/line/67/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/67/msg_text",
+    "ja": "なるほどな。\n――いや、変なこと聞いて悪かった",
+    "en": "I see. —Sorry for asking a weird question."
+  },
+  {
+    "id": "section/8042/line/68/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/68/msg_text",
+    "ja": "タルコも、好き好んで\n他人を巻き込んでるわけじゃねえ",
+    "en": "Tarco never wanted to drag anybody else into this, either."
+  },
+  {
+    "id": "section/8042/line/69/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8042/line/69/msg_text",
+    "ja": "お前たちは被害者だ。\n俺も協力できないか考えとくぜ",
+    "en": "You were caught up in it. I’ll see if I can help."
+  },
+  {
+    "id": "section/8042/line/7/msg_text",
+    "ja": "昼間に話した通り\n日が沈んで戦闘が止んだところで、\nあらためて自分たちの目的を語った。",
+    "en": "As they’d discussed during the day, once the sun set and the fighting stopped, they explained why they were there."
+  },
+  {
+    "id": "section/8042/line/70/msg_text",
+    "ja": "それだけ告げると、メリオは\n兵士たちに指示を出しにいってしまう。",
+    "en": "With that, Melio went off to give the soldiers their orders."
+  },
+  {
+    "id": "section/8042/line/70197/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/70197/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8042/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8042/line/71/msg_text",
+    "ja": "――メリオの奴を、警戒させちまったか？",
+    "en": "—Did I make Melio suspicious?"
+  },
+  {
+    "id": "section/8042/line/72/msg_text",
+    "ja": "自然と握りしめていた掌は\n汗でびっしょりになっていた。",
+    "en": "His palm was wet with sweat. He hadn’t even noticed he’d made a fist."
+  },
+  {
+    "id": "section/8042/line/73/msg_text",
+    "ja": "ほどなくして、タルコは奇襲に成功。",
+    "en": "Before long, Tarco’s surprise attack succeeded."
+  },
+  {
+    "id": "section/8042/line/74/msg_text",
+    "ja": "亜人連合は無事に頂上砦の奪取に\n成功したのだった。",
+    "en": "The summit fortress fell to the Demi-Human Alliance."
+  },
+  {
+    "id": "section/8042/line/8/msg_text",
+    "ja": "その間にヴィルヘルムがマダラ中隊のことを\n話し、エミリアが驚いたのは\nこれまで通りである。",
+    "en": "Wilhelm told them about Madara Company along the way. As before, it came as a surprise to Emilia."
+  },
+  {
+    "id": "section/8042/line/82753/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8042/line/82753/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8042/line/86299/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/86299/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8042/line/9/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8042/line/9/msg_text",
+    "ja": "思い出したんだが、\nグリム・ファウゼンというのはツェルゲフ隊\nに属していたんじゃなかったか？",
+    "en": "I just remembered. Didn’t Grimm Fauzen serve in the Zergev unit?"
+  },
+  {
+    "id": "section/8042/scene/30/name",
+    "ja": "吐露",
+    "en": "Speaking His Mind"
+  },
+  {
+    "id": "section/8042/scene/30/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

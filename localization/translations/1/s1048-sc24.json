@@ -1,0 +1,612 @@
+[
+  {
+    "id": "section/1048/line/1/msg_text",
+    "ja": "――徽章の奪い合いになったラムとフェル\nト、戦いの直後、貧民街の中を逃げるフェル\nトをラムは追いかけて……",
+    "en": "Ram and Felt fought over the insignia. Immediately afterward, Felt fled through the slums with Ram hot on her heels…"
+  },
+  {
+    "id": "section/1048/line/10/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/10/msg_text",
+    "ja": "徽章を奪われそうに……？",
+    "en": "About to lose the insignia…?"
+  },
+  {
+    "id": "section/1048/line/11/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1048/line/11/msg_text",
+    "ja": "そう。あなたがその子の依頼主。\n残念だけど、徽章は諦めなさい",
+    "en": "I see. So you hired her. I’m afraid you’ll have to give up on the insignia."
+  },
+  {
+    "id": "section/1048/line/12/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1048/line/12/msg_text",
+    "ja": "そして、誰に雇われたのか吐くこと。\nそうすれば悪いようにはしないわ",
+    "en": "And tell me who hired you. Do that and I’ll see you’re treated well."
+  },
+  {
+    "id": "section/1048/line/13/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/13/msg_text",
+    "ja": "なるほど。\nただのメイドさんではなさそうね",
+    "en": "I see. You don’t seem to be an ordinary maid."
+  },
+  {
+    "id": "section/1048/line/14/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1048/line/14/msg_text",
+    "ja": "そっちはどうやら、\n見た目通りの悪役といったところね",
+    "en": "And you appear to be every bit as villainous as you look."
+  },
+  {
+    "id": "section/1048/line/15/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/15/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1048/line/16/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1048/line/16/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1048/line/17/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1048/line/17/msg_text",
+    "ja": "お、おい、ねーさ――、",
+    "en": "H-hey, lady—"
+  },
+  {
+    "id": "section/1048/line/18/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/18/msg_text",
+    "ja": "ふっ！",
+    "en": "Hah!"
+  },
+  {
+    "id": "section/1048/line/19/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1048/line/19/msg_text",
+    "ja": "はぁっ！",
+    "en": "Hah!"
+  },
+  {
+    "id": "section/1048/line/2/msg_text",
+    "ja": "――貧民街のはずれ・夕刻",
+    "en": "Edge of the Slums — Evening"
+  },
+  {
+    "id": "section/1048/line/20/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1048/line/20/msg_text",
+    "ja": "うわわわわわわっ！？",
+    "en": "Whoa-whoa-whoa?!"
+  },
+  {
+    "id": "section/1048/line/21/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/21/msg_text",
+    "ja": "ふふっ、いい反応ね。\n少しは楽しめそうだわ",
+    "en": "Hehe. Nice reflexes. This might be a little fun."
+  },
+  {
+    "id": "section/1048/line/22/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1048/line/22/msg_text",
+    "ja": "生憎だけど、\n楽しませてあげる義理はないわ",
+    "en": "Unfortunate for you. I’m under no obligation to entertain you."
+  },
+  {
+    "id": "section/1048/line/23/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/23/msg_text",
+    "ja": "あら。つれないこと言わない、で！",
+    "en": "Oh, don’t be so cold… now!"
+  },
+  {
+    "id": "section/1048/line/24/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1048/line/24/msg_text",
+    "ja": "――っ！",
+    "en": "…!"
+  },
+  {
+    "id": "section/1048/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/25/msg_text",
+    "ja": "クソ、ラムの奴、\n一人で先走りやがって……！",
+    "en": "Shit, Ram had to go charging off on her own…!"
+  },
+  {
+    "id": "section/1048/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/26/msg_text",
+    "ja": "いったい、どこに――",
+    "en": "Where the hell could she—"
+  },
+  {
+    "id": "section/1048/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/27/msg_text",
+    "ja": "うおおおお！？\nなんだなんだなんだ！？",
+    "en": "Whoooa?! What, what, what?!"
+  },
+  {
+    "id": "section/1048/line/28/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1048/line/28/msg_text",
+    "ja": "くっ！",
+    "en": "Guh!"
+  },
+  {
+    "id": "section/1048/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/29/msg_text",
+    "ja": "ラム！？",
+    "en": "Ram?!"
+  },
+  {
+    "id": "section/1048/line/3/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1048/line/3/msg_text",
+    "ja": "しつっけーメイドだな！\nどこまで追いかけてきやがんだよ！",
+    "en": "You are one stubborn maid! How far are you gonna chase me?!"
+  },
+  {
+    "id": "section/1048/line/30/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1048/line/30/msg_text",
+    "ja": "――っ、遅かったわね、バルス。\n今、ラムは取込み中よ",
+    "en": "…! About time, Barusu. Ram is a little busy right now."
+  },
+  {
+    "id": "section/1048/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/31/msg_text",
+    "ja": "そりゃ見ればわかるが、\nどこの誰と取込み中に……",
+    "en": "I can see that, but who the hell are you busy with…?"
+  },
+  {
+    "id": "section/1048/line/32/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/32/msg_text",
+    "ja": "あら、メイドさんのお仲間かしら？",
+    "en": "Oh, a friend of the maid’s?"
+  },
+  {
+    "id": "section/1048/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/33/msg_text",
+    "ja": "――っ！？　おいおいおいおい！\nなんだって、エルザがこんなとこに！？",
+    "en": "…?! Whoa, hold on, hold on! What the hell is Elsa doing here?!"
+  },
+  {
+    "id": "section/1048/line/34/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/34/msg_text",
+    "ja": "――？\nあなた、私を知っているの？",
+    "en": "…? You know me?"
+  },
+  {
+    "id": "section/1048/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/35/msg_text",
+    "ja": "親の仇っていうか、\n俺の仇みたいなもんだからな！",
+    "en": "They say you never forget the person who killed your parents. In my case it’s the person who killed me!"
+  },
+  {
+    "id": "section/1048/line/36/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/36/msg_text",
+    "ja": "ふふふ、よくわからない。\nでもいいわ。開くお腹が増えただけだもの",
+    "en": "Hehehe. I don’t understand, but no matter. It’s one more belly to open up."
+  },
+  {
+    "id": "section/1048/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/37/msg_text",
+    "ja": "おっかねぇこと言いやがる……。\nおい、ラム、なんでこうなってるんだ？\nこいつはかなりやべぇ奴だぞ",
+    "en": "What a creepy thing to say… Hey, Ram, how did this happen? She’s dangerous as hell."
+  },
+  {
+    "id": "section/1048/line/38/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1048/line/38/msg_text",
+    "ja": "うすのろバルスに言われるまでもないわ。\nこの女は、あの泥棒娘を追いかけていたら\n途中で出くわしただけよ",
+    "en": "Ram doesn’t need a dimwit like you to tell her that, Barusu. I was chasing that little thief when I ran into this woman."
+  },
+  {
+    "id": "section/1048/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/39/msg_text",
+    "ja": "なんてはた迷惑なFOEだ……！",
+    "en": "What a pain in the ass of an FOE…!"
+  },
+  {
+    "id": "section/1048/line/4/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1048/line/4/msg_text",
+    "ja": "おかしなことを聞くものね。\n当然、徽章を取り戻すまでよ",
+    "en": "What a strange thing to ask. Until I get the insignia back, of course."
+  },
+  {
+    "id": "section/1048/line/40/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/40/msg_text",
+    "ja": "ずいぶんと仲良しのようね。\nそれなら、あなたたちの腸は端と端で\n仲良く結んであげるわね",
+    "en": "You seem quite close. I think I’ll tie your bowels together at the ends, so they can be close too."
+  },
+  {
+    "id": "section/1048/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/41/msg_text",
+    "ja": "ははは、ノーサンキュー。\nアーティストの感性はわかんねぇわ",
+    "en": "Haha, no thank you. I’ll never understand the artistic mind."
+  },
+  {
+    "id": "section/1048/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/42/msg_text",
+    "ja": "（クソ、しまった、失敗した。\n　ここでエルザと遭遇するのは予定外）",
+    "en": "(Shit, I screwed up. Running into Elsa here wasn’t part of the plan.)"
+  },
+  {
+    "id": "section/1048/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/43/msg_text",
+    "ja": "（このままじゃ場所が違うだけで、\n　エルザに殺される展開は変えられない）",
+    "en": "(At this rate, the only thing I’ll have changed is where Elsa kills me.)"
+  },
+  {
+    "id": "section/1048/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/44/msg_text",
+    "ja": "（どうする、どうする、どうする。\n　どうするどうするどうするどうするどうする\n　どうするどうするどうするどうする――）",
+    "en": "(What do I do? What do I do? What do I do? What do I do what do I do what do I do what do I do what do I do what do I do what do I do what do I do what do I do—)"
+  },
+  {
+    "id": "section/1048/line/45/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/45/msg_text",
+    "ja": "考え事が多いみたいね。\nでも、ごめんなさい。\nその答えが出るまで待ってあげられないの",
+    "en": "It looks like you have a lot on your mind. I’m sorry, but I can’t wait for you to find an answer."
+  },
+  {
+    "id": "section/1048/line/46/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/46/msg_text",
+    "ja": "私、少しだけせっかちだから",
+    "en": "I’m a little impatient, you see."
+  },
+  {
+    "id": "section/1048/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/47/msg_text",
+    "ja": "く……ッ！",
+    "en": "Ggh…!"
+  },
+  {
+    "id": "section/1048/line/48/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1048/line/48/msg_text",
+    "ja": "ま、待てよ、ねーさん！",
+    "en": "W-wait, lady!"
+  },
+  {
+    "id": "section/1048/line/49/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/49/msg_text",
+    "ja": "……何のつもり？",
+    "en": "…What do you think you’re doing?"
+  },
+  {
+    "id": "section/1048/line/5/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1048/line/5/msg_text",
+    "ja": "こなくそー！\nこのまま捕まってたまるかよ！",
+    "en": "Damn it! Like hell I’ll let you catch me!"
+  },
+  {
+    "id": "section/1048/line/50/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1048/line/50/msg_text",
+    "ja": "脅しなら、もう十分だろーが！\nこいつらも、これ以上追っかけてこねーよ。\nだから……",
+    "en": "You’ve scared them enough, right?! These two aren’t gonna chase us anymore. So…"
+  },
+  {
+    "id": "section/1048/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/51/msg_text",
+    "ja": "フェルト……",
+    "en": "Felt…"
+  },
+  {
+    "id": "section/1048/line/52/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/52/msg_text",
+    "ja": "――。そう。そういうことね",
+    "en": "…I see. So that’s how it is."
+  },
+  {
+    "id": "section/1048/line/53/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1048/line/53/msg_text",
+    "ja": "わ、わかってくれたか？",
+    "en": "Y-you understand?"
+  },
+  {
+    "id": "section/1048/line/54/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/54/msg_text",
+    "ja": "ええ、わかったわ。\n――あなたは、邪魔をするのね",
+    "en": "Yes, I understand. You’re getting in my way."
+  },
+  {
+    "id": "section/1048/line/55/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1048/line/55/msg_text",
+    "ja": "え？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/1048/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/56/msg_text",
+    "ja": "――っ！\nフェルト、離れろ――！",
+    "en": "…! Felt, get away from her!"
+  },
+  {
+    "id": "section/1048/line/57/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/57/msg_text",
+    "ja": "いいえ、遅いわ。\nさようなら",
+    "en": "Oh no, too late. Goodbye."
+  },
+  {
+    "id": "section/1048/line/58/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1048/line/58/msg_text",
+    "ja": "――ぁ。",
+    "en": "…Ah."
+  },
+  {
+    "id": "section/1048/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1048/line/59/msg_text",
+    "ja": "フェルトぉぉぉ――っ！！",
+    "en": "Feeeelt!!"
+  },
+  {
+    "id": "section/1048/line/6/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1048/line/6/msg_text",
+    "ja": "このままじゃ――、",
+    "en": "At this rate—"
+  },
+  {
+    "id": "section/1048/line/60/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1048/line/60/msg_text",
+    "ja": "今のは……",
+    "en": "That was…"
+  },
+  {
+    "id": "section/1048/line/61/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/1048/line/61/msg_text",
+    "ja": "――そこまでよ、悪党",
+    "en": "That’s enough, you villain."
+  },
+  {
+    "id": "section/1048/line/7/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/1048/line/7/msg_text",
+    "ja": "――あら？",
+    "en": "…Oh?"
+  },
+  {
+    "id": "section/1048/line/8/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1048/line/8/msg_text",
+    "ja": "あっ！　依頼人のねーさんか！？",
+    "en": "Ah! You’re the lady who hired me, right?!"
+  },
+  {
+    "id": "section/1048/line/9/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1048/line/9/msg_text",
+    "ja": "ちょうどよかった！\n今、依頼された徽章が奪われそうなんだ！\n後ろのメイドを何とかしてくれ！",
+    "en": "Good timing! I’m about to lose that insignia you asked for! Do something about the maid behind me!"
+  },
+  {
+    "id": "section/1048/scene/24/name",
+    "ja": "対峙",
+    "en": "A Standoff"
+  },
+  {
+    "id": "section/1048/scene/24/route",
+    "ja": "本編：ラムVer.",
+    "en": "Main Story: Ram Version"
+  }
+]

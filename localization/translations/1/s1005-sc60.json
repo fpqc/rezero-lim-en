@@ -1,0 +1,632 @@
+[
+  {
+    "id": "section/1005/line/1/msg_text",
+    "ja": "――ロム爺の仕事を手伝いながら、身を置か\nせてもらうスバル。自らの有用性を証明すべ\nく、はりきって働く。",
+    "en": "Old Man Rom lets Subaru stay in exchange for helping around the shop. Eager to prove he can be useful, Subaru throws himself into the work."
+  },
+  {
+    "id": "section/1005/line/10/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/10/msg_text",
+    "ja": "もっと言葉を選ばんか！\nゴミ溜めはないじゃろ、ゴミ溜めは！",
+    "en": "Mind your choice of words! A dump? Really, a dump?!"
+  },
+  {
+    "id": "section/1005/line/11/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/11/msg_text",
+    "ja": "あー、わりわり、言いすぎた。\nロム爺がいるんだから、\nちゃんとゴミ以外もあったわ",
+    "en": "Ah, sorry, sorry. That was too harsh. Old Man Rom was here, so it wasn’t all garbage."
+  },
+  {
+    "id": "section/1005/line/12/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/12/msg_text",
+    "ja": "そういう意味じゃないわい！\nまったく、お前さんらときたら……",
+    "en": "That’s not what I meant! Good grief, the pair of you…"
+  },
+  {
+    "id": "section/1005/line/13/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/13/msg_text",
+    "ja": "しかし、こうして見ると、このボロ小屋も\nまだまだ捨てたものではないのう",
+    "en": "Still, looking at it now, there’s life in this old shack yet."
+  },
+  {
+    "id": "section/1005/line/14/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/14/msg_text",
+    "ja": "確かにな……ん？\nそれ、アタシが拾ってきた腕輪か？\nなんだよ、磨いたら見違えたじゃねーか！",
+    "en": "Can’t argue there… Hm? Is that the bracelet I picked up? Damn, it looks like a different piece after some polish!"
+  },
+  {
+    "id": "section/1005/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/15/msg_text",
+    "ja": "ああ、俺が昨日ちょっとな。\n見映えがするに越したことはねぇだろ？",
+    "en": "Yeah, I worked on it a little yesterday. Can’t hurt to have it look good, right?"
+  },
+  {
+    "id": "section/1005/line/16/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/16/msg_text",
+    "ja": "どうもお前さんは、\n細かい作業に向いとるのかもしれんの。\nおかげで、売り値に色も付けられそうじゃ",
+    "en": "You might have a knack for fine work. I could ask a bit more for it now."
+  },
+  {
+    "id": "section/1005/line/165/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/165/msg_text",
+    "ja": "ぐぬ……そう言われると、\n返す言葉もありゃあせんが……",
+    "en": "Ngh… Put it that way and I don’t have much of an answer…"
+  },
+  {
+    "id": "section/1005/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/17/msg_text",
+    "ja": "いくつか作業してるうちに、\n磨き方のコツだけはバッチリ身に付けたぜ",
+    "en": "After working on a few things, I’ve definitely gotten the hang of polishing them."
+  },
+  {
+    "id": "section/1005/line/18/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/18/msg_text",
+    "ja": "なるほどなー。\n兄ちゃんも、それなりにやるみてーだな",
+    "en": "I see. You can hold your own after all, big bro."
+  },
+  {
+    "id": "section/1005/line/19/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/19/msg_text",
+    "ja": "どれ、フェルト。\n今日の成果はどんなもんじゃ、見せてみい",
+    "en": "Here, Felt. Let’s see how you did today."
+  },
+  {
+    "id": "section/1005/line/2/msg_text",
+    "ja": "――盗品蔵・夕刻",
+    "en": "The Loot House — Dusk"
+  },
+  {
+    "id": "section/1005/line/20/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/20/msg_text",
+    "ja": "おう、まずまずの収穫だったぜ",
+    "en": "Yep. Not a bad haul."
+  },
+  {
+    "id": "section/1005/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/21/msg_text",
+    "ja": "おおう、次から次へと……。\nよくもまぁ、一人でこんだけくすねて\nくれるもんだな……呆れて感心する",
+    "en": "Whoa, there’s more and more of it… You swiped all this by yourself? I’m appalled and impressed."
+  },
+  {
+    "id": "section/1005/line/22/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/22/msg_text",
+    "ja": "どっちかにしろよ……。\nま、今日は調子のいい方だったからな。\nこんなもんだろ",
+    "en": "Pick one… Anyway, I was on a roll today. Pretty good, right?"
+  },
+  {
+    "id": "section/1005/line/23/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/23/msg_text",
+    "ja": "――あっ、こいつなんてどーだ？\nわりと高値でさばけるんじゃねーかな",
+    "en": "Oh, how about this? Bet this one will fetch a decent price."
+  },
+  {
+    "id": "section/1005/line/24/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/24/msg_text",
+    "ja": "首飾りか……なるほど。\n手間のかかった意匠は悪くないのう",
+    "en": "A necklace, eh…? I see. Nicely worked design."
+  },
+  {
+    "id": "section/1005/line/25/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/25/msg_text",
+    "ja": "だろ？\nこの宝石も値打ちもんっぽいしさ",
+    "en": "Right? That jewel looks like it’s worth something, too."
+  },
+  {
+    "id": "section/1005/line/26/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/26/msg_text",
+    "ja": "どれ、こいつも小僧、\nお前さんに磨いてもらうとするか",
+    "en": "Here, boy. We might as well have you polish this one as well."
+  },
+  {
+    "id": "section/1005/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/27/msg_text",
+    "ja": "おうよ、ピッカピカに磨き上げてやるぜ",
+    "en": "You got it. I’ll have it shining in no time."
+  },
+  {
+    "id": "section/1005/line/28/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/28/msg_text",
+    "ja": "それじゃ、ロム爺、\n他のも適当に見ておいておくれよ",
+    "en": "Well, Old Man Rom, look over the rest whenever you feel like it."
+  },
+  {
+    "id": "section/1005/line/29/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/29/msg_text",
+    "ja": "なんじゃ、もう帰るのか？",
+    "en": "What, you’re leaving already?"
+  },
+  {
+    "id": "section/1005/line/3/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/3/msg_text",
+    "ja": "ほう、ずいぶん頑張ったもんじゃの",
+    "en": "Well, well. You’ve put in quite a bit of work."
+  },
+  {
+    "id": "section/1005/line/30/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/30/msg_text",
+    "ja": "ああ、今日は調子がいいかんな。\nもうひと稼ぎしてくるぜ",
+    "en": "Yeah. I’m on a roll today. Might as well get one more job in."
+  },
+  {
+    "id": "section/1005/line/31/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/31/msg_text",
+    "ja": "じゃーな、兄ちゃん。\nロム爺の世話、任せたぜ",
+    "en": "See ya, big bro. Take good care of Old Man Rom for me."
+  },
+  {
+    "id": "section/1005/line/32/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/32/msg_text",
+    "ja": "まだ世話がいるほど耄碌しとらんわい！\nったく、ジジイを舐めおって……",
+    "en": "I haven’t gone soft in the head enough to need looking after! Honestly, the way you treat an old man…"
+  },
+  {
+    "id": "section/1005/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/33/msg_text",
+    "ja": "……なぁ、ロム爺。\nひとつ聞きたいんだけどさ……",
+    "en": "…Hey, Old Man Rom. There’s something I’ve been meaning to ask you."
+  },
+  {
+    "id": "section/1005/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/34/msg_text",
+    "ja": "フェルトくらいの子が盗みをしてるのは、\nここじゃ普通のことなのか？",
+    "en": "Is it normal around here for kids Felt’s age to steal for a living?"
+  },
+  {
+    "id": "section/1005/line/35/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/35/msg_text",
+    "ja": "……華の王都とはいえ、\n実態は貧民街さえ放置した状態じゃ。\n大して珍しくもないわい",
+    "en": "…For all the royal capital’s splendor, it leaves the slums to fend for themselves. There’s nothing uncommon about it."
+  },
+  {
+    "id": "section/1005/line/36/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/36/msg_text",
+    "ja": "本当なら、似た境遇の子らで\n徒党を組むのがよくある話なんじゃが……\nどうにもフェルトはそれに向かん",
+    "en": "Usually kids in the same situation band together… But Felt’s never been suited to that."
+  },
+  {
+    "id": "section/1005/line/37/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/37/msg_text",
+    "ja": "じゃからこそ、\n儂が守ってやらねばな……",
+    "en": "Which is exactly why I have to look after her…"
+  },
+  {
+    "id": "section/1005/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/38/msg_text",
+    "ja": "ロム爺がそう思ってんなら、\nここで一緒に面倒見てやるってのは\nできねぇのか？　店の稼ぎだってあるだろ？",
+    "en": "If that’s how you feel, couldn’t you have her live here and look after her yourself? You make money from the shop, right?"
+  },
+  {
+    "id": "section/1005/line/39/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/39/msg_text",
+    "ja": "言われんでも、以前はそうしておったわ。\nしかし、二、三年前、\n急にフェルトが飛び出していっての",
+    "en": "I used to do just that, without anyone having to tell me. But two or three years ago, Felt suddenly took off."
+  },
+  {
+    "id": "section/1005/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/4/msg_text",
+    "ja": "どうよ、見違えただろ？\n小汚かった部屋がかろうじて文明人の住処に\n変わったと自負してるぜ！",
+    "en": "So? Hardly recognize it, do you? I’d say I dragged this grimy room just barely over the threshold of civilization!"
+  },
+  {
+    "id": "section/1005/line/40/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/40/msg_text",
+    "ja": "儂は、今でも一緒で構わんと\n思っとるんじゃが……",
+    "en": "I’d still be happy to live together, myself…"
+  },
+  {
+    "id": "section/1005/line/40/option/0/msg_quote",
+    "ja": "ロム爺、\nなんか無神経なこと\nしでかしたんじゃねぇのか？",
+    "en": "Old Man Rom, you didn’t go and do something insensitive, did you?"
+  },
+  {
+    "id": "section/1005/line/40/option/0/msg_quote_subject",
+    "ja": "疑う",
+    "en": "Question him"
+  },
+  {
+    "id": "section/1005/line/40/option/1/msg_quote",
+    "ja": "まぁ、年頃の娘がこんなでかい爺さんと\n一緒に暮らしてたら息も詰まるか……",
+    "en": "Well, I guess a girl her age might feel a little stifled living with a gigantic old man…"
+  },
+  {
+    "id": "section/1005/line/40/option/1/msg_quote_subject",
+    "ja": "同情する",
+    "en": "Sympathize"
+  },
+  {
+    "id": "section/1005/line/41/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/41/msg_text",
+    "ja": "んなことしとらんわ！\n年頃の娘と思って、\n十全に気を使っておったわい",
+    "en": "I did nothing of the sort! I was perfectly considerate of a girl her age."
+  },
+  {
+    "id": "section/1005/line/42/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/42/msg_text",
+    "ja": "まぁ、自立心の強い子じゃからな。\n早く独り立ちしたかったんじゃろう",
+    "en": "Well, she’s fiercely independent. I suppose she wanted to stand on her own two feet as soon as she could."
+  },
+  {
+    "id": "section/1005/line/43/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/43/msg_text",
+    "ja": "元々、ここに収まる性格でもない。\n貧民街にも嫌気が差しとるじゃろうしな",
+    "en": "She was never the sort to be content here. I imagine she’s sick of the slums, too."
+  },
+  {
+    "id": "section/1005/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/44/msg_text",
+    "ja": "貧民街からの脱出、ねえ。\n『ミーティア』の代金は聖金貨二十枚、\nそれだけあっても足りないもんなのか？",
+    "en": "Getting out of the slums, huh. The metia’s worth twenty holy gold coins. Wouldn’t that be enough?"
+  },
+  {
+    "id": "section/1005/line/45/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/45/msg_text",
+    "ja": "いや、それだけあれば、よほど贅沢しない\n限りは当分やっていけるじゃろう",
+    "en": "Aye, that’ll keep her for quite some time, so long as she doesn’t live too lavishly."
+  },
+  {
+    "id": "section/1005/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/46/msg_text",
+    "ja": "そう、なのか？\nだったら、あいつは……",
+    "en": "It… would? Then why’s she…"
+  },
+  {
+    "id": "section/1005/line/47/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/47/msg_text",
+    "ja": "……しかし、フェルトの奴、\nまだ『ミーティア』を換金しておらん",
+    "en": "…Felt still hasn’t sold the metia."
+  },
+  {
+    "id": "section/1005/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/48/msg_text",
+    "ja": "え？　なんでだ？",
+    "en": "Huh? Why not?"
+  },
+  {
+    "id": "section/1005/line/49/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/49/msg_text",
+    "ja": "さてな。フェルトなりに、\n考えがあってのことだと思うが",
+    "en": "Who knows? I imagine Felt has her own reasons."
+  },
+  {
+    "id": "section/1005/line/5/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/5/msg_text",
+    "ja": "お前さん、儂のことを\n何だと思っとるんじゃ……？",
+    "en": "What exactly do you take me for, boy…?"
+  },
+  {
+    "id": "section/1005/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/50/msg_text",
+    "ja": "フェルトの考え……。\nダメだ。さっぱりわからねぇ。\nあいつ何考えてんだ？",
+    "en": "Felt’s reasons… Nope, I haven’t got a clue. What is she thinking?"
+  },
+  {
+    "id": "section/1005/line/51/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/51/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1005/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/52/msg_text",
+    "ja": "――？\nロム爺？　どうかしたか？",
+    "en": "…? Old Man Rom? Something wrong?"
+  },
+  {
+    "id": "section/1005/line/53/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/53/msg_text",
+    "ja": "……一つ、儂からもいいかの？\nお前さんが探していた徽章じゃが",
+    "en": "…May I ask you something, too? About that insignia you were looking for."
+  },
+  {
+    "id": "section/1005/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/54/msg_text",
+    "ja": "ああ、まだ肌身離さず持ってるぜ。\nこいつがどうかしたのか？",
+    "en": "Yeah, I still carry it everywhere. What about it?"
+  },
+  {
+    "id": "section/1005/line/55/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/55/msg_text",
+    "ja": "その徽章、フェルトに\n持たせんようにしてほしいんじゃ",
+    "en": "I’d like you to make sure Felt doesn’t get her hands on it."
+  },
+  {
+    "id": "section/1005/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/56/msg_text",
+    "ja": "フェルトに？\nいや、いいけど、なんで……",
+    "en": "Felt? Sure, but why…?"
+  },
+  {
+    "id": "section/1005/line/57/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1005/line/57/msg_text",
+    "ja": "何でも、じゃ。\nくれぐれも頼んだぞ",
+    "en": "Never mind why. Just make sure of it."
+  },
+  {
+    "id": "section/1005/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/58/msg_text",
+    "ja": "わ、わかった、気を付けるよ……",
+    "en": "O-okay. I’ll be careful…"
+  },
+  {
+    "id": "section/1005/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/59/msg_text",
+    "ja": "（……なんだ、今のロム爺の態度。\n　それと、フェルトの奴もそうだ）",
+    "en": "(…What was that about? I don’t get Old Man Rom, and I don’t get Felt either.)"
+  },
+  {
+    "id": "section/1005/line/6/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/6/msg_text",
+    "ja": "よう、ロム爺！\n今日もひと仕事してきた……って、あれ？",
+    "en": "Hey, Old Man Rom! Got another haul today… Huh?"
+  },
+  {
+    "id": "section/1005/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/60/msg_text",
+    "ja": "（あいつ、まだケータイを持ってるって、\n　いったい何を考えてんだか……）",
+    "en": "(She’s still got the phone. What in the world is she thinking…?)"
+  },
+  {
+    "id": "section/1005/line/7/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/7/msg_text",
+    "ja": "なんだ、やけに片付いてやがる……。\nここ、ロム爺の店じゃねーのか？",
+    "en": "What the hell? It’s all tidy… This is your shop, right, Old Man Rom?"
+  },
+  {
+    "id": "section/1005/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/8/msg_text",
+    "ja": "いやいや、合ってるぜ。\nこれだけ見違えたとあっちゃ、\nお前の反応も当然だとは思うがな！",
+    "en": "Yep, you’re in the right place. Can’t say I blame you for asking after the makeover!"
+  },
+  {
+    "id": "section/1005/line/9/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/9/msg_text",
+    "ja": "おいおい、すげーな、兄ちゃん。\nゴミ溜めじゃなくなってるじゃねーかよ",
+    "en": "Wow, nice work, big bro. It doesn’t even look like a dump anymore."
+  },
+  {
+    "id": "section/1005/scene/60/name",
+    "ja": "新生活[♪]",
+    "en": "A New Life[♪]"
+  },
+  {
+    "id": "section/1005/scene/60/route",
+    "ja": "IFルート：フェルト",
+    "en": "IF Route: Felt"
+  }
+]

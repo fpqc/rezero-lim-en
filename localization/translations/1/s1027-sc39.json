@@ -1,0 +1,412 @@
+[
+  {
+    "id": "section/1027/line/1/msg_text",
+    "ja": "――徽章を取り戻すため、盗品蔵の外でフェ\nルトの到着を待つスバル。暫くすると……",
+    "en": "To get the insignia back, Subaru waits for Felt outside the loot house. A little while later…"
+  },
+  {
+    "id": "section/1027/line/10/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1027/line/10/msg_text",
+    "ja": "――？　どっかで会った？　っても、\nかなり衝撃的な出会い方してねーと\nアタシも暇じゃねーから覚えてねーよ",
+    "en": "…? Have we met? Unless you made a hell of a first impression, I wouldn’t remember. I’ve got things to do."
+  },
+  {
+    "id": "section/1027/line/105/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1027/line/105/msg_text",
+    "ja": "ふむ、確かにこいつは珍しい。\n高値で売れるのは間違いないじゃろう",
+    "en": "Hmm. This certainly is rare. No question it’d sell for a high price."
+  },
+  {
+    "id": "section/1027/line/106/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1027/line/106/msg_text",
+    "ja": "お、おおう！？",
+    "en": "W-whoa?!"
+  },
+  {
+    "id": "section/1027/line/107/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1027/line/107/msg_text",
+    "ja": "うわああっ！\n何の音だよ！　眩しいっつの！",
+    "en": "Aaah! What’s that noise?! That’s bright!"
+  },
+  {
+    "id": "section/1027/line/108/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1027/line/108/msg_text",
+    "ja": "物々交換だぁ？\nアタシは金じゃなきゃ受け取らねーよ",
+    "en": "Barter? If it isn’t money, I’m not taking it."
+  },
+  {
+    "id": "section/1027/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1027/line/11/msg_text",
+    "ja": "衝撃的っちゃあ衝撃的だったが、\nまぁ、そのことは今はいいんだ",
+    "en": "It made an impression, all right, but that doesn’t matter right now."
+  },
+  {
+    "id": "section/1027/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1027/line/12/msg_text",
+    "ja": "それより、お前に話がある。\nお前の盗んだ徽章のことだ。それを、\nできれば俺が買い取りたいって話でな",
+    "en": "I’ve got business with you. It’s about the insignia you stole. I’d like to buy it from you if I can."
+  },
+  {
+    "id": "section/1027/line/13/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1027/line/13/msg_text",
+    "ja": "……へえ、徽章を？\nそういうことならいいぜ。\n話、聞いてやるよ",
+    "en": "…Oh, the insignia? If that’s what you want, sure. I’ll hear you out."
+  },
+  {
+    "id": "section/1027/line/14/msg_text",
+    "ja": "――盗品蔵・夕刻",
+    "en": "The Loot House — Dusk"
+  },
+  {
+    "id": "section/1027/line/15/msg_text",
+    "ja": "――フェルトと店内に入った途端、老人がス\nバルとフェルトの二人にミルクの入ったグラ\nスを出した。",
+    "en": "As soon as Felt and Subaru step inside, the old man pours each of them a glass of milk."
+  },
+  {
+    "id": "section/1027/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1027/line/16/msg_text",
+    "ja": "俺一人だったら、\n水の一杯も出さなかったくせに……",
+    "en": "When it was just me, you wouldn’t even give me a cup of water…"
+  },
+  {
+    "id": "section/1027/line/17/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1027/line/17/msg_text",
+    "ja": "ロム爺がケチくせーのは\n今に始まったことじゃねーから諦めろよ",
+    "en": "Old Man Rom’s always been cheap. Give it up."
+  },
+  {
+    "id": "section/1027/line/18/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1027/line/18/msg_text",
+    "ja": "で、この徽章が欲しいんだろ？\n兄ちゃんはいくら出せんだ？",
+    "en": "So, you want the insignia, right? How much can you offer, big bro?"
+  },
+  {
+    "id": "section/1027/line/18/option/0/msg_quote",
+    "ja": "正直、金はねぇ。\nだが、金に換えられるものがあるんだ！",
+    "en": "Truth is, I don’t have any money. But I’ve got something I can turn into money!"
+  },
+  {
+    "id": "section/1027/line/18/option/0/msg_quote_subject",
+    "ja": "カネはない",
+    "en": "You have no cash"
+  },
+  {
+    "id": "section/1027/line/18/option/1/msg_quote",
+    "ja": "悪いが俺は、栄枯盛衰の一文無しだ。\nなんで、ここは物々交換といこうぜ！",
+    "en": "Sorry, but through thick and thin, I’m penniless. So let’s barter!"
+  },
+  {
+    "id": "section/1027/line/18/option/1/msg_quote_subject",
+    "ja": "モノはある",
+    "en": "You have something to trade"
+  },
+  {
+    "id": "section/1027/line/19/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1027/line/19/msg_text",
+    "ja": "ああ？\nそりゃ、どーいうことだよ？",
+    "en": "Huh? What’s that supposed to mean?"
+  },
+  {
+    "id": "section/1027/line/2/msg_text",
+    "ja": "――盗品蔵の前・夕刻",
+    "en": "Outside the Loot House — Dusk"
+  },
+  {
+    "id": "section/1027/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1027/line/20/msg_text",
+    "ja": "まぁ待て、まぁ待て、\nちょっと待てって",
+    "en": "Now wait, wait, just wait a second."
+  },
+  {
+    "id": "section/1027/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1027/line/21/msg_text",
+    "ja": "ここに取り出しましたるは、\n万物の時間を凍結させる魔器。\n『ケータイ』だ！",
+    "en": "Allow me to present a magical device that can freeze time for absolutely anything. Behold… the cell phone!"
+  },
+  {
+    "id": "section/1027/line/22/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1027/line/22/msg_text",
+    "ja": "なんだそりゃ……？",
+    "en": "What the hell’s that…?"
+  },
+  {
+    "id": "section/1027/line/23/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1027/line/23/msg_text",
+    "ja": "万物の時間……。\nまた妙なことを言い出しおったの",
+    "en": "Time for absolutely anything, eh? There you go talking nonsense again."
+  },
+  {
+    "id": "section/1027/line/23/option/0/msg_quote",
+    "ja": "食らえ！秒間9発連続撮影！",
+    "en": "Take this! Nine photos a second in burst mode!"
+  },
+  {
+    "id": "section/1027/line/23/option/0/msg_quote_subject",
+    "ja": "意表を突く",
+    "en": "Catch them off guard"
+  },
+  {
+    "id": "section/1027/line/23/option/1/msg_quote",
+    "ja": "あんたらの時間を切り取ってやるから、\nさあ、ご覧あれ！　はい、チーズ！",
+    "en": "I’m gonna take a slice out of your time. Behold! Say “cheese!”"
+  },
+  {
+    "id": "section/1027/line/23/option/1/msg_quote_subject",
+    "ja": "予告する",
+    "en": "Tell them what you’ll do"
+  },
+  {
+    "id": "section/1027/line/24/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1027/line/24/msg_text",
+    "ja": "な、なんだよ今の！\n怪しい真似しやがって！",
+    "en": "Wh-what was that?! Quit doing creepy stuff!"
+  },
+  {
+    "id": "section/1027/line/25/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1027/line/25/msg_text",
+    "ja": "貴様、儂を殺す気か！\nジジイをなめるでないぞ！",
+    "en": "Are you trying to kill me, you brat?! Don’t underestimate an old man!"
+  },
+  {
+    "id": "section/1027/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1027/line/26/msg_text",
+    "ja": "悪い悪い、驚かせすぎた。\n害はねぇから、落ち着いて深呼吸して\n軽く踊ってからこれ見てみろって",
+    "en": "Sorry, sorry. That was a bit much. It’s harmless, so calm down, take a deep breath, do a little dance, and look at this."
+  },
+  {
+    "id": "section/1027/line/27/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1027/line/27/msg_text",
+    "ja": "これは……儂とフェルトの顔、じゃな。\nどういう手品なんじゃ？",
+    "en": "Those are… my face and Felt’s. What kind of trick is this?"
+  },
+  {
+    "id": "section/1027/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1027/line/28/msg_text",
+    "ja": "言ったろ？\nこの道具であんたらの時間を切り取って、\nこの中に閉じ込めたってわけさ",
+    "en": "Like I said, I used this thing to cut out a piece of your time and trap it inside here."
+  },
+  {
+    "id": "section/1027/line/29/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1027/line/29/msg_text",
+    "ja": "初めて見るが……これが噂に聞く、\n『ミーティア』というやつかの",
+    "en": "Never seen one before… but is this what they call a metia?"
+  },
+  {
+    "id": "section/1027/line/29/option/0/msg_quote",
+    "ja": "……『ミーティア』？\nこれ、そう呼ばれてんのか？",
+    "en": "…A metia? Is that what people call this thing?"
+  },
+  {
+    "id": "section/1027/line/29/option/0/msg_quote_subject",
+    "ja": "確認する",
+    "en": "Confirm the name"
+  },
+  {
+    "id": "section/1027/line/29/option/1/msg_quote",
+    "ja": "噂に！　そう、それ！\nどうだ、いい値が付くんじゃねぇか？",
+    "en": "You’ve heard of it! Yeah, exactly! So, think it’ll fetch a good price?"
+  },
+  {
+    "id": "section/1027/line/29/option/1/msg_quote_subject",
+    "ja": "流れに乗る",
+    "en": "Play along"
+  },
+  {
+    "id": "section/1027/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1027/line/3/msg_text",
+    "ja": "やれやれ、日が暮れちまうな。\nフェルトの奴はまだなのか？\nいい加減、きてくれねぇと――、",
+    "en": "Man, the sun’s going down. Where the hell is Felt? She’d better show up soon or—"
+  },
+  {
+    "id": "section/1027/line/30/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1027/line/30/msg_text",
+    "ja": "儂も詳しくは知らんが\nおいそれとは拝めぬ貴重な品じゃ",
+    "en": "I don’t know much about them myself, but they’re precious. You don’t come across one every day."
+  },
+  {
+    "id": "section/1027/line/31/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1027/line/31/msg_text",
+    "ja": "ロム爺、『ミーティア』って、あの？",
+    "en": "Old Man Rom, you mean one of THOSE metia?"
+  },
+  {
+    "id": "section/1027/line/32/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1027/line/32/msg_text",
+    "ja": "うむ、魔法使いではない――\nゲートが開いていないものでも、\n魔法を使えるようにできる道具じゃ",
+    "en": "Aye. It’s a device that lets people use magic even if they aren’t mages, even if their Gate isn’t open."
+  },
+  {
+    "id": "section/1027/line/4/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/1027/line/4/msg_text",
+    "ja": "兄ちゃん、こんなとこで何やってんだ？",
+    "en": "Hey, big bro. What’re you doing out here?"
+  },
+  {
+    "id": "section/1027/line/5/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1027/line/5/msg_text",
+    "ja": "そんなとこいられっと邪魔なんだけど",
+    "en": "You’re in the way, standing there."
+  },
+  {
+    "id": "section/1027/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1027/line/6/msg_text",
+    "ja": "フェルト！",
+    "en": "Felt!"
+  },
+  {
+    "id": "section/1027/line/7/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1027/line/7/msg_text",
+    "ja": "ああ？　誰だよ。\nアタシのこと、知ってんのか？",
+    "en": "Huh? Who are you? You know me or something?"
+  },
+  {
+    "id": "section/1027/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1027/line/8/msg_text",
+    "ja": "知ってるも何も、お前を待ってたんだ！",
+    "en": "Know you? I’ve been waiting for you!"
+  },
+  {
+    "id": "section/1027/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1027/line/9/msg_text",
+    "ja": "って言うか、お前ってばひょっとして、\n俺のこと覚えてないか？",
+    "en": "Come to think of it, you don’t happen to remember me, do you?"
+  },
+  {
+    "id": "section/1027/scene/39/name",
+    "ja": "異世界deプレゼン",
+    "en": "A Sales Pitch in Another World"
+  },
+  {
+    "id": "section/1027/scene/39/route",
+    "ja": "本編：ミミVer.",
+    "en": "Main Story: Mimi Version"
+  }
+]

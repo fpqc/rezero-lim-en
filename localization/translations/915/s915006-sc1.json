@@ -1,0 +1,907 @@
+[
+  {
+    "id": "section/915006/line/1/msg_text",
+    "ja": "――甘味の祭典に強い思いを持っていたチュ\nロにスバルはケガをさせてしまった。彼女の\n決意を聞いたスバルは……",
+    "en": "The Sweets Festival means everything to Churo, but Subaru has accidentally hurt her. When he hears what drives her, he makes a decision of his own."
+  },
+  {
+    "id": "section/915006/line/10/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/915006/line/10/msg_text",
+    "ja": "そこまでご自分のことを\n悪く言われなくても……",
+    "en": "You needn't be so hard on yourself..."
+  },
+  {
+    "id": "section/915006/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/11/msg_text",
+    "ja": "自分の作ったもんに満足できないくらい、\n真剣にやってたってことだ。\n未遂に終わったんだし、あんま気にすんなよ",
+    "en": "You took it seriously enough to be dissatisfied with your own work. You didn't actually throw it away, so try not to beat yourself up over it."
+  },
+  {
+    "id": "section/915006/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/12/msg_text",
+    "ja": "チュロさんも、甘味の祭典に向けて\n店出してたんだろ？",
+    "en": "You set up this stall to get ready for the Sweets Festival, right, Churo?"
+  },
+  {
+    "id": "section/915006/line/13/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/13/msg_text",
+    "ja": "祭典――",
+    "en": "The festival..."
+  },
+  {
+    "id": "section/915006/line/14/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/14/msg_text",
+    "ja": "そうです、祭典です！\nこんなところで休んでいる暇はありません！",
+    "en": "Right, the festival! I haven't time to sit around resting!"
+  },
+  {
+    "id": "section/915006/line/15/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/915006/line/15/msg_text",
+    "ja": "待ってください。\n治癒魔法をかけたとはいえ、\nすぐに動いては",
+    "en": "Wait, please! Even with healing magic, if you move it this soon..."
+  },
+  {
+    "id": "section/915006/line/16/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/16/msg_text",
+    "ja": "――痛ッ！",
+    "en": "Ow!"
+  },
+  {
+    "id": "section/915006/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/17/msg_text",
+    "ja": "無茶すんなって！\n傷が治るまで安静にしてようぜ",
+    "en": "Don't overdo it! Take it easy till it heals."
+  },
+  {
+    "id": "section/915006/line/18/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/18/msg_text",
+    "ja": "だ、大丈夫です……！\n心配……ありません……！",
+    "en": "I-I'm fine... There's nothing... to worry about...!"
+  },
+  {
+    "id": "section/915006/line/19/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/19/msg_text",
+    "ja": "もっと、もっとうまく作らないと……\n絶対に、優勝しなきゃいけないんだから……？",
+    "en": "I've got to make them better, so much better... I have to win. I just have to..."
+  },
+  {
+    "id": "section/915006/line/2/msg_text",
+    "ja": "――チュロの屋台・昼",
+    "en": "Churo's stall, daytime"
+  },
+  {
+    "id": "section/915006/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/20/msg_text",
+    "ja": "でも、さすがにその腕じゃ――",
+    "en": "But with your arm like that..."
+  },
+  {
+    "id": "section/915006/line/21/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/21/msg_text",
+    "ja": "――この腕で、やらないといけないんです！\nこうやって、しっかり生地を持って……",
+    "en": "This is the only arm I've got! I just have to get a good hold on the dough like this..."
+  },
+  {
+    "id": "section/915006/line/22/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/22/msg_text",
+    "ja": "い、いたぁっ――",
+    "en": "O-ow!"
+  },
+  {
+    "id": "section/915006/line/23/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/23/msg_text",
+    "ja": "あ、あ……また落としちゃった。\nどうして……作らないといけないのに",
+    "en": "Oh, oh no... I dropped it again. Why...? I have to make these..."
+  },
+  {
+    "id": "section/915006/line/24/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/24/msg_text",
+    "ja": "祭典まで、あと3日しかないのに……\nうぅ……ぐすっ……",
+    "en": "There are only three days till the festival... Oh... Sniff..."
+  },
+  {
+    "id": "section/915006/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/25/msg_text",
+    "ja": "どうして……どうしてそんな頑張るんだよ",
+    "en": "Why...? Why are you pushing yourself this hard?"
+  },
+  {
+    "id": "section/915006/line/26/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/26/msg_text",
+    "ja": "祭典で、優勝しないといけないからです",
+    "en": "Because I have to win the festival."
+  },
+  {
+    "id": "section/915006/line/27/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/915006/line/27/msg_text",
+    "ja": "祭典は毎年開かれていると聞きました。\n来年ではダメなんですか？",
+    "en": "I heard they hold the festival every year. Couldn't you enter next year?"
+  },
+  {
+    "id": "section/915006/line/28/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/28/msg_text",
+    "ja": "来年なんて……そんなお金ありません",
+    "en": "Next year...? I can't afford that."
+  },
+  {
+    "id": "section/915006/line/29/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/29/msg_text",
+    "ja": "参加するのにもお金が必要で、かき集めた\nお金でようやく出場できそうなんです",
+    "en": "Just entering costs money. I scraped together every coin I could and finally have enough to compete."
+  },
+  {
+    "id": "section/915006/line/3/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/915006/line/3/msg_text",
+    "ja": "治癒魔法をかけました。\n腕をひどく捻ってしまったみたいですね",
+    "en": "I've cast healing magic on it. It looks like you twisted your arm rather badly."
+  },
+  {
+    "id": "section/915006/line/30/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/30/msg_text",
+    "ja": "わたしには、今回しかないんです……！",
+    "en": "This is my one chance...!"
+  },
+  {
+    "id": "section/915006/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/31/msg_text",
+    "ja": "今年しか出られないのに、それで\n優勝までしなきゃなんないのか？",
+    "en": "You've only got this year, and you have to win on your only try?"
+  },
+  {
+    "id": "section/915006/line/32/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/32/msg_text",
+    "ja": "優勝しないといけないんです！",
+    "en": "I have to win!"
+  },
+  {
+    "id": "section/915006/line/33/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/33/msg_text",
+    "ja": "だって、だって――\nお父さんと約束したんだもん！",
+    "en": "Because... Because I promised Dad!"
+  },
+  {
+    "id": "section/915006/line/34/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/34/msg_text",
+    "ja": "優勝したら、\nお家に帰ってきてくれるって――！",
+    "en": "He said if I came in first he'd come home!"
+  },
+  {
+    "id": "section/915006/line/35/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/35/msg_text",
+    "ja": "――お父さんは、すごい甘味職人でした",
+    "en": "Dad was a wonderful confectioner."
+  },
+  {
+    "id": "section/915006/line/36/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/36/msg_text",
+    "ja": "わたしにお菓子作りを教えてくれた、\nとっても優しいお父さんだったんです",
+    "en": "He taught me how to make sweets. He was such a kind father."
+  },
+  {
+    "id": "section/915006/line/37/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/37/msg_text",
+    "ja": "食べた人が感動して泣いちゃうくらい\nおいしいお菓子を作ってたんですよ",
+    "en": "His sweets were so good, people would cry when they tasted them."
+  },
+  {
+    "id": "section/915006/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/38/msg_text",
+    "ja": "その親父さんが、\n家を出ていっちまったのか",
+    "en": "And your dad walked out on you?"
+  },
+  {
+    "id": "section/915006/line/38016/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/915006/line/38016/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/915006/line/39/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/39/msg_text",
+    "ja": "……はい。\nお父さんとは、もう5年も会えていません",
+    "en": "Yes. I haven't seen him in five years."
+  },
+  {
+    "id": "section/915006/line/4/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/4/msg_text",
+    "ja": "……ありがとうございます。\n痛みもだいぶ引いてきました",
+    "en": "Thank you. The pain has already eased quite a bit."
+  },
+  {
+    "id": "section/915006/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/40/msg_text",
+    "ja": "親父さんと5年も……。\n親父さんは何やってるんだよ",
+    "en": "Five years without seeing your dad... What's he doing now?"
+  },
+  {
+    "id": "section/915006/line/41/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/41/msg_text",
+    "ja": "わかりません……。\n家を出ていって、それっきりで……",
+    "en": "I don't know... He left home and that was the last I heard of him."
+  },
+  {
+    "id": "section/915006/line/42/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/42/msg_text",
+    "ja": "きっと、わたしがお菓子作りが下手で、\n嫌になっちゃったんだと思います",
+    "en": "I'm sure I was so bad at making sweets that he got tired of me."
+  },
+  {
+    "id": "section/915006/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/43/msg_text",
+    "ja": "そんなことで家を出ていくか……？",
+    "en": "Would someone leave home over a thing like that...?"
+  },
+  {
+    "id": "section/915006/line/43125/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/915006/line/43125/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/915006/line/44/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/44/msg_text",
+    "ja": "でも、約束してくれたんです！\nわたしが一番の甘味職人になったら、\n戻ってきてくれるって……！",
+    "en": "But he promised! He said if I became the best confectioner, he'd come back!"
+  },
+  {
+    "id": "section/915006/line/45/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/915006/line/45/msg_text",
+    "ja": "……それで、チュロさんは甘味の祭典に",
+    "en": "So that's why you entered the Sweets Festival..."
+  },
+  {
+    "id": "section/915006/line/46/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/46/msg_text",
+    "ja": "だから、優勝しないといけないんです。\nどんなに腕が痛くっても……",
+    "en": "That's why I have to win, no matter how much my arm hurts."
+  },
+  {
+    "id": "section/915006/line/47/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/47/msg_text",
+    "ja": "――もう一度、お父さんに会いたいから",
+    "en": "I want to see my dad one more time."
+  },
+  {
+    "id": "section/915006/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/48/msg_text",
+    "ja": "チュロさんは、優勝するために今まで\n頑張ってきたんだよな",
+    "en": "You've been working this whole time so you can win, haven't you?"
+  },
+  {
+    "id": "section/915006/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/49/msg_text",
+    "ja": "俺も家族に会えない状況だから、\nチュロさんの気持ちはわかるよ",
+    "en": "I can't see my family either. I know how you feel."
+  },
+  {
+    "id": "section/915006/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/5/msg_text",
+    "ja": "本当に悪かった。\nまさかぶつかった拍子に\n捻挫させちまうなんて",
+    "en": "I'm really sorry. I didn't think bumping into you would leave you with a sprain."
+  },
+  {
+    "id": "section/915006/line/50/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/50/msg_text",
+    "ja": "お客さん……",
+    "en": "Sir..."
+  },
+  {
+    "id": "section/915006/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/51/msg_text",
+    "ja": "まぁ、俺が腕をケガさせちまったのもあるし\nここは一つ――",
+    "en": "Well, I'm the one who hurt your arm in the first place, so..."
+  },
+  {
+    "id": "section/915006/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/52/msg_text",
+    "ja": "――俺が手伝うよ",
+    "en": "I'll help you."
+  },
+  {
+    "id": "section/915006/line/53/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/53/msg_text",
+    "ja": "……え？",
+    "en": "Huh...?"
+  },
+  {
+    "id": "section/915006/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/54/msg_text",
+    "ja": "――俺がチュロさんの右腕になる",
+    "en": "I'll be your right hand, Churo."
+  },
+  {
+    "id": "section/915006/line/55/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/55/msg_text",
+    "ja": "それは……",
+    "en": "But..."
+  },
+  {
+    "id": "section/915006/line/56/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/915006/line/56/msg_text",
+    "ja": "――バルス。\n気持ちはわかるけれど、\n安請け合いはどうかと思うわ",
+    "en": "Barusu. I understand how you feel, but you shouldn't make promises in haste."
+  },
+  {
+    "id": "section/915006/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/57/msg_text",
+    "ja": "安請け合いじゃねぇよ。\n確かにケガさせちまったのもあるけど",
+    "en": "I'm not. Sure, I hurt her arm..."
+  },
+  {
+    "id": "section/915006/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/58/msg_text",
+    "ja": "それ以上に、\n俺が手伝いたいと思ったんだよ",
+    "en": "...but more than that, I want to help her."
+  },
+  {
+    "id": "section/915006/line/58362/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/58362/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/915006/line/59/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/915006/line/59/msg_text",
+    "ja": "……馬鹿ね",
+    "en": "Fool."
+  },
+  {
+    "id": "section/915006/line/6/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/915006/line/6/msg_text",
+    "ja": "バルスが申し訳ないことをしたわね",
+    "en": "I apologize for what Barusu did."
+  },
+  {
+    "id": "section/915006/line/60/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/60/msg_text",
+    "ja": "だ、ダメです！\nそ、そんなこと……してもらうわけには\nいきません！",
+    "en": "N-no! I couldn't possibly ask you to do something like that for me!"
+  },
+  {
+    "id": "section/915006/line/61/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/61/msg_text",
+    "ja": "だってこれは、\nわたしが頑張らなきゃいけないことで――",
+    "en": "This is something I have to work for myself..."
+  },
+  {
+    "id": "section/915006/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/62/msg_text",
+    "ja": "だったら、頑張るチュロさんを俺が支えるよ",
+    "en": "You do the work. I'll be there to back you up."
+  },
+  {
+    "id": "section/915006/line/63/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/915006/line/63/msg_text",
+    "ja": "でしたら、\nレムにもお力にならせてもらえませんか？",
+    "en": "In that case, may Rem help as well?"
+  },
+  {
+    "id": "section/915006/line/64/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/64/msg_text",
+    "ja": "え？　えええええ！？\nそんな申し訳ないこと――",
+    "en": "Huh? Whaaaat?! I couldn't put you to that much trouble!"
+  },
+  {
+    "id": "section/915006/line/65/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/915006/line/65/msg_text",
+    "ja": "腕の具合も見たいですし、\n毎日料理はしていますから、\n甘味作りのお役に立てると思います！",
+    "en": "I'd like to keep an eye on your arm. And I cook every day, so I ought to be able to help you make sweets!"
+  },
+  {
+    "id": "section/915006/line/66/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/66/msg_text",
+    "ja": "でも……わたしは……",
+    "en": "But... I..."
+  },
+  {
+    "id": "section/915006/line/67/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/915006/line/67/msg_text",
+    "ja": "諦めなさい。\nこうなったらバルスはしつこいし、\n可愛いレムも動かないわよ",
+    "en": "You might as well give in. Once Barusu gets like this, he's relentless, and dear Rem won't budge either."
+  },
+  {
+    "id": "section/915006/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/68/msg_text",
+    "ja": "――頼む。\n俺たちに、協力させてくれ",
+    "en": "Please. Let us help you."
+  },
+  {
+    "id": "section/915006/line/69/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/69/msg_text",
+    "ja": "……お客さん",
+    "en": "Sir..."
+  },
+  {
+    "id": "section/915006/line/7/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/7/msg_text",
+    "ja": "いえ、きっとこれは、甘味を捨てようとした\nわたしに罰が下ったんです",
+    "en": "Oh, no. I'm sure it's my punishment for trying to throw away a sweet."
+  },
+  {
+    "id": "section/915006/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/70/msg_text",
+    "ja": "俺はナツキ・スバルだ\n一緒に店を盛り上げるんだから、\nこれからは同僚だろ？",
+    "en": "I'm Subaru Natsuki. If we're going to make this place a success together, we're coworkers now, right?"
+  },
+  {
+    "id": "section/915006/line/71/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/915006/line/71/msg_text",
+    "ja": "レムです。\n精一杯頑張りますので\nよろしくお願いします！",
+    "en": "And I'm Rem. I'll do my very best. I'm looking forward to working with you!"
+  },
+  {
+    "id": "section/915006/line/72/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/72/msg_text",
+    "ja": "本当に、いいんですか？\nわたしのためになんか……",
+    "en": "Are you really sure? Doing all this for me..."
+  },
+  {
+    "id": "section/915006/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/73/msg_text",
+    "ja": "ああ、優勝してお父さんに\n会いたいってんなら、\n俺たちが引き合わせてやる！",
+    "en": "Yeah. If you want to win and see your dad, we'll get you two back together!"
+  },
+  {
+    "id": "section/915006/line/74/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/915006/line/74/msg_text",
+    "ja": "はい！\n一緒に頑張りましょう！",
+    "en": "Yes! Let's do our best together!"
+  },
+  {
+    "id": "section/915006/line/75/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/75/msg_text",
+    "ja": "スバルさん……レムさん……。\nはい、はい……！\nありがとう、ございます！",
+    "en": "Subaru... Rem... Yes! Yes...! Thank you... so much!"
+  },
+  {
+    "id": "section/915006/line/76/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/76/msg_text",
+    "ja": "改めまして、\nわたしは甘味職人のチュロといいます。\nそのままチュロと呼んでください！",
+    "en": "Let me introduce myself properly. I'm Churo the confectioner. Please, just call me Churo!"
+  },
+  {
+    "id": "section/915006/line/77/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/77/msg_text",
+    "ja": "その、ご迷惑をお掛けするかも\nしれませんが、よろしくお願いします！",
+    "en": "Um, I might be a bit of trouble, but I look forward to working with you!"
+  },
+  {
+    "id": "section/915006/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/78/msg_text",
+    "ja": "ああ！　よろしくな、チュロ！",
+    "en": "Yeah! Looking forward to it, Churo!"
+  },
+  {
+    "id": "section/915006/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/79/msg_text",
+    "ja": "ところでなんだが、\n姉様も一緒に手伝ってくれないか？",
+    "en": "Hey, while we're at it, Sister, wouldn't you lend a hand too?"
+  },
+  {
+    "id": "section/915006/line/8/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/8/msg_text",
+    "ja": "甘味を捨てるなんて、甘味職人として\nあってはならないことをしてしまいました",
+    "en": "Throwing away a sweet is something no confectioner should ever do."
+  },
+  {
+    "id": "section/915006/line/80/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/915006/line/80/msg_text",
+    "ja": "可愛いレムが頑張るのなら、\nラムが一人で帰るわけにはいかないわ",
+    "en": "If dear Rem is working so hard, Ram can hardly go home by herself."
+  },
+  {
+    "id": "section/915006/line/80222/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/80222/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/915006/line/81/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/915006/line/81/msg_text",
+    "ja": "ただし、いつもいるとは思わないことね。\nラムはここでやることができたから",
+    "en": "But don't assume I'll be here all the time. I have something to do while I'm here."
+  },
+  {
+    "id": "section/915006/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/82/msg_text",
+    "ja": "やることって？",
+    "en": "Something to do?"
+  },
+  {
+    "id": "section/915006/line/83/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/915006/line/83/msg_text",
+    "ja": "バルスには関係のないことよ",
+    "en": "That's none of Barusu's business."
+  },
+  {
+    "id": "section/915006/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/84/msg_text",
+    "ja": "なんだよ、気になるじゃねぇか。\nまぁ、何はともあれ――",
+    "en": "Come on, now I want to know. Well, whatever it is..."
+  },
+  {
+    "id": "section/915006/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/915006/line/85/msg_text",
+    "ja": "改めて――甘味の祭典、優勝獲りにいくぞ！",
+    "en": "All right, then! Let's go win the Sweets Festival!"
+  },
+  {
+    "id": "section/915006/line/86/msg_character",
+    "ja": "チュロ&レム",
+    "en": "Churo & Rem"
+  },
+  {
+    "id": "section/915006/line/86/msg_text",
+    "ja": "はい！",
+    "en": "Yes!"
+  },
+  {
+    "id": "section/915006/line/9/msg_character",
+    "ja": "チュロ",
+    "en": "Churo"
+  },
+  {
+    "id": "section/915006/line/9/msg_text",
+    "ja": "……わたしは、腐ったリンガです",
+    "en": "I'm a rotten appa."
+  },
+  {
+    "id": "section/915006/name",
+    "ja": "第3話　甘味職人の右腕",
+    "en": "Episode 3 · A Confectioner's Right Hand"
+  },
+  {
+    "id": "section/915006/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/915006/summary",
+    "ja": "第3話　甘味職人の右腕",
+    "en": "Episode 3 · A Confectioner's Right Hand"
+  }
+]

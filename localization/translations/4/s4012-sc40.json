@@ -1,0 +1,982 @@
+[
+  {
+    "id": "section/4012/line/1/msg_text",
+    "ja": "――二日後、ロズワール邸を離れ、王都に到\n着したスバル。スバルはエミリアと、王都で\n世話になった関係者を訪ねて回ることに。",
+    "en": "—Two days later, Subaru reached the capital after leaving Roswaal Manor. He and Emilia set out to visit the people who'd helped him there."
+  },
+  {
+    "id": "section/4012/line/10/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/10/msg_text",
+    "ja": "村ででーとしたときは\nあんなに繋ぎたがってたのに？",
+    "en": "You were so eager to hold hands on our date in the village, though."
+  },
+  {
+    "id": "section/4012/line/10465/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/10465/msg_text",
+    "ja": "ぬぐぐぐぐぐぐぐぐ……",
+    "en": "Ngggggh..."
+  },
+  {
+    "id": "section/4012/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/11/msg_text",
+    "ja": "あのときは心と体の準備が万端だったけど、\n今はできてないの！\n手汗すごいの！",
+    "en": "I was physically and mentally prepared then! I'm not now! My palms are practically dripping!"
+  },
+  {
+    "id": "section/4012/line/12/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/4012/line/12/msg_text",
+    "ja": "――おう、そこの二人",
+    "en": "—Hey, you two."
+  },
+  {
+    "id": "section/4012/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/14/msg_text",
+    "ja": "往来で女の子と堂々と手を繋いで歩くとか！\nこれぞ男児の本懐！",
+    "en": "Holding a girl's hand right out in the open, walking down a busy street! A boy's dream come true!"
+  },
+  {
+    "id": "section/4012/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/15/msg_text",
+    "ja": "でも手汗ヤッバいから\nエミリアたん不快な思いしてない！？",
+    "en": "But my hand is so sweaty! It's not grossing you out, is it, Emilia-tan?!"
+  },
+  {
+    "id": "section/4012/line/16/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/16/msg_text",
+    "ja": "えっと、よくわからないんだけど",
+    "en": "Um, I don't really follow, but..."
+  },
+  {
+    "id": "section/4012/line/17/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/17/msg_text",
+    "ja": "勝手にどこかいっちゃダメだからね",
+    "en": "Don't go running off on your own, okay?"
+  },
+  {
+    "id": "section/4012/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/18/msg_text",
+    "ja": "子ども扱い！？",
+    "en": "You're treating me like a kid?!"
+  },
+  {
+    "id": "section/4012/line/19/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/4012/line/19/msg_text",
+    "ja": "――おう、そこの二人",
+    "en": "—Hey, you two."
+  },
+  {
+    "id": "section/4012/line/2/msg_text",
+    "ja": "――王都の大通り・昼",
+    "en": "—The capital's main street, daytime"
+  },
+  {
+    "id": "section/4012/line/20/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4012/line/20/msg_text",
+    "ja": "いい加減、人の店の前でいちゃつくのは\nその辺にしとけや。\n客が寄り付かなくなんだろうが",
+    "en": "Enough flirting in front of my shop. You're scaring away my customers."
+  },
+  {
+    "id": "section/4012/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/21/msg_text",
+    "ja": "おいおい、果物屋のおっちゃん",
+    "en": "Hey, come on, old man."
+  },
+  {
+    "id": "section/4012/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/22/msg_text",
+    "ja": "そんなこと言って、\n俺のこと覚えてねぇのかよ",
+    "en": "You really don't remember me?"
+  },
+  {
+    "id": "section/4012/line/22/option/0/msg_quote",
+    "ja": "せっかく約束を果たそうってきたのに\nつれねぇな",
+    "en": "I came all this way to keep my promise, and that's the welcome I get?"
+  },
+  {
+    "id": "section/4012/line/22/option/0/msg_quote_subject",
+    "ja": "残念だ",
+    "en": "Show your disappointment"
+  },
+  {
+    "id": "section/4012/line/22/option/1/msg_quote",
+    "ja": "ほら、俺の顔に覚えはねぇか？\nこの目つき",
+    "en": "Come on, doesn't this face ring a bell? Look at these eyes."
+  },
+  {
+    "id": "section/4012/line/22/option/1/msg_quote_subject",
+    "ja": "思い出して",
+    "en": "Jog his memory"
+  },
+  {
+    "id": "section/4012/line/23/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4012/line/23/msg_text",
+    "ja": "――？\nああ、あの無一文の小僧か",
+    "en": "—Hm? Oh, the kid without a coin to his name."
+  },
+  {
+    "id": "section/4012/line/24/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4012/line/24/msg_text",
+    "ja": "俺にわざわざ会いにきたってのか？",
+    "en": "You came all this way to see me?"
+  },
+  {
+    "id": "section/4012/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/25/msg_text",
+    "ja": "まあな。世話になった連中に\n礼を言って回ろうと思ってさ",
+    "en": "Pretty much. I wanted to go around thanking everyone who helped me out."
+  },
+  {
+    "id": "section/4012/line/26/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4012/line/26/msg_text",
+    "ja": "へっ、世話なんざしてねえけどよ",
+    "en": "Heh. I didn't do anything for you."
+  },
+  {
+    "id": "section/4012/line/27/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4012/line/27/msg_text",
+    "ja": "義理堅く買物にきたってのは\nありがてえがな",
+    "en": "But I appreciate you keeping your word and buying something."
+  },
+  {
+    "id": "section/4012/line/28/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4012/line/28/msg_text",
+    "ja": "ほれ、約束のリンガだ",
+    "en": "Here. The appas I promised you."
+  },
+  {
+    "id": "section/4012/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/29/msg_text",
+    "ja": "果物屋のおっちゃんは、これでよしと",
+    "en": "That takes care of the fruit seller."
+  },
+  {
+    "id": "section/4012/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/3/msg_text",
+    "ja": "あのさ、エミリアたん\n色々と複雑なんだけど………",
+    "en": "Hey, Emilia-tan. I've got some mixed feelings about this..."
+  },
+  {
+    "id": "section/4012/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/30/msg_text",
+    "ja": "次は……フェルトとロム爺だな",
+    "en": "Next up... Felt and Old Man Rom."
+  },
+  {
+    "id": "section/4012/line/31/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/31/msg_text",
+    "ja": "あの二人、最初はお咎めなしってことで\n話はまとまったんだけど……",
+    "en": "At first we'd all agreed to let them go without any punishment..."
+  },
+  {
+    "id": "section/4012/line/32/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/32/msg_text",
+    "ja": "ラインハルトが急に顔色を変えて\n女の子を連れていっちゃって",
+    "en": "Then Reinhard's expression changed all of a sudden, and he took the girl away."
+  },
+  {
+    "id": "section/4012/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/33/msg_text",
+    "ja": "それだけ聞くと誘拐犯か\n拉致監禁魔なんだけど……",
+    "en": "If that's all you tell me, he sounds like a kidnapper who locks people up in his basement..."
+  },
+  {
+    "id": "section/4012/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/34/msg_text",
+    "ja": "クソ、イケメンは得だよなぁ、まったく",
+    "en": "Damn. You get away with anything when you're good-looking, huh?"
+  },
+  {
+    "id": "section/4012/line/35/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/35/msg_text",
+    "ja": "ラインハルトと連絡を取るなら\n貴族街の手前にある衛兵の詰め所に\nいくのがいいと思うの",
+    "en": "If you want to get in touch with Reinhard, I think we should go to the guard post just before the nobles' district."
+  },
+  {
+    "id": "section/4012/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/36/msg_text",
+    "ja": "そっか。\nところでさ、エミリアたん。\nちょっといい？",
+    "en": "Got it. By the way, Emilia-tan, could I ask you something?"
+  },
+  {
+    "id": "section/4012/line/36/option/0/msg_quote",
+    "ja": "明日からあるっていう\n王選の話なんだけど……",
+    "en": "About the Royal Selection that's supposed to start tomorrow..."
+  },
+  {
+    "id": "section/4012/line/36/option/0/msg_quote_subject",
+    "ja": "王選について",
+    "en": "Ask about the Royal Selection"
+  },
+  {
+    "id": "section/4012/line/36/option/1/msg_quote",
+    "ja": "さっき果物屋のおっちゃんからは\nリンガ10個買ったはずだけど",
+    "en": "I'm pretty sure I bought ten appas from the fruit seller just now..."
+  },
+  {
+    "id": "section/4012/line/36/option/1/msg_quote_subject",
+    "ja": "リンガについて",
+    "en": "Ask about the appas"
+  },
+  {
+    "id": "section/4012/line/37/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/37/msg_text",
+    "ja": "スバル、言ったでしょ",
+    "en": "Subaru, I told you already."
+  },
+  {
+    "id": "section/4012/line/38/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/38/msg_text",
+    "ja": "スバルを王都に連れてきたのは\n色んな約束を守らせてあげるためなのと\nスバルの体の治療のため",
+    "en": "I brought you to the capital so you could keep your promises and get the treatment you need."
+  },
+  {
+    "id": "section/4012/line/38395/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/38395/msg_text",
+    "ja": "――！！",
+    "en": "—!!"
+  },
+  {
+    "id": "section/4012/line/39/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/39/msg_text",
+    "ja": "私のことは気にしないでいいの",
+    "en": "You don't have to worry about me."
+  },
+  {
+    "id": "section/4012/line/4/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/4/msg_text",
+    "ja": "なあに？",
+    "en": "About what?"
+  },
+  {
+    "id": "section/4012/line/40/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/40/msg_text",
+    "ja": "ここが王都を見回る衛兵の詰め所",
+    "en": "This is the post for the guards who patrol the capital."
+  },
+  {
+    "id": "section/4012/line/41/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/41/msg_text",
+    "ja": "貴族街に出入りする人たちの身分を\n確かめたりとか、そういうこともするみたい。",
+    "en": "I think they also check the identities of people coming and going from the nobles' district."
+  },
+  {
+    "id": "section/4012/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/42/msg_text",
+    "ja": "ふーん、警察署か、交番ってとこか",
+    "en": "So it's like a police station, or a neighborhood police box."
+  },
+  {
+    "id": "section/4012/line/43/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/4012/line/43/msg_text",
+    "ja": "――おや、これは珍しい",
+    "en": "—Well, this is a rare pleasure."
+  },
+  {
+    "id": "section/4012/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/44/msg_text",
+    "ja": "あん？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/4012/line/45/msg_character",
+    "ja": "近衛騎士",
+    "en": "Royal Guard"
+  },
+  {
+    "id": "section/4012/line/45/msg_text",
+    "ja": "こんなところでお目にかかれるとは、\nお久しぶりです、エミリア様",
+    "en": "I didn't expect to see you here. It's been some time, Lady Emilia."
+  },
+  {
+    "id": "section/4012/line/46/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/46/msg_text",
+    "ja": "あ、ホントに奇遇ね",
+    "en": "Oh, this really is a surprise."
+  },
+  {
+    "id": "section/4012/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/47/msg_text",
+    "ja": "エミリアたんの知り合いなの？",
+    "en": "You know him, Emilia-tan?"
+  },
+  {
+    "id": "section/4012/line/48/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/48/msg_text",
+    "ja": "ええ、そうよ。\n久しぶりね、ユリウス。\nあなたも元気そうですごーくよかった",
+    "en": "Yes, I do. It's been a while, Julius. I'm so glad to see you're doing well."
+  },
+  {
+    "id": "section/4012/line/49/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/4012/line/49/msg_text",
+    "ja": "覚えていていただけて光栄です",
+    "en": "I'm honored you remember me."
+  },
+  {
+    "id": "section/4012/line/495/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/495/msg_text",
+    "ja": "俺は、そんなこと気にしねぇよ",
+    "en": "That sort of thing doesn't bother me."
+  },
+  {
+    "id": "section/4012/line/496/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/496/msg_text",
+    "ja": "ううん、ダメよ。\n周りに理解されないって、辛いことだから",
+    "en": "No, I can't ask that of you. It hurts when the people around you don't understand you."
+  },
+  {
+    "id": "section/4012/line/497/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/497/msg_text",
+    "ja": "エミリアたん……",
+    "en": "Emilia-tan..."
+  },
+  {
+    "id": "section/4012/line/498/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/4012/line/498/msg_text",
+    "ja": "……らーめん？\nよくわからないが",
+    "en": "...Ramen? I'm afraid I don't follow."
+  },
+  {
+    "id": "section/4012/line/499/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/4012/line/499/msg_text",
+    "ja": "何か忠告してくれたことは確かなようだ。\n気に留めておくとしよう",
+    "en": "You appear to have offered me some advice, at any rate. I will keep it in mind."
+  },
+  {
+    "id": "section/4012/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/5/msg_text",
+    "ja": "だから、そのですね……",
+    "en": "Well, you know..."
+  },
+  {
+    "id": "section/4012/line/50/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/4012/line/50/msg_text",
+    "ja": "エミリア様も、その美しさは\n一層増すばかりで",
+    "en": "And you, Lady Emilia, only grow more beautiful."
+  },
+  {
+    "id": "section/4012/line/500/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/500/msg_text",
+    "ja": "なぜか11個入ってら",
+    "en": "Somehow there are eleven in here."
+  },
+  {
+    "id": "section/4012/line/501/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/501/msg_text",
+    "ja": "店主さんの数え間違いかしら。\n返しにいかないと",
+    "en": "Maybe he miscounted. We'd better take it back."
+  },
+  {
+    "id": "section/4012/line/502/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/502/msg_text",
+    "ja": "いーや、商売人が数え間違いなんて\nあり得ないよ、エミリアたん。\n1個はおまけさ",
+    "en": "Nah, a merchant wouldn't miscount, Emilia-tan. He threw one in as a bonus."
+  },
+  {
+    "id": "section/4012/line/503/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/503/msg_text",
+    "ja": "あのおっちゃん、俺が約束を果たした\nからってこんな礼までくれちまって。\n商売下手が過ぎるな",
+    "en": "All I did was keep my promise, and he went and thanked me for it himself. He's way too soft to be a good businessman."
+  },
+  {
+    "id": "section/4012/line/504/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/504/msg_text",
+    "ja": "……うん、約束を果たすって\nとても大事なこと",
+    "en": "...Yes. Keeping your promises matters a great deal."
+  },
+  {
+    "id": "section/4012/line/505/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/505/msg_text",
+    "ja": "だな！",
+    "en": "It sure does!"
+  },
+  {
+    "id": "section/4012/line/506/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4012/line/506/msg_text",
+    "ja": "んん？　その極悪人みてえなツラ……\n確かに見覚えがあるな",
+    "en": "Hmm? That face looks like it belongs to a hardened criminal... I have seen it somewhere."
+  },
+  {
+    "id": "section/4012/line/507/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/507/msg_text",
+    "ja": "極悪人って言い過ぎだろ！\nあんたに言われたくねぇよ！",
+    "en": "Hardened criminal is going a little far! And you're one to talk!"
+  },
+  {
+    "id": "section/4012/line/508/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/508/msg_text",
+    "ja": "スバル、覚えてなくても無理ないでしょ。\nお店の人が一日にどれだけ多くの人を\n相手にすると思ってるの",
+    "en": "Subaru, you can hardly blame him if he doesn't remember. How many people do you think a shopkeeper sees in a day?"
+  },
+  {
+    "id": "section/4012/line/509/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/509/msg_text",
+    "ja": "何言ってんの、エミリアたん。\nこんな顔怖い店主の店が\n繁盛してるわけねぇじゃんか",
+    "en": "What are you talking about, Emilia-tan? No way a shop does good business with a face that scary behind the counter."
+  },
+  {
+    "id": "section/4012/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/51/msg_text",
+    "ja": "（こいつ、エミリアの手にキスを――！？）",
+    "en": "(Did this guy just kiss Emilia's hand?!)"
+  },
+  {
+    "id": "section/4012/line/510/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/510/msg_text",
+    "ja": "もう、スバル！　失礼なこと言わない！",
+    "en": "Subaru! Don't be rude!"
+  },
+  {
+    "id": "section/4012/line/511/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/511/msg_text",
+    "ja": "痛い痛いエミリアたん！\n耳引っ張らないで！\n俺が悪かったですごめんなさい！",
+    "en": "Ow, ow, Emilia-tan! Let go of my ear! That was wrong of me, I'm sorry!"
+  },
+  {
+    "id": "section/4012/line/512/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4012/line/512/msg_text",
+    "ja": "その無様さで思い出した。\n無一文の坊主だ。\n買い物もしないで帰った恩知らず",
+    "en": "Now that you've made a fool of yourself, I remember. The penniless kid who walked off without buying anything after I helped him."
+  },
+  {
+    "id": "section/4012/line/513/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/513/msg_text",
+    "ja": "どこで思い出してんだかはともかく、\nその恩返しにきたんだって！",
+    "en": "Whatever jogged your memory, I'm here to pay you back for that!"
+  },
+  {
+    "id": "section/4012/line/514/msg_character",
+    "ja": "カドモン",
+    "en": "Kadomon"
+  },
+  {
+    "id": "section/4012/line/514/msg_text",
+    "ja": "なるほどな。なかなか義理堅えじゃねえか。\n気に入ったぜ",
+    "en": "I see. You're a man of your word, aren't you? I like you."
+  },
+  {
+    "id": "section/4012/line/52/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/52/msg_text",
+    "ja": "ありがとう、ユリウス。\nいきなりで悪いんだけど、ちょっと用事が\nあって、お城の方に取り次いでもらいたいの",
+    "en": "Thank you, Julius. Sorry to ask out of the blue, but I have a small errand. Could you help me contact someone at the castle?"
+  },
+  {
+    "id": "section/4012/line/53/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/4012/line/53/msg_text",
+    "ja": "用件は、そちらの彼と関係が？",
+    "en": "Does it concern the young man with you?"
+  },
+  {
+    "id": "section/4012/line/54/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/4012/line/54/msg_text",
+    "ja": "服装に見合わない品性と態度だ。\n初対面の相手に見せる姿ではないな",
+    "en": "Your manners and bearing hardly suit your clothes. That's no way to greet someone you've just met."
+  },
+  {
+    "id": "section/4012/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/55/msg_text",
+    "ja": "ご忠告感謝だ。\n俺の方からも一個だけ忠告してやる",
+    "en": "Thanks for the advice. I've got a little advice of my own for you."
+  },
+  {
+    "id": "section/4012/line/55/option/0/msg_quote",
+    "ja": "その格好でカレーうどん食べるのは\n汁が跳ねたら目立つからやめた方がいいぜ",
+    "en": "Don't eat curry udon dressed like that. It'll show if the broth splashes."
+  },
+  {
+    "id": "section/4012/line/55/option/0/msg_quote_subject",
+    "ja": "服装について",
+    "en": "Advise him on his clothes"
+  },
+  {
+    "id": "section/4012/line/55/option/1/msg_quote",
+    "ja": "あんまり前髪伸ばしすぎると、\nラーメン食うとき一緒に食っちまうから\n短く切った方がいいせ",
+    "en": "If you grow your bangs too long, you'll eat them with your ramen. You should cut them shorter."
+  },
+  {
+    "id": "section/4012/line/55/option/1/msg_quote_subject",
+    "ja": "髪型について",
+    "en": "Advise him on his hair"
+  },
+  {
+    "id": "section/4012/line/56/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/4012/line/56/msg_text",
+    "ja": "かれーうどんとは何かわからないが\n気にかけることにしよう",
+    "en": "I do not know what curry udon is, but I will bear that in mind."
+  },
+  {
+    "id": "section/4012/line/57/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/4012/line/57/msg_text",
+    "ja": "では、対話鏡へご案内しましょう",
+    "en": "Now, allow me to show you to the conversation mirror."
+  },
+  {
+    "id": "section/4012/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/58/msg_text",
+    "ja": "対話鏡？",
+    "en": "Conversation mirror?"
+  },
+  {
+    "id": "section/4012/line/59/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/59/msg_text",
+    "ja": "対になっている鏡同士で、映した相手と\n会話ができるミーティアなの",
+    "en": "It's a pair of mirrors that work as a metia. You can talk to the person you see in the reflection."
+  },
+  {
+    "id": "section/4012/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/6/msg_text",
+    "ja": "手を繋ぐってのがさ……",
+    "en": "This holding hands thing..."
+  },
+  {
+    "id": "section/4012/line/6/option/0/msg_quote",
+    "ja": "恥ずかしいから、やっぱやめね？",
+    "en": "It's embarrassing. Can we stop after all?"
+  },
+  {
+    "id": "section/4012/line/6/option/0/msg_quote_subject",
+    "ja": "恥ずかしい",
+    "en": "Admit it's embarrassing"
+  },
+  {
+    "id": "section/4012/line/6/option/1/msg_quote",
+    "ja": "超うれぴー！\nってきょうび言わねぇな！\nでもマジ嬉しい！",
+    "en": "I'm tickled pink! Nobody says that anymore, do they? But I really am happy!"
+  },
+  {
+    "id": "section/4012/line/6/option/1/msg_quote_subject",
+    "ja": "超嬉しい",
+    "en": "Say how happy you are"
+  },
+  {
+    "id": "section/4012/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/60/msg_text",
+    "ja": "なーる。鏡とは、魔法っぽい。\nそれを使って、相手と連絡を――、",
+    "en": "I see. A mirror really does sound magical. So we use it to contact—"
+  },
+  {
+    "id": "section/4012/line/61/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/61/msg_text",
+    "ja": "あ、ごめんね。\nスバルはここで待ってて",
+    "en": "Oh, sorry. Subaru, please wait here."
+  },
+  {
+    "id": "section/4012/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/62/msg_text",
+    "ja": "……ほえ？",
+    "en": "...Huh?"
+  },
+  {
+    "id": "section/4012/line/63/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/63/msg_text",
+    "ja": "本当はきてほしいけど\nきっとスバルが嫌な思いをすると思うから",
+    "en": "I'd like you to come along, but I think it would be upsetting for you."
+  },
+  {
+    "id": "section/4012/line/63/option/0/msg_quote",
+    "ja": "嫌な思いならすでに十分したんですけど！",
+    "en": "I'm already plenty upset, thanks!"
+  },
+  {
+    "id": "section/4012/line/63/option/0/msg_quote_subject",
+    "ja": "すでに十分した",
+    "en": "Say it already is"
+  },
+  {
+    "id": "section/4012/line/63/option/1/msg_quote",
+    "ja": "嫌な思いするってなんで？\n何か気遣ってくれてる？",
+    "en": "Why would it upset me? Are you trying to spare my feelings?"
+  },
+  {
+    "id": "section/4012/line/63/option/1/msg_quote_subject",
+    "ja": "嫌な思いって？",
+    "en": "Ask why it would be upsetting"
+  },
+  {
+    "id": "section/4012/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/64/msg_text",
+    "ja": "あの野郎、気安くエミリアたんの可愛い手を\nべろべろ舐め回しやがって……！",
+    "en": "That bastard just made himself at home slobbering all over Emilia-tan's lovely hand...!"
+  },
+  {
+    "id": "section/4012/line/65/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/65/msg_text",
+    "ja": "あまり長引かせないようにして戻るから、\nいい子で待ってて。お願いよ",
+    "en": "I'll try to be quick. Please be good and wait for me, okay?"
+  },
+  {
+    "id": "section/4012/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/66/msg_text",
+    "ja": "エミリアたん……",
+    "en": "Emilia-tan..."
+  },
+  {
+    "id": "section/4012/line/7/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/7/msg_text",
+    "ja": "絶対にダーメ",
+    "en": "Absolutely not."
+  },
+  {
+    "id": "section/4012/line/8/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/8/msg_text",
+    "ja": "スバルのことだから、目を離した隙に\nおかしなことするに決まってるもの",
+    "en": "Knowing you, Subaru, you'd get up to something strange the moment I took my eyes off you."
+  },
+  {
+    "id": "section/4012/line/81581/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/81581/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4012/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/9/msg_text",
+    "ja": "でも扱いがガキすぎるってこれ！",
+    "en": "But you're treating me like a little kid!"
+  },
+  {
+    "id": "section/4012/scene/40/name",
+    "ja": "王都、再び[♪]",
+    "en": "Back in the Capital[♪]"
+  },
+  {
+    "id": "section/4012/scene/40/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

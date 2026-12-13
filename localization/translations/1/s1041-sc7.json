@@ -1,0 +1,292 @@
+[
+  {
+    "id": "section/1041/line/36/msg_text",
+    "ja": "――自分で出した結論に従い、フェルトを探\nして貧民街へと足を踏み入れたスバル。フェ\nルトの住処は聞き出せたが……",
+    "en": "Following the plan he’s settled on, Subaru goes into the slums in search of Felt. He finds out where she lives, but…"
+  },
+  {
+    "id": "section/1041/line/37/msg_text",
+    "ja": "――貧民街・夕刻",
+    "en": "The Slums — Dusk"
+  },
+  {
+    "id": "section/1041/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/38/msg_text",
+    "ja": "問題はフェルトが戻ってくるかだな……",
+    "en": "Question is, will Felt come back here…?"
+  },
+  {
+    "id": "section/1041/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/39/msg_text",
+    "ja": "できれば盗品蔵にフェルトが入る前に\n捕まえて……あっと！",
+    "en": "If I can catch her before she goes into the loot house… Oh!"
+  },
+  {
+    "id": "section/1041/line/40/msg_character",
+    "ja": "フードの女性",
+    "en": "Hooded Woman"
+  },
+  {
+    "id": "section/1041/line/40/msg_text",
+    "ja": "あら、ごめんなさい。\n大丈夫かしら？",
+    "en": "Oh, I beg your pardon. Are you all right?"
+  },
+  {
+    "id": "section/1041/line/40/option/0/msg_quote",
+    "ja": "こっちこそ、前を見てなくて、\nすみません……",
+    "en": "My fault. I wasn’t watching where I was going. Sorry…"
+  },
+  {
+    "id": "section/1041/line/40/option/0/msg_quote_subject",
+    "ja": "謝り返す",
+    "en": "Apologize in return"
+  },
+  {
+    "id": "section/1041/line/40/option/1/msg_quote",
+    "ja": "大丈夫、大丈夫！\nこう見えても俺って丈夫なのが取り柄……",
+    "en": "I’m fine, I’m fine! I may not look it, but being tough is the one thing I’m good at…"
+  },
+  {
+    "id": "section/1041/line/40/option/1/msg_quote_subject",
+    "ja": "無事を伝える",
+    "en": "Tell her you’re fine"
+  },
+  {
+    "id": "section/1041/line/41/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1041/line/41/msg_text",
+    "ja": "ふふ、ちゃんと謝罪ができる子なのね。\nそういうの、大事だと思うわ",
+    "en": "Hehe. You know how to give a proper apology. I think that’s important."
+  },
+  {
+    "id": "section/1041/line/42/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1041/line/42/msg_text",
+    "ja": "ふふ、そうみたいね。\nぶつかった感触で、わかったわ",
+    "en": "Hehe. So it seems. I could tell when we bumped into each other."
+  },
+  {
+    "id": "section/1041/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/43/msg_text",
+    "ja": "――っ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/1041/line/44/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1041/line/44/msg_text",
+    "ja": "……どうしたの？\nそんなに怖がらなくても、\n何もしないのだけれど",
+    "en": "…What’s the matter? You needn’t be so frightened. I won’t do anything to you."
+  },
+  {
+    "id": "section/1041/line/44/option/0/msg_quote",
+    "ja": "い、いかにも何かしそうな発言だな……",
+    "en": "Th-that sounds exactly like something you’d say if you WERE gonna do something…"
+  },
+  {
+    "id": "section/1041/line/44/option/0/msg_quote_subject",
+    "ja": "勘ぐる",
+    "en": "Suspect the worst"
+  },
+  {
+    "id": "section/1041/line/44/option/1/msg_quote",
+    "ja": "こ、怖がるとかしてねぇよ？",
+    "en": "I-I’m not scared, okay?"
+  },
+  {
+    "id": "section/1041/line/44/option/1/msg_quote_subject",
+    "ja": "強がる",
+    "en": "Put on a brave face"
+  },
+  {
+    "id": "section/1041/line/45/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1041/line/45/msg_text",
+    "ja": "あら？　そう聞こえたならごめんなさい。\n余計怖がらせてしまったわね",
+    "en": "Oh? I’m sorry it sounded that way. I’ve frightened you even more."
+  },
+  {
+    "id": "section/1041/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/46/msg_text",
+    "ja": "何を根拠にそんなことを……、",
+    "en": "What makes you so sure of that…?"
+  },
+  {
+    "id": "section/1041/line/47/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1041/line/47/msg_text",
+    "ja": "あら……強がりなのね。\nでもね、わかるものなの",
+    "en": "Oh… You’re putting on a brave face. But I can tell, you know."
+  },
+  {
+    "id": "section/1041/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/48/msg_text",
+    "ja": "何を根拠にそんなことを……――",
+    "en": "What makes you so sure of that…?"
+  },
+  {
+    "id": "section/1041/line/49/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1041/line/49/msg_text",
+    "ja": "――臭い。\n怖がっているとき……その人からは、\n怖がっている臭いがするものよ",
+    "en": "The smell. When people are frightened… they have a particular smell."
+  },
+  {
+    "id": "section/1041/line/50/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1041/line/50/msg_text",
+    "ja": "あなたは今、怖がっている。\nそれから、怒ってもいるわね。\n……私に対して",
+    "en": "You’re frightened now. And you’re angry as well, aren’t you? …Angry at me."
+  },
+  {
+    "id": "section/1041/line/50/option/0/msg_quote",
+    "ja": "別に……\n初めて会ったばっかの人ですし？",
+    "en": "Not really… We only just met, y’know?"
+  },
+  {
+    "id": "section/1041/line/50/option/0/msg_quote_subject",
+    "ja": "とぼける",
+    "en": "Play dumb"
+  },
+  {
+    "id": "section/1041/line/50/option/1/msg_quote",
+    "ja": "そんなこと……ねぇよ\n怖がる理由とか、一個もねぇし？",
+    "en": "That’s not… true. I don’t have anything to be scared of, do I?"
+  },
+  {
+    "id": "section/1041/line/50/option/1/msg_quote_subject",
+    "ja": "うろたえる",
+    "en": "Stammer a denial"
+  },
+  {
+    "id": "section/1041/line/51/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1041/line/51/msg_text",
+    "ja": "あら、そう？\n臭いが一段と強くなったようなのだけれど",
+    "en": "Oh, really? I think the smell just got stronger."
+  },
+  {
+    "id": "section/1041/line/52/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1041/line/52/msg_text",
+    "ja": "……いいわ。\n少し気にかかるのだけれど、\n今は騒ぎを起こすわけにいかないから",
+    "en": "…Never mind. It does intrigue me a little, but I can’t afford to cause a stir right now."
+  },
+  {
+    "id": "section/1041/line/53/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1041/line/53/msg_text",
+    "ja": "それじゃ、失礼するわ。\nまた会えそうな気がするわね",
+    "en": "If you’ll excuse me, then. I have a feeling we’ll see each other again."
+  },
+  {
+    "id": "section/1041/line/53/option/0/msg_quote",
+    "ja": "機会があればな……",
+    "en": "If we get the chance…"
+  },
+  {
+    "id": "section/1041/line/53/option/0/msg_quote_subject",
+    "ja": "別れる",
+    "en": "Say goodbye"
+  },
+  {
+    "id": "section/1041/line/53/option/1/msg_quote",
+    "ja": "ちょ、ちょっと待てよ！",
+    "en": "W-wait a second!"
+  },
+  {
+    "id": "section/1041/line/53/option/1/msg_quote_subject",
+    "ja": "引き止める",
+    "en": "Stop her"
+  },
+  {
+    "id": "section/1041/line/54/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1041/line/54/msg_text",
+    "ja": "ふふふ……",
+    "en": "Hehehe…"
+  },
+  {
+    "id": "section/1041/line/55/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1041/line/55/msg_text",
+    "ja": "何かしら？",
+    "en": "What is it?"
+  },
+  {
+    "id": "section/1041/line/79/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/1041/line/79/msg_text",
+    "ja": "ふふ……大丈夫？\n顔色が悪いわよ？",
+    "en": "Hehe… Are you all right? You’ve gone pale."
+  },
+  {
+    "id": "section/1041/scene/7/name",
+    "ja": "遭遇",
+    "en": "An Encounter"
+  },
+  {
+    "id": "section/1041/scene/7/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

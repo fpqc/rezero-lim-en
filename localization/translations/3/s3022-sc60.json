@@ -1,0 +1,687 @@
+[
+  {
+    "id": "section/3022/line/30/msg_text",
+    "ja": "――面会にラムがきた以外は前回と変わら\nず、手掛かりらしい手掛かりはない。スバル\nはとにかく生き延びることを考える。",
+    "en": "Apart from Ram’s visit, things have gone as they did last time. Subaru has no real leads. For now, all he can think about is staying alive."
+  },
+  {
+    "id": "section/3022/line/30225/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/30225/msg_text",
+    "ja": "――あ。",
+    "en": "—Ah."
+  },
+  {
+    "id": "section/3022/line/31/msg_text",
+    "ja": "――スバルの監房・夜",
+    "en": "—Subaru’s cell, night"
+  },
+  {
+    "id": "section/3022/line/31446/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3022/line/31446/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/3022/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/32/msg_text",
+    "ja": "（七日目の夜だ……前回は、\n　このタイミングで懲罰房に、\n　入れられて殺された……）",
+    "en": "(It’s the seventh night… Last time, this was when they put me in solitary and someone killed me…)"
+  },
+  {
+    "id": "section/3022/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/33/msg_text",
+    "ja": "（なんで殺されたのか、犯人が誰なのかも\n　全くわからねえままだ……）",
+    "en": "(I still have no idea why they did it or who it was…)"
+  },
+  {
+    "id": "section/3022/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/34/msg_text",
+    "ja": "落ち着け……今の状況なら、\n傍にオッサンもいるし、\n隣の房にも囚人がいる",
+    "en": "Calm down. Right now, the old guy’s here with me, and there are inmates in the next cell, too."
+  },
+  {
+    "id": "section/3022/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/35/msg_text",
+    "ja": "犯人は大っぴらな行動には、\n出られねぇはずだ……",
+    "en": "Whoever did it can’t make a move in front of all these people…"
+  },
+  {
+    "id": "section/3022/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/36/msg_text",
+    "ja": "とにかく懲罰房に入れられねぇように、\n隅っこで目立たなくしてれば……",
+    "en": "I’ve just got to stay out of solitary. Keep to the corner, don’t draw attention…"
+  },
+  {
+    "id": "section/3022/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/37/msg_text",
+    "ja": "見回りの、看守か？\nやべ、目が合っちまった……",
+    "en": "Is that a guard on his rounds? Crap, he saw me looking…"
+  },
+  {
+    "id": "section/3022/line/38/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/38/msg_text",
+    "ja": "どうした、459番……\n隅っこで丸くなって、腹でも痛いのか？",
+    "en": "What’s the matter, 459…? Curled up in the corner like that. Got a stomachache?"
+  },
+  {
+    "id": "section/3022/line/38/option/0/msg_quote",
+    "ja": "いやいや、大丈夫大丈夫！\n健康そのものピンピンしてますはい！",
+    "en": "No, no, I’m fine! Fit as a fiddle, sir! Never better!"
+  },
+  {
+    "id": "section/3022/line/38/option/0/msg_quote_subject",
+    "ja": "元気に",
+    "en": "Sound upbeat"
+  },
+  {
+    "id": "section/3022/line/38/option/1/msg_quote",
+    "ja": "え、いや、\nそんなことないっすよ",
+    "en": "Huh? No, nothing like that, sir."
+  },
+  {
+    "id": "section/3022/line/38/option/1/msg_quote_subject",
+    "ja": "ナチュラルに",
+    "en": "Play it natural"
+  },
+  {
+    "id": "section/3022/line/39/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/39/msg_text",
+    "ja": "いかにも空元気って感じじゃねえか。\nちょっとこっちこい。俺が診察してやるよ",
+    "en": "You’re putting on a brave face, aren’t you? Come over here and I’ll take a look at you."
+  },
+  {
+    "id": "section/3022/line/40/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/40/msg_text",
+    "ja": "本当か？　ちょっとこっちにこい。\n俺が確認してやる",
+    "en": "Is that so? Come over here. I’ll see for myself."
+  },
+  {
+    "id": "section/3022/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/41/msg_text",
+    "ja": "へ……？",
+    "en": "Huh…?"
+  },
+  {
+    "id": "section/3022/line/42/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/42/msg_text",
+    "ja": "早くしろ！",
+    "en": "Move it!"
+  },
+  {
+    "id": "section/3022/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/43/msg_text",
+    "ja": "わ、わかった、わかったから！",
+    "en": "O-okay, okay!"
+  },
+  {
+    "id": "section/3022/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/44/msg_text",
+    "ja": "（なんだ？　なんでこんな強引に？\n　クソ、逆らうわけにはいかねぇけど……）",
+    "en": "(What’s going on? Why’s he being so forceful? Damn it, I can’t defy him…)"
+  },
+  {
+    "id": "section/3022/line/45/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/45/msg_text",
+    "ja": "……よく眠れないか？\nひどい顔をしてるぞ",
+    "en": "…Trouble sleeping? You look terrible."
+  },
+  {
+    "id": "section/3022/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/46/msg_text",
+    "ja": "この顔は生まれ持ったもんだよ……\nも、もういいか？",
+    "en": "I was born looking like this… C-can I go now?"
+  },
+  {
+    "id": "section/3022/line/47/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/47/msg_text",
+    "ja": "いや駄目だ。231番と同房では、\nよく眠れないんだろう？\n特別に独房を用意してやる",
+    "en": "No, you can’t. You’re not getting any sleep sharing with 231, are you? I’ll arrange a private cell just for you."
+  },
+  {
+    "id": "section/3022/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/48/msg_text",
+    "ja": "はぁっ！？　ちょ、ちょっと待てよ！\nそ、それって……",
+    "en": "What?! W-wait a minute! Isn’t that…?"
+  },
+  {
+    "id": "section/3022/line/49/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/49/msg_text",
+    "ja": "遠慮することはないぞ！\nさぁ出ろ",
+    "en": "Oh, don’t be shy! Out you come."
+  },
+  {
+    "id": "section/3022/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/50/msg_text",
+    "ja": "い、いや、待てって！\nな、なぁ、見逃してくれよ！",
+    "en": "N-no, hang on! Can’t you just let me off?"
+  },
+  {
+    "id": "section/3022/line/51/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/51/msg_text",
+    "ja": "何を見逃すっていうんだ？\nせっかく居心地のいい部屋に\n案内してやるって言ってるんだぜ",
+    "en": "Let you off what? I’m offering to show you to a nice, comfortable room."
+  },
+  {
+    "id": "section/3022/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/52/msg_text",
+    "ja": "あ、あんたも、見てないで、\n助けてくれてもいいだろ！",
+    "en": "H-hey, you! How about helping me instead of just watching?!"
+  },
+  {
+    "id": "section/3022/line/53/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/53/msg_text",
+    "ja": "はははははっ！\nあいつは分を弁えてるからな。\n俺たちのやることに口出しはしねえよ",
+    "en": "Ha ha ha! He knows his place. He won’t interfere with what we do."
+  },
+  {
+    "id": "section/3022/line/54/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3022/line/54/msg_text",
+    "ja": "運がなかったと思って、\n受け入れろ",
+    "en": "Call it bad luck and accept it."
+  },
+  {
+    "id": "section/3022/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/55/msg_text",
+    "ja": "な……っ！",
+    "en": "Wh—!"
+  },
+  {
+    "id": "section/3022/line/56/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/56/msg_text",
+    "ja": "囚人にはな、見せしめが必要だ。\nそして俺たち看守には、息抜きが必要だ。\nそういうこと、わかるだろ？",
+    "en": "Prisoners need an example to keep them in line. And we guards need to let off steam. You understand how it is, don’t you?"
+  },
+  {
+    "id": "section/3022/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/57/msg_text",
+    "ja": "て、てめぇら……！",
+    "en": "Y-you bastards…!"
+  },
+  {
+    "id": "section/3022/line/58/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/58/msg_text",
+    "ja": "いいから出ろ！\nそれとも動けなくしてから\n担いでいってやろうか？",
+    "en": "Get out here! Or do you want me to put you on the floor and carry you?"
+  },
+  {
+    "id": "section/3022/line/59/msg_text",
+    "ja": "――ギルモア監獄の懲罰房・夜",
+    "en": "—Gilmore Prison solitary cell, night"
+  },
+  {
+    "id": "section/3022/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/60/msg_text",
+    "ja": "クソ！　どうしてこうなるんだ……！",
+    "en": "Damn it! How did this happen again…?!"
+  },
+  {
+    "id": "section/3022/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/61/msg_text",
+    "ja": "俺が何かしたのか？　いや、違う……\n完全に難癖をつけて、\n俺を懲罰房に放り込みにきてた……！",
+    "en": "Did I do anything? No… He made up an excuse just to stick me in solitary!"
+  },
+  {
+    "id": "section/3022/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/62/msg_text",
+    "ja": "見せしめとか言ってたけど、そうじゃない。\nこの流れは仕組まれてる……！",
+    "en": "He said it was to make an example, but there’s more to it. This was planned…!"
+  },
+  {
+    "id": "section/3022/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/63/msg_text",
+    "ja": "前回と同じ、懲罰房に入れられた。\nこのままじゃ、俺は……！",
+    "en": "I’m in solitary, just like last time. If it goes the same way, I’m…!"
+  },
+  {
+    "id": "section/3022/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/64/msg_text",
+    "ja": "こんな場所に放り込まれちまったら、\n完全に、袋のネズミじゃねぇか……！",
+    "en": "Locked up in a place like this, I’m a rat in a trap…!"
+  },
+  {
+    "id": "section/3022/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/65/msg_text",
+    "ja": "何か、ないのか？\nここから逆転する手段は……！",
+    "en": "Isn’t there something I can do? Some way to turn this around…?!"
+  },
+  {
+    "id": "section/3022/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/66/msg_text",
+    "ja": "お、お前は、あのときの……",
+    "en": "Y-you’re the one from last time…"
+  },
+  {
+    "id": "section/3022/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/67/msg_text",
+    "ja": "あぐッ！？\nぎ、がああああああ……ッ！",
+    "en": "Agh?! G-gaaaaagh…!"
+  },
+  {
+    "id": "section/3022/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/68/msg_text",
+    "ja": "ヤバい……！　このままじゃ、\nすぐに、動けなくなって、また……！",
+    "en": "This is bad…! I won’t be able to move much longer. Then it’ll happen again…!"
+  },
+  {
+    "id": "section/3022/line/69/msg_text",
+    "ja": "スバルは首輪の電流で完全に動けなくなる\n前に、懲罰房の窓枠に嵌められた鉄格子を\n掴んだ。",
+    "en": "Before the current from the collar left him unable to move, Subaru grabbed the iron bars set in the cell window."
+  },
+  {
+    "id": "section/3022/line/70/msg_text",
+    "ja": "落雷に遭ったとき、金属を身に付けていると\n電気が流れやすい金属の方へいくために\n生存率が上がる。",
+    "en": "He remembered hearing that if lightning struck you while you were wearing metal, the current would take the easier path through the metal and give you a better chance of surviving."
+  },
+  {
+    "id": "section/3022/line/71/msg_text",
+    "ja": "幼いころ、教育番組で聞きかじった、\n耳学問が役に立った。しかし、それを\n喜ぶ余裕は一瞬たりとて与えられない。",
+    "en": "That scrap of knowledge from an educational show he’d watched as a child had come in handy. He didn’t have even a second to be glad of it."
+  },
+  {
+    "id": "section/3022/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/72/msg_text",
+    "ja": "あ、ああっぁ、あがぁっ！\nうあぁぁあっあ！",
+    "en": "A-aaah! Agh! Aaaaaah!"
+  },
+  {
+    "id": "section/3022/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/73/msg_text",
+    "ja": "（苦しい、痛ぇ……！　早く、終われ……！\n　何も、何も考えんな……！）",
+    "en": "(It hurts… I can’t breathe! End it already…! Don’t think. Don’t think about anything…!)"
+  },
+  {
+    "id": "section/3022/line/74/msg_text",
+    "ja": "全身から立ち上る焦げ臭いにおいは、\n今自分がどんな姿になってしまっている\nことを意味しているのか？",
+    "en": "He could smell himself burning all over. What had that done to him?"
+  },
+  {
+    "id": "section/3022/line/74534/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/74534/msg_text",
+    "ja": "――ッ！",
+    "en": "—!"
+  },
+  {
+    "id": "section/3022/line/75/msg_text",
+    "ja": "あらゆる思考を遮断して、\nただひたすらに歯を食いしばり、耐える。",
+    "en": "He shut out every thought and just gritted his teeth and endured it."
+  },
+  {
+    "id": "section/3022/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/76/msg_text",
+    "ja": "（苦しい、苦しい苦しい苦しい苦しい苦しい\n　苦しい苦しい苦しい苦しい苦しい苦しい\n　苦しい苦しい苦しい苦しい苦しい！）",
+    "en": "(It hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts, it hurts!)"
+  },
+  {
+    "id": "section/3022/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/77/msg_text",
+    "ja": "ああぁ、ああっっあっ！\nぉおぇっ！　え、おえぇぇっ！",
+    "en": "Aah, aaaagh! Hrk! Urgh, guuugh!"
+  },
+  {
+    "id": "section/3022/line/78/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/3022/line/78/msg_text",
+    "ja": "ちっ、汚すなよ！",
+    "en": "Tch. Don’t make a mess!"
+  },
+  {
+    "id": "section/3022/line/79/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/79/msg_text",
+    "ja": "ったく、手間かけさせやがって……。\n今夜は忙しいんだよ。時間かけさせんな",
+    "en": "What a pain in the ass… I’m busy tonight. Quit wasting my time."
+  },
+  {
+    "id": "section/3022/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/80/msg_text",
+    "ja": "あ……！\nお、おま……お前……！",
+    "en": "Ah…! Y-you… It was you…!"
+  },
+  {
+    "id": "section/3022/line/81/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/81/msg_text",
+    "ja": "へ、なんであれを耐えたか知らねえが、\nもうまともに動けねえだろ",
+    "en": "Heh. I don’t know how you survived that, but you can barely move now, can you?"
+  },
+  {
+    "id": "section/3022/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/82/msg_text",
+    "ja": "は……そのナイフで、\n俺を、殺すのか……？",
+    "en": "Ha… Are you going to… kill me with that knife…?"
+  },
+  {
+    "id": "section/3022/line/83/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/83/msg_text",
+    "ja": "そう、頑張って堪えたって、\n結末は変わらねえよ。骨折り損だったな",
+    "en": "Yes. All that effort and the ending’s the same. What a waste."
+  },
+  {
+    "id": "section/3022/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/84/msg_text",
+    "ja": "お、俺が……何したってんだよ……！",
+    "en": "Wh-what did I ever do to you…?!"
+  },
+  {
+    "id": "section/3022/line/85/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/85/msg_text",
+    "ja": "お前は、余計なことを言って、\n手間をかけさせたからだよ",
+    "en": "You opened your mouth when you should’ve kept it shut. Made more work for me."
+  },
+  {
+    "id": "section/3022/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/86/msg_text",
+    "ja": "ふ……！\nふざっ、けん――",
+    "en": "F-fuck… y—"
+  },
+  {
+    "id": "section/3022/line/87/msg_text",
+    "ja": "スバルは、満身創痍の体に鞭を打って、\n最後の抵抗を試みた。",
+    "en": "His whole body battered, Subaru forced himself to make one last stand."
+  },
+  {
+    "id": "section/3022/line/88/msg_text",
+    "ja": "渾身の体当たりは相手の体勢を\n崩すことさえできず、感覚を失っていた\n腹部に熱を感じる。",
+    "en": "He threw all his weight at the guard and couldn’t even make him stagger. Then he felt heat in his belly, where he’d lost all feeling."
+  },
+  {
+    "id": "section/3022/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/89/msg_text",
+    "ja": "がぁ……！",
+    "en": "Gah…!"
+  },
+  {
+    "id": "section/3022/line/90/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/90/msg_text",
+    "ja": "本当はもっと時間かけていたぶって、\nやりたいんだがな………\n今晩は忙しいから、すぐ楽にしてやる",
+    "en": "I’d really like to take my time with you. But I’m busy tonight, so I’ll put you out of your misery quick."
+  },
+  {
+    "id": "section/3022/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/91/msg_text",
+    "ja": "（ああ……ヤダ、嫌だ嫌だ嫌だ……。\n　死にたくない死にたくない死にたくない\n　死にたくない死にたくない死にたくない）",
+    "en": "(Oh… No, no, no, no… I don’t want to die, I don’t want to die, I don’t want to die, I don’t want to die, I don’t want to die, I don’t want to die.)"
+  },
+  {
+    "id": "section/3022/line/92/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/92/msg_text",
+    "ja": "泣くなよ。そんな全身真っ黒焦げの状態で\nどのみち助かるわけねえだろ。\nひと思いに殺してやるのが慈悲ってもんだ",
+    "en": "Don’t cry. You’re burned black all over. You won’t live anyway. Killing you quickly is an act of mercy."
+  },
+  {
+    "id": "section/3022/line/93/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/93/msg_text",
+    "ja": "がぁあっっ！",
+    "en": "Gaaaah!"
+  },
+  {
+    "id": "section/3022/line/94/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/94/msg_text",
+    "ja": "俺って、優しいだろ？",
+    "en": "I’m a kind man, aren’t I?"
+  },
+  {
+    "id": "section/3022/line/95/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3022/line/95/msg_text",
+    "ja": "あ、あ……！",
+    "en": "Ah, ah…!"
+  },
+  {
+    "id": "section/3022/line/96/msg_text",
+    "ja": "心臓にナイフが突き立てられたスバルの体は\n血と吐瀉物に塗れたまま動かなくなった。",
+    "en": "The knife sank into Subaru’s heart. Covered in blood and vomit, his body stopped moving."
+  },
+  {
+    "id": "section/3022/line/97/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3022/line/97/msg_text",
+    "ja": "優しいですって、言えよ",
+    "en": "Tell me how kind I am."
+  },
+  {
+    "id": "section/3022/scene/60/name",
+    "ja": "言いがかり[♪]",
+    "en": "A Pretext[♪]"
+  },
+  {
+    "id": "section/3022/scene/60/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

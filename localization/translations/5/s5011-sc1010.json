@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "section/5011/line/104/msg_text",
+    "ja": "――ついに魔女教と対決へ。スバルたちは援\n軍と合流したが、その先頭に立っているのは\n予想もしていなかった人物だった。",
+    "en": "The time has come to face the Witch’s Cult. Subaru and the others meet their reinforcements, led by someone they never expected."
+  },
+  {
+    "id": "section/5011/line/105/msg_text",
+    "ja": "――リーファウス平原・朝",
+    "en": "Lifaus Plains — Morning"
+  },
+  {
+    "id": "section/5011/line/106/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/106/msg_text",
+    "ja": "なーんやナツキくん\nびっくりした顔して。\nウチの顔に何かついてるん？",
+    "en": "What’s the matter, Subaru? You look awfully surprised. Is there something on my face?"
+  },
+  {
+    "id": "section/5011/line/107/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/107/msg_text",
+    "ja": "いや……",
+    "en": "No..."
+  },
+  {
+    "id": "section/5011/line/108/msg_text",
+    "ja": "そう言ってはんなりと微笑むのは、\nこの場に現れた意外な美少女だった。",
+    "en": "The lovely young woman he’d never expected to see here answered with a gracious smile."
+  },
+  {
+    "id": "section/5011/line/109/msg_text",
+    "ja": "だが、彼女の微笑の裏には\n深遠なる権謀術数が隠されていることを、\nスバルは身をもって知っていた。",
+    "en": "But Subaru had learned firsthand just how much scheming could hide behind that smile."
+  },
+  {
+    "id": "section/5011/line/110/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/110/msg_text",
+    "ja": "――アナスタシアさん。\nどうしてここに？",
+    "en": "Anastasia. What are you doing here?"
+  },
+  {
+    "id": "section/5011/line/111/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/111/msg_text",
+    "ja": "ウチがここにきたらマズかったん？",
+    "en": "Would you rather I hadn’t come?"
+  },
+  {
+    "id": "section/5011/line/111/option/0/msg_quote",
+    "ja": "そういうわけじゃないけど……\nここは戦場だぜ？",
+    "en": "It’s not that, but... you know you’re on a battlefield, right?"
+  },
+  {
+    "id": "section/5011/line/111/option/0/msg_quote_subject",
+    "ja": "ここは戦場だ",
+    "en": "This is a battlefield"
+  },
+  {
+    "id": "section/5011/line/111/option/1/msg_quote",
+    "ja": "いや、マズいとかじゃないけど。\nわざわざ出張ってくる理由がわからなくて",
+    "en": "No, there’s no problem with you being here. I just don’t get why you came all the way out here yourself."
+  },
+  {
+    "id": "section/5011/line/111/option/1/msg_quote_subject",
+    "ja": "理由が……",
+    "en": "Ask why she came"
+  },
+  {
+    "id": "section/5011/line/112/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/112/msg_text",
+    "ja": "白鯨と鉢合わせるかもしれなかったんだ。\nアナスタシアさんはてっきり\n王都で待機しているものだと思ってた",
+    "en": "We could’ve run right into the White Whale. I thought you’d wait in the capital, Anastasia."
+  },
+  {
+    "id": "section/5011/line/113/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/113/msg_text",
+    "ja": "もちろん、ウチもそのつもりやったよ？\nでも、クルシュさんがあの頑張りや。\nウチもいいとこ見せんとって思うたんよ",
+    "en": "Of course, that was the idea. Then I saw how much Crusch was puttin’ into this and figured I ought to make a good showing, too."
+  },
+  {
+    "id": "section/5011/line/114/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/114/msg_text",
+    "ja": "心配せんでも、ウチには強い護衛がおるし、\n出張ってくるのも迷わんかったわ",
+    "en": "No cause for worry. I’ve got a strong escort, so I never thought twice about coming."
+  },
+  {
+    "id": "section/5011/line/115/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/115/msg_text",
+    "ja": "強い護衛ね……",
+    "en": "A strong escort, huh..."
+  },
+  {
+    "id": "section/5011/line/116/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/116/msg_text",
+    "ja": "ユリウス・ユークリウス―\nいや、この場では『傭兵のユーリ』やね",
+    "en": "Julius Juukulius. Or in present company, Juli the mercenary."
+  },
+  {
+    "id": "section/5011/line/117/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/117/msg_text",
+    "ja": "――ユ、ユーリ？",
+    "en": "J-Juli?"
+  },
+  {
+    "id": "section/5011/line/118/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/118/msg_text",
+    "ja": "『騎士のユリウス』は\nナツキくんのおかげで謹慎中やからな",
+    "en": "Julius the knight is under suspension, thanks to you, Subaru."
+  },
+  {
+    "id": "section/5011/line/119/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/119/msg_text",
+    "ja": "そして、ユーリがどんだけ強いかは\nナツキくんもよぉくわかってるやろ？\nなんせ剣で語り合った仲やもんなぁ",
+    "en": "And you know exactly how strong Juli is, don’t you? After all, you had a little heart-to-heart with your swords."
+  },
+  {
+    "id": "section/5011/line/120/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/120/msg_text",
+    "ja": "人の傷口にわざわざ塩塗りたくるの\nやめてくれる！？\nわかっててやってるだろ！",
+    "en": "Can you stop rubbing salt in the wound?! You know exactly what you’re doing!"
+  },
+  {
+    "id": "section/5011/line/121/msg_text",
+    "ja": "皮肉としか思えないアナスタシアの言葉に、\nスバルはかつての屈辱を\n思い出さずにはいられない。その上――",
+    "en": "Subaru could only hear sarcasm in Anastasia’s words, and they brought his humiliation back in full. On top of that..."
+  },
+  {
+    "id": "section/5011/line/122/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/122/msg_text",
+    "ja": "――ナツキ・スバル。\n思ったより元気そうで何よりだ。\n体の調子はどうだろうか",
+    "en": "Subaru Natsuki. I’m relieved to find you in better spirits than I expected. How are you feeling?"
+  },
+  {
+    "id": "section/5011/line/123/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/123/msg_text",
+    "ja": "かっちーん",
+    "en": "Oh, that does it."
+  },
+  {
+    "id": "section/5011/line/124/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/124/msg_text",
+    "ja": "まぁ、かすり傷だったし？\n唾つけときゃ治ったみたいな？",
+    "en": "Ah, it was just a scratch. A little spit and I was good as new."
+  },
+  {
+    "id": "section/5011/line/125/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/125/msg_text",
+    "ja": "そっちの方こそ素人相手に\nマジになっちゃったせいで、\n始末書と反省文書くのが忙しくなかった？",
+    "en": "How about you? Going all out against an amateur must’ve kept you busy writing incident reports and letters of apology, huh?"
+  },
+  {
+    "id": "section/5011/line/126/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/126/msg_text",
+    "ja": "その話ではなく、魔獣討伐の\n名誉の負傷の話をしたかったんだが……",
+    "en": "I was referring to the wounds you earned honorably against the mabeast..."
+  },
+  {
+    "id": "section/5011/line/127/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/127/msg_text",
+    "ja": "傷のほうも復調したようで何よりだ",
+    "en": "I’m glad the other injuries have healed as well."
+  },
+  {
+    "id": "section/5011/line/128/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/128/msg_text",
+    "ja": "はははははは",
+    "en": "Hahahahaha."
+  },
+  {
+    "id": "section/5011/line/129/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/129/msg_text",
+    "ja": "ふふふふふふ",
+    "en": "Heh heh heh heh."
+  },
+  {
+    "id": "section/5011/line/130/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/130/msg_text",
+    "ja": "二人ともすっかり仲良しさんやねえ。\n笑顔の溢れる、ええ職場や",
+    "en": "Look at you two, thick as thieves. What a lovely place to work, everybody smilin’ like that."
+  },
+  {
+    "id": "section/5011/line/131/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5011/line/131/msg_text",
+    "ja": "旧交を温めるのもいいとは思うんですけどぉ\n今はそれどころじゃないって\nフェリちゃんは思っちゃいますネ",
+    "en": "Renewing old acquaintances is nice and all, but Ferri thinks there might be more pressing matters right now."
+  },
+  {
+    "id": "section/5011/line/132/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/5011/line/132/msg_text",
+    "ja": "十分な挨拶もできず\nアナスタシア様にはご無礼を。\nしかし私もフェリスに同感ですな",
+    "en": "I apologize for not giving you a proper greeting, Lady Anastasia. Even so, I must agree with Ferris."
+  },
+  {
+    "id": "section/5011/line/133/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/133/msg_text",
+    "ja": "せやね、挨拶は抜きにしよか。\n――時間に余裕があるわけやないんやろ、\nナツキくん？",
+    "en": "Of course. Let’s skip the pleasantries. You’re short on time, aren’t you, Subaru?"
+  },
+  {
+    "id": "section/5011/line/134/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/134/msg_text",
+    "ja": "――アナスタシアさん、\n俺がこれから何をしようとしてるのか……",
+    "en": "Anastasia, about what I’m planning to do next..."
+  },
+  {
+    "id": "section/5011/line/135/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/135/msg_text",
+    "ja": "知っとるよ。\n魔女教退治やろ？",
+    "en": "I know. You’re going after the Witch’s Cult, aren’t you?"
+  },
+  {
+    "id": "section/5011/line/136/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/136/msg_text",
+    "ja": "――！\nどうしてそれを知ってるんだ？",
+    "en": "—! How’d you know that?"
+  },
+  {
+    "id": "section/5011/line/137/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/137/msg_text",
+    "ja": "前も言ったやろ。\n商人の情報網を甘く見たらあかんて",
+    "en": "I told you before. Never underestimate a merchant’s network."
+  },
+  {
+    "id": "section/5011/line/138/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/138/msg_text",
+    "ja": "エミリアさんとこのメイザース領の噂と、\nナツキくんの必死な動き……\nあとはナツキくんの今の反応やね",
+    "en": "I heard the rumors out of the Mathers domain, saw how desperate you’ve been to get things moving, and now I’ve seen your reaction."
+  },
+  {
+    "id": "section/5011/line/139/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/139/msg_text",
+    "ja": "ぬぐ……！\n油断も隙もないな……",
+    "en": "Gah... You don’t miss a thing, do you?"
+  },
+  {
+    "id": "section/5011/line/140/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/140/msg_text",
+    "ja": "あらら、怖い怖い。\nそないな顔で睨まんでもええやないの",
+    "en": "Oh, how scary. There’s no need to glare like that."
+  },
+  {
+    "id": "section/5011/line/141/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/141/msg_text",
+    "ja": "手伝ってあげよ思ってきたんよ。\nそのための作戦も用意してあるんやから",
+    "en": "I came to lend you a hand. I’ve even got a plan ready."
+  },
+  {
+    "id": "section/5011/line/143/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/143/msg_text",
+    "ja": "手伝い――\nそれに作戦って……",
+    "en": "You want to help... and you have a plan?"
+  },
+  {
+    "id": "section/5011/line/143/option/0/msg_quote",
+    "ja": "現地で直接か？　危なくねぇのかよ",
+    "en": "You’re planning to be there in person? Isn’t that dangerous?"
+  },
+  {
+    "id": "section/5011/line/143/option/0/msg_quote_subject",
+    "ja": "危険では？",
+    "en": "Isn’t it dangerous?"
+  },
+  {
+    "id": "section/5011/line/143/option/1/msg_quote",
+    "ja": "アナスタシアさんの提案は聞きたいけど",
+    "en": "I’d like to hear what you’re proposing, Anastasia, but..."
+  },
+  {
+    "id": "section/5011/line/143/option/1/msg_quote_subject",
+    "ja": "みんなは？",
+    "en": "What about the others?"
+  },
+  {
+    "id": "section/5011/line/144/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/144/msg_text",
+    "ja": "けど、フェリスとヴィルヘルムさんは\n簡単に頷ける話じゃないだろ？",
+    "en": "...I don’t think Ferris and Mr. Wilhelm are in a position to just agree to it."
+  },
+  {
+    "id": "section/5011/line/145/msg_text",
+    "ja": "アナスタシアは気軽に\n『手伝う』と言ったが、それは――",
+    "en": "Anastasia had casually offered to help, but accepting meant..."
+  },
+  {
+    "id": "section/5011/line/146/msg_text",
+    "ja": "戦力の大半を占めるクルシュ陣営の兵たちが\nアナスタシアの作戦に乗るということだ。\nそう簡単な話ではない。",
+    "en": "...having troops from Crusch’s camp, who made up most of their force, follow Anastasia’s plan. It wasn’t that simple."
+  },
+  {
+    "id": "section/5011/line/147/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5011/line/147/msg_text",
+    "ja": "えー。\nどうする、ヴィル爺？",
+    "en": "Hmm. What do you think, Old Man Wil?"
+  },
+  {
+    "id": "section/5011/line/148/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/5011/line/148/msg_text",
+    "ja": "此度、私は個人としてスバル殿に協力する\n立場と認識しております。\nその他の判断はフェリス、そちらの役目",
+    "en": "It is my understanding that I am here to help Master Subaru in my own capacity. Any other decision is yours to make, Ferris."
+  },
+  {
+    "id": "section/5011/line/149/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5011/line/149/msg_text",
+    "ja": "もー、都合のいいこと言っちゃって！\nはいはい、わかりましたー",
+    "en": "Oh, sure, that’s convenient for you! Yeah, yeah, I get it."
+  },
+  {
+    "id": "section/5011/line/150/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/5011/line/150/msg_text",
+    "ja": "フェリちゃんとしては、スバルきゅんよりも\nアナスタシア様の指示のほうが\n安心できるので異存ありませーん",
+    "en": "Ferri would feel a lot better taking orders from Lady Anastasia than from Subaru sweetie, so I have no objections."
+  },
+  {
+    "id": "section/5011/line/151/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/151/msg_text",
+    "ja": "じゃあ、さっそく聞かせてくれ\nアナスタシアさんの作戦ってやつを",
+    "en": "Then let’s hear it. What’s your plan, Anastasia?"
+  },
+  {
+    "id": "section/5011/line/152/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/152/msg_text",
+    "ja": "今回、ウチは『秘密兵器』を\n二つ持ってきたんよ",
+    "en": "I’ve brought two secret weapons with me this time."
+  },
+  {
+    "id": "section/5011/line/153/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/153/msg_text",
+    "ja": "これが秘密兵器、その一や",
+    "en": "Here’s secret weapon number one."
+  },
+  {
+    "id": "section/5011/line/154/msg_text",
+    "ja": "そう言って、彼女が取り出したのは\n携帯用手鏡のようだが――",
+    "en": "It looked like a small hand mirror."
+  },
+  {
+    "id": "section/5011/line/155/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/155/msg_text",
+    "ja": "これって……",
+    "en": "Is that...?"
+  },
+  {
+    "id": "section/5011/line/156/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/156/msg_text",
+    "ja": "「対話鏡」や",
+    "en": "A conversation mirror."
+  },
+  {
+    "id": "section/5011/line/157/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/157/msg_text",
+    "ja": "離れていても話すことができる\n『ミーティア』の一種……\n結構貴重品なんよ？",
+    "en": "It’s a metia that lets you speak to someone far away. They’re quite valuable, you know."
+  },
+  {
+    "id": "section/5011/line/158/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/158/msg_text",
+    "ja": "『対話鏡』が秘密兵器、ですか",
+    "en": "A conversation mirror is your secret weapon?"
+  },
+  {
+    "id": "section/5011/line/159/msg_text",
+    "ja": "ユリウスが不思議そうに\nアナスタシアを見つめた。",
+    "en": "Julius gave Anastasia a puzzled look."
+  },
+  {
+    "id": "section/5011/line/160/msg_text",
+    "ja": "彼女の言ったとおり確かに貴重品では\nあるが、騎士団の連携行動にも使われる、\n彼にとっては日常的な装備である。",
+    "en": "She was right that they were valuable, but the Royal Guard used them to coordinate. To him, it was everyday equipment."
+  },
+  {
+    "id": "section/5011/line/161/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/161/msg_text",
+    "ja": "まぁ、順番に経緯を話そか。\nそもそもこれは、ナツキくんが\n話を持ち掛けてくる前の話なんやけど",
+    "en": "Well, let me tell you how this started. This was before you approached me with your proposal, Subaru."
+  },
+  {
+    "id": "section/5011/line/162/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/162/msg_text",
+    "ja": "事の発端は、\nこの街道での『ミーティア』の取引で\n複数の偽名が使われたことや",
+    "en": "It began when we noticed several false names being used to trade metia on this highway."
+  },
+  {
+    "id": "section/5011/line/163/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/163/msg_text",
+    "ja": "そのとき、実際には\nここにいなかったはずの行商人が、",
+    "en": "A traveling merchant who couldn’t have been here at the time..."
+  },
+  {
+    "id": "section/5011/line/165/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/165/msg_text",
+    "ja": "名前を変えて何度も、\n『ミーティア』を取引していた",
+    "en": "...was trading metia repeatedly under different names."
+  },
+  {
+    "id": "section/5011/line/166/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/166/msg_text",
+    "ja": "やのに、行儀の悪い貴族が\n秘密裏に入手したいう形跡もない",
+    "en": "And there was no sign of any ill-behaved noble buyin’ them in secret."
+  },
+  {
+    "id": "section/5011/line/167/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/167/msg_text",
+    "ja": "……もしや、その『ミーティア』を\n購入していたのが魔女教徒？",
+    "en": "...Could it have been Witch Cultists buying the metia?"
+  },
+  {
+    "id": "section/5011/line/168/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/168/msg_text",
+    "ja": "え、ちょ、どういうこと！？",
+    "en": "Wait, hold on. How do you figure?"
+  },
+  {
+    "id": "section/5011/line/169/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/169/msg_text",
+    "ja": "『対話鏡』はその利便性ゆえ、\n騎士団の他に魔女教徒たちも\n利用しているという情報がある",
+    "en": "Conversation mirrors are so useful that we have reports of Witch Cultists using them as much as the knights do."
+  },
+  {
+    "id": "section/5011/line/170/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/170/msg_text",
+    "ja": "このタイミングでわざわざ『対話鏡』を\nいくつも手に入れようとするなんて、",
+    "en": "And if somebody’s gone to the trouble of getting their hands on several conversation mirrors at this particular moment..."
+  },
+  {
+    "id": "section/5011/line/171/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/171/msg_text",
+    "ja": "騎士団でも行儀の悪い貴族でもなければ、\n魔女教徒しかいないってわけか",
+    "en": "...if it wasn’t the knights or some noble misbehaving, that just leaves the Witch’s Cult."
+  },
+  {
+    "id": "section/5011/line/172/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/172/msg_text",
+    "ja": "点と点が線としてつながったんは、\nナツキくんの話を聞いてからやけどね",
+    "en": "All the pieces only came together after I spoke with Subaru, mind you."
+  },
+  {
+    "id": "section/5011/line/173/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/173/msg_text",
+    "ja": "ラッセルさんに頼んで\nそのとき誰がどこにいたのか\n商人の情報網を駆使して",
+    "en": "I asked Russell to work out who was where at the time, callin’ on all his merchant contacts."
+  },
+  {
+    "id": "section/5011/line/174/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/174/msg_text",
+    "ja": "洗い出して、\nようやく尻尾を捕まえることができたわ",
+    "en": "Once we’d gone through it all, I finally had a trail I could follow."
+  },
+  {
+    "id": "section/5011/line/175/msg_text",
+    "ja": "たとえば、行動ルートや荷の仕入れ量に、\n地竜の餌の量、宿の利用回数――\nわずかな違和感も、商人の間では噂になる。",
+    "en": "The routes they took, how much stock they bought, how much fodder their ground dragons ate, how often they stayed at inns. The smallest irregularity became gossip among merchants."
+  },
+  {
+    "id": "section/5011/line/176/msg_text",
+    "ja": "それらと犯行の手口を照らし合わせると、\nやがて、犯人自身も気づいていない\n思考の癖が浮かび上がってくる――",
+    "en": "Compare all that with how the deals were done, and patterns would emerge in the culprit’s thinking, patterns even they hadn’t noticed."
+  },
+  {
+    "id": "section/5011/line/177/msg_text",
+    "ja": "取引相手や検数人……個人の目をごまかす\nことはできても、『商人の情報網』から\n逃れることはできないのだ。",
+    "en": "A trading partner or a cargo inspector could be fooled. There was no escaping the eyes of the whole merchant network."
+  },
+  {
+    "id": "section/5011/line/178/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/178/msg_text",
+    "ja": "――感服しました",
+    "en": "...I’m impressed."
+  },
+  {
+    "id": "section/5011/line/179/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/179/msg_text",
+    "ja": "すでに、魔女教徒に『対話鏡』を\n横流しした商人の特定まで済んでいるとは",
+    "en": "You’ve already identified the merchant who funneled conversation mirrors to the Witch’s Cult."
+  },
+  {
+    "id": "section/5011/line/180/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/180/msg_text",
+    "ja": "すげぇ……ってのはわかるんだけど！",
+    "en": "I get that it’s impressive. I do!"
+  },
+  {
+    "id": "section/5011/line/181/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/181/msg_text",
+    "ja": "一刻を争う状況だ。今からその\n関係者を縛り上げてるような暇は……",
+    "en": "But we’re racing the clock here. We don’t have time to start rounding up everybody involved..."
+  },
+  {
+    "id": "section/5011/line/182/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/182/msg_text",
+    "ja": "ウチの睨んだところ、売り手と魔女教も\n『対話鏡』で連携して動いとる",
+    "en": "My guess is the seller and the Witch’s Cult are also coordinating through conversation mirrors."
+  },
+  {
+    "id": "section/5011/line/183/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/183/msg_text",
+    "ja": "大商人の共犯者がおらんことは洗ったけど\n協力者抜きでは難しい足取りなんよね",
+    "en": "I checked that they didn’t have a major merchant helpin’ them, but they could hardly have covered that ground without someone’s cooperation."
+  },
+  {
+    "id": "section/5011/line/184/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/184/msg_text",
+    "ja": "ということは、売り手を捕まえれば、\nそこから魔女教の動きまでわかる……？",
+    "en": "Then if we catch the seller, we could figure out what the Witch’s Cult is doing from there...?"
+  },
+  {
+    "id": "section/5011/line/185/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/185/msg_text",
+    "ja": "と、ウチは睨んでる",
+    "en": "That’s what I think."
+  },
+  {
+    "id": "section/5011/line/186/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/186/msg_text",
+    "ja": "まぁ、この短時間で証拠までは\n見つけられんかったから、",
+    "en": "We didn’t find proof in the time we had, though."
+  },
+  {
+    "id": "section/5011/line/187/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/187/msg_text",
+    "ja": "言い逃れできんよう\n一芝居打たなあかんけどね",
+    "en": "We’ll need to put on a little show to make sure they can’t talk their way out of it."
+  },
+  {
+    "id": "section/5011/line/188/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/188/msg_text",
+    "ja": "証拠を残さなかったってことは、\nかなりの名演にしないと駄目そうだな……",
+    "en": "If they didn’t leave any evidence, it’s gonna have to be one hell of a performance."
+  },
+  {
+    "id": "section/5011/line/189/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/189/msg_text",
+    "ja": "大丈夫、心配あらへんよ。その準備も\nここにくるまでに済ましてきたから",
+    "en": "You needn’t worry. I made those arrangements before I got here, too."
+  },
+  {
+    "id": "section/5011/line/190/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/190/msg_text",
+    "ja": "おいおいおい、本気かよ？\nいったい、どこまで事前に準備してんだ？",
+    "en": "Come on, are you serious? How much of this did you plan ahead of time?"
+  },
+  {
+    "id": "section/5011/line/191/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/191/msg_text",
+    "ja": "あかんなぁ、ナツキくん。\nそんな考えやと、この先も大変やよ？",
+    "en": "That won’t do, Subaru. Keep thinkin’ that way and you’ll have a hard time of it."
+  },
+  {
+    "id": "section/5011/line/192/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/192/msg_text",
+    "ja": "本番なんて、ただのおまけ。\n本質は戦いの前にあるんやから",
+    "en": "The actual contest is almost an afterthought. What really matters happens before it starts."
+  },
+  {
+    "id": "section/5011/line/193/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/193/msg_text",
+    "ja": "戦いも交渉も同じや。事前にどれだけ\n緻密に準備できたかで決まるんよ",
+    "en": "A fight or a negotiation, it’s the same. It comes down to how carefully you prepared."
+  },
+  {
+    "id": "section/5011/line/194/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/194/msg_text",
+    "ja": "それは私も反対したのだが……",
+    "en": "I voiced the same objection myself, but..."
+  },
+  {
+    "id": "section/5011/line/195/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/195/msg_text",
+    "ja": "アナスタシアさんに言い負かされたと……。\n最優の騎士も形無しだな",
+    "en": "...you got talked into it by Anastasia. So much for the Finest of Knights."
+  },
+  {
+    "id": "section/5011/line/196/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/196/msg_text",
+    "ja": "そないに褒められてもなんも出んよぉ",
+    "en": "Flatter me all you like, it won’t get you anythin’."
+  },
+  {
+    "id": "section/5011/line/197/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/197/msg_text",
+    "ja": "褒めてねぇから！",
+    "en": "That wasn’t flattery!"
+  },
+  {
+    "id": "section/5011/line/198/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/198/msg_text",
+    "ja": "……だが、同行されるとなった以上は\n最善を尽くし、全力でお守りする。\nそれが騎士……いや、傭兵の務めだ",
+    "en": "...But now that she has elected to come, I shall do all I can to protect her. That is my duty as a knight... as a mercenary, of course."
+  },
+  {
+    "id": "section/5011/line/199/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/5011/line/199/msg_text",
+    "ja": "せや！　お嬢のことはワイらがしっかり\n守ったる！　心配せんでええ",
+    "en": "Aye! We’ll look after the missus good and proper! You don’t have to worry about her."
+  },
+  {
+    "id": "section/5011/line/200/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/5011/line/200/msg_text",
+    "ja": "おー！　ダンチョーの言うとーり！\nミミとかティビー、ユリウスががんばる！",
+    "en": "Yeah! What the captain said! Mimi and Tivey and Julius will try super hard!"
+  },
+  {
+    "id": "section/5011/line/201/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/201/msg_text",
+    "ja": "そこ！　ユーリだから、ユーリ！",
+    "en": "Hey! Juli! His name’s Juli!"
+  },
+  {
+    "id": "section/5011/line/202/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/202/msg_text",
+    "ja": "……実際、援軍はすげぇありがたいよ。\n俺は猫の手も借りたいとこだから",
+    "en": "...Honestly, I’m glad for the reinforcements. I’d take any help I could get right now."
+  },
+  {
+    "id": "section/5011/line/203/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/203/msg_text",
+    "ja": "アナスタシアさんは戦える人じゃない。\n俺はそう思ってたもんだから……",
+    "en": "I’d just assumed you weren’t the fighting type, Anastasia..."
+  },
+  {
+    "id": "section/5011/line/204/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/204/msg_text",
+    "ja": "それはその通り。ウチは剣振ったり\n魔法使ったりは滅法苦手やからね",
+    "en": "You got that right. Give me a sword or ask me to cast a spell, and I’m hopeless."
+  },
+  {
+    "id": "section/5011/line/205/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/5011/line/205/msg_text",
+    "ja": "そういうんは得意な人に任せるに限るわ",
+    "en": "Best leave things like that to people who know what they’re doin’."
+  },
+  {
+    "id": "section/5011/line/206/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/206/msg_text",
+    "ja": "得意な人って……",
+    "en": "People who know what they’re doing...?"
+  },
+  {
+    "id": "section/5011/line/22045/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/22045/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5011/line/46286/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/46286/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5011/line/53854/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/53854/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5011/line/70112/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/5011/line/70112/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5011/line/89687/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5011/line/89687/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/5011/scene/1010/name",
+    "ja": "思わぬ助っ人",
+    "en": "An Unexpected Ally"
+  },
+  {
+    "id": "section/5011/scene/1010/route",
+    "ja": "IFルート：アナスタシア",
+    "en": "IF Route: Anastasia"
+  }
+]

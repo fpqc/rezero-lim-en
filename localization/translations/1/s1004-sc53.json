@@ -1,0 +1,577 @@
+[
+  {
+    "id": "section/1004/line/530/msg_text",
+    "ja": "――怪しまれながらも取引についての話を始\nめるスバルは、フェルトが到着する前にロム\n爺を懐柔しようと思いつく。",
+    "en": "Despite Rom’s suspicions, Subaru starts discussing the deal. He decides to win the old man over before Felt arrives."
+  },
+  {
+    "id": "section/1004/line/531/msg_text",
+    "ja": "――盗品蔵・昼",
+    "en": "The Loot House — Day"
+  },
+  {
+    "id": "section/1004/line/532/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/532/msg_text",
+    "ja": "俺は徽章を探してる。俺を助けてくれた\n銀髪美少女の持ちモンだ。\nそしてそいつはフェルトが持ってくる",
+    "en": "I’m looking for an insignia. It belongs to a beautiful silver-haired girl who saved me. And Felt’s going to bring it in."
+  },
+  {
+    "id": "section/1004/line/533/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/533/msg_text",
+    "ja": "徽章……？\nそれも銀髪の女性の？\nそれはもしや……",
+    "en": "An insignia…? Belonging to a silver-haired woman, no less? Could it be…?"
+  },
+  {
+    "id": "section/1004/line/534/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/534/msg_text",
+    "ja": "俺はそれを買い取りたい。\nそしてなるべく素早くここを立ち去りたい",
+    "en": "I want to buy it. Then I want to get out of here as fast as possible."
+  },
+  {
+    "id": "section/1004/line/535/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/535/msg_text",
+    "ja": "ふん、わけありじゃの。\nフェルトの仕事まで知っとるなら、\n話が早いわい",
+    "en": "Hmph. There’s a story there, all right. If you know what Felt’s up to, that saves us some time."
+  },
+  {
+    "id": "section/1004/line/536/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/536/msg_text",
+    "ja": "じゃがその徽章、上物と聞いとるぞ。\nお前さんなんぞに、買い取れるのか？",
+    "en": "But I’ve heard that insignia’s worth good money. Can someone like you afford it?"
+  },
+  {
+    "id": "section/1004/line/536/option/0/msg_quote",
+    "ja": "そのために、爺さんと俺が\n話し合う必要があるんだよ",
+    "en": "That’s why you and I need to talk, old man."
+  },
+  {
+    "id": "section/1004/line/536/option/0/msg_quote_subject",
+    "ja": "交渉だ",
+    "en": "Suggest negotiating"
+  },
+  {
+    "id": "section/1004/line/536/option/1/msg_quote",
+    "ja": "買い取りに身なりは関係ねぇ。\n重要なのは金の力だ。そうだろ？",
+    "en": "How I dress doesn’t matter to a deal. What matters is money, right?"
+  },
+  {
+    "id": "section/1004/line/536/option/1/msg_quote_subject",
+    "ja": "金の力だ",
+    "en": "Appeal to money"
+  },
+  {
+    "id": "section/1004/line/537/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/537/msg_text",
+    "ja": "ふむ、妥当な話ではあるのう。\nじゃが、何を交渉する？",
+    "en": "Hmm. Fair enough. But what do we have to negotiate?"
+  },
+  {
+    "id": "section/1004/line/538/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/538/msg_text",
+    "ja": "これだよ。『ミーティア』だ。\n時間空間を切り取って、\n凍結させることができる",
+    "en": "This. It’s a metia. It can capture a piece of space and time and freeze it."
+  },
+  {
+    "id": "section/1004/line/539/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/539/msg_text",
+    "ja": "これはまた、不可思議な……\nとても興味深い",
+    "en": "Well, that is curious… Most intriguing."
+  },
+  {
+    "id": "section/1004/line/540/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/540/msg_text",
+    "ja": "スバル、\n君はこれをいったいどこで？",
+    "en": "Subaru, wherever did you find it?"
+  },
+  {
+    "id": "section/1004/line/541/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/541/msg_text",
+    "ja": "元々俺のもんだって。\nさてどうだ、爺さん。\nこいつの価値は、どんなもんだ？",
+    "en": "It was mine to begin with. Well, old man, what do you think it’s worth?"
+  },
+  {
+    "id": "section/1004/line/542/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/542/msg_text",
+    "ja": "ふむ……高値がつくのは間違いないの。\nフェルトが持ち込む品物とも、\n十分、取引する価値はあるじゃろう",
+    "en": "Hmm… No doubt it’d fetch a good price. Quite enough to trade for whatever Felt brings in, I’d say."
+  },
+  {
+    "id": "section/1004/line/543/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/543/msg_text",
+    "ja": "OK、それをフェルトにも\n説明してもらえると助かる",
+    "en": "Okay. It’d help if you could explain that to Felt, too."
+  },
+  {
+    "id": "section/1004/line/544/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/544/msg_text",
+    "ja": "ずいぶんと段取りのいいことだ。\nいったい、どれだけ先を考えている？",
+    "en": "You’ve planned this remarkably well. How far ahead have you thought it through?"
+  },
+  {
+    "id": "section/1004/line/544/option/0/msg_quote",
+    "ja": "そりゃ、命がかかってるからな",
+    "en": "Well, there are lives on the line."
+  },
+  {
+    "id": "section/1004/line/544/option/0/msg_quote_subject",
+    "ja": "命かけだから",
+    "en": "Lives are on the line"
+  },
+  {
+    "id": "section/1004/line/544/option/1/msg_quote",
+    "ja": "腕っ節じゃかなわねぇことが多いからな。\nその分、頭を使ってんのさ",
+    "en": "There’s a lot I can’t handle with my fists. So I make up for it by using my head."
+  },
+  {
+    "id": "section/1004/line/544/option/1/msg_quote_subject",
+    "ja": "頭を使ったから",
+    "en": "You used your head"
+  },
+  {
+    "id": "section/1004/line/545/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/545/msg_text",
+    "ja": "なんじゃ、物騒な話は御免じゃぞ",
+    "en": "What’s this? I’ll have no trouble here, you hear?"
+  },
+  {
+    "id": "section/1004/line/546/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/546/msg_text",
+    "ja": "物騒な話にしないために頼んでんだよ",
+    "en": "Keeping it from turning into trouble is why I’m asking."
+  },
+  {
+    "id": "section/1004/line/547/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/547/msg_text",
+    "ja": "じゃ、フェルトがくるまで、\n待たせてもらうぜ",
+    "en": "Well, we’ll wait here until Felt arrives."
+  },
+  {
+    "id": "section/1004/line/548/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/548/msg_text",
+    "ja": "構わんが、辺りのものに触るでないぞ。\nそれと、何も出さんからな",
+    "en": "Suit yourselves. Don’t touch anything, and I’m not serving you a thing."
+  },
+  {
+    "id": "section/1004/line/549/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/549/msg_text",
+    "ja": "ういうい、了解。\nユーリも、それでいいよな？",
+    "en": "Yep, yep, got it. That good with you too, Juli?"
+  },
+  {
+    "id": "section/1004/line/550/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/550/msg_text",
+    "ja": "外だろうと中だろうと、\n私の仕事は君の護衛だ。問題はないよ",
+    "en": "Indoors or out, my job is to protect you. I have no objection."
+  },
+  {
+    "id": "section/1004/line/551/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/551/msg_text",
+    "ja": "ああ、頼んだぜ。こっからが、\n正念場ってやつだ……",
+    "en": "Right, I’m counting on you. This is where it gets serious…"
+  },
+  {
+    "id": "section/1004/line/552/msg_text",
+    "ja": "――盗品蔵・夕方",
+    "en": "The Loot House — Evening"
+  },
+  {
+    "id": "section/1004/line/553/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/553/msg_text",
+    "ja": "おっと、きたようじゃな。\nちと外すぞい",
+    "en": "Oh, sounds like she’s here. Excuse me a moment."
+  },
+  {
+    "id": "section/1004/line/554/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/554/msg_text",
+    "ja": "スバル、一つ教えてくれ。\nこの交渉、『腸狩り』にどう繋がる？",
+    "en": "Subaru, tell me one thing. How does this deal tie into the Bowel Hunter?"
+  },
+  {
+    "id": "section/1004/line/555/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/555/msg_text",
+    "ja": "……もうじき、エルザがここにくる。\nフェルトが持ってきた徽章を回収しに、な",
+    "en": "…Elsa will be here soon to collect the insignia Felt’s bringing."
+  },
+  {
+    "id": "section/1004/line/556/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/556/msg_text",
+    "ja": "その際、『腸狩り』が暴力に訴える可能性が\nある、か。そのための私というわけだ",
+    "en": "And the Bowel Hunter may resort to violence. That’s where I come in."
+  },
+  {
+    "id": "section/1004/line/557/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/557/msg_text",
+    "ja": "だが、わざわざ君が徽章を買い取る理由が、\nわからないな。何故だ？",
+    "en": "But I still don’t understand why you need to buy the insignia yourself. Why do it?"
+  },
+  {
+    "id": "section/1004/line/558/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/558/msg_text",
+    "ja": "それを持ち主に返すためさ",
+    "en": "To give it back to its owner."
+  },
+  {
+    "id": "section/1004/line/559/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/559/msg_text",
+    "ja": "……そうか。いいだろう。\n今はその答えで納得しておくとするさ",
+    "en": "…I see. Very well. I’ll be content with that answer for now."
+  },
+  {
+    "id": "section/1004/line/560/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/560/msg_text",
+    "ja": "助かるぜ。\nじゃ、あとは俺に任せてくれ",
+    "en": "Thanks. You can leave the rest to me."
+  },
+  {
+    "id": "section/1004/line/561/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/561/msg_text",
+    "ja": "はー、疲れた疲れた。\nったく、あの姉ちゃんしつこいったら\nねーっての……って、ああ？",
+    "en": "Phew, I’m beat. Geez, that lady just wouldn’t leave me alone… Huh?"
+  },
+  {
+    "id": "section/1004/line/562/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/562/msg_text",
+    "ja": "なんだよ、この兄ちゃんたちは。\n先客がいるなんて聞いてねーぞ",
+    "en": "Who are these guys? Nobody told me there’d be other customers."
+  },
+  {
+    "id": "section/1004/line/563/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/563/msg_text",
+    "ja": "それなんじゃがな。\n連中はお前さんの客じゃよ、客",
+    "en": "Well, about that. They’re your customers, you see."
+  },
+  {
+    "id": "section/1004/line/564/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/564/msg_text",
+    "ja": "はーん。ま、話はわかったよ。\nけど、いきなりこられても困んだよな",
+    "en": "Huh. Okay, I get it. But springing this on me doesn’t exactly help."
+  },
+  {
+    "id": "section/1004/line/565/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/565/msg_text",
+    "ja": "アタシにアンタらの頼みを聞く義理は\nねーんだ。それぐらいわかってんだろ？",
+    "en": "I don’t owe you guys any favors. You get that much, right?"
+  },
+  {
+    "id": "section/1004/line/565/option/0/msg_quote",
+    "ja": "うまい話が目の前にあるってのに\nそれを見逃すのか？",
+    "en": "You’ve got a sweet deal right in front of you. You’re gonna let it pass?"
+  },
+  {
+    "id": "section/1004/line/565/option/0/msg_quote_subject",
+    "ja": "追加の利益・大",
+    "en": "More profit"
+  },
+  {
+    "id": "section/1004/line/565/option/1/msg_quote",
+    "ja": "どうせ盗んだ代物だろ？\nそれを手放せば大儲けできるんだぜ？",
+    "en": "You stole it anyway, right? You stand to make a killing if you let it go."
+  },
+  {
+    "id": "section/1004/line/565/option/1/msg_quote_subject",
+    "ja": "良心の呵青・小",
+    "en": "A little guilt"
+  },
+  {
+    "id": "section/1004/line/566/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/566/msg_text",
+    "ja": "うまい話ってのは、兄ちゃんたちが\n信用できる相手だったらの話だろ",
+    "en": "It’s only a sweet deal if I can trust you guys."
+  },
+  {
+    "id": "section/1004/line/567/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/567/msg_text",
+    "ja": "そっちのアンタはどう思ってんだ？\n交渉下手な相方に任せっきりかよ？",
+    "en": "What do YOU think? Just gonna leave it all to your lousy negotiator of a partner?"
+  },
+  {
+    "id": "section/1004/line/568/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/568/msg_text",
+    "ja": "……私はあくまで彼の護衛だ。\nただ、そう前置きした上で付け加えるなら、\n信頼とは砂の城のようなもの",
+    "en": "…I’m here solely as his escort. With that said, trust is like a castle built of sand."
+  },
+  {
+    "id": "section/1004/line/569/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/569/msg_text",
+    "ja": "形作るのは難しく、容易く崩れやすい。\n君と我々の間でその溝を埋めるのは\n容易いことではないだろうね",
+    "en": "It is difficult to build and easily crumbles. Bridging the gap between you and us will not be easy."
+  },
+  {
+    "id": "section/1004/line/570/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/570/msg_text",
+    "ja": "ハッ、気取った物言いが気に入らねーが、\nアタシもそいつと同意見だよ",
+    "en": "Ha. I can’t stand the fancy talk, but I agree with the guy."
+  },
+  {
+    "id": "section/1004/line/571/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/571/msg_text",
+    "ja": "嫌な方向に意気投合するなよ……",
+    "en": "Of all the things you two could’ve agreed on…"
+  },
+  {
+    "id": "section/1004/line/572/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/572/msg_text",
+    "ja": "お互い、わかり合えねーって同意したんだ。\nそしたら、話はしまいだろ？\nとっととアンタらは……",
+    "en": "We’ve agreed we can’t see eye to eye. So we’re done talking, right? Now get the hell—"
+  },
+  {
+    "id": "section/1004/line/573/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/573/msg_text",
+    "ja": "いや？　それは早計だ。\n私は信頼し合うのは困難だと言ったので\nあって、不可能だと言ったわけではない",
+    "en": "Oh? That’s a little hasty. I said it would be difficult to establish trust, not that it would be impossible."
+  },
+  {
+    "id": "section/1004/line/574/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/574/msg_text",
+    "ja": "ああ？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/1004/line/575/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/575/msg_text",
+    "ja": "無論、努力は必要だ。だが、困難である\nことは努力をしない理由にはならない",
+    "en": "Naturally, it will take effort. Difficulty is hardly a reason to make no effort at all."
+  },
+  {
+    "id": "section/1004/line/576/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/576/msg_text",
+    "ja": "この交渉には意味も意義も見出せる。\nだから、私は話し合いをまとめるために\n尽力する。――君の質問への答えは以上だ",
+    "en": "These talks serve a purpose, and I believe they’re worth having. Therefore I shall do my utmost to bring them to an agreement. That is my answer."
+  },
+  {
+    "id": "section/1004/line/577/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/577/msg_text",
+    "ja": "……は、わかったぜ。\n最初から気に食わねー雰囲気だと思って\nたんだが、ピンときた",
+    "en": "…Ha. Now I get it. Something about you rubbed me the wrong way from the start, and now I know what."
+  },
+  {
+    "id": "section/1004/line/578/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/578/msg_text",
+    "ja": "とっとと失せろよ、騎士様、貴族様。\nテメーらと話す口は、アタシにはねー！",
+    "en": "Get lost, Your High-and-Mighty Knighthood. I’ve got nothing to say to nobles and their kind!"
+  },
+  {
+    "id": "section/1004/line/579/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/579/msg_text",
+    "ja": "それだよ。なんでそんなアタシに都合の\nいい話を兄ちゃんが持ってくんだ？\nそんなの信用できるわけねーだろ",
+    "en": "That’s exactly it. Why would a guy like you bring me a deal that good? No way I’m buying it."
+  },
+  {
+    "id": "section/1004/line/580/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/580/msg_text",
+    "ja": "確かに、口は良く回るようだが……",
+    "en": "You certainly have a way with words, at least…"
+  },
+  {
+    "id": "section/1004/line/581/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/581/msg_text",
+    "ja": "金か……妥当じゃな。\nじゃが、肝心の金はどこじゃ？",
+    "en": "Money… Fair enough. But where is this money, then?"
+  },
+  {
+    "id": "section/1004/scene/53/name",
+    "ja": "今度こそ取り戻す",
+    "en": "This Time, I’ll Get It Back"
+  },
+  {
+    "id": "section/1004/scene/53/route",
+    "ja": "本編：ユリウスVer.",
+    "en": "Main Story: Julius Version"
+  }
+]

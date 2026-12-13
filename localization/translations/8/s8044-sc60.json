@@ -1,0 +1,607 @@
+[
+  {
+    "id": "section/8044/line/1/msg_text",
+    "ja": "――レムの元へ向かう途中、スバルは倉庫で\n見付けた手紙について調べる……",
+    "en": "—On the way to Rem, Subaru investigates the letter he found in the storehouse…"
+  },
+  {
+    "id": "section/8044/line/10/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/10/msg_text",
+    "ja": "――スバル殿、その手紙、\n私も拝見してよろしいでしょうか？",
+    "en": "—Master Subaru, may I have a look at that letter?"
+  },
+  {
+    "id": "section/8044/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/11/msg_text",
+    "ja": "もちろんっていうか、俺には何が書いて\nあるのかさっぱりなんでヴィルヘルムさんに\n読んでもらおうと思ってたところです",
+    "en": "Of course. I have no clue what it says, and I was just going to ask you to read it, Wilhelm."
+  },
+  {
+    "id": "section/8044/line/12/msg_text",
+    "ja": "スバルが差し出す手紙を受取って、\nヴィルヘルムは目を走らせる。",
+    "en": "Wilhelm took the letter Subaru held out and scanned it."
+  },
+  {
+    "id": "section/8044/line/13/msg_text",
+    "ja": "月明かりに照らされるヴィルヘルムの表情が\nあからさまに曇った。",
+    "en": "His expression visibly darkened in the moonlight."
+  },
+  {
+    "id": "section/8044/line/14/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/14/msg_text",
+    "ja": "これは――",
+    "en": "This is…"
+  },
+  {
+    "id": "section/8044/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/15/msg_text",
+    "ja": "何か、わかったんですか？",
+    "en": "Did you find something?"
+  },
+  {
+    "id": "section/8044/line/16/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/16/msg_text",
+    "ja": "これは……王国軍の情報を、\n亜人連合に伝えるものです",
+    "en": "It’s a letter passing information on the Royal Army to the Demi-Human Alliance."
+  },
+  {
+    "id": "section/8044/line/17/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/17/msg_text",
+    "ja": "まさか、ロボス高地の王国軍に\nこのような密偵がいたなんて……！",
+    "en": "I never imagined there was a spy like this in the Royal Army at the Lobos Highlands…!"
+  },
+  {
+    "id": "section/8044/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/18/msg_text",
+    "ja": "へ？　ちょ、ちょっと待ってください。\n密偵って、どういう――",
+    "en": "Huh? H-Hang on. What do you mean, a spy?"
+  },
+  {
+    "id": "section/8044/line/19/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/19/msg_text",
+    "ja": "この手紙は、頂上砦の倉庫にあったと\nおっしゃいましたね？",
+    "en": "You said you found this letter in the storehouse of the summit fortress, correct?"
+  },
+  {
+    "id": "section/8044/line/2/msg_text",
+    "ja": "――ロボス高地の森・夜",
+    "en": "—Woods of the Lobos Highlands. Night."
+  },
+  {
+    "id": "section/8044/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/20/msg_text",
+    "ja": "は、はい――って、まさか",
+    "en": "Y-Yes… Oh, you mean…"
+  },
+  {
+    "id": "section/8044/line/21/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/21/msg_text",
+    "ja": "王国軍と亜人連合が奪い合いを\n繰り返しながら共用していた砦の倉庫\n……情報のやり取りは容易だったでしょう",
+    "en": "The Royal Army and the Demi-Human Alliance took turns seizing that fortress and using its storehouse. Exchanging information would’ve been easy."
+  },
+  {
+    "id": "section/8044/line/21331/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/21331/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8044/line/22/msg_text",
+    "ja": "理屈としてはわかる。\nとてつもなく単純な話だ。",
+    "en": "The logic made sense. It was remarkably simple."
+  },
+  {
+    "id": "section/8044/line/23/msg_text",
+    "ja": "しかし、あまりにも単純すぎて、\n逆に拍子抜けしてしまう。そんなに簡単に\nスパイ行為を働ける戦場があっていいのか？",
+    "en": "It was so simple it took him aback. Could there really be a battlefield where spying was that easy?"
+  },
+  {
+    "id": "section/8044/line/24/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8044/line/24/msg_text",
+    "ja": "ええっと……つまり、王国軍の中に味方の\n情報を敵に渡してた人がいたってこと？",
+    "en": "Um… So someone in the Royal Army was passing information about their own side to the enemy?"
+  },
+  {
+    "id": "section/8044/line/25/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/25/msg_text",
+    "ja": "はい、この手紙が示しているのは、\nそういうことです",
+    "en": "Yes. That’s what the letter indicates."
+  },
+  {
+    "id": "section/8044/line/26/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/26/msg_text",
+    "ja": "ここに記載されているのは奇襲の可能性や、\n亜人連合に砦を奪われたときに王国軍が\n砦に仕掛けておく罠の位置などですね",
+    "en": "It notes the possibility of a surprise attack and the locations of traps the Royal Army would leave behind if the Alliance seized the fortress."
+  },
+  {
+    "id": "section/8044/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/27/msg_text",
+    "ja": "たった今王国軍から奪った砦にいたけど、\n罠なんて仕掛けられてました？",
+    "en": "We were in the fortress just after the Royal Army lost it. Did we see any traps?"
+  },
+  {
+    "id": "section/8044/line/28/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8044/line/28/msg_text",
+    "ja": "さっきはタルコさんが奇襲したんだから、\n王国軍には罠を仕掛ける余裕なんて\nなかったんじゃない？",
+    "en": "Tarco took them by surprise, though. They probably didn’t have time to set any traps, did they?"
+  },
+  {
+    "id": "section/8044/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/29/msg_text",
+    "ja": "あ、そう言われてみればそうだった",
+    "en": "Oh, right. Good point."
+  },
+  {
+    "id": "section/8044/line/3/msg_text",
+    "ja": "レムが隠れている洞窟を目指す道中。",
+    "en": "They were on their way to the cave where Rem was hiding."
+  },
+  {
+    "id": "section/8044/line/30/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/30/msg_text",
+    "ja": "――――ううむ",
+    "en": "…Hmm."
+  },
+  {
+    "id": "section/8044/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/31/msg_text",
+    "ja": "ヴィルヘルムさん、\nまだ何か気付いたことが？",
+    "en": "Did you notice something else, Wilhelm?"
+  },
+  {
+    "id": "section/8044/line/32/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/32/msg_text",
+    "ja": "ここだけ、他とは異なる筆跡で書かれている\n『3・8騎士』というのが、なんなのか……",
+    "en": "This part is in a different hand from the rest. What might “3·8 Knight” mean…?"
+  },
+  {
+    "id": "section/8044/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/33/msg_text",
+    "ja": "何かの暗号とか、符牒ですかね？",
+    "en": "Some kind of code or password, maybe?"
+  },
+  {
+    "id": "section/8044/line/34/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/34/msg_text",
+    "ja": "おそらく……それと、今気がついたのですが\n手紙の内容も少し不自然です",
+    "en": "Perhaps… And I just noticed there’s something a little odd about the contents of the letter itself."
+  },
+  {
+    "id": "section/8044/line/35/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/35/msg_text",
+    "ja": "この情報では\n王国軍を壊滅させるには至らない……",
+    "en": "This information wouldn’t be enough to destroy the Royal Army."
+  },
+  {
+    "id": "section/8044/line/36/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/36/msg_text",
+    "ja": "進行経路や襲撃日……あるいは、\n砦を防備する人員の配置や人数であれば\nわかるのですが……",
+    "en": "I could understand passing on the route of advance or the date of an attack, or the positions and numbers of the fortress defenders…"
+  },
+  {
+    "id": "section/8044/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/37/msg_text",
+    "ja": "スパイ行為を働いて伝えるにしては、\n内容がしょぼい、と――",
+    "en": "You mean it’s not much to give away when you’ve gone to the trouble of spying…"
+  },
+  {
+    "id": "section/8044/line/38/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8044/line/38/msg_text",
+    "ja": "すぱい？",
+    "en": "“Spying”?"
+  },
+  {
+    "id": "section/8044/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/39/msg_text",
+    "ja": "んーと、\n間諜行為って言えばいいのかな？",
+    "en": "Um, how about “espionage”?"
+  },
+  {
+    "id": "section/8044/line/4/msg_text",
+    "ja": "砦から十分に離れ、自分たち以外の\n人の気配もなくなったのを確認してから、\nスバルは倉庫で手に入れた手紙を開いた。",
+    "en": "Once they’d put enough distance between themselves and the fortress and there was no sign of anyone else, Subaru opened the letter from the storehouse."
+  },
+  {
+    "id": "section/8044/line/40/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/40/msg_text",
+    "ja": "なんであれ、このようなものまで再現されて\nいるとは、『夢幻写本』とは恐ろしいですね。",
+    "en": "Be that as it may, it’s unnerving that the Dream Codex has reproduced even a thing like this."
+  },
+  {
+    "id": "section/8044/line/41/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8044/line/41/msg_text",
+    "ja": "ここがタルコさんたちが作った世界なら\n知らないものまで作り出せるのかしら",
+    "en": "If Tarco and Melio made this world, can they make things they don’t know about?"
+  },
+  {
+    "id": "section/8044/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/42/msg_text",
+    "ja": "あの二人がこれについて知ってる\n可能性は高そうだな",
+    "en": "There’s a good chance they know about this, then."
+  },
+  {
+    "id": "section/8044/line/43/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/43/msg_text",
+    "ja": "――少々、受け入れ難いことではありますが",
+    "en": "—I find that somewhat hard to accept."
+  },
+  {
+    "id": "section/8044/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/44/msg_text",
+    "ja": "――あ、すみません",
+    "en": "—Ah, I’m sorry."
+  },
+  {
+    "id": "section/8044/line/45/msg_text",
+    "ja": "ヴィルヘルムは、かつてタルコと\n戦場を共にしたことがあると言っていた。",
+    "en": "Wilhelm had said he’d once shared a battlefield with Tarco."
+  },
+  {
+    "id": "section/8044/line/46/msg_text",
+    "ja": "戦友をそんな風に言われれば、\n不愉快になるのは当たり前だ。",
+    "en": "Of course he’d be displeased to hear that said about an old comrade."
+  },
+  {
+    "id": "section/8044/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/47/msg_text",
+    "ja": "まぁ、この手紙のことは\nまたあとで考えましょう",
+    "en": "Well, we can think about the letter another time."
+  },
+  {
+    "id": "section/8044/line/48/msg_text",
+    "ja": "月の光が射し込む森を進んで、スバルたちは\nレムが隠れる洞窟に近付いていた。",
+    "en": "Subaru and the others followed the moonlight through the woods and neared the cave where Rem was hiding."
+  },
+  {
+    "id": "section/8044/line/49/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8044/line/49/msg_text",
+    "ja": "スバル、ホントに\nこんな場所にレムがいるの？",
+    "en": "Subaru, is Rem really in a place like this?"
+  },
+  {
+    "id": "section/8044/line/5/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8044/line/5/msg_text",
+    "ja": "スバル、何を見てるの？",
+    "en": "What are you looking at, Subaru?"
+  },
+  {
+    "id": "section/8044/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/50/msg_text",
+    "ja": "まぁ、見ててくれよ。\nたぶんもうちょっとしたら――",
+    "en": "Just watch. Any second now…"
+  },
+  {
+    "id": "section/8044/line/51/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/8044/line/51/msg_text",
+    "ja": "――スバルくん！",
+    "en": "—Subaru!"
+  },
+  {
+    "id": "section/8044/line/52/msg_text",
+    "ja": "闇の向こう側から、レムの声が響いた。",
+    "en": "Rem’s voice rang out through the dark."
+  },
+  {
+    "id": "section/8044/line/53/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8044/line/53/msg_text",
+    "ja": "――レム！？",
+    "en": "—Rem?!"
+  },
+  {
+    "id": "section/8044/line/54/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/8044/line/54/msg_text",
+    "ja": "スバルくん、スバルくん、スバルくん！\n本当にスバルくんです！　夢じゃない！\n幻じゃない！　スバルくんスバルくん！",
+    "en": "Subaru, Subaru, Subaru! It’s really you, Subaru! It’s not a dream! It’s not an illusion! Subaru, Subaru!"
+  },
+  {
+    "id": "section/8044/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/55/msg_text",
+    "ja": "おごぁっ――",
+    "en": "Oof—"
+  },
+  {
+    "id": "section/8044/line/56/msg_text",
+    "ja": "森の奥から駆けてきたレムが、\nスバルに飛びついて、押し倒した。",
+    "en": "Rem came running from deep in the woods, threw herself on Subaru, and knocked him over."
+  },
+  {
+    "id": "section/8044/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/57/msg_text",
+    "ja": "はは……。レムなら俺が近づいただけで、\n臭いで気付いてくれるって思っ――",
+    "en": "Ha ha… I figured once I got close enough you’d know it was me by the smell—"
+  },
+  {
+    "id": "section/8044/line/58/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/8044/line/58/msg_text",
+    "ja": "スバルくん、スバルくん！\nやっぱりきてくれました！　スバルくんは\n約束を破ったりしないんです！！",
+    "en": "Subaru, Subaru! I knew you’d come! You’d never go back on your promise!"
+  },
+  {
+    "id": "section/8044/line/59/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/8044/line/59/msg_text",
+    "ja": "あああ、レムのためにこんなに臭くなって！",
+    "en": "Ahhh! You got so smelly, just for Rem!"
+  },
+  {
+    "id": "section/8044/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/6/msg_text",
+    "ja": "いや、さっき倉庫の中で\nこっそり拾っちゃった手紙なんだけど……",
+    "en": "Well, it’s a letter I kind of helped myself to in the storehouse earlier…"
+  },
+  {
+    "id": "section/8044/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/60/msg_text",
+    "ja": "言い方！？",
+    "en": "Could you put it any other way?!"
+  },
+  {
+    "id": "section/8044/line/61/msg_text",
+    "ja": "レムはスバルに馬乗りになって\n顔を撫でたり胸に頬ずりをしたりと、\nとにかく二日ぶりのスバルを堪能する。",
+    "en": "Rem straddled Subaru, stroked his face, and rubbed her cheek against his chest, making the most of her first sight of him in two days."
+  },
+  {
+    "id": "section/8044/line/62/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8044/line/62/msg_text",
+    "ja": "ホントにレムがいたわ……",
+    "en": "Rem really was here…"
+  },
+  {
+    "id": "section/8044/line/63/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8044/line/63/msg_text",
+    "ja": "さすがスバル殿。\nどのような魔法を使ったのでしょうか――",
+    "en": "Impressive as ever, Master Subaru. What sort of magic did you use…?"
+  },
+  {
+    "id": "section/8044/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/64/msg_text",
+    "ja": "二人とも、感心する前に助けて――",
+    "en": "Can you two help me before you start marveling at it—"
+  },
+  {
+    "id": "section/8044/line/65/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/8044/line/65/msg_text",
+    "ja": "スバルくんーーーーっ！！",
+    "en": "Subaruuuu!"
+  },
+  {
+    "id": "section/8044/line/7/msg_text",
+    "ja": "月明かりを頼りに古びた紙に書かれた\n文字を目で追ってみるが、\nやはりスバルに中身は読めなかった。",
+    "en": "He followed the characters on the old paper in the moonlight. As he’d expected, he couldn’t read them."
+  },
+  {
+    "id": "section/8044/line/8/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8044/line/8/msg_text",
+    "ja": "手紙をこっそり持ってきちゃったの？\n今頃もらう人が困ってないかしら……",
+    "en": "You took someone’s letter? Won’t whoever was supposed to get it be looking for it by now?"
+  },
+  {
+    "id": "section/8044/line/87479/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/87479/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8044/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8044/line/9/msg_text",
+    "ja": "いや、あんな場所に隠してあって、\n受取人がいたのかは疑問だけども……",
+    "en": "The place somebody had it hidden, I doubt there was anyone waiting for it…"
+  },
+  {
+    "id": "section/8044/scene/60/name",
+    "ja": "謎の手紙",
+    "en": "The Mysterious Letter"
+  },
+  {
+    "id": "section/8044/scene/60/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

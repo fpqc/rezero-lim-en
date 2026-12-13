@@ -1,0 +1,62 @@
+[
+  {
+    "section": 920001,
+    "file": "ch920_s920001.json",
+    "playable": true,
+    "next": [
+      920002
+    ],
+    "scenes": {
+      "1": {
+        "entries": 285,
+        "codepoints": 4600,
+        "japanese": 4128,
+        "unique": 161,
+        "spoken": 142,
+        "narration": 1,
+        "words_est": 2070,
+        "tokens_est": 2760
+      }
+    },
+    "entries": 288,
+    "codepoints": 4658,
+    "japanese": 4178,
+    "unique": 163,
+    "spoken": 142,
+    "narration": 1,
+    "words_est": 2096,
+    "tokens_est": 2795,
+    "translated": 288,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 920002,
+    "file": "ch920_s920002.json",
+    "playable": true,
+    "next": [],
+    "scenes": {
+      "1": {
+        "entries": 12,
+        "codepoints": 174,
+        "japanese": 159,
+        "unique": 7,
+        "spoken": 6,
+        "narration": 0,
+        "words_est": 78,
+        "tokens_est": 104
+      }
+    },
+    "entries": 15,
+    "codepoints": 216,
+    "japanese": 195,
+    "unique": 9,
+    "spoken": 6,
+    "narration": 0,
+    "words_est": 97,
+    "tokens_est": 130,
+    "translated": 15,
+    "status": "translated",
+    "review": "pending"
+  }
+]

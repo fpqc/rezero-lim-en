@@ -1,0 +1,907 @@
+[
+  {
+    "id": "section/917021/line/1/msg_text",
+    "ja": "――魔獣を率いる四天王の一人を倒すため、\nエミリア一行とクルシュは洞窟へと向かう。\nそこにいた大精霊とは……",
+    "en": "Emilia's party and Crusch head to the cave to face the general leading the mabeasts. Who is the Great Spirit inside?"
+  },
+  {
+    "id": "section/917021/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/10/msg_text",
+    "ja": "なるほどな、\nその隙をついて潜入するってことか",
+    "en": "I see. So we'll seize the chance to sneak in."
+  },
+  {
+    "id": "section/917021/line/100084/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/917021/line/100084/msg_text",
+    "ja": "んふふー、血気盛んなのはいいけど、\n果たしてボクに勝てるかな？",
+    "en": "Hehe. I like your fighting spirit, but do you really think you can beat me?"
+  },
+  {
+    "id": "section/917021/line/100085/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/100085/msg_text",
+    "ja": "す、すげぇ威圧感だ……\nもしかして全力でやる気じゃねぇだろうな",
+    "en": "Th-that's a scary aura... You're not planning to go all out, are you?"
+  },
+  {
+    "id": "section/917021/line/11/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917021/line/11/msg_text",
+    "ja": "潜入？\n勇者は正々堂々戦うからこそ勇者なのだ。\n正面から真っ向と挑むのみ",
+    "en": "Sneak in? A Hero is a Hero because they fight openly and fairly. We march right in and challenge them."
+  },
+  {
+    "id": "section/917021/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/12/msg_text",
+    "ja": "クルシュさん！？　脳筋すぎない！？\nまさか、クルシュさんも\n職業勇者が脳に回って……！",
+    "en": "Lady Crusch?! Could you be any more reckless?! Don't tell me the Hero class is going to your head too...!"
+  },
+  {
+    "id": "section/917021/line/13/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917021/line/13/msg_text",
+    "ja": "覚悟せよ、不埒者どもよ――！",
+    "en": "Prepare yourselves, you villains!"
+  },
+  {
+    "id": "section/917021/line/14/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917021/line/14/msg_text",
+    "ja": "あ！　クルシュさんがいっちゃう！\nスバル、私たちも！",
+    "en": "Ah, there she goes! Come on, Subaru, let's go too!"
+  },
+  {
+    "id": "section/917021/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/15/msg_text",
+    "ja": "エミリアたんも！？　ちくしょう！\n勇者の血の気が多すぎる！",
+    "en": "You too, Emilia-tan?! Damn it, Heroes are all so hot-blooded!"
+  },
+  {
+    "id": "section/917021/line/16/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917021/line/16/msg_text",
+    "ja": "いきましょう、スバルくん！",
+    "en": "Let's go, Subaru!"
+  },
+  {
+    "id": "section/917021/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/17/msg_text",
+    "ja": "こうなりゃ勢いで押し切るしかねぇ！",
+    "en": "At this point, all we can do is rush 'em!"
+  },
+  {
+    "id": "section/917021/line/17645/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917021/line/17645/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/917021/line/18/msg_character",
+    "ja": "猫の魔獣",
+    "en": "Cat Mabeast"
+  },
+  {
+    "id": "section/917021/line/18/msg_text",
+    "ja": "もふもふー",
+    "en": "Fluff fluff."
+  },
+  {
+    "id": "section/917021/line/19/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917021/line/19/msg_text",
+    "ja": "はあああ――ツ！",
+    "en": "Hyaaaaah!"
+  },
+  {
+    "id": "section/917021/line/2/msg_text",
+    "ja": "――洞窟の前・昼",
+    "en": "Outside the Cave, Day"
+  },
+  {
+    "id": "section/917021/line/20/msg_character",
+    "ja": "猫の魔獣",
+    "en": "Cat Mabeast"
+  },
+  {
+    "id": "section/917021/line/20/msg_text",
+    "ja": "もふー！！",
+    "en": "Fluuuff!!"
+  },
+  {
+    "id": "section/917021/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/21/msg_text",
+    "ja": "すげぇ！　一気に吹っ飛んだ！\n百人一太刀……だっけか？",
+    "en": "Whoa! She sent them all flying! One Blow, One Hundred Felled, right?"
+  },
+  {
+    "id": "section/917021/line/22/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917021/line/22/msg_text",
+    "ja": "もとより威力と射程に優れた技だが、",
+    "en": "It's a technique with considerable power and range to begin with, but..."
+  },
+  {
+    "id": "section/917021/line/23/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917021/line/23/msg_text",
+    "ja": "今日はいささかキレが増しているな。\n踊り子よ、感謝する",
+    "en": "It's cutting a little sharper today. Thank you, Dancer."
+  },
+  {
+    "id": "section/917021/line/24/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917021/line/24/msg_text",
+    "ja": "いえ。ラムはこれが仕事なので",
+    "en": "Not at all. This is Ram's job."
+  },
+  {
+    "id": "section/917021/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/25/msg_text",
+    "ja": "踊ってないのにね！",
+    "en": "Without any dancing!"
+  },
+  {
+    "id": "section/917021/line/26/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917021/line/26/msg_text",
+    "ja": "しかし、やたらに数が多いな。\n一太刀で吹き飛ばせれば話も早いのだが",
+    "en": "Still, an unusual number of them. It would save us time if I could blow them all away with one stroke."
+  },
+  {
+    "id": "section/917021/line/27/msg_character",
+    "ja": "猫の魔獣",
+    "en": "Cat Mabeast"
+  },
+  {
+    "id": "section/917021/line/27/msg_text",
+    "ja": "もふもふー！",
+    "en": "Fluff fluff!"
+  },
+  {
+    "id": "section/917021/line/28/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917021/line/28/msg_text",
+    "ja": "私たちも続きましょう！\n――えいっ！",
+    "en": "Let's follow her lead! Hyah!"
+  },
+  {
+    "id": "section/917021/line/29/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917021/line/29/msg_text",
+    "ja": "はああ！",
+    "en": "Hyaah!"
+  },
+  {
+    "id": "section/917021/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/3/msg_text",
+    "ja": "あれが例の洞窟か。\n魔獣たちが次々に出てきてんな",
+    "en": "That's the cave, huh? Mabeasts keep coming out one after another."
+  },
+  {
+    "id": "section/917021/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/30/msg_text",
+    "ja": "くそ、みんな戦ってる――俺もやらないと",
+    "en": "Damn, everybody's fighting. I've got to do something too."
+  },
+  {
+    "id": "section/917021/line/31/msg_character",
+    "ja": "猫の魔獣",
+    "en": "Cat Mabeast"
+  },
+  {
+    "id": "section/917021/line/31/msg_text",
+    "ja": "もふもふー",
+    "en": "Fluff fluff."
+  },
+  {
+    "id": "section/917021/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/32/msg_text",
+    "ja": "もう俺は惑わされねえぞ。さっきは不覚を\n取ったが、今度こそ俺の右手がうなる――！",
+    "en": "You're not getting to me again. You caught me off guard last time, but now my right hand will show you what it can do!"
+  },
+  {
+    "id": "section/917021/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/33/msg_text",
+    "ja": "来た、あの時の感覚！",
+    "en": "There! That feeling again!"
+  },
+  {
+    "id": "section/917021/line/34/msg_text",
+    "ja": "スバルの身体を光が包み、激しく迸る。",
+    "en": "Brilliant light bursts forth, surrounding Subaru."
+  },
+  {
+    "id": "section/917021/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/35/msg_text",
+    "ja": "この場を切り抜ける武器、出てこい！",
+    "en": "Give me a weapon that can get us through this!"
+  },
+  {
+    "id": "section/917021/line/36/msg_text",
+    "ja": "光が収まると、\nスバルの手には何かが握られていた。",
+    "en": "When the light fades, something is in Subaru's hand."
+  },
+  {
+    "id": "section/917021/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/37/msg_text",
+    "ja": "よし、覚悟しろよお前ら。\n今からこのけん玉で――",
+    "en": "All right, get ready for this. With this kendama, I'll..."
+  },
+  {
+    "id": "section/917021/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/38/msg_text",
+    "ja": "なんでけん玉！？\n使いどころが微塵もねえよ！",
+    "en": "Why a kendama?! There isn't one good use for this!"
+  },
+  {
+    "id": "section/917021/line/39/msg_character",
+    "ja": "猫の魔獣",
+    "en": "Cat Mabeast"
+  },
+  {
+    "id": "section/917021/line/39/msg_text",
+    "ja": "もふー！",
+    "en": "Fluuuff!"
+  },
+  {
+    "id": "section/917021/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/4/msg_text",
+    "ja": "どっか抜け道みたいなところから\n入れりゃいいんだけど",
+    "en": "If only we could get in through a back entrance or something."
+  },
+  {
+    "id": "section/917021/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/40/msg_text",
+    "ja": "こうなりゃヤケだ。\nこの玉は当たると痛えぞ！",
+    "en": "To hell with it. It hurts if the ball hits you, you know!"
+  },
+  {
+    "id": "section/917021/line/41/msg_character",
+    "ja": "猫の魔獣",
+    "en": "Cat Mabeast"
+  },
+  {
+    "id": "section/917021/line/41/msg_text",
+    "ja": "も、もふぅ",
+    "en": "F-fluff..."
+  },
+  {
+    "id": "section/917021/line/42/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917021/line/42/msg_text",
+    "ja": "効いてますよ、スバルくん！\n魔獣が怖気づいています！",
+    "en": "It's working, Subaru! The mabeast is scared!"
+  },
+  {
+    "id": "section/917021/line/43/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917021/line/43/msg_text",
+    "ja": "ラムには哀れみの目に見えるわ",
+    "en": "It looks more like pity to Ram."
+  },
+  {
+    "id": "section/917021/line/44/msg_character",
+    "ja": "猫の魔獣",
+    "en": "Cat Mabeast"
+  },
+  {
+    "id": "section/917021/line/44/msg_text",
+    "ja": "もふぁー！",
+    "en": "Fluuuff!"
+  },
+  {
+    "id": "section/917021/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/45/msg_text",
+    "ja": "――もう対応してきやがった！？",
+    "en": "It figured it out already?!"
+  },
+  {
+    "id": "section/917021/line/46/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917021/line/46/msg_text",
+    "ja": "スバルくん！　危ない！",
+    "en": "Subaru, look out!"
+  },
+  {
+    "id": "section/917021/line/47/msg_character",
+    "ja": "猫の魔獣",
+    "en": "Cat Mabeast"
+  },
+  {
+    "id": "section/917021/line/47/msg_text",
+    "ja": "もふー！！",
+    "en": "Fluuuff!!"
+  },
+  {
+    "id": "section/917021/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/48/msg_text",
+    "ja": "危ねぇ！　助かったぜレム",
+    "en": "That was close! Thanks, Rem."
+  },
+  {
+    "id": "section/917021/line/49/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917021/line/49/msg_text",
+    "ja": "やはり武器が拳だけでは歯がゆいですね。\nもっと振り回せるような武器があれば……",
+    "en": "It really is frustrating to have only my fists for weapons. If I had something else to swing around..."
+  },
+  {
+    "id": "section/917021/line/5/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917021/line/5/msg_text",
+    "ja": "詳しい者に聞いたところ、\n入り口はあの一ヶ所だけのようだ",
+    "en": "I asked someone familiar with it. That appears to be the only entrance."
+  },
+  {
+    "id": "section/917021/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/50/msg_text",
+    "ja": "今の時点で十分助かりまくってるんだが――\nちょっと待て、振り回せる武器……？",
+    "en": "You're already saving me left and right... Wait. Something to swing around?"
+  },
+  {
+    "id": "section/917021/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/51/msg_text",
+    "ja": "レム、ちょっとこれを使ってみてくれ",
+    "en": "Rem, try using this."
+  },
+  {
+    "id": "section/917021/line/52/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917021/line/52/msg_text",
+    "ja": "え？　けん玉？　ですよね。\nレムは使ったことがありませんよ",
+    "en": "Huh? A kendama, right? I've never used one."
+  },
+  {
+    "id": "section/917021/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/53/msg_text",
+    "ja": "いや、レムなら使えるはずだ。\n自分を信じろ、",
+    "en": "No, I'm sure you can use it. Believe in yourself, Rem."
+  },
+  {
+    "id": "section/917021/line/54/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917021/line/54/msg_text",
+    "ja": "はい！\n見ていてください、スバルくん！",
+    "en": "Yes! Watch me, Subaru!"
+  },
+  {
+    "id": "section/917021/line/55/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917021/line/55/msg_text",
+    "ja": "はあああ――！！",
+    "en": "Hyaaaaah!!"
+  },
+  {
+    "id": "section/917021/line/56/msg_character",
+    "ja": "猫の魔獣",
+    "en": "Cat Mabeast"
+  },
+  {
+    "id": "section/917021/line/56/msg_text",
+    "ja": "もふもふー！？",
+    "en": "Fluff fluff?!"
+  },
+  {
+    "id": "section/917021/line/57/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917021/line/57/msg_text",
+    "ja": "なんでしょう、すごく手に馴染みます。\n柄付きの剣、それに遠心力を活かした球。\nこれは……万能の武器ですね！",
+    "en": "How strange. It feels so natural in my hand. A blade with a handle, and a ball you can swing around. This is... an all-purpose weapon!"
+  },
+  {
+    "id": "section/917021/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/58/msg_text",
+    "ja": "そう言われると強そうに聞こえるけど、\nこれただのオモチャだからな！",
+    "en": "Well, it sounds impressive when you put it that way, but it's just a toy!"
+  },
+  {
+    "id": "section/917021/line/59/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917021/line/59/msg_text",
+    "ja": "さすがはスバルくんです。\nレムにピッタリの武器を\n選んでくださいました！",
+    "en": "That's our Subaru! You picked exactly the right weapon for Rem!"
+  },
+  {
+    "id": "section/917021/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/6/msg_text",
+    "ja": "搦め手で潜入ってのも難しそうだな。\nどうしたもんか",
+    "en": "So much for sneaking in the back way. What do we do?"
+  },
+  {
+    "id": "section/917021/line/60/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917021/line/60/msg_text",
+    "ja": "……卿は面白い戦い方をするのだな、\nナツキ・スバル",
+    "en": "...You have an interesting way of fighting, Subaru Natsuki."
+  },
+  {
+    "id": "section/917021/line/61/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917021/line/61/msg_text",
+    "ja": "はい、スバルくんはすごいんですよ！\nレムの自慢の遊び人です！",
+    "en": "Yes, Subaru's amazing! He's the Gadabout Rem is proud of!"
+  },
+  {
+    "id": "section/917021/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/62/msg_text",
+    "ja": "褒められてんのは嬉しいんだけど、\nなんか釈然としねぇ！",
+    "en": "I'm glad you think so, but somehow I still can't feel good about it!"
+  },
+  {
+    "id": "section/917021/line/63/msg_character",
+    "ja": "猫の魔獣",
+    "en": "Cat Mabeast"
+  },
+  {
+    "id": "section/917021/line/63/msg_text",
+    "ja": "も、もふもふー……",
+    "en": "F-fluff fluff..."
+  },
+  {
+    "id": "section/917021/line/64/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917021/line/64/msg_text",
+    "ja": "見て！　魔獣たちが逃げていくわ！",
+    "en": "Look! The mabeasts are running away!"
+  },
+  {
+    "id": "section/917021/line/65/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917021/line/65/msg_text",
+    "ja": "好機だ！　我々もあとを追うぞ！",
+    "en": "Here's our chance! After them!"
+  },
+  {
+    "id": "section/917021/line/66/msg_text",
+    "ja": "――洞窟の中・昼",
+    "en": "Inside the Cave, Day"
+  },
+  {
+    "id": "section/917021/line/67/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/917021/line/67/msg_text",
+    "ja": "まさか、魔獣たちの群れを突破して、\nこんなところまでくるとはね",
+    "en": "I never thought you'd break through all those mabeasts and make it this far."
+  },
+  {
+    "id": "section/917021/line/68/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917021/line/68/msg_text",
+    "ja": "大精霊殿よ。高貴な精霊の卿が、\nなぜ魔王軍に与するのか",
+    "en": "Great Spirit, why would one so noble as you side with the Demon King's army?"
+  },
+  {
+    "id": "section/917021/line/69/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/917021/line/69/msg_text",
+    "ja": "ボクが君にそれを教える必要があると思う？",
+    "en": "Do you really think I have to tell you that?"
+  },
+  {
+    "id": "section/917021/line/7/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917021/line/7/msg_text",
+    "ja": "決まっている",
+    "en": "It's obvious."
+  },
+  {
+    "id": "section/917021/line/70/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/917021/line/70/msg_text",
+    "ja": "さて、ボクのかわいいしもべたちをさんざん\n痛めつけてここまできたんだから――",
+    "en": "Well, you've gone and beaten up my adorable little servants to get here..."
+  },
+  {
+    "id": "section/917021/line/71/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/917021/line/71/msg_text",
+    "ja": "君たちもやられる心構えはできてるよね？",
+    "en": "You're ready for me to beat you up too, right?"
+  },
+  {
+    "id": "section/917021/line/72/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/917021/line/72/msg_text",
+    "ja": "さあ、四天王の力\n君たちに思い知らせてあげるよ",
+    "en": "Come on, then. I'll make sure you know just how strong one of the Four Generals can be."
+  },
+  {
+    "id": "section/917021/line/73/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917021/line/73/msg_text",
+    "ja": "ねえ、あなた――",
+    "en": "Hey, are you..."
+  },
+  {
+    "id": "section/917021/line/74/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/917021/line/74/msg_text",
+    "ja": "勇者エミリア。\n四天王であるボクに何か？",
+    "en": "Hero Emilia. Did you have a question for this distinguished general?"
+  },
+  {
+    "id": "section/917021/line/75/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917021/line/75/msg_text",
+    "ja": "なんだかすごーく色々言ってるけど\nあなたパックよね？",
+    "en": "You've said an awfully big number of things, but you're Puck, aren't you?"
+  },
+  {
+    "id": "section/917021/line/76/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/917021/line/76/msg_text",
+    "ja": "……あ、バレちゃったー？",
+    "en": "...Oh, you figured it out?"
+  },
+  {
+    "id": "section/917021/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/77/msg_text",
+    "ja": "って、お前かよ！",
+    "en": "Wait, it's you?!"
+  },
+  {
+    "id": "section/917021/line/78/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917021/line/78/msg_text",
+    "ja": "パック、こんなところで何してるの？",
+    "en": "Puck, what are you doing here?"
+  },
+  {
+    "id": "section/917021/line/79/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917021/line/79/msg_text",
+    "ja": "最近見ないなって思って心配してたら、\nこんなところで魔王軍に味方して……",
+    "en": "I was worried because I hadn't seen you lately. Now I find you out here helping the Demon King's army..."
+  },
+  {
+    "id": "section/917021/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/8/msg_text",
+    "ja": "お、クルシュさん。何か妙案が？",
+    "en": "Oh, you got an idea, Lady Crusch?"
+  },
+  {
+    "id": "section/917021/line/80/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/917021/line/80/msg_text",
+    "ja": "そうだね。リアが聞くなら僕も答えて\nあげたいんだけどなー。んー、そうだな",
+    "en": "Well, if Lia's asking, I'd like to tell you... Hmm, let's see."
+  },
+  {
+    "id": "section/917021/line/81/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/917021/line/81/msg_text",
+    "ja": "じゃあ\n僕に勝ったら教えるっていうのはどう？",
+    "en": "How about I tell you if you beat me?"
+  },
+  {
+    "id": "section/917021/line/81/option/0/msg_quote",
+    "ja": "おいおい、こういうのは登場した時に\nドドーンと正体と野望を語るのがお約束だろ",
+    "en": "Hey, the moment you appear you're supposed to announce your identity and your grand scheme with a big flourish."
+  },
+  {
+    "id": "section/917021/line/81/option/0/msg_quote_subject",
+    "ja": "お約束だろ",
+    "en": "Follow the trope"
+  },
+  {
+    "id": "section/917021/line/81/option/1/msg_quote",
+    "ja": "それが一番手っ取り早いな。\nやってやろうじゃねぇか！",
+    "en": "That's the quickest way to get an answer. Let's do this!"
+  },
+  {
+    "id": "section/917021/line/81/option/1/msg_quote_subject",
+    "ja": "望むところ",
+    "en": "Take the challenge"
+  },
+  {
+    "id": "section/917021/line/82/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/917021/line/82/msg_text",
+    "ja": "うん、でも戦ったあとに告白するって\nお約束もあるよね",
+    "en": "Sure, but saving the big confession for after the fight is a classic too."
+  },
+  {
+    "id": "section/917021/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917021/line/83/msg_text",
+    "ja": "頑なだな！",
+    "en": "You're stubborn!"
+  },
+  {
+    "id": "section/917021/line/84/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/917021/line/84/msg_text",
+    "ja": "じゃあ魔王軍に挑む勇者たちに敬意を表して\n名乗っちゃうよー",
+    "en": "Then in honor of the Heroes challenging the Demon King's army, I'll introduce myself."
+  },
+  {
+    "id": "section/917021/line/85/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/917021/line/85/msg_text",
+    "ja": "――魔王軍四天王『モフモフ大精霊』パック",
+    "en": "I'm Puck, the Great Fluffy Spirit, one of the Demon King's Four Generals."
+  },
+  {
+    "id": "section/917021/line/86/msg_text",
+    "ja": "してんのうパックがあらわれた！！",
+    "en": "General Puck appeared!!"
+  },
+  {
+    "id": "section/917021/line/87/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/917021/line/87/msg_text",
+    "ja": "みんな氷漬けにしちゃうぞー、がおー",
+    "en": "I'm gonna freeze you all solid. Rawr!"
+  },
+  {
+    "id": "section/917021/line/9/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917021/line/9/msg_text",
+    "ja": "奴らは街が防戦一方と思い。\n反撃されるなど考えもしていない。\nあの気の抜け方を見てみろ",
+    "en": "They believe the city can do nothing but defend. It hasn't occurred to them that we could strike back. Look how relaxed they are."
+  },
+  {
+    "id": "section/917021/name",
+    "ja": "第6話 洞窟の大精霊 一部フルボイス",
+    "en": "Episode 6: The Great Spirit in the Cave (Partially Voiced)"
+  },
+  {
+    "id": "section/917021/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/917021/summary",
+    "ja": "第6話 洞窟の大精霊 一部フルボイス",
+    "en": "Episode 6: The Great Spirit in the Cave (Partially Voiced)"
+  }
+]

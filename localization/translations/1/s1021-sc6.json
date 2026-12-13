@@ -1,0 +1,352 @@
+[
+  {
+    "id": "section/1021/line/35/msg_text",
+    "ja": "――フェルトが現れ、『ケータイ』が貴重\nな『ミーティア』だと受け取られたことで、\n交換交渉はスムースに進みそうだったが……",
+    "en": "Felt is here, and the cell phone passes for a valuable metia. The trade seems poised to go smoothly, but…"
+  },
+  {
+    "id": "section/1021/line/36/msg_text",
+    "ja": "――盗品蔵・夕刻",
+    "en": "The Loot House — Dusk"
+  },
+  {
+    "id": "section/1021/line/37/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1021/line/37/msg_text",
+    "ja": "さすがの儂も、『ミーティア』なんぞを\n扱うのは初めてじゃが……",
+    "en": "Even I’ve never dealt in metia before…"
+  },
+  {
+    "id": "section/1021/line/38/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1021/line/38/msg_text",
+    "ja": "結論から言って比較にならん。この徽章も\nかなり金になると思うが、『ミーティア』の\n方がより高値が付くのは間違いない",
+    "en": "The short of it is, there’s no comparison. The insignia would fetch a fair sum, but the metia will definitely sell for more."
+  },
+  {
+    "id": "section/1021/line/39/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/39/msg_text",
+    "ja": "本当かよ！？",
+    "en": "You serious?!"
+  },
+  {
+    "id": "section/1021/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1021/line/40/msg_text",
+    "ja": "なら決まりだ。\nこの『ケータイ』と徽章を交換！\nはい！　交渉成立",
+    "en": "Then it’s settled. One cell phone for one insignia! There you go! We have a deal."
+  },
+  {
+    "id": "section/1021/line/41/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/41/msg_text",
+    "ja": "いーや、まだだ",
+    "en": "Nope. Not yet."
+  },
+  {
+    "id": "section/1021/line/41/option/0/msg_quote",
+    "ja": "お前、まだ俺から搾り取る気なのか？\nこれ以上は逆さに振っても何も出ねぇよ",
+    "en": "You still trying to squeeze more out of me? Turn me upside down and shake me all you want. Nothing else is coming out."
+  },
+  {
+    "id": "section/1021/line/41/option/0/msg_quote_subject",
+    "ja": "欲張りだ",
+    "en": "Call her greedy"
+  },
+  {
+    "id": "section/1021/line/41/option/1/msg_quote",
+    "ja": "おいおい、ロム爺の見立てを疑うのかよ？",
+    "en": "Hey, what, you don’t trust Old Man Rom’s appraisal?"
+  },
+  {
+    "id": "section/1021/line/41/option/1/msg_quote_subject",
+    "ja": "不誠実だ",
+    "en": "Question her fairness"
+  },
+  {
+    "id": "section/1021/line/42/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/42/msg_text",
+    "ja": "その『ミーティア』ってのが\n金になるってのは認める。けどな……",
+    "en": "I’ll grant you that metia thing will fetch good money. But…"
+  },
+  {
+    "id": "section/1021/line/43/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/43/msg_text",
+    "ja": "アタシの交渉相手は\n兄ちゃんだけじゃないってこと",
+    "en": "You’re not the only person I’m negotiating with, big bro."
+  },
+  {
+    "id": "section/1021/line/44/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/44/msg_text",
+    "ja": "そもそも、アタシがこの徽章を\nギッてきたのは、頼まれたからなんだよ",
+    "en": "The whole reason I swiped this insignia is somebody hired me to do it."
+  },
+  {
+    "id": "section/1021/line/44/option/0/msg_quote",
+    "ja": "マジか。\n盗みの依頼が先約かよ……",
+    "en": "Seriously? Somebody already hired you to steal it…"
+  },
+  {
+    "id": "section/1021/line/44/option/0/msg_quote_subject",
+    "ja": "驚く",
+    "en": "Be surprised"
+  },
+  {
+    "id": "section/1021/line/44/option/1/msg_quote",
+    "ja": "依頼……それ、キャンセルできないか？\nこう、色々とうまく言い訳してさ",
+    "en": "Hired you… Can’t you cancel that? Come up with a good excuse or something?"
+  },
+  {
+    "id": "section/1021/line/44/option/1/msg_quote_subject",
+    "ja": "そそのかす",
+    "en": "Try to talk her into it"
+  },
+  {
+    "id": "section/1021/line/45/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/45/msg_text",
+    "ja": "そういうこと。アタシとしては。\n交渉相手が一人増えたってことになるな",
+    "en": "That’s right. Far as I’m concerned, it just means I’ve got another buyer."
+  },
+  {
+    "id": "section/1021/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1021/line/46/msg_text",
+    "ja": "要は、より儲けになるほうに\n売るってんだろ？　たくましいこった。\n……で、ロム爺、俺の勝ち目ってどうよ？",
+    "en": "So you’re selling to whoever pays more, huh? You’ve got guts. …So, Old Man Rom, what do you think my chances are?"
+  },
+  {
+    "id": "section/1021/line/47/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1021/line/47/msg_text",
+    "ja": "フェルトが、その依頼人から\nいくらで引き受けたかにもよるじゃろうな",
+    "en": "That depends what Felt’s client promised her for the job."
+  },
+  {
+    "id": "section/1021/line/48/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/48/msg_text",
+    "ja": "それがさ、これ一個で聖金貨十枚と\n引き換えるって話なんだよな",
+    "en": "Well, the deal is ten holy gold coins for this one thing."
+  },
+  {
+    "id": "section/1021/line/48/option/0/msg_quote",
+    "ja": "聖金貨十枚って、\n相場がイマイチわかんねぇけど……",
+    "en": "Ten holy gold coins? I don’t really know what that’s worth…"
+  },
+  {
+    "id": "section/1021/line/48/option/0/msg_quote_subject",
+    "ja": "聖金貨の価値",
+    "en": "Ask what the coins are worth"
+  },
+  {
+    "id": "section/1021/line/48/option/1/msg_quote",
+    "ja": "それって、この徽章の売値としちゃ、\nどうなの？",
+    "en": "How’s that as a price for the insignia?"
+  },
+  {
+    "id": "section/1021/line/48/option/1/msg_quote_subject",
+    "ja": "徽章の価値",
+    "en": "Ask what the insignia is worth"
+  },
+  {
+    "id": "section/1021/line/49/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1021/line/49/msg_text",
+    "ja": "そうじゃな、儂なら\nうまく流して金貨四、五枚か",
+    "en": "Let’s see. If I found the right buyer, four or five gold coins."
+  },
+  {
+    "id": "section/1021/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1021/line/50/msg_text",
+    "ja": "なら、単純に買い取り価格は倍ってことか。\n相手もかなり本気だな",
+    "en": "So they’re offering about double, then. They must really want it."
+  },
+  {
+    "id": "section/1021/line/51/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1021/line/51/msg_text",
+    "ja": "いや、聖金貨は素材が希少な\n聖金を使っておるから。\n聖金十枚の価値は金貨二十枚近くある",
+    "en": "No. Holy gold coins are made of rare holy gold. Ten of those are worth nearly twenty ordinary gold coins."
+  },
+  {
+    "id": "section/1021/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1021/line/52/msg_text",
+    "ja": "ヘー、で、それって\nこの徽章の売値的には？",
+    "en": "Huh. So how’s that compare to what the insignia would sell for?"
+  },
+  {
+    "id": "section/1021/line/53/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1021/line/53/msg_text",
+    "ja": "ま、ざっと相場の四倍強\nというところじゃな",
+    "en": "Oh, a bit over four times the going rate."
+  },
+  {
+    "id": "section/1021/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1021/line/54/msg_text",
+    "ja": "四倍強かよ！？",
+    "en": "Over four times?!"
+  },
+  {
+    "id": "section/1021/line/55/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1021/line/55/msg_text",
+    "ja": "何を驚いとる。お前さんの『ミーティア』\nなら、最低でも聖金貨で二十枚。いや\nもっと出す好事家もおるじゃろう",
+    "en": "Why so surprised? Your metia is worth twenty holy gold coins at the very least. A collector might even pay more."
+  },
+  {
+    "id": "section/1021/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1021/line/56/msg_text",
+    "ja": "そ、そうなのか？",
+    "en": "I-it is?"
+  },
+  {
+    "id": "section/1021/line/57/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/57/msg_text",
+    "ja": "まぁ、そんなに心配すんな、兄ちゃん",
+    "en": "Anyway, don’t worry so much, big bro."
+  },
+  {
+    "id": "section/1021/line/58/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/58/msg_text",
+    "ja": "依頼人との交渉場所はここだ。\n一方的に兄ちゃんが不利になるだけじゃ、\nアタシの儲けも減るかもわかんねーから……",
+    "en": "I’m meeting my client right here. And if I leave you high and dry, I might make less out of the deal, so…"
+  },
+  {
+    "id": "section/1021/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1021/line/59/msg_text",
+    "ja": "交渉のテーブルに一緒に着かせて\nもらえるんだな？",
+    "en": "You’ll let me sit down at the negotiating table, too?"
+  },
+  {
+    "id": "section/1021/line/60/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/60/msg_text",
+    "ja": "そりゃ、もちろん",
+    "en": "Of course I will."
+  },
+  {
+    "id": "section/1021/line/61/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/61/msg_text",
+    "ja": "……お。\nたぶんアタシの客だ。見てくるわ",
+    "en": "…Oh. That’s probably my client. I’ll go see."
+  },
+  {
+    "id": "section/1021/line/77/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/77/msg_text",
+    "ja": "通す筋ってもんがあんだろーが。\nアタシとしてはその『ミーティア』が\nこの徽章より高く売れるなら万々歳だけどな",
+    "en": "There’s a proper way to do business. Though if that metia sells for more than the insignia, I’ll be over the moon."
+  },
+  {
+    "id": "section/1021/line/78/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/78/msg_text",
+    "ja": "アタシもそこまで欲深じゃねーよ。\nそれとは別、簡単な話だ",
+    "en": "I’m not that greedy. It’s something else, and it’s simple."
+  },
+  {
+    "id": "section/1021/scene/6/name",
+    "ja": "切り札の価値は",
+    "en": "What the Trump Card Is Worth"
+  },
+  {
+    "id": "section/1021/scene/6/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

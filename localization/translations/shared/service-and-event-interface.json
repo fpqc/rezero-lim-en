@@ -1,0 +1,827 @@
+[
+  {
+    "id": "ui/text.json/end_of_service_account_transfer_description1",
+    "ja": "引き継ぎをおこなうことでプレイされていたお客様のアカウント情報が表示されます。",
+    "en": "Transfer your data to display the information for the account you played on."
+  },
+  {
+    "id": "ui/text.json/end_of_service_account_transfer_description2",
+    "ja": "※引き継ぎ設定をしていない場合、引き継ぎIDが不明な場合は、「お問い合わせ」よりお問い合わせ種別内の「データ復旧」をご選択の上、ご連絡ください。",
+    "en": "If you did not set up data transfer or do not know your Transfer ID, select Contact Us and choose Data Recovery as the inquiry type."
+  },
+  {
+    "id": "ui/text.json/end_of_service_ban_text",
+    "ja": "このアカウントは凍結されているため、払戻し対象外となります。",
+    "en": "This account is suspended and ineligible for refunds."
+  },
+  {
+    "id": "ui/text.json/end_of_service_ban_title",
+    "ja": "アカウントが凍結されています",
+    "en": "Your Account Is Suspended"
+  },
+  {
+    "id": "ui/text.json/end_of_service_button_account_transfer",
+    "ja": "データ引き継ぎ",
+    "en": "Data Transfer"
+  },
+  {
+    "id": "ui/text.json/end_of_service_button_contact",
+    "ja": "お問い合わせ",
+    "en": "Contact Us"
+  },
+  {
+    "id": "ui/text.json/end_of_service_button_law",
+    "ja": "特商法・資金決済法",
+    "en": "Commercial and Payment Disclosures"
+  },
+  {
+    "id": "ui/text.json/end_of_service_button_news",
+    "ja": "お知らせ",
+    "en": "Notices"
+  },
+  {
+    "id": "ui/text.json/end_of_service_button_refund",
+    "ja": "払戻し",
+    "en": "Refunds"
+  },
+  {
+    "id": "ui/text.json/end_of_service_button_rule",
+    "ja": "利用規約",
+    "en": "Terms of Service"
+  },
+  {
+    "id": "ui/text.json/end_of_service_common_date",
+    "ja": "※払戻し受付期間は{0}～{1}となります。",
+    "en": "Refund requests are accepted from {0} through {1}."
+  },
+  {
+    "id": "ui/text.json/end_of_service_common_date_format",
+    "ja": "yyyy年M月d日H:mm",
+    "en": "yyyy-MM-dd H:mm"
+  },
+  {
+    "id": "ui/text.json/end_of_service_common_refund_close_time",
+    "ja": "2023-08-01 11:00:00 +0900",
+    "en": "2023-08-01 11:00:00 +0900"
+  },
+  {
+    "id": "ui/text.json/end_of_service_common_refund_open_time",
+    "ja": "2023-05-12 17:00:00 +0900",
+    "en": "2023-05-12 17:00:00 +0900"
+  },
+  {
+    "id": "ui/text.json/end_of_service_no_account_description1",
+    "ja": "※「データ引き継ぎ」より引き継ぎをおこなうことでお客様の情報が表示されます。",
+    "en": "Use Data Transfer to display your account information."
+  },
+  {
+    "id": "ui/text.json/end_of_service_no_account_description2",
+    "ja": "※引き継ぎ設定をしていない場合、引き継ぎIDが不明な場合は、「お問い合わせ」よりお問い合わせ種別内の「データ復旧」をご選択の上、ご連絡ください。",
+    "en": "If you did not set up data transfer or do not know your Transfer ID, select Contact Us and choose Data Recovery as the inquiry type."
+  },
+  {
+    "id": "ui/text.json/end_of_service_no_account_title",
+    "ja": "アカウント情報がありません",
+    "en": "Account Information Unavailable"
+  },
+  {
+    "id": "ui/text.json/end_of_service_refund_button_copy",
+    "ja": "コピーする",
+    "en": "Copy"
+  },
+  {
+    "id": "ui/text.json/end_of_service_refund_button_refund",
+    "ja": "払戻し窓口",
+    "en": "Refund Portal"
+  },
+  {
+    "id": "ui/text.json/end_of_service_refund_description1",
+    "ja": "※プレイヤー情報をご確認のうえ「払戻し窓口」へお進みください。",
+    "en": "Check your player information, then select Refund Portal."
+  },
+  {
+    "id": "ui/text.json/end_of_service_refund_description2",
+    "ja": "※無料配布された魔法石は払戻し手続きの対象外です。ご了承ください。",
+    "en": "Free Magic Stones are ineligible for refunds."
+  },
+  {
+    "id": "ui/text.json/end_of_service_refund_id",
+    "ja": "引き継ぎID",
+    "en": "Transfer ID"
+  },
+  {
+    "id": "ui/text.json/end_of_service_refund_player",
+    "ja": "プレイヤー名：",
+    "en": "Player Name:"
+  },
+  {
+    "id": "ui/text.json/end_of_service_refund_stone",
+    "ja": "有償魔法石の所持数",
+    "en": "Paid Magic Stone Balance"
+  },
+  {
+    "id": "ui/text.json/end_of_service_refund_title",
+    "ja": "プレイヤー情報",
+    "en": "Player Information"
+  },
+  {
+    "id": "ui/text.json/end_of_service_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/end_of_service_top_description",
+    "ja": "払戻しにつきましては、「払戻し」\nよりお手続きをお願いいたします。",
+    "en": "To request a refund, select Refunds."
+  },
+  {
+    "id": "ui/text.json/end_of_service_top_title",
+    "ja": "サービスは終了しました",
+    "en": "Service Has Ended"
+  },
+  {
+    "id": "ui/text.json/event_portal_arena_reward_ex",
+    "ja": "プレゼントボックスに送られています",
+    "en": "Sent to your Gift Box"
+  },
+  {
+    "id": "ui/text.json/event_portal_arena_reward_reward",
+    "ja": "獲得報酬",
+    "en": "Rewards Earned"
+  },
+  {
+    "id": "ui/text.json/event_portal_event_common_white_02_size_title",
+    "ja": "アリーナへ",
+    "en": "Go to Arena"
+  },
+  {
+    "id": "ui/text.json/event_portal_event_common_white_03_size_title",
+    "ja": "交換所へ",
+    "en": "Go to Exchange"
+  },
+  {
+    "id": "ui/text.json/event_portal_event_reward_medal",
+    "ja": "勲章累計獲得数",
+    "en": "Total Medals Earned"
+  },
+  {
+    "id": "ui/text.json/event_portal_event_reward_ranking",
+    "ja": "ランキング結果",
+    "en": "Ranking Results"
+  },
+  {
+    "id": "ui/text.json/event_portal_event_reward_reward",
+    "ja": "プレゼント内容",
+    "en": "Gift Contents"
+  },
+  {
+    "id": "ui/text.json/event_portal_event_size_title",
+    "ja": "公式サイトへ",
+    "en": "Official Site"
+  },
+  {
+    "id": "ui/text.json/event_portal_event_title",
+    "ja": "開催期間",
+    "en": "Event Period"
+  },
+  {
+    "id": "ui/text.json/event_portal_list_title_arenareward",
+    "ja": "アリーナシーズン報酬",
+    "en": "Arena Season Rewards"
+  },
+  {
+    "id": "ui/text.json/event_portal_list_title_event",
+    "ja": "イベント、キャンペーン",
+    "en": "Events and Campaigns"
+  },
+  {
+    "id": "ui/text.json/event_portal_list_title_eventreward",
+    "ja": "討伐イベント報酬",
+    "en": "Hunt Event Rewards"
+  },
+  {
+    "id": "ui/text.json/event_portal_list_title_gacha",
+    "ja": "ガチャ",
+    "en": "Summon"
+  },
+  {
+    "id": "ui/text.json/event_portal_list_title_loginbonusnormal",
+    "ja": "ログインボーナス",
+    "en": "Login Bonus"
+  },
+  {
+    "id": "ui/text.json/event_portal_list_title_loginbonuspersonal",
+    "ja": "個人ログインボーナス",
+    "en": "Personal Login Bonus"
+  },
+  {
+    "id": "ui/text.json/event_portal_list_title_loginbonuspersonalspecial",
+    "ja": "個人ログインボーナス",
+    "en": "Personal Login Bonus"
+  },
+  {
+    "id": "ui/text.json/event_portal_list_title_loginbonusspecial",
+    "ja": "特別ログインボーナス",
+    "en": "Special Login Bonus"
+  },
+  {
+    "id": "ui/text.json/event_portal_list_title_notice",
+    "ja": "お知らせ",
+    "en": "Notices"
+  },
+  {
+    "id": "ui/text.json/event_portal_list_title_pack",
+    "ja": "パック",
+    "en": "Packs"
+  },
+  {
+    "id": "ui/text.json/event_portal_list_title_present",
+    "ja": "プレゼント",
+    "en": "Gifts"
+  },
+  {
+    "id": "ui/text.json/event_portal_loginbonus_item_day",
+    "ja": "{0}日目",
+    "en": "Day {0}"
+  },
+  {
+    "id": "ui/text.json/event_portal_loginbonus_item_next",
+    "ja": "NEXT",
+    "en": "NEXT"
+  },
+  {
+    "id": "ui/text.json/event_portal_loginbonus_item_title",
+    "ja": "受取済",
+    "en": "Claimed"
+  },
+  {
+    "id": "ui/text.json/event_portal_loginbonus_nrm_ex",
+    "ja": "{0}日目に豪華なアイテムを\n貰えるらしいぞ！",
+    "en": "Word is there's some great stuff waiting for you on Day {0}!"
+  },
+  {
+    "id": "ui/text.json/event_portal_loginbonus_nrm_title",
+    "ja": "ログイン",
+    "en": "Login"
+  },
+  {
+    "id": "ui/text.json/event_portal_loginbonus_sp_common_purple_01_size_title",
+    "ja": "受取",
+    "en": "Claim"
+  },
+  {
+    "id": "ui/text.json/event_portal_loginbonus_sp_size_title",
+    "ja": "内容詳細",
+    "en": "View Details"
+  },
+  {
+    "id": "ui/text.json/event_portal_present_title_title",
+    "ja": "プレゼント内容",
+    "en": "Gift Contents"
+  },
+  {
+    "id": "ui/text.json/event_portal_root_title",
+    "ja": "お知らせ一覧",
+    "en": "Notices"
+  },
+  {
+    "id": "ui/text.json/event_portal_root_title_title",
+    "ja": "ニュース",
+    "en": "News"
+  },
+  {
+    "id": "ui/text.json/event_portal_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/event_portal_txt_title",
+    "ja": "内容詳細へ",
+    "en": "View Details"
+  },
+  {
+    "id": "ui/text.json/footer_account",
+    "ja": "ACCOUNT",
+    "en": "ACCOUNT"
+  },
+  {
+    "id": "ui/text.json/footer_deco_0",
+    "ja": "home",
+    "en": "home"
+  },
+  {
+    "id": "ui/text.json/footer_deco_1",
+    "ja": "card grow",
+    "en": "card grow"
+  },
+  {
+    "id": "ui/text.json/footer_deco_2",
+    "ja": "gacha",
+    "en": "gacha"
+  },
+  {
+    "id": "ui/text.json/footer_deco_3",
+    "ja": "shop",
+    "en": "shop"
+  },
+  {
+    "id": "ui/text.json/footer_deco_4",
+    "ja": "exchange",
+    "en": "exchange"
+  },
+  {
+    "id": "ui/text.json/footer_text_0",
+    "ja": "ホーム",
+    "en": "Home"
+  },
+  {
+    "id": "ui/text.json/footer_text_1",
+    "ja": "強化",
+    "en": "Enhance"
+  },
+  {
+    "id": "ui/text.json/footer_text_2",
+    "ja": "ガチャ",
+    "en": "Summon"
+  },
+  {
+    "id": "ui/text.json/footer_text_3",
+    "ja": "ショップ",
+    "en": "Shop"
+  },
+  {
+    "id": "ui/text.json/footer_text_4",
+    "ja": "交換所",
+    "en": "Exchange"
+  },
+  {
+    "id": "ui/text.json/header_account",
+    "ja": "ACCOUNT",
+    "en": "ACCOUNT"
+  },
+  {
+    "id": "ui/text.json/header_ap_touch_message",
+    "ja": "精神力は自然回復しません\n毎日ミッションで受け取れます",
+    "en": "Spirit does not recover over time.\nClaim it from daily missions."
+  },
+  {
+    "id": "ui/text.json/header_bp_touch_message",
+    "ja": "全回復まで{0}時間{1}分",
+    "en": "Fully restored in {0}h {1}m"
+  },
+  {
+    "id": "ui/text.json/header_bp_txt_ap",
+    "ja": "BP",
+    "en": "BP"
+  },
+  {
+    "id": "ui/text.json/header_name_changed",
+    "ja": "名前を変更しました",
+    "en": "Name changed."
+  },
+  {
+    "id": "ui/text.json/header_name_empty",
+    "ja": "名前を入力してください",
+    "en": "Enter a name."
+  },
+  {
+    "id": "ui/text.json/header_stamina_full",
+    "ja": "スタミナが上限のため回復できません",
+    "en": "Your Stamina is already full."
+  },
+  {
+    "id": "ui/text.json/header_txt_ap",
+    "ja": "AP",
+    "en": "AP"
+  },
+  {
+    "id": "ui/text.json/header_txt_rank",
+    "ja": "RANK",
+    "en": "RANK"
+  },
+  {
+    "id": "ui/text.json/icon_text_aptitudes",
+    "ja": "スキル適正",
+    "en": "Skill Aptitude"
+  },
+  {
+    "id": "ui/text.json/icon_text_aptitudes_minus",
+    "ja": "－",
+    "en": "-"
+  },
+  {
+    "id": "ui/text.json/icon_text_aptitudes_plus",
+    "ja": "＋",
+    "en": "+"
+  },
+  {
+    "id": "ui/text.json/icon_text_awake",
+    "ja": "覚醒",
+    "en": "Awaken"
+  },
+  {
+    "id": "ui/text.json/icon_text_cp_free",
+    "ja": "無償",
+    "en": "Free"
+  },
+  {
+    "id": "ui/text.json/icon_text_cp_paid",
+    "ja": "有償",
+    "en": "Paid"
+  },
+  {
+    "id": "ui/text.json/icon_text_deck_limit_target",
+    "ja": "制限対象",
+    "en": "Restricted"
+  },
+  {
+    "id": "ui/text.json/icon_text_event_skill_unit_waku",
+    "ja": "枠",
+    "en": "Slots"
+  },
+  {
+    "id": "ui/text.json/icon_text_in_party",
+    "ja": "編成中",
+    "en": "In Party"
+  },
+  {
+    "id": "ui/text.json/icon_text_leader",
+    "ja": "リーダー",
+    "en": "Leader"
+  },
+  {
+    "id": "ui/text.json/icon_text_special_skill",
+    "ja": "特効",
+    "en": "Event Bonus"
+  },
+  {
+    "id": "ui/text.json/icon_text_subject_clear",
+    "ja": "編成対象",
+    "en": "Eligible"
+  },
+  {
+    "id": "ui/text.json/item_expire_button",
+    "ja": "期限確認",
+    "en": "Check Expiration"
+  },
+  {
+    "id": "ui/text.json/item_expire_cell_get",
+    "ja": "獲得してから{0}日",
+    "en": "{0} days from receipt"
+  },
+  {
+    "id": "ui/text.json/item_expire_cell_until",
+    "ja": "{0}",
+    "en": "{0}"
+  },
+  {
+    "id": "ui/text.json/item_expire_my_item",
+    "ja": "所持数：{0}",
+    "en": "Owned: {0}"
+  },
+  {
+    "id": "ui/text.json/item_expire_notice_get",
+    "ja": "<color=#FC4D83>有効期限：獲得してから{0}日",
+    "en": "<color=#FC4D83>Expires {0} days after receipt"
+  },
+  {
+    "id": "ui/text.json/item_expire_notice_get_after_end",
+    "ja": "<color=#FC4D83>有効期限：獲得日を1日目として{0}日目の23:59:59まで",
+    "en": "<color=#FC4D83>Expires at 23:59:59 on Day {0}, counting the day you received it as Day 1"
+  },
+  {
+    "id": "ui/text.json/item_expire_notice_until",
+    "ja": "<color=#FC4D83>有効期限：{0}まで",
+    "en": "<color=#FC4D83>Expires {0}"
+  },
+  {
+    "id": "ui/text.json/item_expire_title",
+    "ja": "有効期限",
+    "en": "Expiration"
+  },
+  {
+    "id": "ui/text.json/labyrinth_boss",
+    "ja": "BOSS",
+    "en": "BOSS"
+  },
+  {
+    "id": "ui/text.json/labyrinth_clear",
+    "ja": "Clear",
+    "en": "Clear"
+  },
+  {
+    "id": "ui/text.json/labyrinth_first_reward",
+    "ja": "初回報酬",
+    "en": "First-Time Rewards"
+  },
+  {
+    "id": "ui/text.json/labyrinth_layer",
+    "ja": "第{0}層",
+    "en": "Layer {0}"
+  },
+  {
+    "id": "ui/text.json/labyrinth_level",
+    "ja": "{0}階",
+    "en": "Floor {0}"
+  },
+  {
+    "id": "ui/text.json/labyrinth_locked",
+    "ja": "未開放の階です",
+    "en": "This floor is locked."
+  },
+  {
+    "id": "ui/text.json/labyrinth_open_ex",
+    "ja": "EXダンジョンが解放されました",
+    "en": "EX Dungeon unlocked."
+  },
+  {
+    "id": "ui/text.json/labyrinth_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/labyrinth_sp_condition",
+    "ja": "追加特殊条件あり",
+    "en": "Additional Special Conditions"
+  },
+  {
+    "id": "ui/text.json/labyrinth_title",
+    "ja": "心想の迷宮",
+    "en": "Labyrinth of the Heart"
+  },
+  {
+    "id": "ui/text.json/lose_information_btn_01",
+    "ja": "育成ダンジョンへ",
+    "en": "Go to Training Dungeons"
+  },
+  {
+    "id": "ui/text.json/lose_information_btn_02",
+    "ja": "キャラ強化へ",
+    "en": "Enhance Characters"
+  },
+  {
+    "id": "ui/text.json/lose_information_btn_03",
+    "ja": "記憶結晶強化へ",
+    "en": "Enhance Memory Crystals"
+  },
+  {
+    "id": "ui/text.json/lose_information_title",
+    "ja": "バトルに負けてしまったら",
+    "en": "If You Lose a Battle"
+  },
+  {
+    "id": "ui/text.json/mission_cell_clear_clear",
+    "ja": "Clear",
+    "en": "Clear"
+  },
+  {
+    "id": "ui/text.json/mission_cell_common_white_01_size_title",
+    "ja": "GO",
+    "en": "GO"
+  },
+  {
+    "id": "ui/text.json/mission_cell_deco_complete",
+    "ja": "COMPLETE REWARD",
+    "en": "COMPLETE REWARD"
+  },
+  {
+    "id": "ui/text.json/mission_cell_deco_daily",
+    "ja": "DAILY",
+    "en": "DAILY"
+  },
+  {
+    "id": "ui/text.json/mission_cell_deco_enhance",
+    "ja": "ENHANCE",
+    "en": "ENHANCE"
+  },
+  {
+    "id": "ui/text.json/mission_cell_deco_event",
+    "ja": "EVENT",
+    "en": "EVENT"
+  },
+  {
+    "id": "ui/text.json/mission_cell_deco_mission",
+    "ja": "MISSION",
+    "en": "MISSION"
+  },
+  {
+    "id": "ui/text.json/mission_cell_deco_normal",
+    "ja": "NORMAL",
+    "en": "NORMAL"
+  },
+  {
+    "id": "ui/text.json/mission_cell_progress",
+    "ja": "報酬獲得まで",
+    "en": "Reward Progress"
+  },
+  {
+    "id": "ui/text.json/mission_cell_received_title",
+    "ja": "受取済み",
+    "en": "Claimed"
+  },
+  {
+    "id": "ui/text.json/mission_cell_size_title",
+    "ja": "受取",
+    "en": "Claim"
+  },
+  {
+    "id": "ui/text.json/mission_get_all_message",
+    "ja": "報酬を受け取りました\nキャラクターと記憶結晶はプレゼントボックスに送られます",
+    "en": "Rewards claimed. Characters and Memory Crystals are sent to your Gift Box."
+  },
+  {
+    "id": "ui/text.json/mission_get_all_reward_dialog_message",
+    "ja": "報酬を受け取りました\nキャラクターと記憶結晶は\nプレゼントボックスに送られます",
+    "en": "Rewards claimed. Characters and Memory Crystals are sent to your Gift Box."
+  },
+  {
+    "id": "ui/text.json/mission_get_dialog_ex",
+    "ja": "キャラクターと記憶結晶はプレゼントボックスに送られます",
+    "en": "Characters and Memory Crystals are sent to your Gift Box."
+  },
+  {
+    "id": "ui/text.json/mission_get_dialog_title",
+    "ja": "ミッション報酬",
+    "en": "Mission Rewards"
+  },
+  {
+    "id": "ui/text.json/mission_get_trophy_message",
+    "ja": "報酬を受け取りました(称号を含む)\nキャラクターと記憶結晶はプレゼントボックスに送られます",
+    "en": "Rewards claimed, including titles. Characters and Memory Crystals are sent to your Gift Box."
+  },
+  {
+    "id": "ui/text.json/mission_mission_none",
+    "ja": "ミッションがありません",
+    "en": "No missions available."
+  },
+  {
+    "id": "ui/text.json/mission_road_complete_reward",
+    "ja": "コンプリート報酬",
+    "en": "Completion Reward"
+  },
+  {
+    "id": "ui/text.json/mission_road_title",
+    "ja": "記憶の道標",
+    "en": "Memory Milestones"
+  },
+  {
+    "id": "ui/text.json/mission_root_tab_daily",
+    "ja": "デイリー",
+    "en": "Daily"
+  },
+  {
+    "id": "ui/text.json/mission_root_tab_enhance",
+    "ja": "育成",
+    "en": "Training"
+  },
+  {
+    "id": "ui/text.json/mission_root_tab_event",
+    "ja": "イベント",
+    "en": "Event"
+  },
+  {
+    "id": "ui/text.json/mission_root_tab_normal",
+    "ja": "ノーマル",
+    "en": "Standard"
+  },
+  {
+    "id": "ui/text.json/mission_root_title",
+    "ja": "ミッション一覧",
+    "en": "Missions"
+  },
+  {
+    "id": "ui/text.json/mission_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/player_name_root_size_title",
+    "ja": "設定する",
+    "en": "Equip"
+  },
+  {
+    "id": "ui/text.json/player_name_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/present_box__tab_present",
+    "ja": "プレゼント",
+    "en": "Gifts"
+  },
+  {
+    "id": "ui/text.json/prize_cp_buy_text",
+    "ja": "有償",
+    "en": "Paid"
+  },
+  {
+    "id": "ui/text.json/quest_list_diffcell_difficulty_1",
+    "ja": "NORMAL",
+    "en": "NORMAL"
+  },
+  {
+    "id": "ui/text.json/quest_list_diffcell_item_title",
+    "ja": "初回報酬",
+    "en": "First-Time Rewards"
+  },
+  {
+    "id": "ui/text.json/quest_list_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/review_contact_decide",
+    "ja": "お問い合わせ",
+    "en": "Contact Us"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_root_tab_event",
+    "ja": "イベント",
+    "en": "Event"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_root_title",
+    "ja": "強化",
+    "en": "Enhance"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/total_btl_deckedit_rank",
+    "ja": "RANK",
+    "en": "RANK"
+  },
+  {
+    "id": "ui/text.json/trophy_cell_clear_clear",
+    "ja": "Clear",
+    "en": "Clear"
+  },
+  {
+    "id": "ui/text.json/trophy_cell_common_white_01_size_title",
+    "ja": "GO",
+    "en": "GO"
+  },
+  {
+    "id": "ui/text.json/trophy_cell_get",
+    "ja": "獲得済み",
+    "en": "Earned"
+  },
+  {
+    "id": "ui/text.json/trophy_cell_set",
+    "ja": "設定する",
+    "en": "Equip"
+  },
+  {
+    "id": "ui/text.json/trophy_cell_setting",
+    "ja": "設定中",
+    "en": "Equipped"
+  },
+  {
+    "id": "ui/text.json/trophy_cell_title",
+    "ja": "TITLE",
+    "en": "TITLE"
+  },
+  {
+    "id": "ui/text.json/trophy_root_tab_arena",
+    "ja": "アリーナ",
+    "en": "Arena"
+  },
+  {
+    "id": "ui/text.json/trophy_root_tab_event",
+    "ja": "イベント",
+    "en": "Event"
+  },
+  {
+    "id": "ui/text.json/trophy_root_tab_growup",
+    "ja": "育成",
+    "en": "Training"
+  },
+  {
+    "id": "ui/text.json/trophy_root_tab_story",
+    "ja": "ストーリー",
+    "en": "Story"
+  },
+  {
+    "id": "ui/text.json/trophy_root_title",
+    "ja": "称号一覧",
+    "en": "Titles"
+  },
+  {
+    "id": "ui/text.json/trophy_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/trophy_set_dialog",
+    "ja": "称号を設定しました",
+    "en": "Title equipped."
+  },
+  {
+    "id": "ui/text.json/tutorial_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  }
+]

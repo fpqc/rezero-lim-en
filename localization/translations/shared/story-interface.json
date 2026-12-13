@@ -1,0 +1,692 @@
+[
+  {
+    "id": "ui/text.json/adv_already_read_txt",
+    "ja": "既読",
+    "en": "Read"
+  },
+  {
+    "id": "ui/text.json/adv_appear_branch_txt",
+    "ja": "分岐発生",
+    "en": "Branch available"
+  },
+  {
+    "id": "ui/text.json/adv_bravery_txt",
+    "ja": "勇気",
+    "en": "Courage"
+  },
+  {
+    "id": "ui/text.json/adv_charm_txt",
+    "ja": "魅力",
+    "en": "Charm"
+  },
+  {
+    "id": "ui/text.json/adv_condition__condition",
+    "ja": "条件",
+    "en": "Requirements"
+  },
+  {
+    "id": "ui/text.json/adv_condition__ex_Scene",
+    "ja": "条件をクリアすると、このシーンへ到達する\nための選択肢が開放されます",
+    "en": "Meet the requirements to unlock the choice that leads to this scene."
+  },
+  {
+    "id": "ui/text.json/adv_condition__ex_Still",
+    "ja": "条件をクリアすると画像が獲得できます",
+    "en": "Meet the requirements to obtain the image."
+  },
+  {
+    "id": "ui/text.json/adv_condition__quest_button",
+    "ja": "クエストへ",
+    "en": "Go to Quest"
+  },
+  {
+    "id": "ui/text.json/adv_condition_event",
+    "ja": "イベントの開催をお待ちください",
+    "en": "Please wait for the event to begin."
+  },
+  {
+    "id": "ui/text.json/adv_easy_going_txt",
+    "ja": "ノリ",
+    "en": "Spirit"
+  },
+  {
+    "id": "ui/text.json/adv_get_challenge",
+    "ja": "{0}を入手",
+    "en": "Obtained {0}"
+  },
+  {
+    "id": "ui/text.json/adv_get_challenge_eff",
+    "ja": "チャレンジ達成",
+    "en": "Challenge complete"
+  },
+  {
+    "id": "ui/text.json/adv_get_new_root_eff",
+    "ja": "ルートが変化した",
+    "en": "Route changed"
+  },
+  {
+    "id": "ui/text.json/adv_knowledge_txt",
+    "ja": "知識",
+    "en": "Knowledge"
+  },
+  {
+    "id": "ui/text.json/adv_lock_condition_title_txt_story",
+    "ja": "ストーリーのクリアが必要です",
+    "en": "Complete the story to unlock"
+  },
+  {
+    "id": "ui/text.json/adv_log_btn",
+    "ja": "LOG",
+    "en": "LOG"
+  },
+  {
+    "id": "ui/text.json/adv_log_select_title",
+    "ja": "スバル（選択肢）",
+    "en": "Subaru (Choice)"
+  },
+  {
+    "id": "ui/text.json/adv_memory_card__not_have",
+    "ja": "未所持",
+    "en": "Not owned"
+  },
+  {
+    "id": "ui/text.json/adv_memory_card__title",
+    "ja": "効果発動",
+    "en": "Effect activated"
+  },
+  {
+    "id": "ui/text.json/adv_memory_point_txt",
+    "ja": "記憶結晶",
+    "en": "Memory Crystals"
+  },
+  {
+    "id": "ui/text.json/adv_menu_btn_txt",
+    "ja": "MENU",
+    "en": "MENU"
+  },
+  {
+    "id": "ui/text.json/adv_menu_challenge",
+    "ja": "チャレンジ確認",
+    "en": "View Challenges"
+  },
+  {
+    "id": "ui/text.json/adv_menu_chart_map",
+    "ja": "フローチャート確認",
+    "en": "View Flowchart"
+  },
+  {
+    "id": "ui/text.json/adv_movie_skip_decide",
+    "ja": "スキップ",
+    "en": "Skip"
+  },
+  {
+    "id": "ui/text.json/adv_movie_skip_msg",
+    "ja": "ムービーをスキップします。\nよろしいですか?",
+    "en": "Skip this movie?"
+  },
+  {
+    "id": "ui/text.json/adv_movie_skip_title",
+    "ja": "スキップ確認",
+    "en": "Confirm Skip"
+  },
+  {
+    "id": "ui/text.json/adv_quest_suspend_btn",
+    "ja": "ホームへ",
+    "en": "Go to Home"
+  },
+  {
+    "id": "ui/text.json/adv_quest_suspend_desc",
+    "ja": "クエストを終了してホームに戻ります\nよろしいですか？",
+    "en": "End the quest and return to Home?"
+  },
+  {
+    "id": "ui/text.json/adv_quest_suspend_title",
+    "ja": "クエスト終了確認",
+    "en": "End Quest?"
+  },
+  {
+    "id": "ui/text.json/adv_read_back_cell_closed",
+    "ja": "未開放",
+    "en": "Locked"
+  },
+  {
+    "id": "ui/text.json/adv_read_back_cell_need_item",
+    "ja": "必要アイテム",
+    "en": "Required Item"
+  },
+  {
+    "id": "ui/text.json/adv_read_back_cell_open",
+    "ja": "開放する",
+    "en": "Unlock"
+  },
+  {
+    "id": "ui/text.json/adv_read_back_cell_opened",
+    "ja": "開放済み",
+    "en": "Unlocked"
+  },
+  {
+    "id": "ui/text.json/adv_read_back_cell_play",
+    "ja": "閲覧する",
+    "en": "View"
+  },
+  {
+    "id": "ui/text.json/adv_read_back_filter_all_disp",
+    "ja": "全て表示",
+    "en": "Show All"
+  },
+  {
+    "id": "ui/text.json/adv_read_back_filter_name",
+    "ja": "フィルター",
+    "en": "Filter"
+  },
+  {
+    "id": "ui/text.json/adv_read_back_filter_title",
+    "ja": "表示条件設定",
+    "en": "Display Settings"
+  },
+  {
+    "id": "ui/text.json/adv_read_back_info_after",
+    "ja": "消費後",
+    "en": "After Use"
+  },
+  {
+    "id": "ui/text.json/adv_read_back_info_before",
+    "ja": "消費前",
+    "en": "Before Use"
+  },
+  {
+    "id": "ui/text.json/adv_read_back_info_lack",
+    "ja": "{0}がたりません。",
+    "en": "Not enough {0}."
+  },
+  {
+    "id": "ui/text.json/adv_read_back_info_message",
+    "ja": "以下のストーリーを開放しますか？",
+    "en": "Unlock the following story?"
+  },
+  {
+    "id": "ui/text.json/adv_read_back_info_open",
+    "ja": "開放する",
+    "en": "Unlock"
+  },
+  {
+    "id": "ui/text.json/adv_read_back_info_title",
+    "ja": "開放確認",
+    "en": "Confirm Unlock"
+  },
+  {
+    "id": "ui/text.json/adv_read_back_title_event",
+    "ja": "イベントシーン一覧",
+    "en": "Event Scenes"
+  },
+  {
+    "id": "ui/text.json/adv_read_back_title_top",
+    "ja": "イベント読み返し",
+    "en": "Event Replay"
+  },
+  {
+    "id": "ui/text.json/adv_result_challenge_title",
+    "ja": "チャレンジ",
+    "en": "Challenge"
+  },
+  {
+    "id": "ui/text.json/adv_result_chart_btn_title",
+    "ja": "チャート",
+    "en": "Flowchart"
+  },
+  {
+    "id": "ui/text.json/adv_result_complete_reward",
+    "ja": "選択肢コンプリート報酬",
+    "en": "All Choices Reward"
+  },
+  {
+    "id": "ui/text.json/adv_result_complete_reward_ex",
+    "ja": "シーン×{0}",
+    "en": "Scenes ×{0}"
+  },
+  {
+    "id": "ui/text.json/adv_result_drop_title",
+    "ja": "ドロップ報酬",
+    "en": "Drop Rewards"
+  },
+  {
+    "id": "ui/text.json/adv_result_first_clear_reward",
+    "ja": "初クリア報酬を受け取りました",
+    "en": "You received the first-clear reward."
+  },
+  {
+    "id": "ui/text.json/adv_result_gain_exp",
+    "ja": "獲得",
+    "en": "Earned"
+  },
+  {
+    "id": "ui/text.json/adv_result_gain_gold",
+    "ja": "獲得",
+    "en": "Earned"
+  },
+  {
+    "id": "ui/text.json/adv_result_get_key",
+    "ja": "鍵獲得",
+    "en": "Key Obtained"
+  },
+  {
+    "id": "ui/text.json/adv_result_get_key_desc",
+    "ja": "以下のアイテムを入手したことで\n新しい選択肢ロックを\n解除できるようになりました",
+    "en": "The following items let you unlock new choices."
+  },
+  {
+    "id": "ui/text.json/adv_result_gold",
+    "ja": "コイン",
+    "en": "Coins"
+  },
+  {
+    "id": "ui/text.json/adv_result_item_over",
+    "ja": "所持上限をこえた記憶結晶は\nプレゼントボックスへ送られました",
+    "en": "Memory Crystals over the limit were sent to your Gift Box."
+  },
+  {
+    "id": "ui/text.json/adv_result_next_btn",
+    "ja": "次へ",
+    "en": "Next"
+  },
+  {
+    "id": "ui/text.json/adv_result_next_rank",
+    "ja": "次のランクまで",
+    "en": "To Next Rank"
+  },
+  {
+    "id": "ui/text.json/adv_result_player_exp",
+    "ja": "プレイヤー経験値",
+    "en": "Player EXP"
+  },
+  {
+    "id": "ui/text.json/adv_result_point_title",
+    "ja": "獲得ポイント",
+    "en": "Points Earned"
+  },
+  {
+    "id": "ui/text.json/adv_result_rank",
+    "ja": "RANK",
+    "en": "RANK"
+  },
+  {
+    "id": "ui/text.json/adv_result_rank_max",
+    "ja": "MAX",
+    "en": "MAX"
+  },
+  {
+    "id": "ui/text.json/adv_result_rank_up",
+    "ja": "プレイヤーRANK UP!",
+    "en": "Player Rank Up!"
+  },
+  {
+    "id": "ui/text.json/adv_result_recovery_bp",
+    "ja": "スタミナが全回復しました!",
+    "en": "Stamina fully restored!"
+  },
+  {
+    "id": "ui/text.json/adv_result_route_clear_reward",
+    "ja": "ルートクリア報酬を受け取りました",
+    "en": "You received the route clear reward."
+  },
+  {
+    "id": "ui/text.json/adv_result_scene_title",
+    "ja": "リザルト",
+    "en": "Results"
+  },
+  {
+    "id": "ui/text.json/adv_result_users_gold",
+    "ja": "所持",
+    "en": "Owned"
+  },
+  {
+    "id": "ui/text.json/adv_resume_cancel_btn",
+    "ja": "最初から",
+    "en": "Start Over"
+  },
+  {
+    "id": "ui/text.json/adv_resume_desc",
+    "ja": "保存されたデータがあります\n再開しますか？",
+    "en": "Resume from your saved progress?"
+  },
+  {
+    "id": "ui/text.json/adv_resume_title",
+    "ja": "再開確認",
+    "en": "Resume Play?"
+  },
+  {
+    "id": "ui/text.json/adv_reward__drop_title",
+    "ja": "ドロップ報酬",
+    "en": "Drop Rewards"
+  },
+  {
+    "id": "ui/text.json/adv_reward__section_clear_title",
+    "ja": "初クリア報酬",
+    "en": "First-Clear Reward"
+  },
+  {
+    "id": "ui/text.json/adv_reward__section_end_title",
+    "ja": "ルートクリア報酬",
+    "en": "Route Clear Reward"
+  },
+  {
+    "id": "ui/text.json/adv_reward__title",
+    "ja": "報酬一覧",
+    "en": "Rewards"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_chapter_msg",
+    "ja": "次の章が開放されました\n\n{0}",
+    "en": "A new chapter has been unlocked.\n\n{0}"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_chapter_title",
+    "ja": "章開放",
+    "en": "Chapter Unlocked"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_event_lock",
+    "ja": "イベントで開放",
+    "en": "Unlocks in Event"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_event_unlock",
+    "ja": "開催中イベント報酬",
+    "en": "Current Event Reward"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_exchange_dialog_ex",
+    "ja": "記憶のメダル交換所に\n記憶結晶が追加されました",
+    "en": "Memory Crystals have been added to the Memory Medal Exchange."
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_exchange_dialog_title",
+    "ja": "交換所",
+    "en": "Exchange"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_skip_tag",
+    "ja": "SKIP可能",
+    "en": "Can Skip"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_adv_effect",
+    "ja": "効果発動",
+    "en": "Effect activated"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_focus",
+    "ja": "未読を確認",
+    "en": "Find Unread Scenes"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_go_home_btn",
+    "ja": "ホームへ",
+    "en": "Go to Home"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_go_home_msg",
+    "ja": "保存してホームに戻ります\n再開時は次のシーンから始まります\nよろしいですか?",
+    "en": "Save and return to Home?\nYou'll start from the next scene when you resume."
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_next_btn",
+    "ja": "進む",
+    "en": "Continue"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_next_icon",
+    "ja": "NEXT",
+    "en": "NEXT"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_prize_detail",
+    "ja": "詳細",
+    "en": "Details"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_progress_title",
+    "ja": "フローチャート",
+    "en": "Flowchart"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_save_attention",
+    "ja": "プレイ進行が保存されました",
+    "en": "Progress saved"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_scene_end",
+    "ja": "END",
+    "en": "END"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_section_end",
+    "ja": "クリア済みルート数",
+    "en": "Routes Cleared"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_section_id_title",
+    "ja": "第{0}話",
+    "en": "Episode {0}"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_suspend_conf",
+    "ja": "中断確認",
+    "en": "Suspend Play?"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_unknown_section",
+    "ja": "?",
+    "en": "?"
+  },
+  {
+    "id": "ui/text.json/adv_section_chart_txt_unlock",
+    "ja": "条件達成済",
+    "en": "Requirements met"
+  },
+  {
+    "id": "ui/text.json/adv_section_detail_size_root_img_base_txt_title",
+    "ja": "決定",
+    "en": "Confirm"
+  },
+  {
+    "id": "ui/text.json/adv_section_detail_txt_ap",
+    "ja": "消費精神力：",
+    "en": "Mental Energy Cost:"
+  },
+  {
+    "id": "ui/text.json/adv_section_detail_txt_ap_lack",
+    "ja": "精神力不足",
+    "en": "Not Enough Mental Energy"
+  },
+  {
+    "id": "ui/text.json/adv_section_detail_txt_ap_lack_message",
+    "ja": "精神力が不足しています\n精神力はデイリーミッションで獲得できます",
+    "en": "You don't have enough Mental Energy.\nEarn more through daily missions."
+  },
+  {
+    "id": "ui/text.json/adv_section_detail_txt_ap_lack_present",
+    "ja": "プレゼントボックス",
+    "en": "Gift Box"
+  },
+  {
+    "id": "ui/text.json/adv_section_detail_txt_challenge_title",
+    "ja": "チャレンジ",
+    "en": "Challenge"
+  },
+  {
+    "id": "ui/text.json/adv_section_detail_txt_end_title",
+    "ja": "クリア済みルート数",
+    "en": "Routes Cleared"
+  },
+  {
+    "id": "ui/text.json/adv_section_detail_txt_scene_title",
+    "ja": "既読シーン数",
+    "en": "Scenes Read"
+  },
+  {
+    "id": "ui/text.json/adv_section_detail_txt_title",
+    "ja": "報酬一覧",
+    "en": "Rewards"
+  },
+  {
+    "id": "ui/text.json/adv_section_detail_txt_title_01",
+    "ja": "本編ルート",
+    "en": "Main Story Route"
+  },
+  {
+    "id": "ui/text.json/adv_section_detail_txt_title_02",
+    "ja": "セクション1 異世界召喚",
+    "en": "Section 1: Summoned to Another World"
+  },
+  {
+    "id": "ui/text.json/adv_select_cell_add_story",
+    "ja": "ストーリー追加",
+    "en": "Story Added"
+  },
+  {
+    "id": "ui/text.json/adv_select_cell_buy_pack_recommendation",
+    "ja": "パック購入で即開放可能！",
+    "en": "Buy the pack to unlock it now!"
+  },
+  {
+    "id": "ui/text.json/adv_select_cell_clear",
+    "ja": "Clear",
+    "en": "Clear"
+  },
+  {
+    "id": "ui/text.json/adv_select_cell_complete",
+    "ja": "Complete",
+    "en": "Complete"
+  },
+  {
+    "id": "ui/text.json/adv_select_cell_new_story",
+    "ja": "新ストーリー公開",
+    "en": "New Story Available"
+  },
+  {
+    "id": "ui/text.json/adv_select_cell_sub_title",
+    "ja": "STORY",
+    "en": "STORY"
+  },
+  {
+    "id": "ui/text.json/adv_select_read_back",
+    "ja": "イベント\n読み返し",
+    "en": "Event\nReplay"
+  },
+  {
+    "id": "ui/text.json/adv_select_root_category",
+    "ja": "STORY",
+    "en": "STORY"
+  },
+  {
+    "id": "ui/text.json/adv_select_root_clear_count",
+    "ja": "章END到達ルート数",
+    "en": "Routes with Chapter Endings"
+  },
+  {
+    "id": "ui/text.json/adv_select_route_dialog_story_num",
+    "ja": "他{0}件",
+    "en": "And {0} more"
+  },
+  {
+    "id": "ui/text.json/adv_select_route_dialog_sub_title",
+    "ja": "新しいストーリーが\n公開されました。",
+    "en": "New story content is available."
+  },
+  {
+    "id": "ui/text.json/adv_select_route_dialog_title",
+    "ja": "新ストーリー追加",
+    "en": "New Story Added"
+  },
+  {
+    "id": "ui/text.json/adv_select_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/adv_selected_reward_txt",
+    "ja": "選択報酬",
+    "en": "Choice Reward"
+  },
+  {
+    "id": "ui/text.json/adv_skip_btn",
+    "ja": "SKIP",
+    "en": "SKIP"
+  },
+  {
+    "id": "ui/text.json/adv_skip_char_color",
+    "ja": "【『～…ー「",
+    "en": "【『～…ー「"
+  },
+  {
+    "id": "ui/text.json/adv_skip_close",
+    "ja": "閉じる",
+    "en": "Close"
+  },
+  {
+    "id": "ui/text.json/adv_skip_decide",
+    "ja": "スキップ",
+    "en": "Skip"
+  },
+  {
+    "id": "ui/text.json/adv_skip_dialog_btn1",
+    "ja": "最初から",
+    "en": "Start Over"
+  },
+  {
+    "id": "ui/text.json/adv_skip_dialog_btn2",
+    "ja": "スキップ",
+    "en": "Skip"
+  },
+  {
+    "id": "ui/text.json/adv_skip_dialog_msg",
+    "ja": "前回進行したシーンまで\nスキップできます。\n\n選択肢は前回選んだものが\n選択されます。\n\nスキップしますか？",
+    "en": "You can skip to the last scene you reached.\n\nYour previous choices will be selected.\n\nSkip now?"
+  },
+  {
+    "id": "ui/text.json/adv_skip_dialog_title",
+    "ja": "スキップ確認",
+    "en": "Confirm Skip"
+  },
+  {
+    "id": "ui/text.json/adv_skip_msg",
+    "ja": "次の選択肢までスキップしますか？\n\n選択肢がない場合、\n次の画面に移行します\n（バトルやフローチャートなど）",
+    "en": "Skip to the next choice?\n\nIf there are no choices, you'll go to the next screen (battle, flowchart, etc.)."
+  },
+  {
+    "id": "ui/text.json/adv_skip_title",
+    "ja": "スキップ確認",
+    "en": "Confirm Skip"
+  },
+  {
+    "id": "ui/text.json/adv_speed_btn",
+    "ja": "SPEED",
+    "en": "SPEED"
+  },
+  {
+    "id": "ui/text.json/adv_subtitle_format",
+    "ja": "（{0}）\n{1}",
+    "en": "({0})\n{1}"
+  },
+  {
+    "id": "ui/text.json/adv_suspend_btn",
+    "ja": "ホームへ",
+    "en": "Go to Home"
+  },
+  {
+    "id": "ui/text.json/adv_suspend_desc",
+    "ja": "保存してホームに戻ります\nよろしいですか？",
+    "en": "Save your progress and return to Home?"
+  },
+  {
+    "id": "ui/text.json/adv_suspend_title",
+    "ja": "中断確認",
+    "en": "Suspend Play?"
+  },
+  {
+    "id": "ui/text.json/adv_swipe_slider_txt",
+    "ja": "SWIPE",
+    "en": "SWIPE"
+  }
+]

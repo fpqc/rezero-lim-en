@@ -1,0 +1,837 @@
+[
+  {
+    "id": "section/2913/line/1/msg_text",
+    "ja": "――魔獣殲滅に成功し眠るスバル。彼が目覚\nめると、傍らにいたのは……",
+    "en": "The mabeasts have been wiped out, and Subaru lies asleep. When he wakes, he finds someone at his side…"
+  },
+  {
+    "id": "section/2913/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/10/msg_text",
+    "ja": "ははっ、違いねぇ……",
+    "en": "Ha. You’ve got me there…"
+  },
+  {
+    "id": "section/2913/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/11/msg_text",
+    "ja": "でもま、みっともなかろうと、\nダサかろうと、こうして今笑えてるなら、\n何でもいいさ",
+    "en": "Anyway, who cares how pathetic or uncool I looked if we can laugh about it now?"
+  },
+  {
+    "id": "section/2913/line/12/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/12/msg_text",
+    "ja": "――バルス",
+    "en": "—Barusu."
+  },
+  {
+    "id": "section/2913/line/13/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/13/msg_text",
+    "ja": "当然でしょう。\nロズワール様ほど優れた魔法使いは\nこの大陸にはいないわよ",
+    "en": "Of course it was. There’s no mage on this continent as accomplished as Lord Roswaal."
+  },
+  {
+    "id": "section/2913/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/14/msg_text",
+    "ja": "ロズワールにも、あとできちんと\n礼を言っとかないとな……",
+    "en": "I’d better thank him properly later…"
+  },
+  {
+    "id": "section/2913/line/15/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/15/msg_text",
+    "ja": "――バルス",
+    "en": "—Barusu."
+  },
+  {
+    "id": "section/2913/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/16/msg_text",
+    "ja": "ん？",
+    "en": "Hm?"
+  },
+  {
+    "id": "section/2913/line/17/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/17/msg_text",
+    "ja": "今から、ラムはバルスにお礼を言うわ",
+    "en": "I’m about to thank you, Barusu."
+  },
+  {
+    "id": "section/2913/line/18/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/18/msg_text",
+    "ja": "おそらく生涯を通してこれっきりの\n事だろうから耳の穴をかっぽじって\nよく聞きなさい",
+    "en": "This will probably be the only time in my life, so clear the wax out of your ears and listen closely."
+  },
+  {
+    "id": "section/2913/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/19/msg_text",
+    "ja": "生涯を通してこれっきりとは\n大きく出たな……",
+    "en": "Only once in your whole life? That’s a bold claim…"
+  },
+  {
+    "id": "section/2913/line/2/msg_text",
+    "ja": "――ロズワール邸の客室・朝",
+    "en": "—Roswaal Manor guest room, morning"
+  },
+  {
+    "id": "section/2913/line/20/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/20/msg_text",
+    "ja": "ありがとう、レムの側にいてくれて。\nラムたちが今こうしていられるのは、\nバルスのおかげよ",
+    "en": "Thank you for staying by Rem’s side. You’re the reason we’re both here now, Barusu."
+  },
+  {
+    "id": "section/2913/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/21/msg_text",
+    "ja": "本当に側にいただけで、\n何をやったわけでもねぇ",
+    "en": "I really did just stay beside her. I didn’t do anything."
+  },
+  {
+    "id": "section/2913/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/22/msg_text",
+    "ja": "強いてやったことと言えば、\nお前たち姉妹を信じたことかな",
+    "en": "If I did one thing, I guess it was trusting you two."
+  },
+  {
+    "id": "section/2913/line/23/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/23/msg_text",
+    "ja": "信じる……",
+    "en": "Trust…"
+  },
+  {
+    "id": "section/2913/line/24/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/24/msg_text",
+    "ja": "レムは、バルスのことを警戒していた。\nそのことに全く気づかないほど、\n鈍感でもないでしょう？",
+    "en": "Rem was wary of you, Barusu. Surely you aren’t so dense that you missed it entirely."
+  },
+  {
+    "id": "section/2913/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/25/msg_text",
+    "ja": "いやぁ、指摘されなかったら、\n気づかないくらいには、\n鈍感だけどな",
+    "en": "Nah, I’m dense enough that I’d miss it if nobody pointed it out."
+  },
+  {
+    "id": "section/2913/line/26/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/26/msg_text",
+    "ja": "まったく、底抜けの能天気さね……",
+    "en": "Honestly, your clueless optimism knows no bounds…"
+  },
+  {
+    "id": "section/2913/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/27/msg_text",
+    "ja": "それだけが取り柄だ。\nでもその点に関しちゃ鬼がかってるぜ俺",
+    "en": "It’s my only redeeming feature. But I’m demonically good at it."
+  },
+  {
+    "id": "section/2913/line/28/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/28/msg_text",
+    "ja": "鬼がかる……？",
+    "en": "Demonically…?"
+  },
+  {
+    "id": "section/2913/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/29/msg_text",
+    "ja": "神がかってるの鬼バージョン。\n最近の俺のマイフェイバリット！",
+    "en": "You know how they say “divinely good”? Swap the divinity for a demon! It’s my new favorite phrase."
+  },
+  {
+    "id": "section/2913/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/3/msg_text",
+    "ja": "…ん？\nあれ、ここは…",
+    "en": "…Hmm? Wait, where am I…?"
+  },
+  {
+    "id": "section/2913/line/30/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/30/msg_text",
+    "ja": "ハッ！",
+    "en": "Hah!"
+  },
+  {
+    "id": "section/2913/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/31/msg_text",
+    "ja": "大不評！？\nレムはちょこっと笑ってくれたのに！",
+    "en": "You hated it that much?! Rem at least laughed a little!"
+  },
+  {
+    "id": "section/2913/line/32/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/32/msg_text",
+    "ja": "レムほどの優しい気遣いを\nラムに期待するのはお門違いよ",
+    "en": "You’ve come to the wrong person if you expect the same gentle courtesy you get from Rem."
+  },
+  {
+    "id": "section/2913/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/33/msg_text",
+    "ja": "レムの代替品になるって言ったんだし、\nちょっと寄せてってもいいんじゃねぇか？",
+    "en": "Didn’t you say you’d be her replacement? You could at least try to be a bit more like her."
+  },
+  {
+    "id": "section/2913/line/34/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/34/msg_text",
+    "ja": "レムの素直な可愛さは突出しすぎていて、\nラムには到底真似できないわ",
+    "en": "Rem’s natural sweetness is so exceptional that I could never imitate it."
+  },
+  {
+    "id": "section/2913/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/35/msg_text",
+    "ja": "あの妹にしてこの姉ありかよ……",
+    "en": "Like little sister, like big sister, huh…?"
+  },
+  {
+    "id": "section/2913/line/36/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/36/msg_text",
+    "ja": "――今回を機に、もう少し\n姉らしく振る舞おうと思ったわ",
+    "en": "—After all this, I thought I should try to act a little more like a big sister."
+  },
+  {
+    "id": "section/2913/line/37/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/37/msg_text",
+    "ja": "レムが無理をしすぎるきらいがあるのは\n知ってたし、それはいずれ時間が解決\nしてくれると思っていた",
+    "en": "I knew Rem had a habit of pushing herself too hard. I’d assumed time would take care of it."
+  },
+  {
+    "id": "section/2913/line/38/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/38/msg_text",
+    "ja": "けれど、みっともなく足掻き続ける\nバルスを見ていたら、そういう考え方を\n改めないといけないかもしれない――",
+    "en": "But watching you go on struggling so wretchedly, Barusu, I thought I might have to change the way I look at it…"
+  },
+  {
+    "id": "section/2913/line/39/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/39/msg_text",
+    "ja": "――そんな風に思ったわ",
+    "en": "—That’s what I thought, anyway."
+  },
+  {
+    "id": "section/2913/line/4/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/4/msg_text",
+    "ja": "ずいぶんと長く寝ていたわね。\n一番の下っ端のくせにいいご身分だわ",
+    "en": "You certainly slept a long time. Quite the privilege for the lowliest servant here."
+  },
+  {
+    "id": "section/2913/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/40/msg_text",
+    "ja": "ラムとレムなら上手くやれるさ。\n俺は、信じてるぜ",
+    "en": "You and Rem will work it out. I believe in you."
+  },
+  {
+    "id": "section/2913/line/41/msg_text",
+    "ja": "過去に何があったのかわからない。\n積み重ねてきた時間の分だけ、\n二人の溝は深いのかもしれない。",
+    "en": "Subaru didn’t know what had happened in the past. Maybe the years that had piled up between them had only deepened the rift."
+  },
+  {
+    "id": "section/2913/line/42/msg_text",
+    "ja": "それでも、ラムならばそんな溝を\n簡単に飛び越えてしまうだろう。\nスバルは、そう思った。",
+    "en": "Even so, he thought, Ram would leap right across it without a second thought."
+  },
+  {
+    "id": "section/2913/line/43/msg_text",
+    "ja": "――ラムの部屋・夕方",
+    "en": "—Ram’s room, evening"
+  },
+  {
+    "id": "section/2913/line/44/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/44/msg_text",
+    "ja": "姉様、スバルくんの容態は……",
+    "en": "Sister, how is Subaru doing…?"
+  },
+  {
+    "id": "section/2913/line/45/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/45/msg_text",
+    "ja": "大丈夫よ。\nピンピンしていたわ",
+    "en": "He’s fine. He was full of energy."
+  },
+  {
+    "id": "section/2913/line/46/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/46/msg_text",
+    "ja": "よかった……。\nそれで、えっと――",
+    "en": "Thank goodness… And, um—"
+  },
+  {
+    "id": "section/2913/line/47/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/47/msg_text",
+    "ja": "姉様がレムにお話ししたいこと、\nというのは……？",
+    "en": "What was it you wanted to talk to me about, Sister…?"
+  },
+  {
+    "id": "section/2913/line/48/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/48/msg_text",
+    "ja": "レム――",
+    "en": "Rem—"
+  },
+  {
+    "id": "section/2913/line/49/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/49/msg_text",
+    "ja": "は、はいっ！",
+    "en": "Y-yes!"
+  },
+  {
+    "id": "section/2913/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/5/msg_text",
+    "ja": "ラム……",
+    "en": "Ram…"
+  },
+  {
+    "id": "section/2913/line/50/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/50/msg_text",
+    "ja": "ラムに、もっと甘えなさい",
+    "en": "I want you to lean on me more."
+  },
+  {
+    "id": "section/2913/line/51/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/51/msg_text",
+    "ja": "――え？",
+    "en": "—Huh?"
+  },
+  {
+    "id": "section/2913/line/52/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/52/msg_text",
+    "ja": "今回の件で、ラムは少し反省したわ。\nレムが妹として有能すぎたのがいけないのよ",
+    "en": "This whole affair gave me a little time to reflect. The trouble is that you’ve been too good at being my little sister."
+  },
+  {
+    "id": "section/2913/line/53/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/53/msg_text",
+    "ja": "じゃ、なくて",
+    "en": "No, that’s not it."
+  },
+  {
+    "id": "section/2913/line/54/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/54/msg_text",
+    "ja": "レムはもっと一人で抱え込まず\nラムに甘えることを覚えるべきなのよ。\nこれは、そういうしつけの時間よ",
+    "en": "You need to learn to rely on me instead of carrying everything yourself. So consider this a lesson."
+  },
+  {
+    "id": "section/2913/line/55/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/55/msg_text",
+    "ja": "しつけなのに、甘えるんですか……？",
+    "en": "You’re giving me a lesson in leaning on you…?"
+  },
+  {
+    "id": "section/2913/line/56/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/56/msg_text",
+    "ja": "レムはしつけるぐらいでないと\n甘えられないでしょう",
+    "en": "You’d never do it unless I made you practice, would you?"
+  },
+  {
+    "id": "section/2913/line/57/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/57/msg_text",
+    "ja": "レムがラムの代替品になるなら、\nラムもレムの代替品になる",
+    "en": "If you’re going to be my replacement, I’ll be yours too."
+  },
+  {
+    "id": "section/2913/line/58/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/58/msg_text",
+    "ja": "レムが放っておくと無理をするなら、\nそれをしっかりと癒やすのはラムの役目よ",
+    "en": "If you push yourself too hard when left alone, it’s my job to make sure you get better."
+  },
+  {
+    "id": "section/2913/line/59/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/59/msg_text",
+    "ja": "姉様……",
+    "en": "Sister…"
+  },
+  {
+    "id": "section/2913/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/6/msg_text",
+    "ja": "ああ、えっと……事の顛末を聞いていいか？\nロズワールがきてくれてからの\n記憶がねぇや……",
+    "en": "Uh… Can you tell me how it ended? I don’t remember anything after Roswaal came…"
+  },
+  {
+    "id": "section/2913/line/60/msg_text",
+    "ja": "過去の罪は依然として消えず、\nレムの心を責めさいなむ。",
+    "en": "The wrong Rem had done in the past was still there, eating away at her."
+  },
+  {
+    "id": "section/2913/line/61/msg_text",
+    "ja": "しかし今回、無理をするラムを見て\n今のままではいけないのかもしれないと\n考えるレムもいた。",
+    "en": "But seeing Ram push herself so hard this time, part of Rem wondered whether things could go on as they had."
+  },
+  {
+    "id": "section/2913/line/62/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/62/msg_text",
+    "ja": "け、けど、甘えるって何をすれば……",
+    "en": "B-but what am I supposed to do to lean on you…?"
+  },
+  {
+    "id": "section/2913/line/63/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/63/msg_text",
+    "ja": "ワガママを言うのよ",
+    "en": "Ask for something selfish."
+  },
+  {
+    "id": "section/2913/line/64/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/64/msg_text",
+    "ja": "ラムにしてほしいことの一つや二つ、\nレムにもあるでしょう",
+    "en": "There must be a thing or two you’d like me to do for you."
+  },
+  {
+    "id": "section/2913/line/65/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/65/msg_text",
+    "ja": "そ、そんなこと……",
+    "en": "I-I couldn’t…"
+  },
+  {
+    "id": "section/2913/line/66/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/66/msg_text",
+    "ja": "ないと言われたら、逆に傷つくでしょう？",
+    "en": "It would hurt more if you told me there was nothing, you know."
+  },
+  {
+    "id": "section/2913/line/67/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/67/msg_text",
+    "ja": "それでしたら……",
+    "en": "Well, in that case…"
+  },
+  {
+    "id": "section/2913/line/68/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/68/msg_text",
+    "ja": "こんなことでいいの？",
+    "en": "Is that all you want?"
+  },
+  {
+    "id": "section/2913/line/69/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/69/msg_text",
+    "ja": "は、はい……。\n前に、スバルくんがエミリア様にして\nもらってるのを見て……",
+    "en": "Y-yes… I saw Lady Emilia do this for Subaru before…"
+  },
+  {
+    "id": "section/2913/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/7/msg_text",
+    "ja": "レムは、無事なんだよな？",
+    "en": "Rem’s all right, isn’t she?"
+  },
+  {
+    "id": "section/2913/line/70/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/70/msg_text",
+    "ja": "そのときのスバルくんの表情があまりに――",
+    "en": "And the look on his face was just so—"
+  },
+  {
+    "id": "section/2913/line/71/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/71/msg_text",
+    "ja": "あまりに？",
+    "en": "So?"
+  },
+  {
+    "id": "section/2913/line/72/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/72/msg_text",
+    "ja": "――みっともなかったので",
+    "en": "—So pitiful."
+  },
+  {
+    "id": "section/2913/line/73/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/73/msg_text",
+    "ja": "そう",
+    "en": "I see."
+  },
+  {
+    "id": "section/2913/line/74/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/74/msg_text",
+    "ja": "ああいうみっともない姿を見せられるのが、\n甘えられている、ということなのかと",
+    "en": "I thought maybe letting someone see you looking that pitiful was what it meant to lean on them."
+  },
+  {
+    "id": "section/2913/line/75/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/75/msg_text",
+    "ja": "レムは真面目ね",
+    "en": "You take this very seriously, Rem."
+  },
+  {
+    "id": "section/2913/line/76/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/76/msg_text",
+    "ja": "すみません……。\nけど、これ、ちょっと恥ずかしいです",
+    "en": "I’m sorry… This is a little embarrassing, though."
+  },
+  {
+    "id": "section/2913/line/77/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/77/msg_text",
+    "ja": "荒療治が必要なんだから、\nそれくらいでいいのよ",
+    "en": "We need a strong dose of medicine. A little embarrassment is just right."
+  },
+  {
+    "id": "section/2913/line/78/msg_text",
+    "ja": "起き上がろうとするレムを押さえつけて、\nラムは妹の青い髪を梳るように撫でた。",
+    "en": "Ram held Rem down as she tried to sit up, then stroked her blue hair with her fingertips."
+  },
+  {
+    "id": "section/2913/line/79/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/79/msg_text",
+    "ja": "ちょっとずつでいいから、\nラムの大事なレムのことを、\nレムにも好きになってほしいわ",
+    "en": "Little by little is fine. I’d like you to learn to love the Rem who’s so dear to me."
+  },
+  {
+    "id": "section/2913/line/8/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/8/msg_text",
+    "ja": "残りの魔獣は全てロズワール様が\n掃討したわ。レムも元気よ",
+    "en": "Lord Roswaal finished off the remaining mabeasts. Rem is doing well."
+  },
+  {
+    "id": "section/2913/line/8/option/0/msg_quote",
+    "ja": "よかった……あのみっともない悪足掻きにも\n意味はあったな……",
+    "en": "Thank goodness… I guess all that pathetic flailing counted for something…"
+  },
+  {
+    "id": "section/2913/line/8/option/0/msg_quote_subject",
+    "ja": "安堵する",
+    "en": "Breathe a sigh of relief"
+  },
+  {
+    "id": "section/2913/line/8/option/1/msg_quote",
+    "ja": "よかった……。\nしっかし、あのロズワールの\n強さ半端なかったな……",
+    "en": "Thank goodness… Still, Roswaal’s power was something else…"
+  },
+  {
+    "id": "section/2913/line/8/option/1/msg_quote_subject",
+    "ja": "感心する",
+    "en": "Marvel at Roswaal"
+  },
+  {
+    "id": "section/2913/line/80/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/80/msg_text",
+    "ja": "はい……",
+    "en": "Yes…"
+  },
+  {
+    "id": "section/2913/line/81/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/81/msg_text",
+    "ja": "そこは、うん、の方がいいわね",
+    "en": "A plain “yeah” would be better there."
+  },
+  {
+    "id": "section/2913/line/82/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/82/msg_text",
+    "ja": "……う、うん",
+    "en": "…Y-yeah."
+  },
+  {
+    "id": "section/2913/line/83/msg_text",
+    "ja": "姉妹のぎこちなくも優しい時間は、\nもうしばらく続いた。",
+    "en": "The sisters stayed like that a little longer, awkward and tender."
+  },
+  {
+    "id": "section/2913/line/84060/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2913/line/84060/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/2913/line/89341/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2913/line/89341/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/2913/line/9/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2913/line/9/msg_text",
+    "ja": "ふふ……バルスがみっともなくなかった\nことなんて、なかったでしょう？",
+    "en": "Heh… When have you ever looked anything but pathetic, Barusu?"
+  },
+  {
+    "id": "section/2913/scene/9060/name",
+    "ja": "大団円[♪]",
+    "en": "A Happy Ending[♪]"
+  },
+  {
+    "id": "section/2913/scene/9060/route",
+    "ja": "IFルート：姉妹",
+    "en": "IF Route: Sisters"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "section/3021/line/167/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/167/msg_text",
+    "ja": "王選では敵陣営とはいえ、\n気のいい連中だからこういうときは\n協力してくれるはず……！",
+    "en": "We’re on opposite sides in the Royal Selection, but they’re good guys. They’ll help me out at a time like this…!"
+  },
+  {
+    "id": "section/3021/line/60/msg_text",
+    "ja": "――情報収集を考えるスバル。行く先は……",
+    "en": "Subaru decides to ask around for information. But who should he go to?"
+  },
+  {
+    "id": "section/3021/line/61/msg_text",
+    "ja": "――ギルモア監獄の運動場・昼",
+    "en": "—Gilmore Prison yard, daytime"
+  },
+  {
+    "id": "section/3021/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/62/msg_text",
+    "ja": "そうと決まれば誰と話すかだが……\n確か今日はオットーとリカードたちで\n作業場所が離れてるんだよな",
+    "en": "Now that I’ve decided to ask, who should I talk to…? Otto and Ricardo’s group are working in different parts of the yard today."
+  },
+  {
+    "id": "section/3021/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/63/msg_text",
+    "ja": "いくとしたらどっちか一方だけだ。\nこういうときに頼りになりそうなのは……",
+    "en": "I’ll only have time to ask one of them. Who can I count on at a time like this…?"
+  },
+  {
+    "id": "section/3021/line/63/option/0/msg_quote",
+    "ja": "オットーだな……一緒に巻き込まれて、\n何か気付いてるかもしれねぇし",
+    "en": "Otto. He got caught up in the same mess. He might’ve noticed something."
+  },
+  {
+    "id": "section/3021/line/63/option/0/msg_quote_subject",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3021/line/63/option/1/msg_quote",
+    "ja": "リカードたちだな……\nいざって時に頼れるのは腕っ節だ",
+    "en": "Ricardo and the boys. If it comes down to it, I’ll need the muscle."
+  },
+  {
+    "id": "section/3021/line/63/option/1/msg_quote_subject",
+    "ja": "リカードたち",
+    "en": "Ricardo and the boys"
+  },
+  {
+    "id": "section/3021/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/64/msg_text",
+    "ja": "行商人らしく、機転の利くところに\n期待したいよな。\n今日は西の壁塗りって話だったかな。",
+    "en": "A traveling merchant’s got to be quick on his feet. I’m counting on that. He was painting the west wall today, wasn’t he?"
+  },
+  {
+    "id": "section/3021/scene/32/name",
+    "ja": "仲間を頼る",
+    "en": "Turning to His Friends"
+  },
+  {
+    "id": "section/3021/scene/32/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

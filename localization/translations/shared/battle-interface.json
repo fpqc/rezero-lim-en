@@ -1,0 +1,792 @@
+[
+  {
+    "id": "ui/text.json/battle_continue",
+    "ja": "魔法石{0}個を使用して\nコンティニューしますか？",
+    "en": "Spend {0} Magic Stones to continue?"
+  },
+  {
+    "id": "ui/text.json/battle_continue_have_cp",
+    "ja": "魔法石を{0}個所持しています",
+    "en": "You have {0} Magic Stones."
+  },
+  {
+    "id": "ui/text.json/battle_continue_num",
+    "ja": "（残り{0}回）",
+    "en": "({0} remaining)"
+  },
+  {
+    "id": "ui/text.json/battle_continue_title",
+    "ja": "バトルコンティニュー",
+    "en": "Continue Battle"
+  },
+  {
+    "id": "ui/text.json/battle_damage_critical",
+    "ja": "クリティカル",
+    "en": "Critical"
+  },
+  {
+    "id": "ui/text.json/battle_damage_guard",
+    "ja": "GUARD",
+    "en": "GUARD"
+  },
+  {
+    "id": "ui/text.json/battle_damage_week",
+    "ja": "強打",
+    "en": "Heavy Hit"
+  },
+  {
+    "id": "ui/text.json/battle_debuff_beneficial_block",
+    "ja": "強化不能",
+    "en": "Buff Blocked"
+  },
+  {
+    "id": "ui/text.json/battle_debuff_immunity",
+    "ja": "抵抗",
+    "en": "Resist"
+  },
+  {
+    "id": "ui/text.json/battle_debuff_immunity_block",
+    "ja": "抵抗発動不能",
+    "en": "Resistance Disabled"
+  },
+  {
+    "id": "ui/text.json/battle_debuff_invalid",
+    "ja": "無効",
+    "en": "Immune"
+  },
+  {
+    "id": "ui/text.json/battle_debuff_reproduction",
+    "ja": "再現",
+    "en": "Re-enactment"
+  },
+  {
+    "id": "ui/text.json/battle_debuff_resist",
+    "ja": "抵抗",
+    "en": "Resist"
+  },
+  {
+    "id": "ui/text.json/battle_debuff_suppress",
+    "ja": "抑制",
+    "en": "Suppressed"
+  },
+  {
+    "id": "ui/text.json/battle_draw_desc",
+    "ja": "DRAWまでの\n味方行動回数",
+    "en": "Ally Actions\nUntil Draw"
+  },
+  {
+    "id": "ui/text.json/battle_element_blue",
+    "ja": "（青）",
+    "en": "(Blue)"
+  },
+  {
+    "id": "ui/text.json/battle_element_green",
+    "ja": "（緑）",
+    "en": "(Green)"
+  },
+  {
+    "id": "ui/text.json/battle_element_purple",
+    "ja": "（紫）",
+    "en": "(Purple)"
+  },
+  {
+    "id": "ui/text.json/battle_element_red",
+    "ja": "（赤）",
+    "en": "(Red)"
+  },
+  {
+    "id": "ui/text.json/battle_element_yellow",
+    "ja": "（黄）",
+    "en": "(Yellow)"
+  },
+  {
+    "id": "ui/text.json/battle_field_skill_title",
+    "ja": "フィールド効果",
+    "en": "Field Effects"
+  },
+  {
+    "id": "ui/text.json/battle_garena_skip",
+    "ja": "スキップ中",
+    "en": "Skipping"
+  },
+  {
+    "id": "ui/text.json/battle_garena_sudden_death_player_turn",
+    "ja": "サドンデスまでの\n残り味方ターン数",
+    "en": "Ally Turns Until\nSudden Death"
+  },
+  {
+    "id": "ui/text.json/battle_garena_sudden_death_rule_debuff",
+    "ja": "{0}付与",
+    "en": "Applies {0}"
+  },
+  {
+    "id": "ui/text.json/battle_garena_sudden_death_rule_format_down",
+    "ja": "{0}{1}%ダウン中",
+    "en": "{0} down {1}%"
+  },
+  {
+    "id": "ui/text.json/battle_garena_sudden_death_rule_format_hp",
+    "ja": "HP{0}%ダメージ",
+    "en": "{0}% HP Damage"
+  },
+  {
+    "id": "ui/text.json/battle_garena_sudden_death_rule_format_up",
+    "ja": "{0}{1}%アップ中",
+    "en": "{0} up {1}%"
+  },
+  {
+    "id": "ui/text.json/battle_garena_sudden_death_rule_title",
+    "ja": "サドンデス",
+    "en": "Sudden Death"
+  },
+  {
+    "id": "ui/text.json/battle_garena_sudden_death_title",
+    "ja": "サドンデス中",
+    "en": "Sudden Death Active"
+  },
+  {
+    "id": "ui/text.json/battle_garena_sudden_death_turn",
+    "ja": "サドンデスまでの\n残りターン数",
+    "en": "Turns Until\nSudden Death"
+  },
+  {
+    "id": "ui/text.json/battle_garena_wave_battle",
+    "ja": "Battle",
+    "en": "Battle"
+  },
+  {
+    "id": "ui/text.json/battle_garena_wave_final",
+    "ja": "Final",
+    "en": "Final"
+  },
+  {
+    "id": "ui/text.json/battle_garena_wave_title",
+    "ja": "GRAND ARENA",
+    "en": "GRAND ARENA"
+  },
+  {
+    "id": "ui/text.json/battle_induction",
+    "ja": "{0}時のその他の事項については\nMENU内の「特商法補足事項」をご確認ください",
+    "en": "For other terms applicable to {0}, see Supplementary Commerce Terms in the menu."
+  },
+  {
+    "id": "ui/text.json/battle_loop_ui",
+    "ja": "周回",
+    "en": "Repeat"
+  },
+  {
+    "id": "ui/text.json/battle_loop_view_title",
+    "ja": "オート周回中",
+    "en": "Auto-Repeat in Progress"
+  },
+  {
+    "id": "ui/text.json/battle_max_damage",
+    "ja": "瞬間最大ダメージ",
+    "en": "Highest Single Hit"
+  },
+  {
+    "id": "ui/text.json/battle_menu_btn_skip",
+    "ja": "SKIP",
+    "en": "SKIP"
+  },
+  {
+    "id": "ui/text.json/battle_menu_btn_skip_fly_text",
+    "ja": "{0}からスキップします",
+    "en": "Skipping from {0}"
+  },
+  {
+    "id": "ui/text.json/battle_menu_status_enemy",
+    "ja": "ENEMY",
+    "en": "ENEMY"
+  },
+  {
+    "id": "ui/text.json/battle_menu_status_player",
+    "ja": "PLAYER",
+    "en": "PLAYER"
+  },
+  {
+    "id": "ui/text.json/battle_menu_status_title",
+    "ja": "状態効果一覧",
+    "en": "Status Effects"
+  },
+  {
+    "id": "ui/text.json/battle_not_enough_hp",
+    "ja": "HP不足",
+    "en": "Not enough HP"
+  },
+  {
+    "id": "ui/text.json/battle_potential_board_skill_name",
+    "ja": "潜在領域効果",
+    "en": "Potential Board Effect"
+  },
+  {
+    "id": "ui/text.json/battle_result_achive_reward_charanum",
+    "ja": "生存メンバー{0}人",
+    "en": "{0} party members survived"
+  },
+  {
+    "id": "ui/text.json/battle_result_achive_reward_cleartime",
+    "ja": "クリアタイム残り{0}以上",
+    "en": "Clear with at least {0} time remaining"
+  },
+  {
+    "id": "ui/text.json/battle_result_achive_reward_damage",
+    "ja": "瞬間最大ダメージ{0}",
+    "en": "Highest single hit: {0}"
+  },
+  {
+    "id": "ui/text.json/battle_result_achive_reward_total_damage",
+    "ja": "総ダメージ{0}",
+    "en": "Total damage: {0}"
+  },
+  {
+    "id": "ui/text.json/battle_result_auto_loop_dialog_btn",
+    "ja": "停止する",
+    "en": "Stop"
+  },
+  {
+    "id": "ui/text.json/battle_result_auto_loop_dialog_ex",
+    "ja": "オート周回を停止しますか？",
+    "en": "Stop Auto-Repeat?"
+  },
+  {
+    "id": "ui/text.json/battle_result_auto_loop_dialog_title",
+    "ja": "オート周回機能",
+    "en": "Auto-Repeat"
+  },
+  {
+    "id": "ui/text.json/battle_result_auto_loop_error_dialog_ex",
+    "ja": "通信エラーが発生したため\nオート周回を停止しました",
+    "en": "Auto-Repeat stopped because of a connection error."
+  },
+  {
+    "id": "ui/text.json/battle_result_auto_loop_error_dialog_title",
+    "ja": "通信エラー",
+    "en": "Connection Error"
+  },
+  {
+    "id": "ui/text.json/battle_result_best_time",
+    "ja": "BEST",
+    "en": "BEST"
+  },
+  {
+    "id": "ui/text.json/battle_result_chara_exp_title",
+    "ja": "バトルキャラ経験値",
+    "en": "Battle Character EXP"
+  },
+  {
+    "id": "ui/text.json/battle_result_clear_num",
+    "ja": "達成報酬クリア数",
+    "en": "Reward Goals Met"
+  },
+  {
+    "id": "ui/text.json/battle_result_clear_rank",
+    "ja": "クリアランク",
+    "en": "Clear Rank"
+  },
+  {
+    "id": "ui/text.json/battle_result_clear_time",
+    "ja": "TIME",
+    "en": "TIME"
+  },
+  {
+    "id": "ui/text.json/battle_result_cp_shortage",
+    "ja": "魔法石が不足しています",
+    "en": "Not enough Magic Stones."
+  },
+  {
+    "id": "ui/text.json/battle_result_drop_title",
+    "ja": "ドロップ報酬",
+    "en": "Drop Rewards"
+  },
+  {
+    "id": "ui/text.json/battle_result_event_bonus",
+    "ja": "イベントボーナス",
+    "en": "Event Bonus"
+  },
+  {
+    "id": "ui/text.json/battle_result_favor_msg",
+    "ja": "{0}の親愛度が\nLv{1}になりました。",
+    "en": "{0}'s affinity rose to Lv. {1}."
+  },
+  {
+    "id": "ui/text.json/battle_result_favor_title",
+    "ja": "親愛度LvUP",
+    "en": "Affinity Level Up"
+  },
+  {
+    "id": "ui/text.json/battle_result_first_clear_title",
+    "ja": "初クリア報酬",
+    "en": "First-Clear Reward"
+  },
+  {
+    "id": "ui/text.json/battle_result_gain_exp",
+    "ja": "獲得",
+    "en": "Earned"
+  },
+  {
+    "id": "ui/text.json/battle_result_gain_gold",
+    "ja": "獲得",
+    "en": "Earned"
+  },
+  {
+    "id": "ui/text.json/battle_result_get_bp_title",
+    "ja": "スタミナ獲得数",
+    "en": "Stamina Gained"
+  },
+  {
+    "id": "ui/text.json/battle_result_gold",
+    "ja": "コイン",
+    "en": "Coins"
+  },
+  {
+    "id": "ui/text.json/battle_result_icon_exp",
+    "ja": "EXP",
+    "en": "EXP"
+  },
+  {
+    "id": "ui/text.json/battle_result_icon_exp_max",
+    "ja": "MAX",
+    "en": "MAX"
+  },
+  {
+    "id": "ui/text.json/battle_result_icon_exp_plus",
+    "ja": "+{0}",
+    "en": "+{0}"
+  },
+  {
+    "id": "ui/text.json/battle_result_icon_lv_up",
+    "ja": "LvUP!",
+    "en": "Lv. Up!"
+  },
+  {
+    "id": "ui/text.json/battle_result_item_over",
+    "ja": "所持上限をこえた記憶結晶は\nプレゼントボックスへ送られました",
+    "en": "Memory Crystals over the limit were sent to your Gift Box."
+  },
+  {
+    "id": "ui/text.json/battle_result_lack_item",
+    "ja": "{0}が不足しています",
+    "en": "Not enough {0}."
+  },
+  {
+    "id": "ui/text.json/battle_result_next_btn",
+    "ja": "次へ",
+    "en": "Next"
+  },
+  {
+    "id": "ui/text.json/battle_result_next_rank",
+    "ja": "次のランクまで",
+    "en": "To Next Rank"
+  },
+  {
+    "id": "ui/text.json/battle_result_player_exp",
+    "ja": "プレイヤー経験値",
+    "en": "Player EXP"
+  },
+  {
+    "id": "ui/text.json/battle_result_rank",
+    "ja": "RANK",
+    "en": "RANK"
+  },
+  {
+    "id": "ui/text.json/battle_result_remain_clear_time",
+    "ja": "残り時間",
+    "en": "Time Left"
+  },
+  {
+    "id": "ui/text.json/battle_result_remain_time",
+    "ja": "残プレイ回数",
+    "en": "Remaining Attempts"
+  },
+  {
+    "id": "ui/text.json/battle_result_rental_limit",
+    "ja": "レンタル使用回数上限です（１回まで）",
+    "en": "Rental limit reached (once per battle)."
+  },
+  {
+    "id": "ui/text.json/battle_result_retry_btn",
+    "ja": "再戦する",
+    "en": "Fight Again"
+  },
+  {
+    "id": "ui/text.json/battle_result_scene_title",
+    "ja": "リザルト",
+    "en": "Results"
+  },
+  {
+    "id": "ui/text.json/battle_result_skip_count",
+    "ja": "{0}回目",
+    "en": "Run {0}"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_damage_moment",
+    "ja": "瞬間最大ダメージ",
+    "en": "Highest Single Hit"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_damage_title",
+    "ja": "ダメージ戦績",
+    "en": "Damage Breakdown"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_damage_total",
+    "ja": "総ダメージ",
+    "en": "Total Damage"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_new_record",
+    "ja": "NEW RECORD!!",
+    "en": "NEW RECORD!!"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_rental",
+    "ja": "レンタル",
+    "en": "Rental"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_rental_ex",
+    "ja": "獲得経験値なし",
+    "en": "No EXP Earned"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_reward_chara_num",
+    "ja": "クリア人数報酬",
+    "en": "Survivor Rewards"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_reward_damage",
+    "ja": "瞬間ダメージ報酬",
+    "en": "Single Hit Damage Rewards"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_reward_none",
+    "ja": "未達成",
+    "en": "Not achieved"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_reward_normal",
+    "ja": "通常報酬",
+    "en": "Standard Rewards"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_reward_skill",
+    "ja": "特効報酬",
+    "en": "Bonus Effect Rewards"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_reward_time",
+    "ja": "クリアタイム報酬",
+    "en": "Clear Time Rewards"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_reward_total_damage",
+    "ja": "総ダメージ報酬",
+    "en": "Total Damage Rewards"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_score_contribution_title",
+    "ja": "貢献度",
+    "en": "Contribution"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_score_damage_p",
+    "ja": "130,110,90,70,40,30,20,10",
+    "en": "130,110,90,70,40,30,20,10"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_score_damage_title",
+    "ja": "与ダメージ",
+    "en": "Damage Dealt"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_score_debuff_p",
+    "ja": "70,60,50,40,30,20,10,0",
+    "en": "70,60,50,40,30,20,10,0"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_score_debuff_title",
+    "ja": "弱化回数",
+    "en": "Debuffs Applied"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_score_heal_p",
+    "ja": "50,40,30,20,15,10,5,0",
+    "en": "50,40,30,20,15,10,5,0"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_score_heal_title",
+    "ja": "回復量",
+    "en": "HP Restored"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_score_mvp",
+    "ja": "MVP",
+    "en": "MVP"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_score_nd",
+    "ja": "{0}nd",
+    "en": "{0}nd"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_score_rd",
+    "ja": "{0}rd",
+    "en": "{0}rd"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_score_th",
+    "ja": "{0}th",
+    "en": "{0}th"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_score_title",
+    "ja": "獲得スコア",
+    "en": "Score Earned"
+  },
+  {
+    "id": "ui/text.json/battle_result_total_score_top",
+    "ja": "TOP SCORE!!",
+    "en": "TOP SCORE!!"
+  },
+  {
+    "id": "ui/text.json/battle_result_use_bp_title",
+    "ja": "消費スタミナ",
+    "en": "Stamina Spent"
+  },
+  {
+    "id": "ui/text.json/battle_result_use_cp_title",
+    "ja": "消費数",
+    "en": "Cost"
+  },
+  {
+    "id": "ui/text.json/battle_result_users_cp_title",
+    "ja": "所持数",
+    "en": "Owned"
+  },
+  {
+    "id": "ui/text.json/battle_result_users_gold",
+    "ja": "所持",
+    "en": "Owned"
+  },
+  {
+    "id": "ui/text.json/battle_revive",
+    "ja": "復活",
+    "en": "Revive"
+  },
+  {
+    "id": "ui/text.json/battle_select_already_finished_event",
+    "ja": "終了済み\nイベント",
+    "en": "Past\nEvent"
+  },
+  {
+    "id": "ui/text.json/battle_select_exchange_period",
+    "ja": "交換期間",
+    "en": "Exchange Period"
+  },
+  {
+    "id": "ui/text.json/battle_select_limited_quest",
+    "ja": "期間限定クエスト開催中",
+    "en": "Limited-Time Quests Available"
+  },
+  {
+    "id": "ui/text.json/battle_select_maincell_ic_clear_title",
+    "ja": "Clear",
+    "en": "Clear"
+  },
+  {
+    "id": "ui/text.json/battle_select_maincell_ic_complete_title",
+    "ja": "Complete",
+    "en": "Complete"
+  },
+  {
+    "id": "ui/text.json/battle_select_maincell_title",
+    "ja": "キャンペーン中",
+    "en": "Campaign Active"
+  },
+  {
+    "id": "ui/text.json/battle_select_maincell_title_01",
+    "ja": "{0}章",
+    "en": "Chapter {0}"
+  },
+  {
+    "id": "ui/text.json/battle_select_maincell_title_02",
+    "ja": "quest",
+    "en": "quest"
+  },
+  {
+    "id": "ui/text.json/battle_select_multi_condition",
+    "ja": "複数条件あり",
+    "en": "Multiple Requirements"
+  },
+  {
+    "id": "ui/text.json/battle_select_root_main_quest_caption_title",
+    "ja": "追憶郷\nクエスト",
+    "en": "Realm of Recollection\nQuests"
+  },
+  {
+    "id": "ui/text.json/battle_select_root_title",
+    "ja": "クエストメニュー",
+    "en": "Quest Menu"
+  },
+  {
+    "id": "ui/text.json/battle_select_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/battle_select_subcell_deco_0",
+    "ja": "arena",
+    "en": "arena"
+  },
+  {
+    "id": "ui/text.json/battle_select_subcell_deco_1",
+    "ja": "growup",
+    "en": "upgrade"
+  },
+  {
+    "id": "ui/text.json/battle_select_subcell_deco_2",
+    "ja": "extra",
+    "en": "extra"
+  },
+  {
+    "id": "ui/text.json/battle_select_subcell_deco_3",
+    "ja": "tower",
+    "en": "tower"
+  },
+  {
+    "id": "ui/text.json/battle_select_subcell_deco_4",
+    "ja": "etc quest",
+    "en": "other quests"
+  },
+  {
+    "id": "ui/text.json/battle_select_subcell_ic_play_limit_title",
+    "ja": "残プレイ回数{0}/{1}",
+    "en": "Attempts Left: {0}/{1}"
+  },
+  {
+    "id": "ui/text.json/battle_select_subcell_locked",
+    "ja": "条件を満たしていないので入れません。",
+    "en": "You haven't met the entry requirements."
+  },
+  {
+    "id": "ui/text.json/battle_select_subcell_not_ready",
+    "ja": "準備中",
+    "en": "In Preparation"
+  },
+  {
+    "id": "ui/text.json/battle_select_subcell_play_count_over",
+    "ja": "今日はもうプレイできません。",
+    "en": "No attempts left today."
+  },
+  {
+    "id": "ui/text.json/battle_select_subcell_title",
+    "ja": "キャンペーン中",
+    "en": "Campaign Active"
+  },
+  {
+    "id": "ui/text.json/battle_select_subcell_title_0",
+    "ja": "アリーナ",
+    "en": "Arena"
+  },
+  {
+    "id": "ui/text.json/battle_select_subcell_title_1",
+    "ja": "育成ダンジョン",
+    "en": "Training Dungeon"
+  },
+  {
+    "id": "ui/text.json/battle_select_subcell_title_2",
+    "ja": "記憶の深淵",
+    "en": "Memory Abyss"
+  },
+  {
+    "id": "ui/text.json/battle_select_subcell_title_3",
+    "ja": "強者の塔",
+    "en": "Tower of the Mighty"
+  },
+  {
+    "id": "ui/text.json/battle_select_subcell_title_4",
+    "ja": "試練の領域",
+    "en": "Trial Realm"
+  },
+  {
+    "id": "ui/text.json/battle_select_subcell_unlock_clear",
+    "ja": "クリア",
+    "en": "Clear"
+  },
+  {
+    "id": "ui/text.json/battle_select_tower_reset_message",
+    "ja": "明日、強者の塔のクリア状況が更新されます。本日中に挑戦して、報酬を手に入れましょう。",
+    "en": "Tower of the Mighty progress resets tomorrow. Challenge it today to claim your rewards."
+  },
+  {
+    "id": "ui/text.json/battle_select_tower_reset_title",
+    "ja": "強者の塔の更新まで残りわずか",
+    "en": "Tower of the Mighty Reset Approaching"
+  },
+  {
+    "id": "ui/text.json/battle_skill_desc_cooltime",
+    "ja": "クールタイム：{0}ターン",
+    "en": "Cooldown: {0} turns"
+  },
+  {
+    "id": "ui/text.json/battle_skill_icon_times",
+    "ja": "回",
+    "en": "Uses"
+  },
+  {
+    "id": "ui/text.json/battle_skill_icon_times_desc",
+    "ja": "（現在{0}回使用）",
+    "en": "(Used {0} times)"
+  },
+  {
+    "id": "ui/text.json/battle_skill_icon_turn",
+    "ja": "ターン",
+    "en": "Turns"
+  },
+  {
+    "id": "ui/text.json/battle_skill_icon_turn_desc",
+    "ja": "（現在{0}ターン目）",
+    "en": "(Current turn: {0})"
+  },
+  {
+    "id": "ui/text.json/battle_special_mission",
+    "ja": "特殊勝利条件",
+    "en": "Special Victory Conditions"
+  },
+  {
+    "id": "ui/text.json/battle_summon",
+    "ja": "召喚",
+    "en": "Summon"
+  },
+  {
+    "id": "ui/text.json/battle_total_btl_back_row",
+    "ja": "後衛",
+    "en": "Back Row"
+  },
+  {
+    "id": "ui/text.json/battle_total_btl_chara_disable",
+    "ja": "戦闘不能",
+    "en": "Knocked Out"
+  },
+  {
+    "id": "ui/text.json/battle_total_btl_front_row",
+    "ja": "前衛",
+    "en": "Front Row"
+  },
+  {
+    "id": "ui/text.json/battle_total_damage",
+    "ja": "総与ダメージ",
+    "en": "Total Damage Dealt"
+  },
+  {
+    "id": "ui/text.json/battle_total_damage_for_all_out_battle",
+    "ja": "総与ダメージ",
+    "en": "Total Damage Dealt"
+  },
+  {
+    "id": "ui/text.json/battle_turn_to_victory_desc",
+    "ja": "勝利までの\n残りターン数",
+    "en": "Turns Left\nUntil Victory"
+  }
+]

@@ -1,0 +1,607 @@
+[
+  {
+    "id": "section/914012/line/1/msg_text",
+    "ja": "――二百年前、世界の秘密を探ろうとした者\nたちがいた。そして、その中に一人だけ混ざ\nっていた、臆病者は……",
+    "en": "Two centuries ago, a group set out to learn the secrets of the world. And among them was one coward."
+  },
+  {
+    "id": "section/914012/line/10/msg_text",
+    "ja": "悲鳴のようなものが、聞こえた気がした。",
+    "en": "He thought he heard something like a scream."
+  },
+  {
+    "id": "section/914012/line/11/msg_text",
+    "ja": "《臆病の加護》は全身を貫く電流となって\nエドワウを衝き動かした――。",
+    "en": "The Divine Protection of Cowardice shot through Edwow like lightning and moved him to act."
+  },
+  {
+    "id": "section/914012/line/12/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/914012/line/12/msg_text",
+    "ja": "なんて……\nなんてことをしてくれたんですか、船長！",
+    "en": "What... What have you done, Captain?!"
+  },
+  {
+    "id": "section/914012/line/13/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/13/msg_text",
+    "ja": "ダメ、なんだ……\nダメなんだよ、副長……！",
+    "en": "We can't... We can't go on, First Mate...!"
+  },
+  {
+    "id": "section/914012/line/14/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/14/msg_text",
+    "ja": "この先には、何もない……！\nここから落ちても、死ぬだけだ……",
+    "en": "There's nothing ahead! We'll only die if we go over the edge."
+  },
+  {
+    "id": "section/914012/line/15/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/15/msg_text",
+    "ja": "何もわからない！\n空も、星も、太陽も月も！",
+    "en": "We'll learn nothing. Not about the sky, the stars, the sun, or the moon!"
+  },
+  {
+    "id": "section/914012/line/16/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/16/msg_text",
+    "ja": "きっと、私たちの手の届くところには、\nないんだ……！",
+    "en": "Surely none of them are anywhere we can reach."
+  },
+  {
+    "id": "section/914012/line/16746/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/16746/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/914012/line/17/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/17/msg_text",
+    "ja": "そんな……！\nもう、他の船はいっちまったんですよ！？",
+    "en": "But... The other ships have already gone over!"
+  },
+  {
+    "id": "section/914012/line/18/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/18/msg_text",
+    "ja": "今さらそんなこと言ったって、\n誰も――",
+    "en": "It's no use saying all that now! Nobody can—"
+  },
+  {
+    "id": "section/914012/line/19/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/19/msg_text",
+    "ja": "でも、ダメなんだ！",
+    "en": "But we mustn't go on!"
+  },
+  {
+    "id": "section/914012/line/2/msg_text",
+    "ja": "――ホロゥ船・夜",
+    "en": "The Hollow ship, nighttime"
+  },
+  {
+    "id": "section/914012/line/20/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/20/msg_text",
+    "ja": "死んだら、なんにもならない！\n君たちをみすみす殺すようなことを、\n私は許容できない！",
+    "en": "If you die, that's the end of it! I can't knowingly send you all to your deaths!"
+  },
+  {
+    "id": "section/914012/line/21/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/21/msg_text",
+    "ja": "本当に、本当に大瀑布の向こう側には\n何もないんですか……？",
+    "en": "Is there really nothing on the other side of the Great Waterfall? Truly?"
+  },
+  {
+    "id": "section/914012/line/22/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/22/msg_text",
+    "ja": "わからない……わからないが、\nあの先にいっても\n死が待っていることだけはわかる……",
+    "en": "I don't know... I don't know, but I do know that death awaits us if we go beyond it."
+  },
+  {
+    "id": "section/914012/line/23/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/23/msg_text",
+    "ja": "この調査隊員は皆、命懸けです。\n死を厭うようなことは――",
+    "en": "Everyone in this expedition is staking their lives on it. No one's afraid to die..."
+  },
+  {
+    "id": "section/914012/line/24/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/24/msg_text",
+    "ja": "そういうことじゃない……無だ……\nこの先にあるのは、無なんだよ……",
+    "en": "That isn't it. There's nothing... Nothing at all ahead of us."
+  },
+  {
+    "id": "section/914012/line/25/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/25/msg_text",
+    "ja": "本当に、無駄死にになってしまうんだ。\n君も私の加護のことは知っているはずだ",
+    "en": "Your deaths would all be for nothing. You know about my Divine Protection."
+  },
+  {
+    "id": "section/914012/line/26/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/26/msg_text",
+    "ja": "ですが、こんな場所で錨を下ろしたって、\nもう船は大瀑布の流れに乗っちまってる……",
+    "en": "But even if you drop anchor here, the ship's already caught in the current."
+  },
+  {
+    "id": "section/914012/line/26940/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/26940/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/914012/line/27/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/27/msg_text",
+    "ja": "錨を上げれば、\n船はすぐに大瀑布に呑まれちまいます、\n今さら、引き返すことなんて……",
+    "en": "Raise it again and the Great Waterfall will swallow us at once. It's too late to turn back."
+  },
+  {
+    "id": "section/914012/line/28/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/28/msg_text",
+    "ja": "鳥を放った",
+    "en": "I released a bird."
+  },
+  {
+    "id": "section/914012/line/29/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/29/msg_text",
+    "ja": "瀑布の底に辿り着いたとき、\nルグニカにいるみんなに知らせるための鳥だ",
+    "en": "It was meant to tell everyone in Lugunica when we reached the bottom of the Great Waterfall."
+  },
+  {
+    "id": "section/914012/line/3/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/3/msg_text",
+    "ja": "ああ、うう……",
+    "en": "Ah... Oh..."
+  },
+  {
+    "id": "section/914012/line/30/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/30/msg_text",
+    "ja": "救援を求める手紙を託してある",
+    "en": "I sent it with a letter asking for help."
+  },
+  {
+    "id": "section/914012/line/31/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/31/msg_text",
+    "ja": "俺たちは、助かるんですね？",
+    "en": "They're going to come for us, right?"
+  },
+  {
+    "id": "section/914012/line/32/msg_text",
+    "ja": "今日まで苦楽を共にしてきた副長からの\n問いかけに、エドワウは頷く。",
+    "en": "Edwow nodded to the first mate who'd shared all his joys and hardships up to that day."
+  },
+  {
+    "id": "section/914012/line/33/msg_text",
+    "ja": "握りしめた拳の内側は、\n汗でびっしょりに濡れていた。",
+    "en": "The insides of his clenched fists were slick with sweat."
+  },
+  {
+    "id": "section/914012/line/34/msg_text",
+    "ja": "救援はくる。みんな助かる。\n自分は、正しいことをした――。",
+    "en": "Help would come. Everyone would survive. He had done the right thing."
+  },
+  {
+    "id": "section/914012/line/35/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/35/msg_text",
+    "ja": "なら――",
+    "en": "In that case..."
+  },
+  {
+    "id": "section/914012/line/36/msg_text",
+    "ja": "副長が、持ってきた斧で、\n錨の巻揚げ機を破壊する。",
+    "en": "The first mate smashed the anchor windlass with the axe he had brought."
+  },
+  {
+    "id": "section/914012/line/37/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/37/msg_text",
+    "ja": "こうしておかないと、\n誰かが錨を上げちまうでしょう",
+    "en": "If I don't do this, somebody'll raise the anchor."
+  },
+  {
+    "id": "section/914012/line/38/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/38/msg_text",
+    "ja": "船長の勘は、確かにいつも当たる。\n俺は、船長を信じますよ",
+    "en": "Your instincts are always right, Captain. I believe you."
+  },
+  {
+    "id": "section/914012/line/39/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/39/msg_text",
+    "ja": "ありがとう――",
+    "en": "Thank you."
+  },
+  {
+    "id": "section/914012/line/4/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/914012/line/4/msg_text",
+    "ja": "いきましょう、エドワウ船長！\nあの空の果てに、あの大瀑布の向こうに、\n何があるのか",
+    "en": "Let's go, Captain Edwow! What's at the end of that sky, beyond the Great Waterfall?"
+  },
+  {
+    "id": "section/914012/line/40/msg_text",
+    "ja": "しかし、エドワウは\nこの日の決断を永劫に呪うこととなる。",
+    "en": "Yet Edwow would curse his decision that day for all eternity."
+  },
+  {
+    "id": "section/914012/line/41/msg_text",
+    "ja": "彼が放った鳥は、不運にも当時大瀑布の\n各地で行われていたトルガプリオンの\n討伐による嵐に巻き込まれていた。",
+    "en": "The bird he'd let loose had been caught in a storm from the Torgaprion hunts then taking place across the Great Waterfall."
+  },
+  {
+    "id": "section/914012/line/42/msg_text",
+    "ja": "救援はこなかった。",
+    "en": "Help never came."
+  },
+  {
+    "id": "section/914012/line/43/msg_text",
+    "ja": "立ち往生した船で、やがて食料は尽き、\n少ない食料をめぐって、\n船員たちの間で争いが起こった。",
+    "en": "Eventually, the stranded ship ran out of provisions, and the crew fought over what little food they had left."
+  },
+  {
+    "id": "section/914012/line/44/msg_text",
+    "ja": "すでにそのとき、船長としての地位を\n追われていたエドワウは――。",
+    "en": "By then, Edwow had already been removed as captain."
+  },
+  {
+    "id": "section/914012/line/45/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/45/msg_text",
+    "ja": "船長は、生き延びてください。\n危険を察知して、安全な場所を見付けるのは\n得意でしょう？",
+    "en": "Captain, you have to survive. Sensing danger and finding a safe place are what you're best at, aren't they?"
+  },
+  {
+    "id": "section/914012/line/46/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/46/msg_text",
+    "ja": "俺たちが何をしようとして、どうなったのか\n……あんたには最後まで見届ける義務がある。",
+    "en": "What we tried to do, and what became of us... It's your duty to see it through to the end."
+  },
+  {
+    "id": "section/914012/line/47/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/47/msg_text",
+    "ja": "臆病者の誰かさんの教訓を、\nあとの時代に残す責務がある",
+    "en": "It's your responsibility to leave the lesson of a certain coward for the people who come after us."
+  },
+  {
+    "id": "section/914012/line/48/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/48/msg_text",
+    "ja": "でもね、船長……",
+    "en": "But, Captain..."
+  },
+  {
+    "id": "section/914012/line/49/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/49/msg_text",
+    "ja": "最後のこれは、\n本当にひどいことになっちまったけど……",
+    "en": "This last part turned into something truly awful, but..."
+  },
+  {
+    "id": "section/914012/line/5/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/914012/line/5/msg_text",
+    "ja": "太陽と月はどこから昇り、\nどこに沈んでいくのか――",
+    "en": "Where do the sun and moon rise from, and where do they set?"
+  },
+  {
+    "id": "section/914012/line/50/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/50/msg_text",
+    "ja": "俺は、あんたと一緒に船乗りができて、\nよかったと思ってますよ……",
+    "en": "...I'm glad I got to sail with you."
+  },
+  {
+    "id": "section/914012/line/51/msg_text",
+    "ja": "エドワウは、約束を守った。",
+    "en": "Edwow kept his promise."
+  },
+  {
+    "id": "section/914012/line/52/msg_text",
+    "ja": "樽の中や、帆の裏側、魔石砲の陰に\n姿を隠して、船員たちの争いが\nなくなるのをやり過ごした。",
+    "en": "He hid in barrels, behind the sails, and in the shadow of the magic stone cannons, waiting for the fighting to end."
+  },
+  {
+    "id": "section/914012/line/53/msg_text",
+    "ja": "最後の一人は、魚がいるのを見付けて\n大瀑布に飛び込み、\nそのまま帰ってこなかった。",
+    "en": "The last man saw a fish and jumped into the Great Waterfall. He never came back."
+  },
+  {
+    "id": "section/914012/line/54/msg_text",
+    "ja": "一人になったエドワウは、死のうとしたが\n副長との約束を思い出して、死ねなかった。",
+    "en": "Left alone, Edwow tried to die, but he remembered his promise to his first mate and couldn't go through with it."
+  },
+  {
+    "id": "section/914012/line/55/msg_text",
+    "ja": "大瀑布の水で喉を潤し、\nたまに釣れる魚で飢えをしのぎ、\nどれほどの年月をそうして過ごしたか――。",
+    "en": "He drank from the Great Waterfall and staved off hunger with the occasional fish. How many years he spent that way..."
+  },
+  {
+    "id": "section/914012/line/56/msg_text",
+    "ja": "やがて、一隻の船が\n老いたエドワウの前を通りかかった。",
+    "en": "Eventually, a ship passed by the aged Edwow."
+  },
+  {
+    "id": "section/914012/line/56884/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/56884/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/914012/line/57/msg_character",
+    "ja": "瀑布賊",
+    "en": "Waterfall Pirate"
+  },
+  {
+    "id": "section/914012/line/57/msg_text",
+    "ja": "なんだこの船は……？\nおい、誰か乗ってるのか！？",
+    "en": "What kind of ship is this...? Hey! Is anyone aboard?!"
+  },
+  {
+    "id": "section/914012/line/58/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/58/msg_text",
+    "ja": "副長……すまん……\nすまない……副長……すまない……",
+    "en": "First Mate... Forgive me... Forgive me, First Mate..."
+  },
+  {
+    "id": "section/914012/line/59/msg_character",
+    "ja": "瀑布賊",
+    "en": "Waterfall Pirate"
+  },
+  {
+    "id": "section/914012/line/59/msg_text",
+    "ja": "爺さん！\n大丈夫か！？",
+    "en": "Old man! Are you all right?!"
+  },
+  {
+    "id": "section/914012/line/6/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/914012/line/6/msg_text",
+    "ja": "吹き渡る風はどうやって生まれ、\n空はどうして、色を変えるのか――",
+    "en": "Where do the winds come from, and why does the sky change color?"
+  },
+  {
+    "id": "section/914012/line/60/msg_character",
+    "ja": "瀑布賊",
+    "en": "Waterfall Pirate"
+  },
+  {
+    "id": "section/914012/line/60/msg_text",
+    "ja": "すぐに、俺の船で治療を――",
+    "en": "Come to my ship. We'll get you treated at once—"
+  },
+  {
+    "id": "section/914012/line/61/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/61/msg_text",
+    "ja": "必要ない……私は、この船を\n離れるわけにはいかないのだから……",
+    "en": "There's no need. I cannot leave this vessel."
+  },
+  {
+    "id": "section/914012/line/62/msg_character",
+    "ja": "瀑布賊",
+    "en": "Waterfall Pirate"
+  },
+  {
+    "id": "section/914012/line/62/msg_text",
+    "ja": "でもよ――",
+    "en": "But—"
+  },
+  {
+    "id": "section/914012/line/63/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/63/msg_text",
+    "ja": "ちょうどいい……聞いてくれ……\n臆病者の男の話を……",
+    "en": "You've come at a good time. Listen... Listen to the story of a coward."
+  },
+  {
+    "id": "section/914012/line/64/msg_character",
+    "ja": "エドワウ",
+    "en": "Edwow"
+  },
+  {
+    "id": "section/914012/line/64/msg_text",
+    "ja": "瀑布の男が、錨を下ろしてしまった、\nその過ちを――",
+    "en": "And the mistake that man of the Great Waterfall made when he dropped anchor..."
+  },
+  {
+    "id": "section/914012/line/65/msg_text",
+    "ja": "男に語った物語が、どんな風に伝わったのか\nエドワウは知らない。",
+    "en": "Edwow didn't know how the story he told the man had been passed down."
+  },
+  {
+    "id": "section/914012/line/66/msg_text",
+    "ja": "そもそも、どこからどこまでを、\nどのように語ったのかすら覚えてない。",
+    "en": "He didn't even recall what part of it he'd told or how he'd told it."
+  },
+  {
+    "id": "section/914012/line/67/msg_text",
+    "ja": "エドワウは、自分が\nどんな最期を迎えたのかも知らない――。",
+    "en": "Nor did Edwow know how he'd met his own end."
+  },
+  {
+    "id": "section/914012/line/68/msg_text",
+    "ja": "当然、その身が船と共に\n風と波で砕け散り、塵となったことになど、\n想像が及ぶはずもない――。",
+    "en": "He couldn't have imagined that his body and ship had broken apart in the wind and waves and crumbled to dust."
+  },
+  {
+    "id": "section/914012/line/7/msg_text",
+    "ja": "エドワウの脳裏に浮かぶ光景。",
+    "en": "A sight rose in Edwow's mind."
+  },
+  {
+    "id": "section/914012/line/78245/msg_character",
+    "ja": "副長",
+    "en": "First Mate"
+  },
+  {
+    "id": "section/914012/line/78245/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/914012/line/8/msg_text",
+    "ja": "五隻からなる調査船団が、\n大瀑布のその先へと向かっていく――。",
+    "en": "A fleet of five survey ships sailed toward what lay beyond the Great Waterfall."
+  },
+  {
+    "id": "section/914012/line/9/msg_text",
+    "ja": "一隻目が落ち、二隻目が落ちる。",
+    "en": "The first ship fell. Then the second."
+  },
+  {
+    "id": "section/914012/name",
+    "ja": "第15話　エドワウ",
+    "en": "Episode 15 · Edwow"
+  },
+  {
+    "id": "section/914012/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/914012/summary",
+    "ja": "第15話　エドワウ",
+    "en": "Episode 15 · Edwow"
+  }
+]

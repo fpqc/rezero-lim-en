@@ -1,0 +1,557 @@
+[
+  {
+    "id": "section/4033/line/1/msg_text",
+    "ja": "――宿場町の宿で眠るスバル。彼が目を覚ま\nすと……",
+    "en": "—Subaru sleeps at an inn in a village along the road. When he wakes..."
+  },
+  {
+    "id": "section/4033/line/10/msg_character",
+    "ja": "宿の主人",
+    "en": "Innkeeper"
+  },
+  {
+    "id": "section/4033/line/10/msg_text",
+    "ja": "これはこれは、おはようござ――",
+    "en": "Well, well! Good morn—"
+  },
+  {
+    "id": "section/4033/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/11/msg_text",
+    "ja": "俺と一緒に泊まってた\n青い髪の子はどうした！？",
+    "en": "What happened to the blue-haired girl who stayed here with me?!"
+  },
+  {
+    "id": "section/4033/line/12/msg_character",
+    "ja": "宿の主人",
+    "en": "Innkeeper"
+  },
+  {
+    "id": "section/4033/line/12/msg_text",
+    "ja": "お、お連れ様でしたら、その、昨晩――",
+    "en": "Y-your companion? Well, last night..."
+  },
+  {
+    "id": "section/4033/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/13/msg_text",
+    "ja": "聞こえねぇよ！",
+    "en": "I can't hear you!"
+  },
+  {
+    "id": "section/4033/line/14/msg_character",
+    "ja": "宿の主人",
+    "en": "Innkeeper"
+  },
+  {
+    "id": "section/4033/line/14/msg_text",
+    "ja": "夜のうちに出ていかれました！\nこちらがお客様の荷物と、\nそれから手紙で――",
+    "en": "She left in the night! Here are your things, sir, and a letter—"
+  },
+  {
+    "id": "section/4033/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/15/msg_text",
+    "ja": "何を……何を考えてんだよ、レム……",
+    "en": "What... What were you thinking, Rem...?"
+  },
+  {
+    "id": "section/4033/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/16/msg_text",
+    "ja": "お前は俺をわかってくれてるって、\nそう思ってたのに……！",
+    "en": "I thought you'd understand me, at least...!"
+  },
+  {
+    "id": "section/4033/line/17/msg_character",
+    "ja": "レムからの手紙",
+    "en": "Letter from Rem"
+  },
+  {
+    "id": "section/4033/line/17/msg_text",
+    "ja": "『スバルくんへ』",
+    "en": "“Dear Subaru,"
+  },
+  {
+    "id": "section/4033/line/18/msg_character",
+    "ja": "レムからの手紙",
+    "en": "Letter from Rem"
+  },
+  {
+    "id": "section/4033/line/18/msg_text",
+    "ja": "『このてがみをスバルくんがよんでいるとき\nきっとスバルくんはレムのことを\nとても、おこっているとおもいます』",
+    "en": "“By the time you read this letter, I'm sure you'll be very angry with me."
+  },
+  {
+    "id": "section/4033/line/19/msg_character",
+    "ja": "レムからの手紙",
+    "en": "Letter from Rem"
+  },
+  {
+    "id": "section/4033/line/19/msg_text",
+    "ja": "『スバルくんをおいて、おやしきへむかう\nレムのことをゆるしてくださいとは\nいいません』",
+    "en": "“I won't ask you to forgive me for leaving you behind and going to the manor."
+  },
+  {
+    "id": "section/4033/line/2/msg_text",
+    "ja": "――フルール村・昼",
+    "en": "—Fleur Village, daytime"
+  },
+  {
+    "id": "section/4033/line/20/msg_character",
+    "ja": "レムからの手紙",
+    "en": "Letter from Rem"
+  },
+  {
+    "id": "section/4033/line/20/msg_text",
+    "ja": "『けれど、わかってください。\nいまのスバルくんをおやしきへ\nつれかえるのは、とてもきけんです』",
+    "en": "“But please understand. It would be very dangerous to take you back there the way you are now."
+  },
+  {
+    "id": "section/4033/line/21/msg_character",
+    "ja": "レムからの手紙",
+    "en": "Letter from Rem"
+  },
+  {
+    "id": "section/4033/line/21/msg_text",
+    "ja": "『ですからスバルくんはここで、\nレムのかえりを、まっていてください』",
+    "en": "“So please stay here, Subaru, and wait for me to come back.”"
+  },
+  {
+    "id": "section/4033/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/22/msg_text",
+    "ja": "お前まで、俺を力の足りない\n役立たずだって言うのかよ、レム……！",
+    "en": "So even you think I'm too weak to be any use, Rem...?!"
+  },
+  {
+    "id": "section/4033/line/23/msg_text",
+    "ja": "湧き上がる疑問と疑念。唯一の理解者にすら\n無理解を押し付けられた怒りと悲しみ。",
+    "en": "Doubt and suspicion welled up in him, followed by anger and grief that even the one person who understood him now refused to see his side."
+  },
+  {
+    "id": "section/4033/line/24/msg_text",
+    "ja": "他の誰でもない。レムだけは、スバルの\n価値を信じてくれると思っていたのに。",
+    "en": "He had thought Rem, if no one else, would believe he was worth something."
+  },
+  {
+    "id": "section/4033/line/25/msg_character",
+    "ja": "行商人",
+    "en": "Traveling Merchant"
+  },
+  {
+    "id": "section/4033/line/25/msg_text",
+    "ja": "メイザース領？　今の時期は無理だ",
+    "en": "The Mathers domain? You won't get there this time of year."
+  },
+  {
+    "id": "section/4033/line/26/msg_character",
+    "ja": "別の行商人",
+    "en": "Another Traveling Merchant"
+  },
+  {
+    "id": "section/4033/line/26/msg_text",
+    "ja": "ああ、でも、\nひょっとしたら、あいつなら――",
+    "en": "Well... maybe that guy would."
+  },
+  {
+    "id": "section/4033/line/27/msg_character",
+    "ja": "別の行商人",
+    "en": "Another Traveling Merchant"
+  },
+  {
+    "id": "section/4033/line/27/msg_text",
+    "ja": "あそこのオットーなら、\nお前の提案に乗っかるかもな",
+    "en": "Otto over there might take you up on it."
+  },
+  {
+    "id": "section/4033/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/28/msg_text",
+    "ja": "オットーっていうのはあんたか？",
+    "en": "Are you Otto?"
+  },
+  {
+    "id": "section/4033/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/29/msg_text",
+    "ja": "俺はナツキ・スバル。\nあんたなら俺の頼みを引き受けて\nくれるかもって聞いて……",
+    "en": "I'm Subaru Natsuki. I heard you might be willing to do something for me..."
+  },
+  {
+    "id": "section/4033/line/3/msg_text",
+    "ja": "翌日――",
+    "en": "The next day..."
+  },
+  {
+    "id": "section/4033/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/30/msg_text",
+    "ja": "――って、くさっ！　酒くっさ！\nうぇ、臭いだけで酔う！",
+    "en": "—Ugh, the smell! You reek of booze! I could get drunk just standing here!"
+  },
+  {
+    "id": "section/4033/line/31/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4033/line/31/msg_text",
+    "ja": "たらいまぁ、うえ、ご紹介に与りましたぁ、\nオットーと、うえ、申します。うえ",
+    "en": "At your shervice, urp. As the gentleman shaid, I'm Otto, urp, pleashed to meet you. Urp."
+  },
+  {
+    "id": "section/4033/line/32/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4033/line/32/msg_text",
+    "ja": "商談？　商談でしたかぁ？　うえ\n僕に商談だなんて、うえ、あはは、うえ。\n笑えるお話じゃぁ、ないですかぁ、うええ",
+    "en": "Business? Did you say businessh? Urp. Business with me? Urp, ahaha, urp. Now there'sh a funny story. Urrp."
+  },
+  {
+    "id": "section/4033/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/33/msg_text",
+    "ja": "おいっ、どうなってんだよ！\n酒気帯び運転なんて可愛げじゃねぇぞ。\nこんなん徒歩でも職質されるわ",
+    "en": "Hey, what's going on here?! Calling this drunk driving would be generous. In this state, they'd pull him over on foot!"
+  },
+  {
+    "id": "section/4033/line/34/msg_character",
+    "ja": "別の行商人",
+    "en": "Another Traveling Merchant"
+  },
+  {
+    "id": "section/4033/line/34/msg_text",
+    "ja": "待て待てって、騙したわけじゃねえぞ",
+    "en": "Wait, wait. I wasn't trying to trick you."
+  },
+  {
+    "id": "section/4033/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/35/msg_text",
+    "ja": "本気で紹介したんなら、\nあんたの頭の作りを疑うレベルだよ",
+    "en": "If that was a serious introduction, I'm worried about what's going on in your head."
+  },
+  {
+    "id": "section/4033/line/36/msg_character",
+    "ja": "別の行商人",
+    "en": "Another Traveling Merchant"
+  },
+  {
+    "id": "section/4033/line/36/msg_text",
+    "ja": "オットー！　こら、起きろ、てめえ！\n現状を変える一発逆転の手があったら\n紹介しろっつってたのはお前だろうが！",
+    "en": "Otto! Hey, come on, wake up! You're the one who asked me to send you anybody who might give you a shot at turning things around!"
+  },
+  {
+    "id": "section/4033/line/37/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4033/line/37/msg_text",
+    "ja": "一発大逆転の手――！？",
+    "en": "A shot at turning things around?!"
+  },
+  {
+    "id": "section/4033/line/38/msg_text",
+    "ja": "ピクリと耳を震わせ、\nそれまで死んだような目をしていた\nオットーの顔つきが変わる。",
+    "en": "Otto's ears twitched, and his vacant expression changed in an instant."
+  },
+  {
+    "id": "section/4033/line/39/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4033/line/39/msg_text",
+    "ja": "これは大変失礼をいたしました。僕の名前は\nオットー・スーウェン。\n行商で身を立てている、しがない一商人です",
+    "en": "I sincerely apologize. My name is Otto Suwen, a humble merchant who makes his living on the road."
+  },
+  {
+    "id": "section/4033/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/4/msg_text",
+    "ja": "……う、朝？",
+    "en": "...Ugh. Morning?"
+  },
+  {
+    "id": "section/4033/line/40/msg_text",
+    "ja": "酒に溺れていた姿が\n嘘のように立ち上がった。",
+    "en": "He got to his feet as though he'd never been drowning his troubles in drink."
+  },
+  {
+    "id": "section/4033/line/41/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4033/line/41/msg_text",
+    "ja": "では、さっそく商談と参りましょう。\n――お客様は、何をお求めで？",
+    "en": "Then let's get right down to business. What can I do for you, sir?"
+  },
+  {
+    "id": "section/4033/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/42/msg_text",
+    "ja": "ちょっとばかし\n荒っぽい頼み事になるんだが……",
+    "en": "It's a bit of a tall order..."
+  },
+  {
+    "id": "section/4033/line/43/msg_text",
+    "ja": "若き行商人は、スバルが\n自分に何をしてほしいのかを聞き――",
+    "en": "The young traveling merchant listened to what Subaru wanted him to do."
+  },
+  {
+    "id": "section/4033/line/44/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4033/line/44/msg_text",
+    "ja": "なるほど――\n引き受けても構いませんよ、ええ。\nただし……",
+    "en": "I see. Yes, I could accept your request. On one condition..."
+  },
+  {
+    "id": "section/4033/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/45/msg_text",
+    "ja": "あ、ありがとう！\nそうか、やってくれるか！　助かる！\nマジ助かる！",
+    "en": "Th-thanks! You'll really do it?! That's a huge help. Really!"
+  },
+  {
+    "id": "section/4033/line/46/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4033/line/46/msg_text",
+    "ja": "痛っ！　いたたた！　ちょっ、力つよっ！\n手を掴んでぶんぶん振らないでください！\nそれに、こっちにも条件があります！",
+    "en": "Ow! Ow, ow, ow! Wait, how strong are you?! Please stop shaking my hand like that! And I do have terms!"
+  },
+  {
+    "id": "section/4033/line/47/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4033/line/47/msg_text",
+    "ja": "竜車は僕にとっても商売道具……\nというより、生命線ですからね。\n御代は弾んでもらいますよ",
+    "en": "My dragon carriage is how I do business. My livelihood, really. I'll expect generous payment."
+  },
+  {
+    "id": "section/4033/line/48/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4033/line/48/msg_text",
+    "ja": "特に今のメイザース領へ向かうのには、\n色々と不安材料が多いですからね",
+    "en": "Especially since there are any number of reasons to think twice about going to the Mathers domain right now."
+  },
+  {
+    "id": "section/4033/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/49/msg_text",
+    "ja": "そりゃ当然の言い分だ。言い値でいい、\nってまでは大盤振る舞いできねぇが。\n――で、いくらだ？",
+    "en": "Fair enough. I can't just pay any price you name, though. So, how much?"
+  },
+  {
+    "id": "section/4033/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/5/msg_text",
+    "ja": "――っ！？\nいや、何言ってんだ、俺は！",
+    "en": "—?! Wait, what am I saying?!"
+  },
+  {
+    "id": "section/4033/line/50/msg_text",
+    "ja": "法外な値段を提示されたらどうしようかと、\nスバルは少し不安になる。\n差し出せる報酬は手持ちのみ。",
+    "en": "Subaru worried Otto would name some outrageous price. He could only offer what he had on him."
+  },
+  {
+    "id": "section/4033/line/51/msg_text",
+    "ja": "足りなければ値切る必要が出てくるからだ。\n警戒を露わにするスバルに、\nオットーは口元をいやらしく緩めた。",
+    "en": "If it wasn't enough, he'd have to haggle. Seeing his wary expression, Otto curled his lips into a sly smile."
+  },
+  {
+    "id": "section/4033/line/52/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4033/line/52/msg_text",
+    "ja": "フフ、そうですね。\nでは、有り金全部……ではいかがでしょうか",
+    "en": "Heh heh. Let's see... How about everything you've got?"
+  },
+  {
+    "id": "section/4033/line/53/msg_text",
+    "ja": "交渉の先手を打ち、主導権を握ろうと\nオットーが条件を突きつけた。",
+    "en": "Otto named his terms to get the first word in and seize control of the negotiation."
+  },
+  {
+    "id": "section/4033/line/53603/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4033/line/53603/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4033/line/54/msg_text",
+    "ja": "口と口、舌と舌。弁舌と商才をぶつけ合う\n交渉戦の火蓋が切って落とされる――",
+    "en": "Tongue against tongue, wit against wit. A merchant's battle of words was about to begin..."
+  },
+  {
+    "id": "section/4033/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/55/msg_text",
+    "ja": "それでいいのか？　わかった。\nじゃ、この鞄はお前に渡す。\nすぐ出発できるか？",
+    "en": "That'll do it? All right. The bag's yours. Can we leave now?"
+  },
+  {
+    "id": "section/4033/line/56/msg_text",
+    "ja": "とはならなかった。",
+    "en": "Or so he'd thought."
+  },
+  {
+    "id": "section/4033/line/57/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4033/line/57/msg_text",
+    "ja": "ちょ、違うでしょ！？　普通、ここから\nお互いの要求の妥協点を探りながら\n落とし所を見つけるための論戦を……",
+    "en": "Wait, that's not how this works! This is the part where we go back and forth and figure out what each of us can accept and find a compromise..."
+  },
+  {
+    "id": "section/4033/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/58/msg_text",
+    "ja": "時間の無駄だよ。有り金全部で済むなら\n俺にとっては願ったり叶ったりだ",
+    "en": "Waste of time. If everything I've got is enough, I couldn't ask for a better deal."
+  },
+  {
+    "id": "section/4033/line/59/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4033/line/59/msg_text",
+    "ja": "これは……\nひょっとして、すごく面倒な方を\n紹介されてしまったのでは",
+    "en": "Have I... just been introduced to an exceptionally troublesome man?"
+  },
+  {
+    "id": "section/4033/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/6/msg_text",
+    "ja": "レム、起きろ！　すげぇ寝過ごし――",
+    "en": "Rem, wake up! We overslept by a—"
+  },
+  {
+    "id": "section/4033/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/60/msg_text",
+    "ja": "安心しろ。お前に迷惑かけるつもりはないよ\n気持ちの上では",
+    "en": "Relax. I don't intend to cause you any trouble. That's my intention, anyway."
+  },
+  {
+    "id": "section/4033/line/61/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4033/line/61/msg_text",
+    "ja": "ますます不安になる言い方が\nめちゃくちゃ気になるんですけどねえ！？",
+    "en": "The way you said that just makes me more worried, you know?!"
+  },
+  {
+    "id": "section/4033/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4033/line/7/msg_text",
+    "ja": "……レム？",
+    "en": "...Rem?"
+  },
+  {
+    "id": "section/4033/line/8/msg_text",
+    "ja": "レムが居るはずの部屋の中は、\nもぬけの殻だった。",
+    "en": "The room where Rem should have been was empty."
+  },
+  {
+    "id": "section/4033/line/9/msg_text",
+    "ja": "――フルール村の宿の受付・昼",
+    "en": "—Fleur Village inn, front desk, daytime"
+  },
+  {
+    "id": "section/4033/scene/60/name",
+    "ja": "レムからの手紙[♪]",
+    "en": "A Letter from Rem[♪]"
+  },
+  {
+    "id": "section/4033/scene/60/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

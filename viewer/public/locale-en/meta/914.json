@@ -1,0 +1,478 @@
+{
+  "data/index.json": {
+    "14": {
+      "name": [
+        "ドキドキ☆ホロゥパニック！ (Event)",
+        "Heart-Pounding☆Hollow Panic! (Event)"
+      ],
+      "title": [
+        "ドキドキ☆ホロゥパニック！ (Event)",
+        "Heart-Pounding☆Hollow Panic! (Event)"
+      ],
+      "sections": {
+        "28": {
+          "name": [
+            "幕間:エミリア　ムードの代価",
+            "Emilia Interlude · The Price of a Perfect Moment"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間:エミリア　ムードの代価",
+            "Emilia Interlude · The Price of a Perfect Moment"
+          ]
+        },
+        "0": {
+          "name": [
+            "第1話　セカンドシーズン",
+            "Episode 1 · Second Season"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第1話　セカンドシーズン",
+            "Episode 1 · Second Season"
+          ]
+        },
+        "5": {
+          "name": [
+            "第6話　お祭り騒ぎの予感",
+            "Episode 6 · The Makings of a Ruckus"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第6話　お祭り騒ぎの予感",
+            "Episode 6 · The Makings of a Ruckus"
+          ]
+        },
+        "15": {
+          "name": [
+            "第12話A-2　船に残る手掛かり・2",
+            "Episode 12A-2 · Clues Left Aboard, Part 2"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第12話A-2　船に残る手掛かり・2",
+            "Episode 12A-2 · Clues Left Aboard, Part 2"
+          ]
+        },
+        "6": {
+          "name": [
+            "第7話　月下のホロゥ船",
+            "Episode 7 · The Hollow Ship by Moonlight"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第7話　月下のホロゥ船",
+            "Episode 7 · The Hollow Ship by Moonlight"
+          ]
+        },
+        "31": {
+          "name": [
+            "幕間:プリシラ　陽光の幕間",
+            "Priscilla Interlude · An Interlude in the Sun"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間:プリシラ　陽光の幕間",
+            "Priscilla Interlude · An Interlude in the Sun"
+          ]
+        },
+        "11": {
+          "name": [
+            "第11話A　ホロゥ船調査",
+            "Episode 11A · Investigating the Hollow Ship"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第11話A　ホロゥ船調査",
+            "Episode 11A · Investigating the Hollow Ship"
+          ]
+        },
+        "22": {
+          "name": [
+            "第16話　錨を上げろ",
+            "Episode 16 · Raise the Anchor"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第16話　錨を上げろ",
+            "Episode 16 · Raise the Anchor"
+          ]
+        },
+        "4": {
+          "name": [
+            "第5話　ホロゥなんてないさ",
+            "Episode 5 · There's No Such Thing as Hollows"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第5話　ホロゥなんてないさ",
+            "Episode 5 · There's No Such Thing as Hollows"
+          ]
+        },
+        "25": {
+          "name": [
+            "第18話　朝焼けに祈る",
+            "Episode 18 · A Prayer at Dawn"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第18話　朝焼けに祈る",
+            "Episode 18 · A Prayer at Dawn"
+          ]
+        },
+        "21": {
+          "name": [
+            "第15話　エドワウ",
+            "Episode 15 · Edwow"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第15話　エドワウ",
+            "Episode 15 · Edwow"
+          ]
+        },
+        "29": {
+          "name": [
+            "幕間:クルシュ　夕日の誓い",
+            "Crusch Interlude · A Vow at Sunset"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間:クルシュ　夕日の誓い",
+            "Crusch Interlude · A Vow at Sunset"
+          ]
+        },
+        "20": {
+          "name": [
+            "第14話B　エドワウの未練",
+            "Episode 14B · Edwow's Unfinished Business"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第14話B　エドワウの未練",
+            "Episode 14B · Edwow's Unfinished Business"
+          ]
+        },
+        "2": {
+          "name": [
+            "第3話　瀑布の家の『最優』",
+            "Episode 3 · The Finest Knight at the Waterfall Hut"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第3話　瀑布の家の『最優』",
+            "Episode 3 · The Finest Knight at the Waterfall Hut"
+          ]
+        },
+        "13": {
+          "name": [
+            "第12話A-1　船に残る手掛かり・1",
+            "Episode 12A-1 · Clues Left Aboard, Part 1"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第12話A-1　船に残る手掛かり・1",
+            "Episode 12A-1 · Clues Left Aboard, Part 1"
+          ]
+        },
+        "16": {
+          "name": [
+            "第13話A-1　わかったことは・1",
+            "Episode 13A-1 · What We Found, Part 1"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第13話A-1　わかったことは・1",
+            "Episode 13A-1 · What We Found, Part 1"
+          ]
+        },
+        "8": {
+          "name": [
+            "第8話-2　ホロゥバスターズ・2",
+            "Episode 8-2 · Hollow Busters, Part 2"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第8話-2　ホロゥバスターズ・2",
+            "Episode 8-2 · Hollow Busters, Part 2"
+          ]
+        },
+        "30": {
+          "name": [
+            "幕間:フェルト　砂に刻む思い出",
+            "Felt Interlude · Memories in the Sand"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間:フェルト　砂に刻む思い出",
+            "Felt Interlude · Memories in the Sand"
+          ]
+        },
+        "9": {
+          "name": [
+            "第9話　本当にあったホロゥ話",
+            "Episode 9 · A True Hollow Story"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第9話　本当にあったホロゥ話",
+            "Episode 9 · A True Hollow Story"
+          ]
+        },
+        "17": {
+          "name": [
+            "第13話B　チョスマク",
+            "Episode 13B · Chosmak"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第13話B　チョスマク",
+            "Episode 13B · Chosmak"
+          ]
+        },
+        "27": {
+          "name": [
+            "幕間:アナスタシア　ホーシン商会クルーズ",
+            "Anastasia Interlude · A Hoshin Company Cruise"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間:アナスタシア　ホーシン商会クルーズ",
+            "Anastasia Interlude · A Hoshin Company Cruise"
+          ]
+        },
+        "32": {
+          "name": [
+            "幕間:騎士　男子校トーク",
+            "Knights' Interlude · Boys' School Talk"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間:騎士　男子校トーク",
+            "Knights' Interlude · Boys' School Talk"
+          ]
+        },
+        "26": {
+          "name": [
+            "第19話　ばかんす",
+            "Episode 19 · Vacation"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第19話　ばかんす",
+            "Episode 19 · Vacation"
+          ]
+        },
+        "10": {
+          "name": [
+            "第10話 ハウツー昇天",
+            "Episode 10 · How to Move On"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第10話 ハウツー昇天",
+            "Episode 10 · How to Move On"
+          ]
+        },
+        "18": {
+          "name": [
+            "第13話A-2　わかったことは・2",
+            "Episode 13A-2 · What We Found, Part 2"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第13話A-2　わかったことは・2",
+            "Episode 13A-2 · What We Found, Part 2"
+          ]
+        },
+        "12": {
+          "name": [
+            "第11話B　謎の船",
+            "Episode 11B · The Mystery Ship"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第11話B　謎の船",
+            "Episode 11B · The Mystery Ship"
+          ]
+        },
+        "19": {
+          "name": [
+            "第14話A　紐解かれる過去",
+            "Episode 14A · Unraveling the Past"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第14話A　紐解かれる過去",
+            "Episode 14A · Unraveling the Past"
+          ]
+        },
+        "3": {
+          "name": [
+            "第4話　ホロゥの噂",
+            "Episode 4 · Rumors of Hollows"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第4話　ホロゥの噂",
+            "Episode 4 · Rumors of Hollows"
+          ]
+        },
+        "1": {
+          "name": [
+            "第2話　大瀑布の商い",
+            "Episode 2 · Business at the Great Waterfall"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第2話　大瀑布の商い",
+            "Episode 2 · Business at the Great Waterfall"
+          ]
+        },
+        "24": {
+          "name": [
+            "第17話-2　SAME Category Ⅱ・2",
+            "Episode 17-2 · SAME Category II, Part 2"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第17話-2　SAME Category Ⅱ・2",
+            "Episode 17-2 · SAME Category II, Part 2"
+          ]
+        },
+        "14": {
+          "name": [
+            "第12話B　瀑布賊バルバロス団",
+            "Episode 12B · Barbaros and the Waterfall Pirates"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第12話B　瀑布賊バルバロス団",
+            "Episode 12B · Barbaros and the Waterfall Pirates"
+          ]
+        },
+        "7": {
+          "name": [
+            "第8話-1　ホロゥバスターズ・1",
+            "Episode 8-1 · Hollow Busters, Part 1"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第8話-1　ホロゥバスターズ・1",
+            "Episode 8-1 · Hollow Busters, Part 1"
+          ]
+        },
+        "23": {
+          "name": [
+            "第17話-1　SAME Category Ⅱ・1",
+            "Episode 17-1 · SAME Category II, Part 1"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第17話-1　SAME Category Ⅱ・1",
+            "Episode 17-1 · SAME Category II, Part 1"
+          ]
+        }
+      }
+    }
+  }
+}

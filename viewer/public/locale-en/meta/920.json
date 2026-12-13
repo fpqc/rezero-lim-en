@@ -1,0 +1,44 @@
+{
+  "data/index.json": {
+    "20": {
+      "name": [
+        "超越再現 (Transcendent Re-enactment)",
+        "Transcendent Re-enactment"
+      ],
+      "title": [
+        "超越再現 (Transcendent Re-enactment)",
+        "Transcendent Re-enactment"
+      ],
+      "sections": {
+        "0": {
+          "name": [
+            "【剣聖の助力】ラインハルトから【信念の剣舞】ユリウスまで",
+            "From [The Sword Saint's Aid] Reinhard to [Sword Dance of Conviction] Julius"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "【剣聖の助力】ラインハルトから【信念の剣舞】ユリウスまで",
+            "From [The Sword Saint's Aid] Reinhard to [Sword Dance of Conviction] Julius"
+          ]
+        },
+        "1": {
+          "name": [
+            "【寝間着の天使】エミリア　天使と精霊の夜",
+            "[Angel in Nightwear] Emilia: A Night of Angels and Spirits"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "【寝間着の天使】エミリア　天使と精霊の夜",
+            "[Angel in Nightwear] Emilia: A Night of Angels and Spirits"
+          ]
+        }
+      }
+    }
+  }
+}

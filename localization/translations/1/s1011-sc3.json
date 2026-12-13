@@ -1,0 +1,517 @@
+[
+  {
+    "id": "section/1011/line/19435/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/19435/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1011/line/43/msg_text",
+    "ja": "――銀髪の少女に悪党の一味扱いをされた\nスバル。名前すら聞けなかったことに寂しさ\nを感じつつも、凛とした姿に見とれていた。",
+    "en": "The silver-haired girl treats Subaru like one of the thieves. It hurts that he never even got her name, yet he can’t help admiring how composed she is."
+  },
+  {
+    "id": "section/1011/line/44/msg_text",
+    "ja": "――盗品蔵・夕刻",
+    "en": "The Loot House — Dusk"
+  },
+  {
+    "id": "section/1011/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/45/msg_text",
+    "ja": "いたた……。\n思いっきりやられたな……",
+    "en": "Ow… She really let us have it…"
+  },
+  {
+    "id": "section/1011/line/46/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1011/line/46/msg_text",
+    "ja": "あの娘、まさか精霊使いじゃったとはな。\nまったく、ひどい目に遭ったわい",
+    "en": "Who would’ve thought the girl was a spirit arts user? Good grief, what a beating."
+  },
+  {
+    "id": "section/1011/line/47/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1011/line/47/msg_text",
+    "ja": "いてーし、ひでーし、\n冗談じゃねーっつの！\nとんだ災難だぜ……いててて……",
+    "en": "It hurts, it sucks, and it’s no damn joke! What a disaster… Ow, ow, ow…"
+  },
+  {
+    "id": "section/1011/line/47/option/0/msg_quote",
+    "ja": "まぁ、死なずに済んでよかった……。\nって前向きに考えるのはどうだ？",
+    "en": "Well, at least we didn’t die… How about looking at it that way?"
+  },
+  {
+    "id": "section/1011/line/47/option/0/msg_quote_subject",
+    "ja": "前向きに考える",
+    "en": "Look on the bright side"
+  },
+  {
+    "id": "section/1011/line/47/option/1/msg_quote",
+    "ja": "ホントだぜ……。\nまさか俺までボコボコにされるとは……",
+    "en": "You said it… I never thought I’d get beaten up too…"
+  },
+  {
+    "id": "section/1011/line/47/option/1/msg_quote_subject",
+    "ja": "不運を嘆く",
+    "en": "Lament your luck"
+  },
+  {
+    "id": "section/1011/line/48/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1011/line/48/msg_text",
+    "ja": "ああ？　あっちの肩持つ気かよ？\nこっちは仕事をぶっ潰されてんだぞ、\nふざけんじゃねーよ",
+    "en": "Huh? You taking her side? She just ruined my job. You gotta be kidding me."
+  },
+  {
+    "id": "section/1011/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/49/msg_text",
+    "ja": "ま、待てよ！\nあの子がこんなに早くここにくるなんて\n俺にも想定外だったんだ！",
+    "en": "H-hold on! I wasn’t expecting her to get here this early either!"
+  },
+  {
+    "id": "section/1011/line/50/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1011/line/50/msg_text",
+    "ja": "つまるところ、お前さんとあの娘っ子は\n知り合いじゃったと？",
+    "en": "So you and the lass knew each other after all?"
+  },
+  {
+    "id": "section/1011/line/50/option/0/msg_quote",
+    "ja": "はぁ、せめて、あの子が\n覚えててくれたらよかったのにな……",
+    "en": "Sigh… If only she remembered me…"
+  },
+  {
+    "id": "section/1011/line/50/option/0/msg_quote_subject",
+    "ja": "結果を嘆く",
+    "en": "Lament how it went"
+  },
+  {
+    "id": "section/1011/line/50/option/1/msg_quote",
+    "ja": "顔は知ってる相手だった。\n教わった名前は偽名っぽいけど……",
+    "en": "I knew her face. Though the name she gave me was probably fake…"
+  },
+  {
+    "id": "section/1011/line/50/option/1/msg_quote_subject",
+    "ja": "質問に答える",
+    "en": "Answer him directly"
+  },
+  {
+    "id": "section/1011/line/51/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1011/line/51/msg_text",
+    "ja": "なんじゃ、暗い顔なぞしおって。\n泣きたいのはこっちじゃというのに",
+    "en": "Oh, what’s with the long face? I’m the one who ought to be crying."
+  },
+  {
+    "id": "section/1011/line/52/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1011/line/52/msg_text",
+    "ja": "いずれにせよ、\nあの徽章は厄介な代物だったらしい。\n儲け話は諦めた方がいいじゃろうな",
+    "en": "Either way, that insignia was nothing but trouble. Best give up on making a profit from it."
+  },
+  {
+    "id": "section/1011/line/53/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1011/line/53/msg_text",
+    "ja": "みてーだな。クソ、やられたぜ",
+    "en": "Looks like it. Damn it, she got me good."
+  },
+  {
+    "id": "section/1011/line/54/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1011/line/54/msg_text",
+    "ja": "ロム爺にも迷惑かけちまったし、\nこの兄ちゃんと関わんのもうんざりだ",
+    "en": "I’ve caused enough trouble for Old Man Rom. And I’m sick of dealing with this guy."
+  },
+  {
+    "id": "section/1011/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/55/msg_text",
+    "ja": "え、俺？",
+    "en": "Wait, me?"
+  },
+  {
+    "id": "section/1011/line/56/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1011/line/56/msg_text",
+    "ja": "ってわけだから、\nとっとと出てってくんねーか",
+    "en": "So why don’t you get the hell out?"
+  },
+  {
+    "id": "section/1011/line/56/option/0/msg_quote",
+    "ja": "いや、ケータイが手に入ったし、\nお前だって大損ってわけじゃねぇだろ？",
+    "en": "Hey, you got the cell phone out of it. You didn’t take that big a loss, did you?"
+  },
+  {
+    "id": "section/1011/line/56/option/0/msg_quote_subject",
+    "ja": "損失を整理",
+    "en": "Put the loss in perspective"
+  },
+  {
+    "id": "section/1011/line/56/option/1/msg_quote",
+    "ja": "俺ばっか悪者にすんなよ！\n俺も同じ目に遭ってたの見ただろうが！",
+    "en": "Don’t make me out to be the only bad guy! You saw it, I got hit just like you did!"
+  },
+  {
+    "id": "section/1011/line/56/option/1/msg_quote_subject",
+    "ja": "強硬に抗蔚",
+    "en": "Push back"
+  },
+  {
+    "id": "section/1011/line/57/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1011/line/57/msg_text",
+    "ja": "こいつもいらねーよ！\nまたどんな厄介事が舞い込んでくるか\nわかりゃしねーんだからな！",
+    "en": "I don’t want this thing either! Who knows what kind of trouble will turn up next if I keep it?!"
+  },
+  {
+    "id": "section/1011/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/58/msg_text",
+    "ja": "だから、あの子の登場自体、\n予想外なんだってば！",
+    "en": "I’m telling you, I didn’t know she’d show up at all!"
+  },
+  {
+    "id": "section/1011/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/59/msg_text",
+    "ja": "それに、俺がとりなしたから\nこの程度で済んだんだぞ？",
+    "en": "Besides, it only turned out this well because I stepped in!"
+  },
+  {
+    "id": "section/1011/line/60/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1011/line/60/msg_text",
+    "ja": "どこがこの程度だ！\n散々じゃねーかよ！",
+    "en": "“This well”?! It was a disaster!"
+  },
+  {
+    "id": "section/1011/line/61/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1011/line/61/msg_text",
+    "ja": "とにかく金輪際、\nテメーとは関わりたくねーんだよ！",
+    "en": "Whatever. I don’t ever want anything to do with you again!"
+  },
+  {
+    "id": "section/1011/line/62/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1011/line/62/msg_text",
+    "ja": "本当なら店の弁償をさせたいとこじゃが、\n儂もフェルトと同意見じゃな",
+    "en": "By rights I ought to make you pay for the shop, but I’m of the same mind as Felt."
+  },
+  {
+    "id": "section/1011/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/63/msg_text",
+    "ja": "ぐ……なんて恩知らずな……！\n俺はお前らの命の恩人でもあるのに……！",
+    "en": "Ngh… How ungrateful…! I saved your lives, you know…!"
+  },
+  {
+    "id": "section/1011/line/64/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1011/line/64/msg_text",
+    "ja": "わけわかんねーこと言ってんじゃねー！\nアタシがぶち切れないうちに、\nとっとと出ていけ！",
+    "en": "Quit talking nonsense! Get out before I lose my temper!"
+  },
+  {
+    "id": "section/1011/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/65/msg_text",
+    "ja": "いや、もうキレてるじゃねぇか！",
+    "en": "Haven’t you already?!"
+  },
+  {
+    "id": "section/1011/line/66/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1011/line/66/msg_text",
+    "ja": "それがわかってんなら、\n早くこっから出ていけ――っ！！",
+    "en": "Then what are you waiting for?! Get out!!"
+  },
+  {
+    "id": "section/1011/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/67/msg_text",
+    "ja": "ちっくしょー！！",
+    "en": "Damn it all!!"
+  },
+  {
+    "id": "section/1011/line/68/msg_text",
+    "ja": "――貧民街・夜",
+    "en": "The Slums — Night"
+  },
+  {
+    "id": "section/1011/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/69/msg_text",
+    "ja": "はぁ……",
+    "en": "Sigh…"
+  },
+  {
+    "id": "section/1011/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/70/msg_text",
+    "ja": "どうしてこんなことに……！",
+    "en": "How did it come to this…?"
+  },
+  {
+    "id": "section/1011/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/71/msg_text",
+    "ja": "一体、俺はどこで何を間違えちまったんだ？",
+    "en": "Where the hell did I go wrong? What did I mess up?"
+  },
+  {
+    "id": "section/1011/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/72/msg_text",
+    "ja": "このあと、俺は何すりゃいいんだよ。\n目的らしい目的だってもう……",
+    "en": "What am I supposed to do now? I don’t even have anything you could call a goal…"
+  },
+  {
+    "id": "section/1011/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/73/msg_text",
+    "ja": "目的は見失い、異世界特典のチートもなし。\n初期装備も貧弱で\nクソゲーだってもっとまともな装備が",
+    "en": "No goal, no cheat powers for coming to another world, and lousy starting gear. Even a trash game gives you better gear…"
+  },
+  {
+    "id": "section/1011/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/74/msg_text",
+    "ja": "あるじゃねぇか、まともな装備！",
+    "en": "Wait, I do have good gear!"
+  },
+  {
+    "id": "section/1011/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/75/msg_text",
+    "ja": "このケータイを売っぱらえば、\n当面の生活には困らないはず！",
+    "en": "Sell this phone and I won’t have to worry about making a living for a while!"
+  },
+  {
+    "id": "section/1011/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/76/msg_text",
+    "ja": "いや、ダメだ。\nそれじゃ、当面はよくてもいずれは\n野垂れ死んじまう……",
+    "en": "No, that won’t do. I can get by for a while, but sooner or later I’ll die in a ditch…"
+  },
+  {
+    "id": "section/1011/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/77/msg_text",
+    "ja": "都合よく助けが入る希望はない。\nきっちり、異世界で生きてく覚悟を決めろ",
+    "en": "I can’t count on someone showing up just when I need help. Time to commit to living in this world."
+  },
+  {
+    "id": "section/1011/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/78/msg_text",
+    "ja": "そうなると、\nどうにかして働き口を探さないと……",
+    "en": "Which means I’ve gotta find work somehow…"
+  },
+  {
+    "id": "section/1011/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/79/msg_text",
+    "ja": "つっても、こっちの世界の言葉の読み書きも\nできねぇからな。雇ってもらえるかどうかは\nかなり難易度が高い……",
+    "en": "But I can’t read or write the language here. Finding anyone to hire me is gonna be a high-difficulty quest…"
+  },
+  {
+    "id": "section/1011/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/80/msg_text",
+    "ja": "いや、こういう場合、現代知識を活かして\n稼ぐってのがセオリーか？",
+    "en": "Wait, isn’t this where you use your modern knowledge to make a buck?"
+  },
+  {
+    "id": "section/1011/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/81/msg_text",
+    "ja": "幸い、元手になりそうなものはある！\nあとは何で儲けるかだ",
+    "en": "Lucky for me, I’ve got some starting capital! Now I just need to figure out what to sell."
+  },
+  {
+    "id": "section/1011/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/82/msg_text",
+    "ja": "俺の知識にあって、実現は可能で、\nかつこの世界の人たちにも\n受け入れられそうなものか……",
+    "en": "Something I know about, that I can actually make happen, and that people in this world would go for…"
+  },
+  {
+    "id": "section/1011/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/83/msg_text",
+    "ja": "ははっ、なんか、\n考えてるだけでワクワクしてきたぞ！",
+    "en": "Ha ha! I’m getting excited just thinking about it!"
+  },
+  {
+    "id": "section/1011/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1011/line/84/msg_text",
+    "ja": "よーし、待ってろ！\n今度こそ、異世界ウハウハライフを\n送ってやるぜ――っ！！",
+    "en": "Okay, just you wait! This time I’m gonna live the good life in another world!!"
+  },
+  {
+    "id": "section/1011/line/85/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1011/line/85/msg_text",
+    "ja": "同じ目に遭ったからなんだってんだ！\n大体、兄ちゃんが招いた厄介事だろーが！",
+    "en": "So you got hit too! So what?! You’re the one who brought this trouble down on us!"
+  },
+  {
+    "id": "section/1011/line/86/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1011/line/86/msg_text",
+    "ja": "じゃが、向こうは\nお前さんのことを知らんようじゃったな",
+    "en": "She didn’t seem to know you, though."
+  },
+  {
+    "id": "section/1011/line/87/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1011/line/87/msg_text",
+    "ja": "白々しいこと言うんじゃねーよ。\nアイツは兄ちゃんが手引きしたんだろーが！",
+    "en": "Don’t play innocent with me. You were the one who led her here!"
+  },
+  {
+    "id": "section/1011/scene/3/name",
+    "ja": "当然の反感",
+    "en": "Understandable Resentment"
+  },
+  {
+    "id": "section/1011/scene/3/route",
+    "ja": "IFルート：オットー",
+    "en": "IF Route: Otto"
+  }
+]

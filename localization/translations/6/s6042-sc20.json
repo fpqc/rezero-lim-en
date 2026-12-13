@@ -1,0 +1,1137 @@
+[
+  {
+    "id": "section/6042/line/1/msg_text",
+    "ja": "――協力してくれる人物を求めて、スバルた\nちはビシトーに到着する。",
+    "en": "Subaru and the others reach Bichito in search of someone willing to help."
+  },
+  {
+    "id": "section/6042/line/10/msg_text",
+    "ja": "酒場を見渡して、スバルは奥にいる\n一人の獣人に目をつけた。",
+    "en": "Subaru scanned the tavern and picked out a beastman at the back."
+  },
+  {
+    "id": "section/6042/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/11/msg_text",
+    "ja": "――よう、人を探してる",
+    "en": "—Hey. I’m looking for someone."
+  },
+  {
+    "id": "section/6042/line/12/msg_character",
+    "ja": "獣人の男",
+    "en": "Beastman"
+  },
+  {
+    "id": "section/6042/line/12/msg_text",
+    "ja": "なんだ？　この辺じゃ見かけねえ顔だな。\nそれに後ろの――",
+    "en": "Yeah? Don’t know your face. And those two behind you—"
+  },
+  {
+    "id": "section/6042/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/13/msg_text",
+    "ja": "こいつらのことは、気にしないでくれ。\n黒ずくめの物騒な女を探してるんだ",
+    "en": "Don’t mind them. I’m looking for a dangerous woman who dresses in black."
+  },
+  {
+    "id": "section/6042/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/14/msg_text",
+    "ja": "知ってるんだな",
+    "en": "You know her."
+  },
+  {
+    "id": "section/6042/line/15/msg_character",
+    "ja": "獣人の男",
+    "en": "Beastman"
+  },
+  {
+    "id": "section/6042/line/15/msg_text",
+    "ja": "知ってるも何も……この街で好きこのんで\nあいつの話をする奴なんかいねえよ",
+    "en": "Who doesn’t? Nobody in this town talks about her if they can help it."
+  },
+  {
+    "id": "section/6042/line/15/option/0/msg_quote",
+    "ja": "金なら払う。\n知ってることを教えてくれ",
+    "en": "I’ll pay. Tell me what you know."
+  },
+  {
+    "id": "section/6042/line/15/option/0/msg_quote_subject",
+    "ja": "金で",
+    "en": "Offer money"
+  },
+  {
+    "id": "section/6042/line/15/option/1/msg_quote",
+    "ja": "いいから知ってることを吐きやがれ！",
+    "en": "Just spit out what you know!"
+  },
+  {
+    "id": "section/6042/line/15/option/1/msg_quote_subject",
+    "ja": "力づくで",
+    "en": "Use force"
+  },
+  {
+    "id": "section/6042/line/16/msg_character",
+    "ja": "獣人の男",
+    "en": "Beastman"
+  },
+  {
+    "id": "section/6042/line/16/msg_text",
+    "ja": "ぬぐっ、く、苦しいっ！",
+    "en": "Ngh! I-I can’t breathe!"
+  },
+  {
+    "id": "section/6042/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/17/msg_text",
+    "ja": "こっちは急いでるんだよ。\n早いとこ言わねぇと――",
+    "en": "I’m in a hurry. Now hurry up and tell me, or—"
+  },
+  {
+    "id": "section/6042/line/18/msg_character",
+    "ja": "獣人の男",
+    "en": "Beastman"
+  },
+  {
+    "id": "section/6042/line/18/msg_text",
+    "ja": "おご、ぐっ、が！",
+    "en": "Guh, ngh, gah!"
+  },
+  {
+    "id": "section/6042/line/18227/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/18227/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/19/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/19/msg_text",
+    "ja": "いきなり暴力振るうのはどうかと思うな",
+    "en": "I’m not sure jumping straight to violence is such a good idea."
+  },
+  {
+    "id": "section/6042/line/2/msg_text",
+    "ja": "――ビシトーの街・昼",
+    "en": "—Bichito. Day."
+  },
+  {
+    "id": "section/6042/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/20/msg_text",
+    "ja": "経験則だ。\n渋る奴はこれが一番手っ取り早い",
+    "en": "I’m speaking from experience. When someone won’t talk, this is the quickest way."
+  },
+  {
+    "id": "section/6042/line/21/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/6042/line/21/msg_text",
+    "ja": "……その状態じゃ、\n話せるものも話せないかしら",
+    "en": "…Like that, he can’t say anything even if he wants to, I suppose."
+  },
+  {
+    "id": "section/6042/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/22/msg_text",
+    "ja": "おっと、悪ぃ……",
+    "en": "Whoops. Sorry…"
+  },
+  {
+    "id": "section/6042/line/23/msg_character",
+    "ja": "獣人の男",
+    "en": "Beastman"
+  },
+  {
+    "id": "section/6042/line/23/msg_text",
+    "ja": "――ごほごほっ！\nた、多少腕に覚えがあるようだが、\n悪いことは言わねえ、やめとけ",
+    "en": "—Cough, cough! Y-you look like you can handle yourself, but do yourself a favor. Leave it alone."
+  },
+  {
+    "id": "section/6042/line/24/msg_character",
+    "ja": "獣人の男",
+    "en": "Beastman"
+  },
+  {
+    "id": "section/6042/line/24/msg_text",
+    "ja": "あれは多少でどうにかなるもんじゃねえ",
+    "en": "You’d need more than a little skill to handle that one."
+  },
+  {
+    "id": "section/6042/line/25/msg_character",
+    "ja": "獣人の男",
+    "en": "Beastman"
+  },
+  {
+    "id": "section/6042/line/25/msg_text",
+    "ja": "とにかく他を当たってくれ。\n面倒事に巻き込まれるのはごめんだ！",
+    "en": "Ask someone else, will you? I don’t want to get dragged into this!"
+  },
+  {
+    "id": "section/6042/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/26/msg_text",
+    "ja": "――ったく、やべぇ奴なのは、\nはなっから承知だっての",
+    "en": "—Damn it. I knew she was dangerous going in."
+  },
+  {
+    "id": "section/6042/line/27/msg_text",
+    "ja": "スバルは頭を抱えて周囲を窺う。\nスバルたちに集まっていた視線は、\nさっと伏せられた。",
+    "en": "Subaru put a hand to his head and looked around. All the people who’d been watching quickly lowered their eyes."
+  },
+  {
+    "id": "section/6042/line/28/msg_text",
+    "ja": "ここで情報を得るのは\n難しそうだと判断する。",
+    "en": "He decided he was unlikely to learn much there."
+  },
+  {
+    "id": "section/6042/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/29/msg_text",
+    "ja": "しょうがねぇ、ずいぶんと派手に\n暴れてるみたいだし、足使って探すか",
+    "en": "Guess we’ll have to walk around and look. Sounds like she’s been making quite a scene."
+  },
+  {
+    "id": "section/6042/line/29209/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/29209/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/3/msg_text",
+    "ja": "毎回悪ぃな。なんか美味いもん\n買ってくるから、ここで待っててくれ",
+    "en": "Sorry I keep doing this, Patrasche. I’ll get you something good to eat, so wait here for me."
+  },
+  {
+    "id": "section/6042/line/30/msg_text",
+    "ja": "――ビシトーの路地裏・昼",
+    "en": "—A back alley in Bichito. Day."
+  },
+  {
+    "id": "section/6042/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/31/msg_text",
+    "ja": "――静かなもんだな",
+    "en": "—Quiet here, isn’t it?"
+  },
+  {
+    "id": "section/6042/line/32/msg_text",
+    "ja": "スバルは、以前にも\nこの街にきたことがあった。",
+    "en": "Subaru had been to this town before."
+  },
+  {
+    "id": "section/6042/line/32873/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/32873/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/33/msg_text",
+    "ja": "普段であれば風体の悪い男が\n一人や二人いる場所だが、\n今は人の気配がまるでない。",
+    "en": "Usually there would be one or two rough-looking men in a place like this. Right now there was no sign of anyone."
+  },
+  {
+    "id": "section/6042/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/34/msg_text",
+    "ja": "街の元締めに喧嘩を売ったって言ってたな。\nとすると、連中は今、その元締めの\n護衛に駆り出されてるんだろうな",
+    "en": "He said she picked a fight with the boss of the town. They’re probably all off guarding him."
+  },
+  {
+    "id": "section/6042/line/34109/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/6042/line/34109/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/34933/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/6042/line/34933/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/36/msg_text",
+    "ja": "だとすれば、俺たちがここら辺を\nうろついてれば相当目立つはずだし、\n多分向こうから――",
+    "en": "If we keep walking around here, we’ll stick out. She’ll probably come to us—"
+  },
+  {
+    "id": "section/6042/line/37/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/6042/line/37/msg_text",
+    "ja": "相変わらず、独り言が多いわね",
+    "en": "You still talk to yourself a great deal."
+  },
+  {
+    "id": "section/6042/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/38/msg_text",
+    "ja": "――きてくれると思ったぜ",
+    "en": "—I figured you’d show up."
+  },
+  {
+    "id": "section/6042/line/38786/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/6042/line/38786/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/39/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/39/msg_text",
+    "ja": "しばらくぶりね。\n前に会ったのは二年くらい前かしら",
+    "en": "It’s been a while. Two years since we last saw each other, I think."
+  },
+  {
+    "id": "section/6042/line/4/msg_text",
+    "ja": "今晩宿泊すると決めた宿に\n竜車とパトラッシュを預けて、\nスバルたちは街の奥へと入っていく。",
+    "en": "They left Patrasche and the carriage at the inn where they planned to spend the night and headed deeper into town."
+  },
+  {
+    "id": "section/6042/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/40/msg_text",
+    "ja": "そんなに前か？\nいや……もう、そんなもんか",
+    "en": "That long? No… I suppose it has been."
+  },
+  {
+    "id": "section/6042/line/41/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/41/msg_text",
+    "ja": "こちらの二人は、あなたの連れ？\nずいぶんと可愛らしい道連れなのね",
+    "en": "Are these two with you? Such adorable traveling companions."
+  },
+  {
+    "id": "section/6042/line/41189/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/6042/line/41189/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/418/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/418/msg_text",
+    "ja": "私の仕事よ。必要ないわ",
+    "en": "It’s my job. There’s no need."
+  },
+  {
+    "id": "section/6042/line/419/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/419/msg_text",
+    "ja": "お前が手こずるとは思ってねぇよ。\nけど、こっちとしても\n早いに越したことはないからな",
+    "en": "I don’t expect you’ll have trouble. The sooner it’s done, the better for me."
+  },
+  {
+    "id": "section/6042/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/42/msg_text",
+    "ja": "協力者みたいなもんだ。\nただ、前線向きじゃねぇから、\n体を張って戦える奴を探してる",
+    "en": "They’re helping me, sort of. They’re not suited to the front lines, though. I’m looking for someone who can go in and fight."
+  },
+  {
+    "id": "section/6042/line/420/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/420/msg_text",
+    "ja": "その子たちはどうするの？",
+    "en": "And what about those two?"
+  },
+  {
+    "id": "section/6042/line/421/msg_text",
+    "ja": "エルザはスバルの背後で黙っている\nベアトリスとフェリスを示した。",
+    "en": "Elsa indicated Beatrice and Ferris, standing in silence behind Subaru."
+  },
+  {
+    "id": "section/6042/line/422/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/422/msg_text",
+    "ja": "この二人には宿で待っててもらう。\n別に問題ねぇだろ",
+    "en": "They can wait for me at the inn. Shouldn’t be a problem."
+  },
+  {
+    "id": "section/6042/line/423/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/423/msg_text",
+    "ja": "好きにしなさい",
+    "en": "Do as you like."
+  },
+  {
+    "id": "section/6042/line/424/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/424/msg_text",
+    "ja": "ただし、獲物を横取りしたら、\n相応の対価を払ってもらうわ",
+    "en": "But if you steal my prey, you’ll pay the price for it."
+  },
+  {
+    "id": "section/6042/line/425/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/425/msg_text",
+    "ja": "そんな命知らずなことしねぇよ",
+    "en": "I’m not that eager to die."
+  },
+  {
+    "id": "section/6042/line/43/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/43/msg_text",
+    "ja": "ねえ、スバルくん。\nもしかしなくても、この人に――",
+    "en": "Subaru, don’t tell me you’re actually going to ask her to—"
+  },
+  {
+    "id": "section/6042/line/44/msg_text",
+    "ja": "何かを口にしかけて、\nしかし、フェリスは途中で口を閉ざした。",
+    "en": "Ferris started to speak, then closed his mouth."
+  },
+  {
+    "id": "section/6042/line/45/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/45/msg_text",
+    "ja": "――ま、なんでもいいや。\nスバルくんの好きにすればいいよ",
+    "en": "—You know what? Never mind. Do as you please, Subaru."
+  },
+  {
+    "id": "section/6042/line/46/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/46/msg_text",
+    "ja": "ふうん、不思議な関係ね",
+    "en": "Hmm, what a strange relationship."
+  },
+  {
+    "id": "section/6042/line/46269/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/46269/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/47/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/47/msg_text",
+    "ja": "何が？",
+    "en": "What is?"
+  },
+  {
+    "id": "section/6042/line/48/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/48/msg_text",
+    "ja": "あなたたちの関係よ。\n一緒にいるわりには険悪だし……\nあなた、私に怒ってもいるでしょう？",
+    "en": "Yours. You’re traveling together, yet there’s such hostility… And you’re angry with me, aren’t you?"
+  },
+  {
+    "id": "section/6042/line/49/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/49/msg_text",
+    "ja": "そうだネ。ひと目見てわかるよ。\n私は、あなたみたいな人、大っ嫌い",
+    "en": "I am. One look was enough to tell me I hate people like you."
+  },
+  {
+    "id": "section/6042/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/5/msg_text",
+    "ja": "俺はこれから、情報屋を探しに酒場にいく、\nあんまガラのいい場所でもねえし、\n二人はついてこなくてもいいぞ",
+    "en": "I’m going to a tavern to look for an informant. It’s not a great part of town, so you two don’t have to come."
+  },
+  {
+    "id": "section/6042/line/50/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/50/msg_text",
+    "ja": "ふふ、素敵。\n油断してたら、後ろから刺されそう",
+    "en": "Hehe. How lovely. If I let my guard down, you might stab me in the back."
+  },
+  {
+    "id": "section/6042/line/51/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/51/msg_text",
+    "ja": "性格悪いネ。私に戦う力がないのは、\n見抜いてるんでしょ？",
+    "en": "You’re nasty, aren’t you? You can tell I can’t fight."
+  },
+  {
+    "id": "section/6042/line/52/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/52/msg_text",
+    "ja": "戦う力がないことと、\n戦う意思がないこととは違うでしょう？",
+    "en": "Being unable to fight and being unwilling to fight are two different things, don’t you think?"
+  },
+  {
+    "id": "section/6042/line/53/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/53/msg_text",
+    "ja": "――へえ？",
+    "en": "—Is that so?"
+  },
+  {
+    "id": "section/6042/line/53150/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/53150/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/54/msg_text",
+    "ja": "おい、二人とも……",
+    "en": "Hey, both of you…"
+  },
+  {
+    "id": "section/6042/line/55/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/55/msg_text",
+    "ja": "大丈夫よ。その子と私とでは\nケンカにもならないし、そっちもそのことを\nよくわかっているはず",
+    "en": "It’s all right. Between that child and me, it wouldn’t even be a fight. I’m sure that’s perfectly clear to him, too."
+  },
+  {
+    "id": "section/6042/line/56/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/56/msg_text",
+    "ja": "さっき言った通り、私は何も言わないから、\nスバルくんの好きにして",
+    "en": "As I already said, I won’t object. Do as you please, Subaru."
+  },
+  {
+    "id": "section/6042/line/57/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/6042/line/57/msg_text",
+    "ja": "自業自得なのよ",
+    "en": "You brought this on yourself, in fact."
+  },
+  {
+    "id": "section/6042/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/58/msg_text",
+    "ja": "ちょっと、静かにしててくれ",
+    "en": "Can you be quiet for a minute?"
+  },
+  {
+    "id": "section/6042/line/581/msg_character",
+    "ja": "獣人の男",
+    "en": "Beastman"
+  },
+  {
+    "id": "section/6042/line/581/msg_text",
+    "ja": "金の問題じゃねえんだよ",
+    "en": "This isn’t about the money."
+  },
+  {
+    "id": "section/6042/line/582/msg_character",
+    "ja": "獣人の男",
+    "en": "Beastman"
+  },
+  {
+    "id": "section/6042/line/582/msg_text",
+    "ja": "街の元締めに手を出したやべえ女だ。\nガキ連れてる奴が関わる相手じゃねえ",
+    "en": "She’s crazy enough to go after the man who runs this town. You don’t want to get involved with her when you’ve got a kid with you."
+  },
+  {
+    "id": "section/6042/line/583/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/583/msg_text",
+    "ja": "だから、こいつらは気にするなって――",
+    "en": "I told you not to mind them—"
+  },
+  {
+    "id": "section/6042/line/59/msg_text",
+    "ja": "スバルはエルザの方に向き直って、\n改めて用件を伝えることにする。",
+    "en": "Subaru turned back to Elsa and tried again to tell her why he was there."
+  },
+  {
+    "id": "section/6042/line/6/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/6/msg_text",
+    "ja": "好きにしろって言われても、\n特にやることもないしネ",
+    "en": "You can tell us to do as we like, but there’s not much else to do."
+  },
+  {
+    "id": "section/6042/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/61/msg_text",
+    "ja": "仕事の依頼だ。\nお前の力を貸してほしい",
+    "en": "I have a job for you. I need your help."
+  },
+  {
+    "id": "section/6042/line/62/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/62/msg_text",
+    "ja": "標的はどこの誰かしら？\nこれだけ入念に仲間を集めているという\nことは、相応の相手なんでしょう？",
+    "en": "And who’s the target? If you’ve gone to such trouble gathering people, it must be someone worth the effort."
+  },
+  {
+    "id": "section/6042/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/63/msg_text",
+    "ja": "それに関しちゃ、期待を裏切らねぇよ",
+    "en": "He won’t disappoint you on that score."
+  },
+  {
+    "id": "section/6042/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/64/msg_text",
+    "ja": "魔女教大罪司教、『怠惰』担当――\nペテルギウス・ロマネコンティだ",
+    "en": "A Sin Archbishop of the Witch’s Cult. Petelgeuse Romanee-Conti, representing Sloth."
+  },
+  {
+    "id": "section/6042/line/65/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/65/msg_text",
+    "ja": "――そう",
+    "en": "—I see."
+  },
+  {
+    "id": "section/6042/line/66/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/66/msg_text",
+    "ja": "ようやく、足取りを掴んだのね",
+    "en": "You finally picked up his trail."
+  },
+  {
+    "id": "section/6042/line/66760/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/66760/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/67/msg_text",
+    "ja": "この二十年間、たまに行動を共にする中で\nエルザはスバルの復讐の相手が\nペテルギウスであることを知っていた。",
+    "en": "Over the past twenty years, Elsa and Subaru had worked together from time to time. She knew it was Petelgeuse he wanted revenge on."
+  },
+  {
+    "id": "section/6042/line/67495/msg_character",
+    "ja": "獣人の男",
+    "en": "Beastman"
+  },
+  {
+    "id": "section/6042/line/67495/msg_text",
+    "ja": "――っ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/6042/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/68/msg_text",
+    "ja": "ああ。近いうちに行動を起こすはずだ。\nそのときに、お前の力が必要になる",
+    "en": "Yeah. He’ll make a move soon. When he does, I’ll need you."
+  },
+  {
+    "id": "section/6042/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/69/msg_text",
+    "ja": "頼む、この通りだ。\n二週間前にあいつとやり合ったが、\n俺一人じゃ歯が立たなかった",
+    "en": "Please. I’m begging you. I fought him two weeks ago and couldn’t even hold my own against him."
+  },
+  {
+    "id": "section/6042/line/7/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/7/msg_text",
+    "ja": "スバルくんがおかしなことしないか、\n傍で見張ってるのが、\n一番有意義に過ごせそうだよ",
+    "en": "Making sure you don’t do something strange sounds like the best use of my time, Subaru."
+  },
+  {
+    "id": "section/6042/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/70/msg_text",
+    "ja": "あいつを殺せるなら、\n何を引き替えにしても構わない",
+    "en": "I don’t care what it costs me if I can kill him."
+  },
+  {
+    "id": "section/6042/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/71/msg_text",
+    "ja": "俺に、あの男を殺させてくれ……！",
+    "en": "Help me kill that man…!"
+  },
+  {
+    "id": "section/6042/line/71917/msg_character",
+    "ja": "獣人の男",
+    "en": "Beastman"
+  },
+  {
+    "id": "section/6042/line/71917/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/72/msg_text",
+    "ja": "頭を下げて頼み込むスバルを、\nエルザはじっと見つめた。",
+    "en": "Elsa studied Subaru as he bowed his head and begged."
+  },
+  {
+    "id": "section/6042/line/73/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/73/msg_text",
+    "ja": "……悪くないわね",
+    "en": "…I rather like that."
+  },
+  {
+    "id": "section/6042/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/74/msg_text",
+    "ja": "え？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/6042/line/74641/msg_character",
+    "ja": "パトラッシュ",
+    "en": "Patrasche"
+  },
+  {
+    "id": "section/6042/line/74641/msg_text",
+    "ja": "――",
+    "en": "—"
+  },
+  {
+    "id": "section/6042/line/75/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/75/msg_text",
+    "ja": "匂い立つような憎悪……。\n以前にも傍にいるだけで\n漂ってくるほどだったけれど……",
+    "en": "That scent of hatred… Before, I could smell it just from being near you…"
+  },
+  {
+    "id": "section/6042/line/76/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/76/msg_text",
+    "ja": "敗北の屈辱を味わって、\n余計に臭いが濃くなってるわ",
+    "en": "Humiliation at the hands of your enemy has made it stronger."
+  },
+  {
+    "id": "section/6042/line/77/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/77/msg_text",
+    "ja": "今のあなたのお腹を開いたら、\nとっても素敵な熱を感じられそう……",
+    "en": "If I opened your belly now, I imagine the warmth would feel exquisite…"
+  },
+  {
+    "id": "section/6042/line/78/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/6042/line/78/msg_text",
+    "ja": "――うわ",
+    "en": "—Ugh."
+  },
+  {
+    "id": "section/6042/line/79/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/79/msg_text",
+    "ja": "いいわ。依頼、引き受けてあげる。\nさして問題もないでしょうし",
+    "en": "Very well. I’ll take the job. I doubt it’ll be much of a problem."
+  },
+  {
+    "id": "section/6042/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/8/msg_text",
+    "ja": "――わかった。\n好きにしてくれ",
+    "en": "—Fine. Do what you want."
+  },
+  {
+    "id": "section/6042/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/80/msg_text",
+    "ja": "問題？",
+    "en": "Problem?"
+  },
+  {
+    "id": "section/6042/line/81/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/81/msg_text",
+    "ja": "こっちの話よ。あなたたちには関係のない\nことだから、気にしないで",
+    "en": "Just thinking aloud. It has nothing to do with you. Don’t worry about it."
+  },
+  {
+    "id": "section/6042/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/83/msg_text",
+    "ja": "――助かる。\n可能なら、すぐにでも出発したいんだが",
+    "en": "—Thanks. If we can, I’d like to leave right away."
+  },
+  {
+    "id": "section/6042/line/84/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/84/msg_text",
+    "ja": "それは難しい相談だわ。\nこの街で先に片付けなければ\nいけない仕事があるの",
+    "en": "I’m afraid that would be difficult. I have a job to finish here first."
+  },
+  {
+    "id": "section/6042/line/84041/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/84041/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/85/msg_text",
+    "ja": "どうにかならないか？",
+    "en": "Isn’t there some way around that?"
+  },
+  {
+    "id": "section/6042/line/85900/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/85900/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/86/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/86/msg_text",
+    "ja": "先約を破るわけにはいかないわね。\n急げば明日には出発できると思うわ",
+    "en": "I can’t break a prior engagement. If I hurry, I think I can leave tomorrow."
+  },
+  {
+    "id": "section/6042/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/87/msg_text",
+    "ja": "そうか、それぐらいなら――",
+    "en": "I see. If that’s all…"
+  },
+  {
+    "id": "section/6042/line/87/option/0/msg_quote",
+    "ja": "俺たちは待ってることにする",
+    "en": "We’ll wait for you."
+  },
+  {
+    "id": "section/6042/line/87/option/0/msg_quote_subject",
+    "ja": "待つ",
+    "en": "Wait"
+  },
+  {
+    "id": "section/6042/line/87/option/1/msg_quote",
+    "ja": "俺も手伝おう",
+    "en": "I’ll help you out."
+  },
+  {
+    "id": "section/6042/line/87/option/1/msg_quote_subject",
+    "ja": "手伝う",
+    "en": "Offer to help"
+  },
+  {
+    "id": "section/6042/line/87073/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/6042/line/87073/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/88/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/88/msg_text",
+    "ja": "わかったわ。それじゃあ終わり次第\n合流するようにするわね",
+    "en": "Very well. I’ll come find you as soon as I’m finished."
+  },
+  {
+    "id": "section/6042/line/88622/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/88622/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/6042/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/89/msg_text",
+    "ja": "ああ……気をつけろよ",
+    "en": "Right… Be careful."
+  },
+  {
+    "id": "section/6042/line/9/msg_text",
+    "ja": "――ビシトーの酒場・昼",
+    "en": "—A tavern in Bichito. Day."
+  },
+  {
+    "id": "section/6042/line/90/msg_character",
+    "ja": "エルザ",
+    "en": "Elsa"
+  },
+  {
+    "id": "section/6042/line/90/msg_text",
+    "ja": "あら、心配してくれるの？",
+    "en": "Oh, are you worried about me?"
+  },
+  {
+    "id": "section/6042/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/6042/line/91/msg_text",
+    "ja": "お前じゃなくて、お前の獲物の、な――",
+    "en": "I’m worried about your prey."
+  },
+  {
+    "id": "section/6042/scene/20/name",
+    "ja": "再会[♪]",
+    "en": "A Reunion[♪]"
+  },
+  {
+    "id": "section/6042/scene/20/route",
+    "ja": "本編：共通",
+    "en": "Main Story: Common"
+  }
+]

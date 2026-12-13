@@ -1,0 +1,767 @@
+[
+  {
+    "id": "section/2023/line/100/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/100/msg_text",
+    "ja": "さあ、勝負といこうぜ、運命様よ。\n今夜は絶対に眠らねえ",
+    "en": "All right, Fate. You and me, let's go. I'm not falling asleep tonight."
+  },
+  {
+    "id": "section/2023/line/101/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/101/msg_text",
+    "ja": "このまま約束の朝を迎えてやるぜ――",
+    "en": "I'm staying up to see the morning I promised her—"
+  },
+  {
+    "id": "section/2023/line/102/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/102/msg_text",
+    "ja": "（こんだけ心臓がバカバカ鳴ってて、\n　寝られる奴がいるもんかよ。エミリアとの\n　約束が待ち遠しくてこの様か）",
+    "en": "(Who could sleep with their heart hammering this hard? Look at me. I can't wait to keep my promise to Emilia.)"
+  },
+  {
+    "id": "section/2023/line/103/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/103/msg_text",
+    "ja": "おいおい、俺ってば遠足前に\n寝られなくなる小学生かよ。\n修学旅行で寝坊したの思い出すな……",
+    "en": "Come on, am I a kid who can't sleep the night before a field trip? Reminds me of oversleeping on the day of that school trip…"
+  },
+  {
+    "id": "section/2023/line/104/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/104/msg_text",
+    "ja": "結局、前回のループあんまり\nなぞれなかったけど、",
+    "en": "In the end, I didn't manage to follow the last loop very closely, but…"
+  },
+  {
+    "id": "section/2023/line/105/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/105/msg_text",
+    "ja": "ラムとレムとも上手くやれたし、\nむしろ前より上出来だよな……",
+    "en": "I managed to get along with Ram and Rem. If anything, I did better this time…"
+  },
+  {
+    "id": "section/2023/line/106/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/106/msg_text",
+    "ja": "……あと、心残りがあるとすれば、\n今回はベアトリスにおやすみの挨拶\nしなかったことか",
+    "en": "…If I have one regret, it's that I didn't go tell Beatrice good night this time."
+  },
+  {
+    "id": "section/2023/line/107/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/107/msg_text",
+    "ja": "顔見ては憎まれ口叩き合ってただけだけど、\n礼の一つでも、言っておくべき\nだったかもな",
+    "en": "All we did when we saw each other was trade insults. Still, maybe I should've thanked her at least once."
+  },
+  {
+    "id": "section/2023/line/108/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/108/msg_text",
+    "ja": "……な、なんだ、これ？",
+    "en": "…W-What is this?"
+  },
+  {
+    "id": "section/2023/line/109/msg_text",
+    "ja": "心臓の鼓動がさらに激しくなっていく。\n全身の皮膚が粟立ち、歯の根が合わない。\n体は芯から冷えて、ガクガクと震える。",
+    "en": "His heart beat harder still. His skin prickled all over, and his teeth chattered. Cold to the core, he began to tremble violently."
+  },
+  {
+    "id": "section/2023/line/110/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/110/msg_text",
+    "ja": "さ、寒みぃ……",
+    "en": "S-So cold…"
+  },
+  {
+    "id": "section/2023/line/111/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/111/msg_text",
+    "ja": "ヤバイ、なんだよ、これ",
+    "en": "This is bad. What's happening?"
+  },
+  {
+    "id": "section/2023/line/112/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/112/msg_text",
+    "ja": "……おごえぇっ！",
+    "en": "…Hurk!"
+  },
+  {
+    "id": "section/2023/line/113/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/113/msg_text",
+    "ja": "がぁ……えぐ、うぇ……！\nうああ……！",
+    "en": "Gah… ugh, blegh…! Aah…!"
+  },
+  {
+    "id": "section/2023/line/114/msg_text",
+    "ja": "唐突に催した吐き気に胃の中のものを\n嘔吐するも、全身を襲う倦怠感は\nいや増すばかりであった。",
+    "en": "A sudden wave of nausea made him empty his stomach, but the weakness sweeping through his body only grew worse."
+  },
+  {
+    "id": "section/2023/line/115/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/115/msg_text",
+    "ja": "だ、誰かぁ……！",
+    "en": "S-Somebody…!"
+  },
+  {
+    "id": "section/2023/line/116/msg_text",
+    "ja": "いったい、何が起こっているのか？\nスバルは助けを求めて、震える体に\n鞭を打ち部屋の外に出る。",
+    "en": "What on earth was happening? Subaru forced his shaking body out of the room to get help."
+  },
+  {
+    "id": "section/2023/line/117/msg_text",
+    "ja": "――ロズワール邸の廊下・深夜",
+    "en": "—Roswaal Manor, Hallway · Late Night"
+  },
+  {
+    "id": "section/2023/line/118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/118/msg_text",
+    "ja": "うぅ……ああ、はあ…はあぁ…っ！！",
+    "en": "Ugh… ah, hah… haah…!"
+  },
+  {
+    "id": "section/2023/line/119/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/119/msg_text",
+    "ja": "誰、かぁ………助け……！",
+    "en": "Some…body… help…!"
+  },
+  {
+    "id": "section/2023/line/120/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/120/msg_text",
+    "ja": "おぇえ……っ！",
+    "en": "Bleurgh…!"
+  },
+  {
+    "id": "section/2023/line/121/msg_text",
+    "ja": "嘔吐を繰り返しながら、\nスバルは這うようにして進んでいく。",
+    "en": "Subaru inched along, practically crawling, and kept throwing up."
+  },
+  {
+    "id": "section/2023/line/122/msg_text",
+    "ja": "もはやまともな思考は叶わず\nたった一人の少女の姿だけが\n脳裏に像を結ぶ。",
+    "en": "He could no longer form a coherent thought. Only the image of one girl took shape in his mind."
+  },
+  {
+    "id": "section/2023/line/123/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/123/msg_text",
+    "ja": "エミ、リア……！",
+    "en": "Emi…lia…!"
+  },
+  {
+    "id": "section/2023/line/124/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/124/msg_text",
+    "ja": "エミリァ……",
+    "en": "Emilia…"
+  },
+  {
+    "id": "section/2023/line/125/msg_text",
+    "ja": "エミリアのところにいかなくてはならない。\n使命感が、義務感が、言葉にできない\n感情が、スバルを突き動かしていた。",
+    "en": "He had to get to Emilia. A sense of duty, an obligation, a feeling he couldn't put into words drove him on."
+  },
+  {
+    "id": "section/2023/line/126/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/126/msg_text",
+    "ja": "――？\nくさ、り……？",
+    "en": "—Huh? A… chain…?"
+  },
+  {
+    "id": "section/2023/line/127/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/127/msg_text",
+    "ja": "ぅがあぁぁっ！",
+    "en": "Gyaaagh!"
+  },
+  {
+    "id": "section/2023/line/128/msg_text",
+    "ja": "金属のかん高い音が聞こえたと思った\n瞬間、スバルの体は何かに\nはじき飛ばされていた。",
+    "en": "He heard a high metallic clang. In the same instant, something sent him flying."
+  },
+  {
+    "id": "section/2023/line/129/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/129/msg_text",
+    "ja": "な、に、が……？",
+    "en": "Wh-What… was…?"
+  },
+  {
+    "id": "section/2023/line/130/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/130/msg_text",
+    "ja": "――あ？",
+    "en": "—Huh?"
+  },
+  {
+    "id": "section/2023/line/131/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/131/msg_text",
+    "ja": "あがああああっ！",
+    "en": "Aaaaaagh!"
+  },
+  {
+    "id": "section/2023/line/132/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/132/msg_text",
+    "ja": "（痛い、痛い痛い痛い――。\n　いやだ、死ぬ、死ぬ死ぬ\n　死にたくない、死にたく――）",
+    "en": "(It hurts. It hurts, it hurts, it hurts— No. I'm dying. I'm dying, I'm dying. I don't want to die. I don't want to—)"
+  },
+  {
+    "id": "section/2023/line/17273/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/17273/msg_text",
+    "ja": "――",
+    "en": "—"
+  },
+  {
+    "id": "section/2023/line/33107/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/33107/msg_text",
+    "ja": "――？",
+    "en": "—?"
+  },
+  {
+    "id": "section/2023/line/56/msg_text",
+    "ja": "――スバルが働き始めて四日目の夜。文字の\n勉強を見てくれたのは、意外な人物で……",
+    "en": "On the night of Subaru's fourth day at work, someone unexpected came to help him study…"
+  },
+  {
+    "id": "section/2023/line/57/msg_text",
+    "ja": "――スバルの部屋・夜",
+    "en": "—Subaru's Room · Night"
+  },
+  {
+    "id": "section/2023/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/58/msg_text",
+    "ja": "落ち着け、落ち着け、俺の心臓……！",
+    "en": "Calm down, calm down, my poor heart…!"
+  },
+  {
+    "id": "section/2023/line/59/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/59/msg_text",
+    "ja": "――それで、ラムもレムも今夜はスバルの\nところに顔を出せないっていうから、",
+    "en": "—Anyway, Ram and Rem both said they couldn't come by tonight, Subaru."
+  },
+  {
+    "id": "section/2023/line/60/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/60/msg_text",
+    "ja": "私が代わりに勉強の監督を引き受けたの。\nたいしたことはできないんだけどね",
+    "en": "So I said I'd watch over your studies in their place. I can't do much, though."
+  },
+  {
+    "id": "section/2023/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/61/msg_text",
+    "ja": "い、今は基本の、い、イ文字ってのを\nかかか書いて覚えてるとこ……！",
+    "en": "R-Right now I'm l-learning the basics by w-w-writing out these I characters…!"
+  },
+  {
+    "id": "section/2023/line/62/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/62/msg_text",
+    "ja": "ヘえ。スバルって思ってたより\nちゃんと集中して勉強してるんだ",
+    "en": "Oh? You're a lot more focused on your studies than I thought you'd be."
+  },
+  {
+    "id": "section/2023/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/63/msg_text",
+    "ja": "こ、この童話集が子ども向けで\nほとんどイ文字って話だから、",
+    "en": "Th-This is a book of stories for children, and it's supposed to be mostly in I script, so…"
+  },
+  {
+    "id": "section/2023/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/64/msg_text",
+    "ja": "これ読めるようになんのが\n今のとこの目標ってやつ",
+    "en": "Being able to read it is my goal for now."
+  },
+  {
+    "id": "section/2023/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/65/msg_text",
+    "ja": "そ、それよりぃ、あのっ……！",
+    "en": "B-But more importantly, um…!"
+  },
+  {
+    "id": "section/2023/line/66/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/66/msg_text",
+    "ja": "ん？",
+    "en": "Hmm?"
+  },
+  {
+    "id": "section/2023/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/67/msg_text",
+    "ja": "……つ、月が綺麗ですねっ",
+    "en": "…Th-The moon is beautiful, isn't it?!"
+  },
+  {
+    "id": "section/2023/line/68/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/68/msg_text",
+    "ja": "え？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/2023/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/69/msg_text",
+    "ja": "――じゃ、なくて！",
+    "en": "—That's not what I meant to say!"
+  },
+  {
+    "id": "section/2023/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/70/msg_text",
+    "ja": "あの。エミリアたんにお願いあるんだけど\n聞いてくれる？",
+    "en": "Um. I've got something to ask you, Emilia-tan. Will you hear me out?"
+  },
+  {
+    "id": "section/2023/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/71/msg_text",
+    "ja": "今日まで仕事頑張ったし、\n明日も仕事がんばるから\nご褒美ほしいなーって。だから……",
+    "en": "I've worked hard every day so far, and I'll work hard tomorrow, too. I thought maybe I'd get a reward for it, so…"
+  },
+  {
+    "id": "section/2023/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/72/msg_text",
+    "ja": "デート、しようぜ！",
+    "en": "Let's go on a date!"
+  },
+  {
+    "id": "section/2023/line/73/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/73/msg_text",
+    "ja": "……でーと、って何をするの？",
+    "en": "…What do you do on a date?"
+  },
+  {
+    "id": "section/2023/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/74/msg_text",
+    "ja": "ふっ。男と女が二人きりで出かければ\nそれはもはやデート",
+    "en": "Heh. When a man and a woman go out together, just the two of them, that's a date right there."
+  },
+  {
+    "id": "section/2023/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/75/msg_text",
+    "ja": "その間に何が起こるのかは、\n恋の女神だけが知っているのさ",
+    "en": "As for what happens in the meantime, only the goddess of love knows."
+  },
+  {
+    "id": "section/2023/line/76/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/76/msg_text",
+    "ja": "それじゃ、今日はスバルは\nレムとでーとしてきたのね",
+    "en": "Oh, so you went on a date with Rem today, then."
+  },
+  {
+    "id": "section/2023/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/77/msg_text",
+    "ja": "ぬおお、予想外の切り返し！\nノーカン！　ノーカンでお願いします！",
+    "en": "Gah, I did not see that comeback coming! It doesn't count! Please don't count it!"
+  },
+  {
+    "id": "section/2023/line/78/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/78/msg_text",
+    "ja": "一緒に出かけたいっていうのは\nわかったけど、どこにいくの？",
+    "en": "I understand you want to go somewhere together, but where would we go?"
+  },
+  {
+    "id": "section/2023/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/79/msg_text",
+    "ja": "実は近くの村に超ラブリーな\n犬畜生がいてさ。あと花畑とかもあんの",
+    "en": "Well, this super adorable little mutt lives in the village nearby. There's a field of flowers and stuff, too."
+  },
+  {
+    "id": "section/2023/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/80/msg_text",
+    "ja": "エミリアたんと咲き乱れる花の共演、\nそれを俺の『ミーティア』で\nぜひ永遠に残したい",
+    "en": "Emilia-tan and a field in full bloom, together. I've got to capture that sight with my Meteor and keep it forever."
+  },
+  {
+    "id": "section/2023/line/81/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/81/msg_text",
+    "ja": "うーんと……村、かぁ",
+    "en": "Hmm… The village, huh?"
+  },
+  {
+    "id": "section/2023/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/82/msg_text",
+    "ja": "犬畜生超可愛い、いこうぜ！",
+    "en": "The mutt's seriously adorable. Let's go!"
+  },
+  {
+    "id": "section/2023/line/83/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/83/msg_text",
+    "ja": "でも、スバルに迷惑を\nかけるかもしれないの。村の人も…",
+    "en": "But I might make things difficult for you, Subaru. The people in the village might…"
+  },
+  {
+    "id": "section/2023/line/83/option/0/msg_quote",
+    "ja": "子どもたちとかも無邪気で\nマジ天使の軍勢、いこうぜ！",
+    "en": "The kids are so sweet! They're a whole little army of angels. Come on, let's go!"
+  },
+  {
+    "id": "section/2023/line/83/option/0/msg_quote_subject",
+    "ja": "子どもたちが",
+    "en": "Talk up the kids"
+  },
+  {
+    "id": "section/2023/line/83/option/1/msg_quote",
+    "ja": "花畑もマジにカラフルで\nワンダフルだから！",
+    "en": "And the flowers are seriously colorful and wonderful!"
+  },
+  {
+    "id": "section/2023/line/83/option/1/msg_quote_subject",
+    "ja": "花畑が",
+    "en": "Talk up the flowers"
+  },
+  {
+    "id": "section/2023/line/84/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/84/msg_text",
+    "ja": "……もう、わかりました。\n仕方ないんだから。一緒にいってあげる",
+    "en": "…All right, I get it. Honestly, what am I going to do with you? I'll go with you."
+  },
+  {
+    "id": "section/2023/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/85/msg_text",
+    "ja": "――マジで！？",
+    "en": "—For real?!"
+  },
+  {
+    "id": "section/2023/line/86/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/86/msg_text",
+    "ja": "何言ってるのかはよくわからないけど、\nわかりました。もう、仕方ないんだから。\n一緒にいってあげる",
+    "en": "I'm not sure what you're talking about, but all right. Honestly, what am I going to do with you? I'll go with you."
+  },
+  {
+    "id": "section/2023/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/87/msg_text",
+    "ja": "――マジで！？",
+    "en": "—For real?!"
+  },
+  {
+    "id": "section/2023/line/88/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/88/msg_text",
+    "ja": "そんなことでスバルが明日から\nやる気になってくれるなら、付き合うわ",
+    "en": "If something like that gets you fired up for tomorrow, I'll go along with you."
+  },
+  {
+    "id": "section/2023/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/89/msg_text",
+    "ja": "…ぃいよっしゃあぁっ！",
+    "en": "…Yessss!"
+  },
+  {
+    "id": "section/2023/line/90/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/90/msg_text",
+    "ja": "きっと明日はいい天気になるわね",
+    "en": "I'm sure it'll be nice out tomorrow."
+  },
+  {
+    "id": "section/2023/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/91/msg_text",
+    "ja": "ああ。そして、忘れられない日になるさ",
+    "en": "Yeah. And it'll be a day we won't forget."
+  },
+  {
+    "id": "section/2023/line/92/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/92/msg_text",
+    "ja": "またスバルはそうやって……",
+    "en": "There you go again, Subaru…"
+  },
+  {
+    "id": "section/2023/line/93/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/93/msg_text",
+    "ja": "ん？",
+    "en": "Hmm?"
+  },
+  {
+    "id": "section/2023/line/94/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/94/msg_text",
+    "ja": "今、スバルが……",
+    "en": "Just now, you…"
+  },
+  {
+    "id": "section/2023/line/95/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/95/msg_text",
+    "ja": "……ううん。なんでもない",
+    "en": "…No. It's nothing."
+  },
+  {
+    "id": "section/2023/line/96/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2023/line/96/msg_text",
+    "ja": "言いかけてやめられると、\n男心ってすげえ不安になるんだけど",
+    "en": "You know, it makes a guy really nervous when you start to say something and then stop."
+  },
+  {
+    "id": "section/2023/line/97/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/97/msg_text",
+    "ja": "それじゃ、執事スバルくん。\n頑張るように",
+    "en": "Well then, Subaru-kun the butler, you'd better work hard."
+  },
+  {
+    "id": "section/2023/line/98/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2023/line/98/msg_text",
+    "ja": "ご褒美は頑張った子にだけ与えられるから\nご褒美なのです",
+    "en": "A reward is a reward because it's only given to children who work for it."
+  },
+  {
+    "id": "section/2023/line/99/msg_text",
+    "ja": "――スバルの部屋・深夜",
+    "en": "—Subaru's Room · Late Night"
+  },
+  {
+    "id": "section/2023/scene/70/name",
+    "ja": "再び約束[♪]",
+    "en": "A Promise Made Again[♪]"
+  },
+  {
+    "id": "section/2023/scene/70/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "data/home_voices.json/models/green01/aprilfool/0/t",
+    "ja": "嘘ついたらダメなんだよ。怒られちゃうよ。",
+    "en": "You're not supposed to lie. You'll get told off."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/aprilfool/1/t",
+    "ja": "嘘ついたらダメなんだよ。怒られちゃうよ。",
+    "en": "You're not supposed to lie. You'll get told off."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/christmas/0/t",
+    "ja": "プレゼント？ありがとう！",
+    "en": "A present? Thank you!"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/christmas/1/t",
+    "ja": "プレゼント？ありがとう！",
+    "en": "A present? Thank you!"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/halloween/0/t",
+    "ja": "今日はいたずらしてもいいの？",
+    "en": "Am I allowed to play tricks today?"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/halloween/1/t",
+    "ja": "今日はいたずらしてもいいの？",
+    "en": "Am I allowed to play tricks today?"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/idle/0/t",
+    "ja": "ねえねえ、遊ぼうよ！",
+    "en": "Hey, hey, let's play!"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/idle/1/t",
+    "ja": "起きてー！寝ちゃダメー！",
+    "en": "Wake up! No going to sleep!"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/idle/2/t",
+    "ja": "もっと遊ぼうよ。",
+    "en": "Let's keep playing."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/idle/3/t",
+    "ja": "ねえねえ、遊ぼうよ！",
+    "en": "Hey, hey, let's play!"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/idle/4/t",
+    "ja": "遊ばないの？",
+    "en": "Won't you play?"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/idle/5/t",
+    "ja": "つまんない？おうち帰っちゃうの？",
+    "en": "Are you bored? Are you going home?"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/morning/0/t",
+    "ja": "おはよう。顔を洗ったよ。",
+    "en": "Good morning. I washed my face."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/morning/1/t",
+    "ja": "おはよう！あ、お父さんのお店、遊びに行く？",
+    "en": "Good morning! Oh, want to visit Daddy's shop?"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/morning/2/t",
+    "ja": "おはよう。顔を洗ったよ。",
+    "en": "Good morning. I washed my face."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/morning/3/t",
+    "ja": "おはよう！あ、お父さんのお店、遊びに行く？",
+    "en": "Good morning! Oh, want to visit Daddy's shop?"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/newyear/0/t",
+    "ja": "お年玉？なにそれ？",
+    "en": "New Year's money? What's that?"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/newyear/1/t",
+    "ja": "お年玉？なにそれ？",
+    "en": "New Year's money? What's that?"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/newyeareve/0/t",
+    "ja": "今日はお家のお掃除をお手伝いするの。",
+    "en": "I'm helping clean the house today."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/newyeareve/1/t",
+    "ja": "今日はお家のお掃除をお手伝いするの。",
+    "en": "I'm helping clean the house today."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/night/0/t",
+    "ja": "うん、おやすみ。",
+    "en": "Mm-hmm. Good night."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/night/1/t",
+    "ja": "うん、まだ寝ない。",
+    "en": "Mm-mm. I'm not going to bed yet."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/night/2/t",
+    "ja": "うん、おやすみ。",
+    "en": "Mm-hmm. Good night."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/night/3/t",
+    "ja": "うん、まだ寝ない。",
+    "en": "Mm-mm. I'm not going to bed yet."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/noon/0/t",
+    "ja": "おなかすいたよ。",
+    "en": "I'm hungry."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/noon/1/t",
+    "ja": "お昼ご飯だから、また後でね。",
+    "en": "It's lunchtime. See you later."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/noon/2/t",
+    "ja": "おなかすいたよ。",
+    "en": "I'm hungry."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/noon/3/t",
+    "ja": "お昼ご飯だから、また後でね。",
+    "en": "It's lunchtime. See you later."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/present/0/t",
+    "ja": "なにかきてるよ？あける？",
+    "en": "Something came. Can we open it?"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/present/1/t",
+    "ja": "なにかきてるよ？あける？",
+    "en": "Something came. Can we open it?"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/setsubun/0/t",
+    "ja": "鬼はあそと、福はあうち！うふふふ、変なの！",
+    "en": "Oni ooout, fortune iiin! Hehehe, that's silly!"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/setsubun/1/t",
+    "ja": "鬼はあそと、福はあうち！うふふふ、変なの！",
+    "en": "Oni ooout, fortune iiin! Hehehe, that's silly!"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/tanabata/0/t",
+    "ja": "ここにお願いを書くの？えっと明日お母さんとかくれんぼしたいな。",
+    "en": "I write my wish here? Um, I want to play hide-and-seek with Mommy tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/tanabata/1/t",
+    "ja": "ここにお願いを書くの？えっと明日お母さんとかくれんぼしたいな。",
+    "en": "I write my wish here? Um, I want to play hide-and-seek with Mommy tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/touch/0/t",
+    "ja": "お父さんはね、果物屋さんだの！",
+    "en": "My daddy sells fruit!"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/touch/1/t",
+    "ja": "あれ？お母さんは？",
+    "en": "Huh? Where's Mommy?"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/touch/10/t",
+    "ja": "リンガも好き。だけど、えっと…オラージュも好きだよ。",
+    "en": "I like appas. But, um… I like orages, too."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/touch/11/t",
+    "ja": "お兄ちゃんもお姉ちゃんも優しいの。",
+    "en": "The big boys and girls are nice to me."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/touch/12/t",
+    "ja": "かくれんぼする？じゃ、じゃあ、かくれるから、じゅうかぞえて！",
+    "en": "Play hide-and-seek? O-Okay, I'll hide. Count to ten!"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/touch/13/t",
+    "ja": "ギザ十はお家の方、宝物箱に入れてあるよ。",
+    "en": "The ridged ten-yen coin's in my treasure box at home."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/touch/14/t",
+    "ja": "ピーマン嫌いでもお母さんが食べなさいって。",
+    "en": "I don't like green peppers, but Mommy says I have to eat them."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/touch/15/t",
+    "ja": "お父さんもお母さんも大好きだよ。",
+    "en": "I love Daddy and Mommy."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/touch/2/t",
+    "ja": "リンガも好き。だけど、えっと…オラージュも好きだよ。",
+    "en": "I like appas. But, um… I like orages, too."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/touch/3/t",
+    "ja": "お兄ちゃんもお姉ちゃんも優しいの。",
+    "en": "The big boys and girls are nice to me."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/touch/4/t",
+    "ja": "かくれんぼする？じゃ、じゃあ、かくれるから、じゅうかぞえて！",
+    "en": "Play hide-and-seek? O-Okay, I'll hide. Count to ten!"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/touch/5/t",
+    "ja": "ギザ十はお家の方、宝物箱に入れてあるよ。",
+    "en": "The ridged ten-yen coin's in my treasure box at home."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/touch/6/t",
+    "ja": "おねそなんてしないもん！してないよ！",
+    "en": "I don't wet the bed! I didn't do it!"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/touch/7/t",
+    "ja": "今日はピーマンちゃんと食べたよえらい。",
+    "en": "I ate my green peppers today. I was good!"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/touch/8/t",
+    "ja": "お父さんはね、果物屋さんだの！",
+    "en": "My daddy sells fruit!"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/touch/9/t",
+    "ja": "あれ？お母さんは？",
+    "en": "Huh? Where's Mommy?"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/valentine/0/t",
+    "ja": "好きな人？うーんとねお父さんとお母さん。",
+    "en": "Someone I love? Umm… Mommy and Daddy."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/valentine/1/t",
+    "ja": "好きな人？うーんとねお父さんとお母さん。",
+    "en": "Someone I love? Umm… Mommy and Daddy."
+  },
+  {
+    "id": "data/home_voices.json/models/green01/whiteday/0/t",
+    "ja": "今日は女の子はお菓子もらえるの？やったー！",
+    "en": "Girls get sweets today? Yay!"
+  },
+  {
+    "id": "data/home_voices.json/models/green01/whiteday/1/t",
+    "ja": "今日は女の子はお菓子もらえるの？やったー！",
+    "en": "Girls get sweets today? Yay!"
+  }
+]

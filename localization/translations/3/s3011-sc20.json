@@ -1,0 +1,552 @@
+[
+  {
+    "id": "section/3011/line/100/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/100/msg_text",
+    "ja": "だから、俺たちじゃねぇって\nずっと言ってるだろ！",
+    "en": "I keep telling you, it wasn’t us!"
+  },
+  {
+    "id": "section/3011/line/101/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3011/line/101/msg_text",
+    "ja": "俺に口答えできる立場かよ！",
+    "en": "You think you’re in any position to talk back to me?!"
+  },
+  {
+    "id": "section/3011/line/102/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/102/msg_text",
+    "ja": "がぁっ！",
+    "en": "Gah!"
+  },
+  {
+    "id": "section/3011/line/103/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/103/msg_text",
+    "ja": "ナツキさん！",
+    "en": "Mr. Natsuki!"
+  },
+  {
+    "id": "section/3011/line/104/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3011/line/104/msg_text",
+    "ja": "へっ！\n次騒いだら、監房を飛ばして\n懲罰房に放り込んでやるからな",
+    "en": "Hah! Another word out of you and you’ll go straight to solitary!"
+  },
+  {
+    "id": "section/3011/line/105/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/105/msg_text",
+    "ja": "ちくしょう……！",
+    "en": "Damn it…"
+  },
+  {
+    "id": "section/3011/line/106/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/106/msg_text",
+    "ja": "ここは大人しくしていましょう……。\nナツキさんの言う通り、\nきっと誰かが真実を暴いてくれるはず……！",
+    "en": "Let’s keep our heads down for now… You’re right, Mr. Natsuki. Someone’s bound to find out what really happened…!"
+  },
+  {
+    "id": "section/3011/line/106/option/0/msg_quote",
+    "ja": "ああ……",
+    "en": "Yeah…"
+  },
+  {
+    "id": "section/3011/line/106/option/0/msg_quote_subject",
+    "ja": "うなづく",
+    "en": "Nod"
+  },
+  {
+    "id": "section/3011/line/106/option/1/msg_quote",
+    "ja": "だけどよ！",
+    "en": "But come on!"
+  },
+  {
+    "id": "section/3011/line/106/option/1/msg_quote_subject",
+    "ja": "文句を言う",
+    "en": "Complain"
+  },
+  {
+    "id": "section/3011/line/107/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/107/msg_text",
+    "ja": "横暴な看守はムカつくが、\n今は我慢のとき、か……",
+    "en": "This bully of a guard makes my blood boil, but I guess now’s the time to grin and bear it…"
+  },
+  {
+    "id": "section/3011/line/108/msg_text",
+    "ja": "――スバルの監房・昼",
+    "en": "—Subaru’s cell, daytime"
+  },
+  {
+    "id": "section/3011/line/109/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/109/msg_text",
+    "ja": "ナツキさん！\n僕はとばっちりは御免ですよ！",
+    "en": "Mr. Natsuki! I’d rather not get punished for what you do!"
+  },
+  {
+    "id": "section/3011/line/110/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/110/msg_text",
+    "ja": "ぬぐ……！\nわかった、悪かったよ……",
+    "en": "Ngh…! All right, sorry…"
+  },
+  {
+    "id": "section/3011/line/111/msg_text",
+    "ja": "――スバルの監房・昼",
+    "en": "—Subaru’s cell, daytime"
+  },
+  {
+    "id": "section/3011/line/112/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3011/line/112/msg_text",
+    "ja": "囚人番号459番、お前はここだ！",
+    "en": "Prisoner 459. You’re in here!"
+  },
+  {
+    "id": "section/3011/line/113/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/113/msg_text",
+    "ja": "はいはい……\nうわ、狭くて暗くてジメジメしてる……",
+    "en": "Yeah, yeah… Ugh. It’s cramped, dark, and damp…"
+  },
+  {
+    "id": "section/3011/line/114/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/114/msg_text",
+    "ja": "（オットーと一緒の監房なら\n　まだ気が楽だったんだが………\n　やっぱ別々にされちまうよな……）",
+    "en": "(I’d feel better if Otto and I were in the same cell… Figures they’d split us up.)"
+  },
+  {
+    "id": "section/3011/line/115/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3011/line/115/msg_text",
+    "ja": "せいぜい231番に\n可愛がってもらうんだな",
+    "en": "Hope Number 231 takes good care of you."
+  },
+  {
+    "id": "section/3011/line/116/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/116/msg_text",
+    "ja": "231番……？",
+    "en": "Number 231…?"
+  },
+  {
+    "id": "section/3011/line/117/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3011/line/117/msg_text",
+    "ja": "牢名主をやってる。\nわからないことは、そいつに聞くんだな",
+    "en": "He runs the cell. If there’s anything you don’t know, ask him."
+  },
+  {
+    "id": "section/3011/line/118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/118/msg_text",
+    "ja": "牢名主って……確か、囚人の中で、\n一番偉い奴だったよな……",
+    "en": "The guy who runs the cell… That’s the inmate in charge, right?"
+  },
+  {
+    "id": "section/3011/line/119/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3011/line/119/msg_text",
+    "ja": "……お前が新入りか",
+    "en": "…You the new guy?"
+  },
+  {
+    "id": "section/3011/line/120/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/120/msg_text",
+    "ja": "あ、ああ、よろしく。\n俺は、ナツキ・スバルって――、",
+    "en": "Y-yeah, nice to meet you. I’m Subaru Natsuki—"
+  },
+  {
+    "id": "section/3011/line/121/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3011/line/121/msg_text",
+    "ja": "名乗らなくていい。\n一緒に寝起きするからって、\nお友達になるわけじゃねえんだ",
+    "en": "Save it. Sleeping in the same room doesn’t make us friends."
+  },
+  {
+    "id": "section/3011/line/121/option/0/msg_quote",
+    "ja": "お友達とはいかなくても、\nギスギスしてたら居心地悪いだろ？\n仲良くやろうぜ！",
+    "en": "We don’t have to be friends, but it’d be miserable if we were at each other’s throats. Let’s get along, okay?"
+  },
+  {
+    "id": "section/3011/line/121/option/0/msg_quote_subject",
+    "ja": "フレンドリーに",
+    "en": "Be friendly"
+  },
+  {
+    "id": "section/3011/line/121/option/1/msg_quote",
+    "ja": "え？　いや、でも……\n呼び方がわからなきゃ不便だろ？",
+    "en": "Huh? But… Isn’t it awkward if I don’t know what to call you?"
+  },
+  {
+    "id": "section/3011/line/121/option/1/msg_quote_subject",
+    "ja": "不便では？",
+    "en": "Ask what to call him"
+  },
+  {
+    "id": "section/3011/line/122/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3011/line/122/msg_text",
+    "ja": "231番でいい",
+    "en": "Call me 231."
+  },
+  {
+    "id": "section/3011/line/123/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/123/msg_text",
+    "ja": "めちゃくちゃ愛想悪いな……",
+    "en": "Wow. You’re a real charmer…"
+  },
+  {
+    "id": "section/3011/line/124/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3011/line/124/msg_text",
+    "ja": "俺は気にならん。\n呼ぶときは231番でいい",
+    "en": "Doesn’t bother me. Call me 231."
+  },
+  {
+    "id": "section/3011/line/125/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/125/msg_text",
+    "ja": "めちゃくちゃ愛想悪いな……",
+    "en": "Wow. You’re a real charmer…"
+  },
+  {
+    "id": "section/3011/line/126/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/126/msg_text",
+    "ja": "（それに、結構番号が若い……\n　それだけ長くいるってことか……）",
+    "en": "(That’s a pretty low number, too… Must mean he’s been here a long time.)"
+  },
+  {
+    "id": "section/3011/line/127/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/127/msg_text",
+    "ja": "（このオッサンの言うとおり、\n　仲良くはなれなそうだな……）",
+    "en": "(Guess the old guy’s right. We probably won’t be friends…)"
+  },
+  {
+    "id": "section/3011/line/128/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3011/line/128/msg_text",
+    "ja": "こいつを見ておけ",
+    "en": "Read this."
+  },
+  {
+    "id": "section/3011/line/129/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/129/msg_text",
+    "ja": "何これ……起床時間、朝食、面会時間……\nって、一日のスケジュールか……",
+    "en": "What’s this… Wake-up, breakfast, visiting hours… Oh, the daily schedule."
+  },
+  {
+    "id": "section/3011/line/130/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3011/line/130/msg_text",
+    "ja": "入浴は三日に一度。\n石鹸の支給は二ヶ月に一度だ。\n無駄遣いはするな",
+    "en": "You get a bath every three days. Soap comes every two months. Don’t waste it."
+  },
+  {
+    "id": "section/3011/line/131/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/131/msg_text",
+    "ja": "うへ……入浴って、ホースで\n水ブシャーってかけられる\nヤツじゃないよな？",
+    "en": "Yikes… When you say bath, you don’t mean they hose you down, do you?"
+  },
+  {
+    "id": "section/3011/line/132/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3011/line/132/msg_text",
+    "ja": "体だけはしっかり洗っておけ。\nさもないと耳からキノコが生えるぞ",
+    "en": "Just make sure you wash yourself properly. Otherwise mushrooms’ll grow out of your ears."
+  },
+  {
+    "id": "section/3011/line/133/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/133/msg_text",
+    "ja": "怖ぁっ！？",
+    "en": "That’s horrifying?!"
+  },
+  {
+    "id": "section/3011/line/134/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/134/msg_text",
+    "ja": "ん、なんだ……？",
+    "en": "Huh? What’s that…?"
+  },
+  {
+    "id": "section/3011/line/135/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3011/line/135/msg_text",
+    "ja": "そこに書いてあるだろう。\n作業の時間だ。ついてこい",
+    "en": "It’s on the schedule. Time for work. Follow me."
+  },
+  {
+    "id": "section/3011/line/136/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/136/msg_text",
+    "ja": "あ、ああ……",
+    "en": "Y-yeah…"
+  },
+  {
+    "id": "section/3011/line/22187/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/22187/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/3011/line/386/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3011/line/386/msg_text",
+    "ja": "ヘッヘッヘ……\n今度の新入りはなよっちぃのが二人か……",
+    "en": "Heh heh heh… Two scrawny ones this time, huh?"
+  },
+  {
+    "id": "section/3011/line/63153/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3011/line/63153/msg_text",
+    "ja": "――――。",
+    "en": "——."
+  },
+  {
+    "id": "section/3011/line/79233/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/79233/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/3011/line/89/msg_text",
+    "ja": "――スバルとオットーの訴えはことごとく退\nけられ、まともな審理もなく有罪判決が下\nる。二人は、ギルモア監獄の門をくぐる……",
+    "en": "Every protest Subaru and Otto make is dismissed. They’re found guilty without a proper hearing and sent through the gates of Gilmore Prison…"
+  },
+  {
+    "id": "section/3011/line/90/msg_text",
+    "ja": "――ギルモア監獄の廊下・昼",
+    "en": "—Gilmore Prison corridor, daytime"
+  },
+  {
+    "id": "section/3011/line/91/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3011/line/91/msg_text",
+    "ja": "どっちが夜中に泣き喚いて\n懲罰房に放り込まれるか賭けようぜ。\nあの灰色の髪の男に煙草三本だ",
+    "en": "Which one do you reckon’ll start bawling in the middle of the night and get tossed in solitary? Three smokes on the gray-haired one."
+  },
+  {
+    "id": "section/3011/line/92/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3011/line/92/msg_text",
+    "ja": "わかってねえな。あっちの目つきが\n悪い方に五本だ",
+    "en": "You’ve got it all wrong. Five on the one with the nasty look."
+  },
+  {
+    "id": "section/3011/line/93/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/93/msg_text",
+    "ja": "クソ……！\nテンプレなやり取りしやがって……！",
+    "en": "Damn it… They’re doing every prison cliché in the book…!"
+  },
+  {
+    "id": "section/3011/line/94/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/94/msg_text",
+    "ja": "な、なんでこんなことに……",
+    "en": "H-how did it come to this…?"
+  },
+  {
+    "id": "section/3011/line/95/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/95/msg_text",
+    "ja": "心配すんなよ、オットー。\n俺たちゃ何もやってねぇんだ。\nすぐにでも釈放されるさ",
+    "en": "Don’t worry, Otto. We didn’t do anything. They’ll let us out any minute."
+  },
+  {
+    "id": "section/3011/line/96/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3011/line/96/msg_text",
+    "ja": "無駄口を叩くな！",
+    "en": "Cut the chatter!"
+  },
+  {
+    "id": "section/3011/line/97/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/97/msg_text",
+    "ja": "ゲフッ！\nい、いきなり殴ることねぇだろ……！",
+    "en": "Guh! Y-you didn’t have to hit me out of nowhere…!"
+  },
+  {
+    "id": "section/3011/line/98/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3011/line/98/msg_text",
+    "ja": "黙れ、犯罪者が！\n大体、貴様らは貴族殺しの現行犯だと\n聞いているぞ",
+    "en": "Shut up, you criminal! I heard you two were caught murdering a noble."
+  },
+  {
+    "id": "section/3011/line/99/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3011/line/99/msg_text",
+    "ja": "そんな凶悪犯は一生、\nこのギルモア監獄からは出られん！",
+    "en": "A vicious killer like you will never get out of Gilmore Prison!"
+  },
+  {
+    "id": "section/3011/scene/20/name",
+    "ja": "ギルモア監獄[♪]",
+    "en": "Gilmore Prison[♪]"
+  },
+  {
+    "id": "section/3011/scene/20/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

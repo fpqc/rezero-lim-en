@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ui/text.json/player_name_confirm_after",
+    "ja": "消費後",
+    "en": "After"
+  },
+  {
+    "id": "ui/text.json/player_name_confirm_before",
+    "ja": "消費前",
+    "en": "Before"
+  },
+  {
+    "id": "ui/text.json/player_name_confirm_decide_size_title",
+    "ja": "変更する",
+    "en": "Change"
+  },
+  {
+    "id": "ui/text.json/player_name_confirm_ex_free",
+    "ja": "にプレイヤー名を変更します。\nよろしいですか？",
+    "en": " will be your new player name.\nConfirm the change?"
+  },
+  {
+    "id": "ui/text.json/player_name_confirm_ex_gem",
+    "ja": "にプレイヤー名を変更します。\n魔法石×{0}を消費しますが\n本当によろしいですか？",
+    "en": " will be your new player name.\nSpend {0} Magic Stones to confirm?"
+  },
+  {
+    "id": "ui/text.json/player_name_confirm_title",
+    "ja": "プレイヤー名変更確認",
+    "en": "Confirm Name Change"
+  },
+  {
+    "id": "ui/text.json/player_name_root_decide_size_title",
+    "ja": "変更する",
+    "en": "Change"
+  },
+  {
+    "id": "ui/text.json/player_name_root_ex_01",
+    "ja": "プレイヤー名を入力してください。",
+    "en": "Enter a player name."
+  },
+  {
+    "id": "ui/text.json/player_name_root_ex_02_home",
+    "ja": "※2回目以降のプレイヤー名変更には\n魔法石が必要です。\n※個人情報や公序良俗に反する内容は入力しないでください。",
+    "en": "After the first change, changing your name costs Magic Stones.\nAvoid personal information and offensive content."
+  },
+  {
+    "id": "ui/text.json/player_name_root_ex_02_title",
+    "ja": "※プレイヤー名は後から変更できます。\n※個人情報や公序良俗に反する内容は入力しないでください。",
+    "en": "You can change your name later.\nAvoid personal information and offensive content."
+  },
+  {
+    "id": "ui/text.json/player_name_root_title",
+    "ja": "プレイヤー名変更",
+    "en": "Change Player Name"
+  },
+  {
+    "id": "ui/text.json/player_name_root_title_title",
+    "ja": "消費",
+    "en": "Cost"
+  },
+  {
+    "id": "ui/text.json/present_box__ex",
+    "ja": "最大{0}個で、それ以上は非表示になります。\n古いものから表示しています。",
+    "en": "Only the oldest {0} gifts are shown."
+  },
+  {
+    "id": "ui/text.json/present_box__message_ok",
+    "ja": "{0}件のプレゼントを\n受け取りました。",
+    "en": "You claimed {0} gifts."
+  },
+  {
+    "id": "ui/text.json/present_box__message_over",
+    "ja": "{0}件のプレゼントを受け取りました。\n※一部のアイテムは\n受け取れませんでした。",
+    "en": "You claimed {0} gifts.\nSome items could not be claimed."
+  },
+  {
+    "id": "ui/text.json/present_box__none",
+    "ja": "受け取れるプレゼントがありません",
+    "en": "No gifts to claim."
+  },
+  {
+    "id": "ui/text.json/present_box__scroll_view_none",
+    "ja": "受取履歴がありません",
+    "en": "No claim history."
+  },
+  {
+    "id": "ui/text.json/present_box__tab_history",
+    "ja": "受け取り履歴",
+    "en": "Claim History"
+  },
+  {
+    "id": "ui/text.json/present_box__title_all",
+    "ja": "一括受取",
+    "en": "Claim All"
+  },
+  {
+    "id": "ui/text.json/present_box__title_done",
+    "ja": "プレゼントを受け取りました",
+    "en": "Gifts Claimed"
+  },
+  {
+    "id": "ui/text.json/present_box__title_filter",
+    "ja": "プレゼントBOX絞り込み",
+    "en": "Filter Gift Box"
+  },
+  {
+    "id": "ui/text.json/present_box__title_over",
+    "ja": "所持数オーバー",
+    "en": "Inventory Full"
+  },
+  {
+    "id": "ui/text.json/present_box__title_tab",
+    "ja": "タブ内受取",
+    "en": "Claim This Tab"
+  },
+  {
+    "id": "ui/text.json/present_box__untill_limit",
+    "ja": "受取期限まで",
+    "en": "Time Left to Claim"
+  },
+  {
+    "id": "ui/text.json/prize_description_adv_branch_key",
+    "ja": "選択肢を開放することができます。",
+    "en": "Unlocks a choice."
+  },
+  {
+    "id": "ui/text.json/prize_description_battle_card_piece",
+    "ja": "『{0}』\nを構成する因子の断片。\n一定数集めると、未所持の場合、\n「キャラクターのかけら交換所」で\n該当キャラを入手でき、所持している\n場合覚醒素材として使用できる。",
+    "en": "Fragments of the essence that makes up \"{0}\". Collect enough to redeem the character at the Character Shard Exchange. If you already own the character, use the shards to awaken them."
+  },
+  {
+    "id": "ui/text.json/prize_description_cp",
+    "ja": "不思議な力を秘めた美しい宝石",
+    "en": "Beautiful gems that hold a mysterious power."
+  },
+  {
+    "id": "ui/text.json/prize_description_gold",
+    "ja": "追憶郷に散らばっている硬貨\n強化に使用する",
+    "en": "Coins scattered throughout the Realm of Recollection. Used for enhancements."
+  },
+  {
+    "id": "ui/text.json/prize_description_st_adv",
+    "ja": "スバルの精神力\nストーリーをプレイすると消費される。",
+    "en": "Subaru's Spirit. Spent when you play the story."
+  },
+  {
+    "id": "ui/text.json/prize_description_st_arena",
+    "ja": "アリーナで対戦することが可能な\n特別な対戦権。\nアリーナをプレイすると消費される。",
+    "en": "A special entry that lets you fight in the Arena. Spent when you play Arena battles."
+  },
+  {
+    "id": "ui/text.json/prize_description_st_grand_arena",
+    "ja": "グランドアリーナで対戦することが可能な\n特別な対戦権。\nグランドアリーナをプレイすると消費される。",
+    "en": "A special entry that lets you fight in the Grand Arena. Spent when you play Grand Arena battles."
+  },
+  {
+    "id": "ui/text.json/prize_description_st_quest",
+    "ja": "スバルのスタミナ\nクエストをプレイすると消費される。",
+    "en": "Subaru's Stamina. Spent when you play quests."
+  },
+  {
+    "id": "ui/text.json/prize_name_battle_card_piece",
+    "ja": "『{0}』のかけら",
+    "en": "{0} Shards"
+  },
+  {
+    "id": "ui/text.json/prize_name_cp",
+    "ja": "魔法石",
+    "en": "Magic Stones"
+  },
+  {
+    "id": "ui/text.json/prize_name_gold",
+    "ja": "コイン",
+    "en": "Coins"
+  },
+  {
+    "id": "ui/text.json/prize_name_st_adv",
+    "ja": "精神力",
+    "en": "Spirit"
+  },
+  {
+    "id": "ui/text.json/prize_name_st_arena",
+    "ja": "アリーナ対戦権",
+    "en": "Arena Entry"
+  },
+  {
+    "id": "ui/text.json/prize_name_st_grand_arena",
+    "ja": "グランドアリーナ対戦権",
+    "en": "Grand Arena Entry"
+  },
+  {
+    "id": "ui/text.json/prize_name_st_quest",
+    "ja": "スタミナ",
+    "en": "Stamina"
+  },
+  {
+    "id": "ui/text.json/profile_body",
+    "ja": "体",
+    "en": " characters"
+  },
+  {
+    "id": "ui/text.json/profile_character_num",
+    "ja": "所持キャラクター数",
+    "en": "Characters Owned"
+  },
+  {
+    "id": "ui/text.json/profile_event_deck",
+    "ja": "イベント支援セット",
+    "en": "Event Support Team"
+  },
+  {
+    "id": "ui/text.json/profile_event_title",
+    "ja": "開催中イベント",
+    "en": "Current Events"
+  },
+  {
+    "id": "ui/text.json/profile_favorit_deck",
+    "ja": "お気に入り",
+    "en": "Favorites"
+  },
+  {
+    "id": "ui/text.json/profile_highest_rank_arena",
+    "ja": "アリーナ最高順位",
+    "en": "Best Arena Rank"
+  },
+  {
+    "id": "ui/text.json/profile_highest_rank_event",
+    "ja": "イベントランク最高順位",
+    "en": "Best Event Rank"
+  },
+  {
+    "id": "ui/text.json/profile_hyphen",
+    "ja": "-",
+    "en": "-"
+  },
+  {
+    "id": "ui/text.json/profile_next_rank_title",
+    "ja": "次のランクまで",
+    "en": "To Next Rank"
+  },
+  {
+    "id": "ui/text.json/profile_out_of_ranking",
+    "ja": "ランキング圏外",
+    "en": "Unranked"
+  },
+  {
+    "id": "ui/text.json/profile_percent",
+    "ja": "%",
+    "en": "%"
+  },
+  {
+    "id": "ui/text.json/profile_performance",
+    "ja": "実績",
+    "en": "Records"
+  },
+  {
+    "id": "ui/text.json/profile_player_name",
+    "ja": "プレイヤー名",
+    "en": "Player Name"
+  },
+  {
+    "id": "ui/text.json/profile_rank",
+    "ja": "位",
+    "en": " (rank)"
+  },
+  {
+    "id": "ui/text.json/profile_reset_warning_message",
+    "ja": "イベント支援セットを変更します。変更した場合、開催中イベントのいいねの数をリセットしますがよろしいですか？\n\n総計いいねの数は残ります。",
+    "en": "Changing your Event Support Team will reset likes for the current event. Your lifetime likes will be kept. Continue?"
+  },
+  {
+    "id": "ui/text.json/profile_reset_warning_title",
+    "ja": "イベント支援セット",
+    "en": "Event Support Team"
+  },
+  {
+    "id": "ui/text.json/profile_story_clear_score",
+    "ja": "ストーリークリア率",
+    "en": "Story Completion"
+  },
+  {
+    "id": "ui/text.json/profile_strength",
+    "ja": "キャラクター総戦力",
+    "en": "Total Character Power"
+  },
+  {
+    "id": "ui/text.json/profile_total",
+    "ja": "総計",
+    "en": "Total"
+  },
+  {
+    "id": "ui/text.json/quest_list_cell_condition",
+    "ja": "編成制限有り",
+    "en": "Party Restrictions Apply"
+  },
+  {
+    "id": "ui/text.json/quest_list_cell_lock_title",
+    "ja": "編成制限あり",
+    "en": "Party Restrictions Apply"
+  },
+  {
+    "id": "ui/text.json/quest_list_cell_play_remain",
+    "ja": "残プレイ回数",
+    "en": "Attempts Left"
+  },
+  {
+    "id": "ui/text.json/quest_list_detail_dialog_skip_condition",
+    "ja": "スキップ条件",
+    "en": "Skip Requirements"
+  },
+  {
+    "id": "ui/text.json/quest_list_detail_dialog_title",
+    "ja": "クエスト詳細",
+    "en": "Quest Details"
+  },
+  {
+    "id": "ui/text.json/quest_list_detail_dialog_title_arena",
+    "ja": "対戦相手詳細",
+    "en": "Opponent Details"
+  },
+  {
+    "id": "ui/text.json/quest_list_detail_reward_title",
+    "ja": "ドロップ報酬一覧",
+    "en": "Possible Drops"
+  },
+  {
+    "id": "ui/text.json/quest_list_detail_reward_title_arena",
+    "ja": "勝利報酬",
+    "en": "Victory Rewards"
+  },
+  {
+    "id": "ui/text.json/quest_list_detail_sortie_limit_title",
+    "ja": "編成制限",
+    "en": "Party Restrictions"
+  },
+  {
+    "id": "ui/text.json/quest_list_diffcell_01_title",
+    "ja": "詳細",
+    "en": "Details"
+  },
+  {
+    "id": "ui/text.json/quest_list_diffcell_bp",
+    "ja": "消費スタミナ",
+    "en": "Stamina Cost"
+  },
+  {
+    "id": "ui/text.json/quest_list_diffcell_difficulty_0",
+    "ja": "EASY",
+    "en": "EASY"
+  },
+  {
+    "id": "ui/text.json/quest_list_diffcell_difficulty_2",
+    "ja": "HARD",
+    "en": "HARD"
+  },
+  {
+    "id": "ui/text.json/quest_list_diffcell_lv",
+    "ja": "敵戦力",
+    "en": "Enemy Power"
+  },
+  {
+    "id": "ui/text.json/quest_list_event_difficulty_title",
+    "ja": "イベント難易度選択",
+    "en": "Select Event Difficulty"
+  },
+  {
+    "id": "ui/text.json/quest_list_labyrinth_layer",
+    "ja": "第{0}階層　{1}階",
+    "en": "Layer {0}, Floor {1}"
+  },
+  {
+    "id": "ui/text.json/quest_list_labyrinth_remain",
+    "ja": "残り",
+    "en": "Remaining"
+  },
+  {
+    "id": "ui/text.json/quest_list_labyrinth_ticket",
+    "ja": "迷宮挑戦権",
+    "en": "Labyrinth Entry"
+  },
+  {
+    "id": "ui/text.json/quest_list_labyrinth_title",
+    "ja": "踏破状況",
+    "en": "Exploration Progress"
+  },
+  {
+    "id": "ui/text.json/quest_list_play_count_zero",
+    "ja": "本日のプレイ回数上限を超えています",
+    "en": "You have used all of today's attempts."
+  },
+  {
+    "id": "ui/text.json/quest_list_reset_remain",
+    "ja": "リセットまで",
+    "en": "Until Reset"
+  },
+  {
+    "id": "ui/text.json/quest_list_root_title_dungeon",
+    "ja": "記憶の深淵",
+    "en": "Abyss of Memory"
+  },
+  {
+    "id": "ui/text.json/quest_list_root_title_ordeal",
+    "ja": "試練の領域",
+    "en": "Realm of Trials"
+  },
+  {
+    "id": "ui/text.json/quest_list_root_title_quest",
+    "ja": "クエスト",
+    "en": "Quests"
+  },
+  {
+    "id": "ui/text.json/quest_list_root_title_weekday",
+    "ja": "育成ダンジョン",
+    "en": "Training Dungeons"
+  },
+  {
+    "id": "ui/text.json/quest_list_tower_boost_bonus_character",
+    "ja": "塔特効なし",
+    "en": "No Tower Bonus"
+  },
+  {
+    "id": "ui/text.json/quest_list_tower_boost_next",
+    "ja": "次週",
+    "en": "Next Week"
+  },
+  {
+    "id": "ui/text.json/quest_list_tower_boost_organizable_character",
+    "ja": "編成制限なし",
+    "en": "No Party Restrictions"
+  },
+  {
+    "id": "ui/text.json/quest_list_tower_boost_prev",
+    "ja": "先週",
+    "en": "Last Week"
+  },
+  {
+    "id": "ui/text.json/random_exchange__common_sub_01_size_title",
+    "ja": "全ステップ当たり一覧",
+    "en": "Prizes for All Steps"
+  },
+  {
+    "id": "ui/text.json/random_exchange__draw_title",
+    "ja": "{0}回引く",
+    "en": "Draw {0}"
+  },
+  {
+    "id": "ui/text.json/random_exchange__item_list",
+    "ja": "アイテム一覧",
+    "en": "Item List"
+  },
+  {
+    "id": "ui/text.json/random_exchange__limit_title",
+    "ja": "交換期間",
+    "en": "Exchange Period"
+  },
+  {
+    "id": "ui/text.json/random_exchange__possession",
+    "ja": "所持",
+    "en": "Owned"
+  },
+  {
+    "id": "ui/text.json/random_exchange__remaining_item",
+    "ja": "残りアイテム数",
+    "en": "Items Remaining"
+  },
+  {
+    "id": "ui/text.json/random_exchange__size_title",
+    "ja": "次ステップへ",
+    "en": "Next Step"
+  },
+  {
+    "id": "ui/text.json/random_exchange__step",
+    "ja": "現在のステップ",
+    "en": "Current Step"
+  },
+  {
+    "id": "ui/text.json/random_exchange__title",
+    "ja": "ランダム交換",
+    "en": "Random Exchange"
+  },
+  {
+    "id": "ui/text.json/random_exchange_cell__remaining",
+    "ja": "残り",
+    "en": "Remaining"
+  },
+  {
+    "id": "ui/text.json/random_exchange_change__ex",
+    "ja": "<color=#FC4D83>当たりをまだ獲得できていません。\n<color=#51505A>戻る事はできませんが、\n本当にステップを変更しますか？",
+    "en": "<color=#FC4D83>You haven't won the prize yet.\n<color=#51505A>You can't go back once you move to the next step. Continue?"
+  },
+  {
+    "id": "ui/text.json/random_exchange_change__ex_common",
+    "ja": "戻る事はできませんが、\n本当にステップを変更しますか？",
+    "en": "You can't go back once you move to the next step. Continue?"
+  },
+  {
+    "id": "ui/text.json/random_exchange_change__step_title",
+    "ja": "現在のステップの当たり",
+    "en": "Current Step Prize"
+  },
+  {
+    "id": "ui/text.json/random_exchange_change__title",
+    "ja": "ステップ変更確認",
+    "en": "Confirm Step Change"
+  },
+  {
+    "id": "ui/text.json/random_exchange_change__title_common",
+    "ja": "ステップ変更確認",
+    "en": "Confirm Step Change"
+  },
+  {
+    "id": "ui/text.json/random_exchange_change_message",
+    "ja": "次のステップに移行しました",
+    "en": "Advanced to the next step."
+  },
+  {
+    "id": "ui/text.json/random_exchange_draw_all_list_cell_title",
+    "ja": "{0}回目",
+    "en": "Draw {0}"
+  },
+  {
+    "id": "ui/text.json/random_exchange_draw_all_list_notice",
+    "ja": "アイテムは直接付与されます。\n記憶結晶とキャラはプレゼントボックスに送られます。",
+    "en": "Items are added to your inventory.\nMemory Crystals and characters are sent to your Gift Box."
+  },
+  {
+    "id": "ui/text.json/random_exchange_draw_all_list_title",
+    "ja": "入手したアイテム",
+    "en": "Items Received"
+  },
+  {
+    "id": "ui/text.json/random_exchange_list__cell_num",
+    "ja": "×{0}",
+    "en": "×{0}"
+  },
+  {
+    "id": "ui/text.json/random_exchange_list__cell_title",
+    "ja": "ステップ{0}",
+    "en": "Step {0}"
+  },
+  {
+    "id": "ui/text.json/random_exchange_open__remaining",
+    "ja": "残りアイテム",
+    "en": "Items Remaining"
+  },
+  {
+    "id": "ui/text.json/random_exchange_open__title",
+    "ja": "交換結果",
+    "en": "Exchange Results"
+  },
+  {
+    "id": "ui/text.json/random_exchange_open_ex",
+    "ja": "アイテムは直接付与されます。 \n記憶結晶とキャラはプレゼントボックスに送られます。",
+    "en": "Items are added to your inventory.\nMemory Crystals and characters are sent to your Gift Box."
+  },
+  {
+    "id": "ui/text.json/support_card_grow_alert_awake",
+    "ja": "覚醒されたカードが\n選択されています。\n",
+    "en": "An awakened card is selected.\n"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_alert_exp",
+    "ja": "取得可能量以上の経験値を\n付与します。\n",
+    "en": "Some XP will exceed the maximum.\n"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_alert_ok",
+    "ja": "よろしいですか?",
+    "en": "Continue?"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_alert_party",
+    "ja": "パーティにセットされている記憶結晶が含まれています。\n",
+    "en": "A Memory Crystal assigned to a party is selected.\n"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_alert_rarity",
+    "ja": "★★★のカードが選択されています。\n",
+    "en": "A 3-star card is selected.\n"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_confirm_ex",
+    "ja": "こちらの内容で強化しますか？",
+    "en": "Enhance with these materials?"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_confirm_subtitle",
+    "ja": "消費アイテム",
+    "en": "Items Spent"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_confirm_title",
+    "ja": "強化確認",
+    "en": "Confirm Enhancement"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_root_tab_no_event",
+    "ja": "ボーナス効果一覧",
+    "en": "Bonus Effects"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_root_tab_normal",
+    "ja": "通常",
+    "en": "Standard"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_selectdialog_common_purple_01_size_title",
+    "ja": "強化する",
+    "en": "Enhance"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_selectdialog_tab_resource",
+    "ja": "強化素材",
+    "en": "Enhancement Materials"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_selectdialog_tab_resource_awake",
+    "ja": "覚醒素材",
+    "en": "Awakening Materials"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_selectdialog_tab_support_card",
+    "ja": "記憶結晶",
+    "en": "Memory Crystals"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_selectdialog_title",
+    "ja": "強化素材選択",
+    "en": "Select Enhancement Materials"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_statusupcell_title_nomal",
+    "ja": "ボーナス効果{0}",
+    "en": "Bonus Effect {0}"
+  },
+  {
+    "id": "ui/text.json/support_card_grow_statusupcell_title_title",
+    "ja": "覚醒段階{0}で開放",
+    "en": "Unlocks at Awakening Stage {0}"
+  }
+]

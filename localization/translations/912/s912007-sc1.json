@@ -1,0 +1,782 @@
+[
+  {
+    "id": "section/912007/line/1/msg_text",
+    "ja": "――各々の思惑が交錯し、戦場と呼ぶのも憚\nられるこの場所はナツキ・スバルの追憶郷、『亜人戦争』の縮図の如きロボス高地。",
+    "en": "With so many agendas at play, can this re-creation of the Lobos Highlands still be called a battlefield?"
+  },
+  {
+    "id": "section/912007/line/10/msg_character",
+    "ja": "ライラ",
+    "en": "Lyra"
+  },
+  {
+    "id": "section/912007/line/10/msg_text",
+    "ja": "これはそのための茶番でしょう？\nあなたたちの思惑に大人しく乗ってあげるわ",
+    "en": "Isn't that the point of this whole farce? I'll go along with what you've all planned for me."
+  },
+  {
+    "id": "section/912007/line/11/msg_character",
+    "ja": "ライラ",
+    "en": "Lyra"
+  },
+  {
+    "id": "section/912007/line/11/msg_text",
+    "ja": "でも、おかしな期待はしないでちょうだい。\n私とシオンは水と油みたいなものよ",
+    "en": "But don't get strange ideas about how it'll turn out. Shion and I are like oil and water."
+  },
+  {
+    "id": "section/912007/line/12/msg_character",
+    "ja": "ライラ",
+    "en": "Lyra"
+  },
+  {
+    "id": "section/912007/line/12/msg_text",
+    "ja": "今さら仲良く手を取り合うことなんて\nあり得ないわ",
+    "en": "We're not going to start holding hands and getting along now."
+  },
+  {
+    "id": "section/912007/line/13/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/13/msg_text",
+    "ja": "まぁ、仲良くしろとは言わねぇよ。\n抱えてるもやもやを全部吐き出すのも\n難しいだろうな",
+    "en": "Well, I'm not telling you to get along. I doubt you could spill everything that's bothering you in one go, either."
+  },
+  {
+    "id": "section/912007/line/14/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/14/msg_text",
+    "ja": "けど、仮に状況が悪くなったとしても、\n今ならまだ解決策を考えられる余裕がある",
+    "en": "But even if things get worse, at least we've got time right now to think of a way forward."
+  },
+  {
+    "id": "section/912007/line/15/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/15/msg_text",
+    "ja": "前に俺に言ったみたいに、\nお前は自分に正直でいることを大事にしろよ？",
+    "en": "You told me before you wanted to be honest with yourself. Hold on to that, all right?"
+  },
+  {
+    "id": "section/912007/line/16/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/16/msg_text",
+    "ja": "それを全部否定するほど\n俺たちの頭は固くないし、\nそこそこの妥協点は見付けられるさ",
+    "en": "We're not so stubborn we'd shut down everything you have to say. We can find some kind of middle ground."
+  },
+  {
+    "id": "section/912007/line/16833/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/16833/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/912007/line/17/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/17/msg_text",
+    "ja": "――そのために、\nナツキ・スバルの足止め役は買って出てやる",
+    "en": "...And to give you the chance, I'll hold Subaru Natsuki back."
+  },
+  {
+    "id": "section/912007/line/18/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/18/msg_text",
+    "ja": "なんか、昔に戻ったみたいで、\nちょっとぞっとしねぇけどな",
+    "en": "It feels like going back to the old days. Makes my skin crawl a little."
+  },
+  {
+    "id": "section/912007/line/19/msg_character",
+    "ja": "ライラ",
+    "en": "Lyra"
+  },
+  {
+    "id": "section/912007/line/19/msg_text",
+    "ja": "ふふ……お望みなら、\nこれからもこき使ってあげるわよ",
+    "en": "Hehe. If you'd like, I can keep putting you to work."
+  },
+  {
+    "id": "section/912007/line/2/msg_text",
+    "ja": "スバルの記憶に潜む可能性に引き寄せられて\n捕虜の道を選んだティセラの、コントローラ\nーを握りしめる手は熱い。",
+    "en": "Drawn to the possibilities in Subaru's memories, Tisera surrenders. Her hands are warm on the controller."
+  },
+  {
+    "id": "section/912007/line/20/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/20/msg_text",
+    "ja": "――バカ言え",
+    "en": "...Don't be ridiculous."
+  },
+  {
+    "id": "section/912007/line/21/msg_text",
+    "ja": "――ロボス高地の戦場（追憶郷）・？",
+    "en": "The battlefield in the Lobos Highlands (Realm of Recollection), time unknown."
+  },
+  {
+    "id": "section/912007/line/22/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912007/line/22/msg_text",
+    "ja": "アルコルさん――",
+    "en": "Alcor..."
+  },
+  {
+    "id": "section/912007/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/23/msg_text",
+    "ja": "お前一人か？\nライラはこの先だな？",
+    "en": "You're alone? Lyra's up ahead, isn't she?"
+  },
+  {
+    "id": "section/912007/line/24/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/24/msg_text",
+    "ja": "ああ……あいつの元にいきたければ\n俺を倒していけ",
+    "en": "Yes... If you want to get to her, you'll have to go through me."
+  },
+  {
+    "id": "section/912007/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/25/msg_text",
+    "ja": "アルコルの野郎……本気だな",
+    "en": "Damn it, Alcor... He's serious."
+  },
+  {
+    "id": "section/912007/line/26/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912007/line/26/msg_text",
+    "ja": "そ、そうなんですか……？",
+    "en": "Are you s-sure...?"
+  },
+  {
+    "id": "section/912007/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/27/msg_text",
+    "ja": "ああ……よほど思い詰めてなきゃ、\nナチュラルにあんな台詞を吐いた途端に\n恥ずかしくて赤面するだろ",
+    "en": "Yeah. Unless something was really eating at him, he'd be red in the face the second he said a line like that out loud."
+  },
+  {
+    "id": "section/912007/line/28/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912007/line/28/msg_text",
+    "ja": "なるほど……！",
+    "en": "I see...!"
+  },
+  {
+    "id": "section/912007/line/29/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/29/msg_text",
+    "ja": "――黙れ！\nそれよりもティセラはどうした？",
+    "en": "...Shut up! Anyway, what happened to Tisera?"
+  },
+  {
+    "id": "section/912007/line/3/msg_text",
+    "ja": "――ロボス高地の頂上砦（追憶郷）・昼",
+    "en": "The summit fortress in the Lobos Highlands (Realm of Recollection), daytime."
+  },
+  {
+    "id": "section/912007/line/30/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/30/msg_text",
+    "ja": "あいつを実力で止めるのは、\n不可能なはずだ",
+    "en": "You couldn't have stopped her by force."
+  },
+  {
+    "id": "section/912007/line/31/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/31/msg_text",
+    "ja": "だとしたら、あいつが「飽きた」という\nことだが、満足するまでには\nもう少し時間がかかるだろう――",
+    "en": "That would mean she got “bored,” but it should have taken longer to satisfy her..."
+  },
+  {
+    "id": "section/912007/line/32/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912007/line/32/msg_text",
+    "ja": "十一連鎖、いけた……！",
+    "en": "Eleven-chain. I did it...!"
+  },
+  {
+    "id": "section/912007/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/33/msg_text",
+    "ja": "おお、早いな！",
+    "en": "Oh, that was quick!"
+  },
+  {
+    "id": "section/912007/line/34/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/34/msg_text",
+    "ja": "――ティセラさんッ！？",
+    "en": "...Miss Tisera?!"
+  },
+  {
+    "id": "section/912007/line/35/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912007/line/35/msg_text",
+    "ja": "戦線を託されたのにすまん。\nゲーム機の可能性に抗えなかった",
+    "en": "Sorry. You entrusted the front line to me, but I couldn't resist the possibilities of the game console."
+  },
+  {
+    "id": "section/912007/line/36/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/36/msg_text",
+    "ja": "き、貴様……ナツキ・スバルぅッ！\n嫌がるティセラの目の前に\nゲーム機をちらつかせて、無理矢理……！",
+    "en": "Y-you... Subaru Natsuki!! You dangled a console in front of poor Tisera against her will and forced her to..."
+  },
+  {
+    "id": "section/912007/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/37/msg_text",
+    "ja": "嫌がってもなかったし、\n無理矢理の要素もねぇよ！",
+    "en": "She wasn't unwilling, and I didn't force anything on her!"
+  },
+  {
+    "id": "section/912007/line/38/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912007/line/38/msg_text",
+    "ja": "あたしは、自らの意思で\nナツキ・スバルの軍門に降ってしまった",
+    "en": "I surrendered to Subaru Natsuki's forces of my own free will."
+  },
+  {
+    "id": "section/912007/line/39/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/39/msg_text",
+    "ja": "ぐぁぁああああっっ！！",
+    "en": "GWAAAAAAAAH!!"
+  },
+  {
+    "id": "section/912007/line/4/msg_character",
+    "ja": "ライラ",
+    "en": "Lyra"
+  },
+  {
+    "id": "section/912007/line/4/msg_text",
+    "ja": "シオンが、近付いてくるわね",
+    "en": "Shion's coming closer."
+  },
+  {
+    "id": "section/912007/line/40/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912007/line/40/msg_text",
+    "ja": "ティセラさんの一言で\nアルコルさんが大ダメージを！？",
+    "en": "Has a single sentence from Tisera done massive damage to Alcor?!"
+  },
+  {
+    "id": "section/912007/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/41/msg_text",
+    "ja": "追憶郷でメンタル攻撃って\nヤバいんじゃなかったっけ！？",
+    "en": "Didn't somebody say psychological attacks were bad news in the Realm?!"
+  },
+  {
+    "id": "section/912007/line/42/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912007/line/42/msg_text",
+    "ja": "は、はい……今のティセラさんの一言で\nアルコルさんの足腰が立たなくなっている\nのを見ていただければわかる通りです！",
+    "en": "Y-yes... As you can see from the fact that a single remark from Tisera has left Alcor unable to stand!"
+  },
+  {
+    "id": "section/912007/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/43/msg_text",
+    "ja": "ちょっとショック受けすぎだろ……",
+    "en": "He's a little too shocked, if you ask me..."
+  },
+  {
+    "id": "section/912007/line/44/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912007/line/44/msg_text",
+    "ja": "なんていうか、\nもう勝負ついちゃった感じですかね……？",
+    "en": "Uh, does it feel to you like this is over already...?"
+  },
+  {
+    "id": "section/912007/line/45/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/45/msg_text",
+    "ja": "いや、まだだ……！\n俺は、こんなところでは倒れない！",
+    "en": "No, not yet...! I will not fall in a place like this!"
+  },
+  {
+    "id": "section/912007/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/46/msg_text",
+    "ja": "な、アルコル……！",
+    "en": "Wh... Alcor...!"
+  },
+  {
+    "id": "section/912007/line/47/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/47/msg_text",
+    "ja": "ティセラ、ゲームをするなら\nもっと画面から顔を離せ！\n目が悪くなっても知らないからな！",
+    "en": "Tisera, if you're going to play games, get your face farther away from the screen! Don't blame me when you ruin your eyes!"
+  },
+  {
+    "id": "section/912007/line/48/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912007/line/48/msg_text",
+    "ja": "あのパワーは、どこから\n出てくるんでしょうか……？",
+    "en": "Where does he draw that kind of power from...?"
+  },
+  {
+    "id": "section/912007/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/49/msg_text",
+    "ja": "と、とにかく……迎撃するぞ",
+    "en": "A-anyway... Here he comes!"
+  },
+  {
+    "id": "section/912007/line/5/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/5/msg_text",
+    "ja": "わかるのか？",
+    "en": "You can tell?"
+  },
+  {
+    "id": "section/912007/line/50/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/50/msg_text",
+    "ja": "――シャマァァクッ！",
+    "en": "...SHAMAAAK!"
+  },
+  {
+    "id": "section/912007/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/51/msg_text",
+    "ja": "クソ！　俺のいざというときの切り札を、\nすっかり自分の持ち技にしてやがる……！",
+    "en": "Damn it! He's gone and made my last-resort trump card his own special move...!"
+  },
+  {
+    "id": "section/912007/line/52/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912007/line/52/msg_text",
+    "ja": "スバルさんのシャマクよりも\n再現者のやつの方が大概強力ですからね",
+    "en": "A re-creation's Shamak is generally stronger than yours, after all."
+  },
+  {
+    "id": "section/912007/line/53/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912007/line/53/msg_text",
+    "ja": "ていうか、アルコルさんのシャマクでも\nティセラさんには\n効かないのではないでしょうか？",
+    "en": "And while we're at it, I don't think even Alcor's Shamak would work on Tisera."
+  },
+  {
+    "id": "section/912007/line/54/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912007/line/54/msg_text",
+    "ja": "この程度のシャマクでは、\nやめる理由にはならない",
+    "en": "Shamak on this level isn't a reason to stop playing."
+  },
+  {
+    "id": "section/912007/line/55/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912007/line/55/msg_text",
+    "ja": "――やっぱり",
+    "en": "...Just as I thought."
+  },
+  {
+    "id": "section/912007/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/56/msg_text",
+    "ja": "暗い中でもゲームを続けて、\n余計に目が悪くなるんじゃないか？",
+    "en": "Playing in the dark will make her eyesight worse, won't it?"
+  },
+  {
+    "id": "section/912007/line/57/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/57/msg_text",
+    "ja": "やかましい！　とにかく俺はお前たちを倒し\nティセラにゲームは一日一時間までだと\n教え諭す！",
+    "en": "Shut it! I'm going to defeat you and teach Tisera she gets one hour of games per day, max!"
+  },
+  {
+    "id": "section/912007/line/58/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912007/line/58/msg_text",
+    "ja": "――それはできない相談",
+    "en": "...Out of the question."
+  },
+  {
+    "id": "section/912007/line/59/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/59/msg_text",
+    "ja": "せめてゲーム画面から顔を上げろ。\nそもそもこの遊びはお前が始めたことだろ！",
+    "en": "At least look up from the screen. You're the one who started this game in the first place!"
+  },
+  {
+    "id": "section/912007/line/6/msg_character",
+    "ja": "ライラ",
+    "en": "Lyra"
+  },
+  {
+    "id": "section/912007/line/6/msg_text",
+    "ja": "これでも夢幻術師よ。同じ追憶郷にいる\n自分のマナは感じ取れるわ",
+    "en": "I am a dream mage, you know. I can sense my own mana when it's in the same Realm."
+  },
+  {
+    "id": "section/912007/line/60/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912007/line/60/msg_text",
+    "ja": "戦争飽きた",
+    "en": "I'm bored of war."
+  },
+  {
+    "id": "section/912007/line/61/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912007/line/61/msg_text",
+    "ja": "私たちはいったい、\n何を見せられているんでしょうか……？",
+    "en": "What exactly are we being made to watch here...?"
+  },
+  {
+    "id": "section/912007/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/62/msg_text",
+    "ja": "ああ……アルコルも、\nなんだってあんなムキになって……",
+    "en": "Yeah... Why's Alcor getting so worked up about...?"
+  },
+  {
+    "id": "section/912007/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/63/msg_text",
+    "ja": "――あ、そうか",
+    "en": "...Oh, I get it."
+  },
+  {
+    "id": "section/912007/line/64/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912007/line/64/msg_text",
+    "ja": "何か気付いたんですか、スバルさん",
+    "en": "Did you realize something, Subaru?"
+  },
+  {
+    "id": "section/912007/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/65/msg_text",
+    "ja": "ああ、ようやくわかった。\n――大変だシオン！　アルコルの相手は\n俺とティセラに任せて先にいけ！",
+    "en": "Yeah, I finally get it. ...Shion, this is bad! Leave Alcor to me and Tisera and go on ahead!"
+  },
+  {
+    "id": "section/912007/line/66/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912007/line/66/msg_text",
+    "ja": "アルコルさんの目的は時間稼ぎ……？\nだったら、ズバーンッと倒して、\n三人でいくべきでは……？",
+    "en": "Is Alcor trying to buy time? Shouldn't we knock him out in one big wham and all go together...?"
+  },
+  {
+    "id": "section/912007/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/67/msg_text",
+    "ja": "いや、そういうもっともなマジレスは\nいらねぇから！　さっき話したろ。\nこの先には誰がいるんだよ",
+    "en": "I don't need a perfectly reasonable, serious answer! We talked about this earlier. Who's up ahead?"
+  },
+  {
+    "id": "section/912007/line/68/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912007/line/68/msg_text",
+    "ja": "ああ、なるほど！",
+    "en": "Oh, I see!"
+  },
+  {
+    "id": "section/912007/line/69/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912007/line/69/msg_text",
+    "ja": "――わかりました、スバルさん！\nここはお任せしますが絶対に死んだり\nしないで、えーっと、えっと……",
+    "en": "...Understood, Subaru! I'll leave this to you, but you absolutely mustn't die, or, um, let's see..."
+  },
+  {
+    "id": "section/912007/line/7/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/7/msg_text",
+    "ja": "しかし、だとすればティセラは敗れたのか\n……まさか、こんなにも早く",
+    "en": "Then Tisera lost...? I didn't think it would happen this soon."
+  },
+  {
+    "id": "section/912007/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/70/msg_text",
+    "ja": "テンプレにテンプレで返す努力はいいから！",
+    "en": "You don't have to work that hard to answer one cliché with another!"
+  },
+  {
+    "id": "section/912007/line/70007/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/70007/msg_text",
+    "ja": "――っ！？",
+    "en": "...?!"
+  },
+  {
+    "id": "section/912007/line/71/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912007/line/71/msg_text",
+    "ja": "わ、わかりました！\nとりあえず、ありがとうございます！",
+    "en": "U-understood! Thank you, anyway!"
+  },
+  {
+    "id": "section/912007/line/72/msg_text",
+    "ja": "シオンは走り出し、アルコルの横を\n駆け抜けて頂上砦へと走っていく。",
+    "en": "Shion raced past Alcor and headed for the summit fortress."
+  },
+  {
+    "id": "section/912007/line/73/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912007/line/73/msg_text",
+    "ja": "――そこは、「させるか！」って\nアルコルが言って、\nシオンの足止めをしようとしたところを、",
+    "en": "...Is this where Alcor's supposed to say “Not so fast!” and try to stop Shion..."
+  },
+  {
+    "id": "section/912007/line/74/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912007/line/74/msg_text",
+    "ja": "ナツキ・スバルが\n身を挺して庇うのがテンプレ？",
+    "en": "...and Subaru is supposed to put himself in harm's way to protect her?"
+  },
+  {
+    "id": "section/912007/line/75/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/75/msg_text",
+    "ja": "模範解答だが、\nそこまでやる気力はさすがになかった",
+    "en": "That's the textbook version. I just couldn't bring myself to go that far."
+  },
+  {
+    "id": "section/912007/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912007/line/76/msg_text",
+    "ja": "――なぁ。\n本当にこれって、やる意味あるのか？",
+    "en": "...Hey. Is there really a point to this whole thing?"
+  },
+  {
+    "id": "section/912007/line/77/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/77/msg_text",
+    "ja": "俺に聞くな",
+    "en": "Don't ask me."
+  },
+  {
+    "id": "section/912007/line/8/msg_character",
+    "ja": "ライラ",
+    "en": "Lyra"
+  },
+  {
+    "id": "section/912007/line/8/msg_text",
+    "ja": "ナツキ・スバルの足止めは任せるわ。\nシオンだけこっちに寄越して",
+    "en": "I'll leave Subaru Natsuki to you. Send Shion on ahead alone."
+  },
+  {
+    "id": "section/912007/line/9/msg_character",
+    "ja": "アルコル",
+    "en": "Alcor"
+  },
+  {
+    "id": "section/912007/line/9/msg_text",
+    "ja": "ようやく、シオンと向き合う気になったか",
+    "en": "So you've finally decided to face Shion."
+  },
+  {
+    "id": "section/912007/name",
+    "ja": "第八節　8-20　第一次追憶郷大戦2～怒りのアルコル～",
+    "en": "Section 8 · 8-20 · The First Great Realm of Recollection War 2: Alcor's Fury"
+  },
+  {
+    "id": "section/912007/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/912007/summary",
+    "ja": "第八節　8-20　第一次追憶郷大戦2～怒りのアルコル～",
+    "en": "Section 8 · 8-20 · The First Great Realm of Recollection War 2: Alcor's Fury"
+  }
+]

@@ -1,0 +1,792 @@
+[
+  {
+    "id": "section/1002/line/100/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/100/msg_text",
+    "ja": "突然邪魔して悪いわね。\n少し、話を聞かせてもらえるかしら？",
+    "en": "Forgive the intrusion. Might we have a word with you?"
+  },
+  {
+    "id": "section/1002/line/101/msg_text",
+    "ja": "――盗品蔵・昼",
+    "en": "The Loot House — Day"
+  },
+  {
+    "id": "section/1002/line/102/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/102/msg_text",
+    "ja": "突然訪ねてきて、強引に上がり込むとは、\nこれでつまらん用事ならひどいぞい",
+    "en": "Turning up out of the blue, then barging right in… This had better be good."
+  },
+  {
+    "id": "section/1002/line/103/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/103/msg_text",
+    "ja": "あ、ああ……悪い。\nその、まだちょっと混乱してて",
+    "en": "Y-yeah… Sorry. I’m still a little confused, is all."
+  },
+  {
+    "id": "section/1002/line/104/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/104/msg_text",
+    "ja": "やれやれ、お前さんじゃ話にならんな。\nそっちの娘っ子はどうじゃ？",
+    "en": "Good grief, there’s no getting sense out of you. How about you, lass?"
+  },
+  {
+    "id": "section/1002/line/105/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/105/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1002/line/106/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/106/msg_text",
+    "ja": "なんじゃ、お前さんはお前さんで、\n儂の面に何かついておるか？",
+    "en": "What’s the matter with you now? Have I got something on my face?"
+  },
+  {
+    "id": "section/1002/line/107/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/107/msg_text",
+    "ja": "――。いいえ、気にしないで。\n大したことじゃないわ。それより……",
+    "en": "…No. Never mind. It’s nothing of consequence. More importantly…"
+  },
+  {
+    "id": "section/1002/line/108/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/108/msg_text",
+    "ja": "バルス、話を続けなさい。\nわざわざこんなところまできた理由を",
+    "en": "Barusu, do go on. Explain why you came all this way."
+  },
+  {
+    "id": "section/1002/line/108/option/0/msg_quote",
+    "ja": "……その前に、馬鹿げた話なんだが、\n爺さん……最近、死んだことないか？",
+    "en": "…Before that, this is gonna sound crazy, but… have you died recently, old man?"
+  },
+  {
+    "id": "section/1002/line/108/option/0/msg_quote_subject",
+    "ja": "本人の話",
+    "en": "Ask about him"
+  },
+  {
+    "id": "section/1002/line/108/option/1/msg_quote",
+    "ja": "そう、だな。ええと……爺さん、\nここで銀髪の女の子を見なかったか？",
+    "en": "Right. Um… Old man, have you seen a silver-haired girl here?"
+  },
+  {
+    "id": "section/1002/line/108/option/1/msg_quote_subject",
+    "ja": "女の子の話",
+    "en": "Ask about the girl"
+  },
+  {
+    "id": "section/1002/line/109/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/109/msg_text",
+    "ja": "ぶはははははは！　何かと思えば\n確かに死にかけのジジイなのは認めるが、\n生憎と死んだ経験はまだないぞ",
+    "en": "Bwahahahaha! And here I wondered what you’d ask! I’ll grant you I’m an old man with one foot in the grave, but I’m afraid I’ve never actually died."
+  },
+  {
+    "id": "section/1002/line/110/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/110/msg_text",
+    "ja": "（……どういう、ことなんだ？\n　じゃあ、あれもこれも、全部夢？\n　俺が見たもの全部、間違いだった……？）",
+    "en": "(…What does this mean? Then was it all a dream? Was I wrong about everything I saw…?)"
+  },
+  {
+    "id": "section/1002/line/111/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/111/msg_text",
+    "ja": "だったら、何がどうしてどうなって、\n俺はこんなところにいるんだよ……",
+    "en": "Then just what happened, and how the hell did I end up in a place like this…?"
+  },
+  {
+    "id": "section/1002/line/112/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/112/msg_text",
+    "ja": "バルス、当てが外れたようだけど、\n結局、ラムたちの探し人はどうなるの？",
+    "en": "Barusu, your expectations appear to have fallen through. What does this mean for the person we’re looking for?"
+  },
+  {
+    "id": "section/1002/line/113/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/113/msg_text",
+    "ja": "ここへくるの？　それともこないの？",
+    "en": "Is she coming here, or isn’t she?"
+  },
+  {
+    "id": "section/1002/line/114/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/114/msg_text",
+    "ja": "ち、ちょっと待ってくれ。\nそうだ、落ち着いて冷静に……",
+    "en": "H-hang on. Right. Calm down. Think…"
+  },
+  {
+    "id": "section/1002/line/115/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/115/msg_text",
+    "ja": "爺さん！　だったら、徽章はどうだ？\n宝石の嵌め込まれた徽章ってのに\n見覚えはないか？",
+    "en": "Old man! What about the insignia, then? Have you seen an insignia with a jewel set in it?"
+  },
+  {
+    "id": "section/1002/line/116/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/116/msg_text",
+    "ja": "――徽章",
+    "en": "…An insignia."
+  },
+  {
+    "id": "section/1002/line/117/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/117/msg_text",
+    "ja": "さっきから質問ばっかりじゃな。\nそれに宝石の入った徽章じゃと？\nそんな大層なもん、置いておらんぞ",
+    "en": "Nothing but questions out of you. An insignia set with a jewel, now? I haven’t got anything that grand lying around."
+  },
+  {
+    "id": "section/1002/line/118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/118/msg_text",
+    "ja": "そんな……",
+    "en": "No way…"
+  },
+  {
+    "id": "section/1002/line/119/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/119/msg_text",
+    "ja": "……情けない面しおって。\nあー、そうじゃな。徽章に見覚えはない",
+    "en": "…What a sorry face you’re making. Ah, well. I haven’t seen the insignia."
+  },
+  {
+    "id": "section/1002/line/120/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/120/msg_text",
+    "ja": "じゃが、このあと\n知人が上物を持ち込む約束でな。\nひょっとすると、関係あるかもしれん",
+    "en": "But someone I know is bringing me something good later on. Could be there’s a connection."
+  },
+  {
+    "id": "section/1002/line/122/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/122/msg_text",
+    "ja": "――っ！\nそれ、持ち込むのはフェルトって子か？",
+    "en": "—! Is the person bringing it in a girl called Felt?"
+  },
+  {
+    "id": "section/1002/line/123/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/123/msg_text",
+    "ja": "なんじゃ。やっぱり、\nフェルトの持ち込む品物が目当てか",
+    "en": "What do you know. So you ARE after what Felt’s bringing."
+  },
+  {
+    "id": "section/1002/line/124/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/124/msg_text",
+    "ja": "徽章は、ある。\nここに持ち込まれるのか……！",
+    "en": "The insignia exists. And she’s bringing it here…!"
+  },
+  {
+    "id": "section/1002/line/125/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/125/msg_text",
+    "ja": "盛り上がっておるところ悪いが\nお前さんがそれを買い取れるかどうか、\nそれはまた別の話じゃぞ",
+    "en": "Sorry to dampen your enthusiasm, lad, but whether you can afford to buy it is another matter."
+  },
+  {
+    "id": "section/1002/line/126/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/126/msg_text",
+    "ja": "ああ、わかってる。\nけど、交渉の機会はもらいたいんだ。\nそれぐらいはやってみてもいいだろ？",
+    "en": "Yeah, I get that. I’d still like a chance to negotiate. No harm in at least letting me try, right?"
+  },
+  {
+    "id": "section/1002/line/127/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/127/msg_text",
+    "ja": "ふむ…",
+    "en": "Hmm…"
+  },
+  {
+    "id": "section/1002/line/128/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/128/msg_text",
+    "ja": "待ちなさい、バルス",
+    "en": "Hold it, Barusu."
+  },
+  {
+    "id": "section/1002/line/129/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/129/msg_text",
+    "ja": "ラム？",
+    "en": "Ram?"
+  },
+  {
+    "id": "section/1002/line/130/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/130/msg_text",
+    "ja": "勝手に話を進めているけど、\nさっきからどういうことなの？",
+    "en": "You’ve been conducting this conversation all by yourself. What exactly is going on?"
+  },
+  {
+    "id": "section/1002/line/131/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/131/msg_text",
+    "ja": "バルスの言っている徽章\nそれがもしもラムの知る徽章だとしたら、\nどうしてそれを欲しがるのかしら？",
+    "en": "This insignia you speak of, Barusu. If it’s the insignia Ram knows of, why would you want it?"
+  },
+  {
+    "id": "section/1002/line/132/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/132/msg_text",
+    "ja": "返答によっては、\nラムもここで黙ってはいないわ",
+    "en": "Depending on your answer, Ram may have something to say about this."
+  },
+  {
+    "id": "section/1002/line/133/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/133/msg_text",
+    "ja": "ラム……。\nお前の、俺を疑う気持ちもわかる",
+    "en": "Ram… I get why you’re suspicious of me."
+  },
+  {
+    "id": "section/1002/line/134/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/134/msg_text",
+    "ja": "だけど、俺を信じてくれ。\n俺は徽章を手に入れたら、\nそれを落とし主に返したいだけなんだ",
+    "en": "But please, trust me. All I want is to get hold of that insignia and give it back to the girl who lost it."
+  },
+  {
+    "id": "section/1002/line/135/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/135/msg_text",
+    "ja": "あの子がどこにいるのか、今はわからない。\nだけど、あの子が困ってるのは確かだ。\nだから……",
+    "en": "I don’t know where she is right now. But I know she’s in trouble. So…"
+  },
+  {
+    "id": "section/1002/line/136/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/136/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1002/line/137/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/137/msg_text",
+    "ja": "ラム、頼む",
+    "en": "Ram, please."
+  },
+  {
+    "id": "section/1002/line/138/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/138/msg_text",
+    "ja": "……はあ、いいわ。\nバルスが何を企んでいようと、\nラムの目を欺けるとは到底思えないもの",
+    "en": "…Oh, very well. Whatever you may be plotting, Barusu, I can hardly imagine you managing to pull the wool over Ram’s eyes."
+  },
+  {
+    "id": "section/1002/line/139/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/139/msg_text",
+    "ja": "ラムを謀るつもりなら、\nここへ一緒に連れてくることもない。\n――そういうことにしておくわ",
+    "en": "If you meant to deceive Ram, you wouldn’t have brought her here with you. …That will do as an explanation for now."
+  },
+  {
+    "id": "section/1002/line/140/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/140/msg_text",
+    "ja": "ラム……！　ありがとう",
+    "en": "Ram…! Thank you."
+  },
+  {
+    "id": "section/1002/line/141/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/141/msg_text",
+    "ja": "いやらしい",
+    "en": "How lewd."
+  },
+  {
+    "id": "section/1002/line/142/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/142/msg_text",
+    "ja": "なんでだよ！？",
+    "en": "How did you get THAT?!"
+  },
+  {
+    "id": "section/1002/line/143/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/143/msg_text",
+    "ja": "急いで盗品蔵に……。\nいや、無策で突っ込んで大丈夫か？\nサテラの命がかかってんだぞ……！",
+    "en": "Gotta hurry to the loot house… Wait, can I really just run in there without a plan? Satella’s life is on the line…!"
+  },
+  {
+    "id": "section/1002/line/144/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/144/msg_text",
+    "ja": "けど、こっちに知り合いなんていねぇし、\nせめてお巡りさんでもいてくれれば……！",
+    "en": "But I don’t know anyone here. If only there was a cop or something…!"
+  },
+  {
+    "id": "section/1002/line/249/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/249/msg_text",
+    "ja": "銀髪じゃと……？\nそんな悪目立ちするもんは見とらんぞ",
+    "en": "Silver hair, you say…? I haven’t seen anyone who’d stick out like that."
+  },
+  {
+    "id": "section/1002/line/67/msg_text",
+    "ja": "――チンピラを撃退後、スバルはおそらく同\nじ相手を探していると言うラムと一緒に行動\nすることに……",
+    "en": "After seeing off the thugs, Subaru joins forces with Ram, who says they may well be looking for the same person…"
+  },
+  {
+    "id": "section/1002/line/68/msg_text",
+    "ja": "――貧民街のはずれ・昼",
+    "en": "Outskirts of the Slums — Day"
+  },
+  {
+    "id": "section/1002/line/69/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/69/msg_text",
+    "ja": "待ちなさい、ケダモノ。\nラムをこんなところに連れ込んで、\nいったい何をするつもりなの",
+    "en": "Stop right there, you beast. Just what are you planning to do, luring Ram somewhere like this?"
+  },
+  {
+    "id": "section/1002/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/70/msg_text",
+    "ja": "どうもしませんけど！？\nつーか、さっきのあれ見て不埒な真似が\nできるもんかよ、勇者か！",
+    "en": "Nothing?! As if I could try anything after seeing what you just did! What do I look like, a legendary hero?!"
+  },
+  {
+    "id": "section/1002/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/71/msg_text",
+    "ja": "それとケダモノ呼ばわりもやめろ！\n俺の名前はナツキ・スバルだ。\nリピートアフターミー！",
+    "en": "And quit calling me a beast! The name is Subaru Natsuki. Repeat after me!"
+  },
+  {
+    "id": "section/1002/line/72/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/72/msg_text",
+    "ja": "やれやれ、わがままなことね。\nわかったわ、バルス",
+    "en": "Good grief. What a demanding creature. Very well, Barusu."
+  },
+  {
+    "id": "section/1002/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/73/msg_text",
+    "ja": "わかってねぇじゃねぇか！",
+    "en": "You didn’t get it at all!"
+  },
+  {
+    "id": "section/1002/line/74/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/74/msg_text",
+    "ja": "無駄口を叩くのは大概になさい。\nそれで、本当にこの先で合っているの？",
+    "en": "That will do for idle chatter. Are you quite sure this is the way?"
+  },
+  {
+    "id": "section/1002/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/75/msg_text",
+    "ja": "合ってる、と思いたい。\nただ、見たことある道になってきた。\nだったら、この先にあるはずだ",
+    "en": "I’d like to think so. The road’s starting to look familiar, at least. If it is, it should be just up ahead."
+  },
+  {
+    "id": "section/1002/line/76/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/76/msg_text",
+    "ja": "この先に、何があるの？",
+    "en": "What should be just up ahead?"
+  },
+  {
+    "id": "section/1002/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/77/msg_text",
+    "ja": "……盗品蔵だよ",
+    "en": "…The loot house."
+  },
+  {
+    "id": "section/1002/line/78/msg_text",
+    "ja": "――盗品蔵の前・昼",
+    "en": "Outside the Loot House — Day"
+  },
+  {
+    "id": "section/1002/line/79/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/79/msg_text",
+    "ja": "ここが盗品蔵……小汚い場所ね。\nこんなところに本当にいらっしゃるの？",
+    "en": "This is the loot house… What a dingy place. Do you really expect to find her here?"
+  },
+  {
+    "id": "section/1002/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/80/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1002/line/81/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/81/msg_text",
+    "ja": "バルス、聞いているの？",
+    "en": "Barusu, are you listening?"
+  },
+  {
+    "id": "section/1002/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/82/msg_text",
+    "ja": "……あ、ああ、聞いてるよ。\nもちろん、聞いてる。聞いてるけど……",
+    "en": "…Y-yeah, I hear you. Of course I hear you. It’s just…"
+  },
+  {
+    "id": "section/1002/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/83/msg_text",
+    "ja": "（ここまで、きた。戻ってきた。\n　この扉の向こうに、サテラが――）",
+    "en": "(I made it. I’m back. On the other side of this door, Satella—)"
+  },
+  {
+    "id": "section/1002/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/84/msg_text",
+    "ja": "う、く…",
+    "en": "Ugh… ngh…"
+  },
+  {
+    "id": "section/1002/line/85/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/85/msg_text",
+    "ja": "バルス？\nいったい、何に怯えているの",
+    "en": "Barusu? What on earth are you afraid of?"
+  },
+  {
+    "id": "section/1002/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/86/msg_text",
+    "ja": "怯え……？　そんなこと、ねぇよ。\nそうだ、そんなことねぇ！\nビビってる場合じゃねぇんだ、俺！",
+    "en": "Afraid…? I’m not. That’s right, I’m not! This is no time to be scared, Subaru!"
+  },
+  {
+    "id": "section/1002/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/87/msg_text",
+    "ja": "誰か、誰かいますか？",
+    "en": "Hello? Is anybody there?"
+  },
+  {
+    "id": "section/1002/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/88/msg_text",
+    "ja": "（返事が、ない……。\n　まさか、この中じゃ、もう……）",
+    "en": "(No answer… Don’t tell me it’s already happened in there…)"
+  },
+  {
+    "id": "section/1002/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/89/msg_text",
+    "ja": "誰か、誰かいないのか？\n頼む、答えてくれ、誰かいるんだろ！？",
+    "en": "Hello?! Isn’t anybody there? Please, answer me! Somebody’s in there, right?!"
+  },
+  {
+    "id": "section/1002/line/90/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/90/msg_text",
+    "ja": "ち、ちょっと、バルス、\n落ち着きなさい。急に何を――、",
+    "en": "W-wait, Barusu, calm down. What’s come over—"
+  },
+  {
+    "id": "section/1002/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/91/msg_text",
+    "ja": "お願いだから、返事をしてく――",
+    "en": "Please, just answer m—"
+  },
+  {
+    "id": "section/1002/line/92/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/92/msg_text",
+    "ja": "じゃっかましいわい！\n合言葉も知らんで扉をぶっ壊す気か！！",
+    "en": "Quit that infernal racket! Don’t you know the password? Are you trying to break down my door?!"
+  },
+  {
+    "id": "section/1002/line/93/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/93/msg_text",
+    "ja": "うおわぁ！？",
+    "en": "Whoaah?!"
+  },
+  {
+    "id": "section/1002/line/94/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/94/msg_text",
+    "ja": "なんじゃ、お前らは！\nどこからきた？　何のつもりじゃ！？",
+    "en": "Who the blazes are you two?! Where’d you come from? What do you want?!"
+  },
+  {
+    "id": "section/1002/line/95/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/95/msg_text",
+    "ja": "あ、あんたは……っ",
+    "en": "Y-you’re…!"
+  },
+  {
+    "id": "section/1002/line/96/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/96/msg_text",
+    "ja": "……い、生きてる、よな？",
+    "en": "…Y-you’re alive, right?"
+  },
+  {
+    "id": "section/1002/line/97/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/97/msg_text",
+    "ja": "何を馬鹿なことを言っているの？\n見ればわかるでしょう",
+    "en": "What an absurd question. Have you no eyes?"
+  },
+  {
+    "id": "section/1002/line/98/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/98/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1002/line/99/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/1002/line/99/msg_text",
+    "ja": "はぁ……役に立たない、バルスね",
+    "en": "Sigh… A fat lot of use you are, Barusu."
+  },
+  {
+    "id": "section/1002/scene/13/name",
+    "ja": "貴人と徽章",
+    "en": "A Person of Rank and an Insignia"
+  },
+  {
+    "id": "section/1002/scene/13/route",
+    "ja": "本編：ラムVer.",
+    "en": "Main Story: Ram Version"
+  }
+]

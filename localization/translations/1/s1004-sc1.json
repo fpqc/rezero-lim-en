@@ -1,0 +1,332 @@
+[
+  {
+    "id": "section/1004/line/1/msg_text",
+    "ja": "――自分の身に起きている現象について、あ\nる仮定が芽生えるスバル。が、チンピラに刺\nされ、気付けばまたも果物屋の前に……",
+    "en": "Subaru starts to piece together what’s happening to him. The thugs stabbed him, but here he is in front of the fruit stall again…"
+  },
+  {
+    "id": "section/1004/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/10/msg_text",
+    "ja": "たとえ、あの子と俺が出会わなくても、\nフェルトは徽章を盗んで、\nそしてエルザの奴がみんなを……",
+    "en": "Even if I never meet her, Felt will steal the insignia, and then Elsa will…"
+  },
+  {
+    "id": "section/1004/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/11/msg_text",
+    "ja": "やっぱ、いっぺん知り合った奴らが殺され\nるってわかってて、見過ごすのは無理だ",
+    "en": "Yeah, there’s no way I can look the other way when I know people I’ve met are going to get killed."
+  },
+  {
+    "id": "section/1004/line/12/msg_text",
+    "ja": "――果物屋の前・昼",
+    "en": "Outside the Fruit Shop — Day"
+  },
+  {
+    "id": "section/1004/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/13/msg_text",
+    "ja": "なぁ、オッチャン。\nちょっと聞きたいんだけど",
+    "en": "Hey, pops. I wanted to ask you something."
+  },
+  {
+    "id": "section/1004/line/14/msg_character",
+    "ja": "果物屋の店主",
+    "en": "Fruit Seller"
+  },
+  {
+    "id": "section/1004/line/14/msg_text",
+    "ja": "何も買わずに質問たぁいい度胸だ。\nまぁ、聞くだけ聞いてやるが、なんだよ",
+    "en": "You’ve got some nerve asking questions without buying anything. I’ll hear you out, at least. What is it?"
+  },
+  {
+    "id": "section/1004/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/15/msg_text",
+    "ja": "ちょっと前に、\nこの辺でスリの騒ぎとかなかった？",
+    "en": "Was there a fuss over a pickpocket around here a little while ago?"
+  },
+  {
+    "id": "section/1004/line/16/msg_character",
+    "ja": "果物屋の店主",
+    "en": "Fruit Seller"
+  },
+  {
+    "id": "section/1004/line/16/msg_text",
+    "ja": "スリねえ……そんな騒ぎなんか、\n珍しくも何ともねえよ",
+    "en": "A pickpocket, huh…? Nothing unusual about that."
+  },
+  {
+    "id": "section/1004/line/16/option/0/msg_quote",
+    "ja": "中でもたぶん、相当珍しいヤツ！\nいや絶対！　なんかあっただろ？",
+    "en": "This one was probably pretty unusual! Definitely, even! Something happened, right?"
+  },
+  {
+    "id": "section/1004/line/16/option/0/msg_quote_subject",
+    "ja": "食い下がる",
+    "en": "Press him for details"
+  },
+  {
+    "id": "section/1004/line/16/option/1/msg_quote",
+    "ja": "そんなに頻繁に起きてんのか……\nここ、治安大丈夫か？",
+    "en": "It happens that often…? Is it even safe around here?"
+  },
+  {
+    "id": "section/1004/line/16/option/1/msg_quote_subject",
+    "ja": "不安になる",
+    "en": "Worry about safety"
+  },
+  {
+    "id": "section/1004/line/17/msg_character",
+    "ja": "果物屋の店主",
+    "en": "Fruit Seller"
+  },
+  {
+    "id": "section/1004/line/17/msg_text",
+    "ja": "珍しいだぁ？\nそう言われりゃ、確かにそうか。\nあれは珍しかったかもしれねえな",
+    "en": "Unusual, eh? Now that you put it like that, I suppose there was one that might count."
+  },
+  {
+    "id": "section/1004/line/18/msg_character",
+    "ja": "果物屋の店主",
+    "en": "Fruit Seller"
+  },
+  {
+    "id": "section/1004/line/18/msg_text",
+    "ja": "そういう意味じゃ、\nさっきの騒ぎはでかかったな。\n通りで魔法が二、三発ぶっ放されてよ",
+    "en": "There was a big fuss earlier, come to think of it. Two or three spells went flying down the street."
+  },
+  {
+    "id": "section/1004/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/19/msg_text",
+    "ja": "ぐ、出遅れたか……！\n徽章を盗まれるのを阻止すれば、\n状況が変えられると思ったんだが",
+    "en": "Damn, too late…! I thought I could change things if I kept the insignia from being stolen."
+  },
+  {
+    "id": "section/1004/line/2/msg_text",
+    "ja": "――王都の商業街・昼",
+    "en": "Royal Capital, Shopping District — Day"
+  },
+  {
+    "id": "section/1004/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/20/msg_text",
+    "ja": "よし、ありがとな、オッチャン。\n何も買ってないのに教えてくれてよ",
+    "en": "Okay, thanks, pops. You didn’t have to tell me anything when I haven’t even bought something."
+  },
+  {
+    "id": "section/1004/line/21/msg_character",
+    "ja": "果物屋の店主",
+    "en": "Fruit Seller"
+  },
+  {
+    "id": "section/1004/line/21/msg_text",
+    "ja": "大したこっちゃねえ。\nついさっき、お前と同じ無一文に\n迷子の娘が助けられたばっかりなんでな",
+    "en": "It’s no big deal. My little girl got lost earlier, and someone just as penniless as you helped her out."
+  },
+  {
+    "id": "section/1004/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/22/msg_text",
+    "ja": "それって……そうか、あの子か。\n何度繰り返しても、\nそこは変わらねぇってわけだな",
+    "en": "That was… Of course. It was her. No matter how many times this happens, that part never changes, huh?"
+  },
+  {
+    "id": "section/1004/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/23/msg_text",
+    "ja": "――じゃあな、オッチャン。\n次はきっとリンガは買わせてもらうよ！",
+    "en": "See ya, pops. Next time I’m definitely buying an appa!"
+  },
+  {
+    "id": "section/1004/line/24/msg_character",
+    "ja": "果物屋の店主",
+    "en": "Fruit Seller"
+  },
+  {
+    "id": "section/1004/line/24/msg_text",
+    "ja": "ああ、買うならお客様だ。\n働けよ、無一文！",
+    "en": "Sure. You buy something, you’re a customer. Go get a job, penniless!"
+  },
+  {
+    "id": "section/1004/line/25/msg_text",
+    "ja": "――王都の商業街・昼",
+    "en": "Royal Capital, Shopping District — Day"
+  },
+  {
+    "id": "section/1004/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/26/msg_text",
+    "ja": "よし、徽章が盗まれたあとだってんなら、\n何とか取り戻してサテラに返す！",
+    "en": "Okay, if the insignia’s already gone, I’ll find a way to get it back to Satella!"
+  },
+  {
+    "id": "section/1004/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/27/msg_text",
+    "ja": "――いや、あの反応からすると、\nサテラってのは偽名だったんだろうな",
+    "en": "…No, from the way she reacted, Satella must’ve been a fake name."
+  },
+  {
+    "id": "section/1004/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/28/msg_text",
+    "ja": "んだらば、今度は名前くらい、\nちゃーんと教えてもらえるように\n頑張んねぇとだ",
+    "en": "In that case, this time I’ll do what it takes so she’ll actually tell me her name."
+  },
+  {
+    "id": "section/1004/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/3/msg_text",
+    "ja": "持ち物は全部無事。\n刺された傷も綺麗サッパリなくなってる",
+    "en": "All my stuff’s here. And there’s no trace of the stab wound."
+  },
+  {
+    "id": "section/1004/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/4/msg_text",
+    "ja": "こんだけ状況証拠が揃うと、\n認めるしかねぇか……",
+    "en": "With this much evidence, I guess I have to admit it…"
+  },
+  {
+    "id": "section/1004/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/5/msg_text",
+    "ja": "――タイムリープ。\nそれも、死ぬたびに初期状態に戻ってる\n名付けて『死に戻り』――！",
+    "en": "Time travel. Every time I die, I go back to the starting point. I’ll call it Return by Death!"
+  },
+  {
+    "id": "section/1004/line/587/msg_character",
+    "ja": "果物屋の店主",
+    "en": "Fruit Seller"
+  },
+  {
+    "id": "section/1004/line/587/msg_text",
+    "ja": "衛兵だって見回ってるが、\nそれでも全部どうにかなるわけじゃねえ\n結局は自衛だよ、自衛",
+    "en": "The guards make their rounds, but they can’t keep everything under control. In the end, you gotta look out for yourself."
+  },
+  {
+    "id": "section/1004/line/588/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/588/msg_text",
+    "ja": "いや、そうやって阻止してどうなる？\n結局、あの子は俺を覚えてない。\n俺だって、自分の足場が定まらねぇのに",
+    "en": "No, what would that even change? She won’t remember me either way. And I don’t even have a place of my own to stand on."
+  },
+  {
+    "id": "section/1004/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/6/msg_text",
+    "ja": "……せっかくのタイムリープ能力なのに、\n死ななきゃ発動しないって\n負け犬前提がいかにも俺らしい……",
+    "en": "…I get the power to travel through time, and it only kicks in when I die. Figures I’d have to lose just to use it…"
+  },
+  {
+    "id": "section/1004/line/6/option/0/msg_quote",
+    "ja": "ま、時間を遡ったってことは、\nあの子に助けられた時間も消えた。つまり、\n返すべき恩もなくなっちまったわけだ",
+    "en": "Well, if time went backward, then the time when she saved me is gone. So I don’t owe her anything anymore, either."
+  },
+  {
+    "id": "section/1004/line/6/option/0/msg_quote_subject",
+    "ja": "あの子への恩義",
+    "en": "Think about what you owe her"
+  },
+  {
+    "id": "section/1004/line/6/option/1/msg_quote",
+    "ja": "せめて、フェルトが徽章を盗む前、\n阻止できるとこまで戻れたらな……",
+    "en": "If only I could go back to before Felt stole the insignia. I could actually stop her…"
+  },
+  {
+    "id": "section/1004/line/6/option/1/msg_quote_subject",
+    "ja": "徽章の盗難",
+    "en": "Think about the theft"
+  },
+  {
+    "id": "section/1004/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/7/msg_text",
+    "ja": "だったら全部忘れて、\n現代知識で異世界ウハウハライフ、\nそんな方針もありってわけだな！",
+    "en": "So I could just forget all this, use my modern knowledge, and live the good life in another world!"
+  },
+  {
+    "id": "section/1004/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/8/msg_text",
+    "ja": "……でもよ、自分が切羽詰まってても、\n人のこと助けちまうお人好しも\nいるんだよな……",
+    "en": "…But some people are such softies they’ll save a stranger even when they’re in trouble themselves…"
+  },
+  {
+    "id": "section/1004/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/9/msg_text",
+    "ja": "大切なもの盗まれて、\nそれどころじゃないのに無関係の役立たずを\n助けて、治療までしてやって……",
+    "en": "Someone stole something precious from her, and she still stopped to help some useless guy she’d never met. Even healed him…"
+  },
+  {
+    "id": "section/1004/scene/1/name",
+    "ja": "四度目の果物屋",
+    "en": "Fourth Visit to the Fruit Stall"
+  },
+  {
+    "id": "section/1004/scene/1/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

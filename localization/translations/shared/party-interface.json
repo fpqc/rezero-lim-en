@@ -1,0 +1,602 @@
+[
+  {
+    "id": "ui/text.json/deck_edit_achive_reward",
+    "ja": "達成報酬",
+    "en": "Achievement Rewards"
+  },
+  {
+    "id": "ui/text.json/deck_edit_achive_reward_charanum_title",
+    "ja": "生存報酬",
+    "en": "Survivor Rewards"
+  },
+  {
+    "id": "ui/text.json/deck_edit_achive_reward_charanum_value",
+    "ja": "クリア時{0}人生存",
+    "en": "Clear with {0} survivors"
+  },
+  {
+    "id": "ui/text.json/deck_edit_achive_reward_cleartime_title",
+    "ja": "クリアタイム報酬",
+    "en": "Clear Time Rewards"
+  },
+  {
+    "id": "ui/text.json/deck_edit_achive_reward_cleartime_value",
+    "ja": "残り{0}以内クリア",
+    "en": "Clear with at least {0} remaining"
+  },
+  {
+    "id": "ui/text.json/deck_edit_achive_reward_damage_title",
+    "ja": "瞬間ダメージ報酬",
+    "en": "Single Hit Damage Rewards"
+  },
+  {
+    "id": "ui/text.json/deck_edit_achive_reward_damage_value",
+    "ja": "{0}ダメージ以上",
+    "en": "At least {0} damage"
+  },
+  {
+    "id": "ui/text.json/deck_edit_achive_reward_list",
+    "ja": "達成報酬一覧",
+    "en": "All Achievement Rewards"
+  },
+  {
+    "id": "ui/text.json/deck_edit_achive_reward_total_damage_title",
+    "ja": "総ダメージ報酬",
+    "en": "Total Damage Rewards"
+  },
+  {
+    "id": "ui/text.json/deck_edit_achive_reward_total_damage_value",
+    "ja": "{0}ダメージ以上",
+    "en": "At least {0} damage"
+  },
+  {
+    "id": "ui/text.json/deck_edit_arena_fast_title",
+    "ja": "高速バトル",
+    "en": "Fast Battle"
+  },
+  {
+    "id": "ui/text.json/deck_edit_auto_loop_dialog_ex",
+    "ja": "ONの状態で決定を押下するとオートでバトルが繰り返されます。\nオート周回は、選択したダンジョンに必要なスタミナが足りなくなるまで実行されます。",
+    "en": "If enabled, confirming will repeat battles automatically.\nAuto-Repeat stops when you don't have enough Stamina for this dungeon."
+  },
+  {
+    "id": "ui/text.json/deck_edit_auto_loop_dialog_title",
+    "ja": "オート周回機能",
+    "en": "Auto-Repeat"
+  },
+  {
+    "id": "ui/text.json/deck_edit_auto_loop_lock",
+    "ja": "クリアで開放",
+    "en": "Unlocks on Clear"
+  },
+  {
+    "id": "ui/text.json/deck_edit_auto_loop_title",
+    "ja": "オート周回",
+    "en": "Auto-Repeat"
+  },
+  {
+    "id": "ui/text.json/deck_edit_battle_info_appropriate",
+    "ja": "スキル適正",
+    "en": "Skill Matchup"
+  },
+  {
+    "id": "ui/text.json/deck_edit_battle_info_appropriate_list",
+    "ja": "スキル適正一覧",
+    "en": "Skill Matchups"
+  },
+  {
+    "id": "ui/text.json/deck_edit_battle_info_extra_cond",
+    "ja": "特殊勝利条件",
+    "en": "Special Victory Conditions"
+  },
+  {
+    "id": "ui/text.json/deck_edit_battle_info_hint",
+    "ja": "攻略ヒント",
+    "en": "Strategy Tips"
+  },
+  {
+    "id": "ui/text.json/deck_edit_battle_info_minus",
+    "ja": "－",
+    "en": "-"
+  },
+  {
+    "id": "ui/text.json/deck_edit_battle_info_plus",
+    "ja": "＋",
+    "en": "+"
+  },
+  {
+    "id": "ui/text.json/deck_edit_battle_info_restriction_title",
+    "ja": "出撃制限",
+    "en": "Deployment Restrictions"
+  },
+  {
+    "id": "ui/text.json/deck_edit_battle_info_skill",
+    "ja": "ボススキル一覧",
+    "en": "Boss Skills"
+  },
+  {
+    "id": "ui/text.json/deck_edit_battle_info_title",
+    "ja": "バトル情報",
+    "en": "Battle Info"
+  },
+  {
+    "id": "ui/text.json/deck_edit_battle_info_title_none",
+    "ja": "バトル情報なし",
+    "en": "No Battle Info"
+  },
+  {
+    "id": "ui/text.json/deck_edit_bonus_list",
+    "ja": "発動中の特効確認",
+    "en": "View Active Bonuses"
+  },
+  {
+    "id": "ui/text.json/deck_edit_bonus_rear",
+    "ja": "後衛ボーナス",
+    "en": "Back Row Bonus"
+  },
+  {
+    "id": "ui/text.json/deck_edit_bonus_van",
+    "ja": "前衛ボーナス",
+    "en": "Front Row Bonus"
+  },
+  {
+    "id": "ui/text.json/deck_edit_card_aptitude_none",
+    "ja": "スキル適正なし",
+    "en": "No Applicable Skill Matchup"
+  },
+  {
+    "id": "ui/text.json/deck_edit_card_title",
+    "ja": "リーダー",
+    "en": "Leader"
+  },
+  {
+    "id": "ui/text.json/deck_edit_card_title_Force",
+    "ja": "強制参加",
+    "en": "Required"
+  },
+  {
+    "id": "ui/text.json/deck_edit_card_title_Leader",
+    "ja": "リーダー",
+    "en": "Leader"
+  },
+  {
+    "id": "ui/text.json/deck_edit_card_title_Rental",
+    "ja": "レンタル",
+    "en": "Rental"
+  },
+  {
+    "id": "ui/text.json/deck_edit_cell01_title",
+    "ja": "編成全体",
+    "en": "Entire Formation"
+  },
+  {
+    "id": "ui/text.json/deck_edit_deck_empty",
+    "ja": "リーダーが設定されていません",
+    "en": "No leader selected."
+  },
+  {
+    "id": "ui/text.json/deck_edit_deck_grand_empty",
+    "ja": "パーティ{0}が編成されていません",
+    "en": "Party {0} has not been formed."
+  },
+  {
+    "id": "ui/text.json/deck_edit_deck_lack",
+    "ja": "出撃人数が足りません",
+    "en": "Not enough characters to deploy."
+  },
+  {
+    "id": "ui/text.json/deck_edit_deck_limit_ng",
+    "ja": "編成制限を満たしていません",
+    "en": "Formation restrictions not met."
+  },
+  {
+    "id": "ui/text.json/deck_edit_deck_limit_target",
+    "ja": "制限対象",
+    "en": "Restricted"
+  },
+  {
+    "id": "ui/text.json/deck_edit_deck_limit_time",
+    "ja": "出撃できないキャラが含まれています",
+    "en": "The party contains characters who cannot deploy."
+  },
+  {
+    "id": "ui/text.json/deck_edit_edit_button_copy",
+    "ja": "編成コピー",
+    "en": "Copy Formation"
+  },
+  {
+    "id": "ui/text.json/deck_edit_edit_button_copy_message",
+    "ja": "編成をコピーしました",
+    "en": "Formation copied"
+  },
+  {
+    "id": "ui/text.json/deck_edit_edit_button_paste",
+    "ja": "貼り付け",
+    "en": "Paste"
+  },
+  {
+    "id": "ui/text.json/deck_edit_edit_button_paste_message",
+    "ja": "編成を貼り付けました",
+    "en": "Formation pasted"
+  },
+  {
+    "id": "ui/text.json/deck_edit_edit_button_remove",
+    "ja": "すべて外す",
+    "en": "Remove All"
+  },
+  {
+    "id": "ui/text.json/deck_edit_edit_button_remove_dialog_message",
+    "ja": "キャラ、記憶結晶の編成を解除します",
+    "en": "Remove all characters and Memory Crystals from this formation?"
+  },
+  {
+    "id": "ui/text.json/deck_edit_edit_button_remove_dialog_title",
+    "ja": "編成解除",
+    "en": "Clear Formation"
+  },
+  {
+    "id": "ui/text.json/deck_edit_edit_button_remove_message",
+    "ja": "編成を解除しました",
+    "en": "Formation cleared"
+  },
+  {
+    "id": "ui/text.json/deck_edit_enemy_party_boss_reset",
+    "ja": "クエストリセット",
+    "en": "Reset Quest"
+  },
+  {
+    "id": "ui/text.json/deck_edit_enemy_party_boss_reset_confirm_msg",
+    "ja": "ボスをリセットしてもよろしいですか？",
+    "en": "Reset the boss?"
+  },
+  {
+    "id": "ui/text.json/deck_edit_enemy_party_boss_reset_confirm_title",
+    "ja": "ボスのリセット",
+    "en": "Reset Boss"
+  },
+  {
+    "id": "ui/text.json/deck_edit_enemyparty_condition_none",
+    "ja": "編成制限なし",
+    "en": "No Formation Restrictions"
+  },
+  {
+    "id": "ui/text.json/deck_edit_enemyparty_condition_title",
+    "ja": "編成制限",
+    "en": "Formation Restrictions"
+  },
+  {
+    "id": "ui/text.json/deck_edit_enemyparty_scene_title",
+    "ja": "{0}　シーン{1}",
+    "en": "{0} · Scene {1}"
+  },
+  {
+    "id": "ui/text.json/deck_edit_event_bonus_title",
+    "ja": "イベントボーナス確認",
+    "en": "Event Bonuses"
+  },
+  {
+    "id": "ui/text.json/deck_edit_impossible_title",
+    "ja": "出撃不可",
+    "en": "Cannot Deploy"
+  },
+  {
+    "id": "ui/text.json/deck_edit_memorycard_none",
+    "ja": "発動効果なし",
+    "en": "No Active Effects"
+  },
+  {
+    "id": "ui/text.json/deck_edit_param_type0",
+    "ja": "HP",
+    "en": "HP"
+  },
+  {
+    "id": "ui/text.json/deck_edit_param_type1",
+    "ja": "攻撃",
+    "en": "Attack"
+  },
+  {
+    "id": "ui/text.json/deck_edit_param_type2",
+    "ja": "防御",
+    "en": "Defense"
+  },
+  {
+    "id": "ui/text.json/deck_edit_param_type3",
+    "ja": "素早さ",
+    "en": "Speed"
+  },
+  {
+    "id": "ui/text.json/deck_edit_param_type4",
+    "ja": "クリティカル率",
+    "en": "Critical Rate"
+  },
+  {
+    "id": "ui/text.json/deck_edit_param_type5",
+    "ja": "クリティカルダメージ",
+    "en": "Critical Damage"
+  },
+  {
+    "id": "ui/text.json/deck_edit_param_type6",
+    "ja": "弱化成功力",
+    "en": "Debuff Accuracy"
+  },
+  {
+    "id": "ui/text.json/deck_edit_param_type7",
+    "ja": "弱化耐性",
+    "en": "Debuff Resistance"
+  },
+  {
+    "id": "ui/text.json/deck_edit_party_list_button",
+    "ja": "攻略済み編成",
+    "en": "Successful Formations"
+  },
+  {
+    "id": "ui/text.json/deck_edit_party_list_cell_title",
+    "ja": "直近で攻略に成功したパーティ{0}",
+    "en": "Recent Successful Party {0}"
+  },
+  {
+    "id": "ui/text.json/deck_edit_party_list_none",
+    "ja": "現在攻略パーティは登録されていません",
+    "en": "No successful parties saved yet."
+  },
+  {
+    "id": "ui/text.json/deck_edit_party_list_title",
+    "ja": "攻略済み編成一覧",
+    "en": "Successful Formation List"
+  },
+  {
+    "id": "ui/text.json/deck_edit_party_no",
+    "ja": "パーティ{0}",
+    "en": "Party {0}"
+  },
+  {
+    "id": "ui/text.json/deck_edit_party_prev",
+    "ja": "前回のパーティ",
+    "en": "Previous Party"
+  },
+  {
+    "id": "ui/text.json/deck_edit_rearguard_bonus_title",
+    "ja": "後衛ボーナス",
+    "en": "Back Row Bonus"
+  },
+  {
+    "id": "ui/text.json/deck_edit_recommend_deck0",
+    "ja": "総合力重視で編成しました",
+    "en": "Party formed to prioritize overall power."
+  },
+  {
+    "id": "ui/text.json/deck_edit_recommend_deck1",
+    "ja": "体力重視で編成しました",
+    "en": "Party formed to prioritize HP."
+  },
+  {
+    "id": "ui/text.json/deck_edit_recommend_deck2",
+    "ja": "攻撃重視で編成しました",
+    "en": "Party formed to prioritize Attack."
+  },
+  {
+    "id": "ui/text.json/deck_edit_recommend_deck3",
+    "ja": "防御重視で編成しました",
+    "en": "Party formed to prioritize Defense."
+  },
+  {
+    "id": "ui/text.json/deck_edit_recommend_deck4",
+    "ja": "素早さ重視で編成しました",
+    "en": "Party formed to prioritize Speed."
+  },
+  {
+    "id": "ui/text.json/deck_edit_recommend_party",
+    "ja": "おすすめ編成",
+    "en": "Suggested Formation"
+  },
+  {
+    "id": "ui/text.json/deck_edit_root_condition_title",
+    "ja": "リーダースキル",
+    "en": "Leader Skill"
+  },
+  {
+    "id": "ui/text.json/deck_edit_root_section",
+    "ja": "セクション{0}",
+    "en": "Section {0}"
+  },
+  {
+    "id": "ui/text.json/deck_edit_root_size_title",
+    "ja": "決定",
+    "en": "Confirm"
+  },
+  {
+    "id": "ui/text.json/deck_edit_root_title",
+    "ja": "パーティ編成",
+    "en": "Party Formation"
+  },
+  {
+    "id": "ui/text.json/deck_edit_root_title_arena_DefenseLog",
+    "ja": "アリーナ防衛",
+    "en": "Arena Defense"
+  },
+  {
+    "id": "ui/text.json/deck_edit_root_title_arena_Npc",
+    "ja": "アリーナライバル",
+    "en": "Arena Rival"
+  },
+  {
+    "id": "ui/text.json/deck_edit_root_title_arena_OpponentList",
+    "ja": "アリーナ対戦",
+    "en": "Arena Match"
+  },
+  {
+    "id": "ui/text.json/deck_edit_root_title_boss_event",
+    "ja": "イベント",
+    "en": "Event"
+  },
+  {
+    "id": "ui/text.json/deck_edit_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_progress_coin",
+    "ja": "コイン",
+    "en": "Coins"
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_progress_count",
+    "ja": "{0}回目",
+    "en": "Run {0}"
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_progress_exp",
+    "ja": "プレイヤー経験値",
+    "en": "Player EXP"
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_progress_skip",
+    "ja": "スキップ中",
+    "en": "Skipping"
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_use_buy_stamina",
+    "ja": "スタミナ購入",
+    "en": "Buy Stamina"
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_use_buy_ticket",
+    "ja": "挑戦券購入",
+    "en": "Buy Challenge Tickets"
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_use_consume_event_ticket",
+    "ja": "イベントボス挑戦券",
+    "en": "Event Boss Tickets"
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_use_consume_stamina",
+    "ja": "消費スタミナ",
+    "en": "Stamina Spent"
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_use_consume_ticket",
+    "ja": "消費チケット",
+    "en": "Tickets Spent"
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_use_count",
+    "ja": "スキップ\n回数",
+    "en": "Skips"
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_use_desc",
+    "ja": "スキップチケットを使用して\nバトルをスキップします",
+    "en": "Use Skip Tickets to skip the battle."
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_use_lack_stamina",
+    "ja": "スタミナが足りません",
+    "en": "Not enough Stamina."
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_use_lack_ticket",
+    "ja": "チケットが足りません\nスキップチケットは交換所などで入手できます",
+    "en": "Not enough tickets.\nSkip Tickets are available at exchanges and elsewhere."
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_use_max",
+    "ja": "max",
+    "en": "max"
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_use_reason_none",
+    "ja": "スキップ回数上限です",
+    "en": "Skip limit reached."
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_use_reason_play_count",
+    "ja": "残りプレイ回数上限です",
+    "en": "No remaining attempts."
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_use_reason_rental",
+    "ja": "レンタル連続プレイ回数上限です",
+    "en": "Consecutive rental battle limit reached."
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_use_skip",
+    "ja": "スキップ",
+    "en": "Skip"
+  },
+  {
+    "id": "ui/text.json/deck_edit_skip_use_title",
+    "ja": "スキップチケット使用",
+    "en": "Use Skip Tickets"
+  },
+  {
+    "id": "ui/text.json/deck_edit_subject_clear",
+    "ja": "編成対象",
+    "en": "Eligible for Formation"
+  },
+  {
+    "id": "ui/text.json/deck_edit_support_card_adv_chapter",
+    "ja": "{0}で ",
+    "en": "In {0} "
+  },
+  {
+    "id": "ui/text.json/deck_edit_support_card_adv_effect_0",
+    "ja": "知識",
+    "en": "Knowledge"
+  },
+  {
+    "id": "ui/text.json/deck_edit_support_card_adv_effect_1",
+    "ja": "勇気",
+    "en": "Courage"
+  },
+  {
+    "id": "ui/text.json/deck_edit_support_card_adv_effect_2",
+    "ja": "ノリ",
+    "en": "Spirit"
+  },
+  {
+    "id": "ui/text.json/deck_edit_support_card_adv_effect_3",
+    "ja": "魅力",
+    "en": "Charm"
+  },
+  {
+    "id": "ui/text.json/deck_edit_support_card_adv_section",
+    "ja": "{0}セクション{1}で ",
+    "en": "In {0}, Section {1} "
+  },
+  {
+    "id": "ui/text.json/deck_edit_ticket_empty_Arena",
+    "ja": "アリーナ対戦権が不足しています",
+    "en": "Not enough Arena Entries."
+  },
+  {
+    "id": "ui/text.json/deck_edit_ticket_empty_BossEvent",
+    "ja": "イベントボス挑戦券が不足しています",
+    "en": "Not enough Event Boss Tickets."
+  },
+  {
+    "id": "ui/text.json/deck_edit_ticket_empty_Labyrinth",
+    "ja": "心想の迷宮挑戦券が不足しています",
+    "en": "Not enough Labyrinth of the Heart tickets."
+  },
+  {
+    "id": "ui/text.json/deck_edit_ticket_empty_Quest",
+    "ja": "スタミナが不足しています",
+    "en": "Not enough Stamina."
+  },
+  {
+    "id": "ui/text.json/deck_edit_ticket_empty_total_btl",
+    "ja": "イベントボス挑戦券はデイリーミッション\nもしくはショップで入手することができます。",
+    "en": "Event Boss Tickets are available from daily missions or the shop."
+  },
+  {
+    "id": "ui/text.json/deck_edit_total_bonus_title",
+    "ja": "パーティ全体の発動中特効",
+    "en": "Active Bonuses for Entire Party"
+  },
+  {
+    "id": "ui/text.json/deck_edit_vanguard_bonus_title",
+    "ja": "前衛ボーナス",
+    "en": "Front Row Bonus"
+  }
+]

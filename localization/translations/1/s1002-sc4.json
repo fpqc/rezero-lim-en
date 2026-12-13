@@ -1,0 +1,302 @@
+[
+  {
+    "id": "section/1002/line/307/msg_text",
+    "ja": "――盗品蔵に着くと、なぜか死んでいたはず\nの蔵主が生きていた。スバルは混乱するが、\n徽章らしき品が持ち込まれる予定と聞き……",
+    "en": "At the loot house, the owner Subaru thought was dead is somehow alive. Amid the confusion, Subaru hears an item like the insignia is due to arrive…"
+  },
+  {
+    "id": "section/1002/line/308/msg_text",
+    "ja": "――盗品蔵内・昼",
+    "en": "Inside the Loot House — Day"
+  },
+  {
+    "id": "section/1002/line/309/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/309/msg_text",
+    "ja": "それより、爺さん。\nその約束した相手ってのは、\nひょっとして……フェルトって子か？",
+    "en": "Anyway, old man. The person you’re expecting… Would that happen to be a girl called Felt?"
+  },
+  {
+    "id": "section/1002/line/310/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/310/msg_text",
+    "ja": "なんじゃ\n盗った相手の名前までわかっとるのか。\n準備万端じゃの",
+    "en": "What’s this? You even know the name of the one who took it? You’ve done your homework."
+  },
+  {
+    "id": "section/1002/line/311/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/311/msg_text",
+    "ja": "じゃが、持ち込まれてきたもんを\nお前さんが買い取れるかどうかは、\nまた別の話じゃぞ？",
+    "en": "But once she brings it in, whether you can afford to buy it is another question altogether."
+  },
+  {
+    "id": "section/1002/line/311/option/0/msg_quote",
+    "ja": "おいおい、盗まれた物取り返すのに、\n金がいるのかよ……",
+    "en": "Come on, I need money just to get back something that was stolen…?"
+  },
+  {
+    "id": "section/1002/line/311/option/0/msg_quote_subject",
+    "ja": "不平を漏らす",
+    "en": "Grumble about it"
+  },
+  {
+    "id": "section/1002/line/311/option/1/msg_quote",
+    "ja": "いいや。絶対、取り戻す。\nどんだけ大損してでもな!",
+    "en": "Oh, I’m getting it back. No matter how bad a deal I have to take!"
+  },
+  {
+    "id": "section/1002/line/311/option/1/msg_quote_subject",
+    "ja": "決意を述べる",
+    "en": "Declare your resolve"
+  },
+  {
+    "id": "section/1002/line/312/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/312/msg_text",
+    "ja": "ほう……お前さん、\nよっぽど懐具合に自信があるようじゃな",
+    "en": "Oh… You must have quite a bit of faith in the depth of your pockets, lad."
+  },
+  {
+    "id": "section/1002/line/313/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/313/msg_text",
+    "ja": "はっ！　いくら足下見ても無駄だぜ。\nなんせ俺は万夫不当の一文無し！",
+    "en": "Ha! No sense trying to gauge how much you can squeeze out of me. I’m a pauper without equal!"
+  },
+  {
+    "id": "section/1002/line/314/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/314/msg_text",
+    "ja": "話にならんじゃろうが！",
+    "en": "Then we’ve nothing to discuss!"
+  },
+  {
+    "id": "section/1002/line/315/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/315/msg_text",
+    "ja": "いーや、この世には\n物々交換って手がある！",
+    "en": "Oh, but there’s a little thing in this world called barter!"
+  },
+  {
+    "id": "section/1002/line/316/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/316/msg_text",
+    "ja": "ほう、物々交換とな？\nお前さん、どんな高価な品を\n持ってきとるんじゃ？",
+    "en": "Oh? Barter, is it? And what valuable goods have you brought with you?"
+  },
+  {
+    "id": "section/1002/line/316/option/0/msg_quote",
+    "ja": "爺さん、ここの蔵主やってるぐらい\nなんだから、目利きなんだろ？\n俺の服見て、何か気付かないか？",
+    "en": "You run this place, old man. You must have an eye for quality. Notice anything about my clothes?"
+  },
+  {
+    "id": "section/1002/line/316/option/0/msg_quote_subject",
+    "ja": "プライドを煽る",
+    "en": "Appeal to his pride"
+  },
+  {
+    "id": "section/1002/line/316/option/1/msg_quote",
+    "ja": "ちっちっち、簡単に手札はさらせねぇ。\nちょいとフェルトに口利きして\nくれるってんなら、話は別だけどな！",
+    "en": "Tsk, tsk, tsk. Can’t just show you my hand. Now, if you could put in a good word with Felt, that’d be another story!"
+  },
+  {
+    "id": "section/1002/line/316/option/1/msg_quote_subject",
+    "ja": "もったいつける",
+    "en": "Keep him guessing"
+  },
+  {
+    "id": "section/1002/line/317/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/317/msg_text",
+    "ja": "ジジイの心を揺さぶりおって……。\nだが、儂は公平な仲介しかせんぞい",
+    "en": "Trying to tempt an old man, are you…? I only broker fair deals, lad."
+  },
+  {
+    "id": "section/1002/line/318/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/318/msg_text",
+    "ja": "うっ、見た目通りの頑固爺さんか",
+    "en": "Urk. You’re every bit as stubborn as you look, gramps."
+  },
+  {
+    "id": "section/1002/line/319/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/319/msg_text",
+    "ja": "しかし、さっきから気になっておったが、\nお前さん、その妙な品はなんなんじゃ？",
+    "en": "Still, I’ve been wondering for a while now. What’s that odd thing you’ve got there?"
+  },
+  {
+    "id": "section/1002/line/319/option/0/msg_quote",
+    "ja": "ん？　『ケータイ』のことか？\nまだ出してもいねぇのに、\nなかなか目ざとい爺さんだな！",
+    "en": "Hm? You mean my cell phone? Sharp eyes you’ve got, old man! I haven’t even taken it out yet!"
+  },
+  {
+    "id": "section/1002/line/319/option/0/msg_quote_subject",
+    "ja": "ケータイ？",
+    "en": "My cell phone?"
+  },
+  {
+    "id": "section/1002/line/319/option/1/msg_quote",
+    "ja": "ん？　ああ、コンポタのことか！\nこいつは俺のお気に入り、ベストフードだ",
+    "en": "Hm? Oh, you mean the corn potage snack! It’s my absolute favorite. Best food ever."
+  },
+  {
+    "id": "section/1002/line/319/option/1/msg_quote_subject",
+    "ja": "スナック？",
+    "en": "My snack?"
+  },
+  {
+    "id": "section/1002/line/320/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/320/msg_text",
+    "ja": "べすと……？\n何を言うとるのかわからんが\n見たいのはそれじゃ。ほれ、貸してみい",
+    "en": "Best…? No idea what you’re on about, but that’s the one I want to see. Here, let me have a look."
+  },
+  {
+    "id": "section/1002/line/321/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/321/msg_text",
+    "ja": "ほう……これが食い物とは……。\nむぐむぐ……なるほど、不思議な味じゃ。\n酒にも合う。うましうまし……",
+    "en": "Oh… This is food, is it…? Munch, munch… I see. A peculiar flavor. Goes well with a drink. Tasty, tasty…"
+  },
+  {
+    "id": "section/1002/line/322/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/322/msg_text",
+    "ja": "そうだろそうだろ……って、\n勝手に食ってんじゃねぇ！",
+    "en": "Right? Right? …Hey, nobody said you could eat it!"
+  },
+  {
+    "id": "section/1002/line/323/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/323/msg_text",
+    "ja": "ま、何と交換するつもりか知らんが、\nフェルトがきてから出直してくるんじゃな",
+    "en": "Well, whatever you mean to trade, come back after Felt gets here."
+  },
+  {
+    "id": "section/1002/line/324/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/324/msg_text",
+    "ja": "あー、クソ、半分以上……。\nええい、了解、オーライ、わかったよ。\n大人しく外で待たせてもらうわ",
+    "en": "Ah, damn it, more than half the bag… Fine. Okay. All right. I’ll be good and wait outside."
+  },
+  {
+    "id": "section/1002/line/325/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/325/msg_text",
+    "ja": "馬鹿か……いや、馬鹿だ俺は。\nうなだれてる暇なんざどこにあんだよ",
+    "en": "Am I an idiot? Yeah. I’m an idiot. Like I’ve got time to stand here feeling sorry for myself."
+  },
+  {
+    "id": "section/1002/line/326/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/326/msg_text",
+    "ja": "見た感じ、銀髪の子は少ない……。\n街中探せば、きっと見つかるはずだ！",
+    "en": "I don’t see many silver-haired girls around here… If I search the whole city, I’m bound to find her!"
+  },
+  {
+    "id": "section/1002/line/327/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/327/msg_text",
+    "ja": "何を言うとるのかわからんが、\nその手に持っとる袋の中身じゃ。\nどれ、貸してみい",
+    "en": "No idea what you’re talking about. I mean what’s in that bag you’re holding. Here, let me have a look."
+  },
+  {
+    "id": "section/1002/line/328/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/328/msg_text",
+    "ja": "珍奇な格好なのは気付いておったわい。\nとはいえ、なるほど……お前さんの様子、\n品物によっては物々交換はアリじゃろうな",
+    "en": "I’d already noticed that odd getup of yours. Though I do see your point… Depending on what you have to offer, barter might well be an option."
+  },
+  {
+    "id": "section/1002/line/329/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/329/msg_text",
+    "ja": "お、さすが蔵主！　見る目があるぜ",
+    "en": "Hey, you don’t run a place like this for nothing! You’ve got a good eye."
+  },
+  {
+    "id": "section/1002/line/330/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/330/msg_text",
+    "ja": "当たり前じゃろうが。\n世の中それほど甘くないわい",
+    "en": "Of course you do. The world isn’t that kind, lad."
+  },
+  {
+    "id": "section/1002/scene/4/name",
+    "ja": "異世界の味",
+    "en": "A Taste of Another World"
+  },
+  {
+    "id": "section/1002/scene/4/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

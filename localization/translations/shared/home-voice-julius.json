@@ -1,0 +1,982 @@
+[
+  {
+    "id": "data/home_voices.json/models/julius01/aprilfool/0/t",
+    "ja": "あの時、王選の場で声を上げた君には、ひどく思うところがある。今のは嘘か誠か、どちらだろうね。",
+    "en": "I have some very strong feelings about you speaking up at the Royal Selection that day. Now, was that a lie or the truth, I wonder?"
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/birthday/0/t",
+    "ja": "私の誕生日は、七夕というお祭りなのか。願いを星々に伝えるのもいいが、願いとは秘めるものではないかとも思う。",
+    "en": "So my birthday falls on a festival called Tanabata. It's lovely to tell the stars what you wish for, but I think wishes might be best kept close to your heart."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/birthday/1/t",
+    "ja": "私の誕生日は、七夕というお祭りなのか。願いを星々に伝えるのもいいが、願いとは秘めるものではないかとも思う。",
+    "en": "So my birthday falls on a festival called Tanabata. It's lovely to tell the stars what you wish for, but I think wishes might be best kept close to your heart."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/christmas/0/t",
+    "ja": "愛のこもった贈り物を、わけ隔てなく配る者は、確かに、聖人と呼ぶほかないな。",
+    "en": "Someone who hands out gifts lovingly and without favor can only be called a saint."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/christmas/1/t",
+    "ja": "愛のこもった贈り物を、わけ隔てなく配る者は、確かに、聖人と呼ぶほかないな。",
+    "en": "Someone who hands out gifts lovingly and without favor can only be called a saint."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/halloween/0/t",
+    "ja": "ハロウィーンか。ホロウや精霊の祭りと聞くと、精霊術師の一人としては欠かせない行事だ。よし、仮装しよう。",
+    "en": "Halloween? A festival of Hollows and spirits sounds like an occasion no spirit arts user should miss. Very well, I'll dress up."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/idle/0/t",
+    "ja": "私は決して、君をせきたてたりはしない。君が話す気になってくれた時に、話してくれればいい。",
+    "en": "I won't hurry you. Tell me whenever you feel ready to speak."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/idle/1/t",
+    "ja": "君と私の間では、切り出しづらい話題もあるだろう。無理をする必要はないとも。",
+    "en": "There are subjects that may be difficult for either of us to bring up. There's no need to force yourself."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/idle/2/t",
+    "ja": "今日はやけに静かだが、何か心に引っかかっていることでもあるのだろうか。",
+    "en": "You're unusually quiet today. Is something troubling you?"
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/idle/3/t",
+    "ja": "私は決して、君をせきたてたりはしない。君が話す気になってくれた時に、話してくれればいい。",
+    "en": "I won't hurry you. Tell me whenever you feel ready to speak."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/idle/4/t",
+    "ja": "君と私の間では、切り出しづらい話題もあるだろう。無理をする必要はないとも。",
+    "en": "There are subjects that may be difficult for either of us to bring up. There's no need to force yourself."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/idle/5/t",
+    "ja": "今日はやけに静かだが、何か心に引っかかっていることでもあるのだろうか。",
+    "en": "You're unusually quiet today. Is something troubling you?"
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/morning/0/t",
+    "ja": "おはよう。静謐な朝の空気は、実に気持ちのいいものだね。",
+    "en": "Good morning. There's something truly pleasant about the still air at this hour."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/morning/1/t",
+    "ja": "早くから精が出ることだ。君もまた、君のできる限りを尽くそうとしている証か。感心だ。",
+    "en": "Working hard so early. I take it you're doing everything in your power as well. I admire that."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/morning/2/t",
+    "ja": "おはよう。静謐な朝の空気は、実に気持ちのいいものだね。",
+    "en": "Good morning. There's something truly pleasant about the still air at this hour."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/morning/3/t",
+    "ja": "早くから精が出ることだ。君もまた、君のできる限りを尽くそうとしている証か。感心だ。",
+    "en": "Working hard so early. I take it you're doing everything in your power as well. I admire that."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/newyear/0/t",
+    "ja": "新年を迎えた喜びを、アナスタシア様やこの王国の人々のために捧げよう。",
+    "en": "Let us dedicate the joy of seeing a new year to Lady Anastasia and the people of this kingdom."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/newyear/1/t",
+    "ja": "新年を迎えた喜びを、アナスタシア様やこの王国の人々のために捧げよう。",
+    "en": "Let us dedicate the joy of seeing a new year to Lady Anastasia and the people of this kingdom."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/newyeareve/0/t",
+    "ja": "何かと騒ぎも多い中、無事に年末を迎えられたことに感謝して、謹んで新しい年を迎えるとしよう。",
+    "en": "We've had a great deal of commotion. Let us be grateful to reach the end of the year safely and welcome the new one with due care."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/night/0/t",
+    "ja": "明日に備えて、そろそろ体を休めるべきだ。万全を期してこそ、人事を尽くすことができる。",
+    "en": "You should get some rest before tomorrow. Only by making proper preparations can we do all that lies within our power."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/night/1/t",
+    "ja": "遅くまで頑張っているようだね。無用なおせっかいかもしれないが、頑張りすぎるのは君の悪い癖だと思うよ。",
+    "en": "It seems you're working late. Forgive me for interfering, but pushing yourself too hard is a bad habit of yours."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/night/2/t",
+    "ja": "明日に備えて、そろそろ体を休めるべきだ。万全を期してこそ、人事を尽くすことができる。",
+    "en": "You should get some rest before tomorrow. Only by making proper preparations can we do all that lies within our power."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/night/3/t",
+    "ja": "遅くまで頑張っているようだね。無用なおせっかいかもしれないが、頑張りすぎるのは君の悪い癖だと思うよ。",
+    "en": "It seems you're working late. Forgive me for interfering, but pushing yourself too hard is a bad habit of yours."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/noon/0/t",
+    "ja": "一日の折り返し点だ。ここで気を抜かず、有意義に時間を使うべきだろう。",
+    "en": "We've reached the midpoint of the day. Best to stay focused and make good use of the time."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/noon/1/t",
+    "ja": "無理をしても得られるものは少ない。実力を発揮するためにも、休息を取ることをためらってはいけないよ。",
+    "en": "You gain little by pushing yourself too hard. Don't hesitate to rest so you can do your best."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/noon/2/t",
+    "ja": "一日の折り返し点だ。ここで気を抜かず、有意義に時間を使うべきだろう。",
+    "en": "We've reached the midpoint of the day. Best to stay focused and make good use of the time."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/noon/3/t",
+    "ja": "無理をしても得られるものは少ない。実力を発揮するためにも、休息を取ることをためらってはいけないよ。",
+    "en": "You gain little by pushing yourself too hard. Don't hesitate to rest so you can do your best."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/present/0/t",
+    "ja": "君に贈り物が届いているようだ。",
+    "en": "It seems a gift has come for you."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/setsubun/0/t",
+    "ja": "種族として、鬼族を悪と断ずるのには抵抗があるな。いや、これを言うのは無粋だとはわかっているよ。",
+    "en": "I hesitate to condemn the oni as a race. I know bringing it up at a festival is rather tactless."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/tanabata/0/t",
+    "ja": "私の誕生日は、七夕というお祭りなのか。願いを星々に伝えるのもいいが、願いとは秘めるものではないかとも思う。",
+    "en": "So my birthday falls on a festival called Tanabata. It's lovely to tell the stars what you wish for, but I think wishes might be best kept close to your heart."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/touch/0/t",
+    "ja": "地平道破棄、常に高みにあろうと努め、時に自分の後ろにある大きなもののために命すら投げ打つ。それが騎士だ。",
+    "en": "To stay true to chivalry, always strive for greater heights, and at times give even your life for something greater that stands behind you. That is what it means to be a knight."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/touch/1/t",
+    "ja": "私たちにできることは、願うことだけだ。誰もが正しく、己らしく恥じず生きられればいい。そのために剣を持つ。",
+    "en": "All we can do is hope. May everyone live uprightly, true to themselves and without shame. That is why I carry a sword."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/touch/10/t",
+    "ja": "友人に助力するだけのことに気を回す必要があるのは問題だと思うが、騎士であることを面倒だと思ったことはない。",
+    "en": "I do think it's a problem that I must be so careful simply to help a friend. Still, I've never thought being a knight a burden."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/touch/11/t",
+    "ja": "身だしなみを整えるのは、騎士のあるべき姿を体現するためだ。私が憧れた騎士道に、誰かが憧れる日が来る。そのためにね。",
+    "en": "I keep up my appearance to embody what a knight ought to be. I hope that one day someone will look up to chivalry the way I once did."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/touch/12/t",
+    "ja": "王選が始まり、我々は陣営を耕えた存在だ。だが、相争う立場にあろうと、志を共にすれば、手を取り合うことができる。",
+    "en": "The Royal Selection has put us in different camps. Though our positions set us against one another, if we share a purpose, we can join hands."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/touch/13/t",
+    "ja": "私が最優などと評されるのは、私に力を貸してくれるツボミたちのおかげだ。無論、私自身、それに見合った努力は欠かしていないつもりだとも。",
+    "en": "They call me the Finest Knight thanks to my buds and the strength they lend me. Of course, I also do my utmost to be worthy of them."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/touch/14/t",
+    "ja": "虹の輝きは、誰にも遮れない。触れられぬ領域こそが、極光の果てにある。",
+    "en": "None can stand in the way of the rainbow's radiance. Beyond the aurora lies a realm none may touch."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/touch/15/t",
+    "ja": "私の戦いに命を預けると言われた以上、それに応えなければ、騎士たる者の恥。私も君の戦いに命を預けよう。",
+    "en": "You entrusted your life to me in battle. A knight who failed to honor that trust would shame himself. So I, too, will entrust my life to you in your fight."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/touch/2/t",
+    "ja": "友人に助力するだけのことに気を回す必要があるのは問題だと思うが、騎士であることを面倒だと思ったことはない。",
+    "en": "I do think it's a problem that I must be so careful simply to help a friend. Still, I've never thought being a knight a burden."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/touch/3/t",
+    "ja": "身だしなみを整えるのは、騎士のあるべき姿を体現するためだ。私が憧れた騎士道に、誰かが憧れる日が来る。そのためにね。",
+    "en": "I keep up my appearance to embody what a knight ought to be. I hope that one day someone will look up to chivalry the way I once did."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/touch/4/t",
+    "ja": "王選が始まり、我々は陣営を耕えた存在だ。だが、相争う立場にあろうと、志を共にすれば、手を取り合うことができる。",
+    "en": "The Royal Selection has put us in different camps. Though our positions set us against one another, if we share a purpose, we can join hands."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/touch/5/t",
+    "ja": "私が最優などと評されるのは、私に力を貸してくれるツボミたちのおかげだ。無論、私自身、それに見合った努力は欠かしていないつもりだとも。",
+    "en": "They call me the Finest Knight thanks to my buds and the strength they lend me. Of course, I also do my utmost to be worthy of them."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/touch/6/t",
+    "ja": "虹の輝きは誰にも遮れない。触れられぬ領域こそが極光の果てにある。",
+    "en": "None can stand in the way of the rainbow's radiance. Beyond the aurora lies a realm none may touch."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/touch/7/t",
+    "ja": "私の戦いに命を預けると言われた以上、それに応えなければ、騎士たる者の恥。私も君の戦いに命を預けよう。",
+    "en": "You entrusted your life to me in battle. A knight who failed to honor that trust would shame himself. So I, too, will entrust my life to you in your fight."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/touch/8/t",
+    "ja": "地平道破棄、常に高みにあろうと努め、時に自分の後ろにある大きなもののために命すら投げ打つ。それが騎士だ。",
+    "en": "To stay true to chivalry, always strive for greater heights, and at times give even your life for something greater that stands behind you. That is what it means to be a knight."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/touch/9/t",
+    "ja": "私たちにできることは、願うことだけだ。誰もが正しく、己らしく恥じず生きられればいい。そのために剣を持つ。",
+    "en": "All we can do is hope. May everyone live uprightly, true to themselves and without shame. That is why I carry a sword."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/valentine/0/t",
+    "ja": "女性からの贈り物、か。むろん、騎士としてありがたくいただくとも。個人的にも、甘いものは好きなのでね。",
+    "en": "A gift from a lady. Of course, as a knight I shall gratefully accept it. I'm quite fond of sweets myself, as it happens."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/valentine/1/t",
+    "ja": "女性からの贈り物…か。無論、騎士としてありがたくいただくとも。個人的にも、甘いものは好きなのでね。",
+    "en": "A gift from a lady… Of course I'll accept it gratefully as a knight. I do have a sweet tooth myself."
+  },
+  {
+    "id": "data/home_voices.json/models/julius01/whiteday/0/t",
+    "ja": "男性から女性への日頃の感謝をか。ツボミたちやアナスタシア様への贈り物を考えなくては。もちろんミミの分も用意しなくては拗ねられてしまうな。",
+    "en": "A chance for men to thank the women in their lives. I'll need to think of gifts for my buds and Lady Anastasia. I'll have to get one for Mimi too, or she'll sulk."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/birthday/0/t",
+    "ja": "私の誕生日は、七夕というお祭りなのか。願いを星々に伝えるのもいいが、願いとは秘めるものではないかとも思う。",
+    "en": "So my birthday falls on a festival called Tanabata. It's lovely to tell the stars what you wish for, but I think wishes might be best kept close to your heart."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/christmas/0/t",
+    "ja": "愛のこもった贈り物を、わけ隔てなく配る者は、確かに、聖人と呼ぶほかないな。",
+    "en": "Someone who hands out gifts lovingly and without favor can only be called a saint."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/idle/0/t",
+    "ja": "私は決して、君をせきたてたりはしない。君が話す気になってくれた時に、話してくれればいい。",
+    "en": "I won't hurry you. Tell me whenever you feel ready to speak."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/idle/1/t",
+    "ja": "君と私の間では、切り出しづらい話題もあるだろう。無理をする必要はないとも。",
+    "en": "There are subjects that may be difficult for either of us to bring up. There's no need to force yourself."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/idle/2/t",
+    "ja": "今日はやけに静かだが、何か心に引っかかっていることでもあるのだろうか。",
+    "en": "You're unusually quiet today. Is something troubling you?"
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/morning/0/t",
+    "ja": "おはよう。静謐な朝の空気は、実に気持ちのいいものだね。",
+    "en": "Good morning. There's something truly pleasant about the still air at this hour."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/morning/1/t",
+    "ja": "早くから精が出ることだ。君もまた、君のできる限りを尽くそうとしている証か。感心だ。",
+    "en": "Working hard so early. I take it you're doing everything in your power as well. I admire that."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/newyear/0/t",
+    "ja": "新年を迎えた喜びを、アナスタシア様やこの王国の人々のために捧げよう。",
+    "en": "Let us dedicate the joy of seeing a new year to Lady Anastasia and the people of this kingdom."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/night/0/t",
+    "ja": "明日に備えて、そろそろ体を休めるべきだ。万全を期してこそ、人事を尽くすことができる。",
+    "en": "You should get some rest before tomorrow. Only by making proper preparations can we do all that lies within our power."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/night/1/t",
+    "ja": "遅くまで頑張っているようだね。無用なおせっかいかもしれないが、頑張りすぎるのは君の悪い癖だと思うよ。",
+    "en": "It seems you're working late. Forgive me for interfering, but pushing yourself too hard is a bad habit of yours."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/noon/0/t",
+    "ja": "一日の折り返し点だ。ここで気を抜かず、有意義に時間を使うべきだろう。",
+    "en": "We've reached the midpoint of the day. Best to stay focused and make good use of the time."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/noon/1/t",
+    "ja": "無理をしても得られるものは少ない。実力を発揮するためにも、休息を取ることをためらってはいけないよ。",
+    "en": "You gain little by pushing yourself too hard. Don't hesitate to rest so you can do your best."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/touch/0/t",
+    "ja": "今日の私は職人だ。賓客に期待された以上、それに応えるのが私の責務。全身全霊で、チョコレート作りに励むとしよう。",
+    "en": "Today I'm a craftsman. When my honored guests place their expectations in me, it's my duty to answer them. I'll put my heart and soul into making chocolate."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/touch/1/t",
+    "ja": "疲れた体には甘味が良いと聞く。たとえ君の人生に苦味が多くとも、甘い菓子があれば少しは補えることだろう。",
+    "en": "I hear sweets do wonders when you're tired. However much bitterness there is in your life, some sweets might make up for a little of it."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/touch/2/t",
+    "ja": "ミミに試食を頼んだら、あっという間に全てのチョコレートを平らげられてしまった。油断大敵と、自身を戒めていたところだ。",
+    "en": "I asked Mimi to taste the chocolate, and she ate every last piece in no time. I was just reminding myself never to let my guard down."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/touch/3/t",
+    "ja": "身だしなみを整えるのは、騎士のあるべき姿を体現するためだ。私が憧れた騎士道に、誰かが憧れる日が来る。そのためにね。",
+    "en": "I keep up my appearance to embody what a knight ought to be. I hope that one day someone will look up to chivalry the way I once did."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/touch/4/t",
+    "ja": "王選が始まり、我々は陣営を耕えた存在だ。だが、相争う立場にあろうと、志を共にすれば、手を取り合うことができる。",
+    "en": "The Royal Selection has put us in different camps. Though our positions set us against one another, if we share a purpose, we can join hands."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/touch/5/t",
+    "ja": "私が最優などと評されるのは、私に力を貸してくれるツボミたちのおかげだ。無論、私自身、それに見合った努力は欠かしていないつもりだとも。",
+    "en": "They call me the Finest Knight thanks to my buds and the strength they lend me. Of course, I also do my utmost to be worthy of them."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/touch/6/t",
+    "ja": "虹の輝きは、誰にも遮れない。触れられぬ領域こそが、極光の果てにある。",
+    "en": "None can stand in the way of the rainbow's radiance. Beyond the aurora lies a realm none may touch."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/touch/7/t",
+    "ja": "私の戦いに命を預けると言われた以上、それに応えなければ、騎士たる者の恥。私も君の戦いに命を預けよう。",
+    "en": "You entrusted your life to me in battle. A knight who failed to honor that trust would shame himself. So I, too, will entrust my life to you in your fight."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_chocolatier01/valentine/0/t",
+    "ja": "女性からの贈り物…か。無論、騎士としてありがたくいただくとも。個人的にも、甘いものは好きなのでね。",
+    "en": "A gift from a lady… Of course I'll accept it gratefully as a knight. I do have a sweet tooth myself."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/aprilfool/0/t",
+    "ja": "あの時、王選の場で声を上げた君には、ひどく思うところがある。今のは嘘か誠か、どちらだろうね。",
+    "en": "I have some very strong feelings about you speaking up at the Royal Selection that day. Now, was that a lie or the truth, I wonder?"
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/birthday/0/t",
+    "ja": "私の誕生日は、七夕というお祭りなのか。願いを星々に伝えるのもいいが、願いとは秘めるものではないかとも思う。",
+    "en": "So my birthday falls on a festival called Tanabata. It's lovely to tell the stars what you wish for, but I think wishes might be best kept close to your heart."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/birthday/1/t",
+    "ja": "私の誕生日は、七夕というお祭りなのか。願いを星々に伝えるのもいいが、願いとは秘めるものではないかとも思う。",
+    "en": "So my birthday falls on a festival called Tanabata. It's lovely to tell the stars what you wish for, but I think wishes might be best kept close to your heart."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/christmas/0/t",
+    "ja": "愛のこもった贈り物を、わけ隔てなく配る者は、確かに、聖人と呼ぶほかないな。",
+    "en": "Someone who hands out gifts lovingly and without favor can only be called a saint."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/christmas/1/t",
+    "ja": "愛のこもった贈り物を、わけ隔てなく配る者は、確かに、聖人と呼ぶほかないな。",
+    "en": "Someone who hands out gifts lovingly and without favor can only be called a saint."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/halloween/0/t",
+    "ja": "ハロウィーンか。ホロウや精霊の祭りと聞くと、精霊術師の一人としては欠かせない行事だ。よし、仮装しよう。",
+    "en": "Halloween? A festival of Hollows and spirits sounds like an occasion no spirit arts user should miss. Very well, I'll dress up."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/idle/0/t",
+    "ja": "私は決して、君をせきたてたりはしない。君が話す気になってくれた時に、話してくれればいい。",
+    "en": "I won't hurry you. Tell me whenever you feel ready to speak."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/idle/1/t",
+    "ja": "君と私の間では、切り出しづらい話題もあるだろう。無理をする必要はないとも。",
+    "en": "There are subjects that may be difficult for either of us to bring up. There's no need to force yourself."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/idle/2/t",
+    "ja": "今日はやけに静かだが、何か心に引っかかっていることでもあるのだろうか。",
+    "en": "You're unusually quiet today. Is something troubling you?"
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/idle/3/t",
+    "ja": "私は決して、君をせきたてたりはしない。君が話す気になってくれた時に、話してくれればいい。",
+    "en": "I won't hurry you. Tell me whenever you feel ready to speak."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/idle/4/t",
+    "ja": "君と私の間では、切り出しづらい話題もあるだろう。無理をする必要はないとも。",
+    "en": "There are subjects that may be difficult for either of us to bring up. There's no need to force yourself."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/idle/5/t",
+    "ja": "今日はやけに静かだが、何か心に引っかかっていることでもあるのだろうか。",
+    "en": "You're unusually quiet today. Is something troubling you?"
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/morning/0/t",
+    "ja": "おはよう。静謐な朝の空気は、実に気持ちのいいものだね。",
+    "en": "Good morning. There's something truly pleasant about the still air at this hour."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/morning/1/t",
+    "ja": "早くから精が出ることだ。君もまた、君のできる限りを尽くそうとしている証か。感心だ。",
+    "en": "Working hard so early. I take it you're doing everything in your power as well. I admire that."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/morning/2/t",
+    "ja": "おはよう。静謐な朝の空気は、実に気持ちのいいものだね。",
+    "en": "Good morning. There's something truly pleasant about the still air at this hour."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/morning/3/t",
+    "ja": "早くから精が出ることだ。君もまた、君のできる限りを尽くそうとしている証か。感心だ。",
+    "en": "Working hard so early. I take it you're doing everything in your power as well. I admire that."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/newyear/0/t",
+    "ja": "新年を迎えた喜びを、アナスタシア様やこの王国の人々のために捧げよう。",
+    "en": "Let us dedicate the joy of seeing a new year to Lady Anastasia and the people of this kingdom."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/newyear/1/t",
+    "ja": "新年を迎えた喜びを、アナスタシア様やこの王国の人々のために捧げよう。",
+    "en": "Let us dedicate the joy of seeing a new year to Lady Anastasia and the people of this kingdom."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/newyeareve/0/t",
+    "ja": "何かと騒ぎも多い中、無事に年末を迎えられたことに感謝して、謹んで新しい年を迎えるとしよう。",
+    "en": "We've had a great deal of commotion. Let us be grateful to reach the end of the year safely and welcome the new one with due care."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/night/0/t",
+    "ja": "明日に備えて、そろそろ体を休めるべきだ。万全を期してこそ、人事を尽くすことができる。",
+    "en": "You should get some rest before tomorrow. Only by making proper preparations can we do all that lies within our power."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/night/1/t",
+    "ja": "遅くまで頑張っているようだね。無用なおせっかいかもしれないが、頑張りすぎるのは君の悪い癖だと思うよ。",
+    "en": "It seems you're working late. Forgive me for interfering, but pushing yourself too hard is a bad habit of yours."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/night/2/t",
+    "ja": "明日に備えて、そろそろ体を休めるべきだ。万全を期してこそ、人事を尽くすことができる。",
+    "en": "You should get some rest before tomorrow. Only by making proper preparations can we do all that lies within our power."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/night/3/t",
+    "ja": "遅くまで頑張っているようだね。無用なおせっかいかもしれないが、頑張りすぎるのは君の悪い癖だと思うよ。",
+    "en": "It seems you're working late. Forgive me for interfering, but pushing yourself too hard is a bad habit of yours."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/noon/0/t",
+    "ja": "一日の折り返し点だ。ここで気を抜かず、有意義に時間を使うべきだろう。",
+    "en": "We've reached the midpoint of the day. Best to stay focused and make good use of the time."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/noon/1/t",
+    "ja": "無理をしても得られるものは少ない。実力を発揮するためにも、休息を取ることをためらってはいけないよ。",
+    "en": "You gain little by pushing yourself too hard. Don't hesitate to rest so you can do your best."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/noon/2/t",
+    "ja": "一日の折り返し点だ。ここで気を抜かず、有意義に時間を使うべきだろう。",
+    "en": "We've reached the midpoint of the day. Best to stay focused and make good use of the time."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/noon/3/t",
+    "ja": "無理をしても得られるものは少ない。実力を発揮するためにも、休息を取ることをためらってはいけないよ。",
+    "en": "You gain little by pushing yourself too hard. Don't hesitate to rest so you can do your best."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/present/0/t",
+    "ja": "君に贈り物が届いているようだ。",
+    "en": "It seems a gift has come for you."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/setsubun/0/t",
+    "ja": "種族として、鬼族を悪と断ずるのには抵抗があるな。いや、これを言うのは無粋だとはわかっているよ。",
+    "en": "I hesitate to condemn the oni as a race. I know bringing it up at a festival is rather tactless."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/tanabata/0/t",
+    "ja": "私の誕生日は、七夕というお祭りなのか。願いを星々に伝えるのもいいが、願いとは秘めるものではないかとも思う。",
+    "en": "So my birthday falls on a festival called Tanabata. It's lovely to tell the stars what you wish for, but I think wishes might be best kept close to your heart."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/touch/0/t",
+    "ja": "地平道破棄、常に高みにあろうと努め、時に自分の後ろにある大きなもののために命すら投げ打つ。それが騎士だ。",
+    "en": "To stay true to chivalry, always strive for greater heights, and at times give even your life for something greater that stands behind you. That is what it means to be a knight."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/touch/1/t",
+    "ja": "私たちにできることは、願うことだけだ。誰もが正しく、己らしく恥じず生きられればいい。そのために剣を持つ。",
+    "en": "All we can do is hope. May everyone live uprightly, true to themselves and without shame. That is why I carry a sword."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/touch/10/t",
+    "ja": "友人に助力するだけのことに気を回す必要があるのは問題だと思うが、騎士であることを面倒だと思ったことはない。",
+    "en": "I do think it's a problem that I must be so careful simply to help a friend. Still, I've never thought being a knight a burden."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/touch/11/t",
+    "ja": "身だしなみを整えるのは、騎士のあるべき姿を体現するためだ。私が憧れた騎士道に、誰かが憧れる日が来る。そのためにね。",
+    "en": "I keep up my appearance to embody what a knight ought to be. I hope that one day someone will look up to chivalry the way I once did."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/touch/12/t",
+    "ja": "王選が始まり、我々は陣営を耕えた存在だ。だが、相争う立場にあろうと、志を共にすれば、手を取り合うことができる。",
+    "en": "The Royal Selection has put us in different camps. Though our positions set us against one another, if we share a purpose, we can join hands."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/touch/13/t",
+    "ja": "私が最優などと評されるのは、私に力を貸してくれるツボミたちのおかげだ。無論、私自身、それに見合った努力は欠かしていないつもりだとも。",
+    "en": "They call me the Finest Knight thanks to my buds and the strength they lend me. Of course, I also do my utmost to be worthy of them."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/touch/14/t",
+    "ja": "虹の輝きは、誰にも遮れない。触れられぬ領域こそが、極光の果てにある。",
+    "en": "None can stand in the way of the rainbow's radiance. Beyond the aurora lies a realm none may touch."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/touch/15/t",
+    "ja": "私の戦いに命を預けると言われた以上、それに応えなければ、騎士たる者の恥。私も君の戦いに命を預けよう。",
+    "en": "You entrusted your life to me in battle. A knight who failed to honor that trust would shame himself. So I, too, will entrust my life to you in your fight."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/touch/2/t",
+    "ja": "友人に助力するだけのことに気を回す必要があるのは問題だと思うが、騎士であることを面倒だと思ったことはない。",
+    "en": "I do think it's a problem that I must be so careful simply to help a friend. Still, I've never thought being a knight a burden."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/touch/3/t",
+    "ja": "身だしなみを整えるのは、騎士のあるべき姿を体現するためだ。私が憧れた騎士道に、誰かが憧れる日が来る。そのためにね。",
+    "en": "I keep up my appearance to embody what a knight ought to be. I hope that one day someone will look up to chivalry the way I once did."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/touch/4/t",
+    "ja": "王選が始まり、我々は陣営を耕えた存在だ。だが、相争う立場にあろうと、志を共にすれば、手を取り合うことができる。",
+    "en": "The Royal Selection has put us in different camps. Though our positions set us against one another, if we share a purpose, we can join hands."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/touch/5/t",
+    "ja": "私が最優などと評されるのは、私に力を貸してくれるツボミたちのおかげだ。無論、私自身、それに見合った努力は欠かしていないつもりだとも。",
+    "en": "They call me the Finest Knight thanks to my buds and the strength they lend me. Of course, I also do my utmost to be worthy of them."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/touch/6/t",
+    "ja": "虹の輝きは誰にも遮れない。触れられぬ領域こそが極光の果てにある。",
+    "en": "None can stand in the way of the rainbow's radiance. Beyond the aurora lies a realm none may touch."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/touch/7/t",
+    "ja": "私の戦いに命を預けると言われた以上、それに応えなければ、騎士たる者の恥。私も君の戦いに命を預けよう。",
+    "en": "You entrusted your life to me in battle. A knight who failed to honor that trust would shame himself. So I, too, will entrust my life to you in your fight."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/touch/8/t",
+    "ja": "地平道破棄、常に高みにあろうと努め、時に自分の後ろにある大きなもののために命すら投げ打つ。それが騎士だ。",
+    "en": "To stay true to chivalry, always strive for greater heights, and at times give even your life for something greater that stands behind you. That is what it means to be a knight."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/touch/9/t",
+    "ja": "私たちにできることは、願うことだけだ。誰もが正しく、己らしく恥じず生きられればいい。そのために剣を持つ。",
+    "en": "All we can do is hope. May everyone live uprightly, true to themselves and without shame. That is why I carry a sword."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/valentine/0/t",
+    "ja": "女性からの贈り物、か。むろん、騎士としてありがたくいただくとも。個人的にも、甘いものは好きなのでね。",
+    "en": "A gift from a lady. Of course, as a knight I shall gratefully accept it. I'm quite fond of sweets myself, as it happens."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/valentine/1/t",
+    "ja": "女性からの贈り物…か。無論、騎士としてありがたくいただくとも。個人的にも、甘いものは好きなのでね。",
+    "en": "A gift from a lady… Of course I'll accept it gratefully as a knight. I do have a sweet tooth myself."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_jersey01/whiteday/0/t",
+    "ja": "男性から女性への日頃の感謝をか。ツボミたちやアナスタシア様への贈り物を考えなくては。もちろんミミの分も用意しなくては拗ねられてしまうな。",
+    "en": "A chance for men to thank the women in their lives. I'll need to think of gifts for my buds and Lady Anastasia. I'll have to get one for Mimi too, or she'll sulk."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/aprilfool/0/t",
+    "ja": "あの時、王選の場で声を上げた君には、ひどく思うところがある。今のは嘘か誠か、どちらだろうね。",
+    "en": "I have some very strong feelings about you speaking up at the Royal Selection that day. Now, was that a lie or the truth, I wonder?"
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/birthday/0/t",
+    "ja": "私の誕生日は、七夕というお祭りなのか。願いを星々に伝えるのもいいが、願いとは秘めるものではないかとも思う。",
+    "en": "So my birthday falls on a festival called Tanabata. It's lovely to tell the stars what you wish for, but I think wishes might be best kept close to your heart."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/christmas/0/t",
+    "ja": "愛のこもった贈り物を、わけ隔てなく配る者は、確かに、聖人と呼ぶほかないな。",
+    "en": "Someone who hands out gifts lovingly and without favor can only be called a saint."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/halloween/0/t",
+    "ja": "ハロウィーンか。ホロウや精霊の祭りと聞くと、精霊術師の一人としては欠かせない行事だ。よし、仮装しよう。",
+    "en": "Halloween? A festival of Hollows and spirits sounds like an occasion no spirit arts user should miss. Very well, I'll dress up."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/idle/0/t",
+    "ja": "私は決して、君をせきたてたりはしない。君が話す気になってくれた時に、話してくれればいい。",
+    "en": "I won't hurry you. Tell me whenever you feel ready to speak."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/idle/1/t",
+    "ja": "君と私の間では、切り出しづらい話題もあるだろう。無理をする必要はないとも。",
+    "en": "There are subjects that may be difficult for either of us to bring up. There's no need to force yourself."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/idle/2/t",
+    "ja": "今日はやけに静かだが、何か心に引っかかっていることでもあるのだろうか。",
+    "en": "You're unusually quiet today. Is something troubling you?"
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/morning/0/t",
+    "ja": "おはよう。静謐な朝の空気は、実に気持ちのいいものだね。",
+    "en": "Good morning. There's something truly pleasant about the still air at this hour."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/morning/1/t",
+    "ja": "早くから精が出ることだ。君もまた、君のできる限りを尽くそうとしている証か。感心だ。",
+    "en": "Working hard so early. I take it you're doing everything in your power as well. I admire that."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/newyear/0/t",
+    "ja": "新年を迎えた喜びを、アナスタシア様やこの王国の人々のために捧げよう。",
+    "en": "Let us dedicate the joy of seeing a new year to Lady Anastasia and the people of this kingdom."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/newyeareve/0/t",
+    "ja": "何かと騒ぎも多い中、無事に年末を迎えられたことに感謝して、謹んで新しい年を迎えるとしよう。",
+    "en": "We've had a great deal of commotion. Let us be grateful to reach the end of the year safely and welcome the new one with due care."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/night/0/t",
+    "ja": "明日に備えて、そろそろ体を休めるべきだ。万全を期してこそ、人事を尽くすことができる。",
+    "en": "You should get some rest before tomorrow. Only by making proper preparations can we do all that lies within our power."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/night/1/t",
+    "ja": "遅くまで頑張っているようだね。無用なおせっかいかもしれないが、頑張りすぎるのは君の悪い癖だと思うよ。",
+    "en": "It seems you're working late. Forgive me for interfering, but pushing yourself too hard is a bad habit of yours."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/noon/0/t",
+    "ja": "一日の折り返し点だ。ここで気を抜かず、有意義に時間を使うべきだろう。",
+    "en": "We've reached the midpoint of the day. Best to stay focused and make good use of the time."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/noon/1/t",
+    "ja": "無理をしても得られるものは少ない。実力を発揮するためにも、休息を取ることをためらってはいけないよ。",
+    "en": "You gain little by pushing yourself too hard. Don't hesitate to rest so you can do your best."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/present/0/t",
+    "ja": "君に贈り物が届いているようだ。",
+    "en": "It seems a gift has come for you."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/setsubun/0/t",
+    "ja": "種族として、鬼族を悪と断ずるのには抵抗があるな。いや、これを言うのは無粋だとはわかっているよ。",
+    "en": "I hesitate to condemn the oni as a race. I know bringing it up at a festival is rather tactless."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/tanabata/0/t",
+    "ja": "私の誕生日は、七夕というお祭りなのか。願いを星々に伝えるのもいいが、願いとは秘めるものではないかとも思う。",
+    "en": "So my birthday falls on a festival called Tanabata. It's lovely to tell the stars what you wish for, but I think wishes might be best kept close to your heart."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/touch/0/t",
+    "ja": "お花見というのか。異国の催しを異国の装いで楽しむのは、実に驚をそそられるな。",
+    "en": "So this is cherry-blossom viewing. Celebrating another country's festival in their traditional clothes makes me all the more curious."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/touch/1/t",
+    "ja": "ふむ。大きな杯を皆で回して順に飲むのが古来の作法というわけか。何から何まで興味の尽きない話だ。",
+    "en": "Hmm. You pass a large cup around and each drink in turn, and that's how it's always been done? I could listen to these customs all day."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/touch/2/t",
+    "ja": "無礼講、というのだったか。酒の上での過ちを互いに許す習わしは、なかなかに程度が難しい。寛容の美徳は同意するがね。",
+    "en": "A party where rank is set aside, was it? Forgiving one another for whatever happens over drinks is difficult to get right. I do agree with the virtue of forbearance, though."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/touch/3/t",
+    "ja": "身だしなみを整えるのは、騎士のあるべき姿を体現するためだ。私が憧れた騎士道に、誰かが憧れる日が来る。そのためにね。",
+    "en": "I keep up my appearance to embody what a knight ought to be. I hope that one day someone will look up to chivalry the way I once did."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/touch/4/t",
+    "ja": "王選が始まり、我々は陣営を耕えた存在だ。だが、相争う立場にあろうと、志を共にすれば、手を取り合うことができる。",
+    "en": "The Royal Selection has put us in different camps. Though our positions set us against one another, if we share a purpose, we can join hands."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/touch/5/t",
+    "ja": "私が最優などと評されるのは、私に力を貸してくれるツボミたちのおかげだ。無論、私自身、それに見合った努力は欠かしていないつもりだとも。",
+    "en": "They call me the Finest Knight thanks to my buds and the strength they lend me. Of course, I also do my utmost to be worthy of them."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/touch/6/t",
+    "ja": "虹の輝きは、誰にも遮れない。触れられぬ領域こそが、極光の果てにある。",
+    "en": "None can stand in the way of the rainbow's radiance. Beyond the aurora lies a realm none may touch."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/touch/7/t",
+    "ja": "私の戦いに命を預けると言われた以上、それに応えなければ、騎士たる者の恥。私も君の戦いに命を預けよう。",
+    "en": "You entrusted your life to me in battle. A knight who failed to honor that trust would shame himself. So I, too, will entrust my life to you in your fight."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/valentine/0/t",
+    "ja": "女性からの贈り物…か。無論、騎士としてありがたくいただくとも。個人的にも、甘いものは好きなのでね。",
+    "en": "A gift from a lady… Of course I'll accept it gratefully as a knight. I do have a sweet tooth myself."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_kimono01/whiteday/0/t",
+    "ja": "男性から女性への日頃の感謝をか。つぼみたちやアナスタシア様への贈り物を考えなくては。もちろん、ミミの分も用意しなくては拗ねられてしまうな。",
+    "en": "A chance for men to thank the women in their lives. I'll need to think of gifts for my buds and Lady Anastasia. I'll have to get one for Mimi too, or she'll sulk."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/aprilfool/0/t",
+    "ja": "あの時、王選の場で声を上げた君には、ひどく思うところがある。今のは嘘か誠か、どちらだろうね。",
+    "en": "I have some very strong feelings about you speaking up at the Royal Selection that day. Now, was that a lie or the truth, I wonder?"
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/birthday/0/t",
+    "ja": "私の誕生日は、七夕というお祭りなのか。願いを星々に伝えるのもいいが、願いとは秘めるものではないかとも思う。",
+    "en": "So my birthday falls on a festival called Tanabata. It's lovely to tell the stars what you wish for, but I think wishes might be best kept close to your heart."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/birthday/1/t",
+    "ja": "私の誕生日は、七夕というお祭りなのか。願いを星々に伝えるのもいいが、願いとは秘めるものではないかとも思う。",
+    "en": "So my birthday falls on a festival called Tanabata. It's lovely to tell the stars what you wish for, but I think wishes might be best kept close to your heart."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/christmas/0/t",
+    "ja": "愛のこもった贈り物を、わけ隔てなく配る者は、確かに、聖人と呼ぶほかないな。",
+    "en": "Someone who hands out gifts lovingly and without favor can only be called a saint."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/christmas/1/t",
+    "ja": "愛のこもった贈り物を、わけ隔てなく配る者は、確かに、聖人と呼ぶほかないな。",
+    "en": "Someone who hands out gifts lovingly and without favor can only be called a saint."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/halloween/0/t",
+    "ja": "ハロウィーンか。ホロウや精霊の祭りと聞くと、精霊術師の一人としては欠かせない行事だ。よし、仮装しよう。",
+    "en": "Halloween? A festival of Hollows and spirits sounds like an occasion no spirit arts user should miss. Very well, I'll dress up."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/idle/0/t",
+    "ja": "私は決して、君をせきたてたりはしない。君が話す気になってくれた時に、話してくれればいい。",
+    "en": "I won't hurry you. Tell me whenever you feel ready to speak."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/idle/1/t",
+    "ja": "君と私の間では、切り出しづらい話題もあるだろう。無理をする必要はないとも。",
+    "en": "There are subjects that may be difficult for either of us to bring up. There's no need to force yourself."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/idle/2/t",
+    "ja": "今日はやけに静かだが、何か心に引っかかっていることでもあるのだろうか。",
+    "en": "You're unusually quiet today. Is something troubling you?"
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/idle/3/t",
+    "ja": "私は決して、君をせきたてたりはしない。君が話す気になってくれた時に、話してくれればいい。",
+    "en": "I won't hurry you. Tell me whenever you feel ready to speak."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/idle/4/t",
+    "ja": "君と私の間では、切り出しづらい話題もあるだろう。無理をする必要はないとも。",
+    "en": "There are subjects that may be difficult for either of us to bring up. There's no need to force yourself."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/idle/5/t",
+    "ja": "今日はやけに静かだが、何か心に引っかかっていることでもあるのだろうか。",
+    "en": "You're unusually quiet today. Is something troubling you?"
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/morning/0/t",
+    "ja": "おはよう。静謐な朝の空気は、実に気持ちのいいものだね。",
+    "en": "Good morning. There's something truly pleasant about the still air at this hour."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/morning/1/t",
+    "ja": "早くから精が出ることだ。君もまた、君のできる限りを尽くそうとしている証か。感心だ。",
+    "en": "Working hard so early. I take it you're doing everything in your power as well. I admire that."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/morning/2/t",
+    "ja": "おはよう。静謐な朝の空気は、実に気持ちのいいものだね。",
+    "en": "Good morning. There's something truly pleasant about the still air at this hour."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/morning/3/t",
+    "ja": "早くから精が出ることだ。君もまた、君のできる限りを尽くそうとしている証か。感心だ。",
+    "en": "Working hard so early. I take it you're doing everything in your power as well. I admire that."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/newyear/0/t",
+    "ja": "新年を迎えた喜びを、アナスタシア様やこの王国の人々のために捧げよう。",
+    "en": "Let us dedicate the joy of seeing a new year to Lady Anastasia and the people of this kingdom."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/newyear/1/t",
+    "ja": "新年を迎えた喜びを、アナスタシア様やこの王国の人々のために捧げよう。",
+    "en": "Let us dedicate the joy of seeing a new year to Lady Anastasia and the people of this kingdom."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/newyeareve/0/t",
+    "ja": "何かと騒ぎも多い中、無事に年末を迎えられたことに感謝して、謹んで新しい年を迎えるとしよう。",
+    "en": "We've had a great deal of commotion. Let us be grateful to reach the end of the year safely and welcome the new one with due care."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/night/0/t",
+    "ja": "明日に備えて、そろそろ体を休めるべきだ。万全を期してこそ、人事を尽くすことができる。",
+    "en": "You should get some rest before tomorrow. Only by making proper preparations can we do all that lies within our power."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/night/1/t",
+    "ja": "遅くまで頑張っているようだね。無用なおせっかいかもしれないが、頑張りすぎるのは君の悪い癖だと思うよ。",
+    "en": "It seems you're working late. Forgive me for interfering, but pushing yourself too hard is a bad habit of yours."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/night/2/t",
+    "ja": "明日に備えて、そろそろ体を休めるべきだ。万全を期してこそ、人事を尽くすことができる。",
+    "en": "You should get some rest before tomorrow. Only by making proper preparations can we do all that lies within our power."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/night/3/t",
+    "ja": "遅くまで頑張っているようだね。無用なおせっかいかもしれないが、頑張りすぎるのは君の悪い癖だと思うよ。",
+    "en": "It seems you're working late. Forgive me for interfering, but pushing yourself too hard is a bad habit of yours."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/noon/0/t",
+    "ja": "一日の折り返し点だ。ここで気を抜かず、有意義に時間を使うべきだろう。",
+    "en": "We've reached the midpoint of the day. Best to stay focused and make good use of the time."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/noon/1/t",
+    "ja": "無理をしても得られるものは少ない。実力を発揮するためにも、休息を取ることをためらってはいけないよ。",
+    "en": "You gain little by pushing yourself too hard. Don't hesitate to rest so you can do your best."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/noon/2/t",
+    "ja": "一日の折り返し点だ。ここで気を抜かず、有意義に時間を使うべきだろう。",
+    "en": "We've reached the midpoint of the day. Best to stay focused and make good use of the time."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/noon/3/t",
+    "ja": "無理をしても得られるものは少ない。実力を発揮するためにも、休息を取ることをためらってはいけないよ。",
+    "en": "You gain little by pushing yourself too hard. Don't hesitate to rest so you can do your best."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/present/0/t",
+    "ja": "君に贈り物が届いているようだ。",
+    "en": "It seems a gift has come for you."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/setsubun/0/t",
+    "ja": "種族として、鬼族を悪と断ずるのには抵抗があるな。いや、これを言うのは無粋だとはわかっているよ。",
+    "en": "I hesitate to condemn the oni as a race. I know bringing it up at a festival is rather tactless."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/tanabata/0/t",
+    "ja": "私の誕生日は、七夕というお祭りなのか。願いを星々に伝えるのもいいが、願いとは秘めるものではないかとも思う。",
+    "en": "So my birthday falls on a festival called Tanabata. It's lovely to tell the stars what you wish for, but I think wishes might be best kept close to your heart."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/touch/0/t",
+    "ja": "地平道破棄、常に高みにあろうと努め、時に自分の後ろにある大きなもののために命すら投げ打つ。それが騎士だ。",
+    "en": "To stay true to chivalry, always strive for greater heights, and at times give even your life for something greater that stands behind you. That is what it means to be a knight."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/touch/1/t",
+    "ja": "私たちにできることは、願うことだけだ。誰もが正しく、己らしく恥じず生きられればいい。そのために剣を持つ。",
+    "en": "All we can do is hope. May everyone live uprightly, true to themselves and without shame. That is why I carry a sword."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/touch/10/t",
+    "ja": "友人に助力するだけのことに気を回す必要があるのは問題だと思うが、騎士であることを面倒だと思ったことはない。",
+    "en": "I do think it's a problem that I must be so careful simply to help a friend. Still, I've never thought being a knight a burden."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/touch/11/t",
+    "ja": "身だしなみを整えるのは、騎士のあるべき姿を体現するためだ。私が憧れた騎士道に、誰かが憧れる日が来る。そのためにね。",
+    "en": "I keep up my appearance to embody what a knight ought to be. I hope that one day someone will look up to chivalry the way I once did."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/touch/12/t",
+    "ja": "王選が始まり、我々は陣営を耕えた存在だ。だが、相争う立場にあろうと、志を共にすれば、手を取り合うことができる。",
+    "en": "The Royal Selection has put us in different camps. Though our positions set us against one another, if we share a purpose, we can join hands."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/touch/13/t",
+    "ja": "私が最優などと評されるのは、私に力を貸してくれるツボミたちのおかげだ。無論、私自身、それに見合った努力は欠かしていないつもりだとも。",
+    "en": "They call me the Finest Knight thanks to my buds and the strength they lend me. Of course, I also do my utmost to be worthy of them."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/touch/14/t",
+    "ja": "虹の輝きは、誰にも遮れない。触れられぬ領域こそが、極光の果てにある。",
+    "en": "None can stand in the way of the rainbow's radiance. Beyond the aurora lies a realm none may touch."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/touch/15/t",
+    "ja": "私の戦いに命を預けると言われた以上、それに応えなければ、騎士たる者の恥。私も君の戦いに命を預けよう。",
+    "en": "You entrusted your life to me in battle. A knight who failed to honor that trust would shame himself. So I, too, will entrust my life to you in your fight."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/touch/2/t",
+    "ja": "友人に助力するだけのことに気を回す必要があるのは問題だと思うが、騎士であることを面倒だと思ったことはない。",
+    "en": "I do think it's a problem that I must be so careful simply to help a friend. Still, I've never thought being a knight a burden."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/touch/3/t",
+    "ja": "身だしなみを整えるのは、騎士のあるべき姿を体現するためだ。私が憧れた騎士道に、誰かが憧れる日が来る。そのためにね。",
+    "en": "I keep up my appearance to embody what a knight ought to be. I hope that one day someone will look up to chivalry the way I once did."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/touch/4/t",
+    "ja": "王選が始まり、我々は陣営を耕えた存在だ。だが、相争う立場にあろうと、志を共にすれば、手を取り合うことができる。",
+    "en": "The Royal Selection has put us in different camps. Though our positions set us against one another, if we share a purpose, we can join hands."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/touch/5/t",
+    "ja": "私が最優などと評されるのは、私に力を貸してくれるツボミたちのおかげだ。無論、私自身、それに見合った努力は欠かしていないつもりだとも。",
+    "en": "They call me the Finest Knight thanks to my buds and the strength they lend me. Of course, I also do my utmost to be worthy of them."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/touch/6/t",
+    "ja": "虹の輝きは誰にも遮れない。触れられぬ領域こそが極光の果てにある。",
+    "en": "None can stand in the way of the rainbow's radiance. Beyond the aurora lies a realm none may touch."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/touch/7/t",
+    "ja": "私の戦いに命を預けると言われた以上、それに応えなければ、騎士たる者の恥。私も君の戦いに命を預けよう。",
+    "en": "You entrusted your life to me in battle. A knight who failed to honor that trust would shame himself. So I, too, will entrust my life to you in your fight."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/touch/8/t",
+    "ja": "地平道破棄、常に高みにあろうと努め、時に自分の後ろにある大きなもののために命すら投げ打つ。それが騎士だ。",
+    "en": "To stay true to chivalry, always strive for greater heights, and at times give even your life for something greater that stands behind you. That is what it means to be a knight."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/touch/9/t",
+    "ja": "私たちにできることは、願うことだけだ。誰もが正しく、己らしく恥じず生きられればいい。そのために剣を持つ。",
+    "en": "All we can do is hope. May everyone live uprightly, true to themselves and without shame. That is why I carry a sword."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/valentine/0/t",
+    "ja": "女性からの贈り物、か。むろん、騎士としてありがたくいただくとも。個人的にも、甘いものは好きなのでね。",
+    "en": "A gift from a lady. Of course, as a knight I shall gratefully accept it. I'm quite fond of sweets myself, as it happens."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/valentine/1/t",
+    "ja": "女性からの贈り物…か。無論、騎士としてありがたくいただくとも。個人的にも、甘いものは好きなのでね。",
+    "en": "A gift from a lady… Of course I'll accept it gratefully as a knight. I do have a sweet tooth myself."
+  },
+  {
+    "id": "data/home_voices.json/models/julius_mantleoff01/whiteday/0/t",
+    "ja": "男性から女性への日頃の感謝をか。ツボミたちやアナスタシア様への贈り物を考えなくては。もちろんミミの分も用意しなくては拗ねられてしまうな。",
+    "en": "A chance for men to thank the women in their lives. I'll need to think of gifts for my buds and Lady Anastasia. I'll have to get one for Mimi too, or she'll sulk."
+  }
+]

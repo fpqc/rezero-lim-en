@@ -1,0 +1,877 @@
+[
+  {
+    "id": "section/917002/line/1/msg_text",
+    "ja": "――カルステンシティを守ったエミリア一行\nは旅を続ける。森へ入る前に夜を明かすため\n野営をすることになるが……",
+    "en": "Having defended Karsten City, Emilia's party continues its journey. They camp for the night before entering the forest..."
+  },
+  {
+    "id": "section/917002/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/10/msg_text",
+    "ja": "よくわかんねぇけど怖ぇよ！\n俺、何されるの！？",
+    "en": "I don't know what that means, but it's scary! What're you going to do to me?!"
+  },
+  {
+    "id": "section/917002/line/100067/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/100067/msg_text",
+    "ja": "あまりにも前の自分とかけ離れてたら\nどうしようって思ってたからな",
+    "en": "I was worried I might be too different from the guy I used to be."
+  },
+  {
+    "id": "section/917002/line/100068/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/100068/msg_text",
+    "ja": "ふふ、そんなこと心配してたんだ",
+    "en": "Hehe. Is that what you were worried about?"
+  },
+  {
+    "id": "section/917002/line/100069/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/100069/msg_text",
+    "ja": "前のスバルも、今のスバルも、\n誰かを笑顔にしようと頑張ってるじゃない",
+    "en": "You've always tried your best to make people smile, then and now."
+  },
+  {
+    "id": "section/917002/line/11/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917002/line/11/msg_text",
+    "ja": "スバルくん、寒くないですか？\n焚き火の薪、足りてますか？",
+    "en": "Are you cold, Subaru? Do you have enough firewood?"
+  },
+  {
+    "id": "section/917002/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/12/msg_text",
+    "ja": "大丈夫だ。野営なんてなかなか\nやらないけど、ラムとレムは慣れたもんだな",
+    "en": "I'm fine. I don't camp much, but you and Ram seem to know what you're doing."
+  },
+  {
+    "id": "section/917002/line/13/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917002/line/13/msg_text",
+    "ja": "姉様と冒険をしたこともありますから。\n長旅と野宿は切っても切り離せません",
+    "en": "I've been on adventures with my sister. On a long journey, you can't avoid sleeping outdoors."
+  },
+  {
+    "id": "section/917002/line/14/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917002/line/14/msg_text",
+    "ja": "バルスとは冒険者としての経験が違うわ",
+    "en": "We have more experience as adventurers than Barusu does."
+  },
+  {
+    "id": "section/917002/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/15/msg_text",
+    "ja": "そりゃ頼りになるぜ。\nエミリアたんは野営の経験あるの？",
+    "en": "It's a good thing we've got you. Have you camped before, Emilia-tan?"
+  },
+  {
+    "id": "section/917002/line/16/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/16/msg_text",
+    "ja": "あんまりないの。\n前は森にある村で暮らしてたから、焚き火く\nらいは知ってるけど、こういうのは初めてね",
+    "en": "Hardly at all. I used to live in a village in the forest, so I know how to make a fire, but this is my first time doing something like this."
+  },
+  {
+    "id": "section/917002/line/17/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/17/msg_text",
+    "ja": "みんながいてくれるおかげで、\nすごーく助かるわ",
+    "en": "Having all of you here helps me a reeeally big amount."
+  },
+  {
+    "id": "section/917002/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/18/msg_text",
+    "ja": "ヘヘ、パーティの一員冥利に尽きるって\nもんだ。大丈夫かエミリアたん、寒くない？\n上着貸そっか？",
+    "en": "Hehe, that's the best thing a party member could hear. Are you warm enough, Emilia-tan? Want my jacket?"
+  },
+  {
+    "id": "section/917002/line/19/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/19/msg_text",
+    "ja": "ありがとう、でも平気。焚き火が温かいから",
+    "en": "Thanks, but I'm fine. The fire is warm."
+  },
+  {
+    "id": "section/917002/line/2/msg_text",
+    "ja": "――街道・夜",
+    "en": "Highway, Night"
+  },
+  {
+    "id": "section/917002/line/20/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917002/line/20/msg_text",
+    "ja": "バルスの珍妙な服は脱げないんじゃないの？",
+    "en": "I thought Barusu couldn't take off his ridiculous outfit."
+  },
+  {
+    "id": "section/917002/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/21/msg_text",
+    "ja": "そうだけど！\nこういうのは気遣いが大事なんだよ",
+    "en": "True! It's the thought that counts, though."
+  },
+  {
+    "id": "section/917002/line/22/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/22/msg_text",
+    "ja": "ふふ、やっぱり私、\nこのみんなで旅に出れてよかった",
+    "en": "Hehe. I really am glad I got to travel with all of you."
+  },
+  {
+    "id": "section/917002/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/23/msg_text",
+    "ja": "どしたの？　エミリアたん",
+    "en": "What's up, Emilia-tan?"
+  },
+  {
+    "id": "section/917002/line/24/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/24/msg_text",
+    "ja": "ううん、何でもない。\nただ、魔王をやっつける旅がこんなに\nドタバタで楽しいものだと思わなかったから",
+    "en": "Oh, nothing. I just didn't expect a journey to defeat the Demon King to be so much fun, even with all the running around."
+  },
+  {
+    "id": "section/917002/line/25/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/25/msg_text",
+    "ja": "私、森の村でパックに育てられたんだけど、\n私には果たすべき使命があるって言われて、\n王都に出てきたの",
+    "en": "Puck raised me in a village in the forest. He told me I had a duty to fulfill, so I came to the capital."
+  },
+  {
+    "id": "section/917002/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/26/msg_text",
+    "ja": "その使命って、魔王を倒すこと？",
+    "en": "And that duty was defeating the Demon King?"
+  },
+  {
+    "id": "section/917002/line/27/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/27/msg_text",
+    "ja": "うん。パックのためにも、\n魔王にいじめられてる人たちのためにも、\n頑張らなきゃって思って",
+    "en": "Yes. I thought I had to do my best for Puck and for the people the Demon King was hurting."
+  },
+  {
+    "id": "section/917002/line/28/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/28/msg_text",
+    "ja": "そのパックがまさか、魔王軍の幹部に\nなってたのはすごーくビックリしたけど",
+    "en": "Then I found out Puck was one of the Demon King's top officers. That reeeally surprised me."
+  },
+  {
+    "id": "section/917002/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/29/msg_text",
+    "ja": "ビックリで済む話かなぁ、それ！",
+    "en": "Surprised seems like an understatement!"
+  },
+  {
+    "id": "section/917002/line/3/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/3/msg_text",
+    "ja": "街を出てからずいぶん歩いたわね",
+    "en": "We've been walking a long time since we left the city."
+  },
+  {
+    "id": "section/917002/line/30/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/30/msg_text",
+    "ja": "最初は魔王と戦うなんてできるかなって\n不安だったんだけど、みんなと出会って、\nパックに強さを認めてもらって",
+    "en": "At first I wasn't sure I could fight the Demon King. But I met all of you, and Puck acknowledged how much stronger I'd gotten."
+  },
+  {
+    "id": "section/917002/line/31/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/31/msg_text",
+    "ja": "私、ちょっとだけ自信がついたかも",
+    "en": "I think I've got a little more confidence now."
+  },
+  {
+    "id": "section/917002/line/32/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/32/msg_text",
+    "ja": "ラムとレムは、ロズワール王から\n命令を受けて一緒にきてくれたのよね",
+    "en": "Ram and Rem, you came with us because King Roswaal asked you to, right?"
+  },
+  {
+    "id": "section/917002/line/33/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917002/line/33/msg_text",
+    "ja": "はい。ロズワール様には大恩がありますので",
+    "en": "Yes. We owe Lord Roswaal a great debt."
+  },
+  {
+    "id": "section/917002/line/34/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/34/msg_text",
+    "ja": "大恩？",
+    "en": "A great debt?"
+  },
+  {
+    "id": "section/917002/line/35/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917002/line/35/msg_text",
+    "ja": "魔王軍に故郷を滅ぼされ、焼け出された\nラムたちに、手を差し伸べてくださったのが\nロズワール様なのです",
+    "en": "Ram and Rem's home was destroyed by the Demon King's army. After they burned us out, Lord Roswaal was the one who helped us."
+  },
+  {
+    "id": "section/917002/line/36/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917002/line/36/msg_text",
+    "ja": "それからラムたちは、ロズワール様の\n役に立つため、色々と冒険をしてきました",
+    "en": "Since then, we've been on various adventures to be of use to Lord Roswaal."
+  },
+  {
+    "id": "section/917002/line/37/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917002/line/37/msg_text",
+    "ja": "そして今回、魔王を倒すに足る者を待ち。\n探し出した暁には旅に出るように、と\n命じられていました",
+    "en": "This time, he ordered us to wait for someone capable of defeating the Demon King and go on a journey once we found them."
+  },
+  {
+    "id": "section/917002/line/38/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917002/line/38/msg_text",
+    "ja": "そこでレムと姉様に声をかけてくださったの\nが、エミリア様とスバルくんだったのです",
+    "en": "That was when you and Subaru approached my sister and me, Lady Emilia."
+  },
+  {
+    "id": "section/917002/line/39/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/39/msg_text",
+    "ja": "そうなんだ。\n私たち、ちゃんとうまくできてるかな",
+    "en": "I see. Do you think we're doing all right?"
+  },
+  {
+    "id": "section/917002/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/4/msg_text",
+    "ja": "ああ。街道を歩いてるだけで\nすっかり日が暮れちまったな",
+    "en": "Yeah. We just kept walking down the highway, and now it's completely dark."
+  },
+  {
+    "id": "section/917002/line/40/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917002/line/40/msg_text",
+    "ja": "もちろんです。エミリア様のお力は\n相当なものですから、きっと\n魔王を倒してくださると信じています",
+    "en": "Of course. You're very strong, Lady Emilia. I'm sure you'll defeat the Demon King."
+  },
+  {
+    "id": "section/917002/line/40330/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/40330/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/917002/line/41/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/41/msg_text",
+    "ja": "ありがとう、信頼に応えるために、\nもっともっと頑張らなきゃね",
+    "en": "Thank you. I'll have to work even harder to live up to that trust."
+  },
+  {
+    "id": "section/917002/line/42/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917002/line/42/msg_text",
+    "ja": "一番頑張る必要があるのはバルスですが",
+    "en": "It's Barusu who needs to work the hardest."
+  },
+  {
+    "id": "section/917002/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/43/msg_text",
+    "ja": "悪かったな！\n俺だってもっとみんなの役に立ちたいよ！",
+    "en": "Excuse me for being so useless! I want to help everyone more too!"
+  },
+  {
+    "id": "section/917002/line/44/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917002/line/44/msg_text",
+    "ja": "バルスはエミリア様と魔王を倒しにいく前は\n何をしていたの？　大道芸人？",
+    "en": "What did Barusu do before you set out to defeat the Demon King with Lady Emilia? Street performances?"
+  },
+  {
+    "id": "section/917002/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/45/msg_text",
+    "ja": "そんなわけ――いや、否定しきれねぇ",
+    "en": "No way... Actually, I can't swear I didn't."
+  },
+  {
+    "id": "section/917002/line/46/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917002/line/46/msg_text",
+    "ja": "肯定ね",
+    "en": "So you did."
+  },
+  {
+    "id": "section/917002/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/47/msg_text",
+    "ja": "肯定もしてねぇけど！　俺は気づいたら\n勇者の旅が始まる瞬間にいたんだ",
+    "en": "I didn't say that either! The first thing I remember is being there when the Hero's journey began."
+  },
+  {
+    "id": "section/917002/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/48/msg_text",
+    "ja": "だから、その、\nその前の記憶が全然なくて――",
+    "en": "So, uh, I don't remember anything that happened before that..."
+  },
+  {
+    "id": "section/917002/line/49/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/49/msg_text",
+    "ja": "やっぱり、そうだったんだ。\nスバルったら急に、\nロズワール王の前で変になったと思ったの",
+    "en": "I thought so. You started acting strange all of a sudden in front of King Roswaal."
+  },
+  {
+    "id": "section/917002/line/5/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917002/line/5/msg_text",
+    "ja": "この先の森を越えれば\n次の街に着くとの話でしたが――",
+    "en": "We were told the next town is on the other side of the forest up ahead, but..."
+  },
+  {
+    "id": "section/917002/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/50/msg_text",
+    "ja": "そうだ、エミリアたんは俺の過去を\n知ってるんだ。どんな感じだった？\nちゃんと遊び人してた？",
+    "en": "That's right, you know my past, Emilia-tan. What was I like? Was I any good at being a Gadabout?"
+  },
+  {
+    "id": "section/917002/line/51/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/51/msg_text",
+    "ja": "うーんとね、その、なんというか――",
+    "en": "Let me think. Um, how should I put it...?"
+  },
+  {
+    "id": "section/917002/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/52/msg_text",
+    "ja": "……そんな変なことしてた？",
+    "en": "...Did I do anything that weird?"
+  },
+  {
+    "id": "section/917002/line/53/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/53/msg_text",
+    "ja": "ううん、そうじゃないの。\nスバルの言葉にすごーく勇気をもらったの！",
+    "en": "No, that's not it. Something you said gave me a reeeal lot of courage!"
+  },
+  {
+    "id": "section/917002/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/54/msg_text",
+    "ja": "なになに、俺なんて言ってた？",
+    "en": "What? What did I say?"
+  },
+  {
+    "id": "section/917002/line/55/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/55/msg_text",
+    "ja": "それは秘密",
+    "en": "That's a secret."
+  },
+  {
+    "id": "section/917002/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/56/msg_text",
+    "ja": "なんで！？　気になって夜も眠れねぇよ",
+    "en": "Why?! I'll be so curious I won't sleep a wink!"
+  },
+  {
+    "id": "section/917002/line/57/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/57/msg_text",
+    "ja": "ダメなものはダメ、恥ずかしいでしょ",
+    "en": "No means no. It's embarrassing, isn't it?"
+  },
+  {
+    "id": "section/917002/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/59/msg_text",
+    "ja": "そんな恥ずかしいこと言ってたの俺！？",
+    "en": "Did I say something that embarrassing?!"
+  },
+  {
+    "id": "section/917002/line/6/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917002/line/6/msg_text",
+    "ja": "疲れたまま暗い森を進むのは危険ですね",
+    "en": "It would be dangerous to go through a dark forest when we're tired."
+  },
+  {
+    "id": "section/917002/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/60/msg_text",
+    "ja": "やべえ、記憶をなくす前の俺のが\nうまいことやってたらどうしよう。\n自分に負けた気分になっちまう",
+    "en": "Crap. What if I was better at this before I lost my memory? I'd feel like I lost to myself."
+  },
+  {
+    "id": "section/917002/line/61/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917002/line/61/msg_text",
+    "ja": "少なくとも、変な武器を取り出したりは\nしなかったでしょうね",
+    "en": "At least you didn't go pulling out strange weapons back then, I imagine."
+  },
+  {
+    "id": "section/917002/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/62/msg_text",
+    "ja": "ぐっ",
+    "en": "Ngh."
+  },
+  {
+    "id": "section/917002/line/63/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917002/line/63/msg_text",
+    "ja": "いえ、あれは助かりましたよスバルくん！\nけん玉、また困った時は貸してください",
+    "en": "Oh, that really helped, Subaru! Please lend me the kendama again if we're in trouble."
+  },
+  {
+    "id": "section/917002/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/64/msg_text",
+    "ja": "フォローありがてぇけど、\nすげえ複雑な心境だ……",
+    "en": "Thanks for sticking up for me, but I've got really mixed feelings about this..."
+  },
+  {
+    "id": "section/917002/line/65/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/65/msg_text",
+    "ja": "――大丈夫。\nスバルは全然、変わってなんてないから",
+    "en": "Don't worry. You haven't changed a bit, Subaru."
+  },
+  {
+    "id": "section/917002/line/66/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/66/msg_text",
+    "ja": "ヴィルヘルムさんと話してる時のスバル\nなんて、特に前のスバルと一緒だったわ",
+    "en": "When you talked to Wilhelm, especially, you were just like the Subaru I remember."
+  },
+  {
+    "id": "section/917002/line/66/option/0/msg_quote",
+    "ja": "前の俺と一緒……？",
+    "en": "Like the old me...?"
+  },
+  {
+    "id": "section/917002/line/66/option/0/msg_quote_subject",
+    "ja": "困惑",
+    "en": "Feel puzzled"
+  },
+  {
+    "id": "section/917002/line/66/option/1/msg_quote",
+    "ja": "そ、そっか。だったらいいんだけどさ",
+    "en": "I-is that right? That's a relief, then."
+  },
+  {
+    "id": "section/917002/line/66/option/1/msg_quote_subject",
+    "ja": "安堵",
+    "en": "Feel relieved"
+  },
+  {
+    "id": "section/917002/line/66060/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/66060/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/917002/line/67/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/67/msg_text",
+    "ja": "うん、前のスバルもああいう風に\n誰かを笑顔にしようと頑張ってたから",
+    "en": "Yes. The old Subaru tried hard to make people smile, just like that."
+  },
+  {
+    "id": "section/917002/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/68/msg_text",
+    "ja": "そ、そうかな。でもあれは、\nヴィルヘルムさんの気持ちを考えるとな……",
+    "en": "Y-you think so? Well, I was thinking about how Wilhelm must've felt..."
+  },
+  {
+    "id": "section/917002/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/69/msg_text",
+    "ja": "まぁ、あんまり変わってないなら\nちょっと安心したよ",
+    "en": "Well, it's a relief to hear I haven't changed much."
+  },
+  {
+    "id": "section/917002/line/7/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/7/msg_text",
+    "ja": "少し休んで、夜が明けるのを待ちましょう。\n急ぎすぎてバタンキューしちゃ大変だもの",
+    "en": "Let's rest for a while and wait for dawn. It would be awful if we hurried so much we conked out."
+  },
+  {
+    "id": "section/917002/line/70/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917002/line/70/msg_text",
+    "ja": "そうですか。バルスは記憶を失う前から\nこんな風だったんですね。……哀れだわ",
+    "en": "I see. So Barusu was like this before he lost his memory. ...How sad."
+  },
+  {
+    "id": "section/917002/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/71/msg_text",
+    "ja": "当たりが強ぇ！　そこは今も昔も変わらぬ\n良さがあるってことで一つ、納得してくれ",
+    "en": "Harsh! Why not say I've still got all the good qualities I had back then?"
+  },
+  {
+    "id": "section/917002/line/72/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917002/line/72/msg_text",
+    "ja": "はい。スバル君は今も素敵ですし、\nきっと昔も素敵だったと思います！",
+    "en": "Yes. You're wonderful now, Subaru, and I'm sure you were wonderful before too!"
+  },
+  {
+    "id": "section/917002/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/73/msg_text",
+    "ja": "おう。……本当、この世界での人間関係が\nどうなってんのか分かんねぇな",
+    "en": "Right. ...I really can't make heads or tails of how we all know each other in this world."
+  },
+  {
+    "id": "section/917002/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/74/msg_text",
+    "ja": "とにかく！　記憶があろうとなかろうと、\n俺は魔王退治には全力で挑む！",
+    "en": "Anyway! With or without my memory, I'm giving it everything I've got against the Demon King!"
+  },
+  {
+    "id": "section/917002/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/75/msg_text",
+    "ja": "魔王、絶対倒そうぜ",
+    "en": "Let's beat him, no matter what."
+  },
+  {
+    "id": "section/917002/line/76/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/76/msg_text",
+    "ja": "うん、ありがとう。頼りにしてるわ、スバル",
+    "en": "Yes. Thank you, Subaru. I'm counting on you."
+  },
+  {
+    "id": "section/917002/line/77/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/77/msg_text",
+    "ja": "――さて、明日も歩きづめになるから、\nそろそろ寝ましょう",
+    "en": "Now, we've got another full day of walking tomorrow. Let's get some sleep."
+  },
+  {
+    "id": "section/917002/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/78/msg_text",
+    "ja": "ああ、なんかキャンプとか修学旅行の\n夜みたいでちょっとワクワクするな",
+    "en": "Yeah. Feels kind of like a night on a camping trip or a school trip. It's exciting."
+  },
+  {
+    "id": "section/917002/line/79/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917002/line/79/msg_text",
+    "ja": "ワクワクだなんていやらしい。\nラムたちから離れて寝なさい。\nあの沼か草むらが寝床よ",
+    "en": "How improper of you to get excited. Sleep well away from Ram and the others. The swamp or the grass will do."
+  },
+  {
+    "id": "section/917002/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/8/msg_text",
+    "ja": "バタンキューってきょうび聞かねえな……\nけど、休むのは賛成だ。\nこのままじゃ足が棒になっちまう",
+    "en": "You don't hear \"conked out\" often anymore... But I'm all for a rest. My legs'll be stiff as boards if we keep this up."
+  },
+  {
+    "id": "section/917002/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917002/line/80/msg_text",
+    "ja": "また魔獣出てくるだろうが！",
+    "en": "That's where the mabeasts come out!"
+  },
+  {
+    "id": "section/917002/line/81/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917002/line/81/msg_text",
+    "ja": "ふふ、それじゃあみんな、おやすみなさい",
+    "en": "Hehe. Good night, then, everyone."
+  },
+  {
+    "id": "section/917002/line/9/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917002/line/9/msg_text",
+    "ja": "そんなところで寝転がらないで、バルス。\n全身を棒にするわよ",
+    "en": "Don't lie down there, Barusu, or I'll turn the rest of you stiff as a board."
+  },
+  {
+    "id": "section/917002/name",
+    "ja": "第8話 夜半の語らい",
+    "en": "Episode 8: A Late-Night Talk"
+  },
+  {
+    "id": "section/917002/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/917002/summary",
+    "ja": "第8話 夜半の語らい",
+    "en": "Episode 8: A Late-Night Talk"
+  }
+]

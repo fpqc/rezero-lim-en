@@ -1,0 +1,732 @@
+[
+  {
+    "id": "section/5312/line/129/msg_text",
+    "ja": "――スバルとレムは引き続き、関わりの深い\n面々のところへ。",
+    "en": "Subaru and Rem continue making the rounds, greeting people they know well."
+  },
+  {
+    "id": "section/5312/line/130/msg_text",
+    "ja": "――クルシュ邸・夜",
+    "en": "—Crusch’s mansion. Night."
+  },
+  {
+    "id": "section/5312/line/131/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5312/line/131/msg_text",
+    "ja": "そのような品のない些事を\n妾の近くで囀るとはな。\n貴様、よほど命がいらぬと見える",
+    "en": "To chirp about such vulgar trifles in my hearing. You must be very eager to die."
+  },
+  {
+    "id": "section/5312/line/132/msg_character",
+    "ja": "貴族の青年",
+    "en": "Young Nobleman"
+  },
+  {
+    "id": "section/5312/line/132/msg_text",
+    "ja": "も、申し訳ありません、プリシラ様！",
+    "en": "F-forgive me, Lady Priscilla!"
+  },
+  {
+    "id": "section/5312/line/133/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/133/msg_text",
+    "ja": "プリシラ――えらく機嫌悪そうだが……",
+    "en": "Priscilla? She looks like she’s in a foul mood…"
+  },
+  {
+    "id": "section/5312/line/134/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/134/msg_text",
+    "ja": "よう兄弟。\n今は姫さんの虫の居所が悪ぃから気をつけな。",
+    "en": "Hey, brother. Careful, the Princess is out of sorts right now."
+  },
+  {
+    "id": "section/5312/line/135/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/135/msg_text",
+    "ja": "アル！？　、何かあったのか？",
+    "en": "Al?! Did something happen?"
+  },
+  {
+    "id": "section/5312/line/136/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/136/msg_text",
+    "ja": "なあに、みみっちい話を耳に入れた\nバカがいてさ",
+    "en": "Just some fool who let her overhear his petty gossip."
+  },
+  {
+    "id": "section/5312/line/137/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/137/msg_text",
+    "ja": "ま、その話自体は兄弟にも\n他人事じゃねぇんだけどな",
+    "en": "The gossip itself has somethin’ to do with you, though, brother."
+  },
+  {
+    "id": "section/5312/line/138/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/138/msg_text",
+    "ja": "は？　、どういうことだ？",
+    "en": "Huh? What do you mean?"
+  },
+  {
+    "id": "section/5312/line/139/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/139/msg_text",
+    "ja": "気づいてねぇのか？\n今日は色んな話に紛れて、兄弟の噂も\nちょいちょい話題になってるだろ",
+    "en": "Haven’t you noticed? They’ve been talkin’ about you here and there, mixed in with all the other rumors tonight."
+  },
+  {
+    "id": "section/5312/line/140/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/140/msg_text",
+    "ja": "そうなのか？",
+    "en": "They have?"
+  },
+  {
+    "id": "section/5312/line/141/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/141/msg_text",
+    "ja": "まあ、良くも悪くも目立ってたからな。",
+    "en": "Well, you made quite an impression, good and bad."
+  },
+  {
+    "id": "section/5312/line/142/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/142/msg_text",
+    "ja": "で、度胸がすげぇとか知恵が回るだの\n褒める話はまだいいんだが――",
+    "en": "It’s all fine when they’re sayin’ how brave you are, how quick you think, that sort of thing. But then—"
+  },
+  {
+    "id": "section/5312/line/143/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/143/msg_text",
+    "ja": "城で醜態を晒した小僧があの活躍は変だ、\nただの偶然か、裏があるに違いない、\n下男がいい気になりおって、だの",
+    "en": "“How could the boy who made a fool of himself at the castle pull that off? It had to be luck, or something shady. A lowly servant, getting ideas above his station!”"
+  },
+  {
+    "id": "section/5312/line/144/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/144/msg_text",
+    "ja": "そんな話をわざわざ\nプリシラに聞かせたのか？",
+    "en": "And someone went out of their way to tell Priscilla that?"
+  },
+  {
+    "id": "section/5312/line/145/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/145/msg_text",
+    "ja": "んなわきゃねぇだろ。\n姫さんの前ではみんなおべっか使って\n姫さんの話だよ",
+    "en": "’Course not. Around the Princess, all they do is butter her up and talk about her."
+  },
+  {
+    "id": "section/5312/line/146/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/146/msg_text",
+    "ja": "それがそこの兄ちゃんは\n離れた途端、兄弟の話をしちまってな。\nその――『後半の方の噂話』を",
+    "en": "But this guy started talking about you as soon as he walked away. The second kind of talk, that is."
+  },
+  {
+    "id": "section/5312/line/147/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/5312/line/147/msg_text",
+    "ja": "それで怒るということは……\nプリシラ様はスバルくんをかばって\nくださっているということでしょうか？",
+    "en": "If that upset her… Could it be Lady Priscilla was standing up for you, Subaru?"
+  },
+  {
+    "id": "section/5312/line/148/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5312/line/148/msg_text",
+    "ja": "――戯けが。\nメイド、聞こえておったぞ",
+    "en": "Don’t be a fool. I heard that, maid."
+  },
+  {
+    "id": "section/5312/line/149/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/5312/line/149/msg_text",
+    "ja": "――？　違うのですか？",
+    "en": "—? Was I mistaken?"
+  },
+  {
+    "id": "section/5312/line/150/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5312/line/150/msg_text",
+    "ja": "妾はただ、陰口を叩いて己の小さな器を\n満たそうとする、その品性が気に食わぬのよ",
+    "en": "I simply cannot abide the manners of a man who whispers slander to make himself feel big."
+  },
+  {
+    "id": "section/5312/line/151/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/5312/line/151/msg_text",
+    "ja": "ご立派なお心がけです",
+    "en": "An admirable sentiment."
+  },
+  {
+    "id": "section/5312/line/152/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5312/line/152/msg_text",
+    "ja": "否、妾と言葉を交わした口を\nそのような下卑た言葉で汚すとは――\nこれすなわち妾への侮辱",
+    "en": "No. To sully the very mouth that addressed me with such vile words is an insult to my person."
+  },
+  {
+    "id": "section/5312/line/153/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5312/line/153/msg_text",
+    "ja": "その罪、死をもってしか償えぬ",
+    "en": "Only death can atone for that crime."
+  },
+  {
+    "id": "section/5312/line/154/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/154/msg_text",
+    "ja": "言っとくけど、\nツンデレの照れ隠しとかでなく\nこの姫さんマジで言ってるからな？",
+    "en": "Just so we’re clear, the Princess isn’t a tsundere trying to hide how she feels. She means it."
+  },
+  {
+    "id": "section/5312/line/155/msg_character",
+    "ja": "貴族の青年",
+    "en": "Young Nobleman"
+  },
+  {
+    "id": "section/5312/line/155/msg_text",
+    "ja": "た……助けて！　誰か！　殺される！",
+    "en": "H-help! Somebody! She’s going to kill me!"
+  },
+  {
+    "id": "section/5312/line/156/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/156/msg_text",
+    "ja": "あんたも諦めなよ。\n姫さんを怒らせちまったんだから、\nしゃあねぇって",
+    "en": "You might as well give up, pal. You made the Princess angry. It is what it is."
+  },
+  {
+    "id": "section/5312/line/157/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/157/msg_text",
+    "ja": "いや、アル、止めろよ！？\n殺されるほどじゃねぇだろ！",
+    "en": "Al, do something! He doesn’t deserve to die for this!"
+  },
+  {
+    "id": "section/5312/line/158/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/158/msg_text",
+    "ja": "やだよ。止めに入ったら\nオレが姫さんに殺されちまうっての",
+    "en": "No way. If I step in, the Princess’ll kill me instead."
+  },
+  {
+    "id": "section/5312/line/159/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/159/msg_text",
+    "ja": "お前ホント役に立たねぇのな！？",
+    "en": "You’re really no use at all, are you?!"
+  },
+  {
+    "id": "section/5312/line/160/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/160/msg_text",
+    "ja": "ああもう俺が止めに入るしかねぇじゃねえか",
+    "en": "Ugh, I guess I’ll have to step in myself."
+  },
+  {
+    "id": "section/5312/line/161/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/5312/line/161/msg_text",
+    "ja": "スバルくん、なんて立派な……\n自分の悪口を言った相手を助けるなんて",
+    "en": "How noble of you, Subaru… Saving someone who said such things about you."
+  },
+  {
+    "id": "section/5312/line/162/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/162/msg_text",
+    "ja": "プリシラ、\n言われてたのは俺のことなんだろ。\n俺は気にしてねぇから、許してやれよ",
+    "en": "Priscilla, he was talking about me, right? I don’t mind, so let him off the hook."
+  },
+  {
+    "id": "section/5312/line/163/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5312/line/163/msg_text",
+    "ja": "貴様のことなど知らん。凡愚が凡愚の話を\n妾にわざわざ聞かせることが許せぬだけよ",
+    "en": "You matter little to me. I simply refuse to listen to one fool prattle on about another."
+  },
+  {
+    "id": "section/5312/line/164/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5312/line/164/msg_text",
+    "ja": "しかし、妾に意見するとは\n命知らずの豚もいたものよな",
+    "en": "Still, what a reckless little pig you must be to presume to tell me what to do."
+  },
+  {
+    "id": "section/5312/line/165/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/165/msg_text",
+    "ja": "うっ",
+    "en": "Urk."
+  },
+  {
+    "id": "section/5312/line/166/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/5312/line/166/msg_text",
+    "ja": "……いえ、プリシラ様こそ、\nお戯れが過ぎるかと",
+    "en": "…If I may, Lady Priscilla, I believe you’ve taken your little game too far."
+  },
+  {
+    "id": "section/5312/line/16692/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/5312/line/16692/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/5312/line/167/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/167/msg_text",
+    "ja": "待て、レム！",
+    "en": "Wait, Rem!"
+  },
+  {
+    "id": "section/5312/line/168/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5312/line/168/msg_text",
+    "ja": "メイド風情が妾の前に立つとは。\n命がいらぬと見えるな",
+    "en": "A mere maid stands in my way. You must have little use for your life."
+  },
+  {
+    "id": "section/5312/line/169/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/5312/line/169/msg_text",
+    "ja": "そんなもの、惜しくありません",
+    "en": "I have no attachment to it."
+  },
+  {
+    "id": "section/5312/line/170/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5312/line/170/msg_text",
+    "ja": "……ほう",
+    "en": "…Oh?"
+  },
+  {
+    "id": "section/5312/line/171/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5312/line/171/msg_text",
+    "ja": "覚悟のこもった、悪くない目をする。\n些か危うい光を宿してもいるがな",
+    "en": "There’s resolve in those eyes. Quite becoming, though there’s something dangerous in their gleam."
+  },
+  {
+    "id": "section/5312/line/172/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5312/line/172/msg_text",
+    "ja": "そこな凡愚のためか？",
+    "en": "Is it for that fool over there?"
+  },
+  {
+    "id": "section/5312/line/173/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5312/line/173/msg_text",
+    "ja": "先ほど貴様、妾がその凡愚を\nかばっていると勘違いしておったな",
+    "en": "You said earlier that I was defending the fool. You were mistaken."
+  },
+  {
+    "id": "section/5312/line/174/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5312/line/174/msg_text",
+    "ja": "妾に突っかかるのも、それが理由か？\n妾に凡愚を取られるとでも思ったのか？",
+    "en": "Is that why you’re picking a fight with me? Did you think I’d take your fool away?"
+  },
+  {
+    "id": "section/5312/line/175/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5312/line/175/msg_text",
+    "ja": "ふふ、面白い。\n凡愚のために、その目の光。\nしかも、ただの誤解に命を懸けようとは",
+    "en": "Heh. How amusing. That gleam in your eyes, all for a fool. You would even stake your life on a simple misunderstanding."
+  },
+  {
+    "id": "section/5312/line/176/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5312/line/176/msg_text",
+    "ja": "メイドよ、貴様に免じて、\n此度の無礼は見逃してやろう。\n妾の寛大さに感謝せよ",
+    "en": "Very well, maid. For your sake I’ll overlook this discourtesy. Be grateful for my generosity."
+  },
+  {
+    "id": "section/5312/line/177/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/5312/line/177/msg_text",
+    "ja": "今宵は、良い道化を見た",
+    "en": "Tonight, I’ve seen a jester worth watching."
+  },
+  {
+    "id": "section/5312/line/178/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/5312/line/178/msg_text",
+    "ja": "……お褒めの言葉と受け取っておきます",
+    "en": "…I’ll take that as a compliment."
+  },
+  {
+    "id": "section/5312/line/179/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/179/msg_text",
+    "ja": "おお、奇跡だな、兄弟、\nいやマジでびっくりしたよ、オレ",
+    "en": "Well, that’s a miracle, brother. I’m serious. I did not see that coming."
+  },
+  {
+    "id": "section/5312/line/180/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/180/msg_text",
+    "ja": "ホントはお前の仕事だろ。\nちゃんとやれよ",
+    "en": "Dealing with her is supposed to be your job. Do it properly."
+  },
+  {
+    "id": "section/5312/line/181/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/181/msg_text",
+    "ja": "全盛期過ぎた下り坂のおっさんに\n過度な期待すんなって。\n面倒事からは距離おいた方が楽なんだよ",
+    "en": "Don’t expect too much from an old man past his prime and goin’ downhill. Life’s easier when you keep your distance from trouble."
+  },
+  {
+    "id": "section/5312/line/182/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/182/msg_text",
+    "ja": "ダメなおっさんの人生の秘訣とか\n聞きたくねぇんだよ",
+    "en": "I don’t need life tips from a washed-up old man."
+  },
+  {
+    "id": "section/5312/line/184/msg_character",
+    "ja": "貴族の青年",
+    "en": "Young Nobleman"
+  },
+  {
+    "id": "section/5312/line/184/msg_text",
+    "ja": "た、助けていただいて\nありがとうございます",
+    "en": "Th-thank you for saving me."
+  },
+  {
+    "id": "section/5312/line/185/msg_character",
+    "ja": "貴族の青年",
+    "en": "Young Nobleman"
+  },
+  {
+    "id": "section/5312/line/185/msg_text",
+    "ja": "ところで、あの\n先ほどのやり取りをうかがうに\nもしかして……",
+    "en": "By the way, um, from what I just heard… Are you perhaps…?"
+  },
+  {
+    "id": "section/5312/line/186/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/186/msg_text",
+    "ja": "ああ、俺がナツキ・スバルだ",
+    "en": "Yeah. I’m Subaru Natsuki."
+  },
+  {
+    "id": "section/5312/line/187/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/187/msg_text",
+    "ja": "どうせ噂流すなら、いい噂にしてくれ",
+    "en": "If you’re going to spread rumors about me, make them good ones."
+  },
+  {
+    "id": "section/5312/line/188/msg_character",
+    "ja": "貴族の青年",
+    "en": "Young Nobleman"
+  },
+  {
+    "id": "section/5312/line/188/msg_text",
+    "ja": "は……はいっ！　申し訳ありませんでした！",
+    "en": "Y-yes! Please forgive me!"
+  },
+  {
+    "id": "section/5312/line/189/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/189/msg_text",
+    "ja": "やれやれ……それにしても、レム",
+    "en": "Sheesh… And Rem?"
+  },
+  {
+    "id": "section/5312/line/190/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/5312/line/190/msg_text",
+    "ja": "――。はい、スバルくん、なんでしょう",
+    "en": "—Yes, Subaru? What is it?"
+  },
+  {
+    "id": "section/5312/line/191/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/191/msg_text",
+    "ja": "なんでしょうじゃねぇよ。\n無理しすぎだぜ、何かあったら困るだろ",
+    "en": "Don’t “what is it” me! You pushed it too far. What if something had happened to you?"
+  },
+  {
+    "id": "section/5312/line/192/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/5312/line/192/msg_text",
+    "ja": "ごめんなさい。\nどうしても、我慢できなくなってしまって",
+    "en": "I’m sorry. I just couldn’t bear it any longer."
+  },
+  {
+    "id": "section/5312/line/193/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/193/msg_text",
+    "ja": "ったく、何もなかったからよかったけど。\nそれと……",
+    "en": "Well, I’m glad nothing happened. And…"
+  },
+  {
+    "id": "section/5312/line/194/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/5312/line/194/msg_text",
+    "ja": "それと？",
+    "en": "And?"
+  },
+  {
+    "id": "section/5312/line/195/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/195/msg_text",
+    "ja": "ありがとな、レム。\nプリシラ相手に一歩も引かなくて、\n格好よかったぜ",
+    "en": "Thanks, Rem. You didn’t give an inch, even to Priscilla. You were incredible."
+  },
+  {
+    "id": "section/5312/line/196/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/5312/line/196/msg_text",
+    "ja": "はい！　スバルくんのレムですから！",
+    "en": "Yes! I’m your Rem, after all!"
+  },
+  {
+    "id": "section/5312/line/197/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/197/msg_text",
+    "ja": "ひゅーっひゅーっ、熱いねー！",
+    "en": "Whoo! Whoo! Things are heating up!"
+  },
+  {
+    "id": "section/5312/line/198/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/5312/line/198/msg_text",
+    "ja": "まだいたのかよ！\nしょぼくれたおっさんは早くいけよ！",
+    "en": "You’re still here?! Go on, get lost, you miserable old man!"
+  },
+  {
+    "id": "section/5312/line/199/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/199/msg_text",
+    "ja": "ちっ、またな、兄弟",
+    "en": "Tch. See you, brother."
+  },
+  {
+    "id": "section/5312/line/200/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/5312/line/200/msg_text",
+    "ja": "嬢ちゃんも、な",
+    "en": "You too, miss."
+  },
+  {
+    "id": "section/5312/line/201/msg_character",
+    "ja": "貴族の青年",
+    "en": "Young Nobleman"
+  },
+  {
+    "id": "section/5312/line/201/msg_text",
+    "ja": "あの――",
+    "en": "Um, excuse me…"
+  },
+  {
+    "id": "section/5312/scene/3030/name",
+    "ja": "天の配材[♪]",
+    "en": "Heaven’s Dispensation[♪]"
+  },
+  {
+    "id": "section/5312/scene/3030/route",
+    "ja": "IFルート：パーティ プリシラver.",
+    "en": "IF Route: Party (Priscilla)"
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "id": "section/1041/line/17/msg_text",
+    "ja": "――爽やか美青年である上に、偉ぶらず気さ\nくな態度のラインハルトと話すうちに、スバ\nルは……",
+    "en": "Reinhard is handsome and composed, and easy to talk to despite his standing. As their conversation continues, Subaru…"
+  },
+  {
+    "id": "section/1041/line/18/msg_text",
+    "ja": "――王都の裏通り・昼",
+    "en": "Royal Capital, Back Alley — Day"
+  },
+  {
+    "id": "section/1041/line/19/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/19/msg_text",
+    "ja": "時に、スバルはどうしてこんな路地に？\n何か用事でも？",
+    "en": "By the way, Subaru, what brings you to an alley like this? Were you on an errand?"
+  },
+  {
+    "id": "section/1041/line/20/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/20/msg_text",
+    "ja": "よかったら、詳しく聞かせてほしい",
+    "en": "If you don’t mind, I’d like to hear more about it."
+  },
+  {
+    "id": "section/1041/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/21/msg_text",
+    "ja": "あー、事情、事情か……。\nいや、そこまで迷惑はかけられねぇ。\nあとは自分で何とかするさ",
+    "en": "Ah, the details, huh…? No, I can’t ask that much of you. I’ll figure out the rest myself."
+  },
+  {
+    "id": "section/1041/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/22/msg_text",
+    "ja": "（ホントはラインハルトの力が借りたい\n　とこではあるんだが……あの子が、\n　衛兵は避けたいって言ってたからな）",
+    "en": "(I’d love to have Reinhard’s help, but she said she wanted to stay away from the guards…)"
+  },
+  {
+    "id": "section/1041/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/23/msg_text",
+    "ja": "けど、代わりに\n伝言を一つ頼まれてくれると嬉しい",
+    "en": "What I would appreciate is if you could pass along a message for me."
+  },
+  {
+    "id": "section/1041/line/24/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/24/msg_text",
+    "ja": "もちろん、喜んで。\n誰に何を伝えればいい？",
+    "en": "Of course. I’d be happy to. What’s the message, and who’s it for?"
+  },
+  {
+    "id": "section/1041/line/24/option/0/msg_quote",
+    "ja": "サテ……いや、\n実は、名前は知らないんだ",
+    "en": "Sate… No, actually, I don’t know her name."
+  },
+  {
+    "id": "section/1041/line/24/option/0/msg_quote_subject",
+    "ja": "名前で",
+    "en": "Identify her by name"
+  },
+  {
+    "id": "section/1041/line/24/option/1/msg_quote",
+    "ja": "えっと……\n見た目が結構特徴的なんだけど……",
+    "en": "Well… She looks pretty distinctive…"
+  },
+  {
+    "id": "section/1041/line/24/option/1/msg_quote_subject",
+    "ja": "外見で",
+    "en": "Describe her appearance"
+  },
+  {
+    "id": "section/1041/line/25/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/25/msg_text",
+    "ja": "名前も知らない相手に、伝言？\nますます複雑な状況みたいだね",
+    "en": "A message for someone whose name you don’t know? This sounds even more complicated than I thought."
+  },
+  {
+    "id": "section/1041/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/26/msg_text",
+    "ja": "白いローブを着た、銀髪の女の子だ。\n付け加えると、超絶美少女！",
+    "en": "A silver-haired girl in a white robe. Also, she’s drop-dead gorgeous!"
+  },
+  {
+    "id": "section/1041/line/27/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/27/msg_text",
+    "ja": "白いローブに銀髪……",
+    "en": "Silver hair and a white robe…"
+  },
+  {
+    "id": "section/1041/line/27/option/0/msg_quote",
+    "ja": "ひょっとして、心当たりあるとか？",
+    "en": "Wait, do you know who I mean?"
+  },
+  {
+    "id": "section/1041/line/27/option/0/msg_quote_subject",
+    "ja": "表情に反応",
+    "en": "Notice his expression"
+  },
+  {
+    "id": "section/1041/line/27/option/1/msg_quote",
+    "ja": "ああ、白いローブに銀髪の超絶美少女だ",
+    "en": "Right. A drop-dead gorgeous, silver-haired girl in a white robe."
+  },
+  {
+    "id": "section/1041/line/27/option/1/msg_quote_subject",
+    "ja": "言葉に反応",
+    "en": "Confirm the description"
+  },
+  {
+    "id": "section/1041/line/28/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/28/msg_text",
+    "ja": "いや……確かに特徴的だ。\n気に留めておくよ",
+    "en": "No… But that is a distinctive description. I’ll keep it in mind."
+  },
+  {
+    "id": "section/1041/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/29/msg_text",
+    "ja": "じゃあ……もしその子を見かけたら、\n何があっても盗品蔵には近付くなって\n伝えてくれ",
+    "en": "Okay… If you see her, tell her to stay away from the loot house, no matter what."
+  },
+  {
+    "id": "section/1041/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/30/msg_text",
+    "ja": "探し物は、必ずこの俺が見つけて\n届けるからって",
+    "en": "Tell her I’ll find what she’s looking for and bring it to her myself. I promise."
+  },
+  {
+    "id": "section/1041/line/31/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/31/msg_text",
+    "ja": "わかった。\nもしその女性に出会ったら必ず伝えよう",
+    "en": "Understood. If I meet the young woman, I’ll be sure to tell her."
+  },
+  {
+    "id": "section/1041/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1041/line/32/msg_text",
+    "ja": "ありがとう！\nこの礼はいずれ！",
+    "en": "Thanks! I’ll pay you back for this someday!"
+  },
+  {
+    "id": "section/1041/line/33/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/33/msg_text",
+    "ja": "ああ、気を付けて",
+    "en": "Of course. Take care."
+  },
+  {
+    "id": "section/1041/line/34/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/34/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1041/line/35/msg_character",
+    "ja": "Complete",
+    "en": "Complete"
+  },
+  {
+    "id": "section/1041/line/35/msg_text",
+    "ja": "剣聖ラインハルト",
+    "en": "Reinhard the Sword Saint"
+  },
+  {
+    "id": "section/1041/line/80/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/80/msg_text",
+    "ja": "わかった、綺麗な女性なんだね。\nそれもちゃんと覚えておくことにするよ",
+    "en": "I see, she’s beautiful. I’ll be sure to remember that as well."
+  },
+  {
+    "id": "section/1041/line/81/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/1041/line/81/msg_text",
+    "ja": "名前は、言えないといったところか……\nどんな特徴か、聞かせてくれないか？",
+    "en": "You can’t give me her name, I take it… Could you describe her?"
+  },
+  {
+    "id": "section/1041/scene/6/name",
+    "ja": "伝言",
+    "en": "A Message"
+  },
+  {
+    "id": "section/1041/scene/6/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

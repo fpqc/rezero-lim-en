@@ -1,0 +1,792 @@
+[
+  {
+    "id": "section/910012/line/1/msg_text",
+    "ja": "――突如タコ型の魔獣に襲われたスバルたち\nだったが……",
+    "en": "An octopus-like mabeast had attacked Subaru and the others out of nowhere…"
+  },
+  {
+    "id": "section/910012/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/10/msg_text",
+    "ja": "嘘だろ、うようよいやがるじゃねぇか……！",
+    "en": "You've gotta be kidding me. It's swarming with them!"
+  },
+  {
+    "id": "section/910012/line/11/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910012/line/11/msg_text",
+    "ja": "オクタゴンがあんなにいるなんて……",
+    "en": "So many Octagons…"
+  },
+  {
+    "id": "section/910012/line/12/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910012/line/12/msg_text",
+    "ja": "陸に上がってくることもある魔獣です。\n水際には近づかないようにしてください",
+    "en": "They can come ashore, too. Please keep away from the water's edge."
+  },
+  {
+    "id": "section/910012/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/13/msg_text",
+    "ja": "ここ、こんなに魔獣出るところだったのか？",
+    "en": "Have there always been this many mabeasts here?"
+  },
+  {
+    "id": "section/910012/line/14/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910012/line/14/msg_text",
+    "ja": "いえ。ここに魔獣が出るという話は\n聞いたことがありません",
+    "en": "No. I've never heard of them appearing here."
+  },
+  {
+    "id": "section/910012/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/15/msg_text",
+    "ja": "避暑地って話だったし、そうだよな。\n……もしかして、俺たち以外の客がいないの\nはこれが原因なのか？",
+    "en": "Right, it's supposed to be a summer resort. Wait, is this why we're the only visitors?"
+  },
+  {
+    "id": "section/910012/line/16/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910012/line/16/msg_text",
+    "ja": "どうやら無事みたいね、バルス",
+    "en": "I see you survived, Barusu."
+  },
+  {
+    "id": "section/910012/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/17/msg_text",
+    "ja": "ああ、エミリアたんと\nレムのお陰でなんとかな",
+    "en": "Yeah, thanks to Emilia-tan and Rem."
+  },
+  {
+    "id": "section/910012/line/18/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910012/line/18/msg_text",
+    "ja": "そう。……けど、これでは\n水の中で遊ぶのは無理そうね",
+    "en": "I see… Well, it looks like swimming is out of the question."
+  },
+  {
+    "id": "section/910012/line/19/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910012/line/19/msg_text",
+    "ja": "そんな……",
+    "en": "Oh no…"
+  },
+  {
+    "id": "section/910012/line/2/msg_text",
+    "ja": "――大瀑布ほとり・昼",
+    "en": "By the Great Waterfall, daytime."
+  },
+  {
+    "id": "section/910012/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/20/msg_text",
+    "ja": "それで、はいそうですか、って納得するほど\n俺は物わかりがよくないぜ",
+    "en": "If you think I'm just going to shrug and go along with that, you don't know me very well."
+  },
+  {
+    "id": "section/910012/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/21/msg_text",
+    "ja": "とりあえず、周囲を調べて\nここで何が起きているのか突き止めよう",
+    "en": "Let's look around and find out what's happening here first."
+  },
+  {
+    "id": "section/910012/line/22/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910012/line/22/msg_text",
+    "ja": "……そうね。さっき、向こう側で瀑布の家を\n見たわ。そこに話を聞きにいきましょう",
+    "en": "…All right. Ram saw a waterfall hut over there earlier. Let's ask around there."
+  },
+  {
+    "id": "section/910012/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/23/msg_text",
+    "ja": "瀑布の家？",
+    "en": "A waterfall hut?"
+  },
+  {
+    "id": "section/910012/line/24/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910012/line/24/msg_text",
+    "ja": "バルスは瀑布の家も知らないの？",
+    "en": "Doesn't Barusu know what a waterfall hut is, either?"
+  },
+  {
+    "id": "section/910012/line/25/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910012/line/25/msg_text",
+    "ja": "大瀑布には、瀑布の家が付き物なのよ。\nダイスキヤキやオクタヤキをみんなで\n食べるところみたい",
+    "en": "The Great Waterfall always has waterfall huts. Apparently, everyone goes there for things like daisukiyaki and octayaki."
+  },
+  {
+    "id": "section/910012/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/26/msg_text",
+    "ja": "気になる名前も出てきたけど、\nなんとなく理解した。\n海の家の大瀑布バージョンで、瀑布の家ね",
+    "en": "Those names are raising some questions, but I think I get it. Like a beach hut, except it's at the Great Waterfall."
+  },
+  {
+    "id": "section/910012/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/27/msg_text",
+    "ja": "じゃあ、みんなもそれで大丈夫か？",
+    "en": "All right, is everyone good with that?"
+  },
+  {
+    "id": "section/910012/line/28/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910012/line/28/msg_text",
+    "ja": "はい、お供します",
+    "en": "Yes, I'll come along."
+  },
+  {
+    "id": "section/910012/line/28836/msg_character",
+    "ja": "オクタゴン",
+    "en": "Octagon"
+  },
+  {
+    "id": "section/910012/line/28836/msg_text",
+    "ja": "―――ッ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/910012/line/29/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910012/line/29/msg_text",
+    "ja": "うん。せっかくきたのに、\nこのまま帰れないものね",
+    "en": "Of course. After coming all this way, we can't just go home."
+  },
+  {
+    "id": "section/910012/line/3/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910012/line/3/msg_text",
+    "ja": "やああああ！",
+    "en": "Hyaaah!"
+  },
+  {
+    "id": "section/910012/line/30/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/910012/line/30/msg_text",
+    "ja": "リアがいくなら、もちろんボクもいくよ",
+    "en": "If Lia's going, so am I, of course."
+  },
+  {
+    "id": "section/910012/line/31/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/910012/line/31/msg_text",
+    "ja": "にーちゃがいくなら、ベティーもいくかしら",
+    "en": "If Bubby is going, then so is Betty, I suppose."
+  },
+  {
+    "id": "section/910012/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/32/msg_text",
+    "ja": "よし、じゃあいこうぜ",
+    "en": "All right, let's go."
+  },
+  {
+    "id": "section/910012/line/33/msg_text",
+    "ja": "――瀑布の家・昼",
+    "en": "The waterfall hut, daytime."
+  },
+  {
+    "id": "section/910012/line/34/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910012/line/34/msg_text",
+    "ja": "ここがさっきラムが見かけた\n瀑布の家だけど――",
+    "en": "This is the waterfall hut Ram saw earlier, but…"
+  },
+  {
+    "id": "section/910012/line/35/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/910012/line/35/msg_text",
+    "ja": "――うおぉぉぉぉぉん！",
+    "en": "Waaaaaaaah!"
+  },
+  {
+    "id": "section/910012/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/36/msg_text",
+    "ja": "うお、なんだ！？",
+    "en": "Whoa, what was that?!"
+  },
+  {
+    "id": "section/910012/line/37/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/910012/line/37/msg_text",
+    "ja": "もう終わりだぁ！　おしまいなんだぁ！",
+    "en": "It's over! It's all over for me!"
+  },
+  {
+    "id": "section/910012/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/38/msg_text",
+    "ja": "瀑布の家のオッチャンが、\nたこ焼きっぽいの焼きながら酒飲んで\n泣いてんな……",
+    "en": "The old guy at the hut's drinking and crying while he grills what looks like takoyaki…"
+  },
+  {
+    "id": "section/910012/line/39/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910012/line/39/msg_text",
+    "ja": "あの、どうしたんですか？",
+    "en": "Um, what's the matter?"
+  },
+  {
+    "id": "section/910012/line/4/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910012/line/4/msg_text",
+    "ja": "スバルくんを離せッ！",
+    "en": "Let Subaru go!"
+  },
+  {
+    "id": "section/910012/line/40/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/910012/line/40/msg_text",
+    "ja": "どうしたもこうしたもあるかぁー！",
+    "en": "What's the matter?! What do you think is the matter?!"
+  },
+  {
+    "id": "section/910012/line/41/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/910012/line/41/msg_text",
+    "ja": "女房に逃げられ、客にも逃げられて\n俺はもうおしまいだぁ！\n今度は何に逃げられたらいいってんだ！？",
+    "en": "My wife left me, my customers left me, I'm finished! Who am I supposed to get left by next?!"
+  },
+  {
+    "id": "section/910012/line/42/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/910012/line/42/msg_text",
+    "ja": "そんなんならもうね、俺の方から逃げる！",
+    "en": "If that's how it's gonna be, I'll be the one who leaves!"
+  },
+  {
+    "id": "section/910012/line/43/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910012/line/43/msg_text",
+    "ja": "あっ、そっちは！",
+    "en": "Ah, that way leads to…!"
+  },
+  {
+    "id": "section/910012/line/44/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/910012/line/44/msg_text",
+    "ja": "ぐああああああああああ！！",
+    "en": "Aaaaaaagh!!"
+  },
+  {
+    "id": "section/910012/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/45/msg_text",
+    "ja": "オッチャン！？　大丈夫か？",
+    "en": "Mister?! Are you okay?"
+  },
+  {
+    "id": "section/910012/line/46/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/910012/line/46/msg_text",
+    "ja": "あー、心配しないでもいいよ。\nいつものことだからさ",
+    "en": "Ah, don't worry about him. He does this all the time."
+  },
+  {
+    "id": "section/910012/line/47/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910012/line/47/msg_text",
+    "ja": "いつものことなんだ……",
+    "en": "He does this all the time…?"
+  },
+  {
+    "id": "section/910012/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/48/msg_text",
+    "ja": "なぁ、さっき急に\nあの魔獣に襲われたんだけど。\nここで何が起きてるのか知ってるか？",
+    "en": "Hey, one of those mabeasts jumped me out of nowhere earlier. Do you know what's going on here?"
+  },
+  {
+    "id": "section/910012/line/49/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/910012/line/49/msg_text",
+    "ja": "そっか、兄ちゃんたち知らないのか。\nじゃあ、オクタヤキ買ってくれたら\n話してもいいよ",
+    "en": "Oh, you folks don't know? I'll tell you if you buy some octayaki."
+  },
+  {
+    "id": "section/910012/line/5/msg_character",
+    "ja": "オクタゴン",
+    "en": "Octagon"
+  },
+  {
+    "id": "section/910012/line/5/msg_text",
+    "ja": "―――ッ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/910012/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/50/msg_text",
+    "ja": "こっちじゃたこ焼きをオクタヤキって\n言うのか。わかった、じゃあ一箱もらうよ",
+    "en": "So that's what you call takoyaki here. Okay, I'll take a box."
+  },
+  {
+    "id": "section/910012/line/51/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/910012/line/51/msg_text",
+    "ja": "へへ、まいどありー",
+    "en": "Heh heh. Thanks for your business!"
+  },
+  {
+    "id": "section/910012/line/52/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/910012/line/52/msg_text",
+    "ja": "店主っぽいあの男よりも、この子どもの方が\nよっぽどしっかりしてるかしら……",
+    "en": "This child has a much better head on his shoulders than the man who seems to own the place, I suppose…"
+  },
+  {
+    "id": "section/910012/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/53/msg_text",
+    "ja": "それで、何があったんだ？",
+    "en": "So, what happened?"
+  },
+  {
+    "id": "section/910012/line/54/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/910012/line/54/msg_text",
+    "ja": "数日前から急にオクタゴンが現れて、\n暴れ始めたんだ。普段この辺りに\n魔獣はいないはずなんだけどな",
+    "en": "A few days ago the Octagons showed up out of nowhere and started causing trouble. There aren't usually any mabeasts around here."
+  },
+  {
+    "id": "section/910012/line/55/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/910012/line/55/msg_text",
+    "ja": "どうにか駆除しようって\nここで商売してた人たちと協力したんだけど\nどうにもならなくてさ",
+    "en": "We got together with the other merchants to try to drive them off. Nothing worked."
+  },
+  {
+    "id": "section/910012/line/56/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/910012/line/56/msg_text",
+    "ja": "商人も客もみんないなくなって、\n今は俺たちしかいないってわけ",
+    "en": "The merchants and customers all left. We're the only ones still here."
+  },
+  {
+    "id": "section/910012/line/57/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910012/line/57/msg_text",
+    "ja": "騎士団にはもう報告したの？",
+    "en": "Have you told the knights yet?"
+  },
+  {
+    "id": "section/910012/line/58/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/910012/line/58/msg_text",
+    "ja": "うん。\nけど、到着はまだ先になるみたいで",
+    "en": "Yeah, but it sounds like they won't get here for a while."
+  },
+  {
+    "id": "section/910012/line/59/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/910012/line/59/msg_text",
+    "ja": "よりにもよって、\nオクタゴンが出るなんて運がないのよ",
+    "en": "Octagons, of all things. What rotten luck, I suppose."
+  },
+  {
+    "id": "section/910012/line/6/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910012/line/6/msg_text",
+    "ja": "大丈夫？　痛いところはない？",
+    "en": "Are you all right? Does it hurt anywhere?"
+  },
+  {
+    "id": "section/910012/line/60/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/910012/line/60/msg_text",
+    "ja": "そうだねー。賢いって有名な魔獣だから、\n駆除するのも面倒だしね",
+    "en": "Yeah. They're known for being clever mabeasts. That makes them hard to get rid of."
+  },
+  {
+    "id": "section/910012/line/61/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/910012/line/61/msg_text",
+    "ja": "くそぉ、商売あがったりだよ！\nせっかく女房への未練を断ち切って、\nここで商売始めたってのによぉ",
+    "en": "Damn it, my business is ruined! I finally got over my wife and started this place, too!"
+  },
+  {
+    "id": "section/910012/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/62/msg_text",
+    "ja": "オッチャンも他に逃げようとは\n思わなかったのか？",
+    "en": "Didn't you ever think about packing up and going somewhere else?"
+  },
+  {
+    "id": "section/910012/line/63/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/910012/line/63/msg_text",
+    "ja": "俺も何回も言ったんだけどなー",
+    "en": "I've told him that plenty of times."
+  },
+  {
+    "id": "section/910012/line/64/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/910012/line/64/msg_text",
+    "ja": "だって、女房と初めて出会ったのが\nここだったから……",
+    "en": "But this is where I first met my wife…"
+  },
+  {
+    "id": "section/910012/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/65/msg_text",
+    "ja": "全然断ち切れてねぇじゃねぇか！",
+    "en": "You're not over her at all!"
+  },
+  {
+    "id": "section/910012/line/66/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/910012/line/66/msg_text",
+    "ja": "けど、そういう事情だと\nやっぱりここで遊ぶのは難しいかもね",
+    "en": "Well, with all that going on, I guess we really can't play here."
+  },
+  {
+    "id": "section/910012/line/67/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/910012/line/67/msg_text",
+    "ja": "決まりかしら。\nさっさと屋敷に帰るのよ",
+    "en": "Then it's settled, I suppose. Let's get back to the mansion."
+  },
+  {
+    "id": "section/910012/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/68/msg_text",
+    "ja": "やだやだ！　俺の夏はまだこれからなんだ！",
+    "en": "No, no, no! My summer's just getting started!"
+  },
+  {
+    "id": "section/910012/line/69/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910012/line/69/msg_text",
+    "ja": "スバルくん……",
+    "en": "Subaru…"
+  },
+  {
+    "id": "section/910012/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/7/msg_text",
+    "ja": "あぁ、大丈夫だ。助かった。\n危うくヒロインムーブするとこだったぜ……",
+    "en": "Yeah, I'm fine. Thanks for saving me. I almost went full damsel in distress there…"
+  },
+  {
+    "id": "section/910012/line/70/msg_character",
+    "ja": "屋台の息子",
+    "en": "Stall Owner's Son"
+  },
+  {
+    "id": "section/910012/line/70/msg_text",
+    "ja": "父ちゃん、俺たちもそろそろ\n店畳んだ方がいいんじゃないかー？",
+    "en": "Dad, maybe it's about time we closed up the shop too."
+  },
+  {
+    "id": "section/910012/line/71/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/910012/line/71/msg_text",
+    "ja": "やだやだ！　俺はこの場所で商売したいの！",
+    "en": "No, no, no! I wanna run my shop here!"
+  },
+  {
+    "id": "section/910012/line/72/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/910012/line/72/msg_text",
+    "ja": "大の男が二人してみっともない",
+    "en": "Two grown men making fools of themselves."
+  },
+  {
+    "id": "section/910012/line/73/msg_character",
+    "ja": "屋台のおやじ",
+    "en": "Stall Owner"
+  },
+  {
+    "id": "section/910012/line/73/msg_text",
+    "ja": "じゃあもういいもんね！\n客に出す予定だったオクタヤキ、\n俺が全部食べちゃうもんね！",
+    "en": "Fine, then! I'll eat all the octayaki I was gonna give my customers!"
+  },
+  {
+    "id": "section/910012/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/74/msg_text",
+    "ja": "俺もそれもらっちゃうもんね！",
+    "en": "And I'm having some too!"
+  },
+  {
+    "id": "section/910012/line/75/msg_text",
+    "ja": "そうして、出されたオクタヤキを眺め、",
+    "en": "Subaru stared at the octayaki that had been set before him…"
+  },
+  {
+    "id": "section/910012/line/76/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/910012/line/76/msg_text",
+    "ja": "スバル、何か思いついたの？",
+    "en": "Subaru, did you think of something?"
+  },
+  {
+    "id": "section/910012/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/77/msg_text",
+    "ja": "――あぁ、ティーンときたぜ",
+    "en": "Yeah. Something just clicked."
+  },
+  {
+    "id": "section/910012/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/78/msg_text",
+    "ja": "俺の夏の邪魔をするタコを、\n一網打尽にする方法をな！",
+    "en": "I know how to catch every last octopus that's trying to ruin my summer!"
+  },
+  {
+    "id": "section/910012/line/8/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/910012/line/8/msg_text",
+    "ja": "スバルくん、早く陸に上がってください！\n水の中は危険です",
+    "en": "Get to shore, Subaru! It's dangerous in the water!"
+  },
+  {
+    "id": "section/910012/line/80798/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/910012/line/80798/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/910012/line/9/msg_text",
+    "ja": "陸に上がり、スバルが振り返ると、\n沖の方に無数のタコ型魔獣が泳いでいるのが\n目に入った。",
+    "en": "Once Subaru was back on land, he looked over his shoulder. Countless octopus-like mabeasts bobbed in the water offshore."
+  },
+  {
+    "id": "section/910012/name",
+    "ja": "第3話　瀑布の家",
+    "en": "Episode 3: The Waterfall Hut"
+  },
+  {
+    "id": "section/910012/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/910012/summary",
+    "ja": "第3話　瀑布の家",
+    "en": "Episode 3: The Waterfall Hut"
+  }
+]

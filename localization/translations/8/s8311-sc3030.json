@@ -1,0 +1,852 @@
+[
+  {
+    "id": "section/8311/line/100/msg_text",
+    "ja": "――ロボス高地の頂上砦・夜",
+    "en": "The summit fort in the Lobos Highlands, nighttime."
+  },
+  {
+    "id": "section/8311/line/101/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/101/msg_text",
+    "ja": "メリオの奴が、亜人連合に\n情報を流してるだと……？",
+    "en": "Melio's been feeding information to the Demi-Human Alliance…?"
+  },
+  {
+    "id": "section/8311/line/102/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/102/msg_text",
+    "ja": "――はい",
+    "en": "Yes, sir."
+  },
+  {
+    "id": "section/8311/line/103/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/103/msg_text",
+    "ja": "確かに、前からこっちの情報が漏れてる\n気配はあったが……その犯人がメリオ？\n証拠はあるのか？",
+    "en": "I've suspected a leak for a while… but Melio? Do you have proof?"
+  },
+  {
+    "id": "section/8311/line/104/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/104/msg_text",
+    "ja": "あいつがここの倉庫に出入りしているのは、\n知ってますよね？",
+    "en": "You know he's been going in and out of the storeroom here, right?"
+  },
+  {
+    "id": "section/8311/line/105/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/105/msg_text",
+    "ja": "ああ。あの消える力を使って忍び込んで、\n煙草とかをこっそり持ってきてるんだろ",
+    "en": "Yeah. He makes himself disappear and sneaks in to bring back tobacco and the like."
+  },
+  {
+    "id": "section/8311/line/106/msg_text",
+    "ja": "ロボス高地の頂上砦で\n倉庫に出入りできるのは、兵站部の者か\n一部の高官に限られている。",
+    "en": "At the summit fort in the Lobos Highlands, only the supply corps and a few senior officers could enter the storeroom."
+  },
+  {
+    "id": "section/8311/line/107/msg_text",
+    "ja": "それがいつの頃からか、メリオが\n倉庫に忍び込んで亜人の口に合う煙草などを\n中隊の皆にこっそり渡すようになっていた。",
+    "en": "At some point Melio had started sneaking in and bringing the company tobacco and other things more to demi-human tastes."
+  },
+  {
+    "id": "section/8311/line/108/msg_text",
+    "ja": "非公式の部隊として、酒や煙草の配給も\n最低限のマダラ中隊であるがゆえ、\nマダラもあえて目をつぶっていた。",
+    "en": "As an unofficial unit, Madara Company got meager rations of tobacco and liquor. Madara chose to look the other way."
+  },
+  {
+    "id": "section/8311/line/109/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/109/msg_text",
+    "ja": "倉庫にこっそり亜人連合の物資が\n隠されてたってのは、俺も聞いた",
+    "en": "I heard they'd found Demi-Human Alliance supplies tucked away in there."
+  },
+  {
+    "id": "section/8311/line/110/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/110/msg_text",
+    "ja": "ちょっと出来すぎな話かとも思ったが、\nこの戦況じゃ撤退のたびに物資を運び去る\nことをしなくなっても不思議じゃない",
+    "en": "Seemed a little too convenient, but the way things are going, I wouldn't blame them for leaving supplies behind when they retreat."
+  },
+  {
+    "id": "section/8311/line/111/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/111/msg_text",
+    "ja": "そこじゃないんです。その……客観性に\n欠けるのは承知の上で、俺は、鼻が利きます。",
+    "en": "That's beside the point. I know it's only my word, but… I have a good nose."
+  },
+  {
+    "id": "section/8311/line/112/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/112/msg_text",
+    "ja": "倉庫にいく前にあいつからしていたインクの\n匂いが、いったあとに消えてるんです",
+    "en": "He smells of ink before he goes to the storeroom. When he comes back, the smell's gone."
+  },
+  {
+    "id": "section/8311/line/113/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/113/msg_text",
+    "ja": "たぶん、手紙か何か、\n書き物を倉庫に置いてきている……",
+    "en": "I think he's leaving a letter or some other kind of written message in there…"
+  },
+  {
+    "id": "section/8311/line/114/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/114/msg_text",
+    "ja": "お前の鼻は、そんなもんまで\n嗅ぎ分けちまうのか",
+    "en": "Your nose can pick up on something like that?"
+  },
+  {
+    "id": "section/8311/line/115/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/115/msg_text",
+    "ja": "収容所で文書を複製する作業を手伝わされて\n……王国軍で使う黒インクの匂いは\n覚えちまいましたから",
+    "en": "They made me help copy documents at the camp… I know the smell of the Royal Army's black ink by now."
+  },
+  {
+    "id": "section/8311/line/116/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/116/msg_text",
+    "ja": "嘘――ってことは、なさそうだな。\nお前はそういうの苦手な奴だ",
+    "en": "I don't suppose you'd lie about it. You never were any good at that."
+  },
+  {
+    "id": "section/8311/line/117/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/117/msg_text",
+    "ja": "勘違いなら、それでいいんです。ただ――",
+    "en": "I hope I'm wrong. But…"
+  },
+  {
+    "id": "section/8311/line/118/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/118/msg_text",
+    "ja": "――わかった。それ以上言わなくていい。\nお前は、そういうのもできない奴だ",
+    "en": "I understand. You can leave it there. I know you can't bring yourself to do that, either."
+  },
+  {
+    "id": "section/8311/line/119/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/119/msg_text",
+    "ja": "あいつは、気取られたと知ったら\nこっそり消えちまうでしょう。\nそしたらきっと、それっきり……",
+    "en": "If he knows we've caught on, he'll disappear without a word. And that'll be the last we see of him…"
+  },
+  {
+    "id": "section/8311/line/120/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/120/msg_text",
+    "ja": "あいつが消えないで、馬鹿なことも\nやめるように、丸く収めてほしいってわけか。",
+    "en": "So you want me to smooth things over. Get him to stop doing something stupid without making him run off."
+  },
+  {
+    "id": "section/8311/line/121/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/121/msg_text",
+    "ja": "すみません、勝手なことを。\nでも、あいつも弟のためにって必死なんです、",
+    "en": "Sorry to ask so much of you. But he's just trying to do what he can for his brother."
+  },
+  {
+    "id": "section/8311/line/122/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/122/msg_text",
+    "ja": "どうかこのことは、上にだけは――",
+    "en": "Please, whatever you do, keep this from the higher-ups…"
+  },
+  {
+    "id": "section/8311/line/123/msg_text",
+    "ja": "タルコは深く頭を下げて懇願すると、\nマダラがその肩を叩いて顔を上げさせる。",
+    "en": "Tarco bowed his head low as he begged. Madara patted him on the shoulder to make him look up."
+  },
+  {
+    "id": "section/8311/line/124/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/124/msg_text",
+    "ja": "水臭えな。俺はお前らを家族と思ってる。\n俺が、家族を簡単に見捨てるような男に\n見えるか？",
+    "en": "Come on. You're all family to me. Do I look like the sort of man who turns his back on his family so easily?"
+  },
+  {
+    "id": "section/8311/line/125/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/125/msg_text",
+    "ja": "――隊長",
+    "en": "Captain…"
+  },
+  {
+    "id": "section/8311/line/126/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/126/msg_text",
+    "ja": "ようやく出来たシャトランジの相手が\nいなくなっても困るしな……",
+    "en": "Besides, I finally found someone who can play shatranj with me. I'd hate to lose him…"
+  },
+  {
+    "id": "section/8311/line/127/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/127/msg_text",
+    "ja": "任せろ、タルコ。俺の意地にかけて、\nあいつには消えさせねえよ",
+    "en": "Leave it to me, Tarco. On my honor, I won't let him disappear."
+  },
+  {
+    "id": "section/8311/line/128/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/128/msg_text",
+    "ja": "マダラ隊長……\nありがとう……ありがとうございます……！",
+    "en": "Captain Madara… Thank you… Thank you so much!"
+  },
+  {
+    "id": "section/8311/line/129/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/129/msg_text",
+    "ja": "ったく、メリオの奴、意地悪い手ばっかり\n思いつくくせにダチには恵まれやがったな",
+    "en": "Honestly, Melio. How does a man who thinks up such vicious moves end up with such good friends?"
+  },
+  {
+    "id": "section/8311/line/130/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/130/msg_text",
+    "ja": "あいつは優しい奴です。\nただ、ちょっと他よりも臆病なだけで――",
+    "en": "He's a kind man. He's just a little more afraid than most…"
+  },
+  {
+    "id": "section/8311/line/131/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/131/msg_text",
+    "ja": "事が面倒になりそうなら、\n行方を眩ませて済ましてきたんだろうな",
+    "en": "Any time things looked like trouble, I bet he just pulled another vanishing act and left it all behind."
+  },
+  {
+    "id": "section/8311/line/132/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/132/msg_text",
+    "ja": "いいさ。あいつが身動き取れなくなるような\n一手を見付けてやるよ",
+    "en": "Fine. I'll find a move that'll leave him with nowhere to go."
+  },
+  {
+    "id": "section/8311/line/133/msg_text",
+    "ja": "そう言って不敵に笑ったマダラは、\nしばらく悩んでいるようではあった。",
+    "en": "Madara wore a fearless grin as he said it, though he seemed to spend a while thinking it over."
+  },
+  {
+    "id": "section/8311/line/134/msg_text",
+    "ja": "そして、一度麓に退却し、再び頂上砦を\n取り戻し、また亜人連合の攻撃を受けて\n撤退するそのときを境に、消えてしまった。",
+    "en": "They fell back to the foot of the highlands, then retook the summit fort. The Alliance attacked again. It was during that retreat that Madara disappeared."
+  },
+  {
+    "id": "section/8311/line/135/msg_text",
+    "ja": "マダラがどんな一手を打ったのか、\nタルコは知らない。",
+    "en": "Tarco never knew what move Madara had made."
+  },
+  {
+    "id": "section/8311/line/136/msg_text",
+    "ja": "しかし、確かにメリオは、\n身動きが取れなくなっていた。",
+    "en": "But it had certainly left Melio with nowhere to go."
+  },
+  {
+    "id": "section/8311/line/137/msg_text",
+    "ja": "狙ってやったことでは、ないはずだ。\nただ――。",
+    "en": "Surely he hadn't meant for it to happen this way. Still…"
+  },
+  {
+    "id": "section/8311/line/138/msg_character",
+    "ja": "ロット",
+    "en": "Lott"
+  },
+  {
+    "id": "section/8311/line/138/msg_text",
+    "ja": "受け入れるしか、ない。\n誰だって、死ぬ可能性があるのが戦場だナ",
+    "en": "We have to accept it. On a battlefield, any one of us could die."
+  },
+  {
+    "id": "section/8311/line/139/msg_character",
+    "ja": "ロット",
+    "en": "Lott"
+  },
+  {
+    "id": "section/8311/line/139/msg_text",
+    "ja": "隊長は、死神に足を掴まれた。\n俺たちだって、いつそうなるか、わからない",
+    "en": "Death caught the captain by the ankle. Any one of us could be next."
+  },
+  {
+    "id": "section/8311/line/140/msg_character",
+    "ja": "ポーア",
+    "en": "Poa"
+  },
+  {
+    "id": "section/8311/line/140/msg_text",
+    "ja": "――てめえ！\nもう一回言ってみやがれ！",
+    "en": "You bastard! I dare you to say that again!"
+  },
+  {
+    "id": "section/8311/line/141/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/141/msg_text",
+    "ja": "（マダラ隊長を死に追いやったのは、俺だ。\nならば、俺にできるのは――）",
+    "en": "(I sent Captain Madara to his death. All I can do now is…)"
+  },
+  {
+    "id": "section/8311/line/142/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/142/msg_text",
+    "ja": "俺が、マダラ隊長の代わりを務める。\n今日から、俺がマダラ中隊の隊長だ",
+    "en": "I'll take Captain Madara's place. As of today, I'm captain of Madara Company."
+  },
+  {
+    "id": "section/8311/line/143/msg_text",
+    "ja": "第六次ロボス高地攻防戦は、\n泥沼化していく――。",
+    "en": "The Sixth Battle of the Lobos Highlands dragged on with no end in sight…"
+  },
+  {
+    "id": "section/8311/line/144/msg_character",
+    "ja": "ポーア",
+    "en": "Poa"
+  },
+  {
+    "id": "section/8311/line/144/msg_text",
+    "ja": "『剣鬼』は！？　ヴィルヘルム・トリアスは\n何やってんだよッ！！",
+    "en": "Where's the Sword Devil?! What the hell is Wilhelm Trias doing?!"
+  },
+  {
+    "id": "section/8311/line/145/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/145/msg_text",
+    "ja": "『剣鬼』は、くる……！\nあいつは、くるはずだ……！",
+    "en": "The Sword Devil will come. I know he will!"
+  },
+  {
+    "id": "section/8311/line/146/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/146/msg_text",
+    "ja": "それまで、なんとか、\n俺たちが持ち堪えられれば……",
+    "en": "We just have to hold out somehow until then…"
+  },
+  {
+    "id": "section/8311/line/147/msg_text",
+    "ja": "ヴィルヘルム・トリアスはついぞ、\nロボス高地に姿を現すことはなかった。",
+    "en": "Wilhelm Trias never came to the Lobos Highlands."
+  },
+  {
+    "id": "section/8311/line/148/msg_text",
+    "ja": "彼とまた共に戦える日を心待ちにし、\nその瞬間はメリオやマダラのことも\n忘れていた自分に、タルコは気付いた。",
+    "en": "Tarco realized how eagerly he'd waited to fight alongside him again. For a time, he'd even forgotten about Melio and Madara."
+  },
+  {
+    "id": "section/8311/line/149/msg_text",
+    "ja": "ヴィルヘルムが失踪したと聞いたのは、\n第六次ロボス高地攻防戦が終わって\nすぐのことだ。",
+    "en": "He learned of Wilhelm's disappearance just after the Sixth Battle of the Lobos Highlands ended."
+  },
+  {
+    "id": "section/8311/line/14959/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/14959/msg_text",
+    "ja": "――ッ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/8311/line/150/msg_text",
+    "ja": "何一つ光がなかった。戦場があり、\n殺さなければいけない敵がいて、\n守らなければならない味方がいた。",
+    "en": "There wasn't a glimmer of light. There was a battlefield, enemies he had to kill, and allies he had to protect."
+  },
+  {
+    "id": "section/8311/line/151/msg_text",
+    "ja": "それだけに心を砕いて、\n本当に砕け散りそうな理性に蓋をした。",
+    "en": "He poured his heart into those duties alone. That was how he held his mind together when it was about to break."
+  },
+  {
+    "id": "section/8311/line/152/msg_text",
+    "ja": "とにかく、この戦いを乗り切るのだ。\nそうすれば、きっと、どこかに光がある。",
+    "en": "He just had to survive this war. Surely there would be some light somewhere after that."
+  },
+  {
+    "id": "section/8311/line/153/msg_text",
+    "ja": "故郷に帰れば、母と、\nきっと今頃は解放されている、妹が――。",
+    "en": "When he went home, his mother and his little sister would be there. Eshir surely would have been set free by then…"
+  },
+  {
+    "id": "section/8311/line/154/msg_text",
+    "ja": "――ビシトーの街の飲み屋・夜",
+    "en": "A tavern in the town of Bichito, nighttime."
+  },
+  {
+    "id": "section/8311/line/155/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/155/msg_text",
+    "ja": "――母さん、エシル",
+    "en": "Mother… Eshir…"
+  },
+  {
+    "id": "section/8311/line/156/msg_text",
+    "ja": "もはや、すべてを失った。",
+    "en": "He'd lost everything now."
+  },
+  {
+    "id": "section/8311/line/157/msg_text",
+    "ja": "故郷の村に居場所はなく、\n傭兵や用心棒のようなことを続けながら\n日銭を稼ぎ街を転々とする日々。",
+    "en": "There was no place for him in his home village. He drifted from town to town, making enough to get by as a mercenary or a bodyguard."
+  },
+  {
+    "id": "section/8311/line/158/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/158/msg_text",
+    "ja": "ただ、一本の剣でありたい",
+    "en": "All I want is to be a single sword."
+  },
+  {
+    "id": "section/8311/line/159/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/159/msg_text",
+    "ja": "一本の剣、というには、\n俺は歪なもんになっちまったな",
+    "en": "A single sword… I'm too warped for that now."
+  },
+  {
+    "id": "section/8311/line/160/msg_text",
+    "ja": "戦いの中にいると、自分を忘れる。",
+    "en": "In a fight, he forgot himself."
+  },
+  {
+    "id": "section/8311/line/161/msg_text",
+    "ja": "受けた仕事の目的も忘れて暴走してしまう\nことが何度かあり、そのせいで傭兵稼業を\n続けていくのも難しくなっていた。",
+    "en": "More than once he'd gone berserk and forgotten what he'd been hired to do. It was getting hard to keep working as a mercenary."
+  },
+  {
+    "id": "section/8311/line/162/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/162/msg_text",
+    "ja": "ヴィルヘルム、お前は今、\nどこで何をしているんだ――？",
+    "en": "Wilhelm, where are you now? What are you doing?"
+  },
+  {
+    "id": "section/8311/line/163/msg_text",
+    "ja": "酒場に流れる、吟遊詩人の歌声。\nそれを聞いてタルコは、長いこと\n歌をうたっていなかったことを思い出した。",
+    "en": "A minstrel's song drifted through the tavern. Hearing it, Tarco remembered how long it had been since he'd sung."
+  },
+  {
+    "id": "section/8311/line/164/msg_character",
+    "ja": "吟遊詩人",
+    "en": "Minstrel"
+  },
+  {
+    "id": "section/8311/line/164/msg_text",
+    "ja": "ご清聴ありがとう。それじゃあ次は\n王都の流行りの曲を歌うとしようか",
+    "en": "Thank you for listening. I think I'll sing something that's popular in the capital next."
+  },
+  {
+    "id": "section/8311/line/165/msg_character",
+    "ja": "吟遊詩人",
+    "en": "Minstrel"
+  },
+  {
+    "id": "section/8311/line/165/msg_text",
+    "ja": "――『剣鬼恋歌』",
+    "en": "The Sword Devil's Love Song."
+  },
+  {
+    "id": "section/8311/line/166/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/166/msg_text",
+    "ja": "――――あ？",
+    "en": "…What?"
+  },
+  {
+    "id": "section/8311/line/167/msg_text",
+    "ja": "『剣鬼恋歌』――――。",
+    "en": "The Sword Devil's Love Song…"
+  },
+  {
+    "id": "section/8311/line/168/msg_text",
+    "ja": "『剣鬼』と呼ばれたヴィルヘルム・トリアス\nが、愛する者と出会い、彼女のために\n足掻きながらも前に進んでいく、英雄の歌。",
+    "en": "A hero's ballad about Wilhelm Trias, the Sword Devil. He meets the woman he loves, struggles for her sake, and presses on."
+  },
+  {
+    "id": "section/8311/line/169/msg_text",
+    "ja": "『剣鬼』は二年の失踪の間、愛する『剣聖』\nから剣を奪うために修行に明け暮れていた。",
+    "en": "The Sword Devil spent the two years he was missing training day and night to take the sword from his beloved Sword Saint."
+  },
+  {
+    "id": "section/8311/line/170/msg_text",
+    "ja": "『剣鬼』は『剣聖』に勝利し、\n愛を手に入れる大団円――。",
+    "en": "The grand finale: the Sword Devil defeats the Sword Saint and wins his love…"
+  },
+  {
+    "id": "section/8311/line/171/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/171/msg_text",
+    "ja": "――なんだ、それは",
+    "en": "…What's that supposed to mean?"
+  },
+  {
+    "id": "section/8311/line/172/msg_text",
+    "ja": "すべてを失ったつもりでいた。",
+    "en": "He'd thought he'd lost everything."
+  },
+  {
+    "id": "section/8311/line/173/msg_text",
+    "ja": "しかし今、タルコの視界は『剣鬼恋歌』を\n聴く前よりもはるかに昏くよどんでいる。",
+    "en": "But the world in front of him was darker and murkier than it had been before he heard the Sword Devil's Love Song."
+  },
+  {
+    "id": "section/8311/line/174/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/174/msg_text",
+    "ja": "何だ、それはぁっ！",
+    "en": "What's that supposed to mean?!"
+  },
+  {
+    "id": "section/8311/line/175/msg_character",
+    "ja": "吟遊詩人",
+    "en": "Minstrel"
+  },
+  {
+    "id": "section/8311/line/175/msg_text",
+    "ja": "――え？",
+    "en": "…Huh?"
+  },
+  {
+    "id": "section/8311/line/176/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/176/msg_text",
+    "ja": "お前は、お前だけは俺と、同じに――！",
+    "en": "You… you of all people were supposed to be like me!"
+  },
+  {
+    "id": "section/8311/line/177/msg_text",
+    "ja": "こなかったことには、やむを得ない事情が\nあって、どこかで、自分と同じように\n心を壊したのだと思っていた。",
+    "en": "He'd thought something must have kept Wilhelm from coming. That somewhere, just like him, Wilhelm had lost his mind."
+  },
+  {
+    "id": "section/8311/line/178/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/178/msg_text",
+    "ja": "ああああああっ！！",
+    "en": "Aaaaaagh!"
+  },
+  {
+    "id": "section/8311/line/179/msg_character",
+    "ja": "吟遊詩人",
+    "en": "Minstrel"
+  },
+  {
+    "id": "section/8311/line/179/msg_text",
+    "ja": "――うげぇ！",
+    "en": "Gah!"
+  },
+  {
+    "id": "section/8311/line/180/msg_character",
+    "ja": "吟遊詩人",
+    "en": "Minstrel"
+  },
+  {
+    "id": "section/8311/line/180/msg_text",
+    "ja": "あ、が……！",
+    "en": "Ah… ggh…!"
+  },
+  {
+    "id": "section/8311/line/181/msg_text",
+    "ja": "吟遊詩人を絞め上げ、殺してしまう寸前で\nタルコは彼を放した。",
+    "en": "Tarco tightened his grip around the minstrel's throat. He let go just before he killed him."
+  },
+  {
+    "id": "section/8311/line/182/msg_character",
+    "ja": "男性客",
+    "en": "Male Patron"
+  },
+  {
+    "id": "section/8311/line/182/msg_text",
+    "ja": "な、なんだ！？",
+    "en": "Wh-what's going on?!"
+  },
+  {
+    "id": "section/8311/line/183/msg_character",
+    "ja": "女性客",
+    "en": "Female Patron"
+  },
+  {
+    "id": "section/8311/line/183/msg_text",
+    "ja": "いやあああっ！",
+    "en": "Aaaah!"
+  },
+  {
+    "id": "section/8311/line/184/msg_character",
+    "ja": "別の客",
+    "en": "Another Patron"
+  },
+  {
+    "id": "section/8311/line/184/msg_text",
+    "ja": "騎士だ！　騎士を呼んでこい！",
+    "en": "A knight! Someone fetch a knight!"
+  },
+  {
+    "id": "section/8311/line/185/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/185/msg_text",
+    "ja": "―――",
+    "en": "…"
+  },
+  {
+    "id": "section/8311/line/186/msg_text",
+    "ja": "タルコは、店を飛び出して逃げた。",
+    "en": "Tarco bolted from the tavern."
+  },
+  {
+    "id": "section/8311/line/187/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/187/msg_text",
+    "ja": "ああ、あああぁっ！",
+    "en": "Ah… aaagh!"
+  },
+  {
+    "id": "section/8311/line/188/msg_text",
+    "ja": "体の内側から、何かが\nあふれ出ようとしている。",
+    "en": "Something inside him was about to spill over."
+  },
+  {
+    "id": "section/8311/line/189/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/189/msg_text",
+    "ja": "どうして……！！\nなんで、俺は――",
+    "en": "Why?! Why did I…?!"
+  },
+  {
+    "id": "section/8311/line/190/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/190/msg_text",
+    "ja": "ヴィルヘルム・トリアス――",
+    "en": "Wilhelm Trias…"
+  },
+  {
+    "id": "section/8311/line/191/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/191/msg_text",
+    "ja": "マダラ隊長……！\n母さん、エシル……",
+    "en": "Captain Madara…! Mother, Eshir…"
+  },
+  {
+    "id": "section/8311/line/192/msg_text",
+    "ja": "脳裏に浮かぶ顔の名前を呼びながら、\nタルコは夜の街を駆け抜けた。",
+    "en": "He ran through the streets at night, calling out the names of the faces that came to mind."
+  },
+  {
+    "id": "section/8311/line/193/msg_text",
+    "ja": "ここは地獄だ。けれど、どこにいったって、\nタルコのいく先には地獄が待ち構えている。",
+    "en": "This was hell. Wherever he went, hell would be waiting for him."
+  },
+  {
+    "id": "section/8311/line/194/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/194/msg_text",
+    "ja": "――死のう",
+    "en": "I'll die, then."
+  },
+  {
+    "id": "section/8311/line/195/msg_text",
+    "ja": "ただ、その前に、\n会わなければならない男がいる――。",
+    "en": "But first, there was someone he had to see…"
+  },
+  {
+    "id": "section/8311/line/196/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/196/msg_text",
+    "ja": "メリオ――",
+    "en": "Melio…"
+  },
+  {
+    "id": "section/8311/line/197/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/197/msg_text",
+    "ja": "メリオ・アガマ――",
+    "en": "Melio Agama…"
+  },
+  {
+    "id": "section/8311/line/41993/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/41993/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/8311/line/46049/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/46049/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/8311/line/57616/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/57616/msg_text",
+    "ja": "――っ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/8311/line/99/msg_text",
+    "ja": "――『剣鬼』の刃に憧れたタルコの心は、第\n六次ロボス高地攻防戦を境に変質する……",
+    "en": "Tarco's admiration for the Sword Devil's blade began to change during the Sixth Battle of the Lobos Highlands…"
+  },
+  {
+    "id": "section/8311/scene/3030/name",
+    "ja": "タルコ・ウルラート・2",
+    "en": "Tarco Urlaat, Part 2"
+  },
+  {
+    "id": "section/8311/scene/3030/route",
+    "ja": "本編：True",
+    "en": "Main Story: True"
+  }
+]

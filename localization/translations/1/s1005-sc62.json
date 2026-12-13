@@ -1,0 +1,647 @@
+[
+  {
+    "id": "section/1005/line/100/msg_text",
+    "ja": "――フェルトの目的を確認したスバル。彼\nは、何かしら力になってやりたいと考え始\nめる……",
+    "en": "Now that Subaru knows what Felt wants, he starts wondering how he can help her…"
+  },
+  {
+    "id": "section/1005/line/101/msg_text",
+    "ja": "――貧民街のはずれ・昼",
+    "en": "Outskirts of the Slums — Day"
+  },
+  {
+    "id": "section/1005/line/102/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/102/msg_text",
+    "ja": "もう用は済んだな？\nじゃあ、アタシはいくぜ",
+    "en": "You done now? Then I’m going."
+  },
+  {
+    "id": "section/1005/line/103/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/103/msg_text",
+    "ja": "――うぐ。",
+    "en": "…Urgh."
+  },
+  {
+    "id": "section/1005/line/104/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/104/msg_text",
+    "ja": "なんだ、腹が減ってたのか？",
+    "en": "What, are you hungry?"
+  },
+  {
+    "id": "section/1005/line/105/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/105/msg_text",
+    "ja": "昼飯食いっぱぐれてんだよ。\n兄ちゃんの長ったらしい話のおかげでな",
+    "en": "I missed lunch, thanks to you and that long chat of yours, big bro."
+  },
+  {
+    "id": "section/1005/line/106/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/106/msg_text",
+    "ja": "だったら、なんか奢ってやるよ。\n実はロム爺から初任給が出てな。\n小遣いぐらいだが、自慢してぇんだ",
+    "en": "Then I’ll buy you something. Old Man Rom gave me my first pay, actually. It’s pocket money, but I wanna show off a little."
+  },
+  {
+    "id": "section/1005/line/107/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/107/msg_text",
+    "ja": "別に兄ちゃんの施しなんかいらねーよ",
+    "en": "I don’t need your charity."
+  },
+  {
+    "id": "section/1005/line/108/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/108/msg_text",
+    "ja": "まあまあ、そう言わずに。\nこの場は素直に奢られておけよ。\nさ、いこうぜ！",
+    "en": "Aw, don’t be like that. Just let me treat you this once. Come on, let’s go!"
+  },
+  {
+    "id": "section/1005/line/109/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/109/msg_text",
+    "ja": "……やれやれ",
+    "en": "…Good grief."
+  },
+  {
+    "id": "section/1005/line/110/msg_text",
+    "ja": "――商業街・昼",
+    "en": "Shopping District — Day"
+  },
+  {
+    "id": "section/1005/line/111/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/111/msg_text",
+    "ja": "この辺りはやっぱ賑わってんなぁ。\n色んな露店が並んでやがる",
+    "en": "This part of town really is busy. All kinds of stalls lined up."
+  },
+  {
+    "id": "section/1005/line/112/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/112/msg_text",
+    "ja": "舐められっから、\nあんまキョロキョロすんなよ",
+    "en": "Quit gawking or people’ll think you’re an easy mark."
+  },
+  {
+    "id": "section/1005/line/113/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/113/msg_text",
+    "ja": "……お、あれなんかよさそうだな！",
+    "en": "…Oh, that one looks good!"
+  },
+  {
+    "id": "section/1005/line/114/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/114/msg_text",
+    "ja": "ほらよ、半分こ",
+    "en": "Here. Half for you, half for me."
+  },
+  {
+    "id": "section/1005/line/115/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/115/msg_text",
+    "ja": "なんで半分こなんだよ。\n懐のでかいとこ見せんじゃねーのか？",
+    "en": "Why only half? Weren’t you gonna show off how much money you’ve got?"
+  },
+  {
+    "id": "section/1005/line/116/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/116/msg_text",
+    "ja": "見てたら俺も腹減っちまってな……\nとはいえ二つ買う余裕はなかった！",
+    "en": "Looking at it made me hungry too… But I couldn’t afford two!"
+  },
+  {
+    "id": "section/1005/line/117/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/117/msg_text",
+    "ja": "なんで誇らしげなんだよ……\nうわっ、あっつ！",
+    "en": "Why do you sound proud of that…? Whoa, hot!"
+  },
+  {
+    "id": "section/1005/line/118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/118/msg_text",
+    "ja": "できたてのホカホカだな",
+    "en": "Fresh off the grill, piping hot."
+  },
+  {
+    "id": "section/1005/line/119/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/119/msg_text",
+    "ja": "はむ、むぐっ……はふはふ",
+    "en": "Munch, mmph… Haah, haah…"
+  },
+  {
+    "id": "section/1005/line/120/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/120/msg_text",
+    "ja": "……んお！　予想してたよりも、\n美味いじゃねぇかこれ",
+    "en": "…Whoa! This is better than I thought it’d be!"
+  },
+  {
+    "id": "section/1005/line/121/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/121/msg_text",
+    "ja": "って、あちぃっ！\nに、肉汁に舌が！　焼かれる！",
+    "en": "Ow, hot! Th-the meat juices! They’re burning my tongue!"
+  },
+  {
+    "id": "section/1005/line/122/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/122/msg_text",
+    "ja": "はっ！　がっつきすぎなんだよ。\nガキじゃねーんだから落ち着いて食えよな",
+    "en": "Ha! You scarfed it down too fast. You’re not a little kid. Slow down and eat properly."
+  },
+  {
+    "id": "section/1005/line/123/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/123/msg_text",
+    "ja": "はー、口の中ヒリヒリする……。\nけど、うめぇな。うん、悪くない！",
+    "en": "Whew, my mouth’s stinging… But it’s good. Yeah, not bad at all!"
+  },
+  {
+    "id": "section/1005/line/124/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/124/msg_text",
+    "ja": "アタシも、人の金だと思ったら\nやたらとうまく感じるわ",
+    "en": "Tastes extra good to me, knowing someone else paid for it."
+  },
+  {
+    "id": "section/1005/line/125/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/125/msg_text",
+    "ja": "ホント、いい性格してるぜ……",
+    "en": "You really are something else…"
+  },
+  {
+    "id": "section/1005/line/126/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/126/msg_text",
+    "ja": "――うし！　腹も膨れたことだし、\n俺はそろそろ帰るとするかな",
+    "en": "All right! Now that I’ve got some food in me, I’d better head back."
+  },
+  {
+    "id": "section/1005/line/127/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/127/msg_text",
+    "ja": "待ちな、兄ちゃん。\n奢ってもらった礼に、一つ教えてやるよ",
+    "en": "Hold up, big bro. In return for lunch, I’ll teach you something."
+  },
+  {
+    "id": "section/1005/line/128/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/128/msg_text",
+    "ja": "この王都でやってくんなら、\nとりあえず財布はもっと大事に隠しな",
+    "en": "If you wanna get by in the royal capital, start by keeping your purse better hidden."
+  },
+  {
+    "id": "section/1005/line/129/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/129/msg_text",
+    "ja": "危なっかしくて、見てらんねーよ",
+    "en": "It’s painful watching how careless you are."
+  },
+  {
+    "id": "section/1005/line/129/option/0/msg_quote",
+    "ja": "誰かさんに盗まれちまうって？\nおいおい、俺の警戒スキルを――、",
+    "en": "What, somebody’s gonna steal it? Come on, my vigilance skill is—"
+  },
+  {
+    "id": "section/1005/line/129/option/0/msg_quote_subject",
+    "ja": "侮る",
+    "en": "Brush off the advice"
+  },
+  {
+    "id": "section/1005/line/129/option/1/msg_quote",
+    "ja": "お前が言うなって感じだけど、わかった。\nとりあえず、もっと厳重に――、",
+    "en": "You’re one to talk, but I get it. I’ll keep it somewhere safer—"
+  },
+  {
+    "id": "section/1005/line/129/option/1/msg_quote_subject",
+    "ja": "従う",
+    "en": "Take her advice"
+  },
+  {
+    "id": "section/1005/line/130/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/130/msg_text",
+    "ja": "――って、あれ？　財布がねぇ！",
+    "en": "Wait, huh? My purse is gone!"
+  },
+  {
+    "id": "section/1005/line/131/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/131/msg_text",
+    "ja": "だーかーら、\n隙だらけだぜ、兄ちゃん",
+    "en": "Like I saaaiiid, you’ve left yourself wide open, big bro."
+  },
+  {
+    "id": "section/1005/line/132/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/132/msg_text",
+    "ja": "え、ちょ！？　それ俺の財布……！\nいつの間に……！？",
+    "en": "Huh, wait?! That’s my purse…! When’d you…?!"
+  },
+  {
+    "id": "section/1005/line/133/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/133/msg_text",
+    "ja": "ちなみに財布だけじゃなく、\nこっちもだったりして",
+    "en": "And it’s not just your purse. I’ve got this too."
+  },
+  {
+    "id": "section/1005/line/134/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/134/msg_text",
+    "ja": "徽章まで！？",
+    "en": "The insignia too?!"
+  },
+  {
+    "id": "section/1005/line/135/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/135/msg_text",
+    "ja": "ったく、呆れるぜ……。\nこれなら、おつかい真っ最中のガキの財布を\n盗む方がよっぽど大変――、",
+    "en": "Geez, you’re hopeless… It’d be harder to steal a purse from a little kid out on an errand—"
+  },
+  {
+    "id": "section/1005/line/136/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/136/msg_text",
+    "ja": "――？\nおい、フェルト、それ……",
+    "en": "…? Hey, Felt, that thing…"
+  },
+  {
+    "id": "section/1005/line/137/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/137/msg_text",
+    "ja": "うん？　どうしたよ",
+    "en": "Hm? What’s up?"
+  },
+  {
+    "id": "section/1005/line/138/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/138/msg_text",
+    "ja": "いや、徽章が……",
+    "en": "No, it’s the insignia…"
+  },
+  {
+    "id": "section/1005/line/139/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/139/msg_text",
+    "ja": "――なんだこりゃ？　光ってんのか？",
+    "en": "What the hell? Is it glowing?"
+  },
+  {
+    "id": "section/1005/line/140/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/140/msg_text",
+    "ja": "徽章が光る……。\nそういや、ロム爺が言ってたな。\nフェルトに徽章を持たせるなって――、",
+    "en": "The insignia’s glowing… Come to think of it, Old Man Rom told me not to let Felt hold it—"
+  },
+  {
+    "id": "section/1005/line/141/msg_character",
+    "ja": "紫髪の騎士",
+    "en": "Purple-Haired Knight"
+  },
+  {
+    "id": "section/1005/line/141/msg_text",
+    "ja": "――そこの君！",
+    "en": "You there!"
+  },
+  {
+    "id": "section/1005/line/142/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/142/msg_text",
+    "ja": "うわ！？　なんだよ！？",
+    "en": "Whoa! What the hell?!"
+  },
+  {
+    "id": "section/1005/line/143/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/143/msg_text",
+    "ja": "お前は……",
+    "en": "You’re…"
+  },
+  {
+    "id": "section/1005/line/144/msg_character",
+    "ja": "紫髪の騎士",
+    "en": "Purple-Haired Knight"
+  },
+  {
+    "id": "section/1005/line/144/msg_text",
+    "ja": "驚かせてすまない。\nだが、危急の事態でね。――その、手の中に\nあるものを見せてもらえないだろうか？",
+    "en": "Forgive me for startling you. This is urgent, however. Might I see what you’re holding in your hand?"
+  },
+  {
+    "id": "section/1005/line/145/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/145/msg_text",
+    "ja": "手の中のって、この……",
+    "en": "In her hand? You mean this…?"
+  },
+  {
+    "id": "section/1005/line/146/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/146/msg_text",
+    "ja": "やべえ！\n兄ちゃん、逃げるぞ！",
+    "en": "Crap! Big bro, run!"
+  },
+  {
+    "id": "section/1005/line/147/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/147/msg_text",
+    "ja": "え、ちょ――",
+    "en": "Huh, wai—"
+  },
+  {
+    "id": "section/1005/line/148/msg_character",
+    "ja": "紫髪の騎士",
+    "en": "Purple-Haired Knight"
+  },
+  {
+    "id": "section/1005/line/148/msg_text",
+    "ja": "くっ！　君、待つんだ――！",
+    "en": "Ngh! You there, stop!"
+  },
+  {
+    "id": "section/1005/line/149/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/149/msg_text",
+    "ja": "撒いたか？\nここまで逃げりゃ、大丈夫だろ……",
+    "en": "Did we lose him? This far away, we should be fine…"
+  },
+  {
+    "id": "section/1005/line/150/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/150/msg_text",
+    "ja": "はぁ、はぁ、はぁ……！",
+    "en": "Hah, hah, hah…!"
+  },
+  {
+    "id": "section/1005/line/151/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/151/msg_text",
+    "ja": "もう肩で息してんのかよ？\n体力ねーな",
+    "en": "You’re already gasping for air? You’re really out of shape."
+  },
+  {
+    "id": "section/1005/line/152/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/152/msg_text",
+    "ja": "これでもかなり手加減して、\n走ったんだぜ？",
+    "en": "I slowed down a whole lot for you, too."
+  },
+  {
+    "id": "section/1005/line/153/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/153/msg_text",
+    "ja": "う、うるせ……そ、それよか、\n急にどうしたんだよ……",
+    "en": "Sh-shut up… Anyway, wh-what was that all of a sudden?"
+  },
+  {
+    "id": "section/1005/line/154/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/154/msg_text",
+    "ja": "見なかったのか？\nあいつ騎士だったんだぜ",
+    "en": "Didn’t you see? That guy was a knight."
+  },
+  {
+    "id": "section/1005/line/155/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/155/msg_text",
+    "ja": "盗んだ徽章を見られたら、\n捕まってたかもしれねーだろ",
+    "en": "He could’ve arrested me if he’d seen the insignia I stole."
+  },
+  {
+    "id": "section/1005/line/156/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/156/msg_text",
+    "ja": "そりゃ、確かにヤバかったかもな……",
+    "en": "Yeah, I guess that could’ve been bad…"
+  },
+  {
+    "id": "section/1005/line/157/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/157/msg_text",
+    "ja": "……それにしても、\nどうしていきなり騎士に、\n声を掛けられたんだ……？",
+    "en": "…Still, why’d a knight suddenly stop us…?"
+  },
+  {
+    "id": "section/1005/line/158/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/158/msg_text",
+    "ja": "さーな？　けど、ケチがついちまった。\n今日は早めに切り上げるとするか",
+    "en": "Beats me. Put a damper on the day, though. I’ll call it quits early."
+  },
+  {
+    "id": "section/1005/line/159/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/159/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1005/line/160/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1005/line/160/msg_text",
+    "ja": "おい、兄ちゃん、\n盗品蔵に帰らねーのか？",
+    "en": "Hey, big bro. Aren’t you coming back to the loot house?"
+  },
+  {
+    "id": "section/1005/line/161/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/161/msg_text",
+    "ja": "あ、ああ、もちろん帰るさ。\n帰るんだが……",
+    "en": "Y-yeah, of course I am. I’m coming, but…"
+  },
+  {
+    "id": "section/1005/line/162/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1005/line/162/msg_text",
+    "ja": "（なんだろう……。\n　よくわからねぇが、嫌な胸騒ぎがする）",
+    "en": "(What was that about…? I don’t know what it was, but I’ve got a bad feeling.)"
+  },
+  {
+    "id": "section/1005/scene/62/name",
+    "ja": "半分こ[♪]",
+    "en": "Half and Half[♪]"
+  },
+  {
+    "id": "section/1005/scene/62/route",
+    "ja": "IFルート：フェルト",
+    "en": "IF Route: Felt"
+  }
+]

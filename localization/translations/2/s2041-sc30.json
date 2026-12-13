@@ -1,0 +1,597 @@
+[
+  {
+    "id": "section/2041/line/100/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2041/line/100/msg_text",
+    "ja": "うるさいのよ",
+    "en": "Quiet, in fact."
+  },
+  {
+    "id": "section/2041/line/101/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/101/msg_text",
+    "ja": "サーセン。おとなしくしてます",
+    "en": "My bad. I’ll behave."
+  },
+  {
+    "id": "section/2041/line/102/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2041/line/102/msg_text",
+    "ja": "――呼んでる",
+    "en": "…Someone’s calling."
+  },
+  {
+    "id": "section/2041/line/103/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/103/msg_text",
+    "ja": "え……？",
+    "en": "Huh…?"
+  },
+  {
+    "id": "section/2041/line/104/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2041/line/104/msg_text",
+    "ja": "呼ばれているかしら",
+    "en": "Someone’s calling Betty, I suppose."
+  },
+  {
+    "id": "section/2041/line/105/msg_text",
+    "ja": "ベアトリスは結界を解き、\nスバルの存在をまるで気に留めることなく、\n扉の方へ歩いていく。",
+    "en": "Beatrice lowered the barrier and walked toward the door, paying Subaru no mind."
+  },
+  {
+    "id": "section/2041/line/106/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/106/msg_text",
+    "ja": "うわっ……！！",
+    "en": "Whoa…!!"
+  },
+  {
+    "id": "section/2041/line/107/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2041/line/107/msg_text",
+    "ja": "ああ、そういえばいたのよ。\n忘れてたかしら",
+    "en": "Oh, that’s right. You’re here, in fact. Betty forgot, I suppose."
+  },
+  {
+    "id": "section/2041/line/108/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/108/msg_text",
+    "ja": "お、おい、待てよ！\n今、外に出たら……",
+    "en": "H-hey, wait! If you go out there now…"
+  },
+  {
+    "id": "section/2041/line/109/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2041/line/109/msg_text",
+    "ja": "引っ込んでいても構わないのよ。\nここにいれば安全かしら",
+    "en": "You’re welcome to stay here, in fact. You’ll be safe here, I suppose."
+  },
+  {
+    "id": "section/2041/line/110/msg_text",
+    "ja": "少女の態度に頭に血が上り、\nスバルは椅子を蹴るようにして立つとドアに\n手をかけた。",
+    "en": "Her attitude made Subaru’s blood boil. He shoved his chair back and stood, his hand on the door."
+  },
+  {
+    "id": "section/2041/line/111/msg_text",
+    "ja": "ほんの数秒の躊躇。だが",
+    "en": "He hesitated for only a few seconds. Then…"
+  },
+  {
+    "id": "section/2041/line/112/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/112/msg_text",
+    "ja": "ああ、クソ。なんだってんだよ！",
+    "en": "Ah, shit. What the hell is going on?!"
+  },
+  {
+    "id": "section/2041/line/113/msg_text",
+    "ja": "口汚い発言で自らを鼓舞し、乱暴に扉を開け\nて外へ踏み出す。",
+    "en": "He swore to steel himself, wrenched the door open, and stepped outside."
+  },
+  {
+    "id": "section/2041/line/114/msg_text",
+    "ja": "――ロズワールの廊下・早朝",
+    "en": "Roswaal Manor, Hallway — Early Morning"
+  },
+  {
+    "id": "section/2041/line/115/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/115/msg_text",
+    "ja": "まさ、か……越えた、のか？\n四日目の夜を……！？",
+    "en": "Could it be…? Did I make it through the fourth night…?!"
+  },
+  {
+    "id": "section/2041/line/116/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/116/msg_text",
+    "ja": "は、はは……。はははは",
+    "en": "Ha, haha… Hahahaha."
+  },
+  {
+    "id": "section/2041/line/117/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/117/msg_text",
+    "ja": "あれだけ遠いって、思い込んでいたのに、\nこんなにあっさりと。はははは",
+    "en": "I thought it was so far out of reach, and that was all it took. Hahahaha."
+  },
+  {
+    "id": "section/2041/line/118/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/118/msg_text",
+    "ja": "――スバル？",
+    "en": "…Subaru?"
+  },
+  {
+    "id": "section/2041/line/119/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/119/msg_text",
+    "ja": "エミリア……？",
+    "en": "Emilia…?"
+  },
+  {
+    "id": "section/2041/line/120/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/120/msg_text",
+    "ja": "スバル、どこにいってたの？",
+    "en": "Subaru, where were you?"
+  },
+  {
+    "id": "section/2041/line/121/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/121/msg_text",
+    "ja": "ああ、いや、俺は……",
+    "en": "Oh, well, I was…"
+  },
+  {
+    "id": "section/2041/line/122/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/122/msg_text",
+    "ja": "だって……、ううん、それはいい。\nいいから……一緒にきて",
+    "en": "But… No, never mind. Just… come with me."
+  },
+  {
+    "id": "section/2041/line/123/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/123/msg_text",
+    "ja": "え？　どこ、いくんだよ……？\nエミリアたん？",
+    "en": "Huh? Where are we going…? Emilia-tan?"
+  },
+  {
+    "id": "section/2041/line/124/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/124/msg_text",
+    "ja": "なんで、そんな顔してるんだよ？\nだって、もう全部うまくいく\n……そうだろ？",
+    "en": "Why are you making that face? It’s all going to be okay now… Right?"
+  },
+  {
+    "id": "section/2041/line/125/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/125/msg_text",
+    "ja": "俺がこうして無事で、エミリアも……\nそだ。村に、さ、一緒に行って、それで",
+    "en": "I’m here, and I’m safe, and so are you… Right! We’ll go to the village together, and then…"
+  },
+  {
+    "id": "section/2041/line/126/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/126/msg_text",
+    "ja": "やりたいこと、話したいこと\nいっぱいあるんだ。\nいっぱいあったんだよ……",
+    "en": "There’s so much I want to do, so much I want to tell you. There was so much…"
+  },
+  {
+    "id": "section/2041/line/127/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/127/msg_text",
+    "ja": "――スバル",
+    "en": "…Subaru."
+  },
+  {
+    "id": "section/2041/line/128/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/128/msg_text",
+    "ja": "エミリア……？",
+    "en": "Emilia…?"
+  },
+  {
+    "id": "section/2041/line/129/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/2041/line/129/msg_text",
+    "ja": "ぁぁああぁあああぁぁあッ！",
+    "en": "AaaaAAAAAAAH!"
+  },
+  {
+    "id": "section/2041/line/130/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/130/msg_text",
+    "ja": "！？",
+    "en": "?!"
+  },
+  {
+    "id": "section/2041/line/132/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/132/msg_text",
+    "ja": "……うん、わかったわ",
+    "en": "…Okay. I understand."
+  },
+  {
+    "id": "section/2041/line/23714/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/23714/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/2041/line/25599/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2041/line/25599/msg_text",
+    "ja": "……っ！？",
+    "en": "…?!"
+  },
+  {
+    "id": "section/2041/line/43688/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2041/line/43688/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/2041/line/46613/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/46613/msg_text",
+    "ja": "あ――",
+    "en": "Ah—"
+  },
+  {
+    "id": "section/2041/line/60149/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2041/line/60149/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/2041/line/66394/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/66394/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/2041/line/78/msg_text",
+    "ja": "――ベアトリスと契約を結んだスバルは禁書\n庫で五日目の朝を待つ。",
+    "en": "With his contract with Beatrice sealed, Subaru waited for the fifth morning in the Forbidden Library."
+  },
+  {
+    "id": "section/2041/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/79/msg_text",
+    "ja": "はぁ、はぁ、はぁ、はぁ……！",
+    "en": "Hah, hah, hah, hah…!"
+  },
+  {
+    "id": "section/2041/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/80/msg_text",
+    "ja": "ひぃぃっ！？",
+    "en": "Eeeek?!"
+  },
+  {
+    "id": "section/2041/line/81/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2041/line/81/msg_text",
+    "ja": "魔女教徒め……！",
+    "en": "You Witch Cultist…!"
+  },
+  {
+    "id": "section/2041/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/82/msg_text",
+    "ja": "違う、俺はそんなんじゃ……！",
+    "en": "No, I’m not one of them…!"
+  },
+  {
+    "id": "section/2041/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/83/msg_text",
+    "ja": "やめろおおおおおっ！",
+    "en": "Stooooop!"
+  },
+  {
+    "id": "section/2041/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/84/msg_text",
+    "ja": "うぐ……ぅ……\n――すぅ……",
+    "en": "Hngh… uh… Zzz…"
+  },
+  {
+    "id": "section/2041/line/85/msg_text",
+    "ja": "――ロズワール邸の禁書庫・夜",
+    "en": "Roswaal Manor, Forbidden Library — Night"
+  },
+  {
+    "id": "section/2041/line/86/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2041/line/86/msg_text",
+    "ja": "――いつまでもグースカと\n寝てるんじゃないかしら",
+    "en": "How long do you plan to lie there snoring, I suppose?"
+  },
+  {
+    "id": "section/2041/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/87/msg_text",
+    "ja": "ぼんばるでぃあっ",
+    "en": "Bombardier!"
+  },
+  {
+    "id": "section/2041/line/88/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2041/line/88/msg_text",
+    "ja": "約束の時間だから嫌々きてやったのに、\nずいぶん余裕のある奴なのよ",
+    "en": "Betty dragged herself here at the appointed time, and you seem quite at ease, in fact."
+  },
+  {
+    "id": "section/2041/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/89/msg_text",
+    "ja": "肝心の四日目に居眠りとか、\nマジで命知らずのアホか俺",
+    "en": "Nodding off on the fourth day, of all days? What kind of idiot has that much of a death wish?"
+  },
+  {
+    "id": "section/2041/line/90/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2041/line/90/msg_text",
+    "ja": "ぶつぶつとうるさいかしら。\nいいから、適当なとこにかけているのよ",
+    "en": "Enough muttering, I suppose. Just find somewhere to sit, in fact."
+  },
+  {
+    "id": "section/2041/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/91/msg_text",
+    "ja": "禁書庫？\n寝てる間に、俺を担ぎ込んだのか？",
+    "en": "The Forbidden Library? Did you carry me here while I was asleep?"
+  },
+  {
+    "id": "section/2041/line/92/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2041/line/92/msg_text",
+    "ja": "お前の臭いが充満してる部屋で過ごすなんて\nごめんかしら",
+    "en": "Betty has no intention of spending time in a room that reeks of you, I suppose."
+  },
+  {
+    "id": "section/2041/line/93/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2041/line/93/msg_text",
+    "ja": "ベティーの居場所は禁書庫だけなのよ。\nお前もお行儀よくしているかしら",
+    "en": "The Forbidden Library is where Betty belongs, in fact. And you will behave yourself, I suppose."
+  },
+  {
+    "id": "section/2041/line/94/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/94/msg_text",
+    "ja": "ベアトリス。\nまさかとは思うけど、\n寝てる俺の手とか握ってなかったよな",
+    "en": "Beatrice. I know how this sounds, but… You weren’t holding my hand while I slept, were you?"
+  },
+  {
+    "id": "section/2041/line/95/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2041/line/95/msg_text",
+    "ja": "ホントにまさかなのよ。\n仮ににーちゃのお願いでも\n断らせてもらうかしら",
+    "en": "It sounds ridiculous, in fact. Betty would refuse even if Big Brother asked, I suppose."
+  },
+  {
+    "id": "section/2041/line/96/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/96/msg_text",
+    "ja": "断言かよ……",
+    "en": "Well, that’s definitive…"
+  },
+  {
+    "id": "section/2041/line/97/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2041/line/97/msg_text",
+    "ja": "お行儀よくって言われてもなぁ……\nお前はそれで――",
+    "en": "You tell me to behave myself, but… Are you really okay with—"
+  },
+  {
+    "id": "section/2041/line/98/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2041/line/98/msg_text",
+    "ja": "質問ばかりでこうるさいのよ。\n少し黙ってるがいいかしら",
+    "en": "All these questions are getting on Betty’s nerves, in fact. Be quiet for a while, I suppose."
+  },
+  {
+    "id": "section/2041/line/98/option/0/msg_quote",
+    "ja": "わかったよ……",
+    "en": "All right…"
+  },
+  {
+    "id": "section/2041/line/98/option/0/msg_quote_subject",
+    "ja": "素直に黙る",
+    "en": "Quiet down"
+  },
+  {
+    "id": "section/2041/line/98/option/1/msg_quote",
+    "ja": "いや、ちょっとくらい話を……",
+    "en": "Come on, can’t we talk a little…?"
+  },
+  {
+    "id": "section/2041/line/98/option/1/msg_quote_subject",
+    "ja": "不満を言う",
+    "en": "Complain"
+  },
+  {
+    "id": "section/2041/line/99/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2041/line/99/msg_text",
+    "ja": "よろしい",
+    "en": "Good."
+  },
+  {
+    "id": "section/2041/scene/30/name",
+    "ja": "待ち望んだ朝1[♪]",
+    "en": "The Long-Awaited Morning, Part 1[♪]"
+  },
+  {
+    "id": "section/2041/scene/30/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

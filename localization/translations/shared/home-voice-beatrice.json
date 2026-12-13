@@ -1,0 +1,872 @@
+[
+  {
+    "id": "data/home_voices.json/models/beatrice01/aprilfool/0/t",
+    "ja": "その顔で？お前のベティーを騙そうって魂胆は見え見えなのよ。",
+    "en": "With a face like that? I can see right through your plan to fool Betty."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/christmas/0/t",
+    "ja": "今日は子供に贈り物をする日、待つかしらなんでベティーにそれをくれようとしやがるのよ。",
+    "en": "Today is for giving gifts to children. Wait a moment, I suppose. Why are you trying to give that to Betty?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/halloween/0/t",
+    "ja": "今日は呼ばれても返事しないのよこのお菓子はにーちゃのための用意かしら。",
+    "en": "I won't answer if anyone calls for me today. These sweets are for Big Brother, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/idle/0/t",
+    "ja": "ああ、そういえばいたのよ。忘れていたかしら。",
+    "en": "Oh, so you were here. I'd forgotten, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/idle/1/t",
+    "ja": "辛気臭い顔してないで何とか言ったらどうなのかしら。",
+    "en": "Stop looking so gloomy and say something, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/idle/2/t",
+    "ja": "部屋の隅で黙りこくられても目障りなのよ用があるならさっさと言うかしら。",
+    "en": "Sitting there in the corner without a word is an eyesore. If you want anything, say it, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/morning/0/t",
+    "ja": "今朝はにーちゃを待つために、ベティーも食堂へ足を運ぶかしら。",
+    "en": "I suppose I'll go to the dining room this morning and wait for Big Brother."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/morning/1/t",
+    "ja": "朝っ端から騒がしい奴なのよ用がないんなら来るんじゃないかしら。",
+    "en": "Making a racket first thing in the morning. If you don't need anything, don't come in, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/newyear/0/t",
+    "ja": "新しい年だろうと何だろうと、禁書庫を守るベティーの役目は変わらないかしら。",
+    "en": "New year or no, my duty to guard the Forbidden Library remains the same, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/newyeareve/0/t",
+    "ja": "今年も何もなかった。お母様、あとどれだけベティーは…",
+    "en": "Another year and nothing happened. Mother, how much longer must Betty…?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/night/0/t",
+    "ja": "ここは禁書庫兼ベティーの寝室かしらつまり出て行けってことなのよ。",
+    "en": "This is the Forbidden Library and Betty's bedroom, I suppose. That means get out."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/night/1/t",
+    "ja": "お前がこんな時間に顔を見せると、ろくな用事じゃないかしら。",
+    "en": "You showing up at this hour can only mean trouble, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/noon/0/t",
+    "ja": "はぁ食堂に顔を出すとまたロズワールの奴に何か言われそうで憂鬱なのよ。",
+    "en": "Sigh. If I show my face in the dining room, that Roswaal will have something to say again. The thought depresses me."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/noon/1/t",
+    "ja": "お前、やることがないのかしら。昼時に見たい顔じゃないのよ。",
+    "en": "Have you nothing to do, I suppose? Yours isn't a face I want to see at lunchtime."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/present/0/t",
+    "ja": "お前に何か届いているのよ。",
+    "en": "Something arrived for you."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/setsubun/0/t",
+    "ja": "この屋敷にもうこれ以上の鬼はいらないのよ。",
+    "en": "This mansion doesn't need any more oni."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/tanabata/0/t",
+    "ja": "紙に書くような願い事なんてないかしら。ベティーの願いはベティーだけが知っていたらそれでいいのよ。",
+    "en": "I don't have a wish I'd put on paper, I suppose. It's enough that Betty knows what Betty wishes for."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/touch/0/t",
+    "ja": "ロズワールと親戚扱いするなんて、どうやらベティーを怒らせたいみたいかしら。",
+    "en": "Comparing me to one of Roswaal's relatives? You must be trying to make Betty angry, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/touch/1/t",
+    "ja": "死ぬだの生きるだの、人間の尺度でつまらないくだらないかしら。お話にならないとはこのことなのよ。",
+    "en": "All this talk of living and dying. What dull nonsense, measuring things in human terms, I suppose. Hardly worth discussing."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/touch/2/t",
+    "ja": "お前、助けられる側って立場の自覚あるのかしら？",
+    "en": "You do realize you're the one being helped here, I suppose?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/touch/3/t",
+    "ja": "お前の訳のわからない頼み、聞いてやるかしら。あと、にーちゃに告げ口したら許さないのよ。",
+    "en": "I suppose I'll listen to your ridiculous request. And if you go tattling to Big Brother, I'll never forgive you."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/touch/4/t",
+    "ja": "ベティーの理想はにーちゃその人なのよお前では愛らしさも毛深さも物足りないかしら。",
+    "en": "My ideal is Big Brother himself. You aren't nearly cute enough or furry enough, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/touch/5/t",
+    "ja": "にーちゃ、素敵！最高の毛並みなのよ！ふわーって！お前、み、見てたのかしら？ば、馬鹿なこと言ってないで、とっとと出て行くのよ！",
+    "en": "Big Brother, you're wonderful! The finest fur in the world! So fluffy! W-Were you watching, I suppose? Stop talking nonsense and get out, now!"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/touch/6/t",
+    "ja": "精霊に契約を持ち出すなんて怖いもの知らずもあったもんなのよ生半可な覚悟ならベティーはおすすめしないかしら。",
+    "en": "Bringing up a contract to a spirit takes some nerve. I wouldn't suggest it unless you're truly prepared to commit, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/touch/7/t",
+    "ja": "ベティーの話が役立ったのなら、お前からベティーに言うべきことがあると思うのよ。",
+    "en": "If what I told you was useful, I think there's something you should say to Betty."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/valentine/0/t",
+    "ja": "今日はにーちゃのために甘いお菓子を用意したのよお前の分はないかしら期待するんじゃないのよ。",
+    "en": "I made sweets for Big Brother today. There's none for you, I suppose. Don't get your hopes up."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice01/whiteday/0/t",
+    "ja": "ホワイトデーでお前が借りを形にしたら屋敷がお菓子で埋め尽くされるかしら。",
+    "en": "If you paid everyone back for White Day, this mansion would be buried in sweets, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/christmas/0/t",
+    "ja": "今日は子供に贈り物をする日、待つかしらなんでベティーにそれをくれようとしやがるのよ。",
+    "en": "Today is for giving gifts to children. Wait a moment, I suppose. Why are you trying to give that to Betty?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/idle/0/t",
+    "ja": "ああ、そういえばいたのよ。忘れていたかしら。",
+    "en": "Oh, so you were here. I'd forgotten, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/idle/1/t",
+    "ja": "ベティーを置き去りにして世界一くだらないことを考えてるのが伝わってきて死ぬほど腹立たしいかしら。",
+    "en": "I can tell you've left Betty out and are thinking about the dumbest thing in the world. It vexes me to death, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/idle/2/t",
+    "ja": "ふぅ、頼みがあるならさっさと言うのよ。聞いてやるかどうかはそれから判断してやるかしら。",
+    "en": "Hmph. If you've got a request, out with it. Then I'll decide whether to hear you out, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/morning/0/t",
+    "ja": "今朝はにーちゃを待つために、ベティーも食堂へ足を運ぶかしら。",
+    "en": "I suppose I'll go to the dining room this morning and wait for Big Brother."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/morning/1/t",
+    "ja": "朝っ端から騒がしい奴なのよ用がないんなら来るんじゃないかしら。",
+    "en": "Making a racket first thing in the morning. If you don't need anything, don't come in, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/newyear/0/t",
+    "ja": "新しい年だろうと何だろうと、禁書庫を守るベティーの役目は変わらないかしら。",
+    "en": "New year or no, my duty to guard the Forbidden Library remains the same, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/night/0/t",
+    "ja": "ここは禁書庫兼ベティーの寝室かしらつまり出て行けってことなのよ。",
+    "en": "This is the Forbidden Library and Betty's bedroom, I suppose. That means get out."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/night/1/t",
+    "ja": "お前がこんな時間に顔を見せると、ろくな用事じゃないかしら。",
+    "en": "You showing up at this hour can only mean trouble, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/noon/0/t",
+    "ja": "はぁ食堂に顔を出すとまたロズワールの奴に何か言われそうで憂鬱なのよ。",
+    "en": "Sigh. If I show my face in the dining room, that Roswaal will have something to say again. The thought depresses me."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/noon/1/t",
+    "ja": "お前、やることがないのかしら。昼時に見たい顔じゃないのよ。",
+    "en": "Have you nothing to do, I suppose? Yours isn't a face I want to see at lunchtime."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/touch/0/t",
+    "ja": "にーちゃがベティーのアイドル姿を見たいと言うから特別に付き合ってやるのよ感謝するかしら別に楽しんでなんていないのよ。",
+    "en": "Big Brother wants to see Betty as an idol, so I'll make an exception for him. I suppose you ought to be grateful. I'm not having fun or anything."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/touch/1/t",
+    "ja": "ここでポーズ、ここでマイクパフォーマンスって何を見ているかしら？本番前に見るんじゃないのよ。",
+    "en": "Strike a pose here, do the microphone routine here… What are you looking at, I suppose? You aren't supposed to see it until the show!"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/touch/2/t",
+    "ja": "人前で歌ったり踊ったりなんて、ちょっとだけ楽しいのよでもほんのちょっとだけかしら？ほんなのよ。",
+    "en": "Singing and dancing in front of people is a little fun. Only a tiny bit, I suppose. Really."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/touch/3/t",
+    "ja": "お前の訳のわからない頼み、聞いてやるかしら。あと、にーちゃに告げ口したら許さないのよ。",
+    "en": "I suppose I'll listen to your ridiculous request. And if you go tattling to Big Brother, I'll never forgive you."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/touch/4/t",
+    "ja": "ベティーの理想はにーちゃその人なのよお前では愛らしさも毛深さも物足りないかしら。",
+    "en": "My ideal is Big Brother himself. You aren't nearly cute enough or furry enough, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/touch/5/t",
+    "ja": "にーちゃ、素敵！最高の毛並みなのよ！ふわーって！お前、み、見てたのかしら？ば、馬鹿なこと言ってないで、とっとと出て行くのよ！",
+    "en": "Big Brother, you're wonderful! The finest fur in the world! So fluffy! W-Were you watching, I suppose? Stop talking nonsense and get out, now!"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/touch/6/t",
+    "ja": "契約したなら、ベティーはお前の身の安全を守るのよ。それができなければ、ベティーの威信に関わるかしら。",
+    "en": "Once we make a contract, Betty will keep you safe. My reputation would be at stake if I couldn't do that, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/touch/7/t",
+    "ja": "な、な、な、な、な、なにをしてやがるのよ！ベティーの髪の毛をおもちゃに…おま、おまえ、死にたいのかしら…",
+    "en": "Wh-wh-wh-wh-wh-what do you think you're doing? Playing with Betty's hair like a toy… D-do you have a death wish, I suppose?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_2ndidle01/valentine/0/t",
+    "ja": "今日はにーちゃのために甘いお菓子を用意したのよお前の分はないかしら期待するんじゃないのよ。",
+    "en": "I made sweets for Big Brother today. There's none for you, I suppose. Don't get your hopes up."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/christmas/0/t",
+    "ja": "贈り物なんて別にいらないかしら。贈る相手ももういないのよ。",
+    "en": "I don't need a gift, I suppose. There's no one left to give one to, either."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/idle/0/t",
+    "ja": "静かでいいかしら。ベティーは本の続きを読むのよ。",
+    "en": "It's pleasantly quiet, I suppose. I'll get back to my book."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/idle/1/t",
+    "ja": "ベティーからは何も言うことはないかしら。",
+    "en": "I have nothing to say, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/idle/2/t",
+    "ja": "ベティーは一人でも大丈夫なのよ。今までもそうだったし、これからもずっと。",
+    "en": "Betty will be fine on her own. She always has been, and she always will be."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/morning/0/t",
+    "ja": "そろそろ夜が明けたかしらいつもと何も変わらない朝なのよ。",
+    "en": "I suppose it's almost dawn. It'll be a morning like any other."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/morning/1/t",
+    "ja": "夜が明けたのよ。街に情報を集めに行くかしら。",
+    "en": "The sun's up. Shall we go into town and ask around, I suppose?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/newyear/0/t",
+    "ja": "新しい年。でも、ベティーには何も変わりはないのよ。",
+    "en": "A new year. Nothing will change for Betty."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/night/0/t",
+    "ja": "変わらない日が暮れて、変わらない夜が来るのよ。",
+    "en": "Another day just like the last is ending. Another night just like the last is coming."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/night/1/t",
+    "ja": "ベティーはお前と一緒の部屋でも別に構わないのよ。しみったれた独り言を聞かれないように、せいぜい注意するかしら。",
+    "en": "I don't mind sharing a room with you. Just take care I don't overhear any of your dreary muttering, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/noon/0/t",
+    "ja": "昼が来ても、もう食堂に呼ばれることもないのよ。面倒がなくていいかしら。",
+    "en": "No one calls me to the dining room at noon anymore. Saves me the trouble, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/noon/1/t",
+    "ja": "明るい時間はお前の不格好さが目立つかしら。夜にこそこそ動き回る方が似合ってるのよ。",
+    "en": "Your awkward figure stands out in daylight, I suppose. Sneaking around at night suits you better."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/touch/0/t",
+    "ja": "復讐なんてベティーには何の関係もないかしら。",
+    "en": "Revenge has nothing to do with Betty, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/touch/1/t",
+    "ja": "お前も大概だけど、あの猫耳はそれ以上に精神を病んでいるように見えるかしら。",
+    "en": "You're bad enough, but the one with cat ears seems to be in an even worse state, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/touch/2/t",
+    "ja": "あの黒い女、血の匂いしかしないのよ。どこから連れてきたのかしら。",
+    "en": "That woman in black smells of nothing but blood. Where did you find her, I suppose?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/touch/3/t",
+    "ja": "契約しろとか手を出すなとかお前は本当に勝手なやつなのよ。",
+    "en": "Make a contract, stay out of it… You're the most selfish person there is."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/touch/4/t",
+    "ja": "ベティーはベティーの勝手にするのよ。中途半端な気遣いは無用かしら。",
+    "en": "I'll do as I please. I don't need your halfhearted concern, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/touch/5/t",
+    "ja": "ベティーとの約束忘れたらただじゃおかないかしら。",
+    "en": "If you forget your promise to Betty, there will be consequences, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/touch/6/t",
+    "ja": "お前がベティーを守りたいというのなら、ベティーもお前のことを守るのよ。",
+    "en": "If you're going to protect Betty, she'll protect you, too."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/touch/7/t",
+    "ja": "お前たちと暮らしていた時間も、ベティーにとっては万全と過ごしてきた日々の一つに過ぎないかしら。",
+    "en": "The days I spent living with you were only a few among the many thousands Betty has lived, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_after20y01/valentine/0/t",
+    "ja": "焼き菓子なんて久しく食べてないのよ。別にもう欲しいとも思わないかしら。",
+    "en": "I haven't had baked sweets in ages. I don't particularly want them anymore, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/christmas/0/t",
+    "ja": "今日は子供に贈り物をする日、待つかしらなんでベティーにそれをくれようとしやがるのよ。",
+    "en": "Today is for giving gifts to children. Wait a moment, I suppose. Why are you trying to give that to Betty?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/idle/0/t",
+    "ja": "ああ、そういえばいたのよ。忘れていたかしら。",
+    "en": "Oh, so you were here. I'd forgotten, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/idle/1/t",
+    "ja": "ベティーを置き去りにして世界一くだらないことを考えてるのが伝わってきて死ぬほど腹立たしいかしら。",
+    "en": "I can tell you've left Betty out and are thinking about the dumbest thing in the world. It vexes me to death, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/idle/2/t",
+    "ja": "ふぅ、頼みがあるならさっさと言うのよ。聞いてやるかどうかはそれから判断してやるかしら。",
+    "en": "Hmph. If you've got a request, out with it. Then I'll decide whether to hear you out, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/morning/0/t",
+    "ja": "今朝はにーちゃを待つために、ベティーも食堂へ足を運ぶかしら。",
+    "en": "I suppose I'll go to the dining room this morning and wait for Big Brother."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/morning/1/t",
+    "ja": "朝っ端から騒がしい奴なのよ用がないんなら来るんじゃないかしら。",
+    "en": "Making a racket first thing in the morning. If you don't need anything, don't come in, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/newyear/0/t",
+    "ja": "新しい年だろうと何だろうと、禁書庫を守るベティーの役目は変わらないかしら。",
+    "en": "New year or no, my duty to guard the Forbidden Library remains the same, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/night/0/t",
+    "ja": "ここは禁書庫兼ベティーの寝室かしらつまり出て行けってことなのよ。",
+    "en": "This is the Forbidden Library and Betty's bedroom, I suppose. That means get out."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/night/1/t",
+    "ja": "お前がこんな時間に顔を見せると、ろくな用事じゃないかしら。",
+    "en": "You showing up at this hour can only mean trouble, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/noon/0/t",
+    "ja": "はぁ食堂に顔を出すとまたロズワールの奴に何か言われそうで憂鬱なのよ。",
+    "en": "Sigh. If I show my face in the dining room, that Roswaal will have something to say again. The thought depresses me."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/noon/1/t",
+    "ja": "お前、やることがないのかしら。昼時に見たい顔じゃないのよ。",
+    "en": "Have you nothing to do, I suppose? Yours isn't a face I want to see at lunchtime."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/touch/0/t",
+    "ja": "にーちゃの衣装を抜きにしても、着やすくて動きやすい、いい仕事をしているかしら。気が向いたら、また着てやらんでもないのよ。",
+    "en": "Big Brother design aside, it's comfortable and easy to move in. They did a fine job, I suppose. I might wear it again if I feel like it."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/touch/1/t",
+    "ja": "どうしてこの遊園地は相手の怖がる心につけ入るような乗り物ばかりなのかしら作った人間の性根が知れるというものなのよ。",
+    "en": "Why is every ride in this park made to prey on people's fears, I suppose? It tells you a lot about whoever built it."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/touch/2/t",
+    "ja": "わざわざ高いところから落っこちる乗り物なんて意味がわからないのよベティーはにーちゃをモフモフしていられれば満足かしら。",
+    "en": "I see no sense in a ride that makes you fall from a great height on purpose. Betty's content stroking Big Brother's fur, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/touch/3/t",
+    "ja": "お前の訳のわからない頼み、聞いてやるかしら。あと、にーちゃに告げ口したら許さないのよ。",
+    "en": "I suppose I'll listen to your ridiculous request. And if you go tattling to Big Brother, I'll never forgive you."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/touch/4/t",
+    "ja": "ベティーの理想はにーちゃその人なのよお前では愛らしさも毛深さも物足りないかしら。",
+    "en": "My ideal is Big Brother himself. You aren't nearly cute enough or furry enough, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/touch/5/t",
+    "ja": "にーちゃ、素敵！最高の毛並みなのよ！ふわーって！お前、み、見てたのかしら？ば、馬鹿なこと言ってないで、とっとと出て行くのよ！",
+    "en": "Big Brother, you're wonderful! The finest fur in the world! So fluffy! W-Were you watching, I suppose? Stop talking nonsense and get out, now!"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/touch/6/t",
+    "ja": "契約したなら、ベティーはお前の身の安全を守るのよ。それができなければ、ベティーの威信に関わるかしら。",
+    "en": "Once we make a contract, Betty will keep you safe. My reputation would be at stake if I couldn't do that, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/touch/7/t",
+    "ja": "な、な、な、な、な、なにをしてやがるのよ！ベティーの髪の毛をおもちゃに…おま、おまえ、死にたいのかしら…",
+    "en": "Wh-wh-wh-wh-wh-what do you think you're doing? Playing with Betty's hair like a toy… D-do you have a death wish, I suppose?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_amusementpark01/valentine/0/t",
+    "ja": "今日はにーちゃのために甘いお菓子を用意したのよお前の分はないかしら期待するんじゃないのよ。",
+    "en": "I made sweets for Big Brother today. There's none for you, I suppose. Don't get your hopes up."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/aprilfool/0/t",
+    "ja": "その顔で？お前のベティーを騙そうって魂胆は見え見えなのよ。",
+    "en": "With a face like that? I can see right through your plan to fool Betty."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/christmas/0/t",
+    "ja": "今日は子供に贈り物をする日、待つかしらなんでベティーにそれをくれようとしやがるのよ。",
+    "en": "Today is for giving gifts to children. Wait a moment, I suppose. Why are you trying to give that to Betty?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/halloween/0/t",
+    "ja": "今日は呼ばれても返事しないのよこのお菓子はにーちゃのための用意かしら。",
+    "en": "I won't answer if anyone calls for me today. These sweets are for Big Brother, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/idle/0/t",
+    "ja": "ああ、そういえばいたのよ。忘れていたかしら。",
+    "en": "Oh, so you were here. I'd forgotten, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/idle/1/t",
+    "ja": "ベティーを置き去りにして世界一くだらないことを考えてるのが伝わってきて死ぬほど腹立たしいかしら。",
+    "en": "I can tell you've left Betty out and are thinking about the dumbest thing in the world. It vexes me to death, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/idle/2/t",
+    "ja": "ふぅ、頼みがあるならさっさと言うのよ。聞いてやるかどうかはそれから判断してやるかしら。",
+    "en": "Hmph. If you've got a request, out with it. Then I'll decide whether to hear you out, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/morning/0/t",
+    "ja": "今朝はにーちゃを待つために、ベティーも食堂へ足を運ぶかしら。",
+    "en": "I suppose I'll go to the dining room this morning and wait for Big Brother."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/morning/1/t",
+    "ja": "朝っ端から騒がしい奴なのよ用がないんなら来るんじゃないかしら。",
+    "en": "Making a racket first thing in the morning. If you don't need anything, don't come in, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/newyear/0/t",
+    "ja": "新しい年だろうと何だろうと、禁書庫を守るベティーの役目は変わらないかしら。",
+    "en": "New year or no, my duty to guard the Forbidden Library remains the same, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/newyeareve/0/t",
+    "ja": "今年も何もなかった。お母様、あとどれだけベティーは…",
+    "en": "Another year and nothing happened. Mother, how much longer must Betty…?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/night/0/t",
+    "ja": "ここは禁書庫兼ベティーの寝室かしらつまり出て行けってことなのよ。",
+    "en": "This is the Forbidden Library and Betty's bedroom, I suppose. That means get out."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/night/1/t",
+    "ja": "お前がこんな時間に顔を見せると、ろくな用事じゃないかしら。",
+    "en": "You showing up at this hour can only mean trouble, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/noon/0/t",
+    "ja": "はぁ食堂に顔を出すとまたロズワールの奴に何か言われそうで憂鬱なのよ。",
+    "en": "Sigh. If I show my face in the dining room, that Roswaal will have something to say again. The thought depresses me."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/noon/1/t",
+    "ja": "お前、やることがないのかしら。昼時に見たい顔じゃないのよ。",
+    "en": "Have you nothing to do, I suppose? Yours isn't a face I want to see at lunchtime."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/present/0/t",
+    "ja": "お前に何か届いているのよ。",
+    "en": "Something arrived for you."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/setsubun/0/t",
+    "ja": "この屋敷にもうこれ以上の鬼はいらないのよ。",
+    "en": "This mansion doesn't need any more oni."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/tanabata/0/t",
+    "ja": "紙に書くような願い事なんてないかしら。ベティーの願いはベティーだけが知っていたらそれでいいのよ。",
+    "en": "I don't have a wish I'd put on paper, I suppose. It's enough that Betty knows what Betty wishes for."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/touch/0/t",
+    "ja": "ハロウィーンなんて祭り聞いたことないのよ。また妙ちきりんなこと言い出す奴がいたもんかしら。",
+    "en": "I've never heard of a festival called Halloween. Someone's come up with another strange idea, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/touch/1/t",
+    "ja": "ベティーはいつもの服装で完成されているかしらま、このにーちゃの帽子だけは悪くはないのよ。",
+    "en": "I'm already perfect in my usual clothes, I suppose. Well, this Big Brother hat isn't bad."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/touch/2/t",
+    "ja": "禁書庫にカボチャの置物。勝手なことをするんじゃないかしら。夜に見たらビクッとするのよ。",
+    "en": "A pumpkin decoration in the Forbidden Library? Don't go making changes without asking me, I suppose. Seeing that at night would give me a fright."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/touch/3/t",
+    "ja": "お前の訳のわからない頼み、聞いてやるかしら。あと、にーちゃに告げ口したら許さないのよ。",
+    "en": "I suppose I'll listen to your ridiculous request. And if you go tattling to Big Brother, I'll never forgive you."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/touch/4/t",
+    "ja": "ベティーの理想はにーちゃその人なのよお前では愛らしさも毛深さも物足りないかしら。",
+    "en": "My ideal is Big Brother himself. You aren't nearly cute enough or furry enough, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/touch/5/t",
+    "ja": "にーちゃ、素敵！最高の毛並みなのよ！ふわーって！お前、み、見てたのかしら？ば、馬鹿なこと言ってないで、とっとと出て行くのよ！",
+    "en": "Big Brother, you're wonderful! The finest fur in the world! So fluffy! W-Were you watching, I suppose? Stop talking nonsense and get out, now!"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/touch/6/t",
+    "ja": "契約したなら、ベティーはお前の身の安全を守るのよ。それができなければ、ベティーの威信に関わるかしら。",
+    "en": "Once we make a contract, Betty will keep you safe. My reputation would be at stake if I couldn't do that, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/touch/7/t",
+    "ja": "な、な、な、な、な、なにをしてやがるのよ！ベティーの髪の毛をおもちゃに…おま、おまえ、死にたいのかしら…",
+    "en": "Wh-wh-wh-wh-wh-what do you think you're doing? Playing with Betty's hair like a toy… D-do you have a death wish, I suppose?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/valentine/0/t",
+    "ja": "今日はにーちゃのために甘いお菓子を用意したのよお前の分はないかしら期待するんじゃないのよ。",
+    "en": "I made sweets for Big Brother today. There's none for you, I suppose. Don't get your hopes up."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_halloween01/whiteday/0/t",
+    "ja": "ホワイトデーでお前が借りを形にしたら屋敷がお菓子で埋め尽くされるかしら。",
+    "en": "If you paid everyone back for White Day, this mansion would be buried in sweets, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/christmas/0/t",
+    "ja": "今日は子供に贈り物をする日、待つかしらなんでベティーにそれをくれようとしやがるのよ。",
+    "en": "Today is for giving gifts to children. Wait a moment, I suppose. Why are you trying to give that to Betty?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/idle/0/t",
+    "ja": "ああ、そういえばいたのよ。忘れていたかしら。",
+    "en": "Oh, so you were here. I'd forgotten, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/idle/1/t",
+    "ja": "ベティーを置き去りにして世界一くだらないことを考えてるのが伝わってきて死ぬほど腹立たしいかしら。",
+    "en": "I can tell you've left Betty out and are thinking about the dumbest thing in the world. It vexes me to death, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/idle/2/t",
+    "ja": "ふぅ、頼みがあるならさっさと言うのよ。聞いてやるかどうかはそれから判断してやるかしら。",
+    "en": "Hmph. If you've got a request, out with it. Then I'll decide whether to hear you out, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/morning/0/t",
+    "ja": "今朝はにーちゃを待つために、ベティーも食堂へ足を運ぶかしら。",
+    "en": "I suppose I'll go to the dining room this morning and wait for Big Brother."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/morning/1/t",
+    "ja": "朝っ端から騒がしい奴なのよ用がないんなら来るんじゃないかしら。",
+    "en": "Making a racket first thing in the morning. If you don't need anything, don't come in, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/newyear/0/t",
+    "ja": "新しい年だろうと何だろうと、禁書庫を守るベティーの役目は変わらないかしら。",
+    "en": "New year or no, my duty to guard the Forbidden Library remains the same, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/night/0/t",
+    "ja": "ここは禁書庫兼ベティーの寝室かしらつまり出て行けってことなのよ。",
+    "en": "This is the Forbidden Library and Betty's bedroom, I suppose. That means get out."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/night/1/t",
+    "ja": "お前がこんな時間に顔を見せると、ろくな用事じゃないかしら。",
+    "en": "You showing up at this hour can only mean trouble, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/noon/0/t",
+    "ja": "はぁ食堂に顔を出すとまたロズワールの奴に何か言われそうで憂鬱なのよ。",
+    "en": "Sigh. If I show my face in the dining room, that Roswaal will have something to say again. The thought depresses me."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/noon/1/t",
+    "ja": "お前、やることがないのかしら。昼時に見たい顔じゃないのよ。",
+    "en": "Have you nothing to do, I suppose? Yours isn't a face I want to see at lunchtime."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/touch/0/t",
+    "ja": "わざわざ着替えて水に入るなんて何が面白いのかわからんかしら。",
+    "en": "I don't see the fun in changing your clothes just to get into the water, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/touch/1/t",
+    "ja": "お前が作ったにしては、このにーちゃを模したビート板、なかなかよくできているかしら。もちろん、にーちゃの方が100倍は愛らしいのよ。",
+    "en": "Considering you made it, this kickboard shaped like Big Brother came out quite well, I suppose. Of course, he's a hundred times cuter himself."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/touch/2/t",
+    "ja": "にーちゃはどこかしら。一緒に遊ぼうと思って着替えたのに姿が見えないのよ。",
+    "en": "Where's Big Brother, I suppose? I got changed so we could play together, but there's no sign of him."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/touch/3/t",
+    "ja": "お前の訳のわからない頼み、聞いてやるかしら。あと、にーちゃに告げ口したら許さないのよ。",
+    "en": "I suppose I'll listen to your ridiculous request. And if you go tattling to Big Brother, I'll never forgive you."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/touch/4/t",
+    "ja": "ベティーの理想はにーちゃその人なのよお前では愛らしさも毛深さも物足りないかしら。",
+    "en": "My ideal is Big Brother himself. You aren't nearly cute enough or furry enough, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/touch/5/t",
+    "ja": "にーちゃ、素敵！最高の毛並みなのよ！ふわーって！お前、み、見てたのかしら？ば、馬鹿なこと言ってないで、とっとと出て行くのよ！",
+    "en": "Big Brother, you're wonderful! The finest fur in the world! So fluffy! W-Were you watching, I suppose? Stop talking nonsense and get out, now!"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/touch/6/t",
+    "ja": "契約したなら、ベティーはお前の身の安全を守るのよ。それができなければ、ベティーの威信に関わるかしら。",
+    "en": "Once we make a contract, Betty will keep you safe. My reputation would be at stake if I couldn't do that, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/touch/7/t",
+    "ja": "な、な、な、な、な、なにをしてやがるのよ！ベティーの髪の毛をおもちゃに…おま、おまえ、死にたいのかしら…",
+    "en": "Wh-wh-wh-wh-wh-what do you think you're doing? Playing with Betty's hair like a toy… D-do you have a death wish, I suppose?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_mizugi01/valentine/0/t",
+    "ja": "今日はにーちゃのために甘いお菓子を用意したのよお前の分はないかしら期待するんじゃないのよ。",
+    "en": "I made sweets for Big Brother today. There's none for you, I suppose. Don't get your hopes up."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/christmas/0/t",
+    "ja": "ベティーの入った箱をプレゼント入れにするのはやめるかしら。取り出せなくなっても知らないのよ。",
+    "en": "Quit treating Betty's box as a gift box, I suppose. Don't come to me if you can't get anything back out."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/idle/0/t",
+    "ja": "そのまま静かにしているといいのよ。そうすれば、ベティーの方から手を出したりはしないかしら。",
+    "en": "You can stay quiet like that. Then Betty won't make the first move, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/idle/1/t",
+    "ja": "さっきから黙りこくっているけれど、魔王軍四天王を目の前にして恐れをなしたかしら。",
+    "en": "You've been quiet awhile. Are you trembling at the sight of one of the Demon King's Four Generals, I suppose?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/idle/2/t",
+    "ja": "お前、黙っておいてくつもりでいないかしら。だとしたら、世にも恐ろしい災いがお前に降りかかるのよ。うんだ。",
+    "en": "You aren't thinking of silently leaving me here, I suppose? If you do, a calamity of unimaginable horror will befall you. It will."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/morning/0/t",
+    "ja": "あんまり騒がれると箱の中まで響くのよベティーを起こして頭からかじられたくなければ静かにするかしら。",
+    "en": "If you make a racket, it echoes inside the box. Stay quiet unless you want to wake Betty and get your head bitten off, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/morning/1/t",
+    "ja": "まったく、朝早くから騒がしいったらないのよ。体力が有り余ってるなら、この箱でも磨いているといいかしら。",
+    "en": "So much noise, so early. If you've got all that energy to spare, you can polish this box, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/newyear/0/t",
+    "ja": "新年の抱負なんて一つに決まっているのよ今年こそ箱から出るこれに尽きるかしら。",
+    "en": "There's only one resolution I can make. This is the year I finally get out of this box. That's all there is to it, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/night/0/t",
+    "ja": "夜風にさらされていると箱の中でも冷えるのよちゃんと室内に置くかしら。",
+    "en": "Out in the night wind, it gets cold even inside this box. Make sure you keep me indoors, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/night/1/t",
+    "ja": "寒いのならこの箱の中に入ってみるかしらただし出れなくなってもベティーは責任取らんのよ。",
+    "en": "If you're cold, you could try getting in the box, I suppose. But Betty won't be responsible if you can't get out."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/noon/0/t",
+    "ja": "食事を取るなら早くするかしら。魔王軍はお前が優雅に食事をする間待ってくれるほど優しくないのよ。",
+    "en": "If you're going to eat, do it quickly, I suppose. The Demon King's army won't do you the courtesy of waiting while you dine."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/noon/1/t",
+    "ja": "日が高くなると箱の中は余計に蒸すのよあんまり外に連れ出すんじゃないかしら。",
+    "en": "It gets even stuffier in this box when the sun is high. Don't take me out too often, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/touch/0/t",
+    "ja": "この箱はめちゃめちゃ硬いのよ。生半可な攻撃で壊せるような代物じゃないかしら。",
+    "en": "This box is incredibly sturdy. A halfhearted attack won't break it, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/touch/1/t",
+    "ja": "ベティーを箱から出そうとした勇者は何人もいたかしら、けれど誰もベティーを解放できなかったのよ。",
+    "en": "Plenty of heroes have tried getting me out of this box, I suppose. None of them managed to free Betty."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/touch/2/t",
+    "ja": "魔王の正体？そんなもの、言えるわけがないのよ。四天王を侮るのも大概にするかしら。",
+    "en": "The Demon King's true identity? I can't possibly tell you that. You should know better than to underestimate the Four Generals, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/touch/3/t",
+    "ja": "まあ、別の四天王がお前に力を貸すようなことがあったら、ベティーももうちょっと協力してやるのよ。",
+    "en": "Well, if another of the Four Generals lends you their strength, Betty may cooperate a little more."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/touch/4/t",
+    "ja": "窮屈だし、汗が滲んで痒いのにかけないし、すごい辛いのよ。分かったら、あんまり話題に出すんじゃないかしら。",
+    "en": "It's cramped, I'm sweaty and itchy, and I can't scratch. It's miserable. If you understand, stop bringing it up, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/touch/5/t",
+    "ja": "四天王には、人の街で堂々と卑怯な真似をする奴もいるのよ。正直、あれは四天王の面汚しかしら。",
+    "en": "One of the Four Generals brazenly plays dirty in towns full of people. Frankly, that one's a disgrace to the Four Generals, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/touch/6/t",
+    "ja": "箱から出してやるだなんて、ずいぶんと大口を叩いてくれたもんなのよ。期待しないで待っててやるかしら。",
+    "en": "Saying you'll get me out of this box is quite a boast. I suppose I'll wait without getting my hopes up."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/touch/7/t",
+    "ja": "魔王軍四天王。その中でも側近のような奴には気をつけるかしら。奴は魔王への忠誠心が特に強いのよ。",
+    "en": "Of the Demon King's Four Generals, watch out for the one closest to him, I suppose. That one's especially loyal to the Demon King."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_quest01/valentine/0/t",
+    "ja": "お前にやる菓子なんてあるはずないのよ。どうしてもというなら、茶色のスライムでもくれてやるかしら？",
+    "en": "I don't have any sweets for you. If you insist, I could give you a brown slime, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/christmas/0/t",
+    "ja": "今日は子供に贈り物をする日、待つかしらなんでベティーにそれをくれようとしやがるのよ。",
+    "en": "Today is for giving gifts to children. Wait a moment, I suppose. Why are you trying to give that to Betty?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/idle/0/t",
+    "ja": "ああ、そういえばいたのよ。忘れていたかしら。",
+    "en": "Oh, so you were here. I'd forgotten, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/idle/1/t",
+    "ja": "ベティーを置き去りにして世界一くだらないことを考えてるのが伝わってきて死ぬほど腹立たしいかしら。",
+    "en": "I can tell you've left Betty out and are thinking about the dumbest thing in the world. It vexes me to death, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/idle/2/t",
+    "ja": "ふぅ、頼みがあるならさっさと言うのよ。聞いてやるかどうかはそれから判断してやるかしら。",
+    "en": "Hmph. If you've got a request, out with it. Then I'll decide whether to hear you out, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/morning/0/t",
+    "ja": "今朝はにーちゃを待つために、ベティーも食堂へ足を運ぶかしら。",
+    "en": "I suppose I'll go to the dining room this morning and wait for Big Brother."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/morning/1/t",
+    "ja": "朝っ端から騒がしい奴なのよ用がないんなら来るんじゃないかしら。",
+    "en": "Making a racket first thing in the morning. If you don't need anything, don't come in, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/newyear/0/t",
+    "ja": "新しい年だろうと何だろうと、禁書庫を守るベティーの役目は変わらないかしら。",
+    "en": "New year or no, my duty to guard the Forbidden Library remains the same, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/night/0/t",
+    "ja": "ここは禁書庫兼ベティーの寝室かしらつまり出て行けってことなのよ。",
+    "en": "This is the Forbidden Library and Betty's bedroom, I suppose. That means get out."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/night/1/t",
+    "ja": "お前がこんな時間に顔を見せると、ろくな用事じゃないかしら。",
+    "en": "You showing up at this hour can only mean trouble, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/noon/0/t",
+    "ja": "はぁ食堂に顔を出すとまたロズワールの奴に何か言われそうで憂鬱なのよ。",
+    "en": "Sigh. If I show my face in the dining room, that Roswaal will have something to say again. The thought depresses me."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/noon/1/t",
+    "ja": "お前、やることがないのかしら。昼時に見たい顔じゃないのよ。",
+    "en": "Have you nothing to do, I suppose? Yours isn't a face I want to see at lunchtime."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/touch/0/t",
+    "ja": "ベティーはソリに乗って遊んでるだけなのよなんでお前たちにプレゼントなんてしなきゃならんのかしら。",
+    "en": "I'm just having fun on the sleigh. Why should I give you lot presents, I suppose?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/touch/1/t",
+    "ja": "枕元に靴下を吊るしておけばにーちゃが会いに来てくれるって聞いたのよ本当かしら。",
+    "en": "I hear that if I hang a stocking by my pillow, Big Brother will come to see me. Is that true, I suppose?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/touch/2/t",
+    "ja": "どうしてもベティーのソリに乗りたいなら、せめてにーちゃを連れてくるかしら。そうしたら考えてやってもいいのよ。",
+    "en": "If you insist on riding in my sleigh, at least bring Big Brother, I suppose. Then I might consider it."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/touch/3/t",
+    "ja": "お前の訳のわからない頼み、聞いてやるかしら。あと、にーちゃに告げ口したら許さないのよ。",
+    "en": "I suppose I'll listen to your ridiculous request. And if you go tattling to Big Brother, I'll never forgive you."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/touch/4/t",
+    "ja": "ベティーの理想はにーちゃその人なのよお前では愛らしさも毛深さも物足りないかしら。",
+    "en": "My ideal is Big Brother himself. You aren't nearly cute enough or furry enough, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/touch/5/t",
+    "ja": "にーちゃ、素敵！最高の毛並みなのよ！ふわーって！お前、み、見てたのかしら？ば、馬鹿なこと言ってないで、とっとと出て行くのよ！",
+    "en": "Big Brother, you're wonderful! The finest fur in the world! So fluffy! W-Were you watching, I suppose? Stop talking nonsense and get out, now!"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/touch/6/t",
+    "ja": "契約したなら、ベティーはお前の身の安全を守るのよ。それができなければ、ベティーの威信に関わるかしら。",
+    "en": "Once we make a contract, Betty will keep you safe. My reputation would be at stake if I couldn't do that, I suppose."
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/touch/7/t",
+    "ja": "な、な、な、な、な、なにをしてやがるのよ！ベティーの髪の毛をおもちゃに…おま、おまえ、死にたいのかしら…",
+    "en": "Wh-wh-wh-wh-wh-what do you think you're doing? Playing with Betty's hair like a toy… D-do you have a death wish, I suppose?"
+  },
+  {
+    "id": "data/home_voices.json/models/beatrice_xmas01/valentine/0/t",
+    "ja": "今日はにーちゃのために甘いお菓子を用意したのよお前の分はないかしら期待するんじゃないのよ。",
+    "en": "I made sweets for Big Brother today. There's none for you, I suppose. Don't get your hopes up."
+  }
+]

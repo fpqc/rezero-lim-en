@@ -1,0 +1,806 @@
+[
+  {
+    "section": 915025,
+    "file": "ch915_s915025.json",
+    "playable": true,
+    "next": [
+      915013
+    ],
+    "scenes": {
+      "1": {
+        "entries": 140,
+        "codepoints": 2175,
+        "japanese": 1916,
+        "unique": 76,
+        "spoken": 69,
+        "narration": 2,
+        "words_est": 979,
+        "tokens_est": 1305
+      }
+    },
+    "entries": 143,
+    "codepoints": 2199,
+    "japanese": 1936,
+    "unique": 78,
+    "spoken": 69,
+    "narration": 2,
+    "words_est": 990,
+    "tokens_est": 1319,
+    "translated": 143,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915013,
+    "file": "ch915_s915013.json",
+    "playable": true,
+    "next": [
+      915006
+    ],
+    "scenes": {
+      "1": {
+        "entries": 360,
+        "codepoints": 4863,
+        "japanese": 4254,
+        "unique": 189,
+        "spoken": 176,
+        "narration": 8,
+        "words_est": 2188,
+        "tokens_est": 2918
+      }
+    },
+    "entries": 363,
+    "codepoints": 4887,
+    "japanese": 4274,
+    "unique": 191,
+    "spoken": 176,
+    "narration": 8,
+    "words_est": 2199,
+    "tokens_est": 2932,
+    "translated": 363,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915006,
+    "file": "ch915_s915006.json",
+    "playable": true,
+    "next": [
+      915017
+    ],
+    "scenes": {
+      "1": {
+        "entries": 178,
+        "codepoints": 2359,
+        "japanese": 2020,
+        "unique": 92,
+        "spoken": 88,
+        "narration": 2,
+        "words_est": 1062,
+        "tokens_est": 1415
+      }
+    },
+    "entries": 181,
+    "codepoints": 2383,
+    "japanese": 2040,
+    "unique": 94,
+    "spoken": 88,
+    "narration": 2,
+    "words_est": 1072,
+    "tokens_est": 1430,
+    "translated": 181,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915017,
+    "file": "ch915_s915017.json",
+    "playable": true,
+    "next": [
+      915022
+    ],
+    "scenes": {
+      "1": {
+        "entries": 153,
+        "codepoints": 1967,
+        "japanese": 1709,
+        "unique": 81,
+        "spoken": 75,
+        "narration": 3,
+        "words_est": 885,
+        "tokens_est": 1180
+      }
+    },
+    "entries": 156,
+    "codepoints": 1989,
+    "japanese": 1727,
+    "unique": 83,
+    "spoken": 75,
+    "narration": 3,
+    "words_est": 895,
+    "tokens_est": 1193,
+    "translated": 156,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915022,
+    "file": "ch915_s915022.json",
+    "playable": true,
+    "next": [
+      915012
+    ],
+    "scenes": {
+      "1": {
+        "entries": 210,
+        "codepoints": 3191,
+        "japanese": 2869,
+        "unique": 113,
+        "spoken": 104,
+        "narration": 2,
+        "words_est": 1436,
+        "tokens_est": 1915
+      }
+    },
+    "entries": 213,
+    "codepoints": 3211,
+    "japanese": 2885,
+    "unique": 115,
+    "spoken": 104,
+    "narration": 2,
+    "words_est": 1445,
+    "tokens_est": 1927,
+    "translated": 213,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915012,
+    "file": "ch915_s915012.json",
+    "playable": true,
+    "next": [
+      915014
+    ],
+    "scenes": {
+      "1": {
+        "entries": 311,
+        "codepoints": 3996,
+        "japanese": 3530,
+        "unique": 158,
+        "spoken": 154,
+        "narration": 3,
+        "words_est": 1798,
+        "tokens_est": 2398
+      }
+    },
+    "entries": 314,
+    "codepoints": 4026,
+    "japanese": 3556,
+    "unique": 160,
+    "spoken": 154,
+    "narration": 3,
+    "words_est": 1812,
+    "tokens_est": 2416,
+    "translated": 314,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915014,
+    "file": "ch915_s915014.json",
+    "playable": true,
+    "next": [
+      915024
+    ],
+    "scenes": {
+      "1": {
+        "entries": 228,
+        "codepoints": 3393,
+        "japanese": 3016,
+        "unique": 129,
+        "spoken": 111,
+        "narration": 6,
+        "words_est": 1527,
+        "tokens_est": 2036
+      }
+    },
+    "entries": 231,
+    "codepoints": 3417,
+    "japanese": 3036,
+    "unique": 131,
+    "spoken": 111,
+    "narration": 6,
+    "words_est": 1538,
+    "tokens_est": 2050,
+    "translated": 231,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915024,
+    "file": "ch915_s915024.json",
+    "playable": true,
+    "next": [
+      915008
+    ],
+    "scenes": {
+      "1": {
+        "entries": 196,
+        "codepoints": 2950,
+        "japanese": 2629,
+        "unique": 108,
+        "spoken": 93,
+        "narration": 10,
+        "words_est": 1328,
+        "tokens_est": 1770
+      }
+    },
+    "entries": 199,
+    "codepoints": 2968,
+    "japanese": 2643,
+    "unique": 110,
+    "spoken": 93,
+    "narration": 10,
+    "words_est": 1336,
+    "tokens_est": 1781,
+    "translated": 199,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915008,
+    "file": "ch915_s915008.json",
+    "playable": true,
+    "next": [
+      915007
+    ],
+    "scenes": {
+      "1": {
+        "entries": 515,
+        "codepoints": 6581,
+        "japanese": 5712,
+        "unique": 279,
+        "spoken": 251,
+        "narration": 13,
+        "words_est": 2961,
+        "tokens_est": 3949
+      }
+    },
+    "entries": 518,
+    "codepoints": 6597,
+    "japanese": 5724,
+    "unique": 281,
+    "spoken": 251,
+    "narration": 13,
+    "words_est": 2969,
+    "tokens_est": 3958,
+    "translated": 518,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915007,
+    "file": "ch915_s915007.json",
+    "playable": true,
+    "next": [
+      915005
+    ],
+    "scenes": {
+      "1": {
+        "entries": 242,
+        "codepoints": 3418,
+        "japanese": 2940,
+        "unique": 149,
+        "spoken": 120,
+        "narration": 2,
+        "words_est": 1538,
+        "tokens_est": 2051
+      }
+    },
+    "entries": 245,
+    "codepoints": 3438,
+    "japanese": 2954,
+    "unique": 151,
+    "spoken": 120,
+    "narration": 2,
+    "words_est": 1547,
+    "tokens_est": 2063,
+    "translated": 245,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915005,
+    "file": "ch915_s915005.json",
+    "playable": true,
+    "next": [
+      915004
+    ],
+    "scenes": {
+      "1": {
+        "entries": 236,
+        "codepoints": 3102,
+        "japanese": 2649,
+        "unique": 123,
+        "spoken": 116,
+        "narration": 4,
+        "words_est": 1396,
+        "tokens_est": 1861
+      }
+    },
+    "entries": 239,
+    "codepoints": 3122,
+    "japanese": 2663,
+    "unique": 125,
+    "spoken": 116,
+    "narration": 4,
+    "words_est": 1405,
+    "tokens_est": 1873,
+    "translated": 239,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915004,
+    "file": "ch915_s915004.json",
+    "playable": true,
+    "next": [
+      915026
+    ],
+    "scenes": {
+      "1": {
+        "entries": 172,
+        "codepoints": 2278,
+        "japanese": 1885,
+        "unique": 79,
+        "spoken": 84,
+        "narration": 4,
+        "words_est": 1025,
+        "tokens_est": 1367
+      }
+    },
+    "entries": 175,
+    "codepoints": 2300,
+    "japanese": 1901,
+    "unique": 81,
+    "spoken": 84,
+    "narration": 4,
+    "words_est": 1035,
+    "tokens_est": 1380,
+    "translated": 175,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915026,
+    "file": "ch915_s915026.json",
+    "playable": true,
+    "next": [
+      915021
+    ],
+    "scenes": {
+      "1": {
+        "entries": 124,
+        "codepoints": 1493,
+        "japanese": 1263,
+        "unique": 60,
+        "spoken": 61,
+        "narration": 2,
+        "words_est": 672,
+        "tokens_est": 896
+      }
+    },
+    "entries": 127,
+    "codepoints": 1515,
+    "japanese": 1279,
+    "unique": 62,
+    "spoken": 61,
+    "narration": 2,
+    "words_est": 682,
+    "tokens_est": 909,
+    "translated": 127,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915021,
+    "file": "ch915_s915021.json",
+    "playable": true,
+    "next": [
+      915002
+    ],
+    "scenes": {
+      "1": {
+        "entries": 176,
+        "codepoints": 2449,
+        "japanese": 2111,
+        "unique": 96,
+        "spoken": 87,
+        "narration": 2,
+        "words_est": 1102,
+        "tokens_est": 1469
+      }
+    },
+    "entries": 179,
+    "codepoints": 2475,
+    "japanese": 2131,
+    "unique": 98,
+    "spoken": 87,
+    "narration": 2,
+    "words_est": 1114,
+    "tokens_est": 1485,
+    "translated": 179,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915002,
+    "file": "ch915_s915002.json",
+    "playable": true,
+    "next": [
+      915009
+    ],
+    "scenes": {
+      "1": {
+        "entries": 251,
+        "codepoints": 3744,
+        "japanese": 3181,
+        "unique": 137,
+        "spoken": 122,
+        "narration": 7,
+        "words_est": 1685,
+        "tokens_est": 2246
+      }
+    },
+    "entries": 254,
+    "codepoints": 3768,
+    "japanese": 3199,
+    "unique": 139,
+    "spoken": 122,
+    "narration": 7,
+    "words_est": 1696,
+    "tokens_est": 2261,
+    "translated": 254,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915009,
+    "file": "ch915_s915009.json",
+    "playable": true,
+    "next": [
+      915003
+    ],
+    "scenes": {
+      "1": {
+        "entries": 225,
+        "codepoints": 2807,
+        "japanese": 2352,
+        "unique": 117,
+        "spoken": 111,
+        "narration": 3,
+        "words_est": 1263,
+        "tokens_est": 1684
+      }
+    },
+    "entries": 228,
+    "codepoints": 2839,
+    "japanese": 2372,
+    "unique": 119,
+    "spoken": 111,
+    "narration": 3,
+    "words_est": 1278,
+    "tokens_est": 1703,
+    "translated": 228,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915003,
+    "file": "ch915_s915003.json",
+    "playable": true,
+    "next": [
+      915019
+    ],
+    "scenes": {
+      "1": {
+        "entries": 211,
+        "codepoints": 3862,
+        "japanese": 3284,
+        "unique": 129,
+        "spoken": 81,
+        "narration": 49,
+        "words_est": 1738,
+        "tokens_est": 2317
+      }
+    },
+    "entries": 214,
+    "codepoints": 3888,
+    "japanese": 3302,
+    "unique": 131,
+    "spoken": 81,
+    "narration": 49,
+    "words_est": 1750,
+    "tokens_est": 2333,
+    "translated": 214,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915019,
+    "file": "ch915_s915019.json",
+    "playable": true,
+    "next": [
+      915011
+    ],
+    "scenes": {
+      "1": {
+        "entries": 175,
+        "codepoints": 2370,
+        "japanese": 2045,
+        "unique": 89,
+        "spoken": 85,
+        "narration": 5,
+        "words_est": 1067,
+        "tokens_est": 1422
+      }
+    },
+    "entries": 178,
+    "codepoints": 2392,
+    "japanese": 2061,
+    "unique": 91,
+    "spoken": 85,
+    "narration": 5,
+    "words_est": 1076,
+    "tokens_est": 1435,
+    "translated": 178,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915011,
+    "file": "ch915_s915011.json",
+    "playable": true,
+    "next": [
+      915016
+    ],
+    "scenes": {
+      "1": {
+        "entries": 300,
+        "codepoints": 4143,
+        "japanese": 3500,
+        "unique": 160,
+        "spoken": 148,
+        "narration": 4,
+        "words_est": 1864,
+        "tokens_est": 2486
+      }
+    },
+    "entries": 303,
+    "codepoints": 4167,
+    "japanese": 3516,
+    "unique": 162,
+    "spoken": 148,
+    "narration": 4,
+    "words_est": 1875,
+    "tokens_est": 2500,
+    "translated": 303,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915016,
+    "file": "ch915_s915016.json",
+    "playable": true,
+    "next": [
+      915020
+    ],
+    "scenes": {
+      "1": {
+        "entries": 340,
+        "codepoints": 4879,
+        "japanese": 4036,
+        "unique": 175,
+        "spoken": 167,
+        "narration": 6,
+        "words_est": 2196,
+        "tokens_est": 2927
+      }
+    },
+    "entries": 343,
+    "codepoints": 4905,
+    "japanese": 4056,
+    "unique": 177,
+    "spoken": 167,
+    "narration": 6,
+    "words_est": 2207,
+    "tokens_est": 2943,
+    "translated": 343,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915020,
+    "file": "ch915_s915020.json",
+    "playable": true,
+    "next": [
+      915023
+    ],
+    "scenes": {
+      "1": {
+        "entries": 115,
+        "codepoints": 1877,
+        "japanese": 1641,
+        "unique": 67,
+        "spoken": 54,
+        "narration": 7,
+        "words_est": 845,
+        "tokens_est": 1126
+      }
+    },
+    "entries": 118,
+    "codepoints": 1905,
+    "japanese": 1663,
+    "unique": 69,
+    "spoken": 54,
+    "narration": 7,
+    "words_est": 857,
+    "tokens_est": 1143,
+    "translated": 118,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915023,
+    "file": "ch915_s915023.json",
+    "playable": true,
+    "next": [
+      915018
+    ],
+    "scenes": {
+      "1": {
+        "entries": 144,
+        "codepoints": 2105,
+        "japanese": 1838,
+        "unique": 82,
+        "spoken": 71,
+        "narration": 2,
+        "words_est": 947,
+        "tokens_est": 1263
+      }
+    },
+    "entries": 147,
+    "codepoints": 2139,
+    "japanese": 1866,
+    "unique": 84,
+    "spoken": 71,
+    "narration": 2,
+    "words_est": 963,
+    "tokens_est": 1283,
+    "translated": 147,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915018,
+    "file": "ch915_s915018.json",
+    "playable": true,
+    "next": [
+      915010
+    ],
+    "scenes": {
+      "1": {
+        "entries": 57,
+        "codepoints": 998,
+        "japanese": 882,
+        "unique": 31,
+        "spoken": 28,
+        "narration": 1,
+        "words_est": 449,
+        "tokens_est": 599
+      }
+    },
+    "entries": 60,
+    "codepoints": 1042,
+    "japanese": 918,
+    "unique": 33,
+    "spoken": 28,
+    "narration": 1,
+    "words_est": 469,
+    "tokens_est": 625,
+    "translated": 60,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915010,
+    "file": "ch915_s915010.json",
+    "playable": true,
+    "next": [
+      915001
+    ],
+    "scenes": {
+      "1": {
+        "entries": 63,
+        "codepoints": 752,
+        "japanese": 654,
+        "unique": 34,
+        "spoken": 31,
+        "narration": 1,
+        "words_est": 338,
+        "tokens_est": 451
+      }
+    },
+    "entries": 66,
+    "codepoints": 776,
+    "japanese": 674,
+    "unique": 36,
+    "spoken": 31,
+    "narration": 1,
+    "words_est": 349,
+    "tokens_est": 466,
+    "translated": 66,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915001,
+    "file": "ch915_s915001.json",
+    "playable": true,
+    "next": [
+      915015
+    ],
+    "scenes": {
+      "1": {
+        "entries": 69,
+        "codepoints": 942,
+        "japanese": 829,
+        "unique": 38,
+        "spoken": 34,
+        "narration": 1,
+        "words_est": 424,
+        "tokens_est": 565
+      }
+    },
+    "entries": 72,
+    "codepoints": 990,
+    "japanese": 869,
+    "unique": 40,
+    "spoken": 34,
+    "narration": 1,
+    "words_est": 446,
+    "tokens_est": 594,
+    "translated": 72,
+    "status": "translated",
+    "review": "pending"
+  },
+  {
+    "section": 915015,
+    "file": "ch915_s915015.json",
+    "playable": true,
+    "next": [],
+    "scenes": {
+      "1": {
+        "entries": 61,
+        "codepoints": 969,
+        "japanese": 856,
+        "unique": 37,
+        "spoken": 30,
+        "narration": 1,
+        "words_est": 436,
+        "tokens_est": 581
+      }
+    },
+    "entries": 64,
+    "codepoints": 993,
+    "japanese": 878,
+    "unique": 39,
+    "spoken": 30,
+    "narration": 1,
+    "words_est": 447,
+    "tokens_est": 596,
+    "translated": 64,
+    "status": "translated",
+    "review": "pending"
+  }
+]

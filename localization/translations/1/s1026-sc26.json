@@ -1,0 +1,332 @@
+[
+  {
+    "id": "section/1026/line/151/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1026/line/151/msg_text",
+    "ja": "ロム爺も言ってただろ。交渉相手、依頼主。\nアタシにこいつを盗ってくるように、\n話を持ち掛けてきた相手さ",
+    "en": "Like Old Man Rom said, she’s the other buyer. My client. She’s the one who asked me to steal this thing."
+  },
+  {
+    "id": "section/1026/line/152/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1026/line/152/msg_text",
+    "ja": "甘ったれたことを言うでない。\nま、儂の見立てを信じて\n堂々と交渉することじゃな",
+    "en": "Don’t expect me to coddle you. Stand tall, bargain for yourself, and trust my appraisal."
+  },
+  {
+    "id": "section/1026/line/153/msg_character",
+    "ja": "黒衣の女性",
+    "en": "Woman in Black"
+  },
+  {
+    "id": "section/1026/line/153/msg_text",
+    "ja": "悪いけど、\n関係ない人は……ね？",
+    "en": "I’m sorry, but if you have no business here… You understand?"
+  },
+  {
+    "id": "section/1026/line/44/msg_text",
+    "ja": "――携帯電話を取引物件として出し、説明を\n続けるスバル。その価値をロム爺が高く評価\nして、交渉がだいぶ進展した頃……",
+    "en": "Subaru explains his offer of a cell phone. Old Man Rom says it’s worth a great deal, and the negotiations are finally moving along when…"
+  },
+  {
+    "id": "section/1026/line/45/msg_text",
+    "ja": "――盗品蔵内・夕刻",
+    "en": "Inside the Loot House — Dusk"
+  },
+  {
+    "id": "section/1026/line/46/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1026/line/46/msg_text",
+    "ja": "……お？　もうこんな時間か。\nたぶんアタシの客だから見てくるわ",
+    "en": "…Oh? Is it that late already? Probably my customer. I’ll go see."
+  },
+  {
+    "id": "section/1026/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1026/line/47/msg_text",
+    "ja": "なんだ、誰かくる予定だったのか？",
+    "en": "Huh, were you expecting someone?"
+  },
+  {
+    "id": "section/1026/line/48/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1026/line/48/msg_text",
+    "ja": "いや、儂も詳しくは聞いとらんが、\nフェルトの依頼人じゃろう",
+    "en": "I don’t know the particulars myself, but I suppose it’s Felt’s client."
+  },
+  {
+    "id": "section/1026/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1026/line/49/msg_text",
+    "ja": "う……フェルトの依頼人……。\nってことは、盗みの依頼主だよな……",
+    "en": "Ugh… Felt’s client… That’d be the person who hired her to steal it…"
+  },
+  {
+    "id": "section/1026/line/50/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1026/line/50/msg_text",
+    "ja": "やっぱりアタシの客だったよ",
+    "en": "It was my customer after all."
+  },
+  {
+    "id": "section/1026/line/51/msg_character",
+    "ja": "黒衣の女性",
+    "en": "Woman in Black"
+  },
+  {
+    "id": "section/1026/line/51/msg_text",
+    "ja": "部外者が多い気がするのだけれど",
+    "en": "There seem to be a lot of people here who have no business with me."
+  },
+  {
+    "id": "section/1026/line/51/option/0/msg_quote",
+    "ja": "すっげぇ美人がきた！\n掃き溜めに鶴ってやつだな、これ",
+    "en": "Whoa, she’s gorgeous! Talk about a rose among thorns."
+  },
+  {
+    "id": "section/1026/line/51/option/0/msg_quote_subject",
+    "ja": "美貌に驚く",
+    "en": "Marvel at her beauty"
+  },
+  {
+    "id": "section/1026/line/51/option/1/msg_quote",
+    "ja": "予定外の客なんだが、\nお邪魔させてもらうぜ",
+    "en": "You weren’t expecting me, but I’d like to join you."
+  },
+  {
+    "id": "section/1026/line/51/option/1/msg_quote_subject",
+    "ja": "話を切り出す",
+    "en": "Get down to business"
+  },
+  {
+    "id": "section/1026/line/52/msg_character",
+    "ja": "黒衣の女性",
+    "en": "Woman in Black"
+  },
+  {
+    "id": "section/1026/line/52/msg_text",
+    "ja": "あら、褒めてくれたのかしら？\nでも、これから私たちは\n大事な商談をするはずなのだけれど",
+    "en": "Oh, was that a compliment? But I believe we’re here to discuss some important business."
+  },
+  {
+    "id": "section/1026/line/53/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1026/line/53/msg_text",
+    "ja": "この小僧はすでにフェルトと交渉中じゃ。\nつまり、お前さんの競争相手じゃな",
+    "en": "The boy’s already negotiating with Felt. In other words, he’s your competition."
+  },
+  {
+    "id": "section/1026/line/53/option/0/msg_quote",
+    "ja": "ロム爺、公正に頼むぜ！",
+    "en": "Keep it fair, Old Man Rom, okay?"
+  },
+  {
+    "id": "section/1026/line/53/option/0/msg_quote_subject",
+    "ja": "公正さを求める",
+    "en": "Ask him to be fair"
+  },
+  {
+    "id": "section/1026/line/53/option/1/msg_quote",
+    "ja": "ロム爺、俺に味方してくれるよな？",
+    "en": "You’re on my side, right, Old Man Rom?"
+  },
+  {
+    "id": "section/1026/line/53/option/1/msg_quote_subject",
+    "ja": "有利さを求める",
+    "en": "Ask him to take your side"
+  },
+  {
+    "id": "section/1026/line/54/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1026/line/54/msg_text",
+    "ja": "もちろんじゃ。\nこの商売、信用が大事じゃからな",
+    "en": "Of course. Trust is everything in this business."
+  },
+  {
+    "id": "section/1026/line/55/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1026/line/55/msg_text",
+    "ja": "さて、約束のブツはここだ。\nこれでいいんだろ？",
+    "en": "Well, here’s the goods I promised. This what you wanted, right?"
+  },
+  {
+    "id": "section/1026/line/55/option/0/msg_quote",
+    "ja": "おお……。\nこれが念願の徽章ってヤツか",
+    "en": "Whoa… So this is the insignia I’ve been after."
+  },
+  {
+    "id": "section/1026/line/55/option/0/msg_quote_subject",
+    "ja": "感嘆する",
+    "en": "Marvel at the insignia"
+  },
+  {
+    "id": "section/1026/line/55/option/1/msg_quote",
+    "ja": "念のための確認だが、\nお前とこの人の関係は？",
+    "en": "Just checking, but what exactly is your relationship with this woman?"
+  },
+  {
+    "id": "section/1026/line/55/option/1/msg_quote_subject",
+    "ja": "立場を疑う",
+    "en": "Ask about her client"
+  },
+  {
+    "id": "section/1026/line/56/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1026/line/56/msg_text",
+    "ja": "はあ？　見たこともねーのかよ、兄ちゃん。\nそれで欲しがるとか、意味わかんねーな",
+    "en": "Huh? You’ve never even seen it, big bro? Why the hell do you want it, then?"
+  },
+  {
+    "id": "section/1026/line/57/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1026/line/57/msg_text",
+    "ja": "――！？\nこの徽章は……\nスバル殿、これはいったい",
+    "en": "—?! This insignia… Master Subaru, what is the meaning of this?"
+  },
+  {
+    "id": "section/1026/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1026/line/58/msg_text",
+    "ja": "え？　ああ、そうです。\n俺の探し人がこれをなくして困ってて……",
+    "en": "Huh? Oh, yeah. The person I’m looking for lost it. She’s in trouble without it…"
+  },
+  {
+    "id": "section/1026/line/59/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1026/line/59/msg_text",
+    "ja": "……スバル殿が探していたのは、\n銀髪の少女ということでしたか？",
+    "en": "…Am I to understand that the person you were looking for was a silver-haired girl, Master Subaru?"
+  },
+  {
+    "id": "section/1026/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1026/line/60/msg_text",
+    "ja": "え？　はい、そうですよ。\nもっとちゃんと言うなら、\n銀髪の美少女って方が正しいですけど……",
+    "en": "Huh? Yes, that’s right. More precisely, a beautiful silver-haired girl, but…"
+  },
+  {
+    "id": "section/1026/line/61/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1026/line/61/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/1026/line/62/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1026/line/62/msg_text",
+    "ja": "申し訳ありませんが、\nこの取引きは見過ごせなくなりました。\nこの徽章は、あるべきところへ返さねば",
+    "en": "My apologies, but I can no longer overlook this transaction. The insignia must be returned to its rightful place."
+  },
+  {
+    "id": "section/1026/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1026/line/64/msg_text",
+    "ja": "あるべき場所？\nヴィルヘルムさん、それって……",
+    "en": "Its rightful place? Mr. Wilhelm, are you saying…?"
+  },
+  {
+    "id": "section/1026/line/65/msg_character",
+    "ja": "黒衣の女性",
+    "en": "Woman in Black"
+  },
+  {
+    "id": "section/1026/line/65/msg_text",
+    "ja": "――なんだ。\nあなたたち、関係者なのね",
+    "en": "…Oh, so you’re involved after all."
+  },
+  {
+    "id": "section/1026/line/66/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1026/line/66/msg_text",
+    "ja": "――ッ！！\nスバル殿、危ない！",
+    "en": "—! Look out, Master Subaru!"
+  },
+  {
+    "id": "section/1026/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1026/line/67/msg_text",
+    "ja": "え、ちょっ！　うわわわ",
+    "en": "Huh, wait! Whoa, whoa!"
+  },
+  {
+    "id": "section/1026/line/68/msg_character",
+    "ja": "黒衣の女性",
+    "en": "Woman in Black"
+  },
+  {
+    "id": "section/1026/line/68/msg_text",
+    "ja": "やっぱり思った通り、あなた腕が立つのね。\nこれは楽しめそうだわ",
+    "en": "You’re skilled, just as I thought. This should be fun."
+  },
+  {
+    "id": "section/1026/scene/26/name",
+    "ja": "危険な来訪者",
+    "en": "A Dangerous Visitor"
+  },
+  {
+    "id": "section/1026/scene/26/route",
+    "ja": "本編：ヴィルヘルムVer.",
+    "en": "Main Story: Wilhelm Version"
+  }
+]

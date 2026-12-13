@@ -1,0 +1,827 @@
+[
+  {
+    "id": "section/8031/line/1/msg_text",
+    "ja": "――ヴィルヘルムの怒りを引き出すためにタ\nルコによって殺されたスバル。死のループを\n抜け出す方法は見つかるか……",
+    "en": "—Tarco killed Subaru to draw out Wilhelm’s anger. Can Subaru find a way out of this loop of deaths?"
+  },
+  {
+    "id": "section/8031/line/10/msg_text",
+    "ja": "恐怖が胸の奥底から込み上げて、\n息を整えようとしているのに、\n呼吸は逆に荒くなっていく。",
+    "en": "Fear welled up from deep in his chest. He tried to steady his breathing, but it only grew more ragged."
+  },
+  {
+    "id": "section/8031/line/11/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8031/line/11/msg_text",
+    "ja": "――ど、どうしたのスバル！？",
+    "en": "—Wh-What’s wrong, Subaru?!"
+  },
+  {
+    "id": "section/8031/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/12/msg_text",
+    "ja": "いや、だ、大丈夫……\nちょっと戦場の空気にむせたっていうか――",
+    "en": "No, I-I’m fine… I just choked a little on the air out here…"
+  },
+  {
+    "id": "section/8031/line/13/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8031/line/13/msg_text",
+    "ja": "ちょっとむせた、という\n顔色ではありませんな。\n少し、座って休んだ方がいいでしょう",
+    "en": "You don’t look like someone who merely choked a little. You should sit and rest awhile."
+  },
+  {
+    "id": "section/8031/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/14/msg_text",
+    "ja": "――ありがとうございます",
+    "en": "—Thank you."
+  },
+  {
+    "id": "section/8031/line/15/msg_text",
+    "ja": "ヴィルヘルムの気遣いに感謝して\n塹壕のフチに腰を下ろそうとしたスバルは\nはたと思い立って中腰のまま固まる。",
+    "en": "Grateful for Wilhelm’s concern, Subaru was about to sit against the wall of the trench when he remembered something and froze halfway down."
+  },
+  {
+    "id": "section/8031/line/16/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8031/line/16/msg_text",
+    "ja": "どうしたの、スバル",
+    "en": "What’s wrong, Subaru?"
+  },
+  {
+    "id": "section/8031/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/17/msg_text",
+    "ja": "いや、確か、このあと――",
+    "en": "Well, if I remember right, this is when…"
+  },
+  {
+    "id": "section/8031/line/18/msg_text",
+    "ja": "ドサリと、塹壕の中に放り込まれる\n黒く焼け焦げた亜人連合兵士の死体。",
+    "en": "With a thud, the charred body of a Demi-Human Alliance soldier tumbled into the trench."
+  },
+  {
+    "id": "section/8031/line/18444/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/18444/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8031/line/18527/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8031/line/18527/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8031/line/19/msg_text",
+    "ja": "表情もわからない死体が消滅するのを見て、\nスバルは自分にだけ聞こえる声で呟いた。",
+    "en": "Watching the body disappear, its expression burnt beyond recognition, Subaru spoke so softly only he could hear."
+  },
+  {
+    "id": "section/8031/line/2/msg_text",
+    "ja": "――ロボス高地の戦場・昼",
+    "en": "—Lobos Highlands, battlefield. Day."
+  },
+  {
+    "id": "section/8031/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/20/msg_text",
+    "ja": "――悪ぃな",
+    "en": "—Sorry."
+  },
+  {
+    "id": "section/8031/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/21/msg_text",
+    "ja": "俺が繰り返すたびに、\nあんたはそんな風になっちまうんだな",
+    "en": "Every time I go through this again, you wind up like that."
+  },
+  {
+    "id": "section/8031/line/22/msg_text",
+    "ja": "死体も残らぬ再現者に同情するなんて、\nどうかしているだろうか？",
+    "en": "Was there something wrong with him for feeling sorry for a recreation that didn’t even leave a corpse?"
+  },
+  {
+    "id": "section/8031/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/23/msg_text",
+    "ja": "――けど、俺だって\n俺の死体とか見たことねぇもん",
+    "en": "But I’ve never seen my own corpse, either."
+  },
+  {
+    "id": "section/8031/line/24/msg_text",
+    "ja": "今また、誰にも打ち明けることのできない\n孤独な戦いに身を投じたスバルには――",
+    "en": "Subaru had once again thrown himself into a lonely battle he couldn’t tell anyone about."
+  },
+  {
+    "id": "section/8031/line/25/msg_text",
+    "ja": "死を繰り返して生きのびるスバルには、\n消えていった死体が\n他人のように思えなかった。",
+    "en": "As someone who survived by dying again and again, he couldn’t look at that vanishing corpse and see a stranger."
+  },
+  {
+    "id": "section/8031/line/26/msg_text",
+    "ja": "――永遠に終わらない戦い。",
+    "en": "—A battle that would never end."
+  },
+  {
+    "id": "section/8031/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/27/msg_text",
+    "ja": "やっぱ、こんなことは、終わらせねぇと……",
+    "en": "I really do have to put an end to this…"
+  },
+  {
+    "id": "section/8031/line/28/msg_text",
+    "ja": "メリオとタルコの姿が脳裏に蘇る。\n彼らは、再現者ではなかった。",
+    "en": "Melio and Tarco returned to his mind. They weren’t recreations."
+  },
+  {
+    "id": "section/8031/line/29/msg_text",
+    "ja": "再現者ではない人間が今ここにも三人いる\n以上、彼らのどちらかが《主人公》と\n考えるのは早計かも知れない。",
+    "en": "Then again, there were three real people standing here now. It might be premature to assume one of those men was the “Protagonist.”"
+  },
+  {
+    "id": "section/8031/line/3/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8031/line/3/msg_text",
+    "ja": "――ならば、私も二人の力になれるよう\nこの老骨に鞭を打つとしましょう",
+    "en": "—Then I’ll have to put these old bones to work and be of what use I can to you both."
+  },
+  {
+    "id": "section/8031/line/30/msg_text",
+    "ja": "それでも――。",
+    "en": "Even so…"
+  },
+  {
+    "id": "section/8031/line/31/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8031/line/31/msg_text",
+    "ja": "終わらないんだよ……亜人戦争は、\n何一つ終わってやしないんだ！",
+    "en": "It won’t end… Nothing about the Demi-Human War has ended!"
+  },
+  {
+    "id": "section/8031/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/32/msg_text",
+    "ja": "無関係、なわけねぇよな",
+    "en": "There’s no way they have nothing to do with it."
+  },
+  {
+    "id": "section/8031/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/33/msg_text",
+    "ja": "メリオはレムのことも知ってた。\nあの二人を避けて通ることはたぶんできない",
+    "en": "Melio knew about Rem, too. We probably can’t avoid those two."
+  },
+  {
+    "id": "section/8031/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/34/msg_text",
+    "ja": "エミリア、ヴィルヘルムさん……",
+    "en": "Emilia, Wilhelm…"
+  },
+  {
+    "id": "section/8031/line/35/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8031/line/35/msg_text",
+    "ja": "どうしたのスバル？\n何かしてほしいことある？",
+    "en": "What is it, Subaru? Is there something you want me to do?"
+  },
+  {
+    "id": "section/8031/line/36/msg_text",
+    "ja": "具合が芳しくなく、ぶつぶつと独り言を\n続けていたスバルをエミリアは気遣う。",
+    "en": "Subaru looked ill and had been muttering to himself. Emilia was worried."
+  },
+  {
+    "id": "section/8031/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/37/msg_text",
+    "ja": "いや、エミリアたんにしてほしいことは\n無限にあるけど――",
+    "en": "Well, there are a million things I’d love for you to do, Emilia-tan, but…"
+  },
+  {
+    "id": "section/8031/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/38/msg_text",
+    "ja": "まずは、相談かな。\nここから、どうやって動くのか\nその方針について、話し合いたい",
+    "en": "Let’s start by talking. I want to figure out a plan for what we do from here."
+  },
+  {
+    "id": "section/8031/line/39/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8031/line/39/msg_text",
+    "ja": "何か、お考えがあるのでしょうか？",
+    "en": "Do you have something in mind?"
+  },
+  {
+    "id": "section/8031/line/4/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8031/line/4/msg_text",
+    "ja": "それが、あの戦争で剣を振るい、\n今も生き恥をさらしている\n私の責務かもしれません",
+    "en": "Perhaps I owe that much, having wielded a sword in that war and lived on in shame to this day."
+  },
+  {
+    "id": "section/8031/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/40/msg_text",
+    "ja": "――はい。俺は、なんていうか、\nここで起きてる戦争から逃げたら、",
+    "en": "—Yes. I’m starting to think that if we run from the war happening here…"
+  },
+  {
+    "id": "section/8031/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/41/msg_text",
+    "ja": "レムも助けられないし、俺たちもここから\n出られないんじゃないかって気がしてきます。",
+    "en": "We won’t be able to save Rem or get out ourselves."
+  },
+  {
+    "id": "section/8031/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/42/msg_text",
+    "ja": "だから、気は進まないんですが、\nここで起きてる戦闘に、積極的に\n関わっていくべきじゃないかなって……",
+    "en": "So as little as I like the idea… Maybe we should get involved in the fighting that’s going on here."
+  },
+  {
+    "id": "section/8031/line/43/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8031/line/43/msg_text",
+    "ja": "なるほど。確かに気の進む選択では\nありませんな。しばし様子を見て\n状況を見極めるべきとも思いますが――",
+    "en": "I see. Certainly not an appealing choice. I’d be inclined to watch for a while and see how the situation develops…"
+  },
+  {
+    "id": "section/8031/line/44/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8031/line/44/msg_text",
+    "ja": "スバル殿が急くのは、何か理由が？",
+    "en": "Is there a reason for such haste, Master Subaru?"
+  },
+  {
+    "id": "section/8031/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/45/msg_text",
+    "ja": "純粋にレムが心配ってのと、\nわざわざ戦場を作り出す《主人公》は\n戦闘狂かなんかじゃないのかなって",
+    "en": "I’m worried about Rem, for one. And I think anyone who goes out of their way to make a battlefield might be a bit of a battle maniac."
+  },
+  {
+    "id": "section/8031/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/46/msg_text",
+    "ja": "だとしたら、そいつは今ここで嬉々として\nドンパチに参加してる可能性が高い",
+    "en": "If they are, there’s a good chance they’re right here, happily fighting along with everyone else."
+  },
+  {
+    "id": "section/8031/line/47/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8031/line/47/msg_text",
+    "ja": "けど、この中でその一人を見付けるのって、\nすごーく難しいんじゃないかしら",
+    "en": "But it’d be reeeally hard to find that one person in the middle of all this, wouldn’t it?"
+  },
+  {
+    "id": "section/8031/line/48/msg_text",
+    "ja": "この中――すなわち、\n魔石砲の砲弾の雨が降り注ぎ、\n悲鳴と怒号が飛び交う戦場の真ん中である。",
+    "en": "They were in the middle of a battlefield raining magic stone shells, with screams and shouts coming from every direction."
+  },
+  {
+    "id": "section/8031/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/49/msg_text",
+    "ja": "そこなんだよな……なんとか、\n戦闘を止めるいい方法とかないかな……",
+    "en": "Yeah, that’s the problem… Is there some way we can stop the fighting?"
+  },
+  {
+    "id": "section/8031/line/5/msg_text",
+    "ja": "刹那、呼吸することを忘れていた肺に\n焼けついた戦場の大気が入り込んできて\nスバルはむせた。",
+    "en": "His lungs had forgotten how to breathe. In an instant the scorching battlefield air rushed in, and Subaru choked."
+  },
+  {
+    "id": "section/8031/line/50/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8031/line/50/msg_text",
+    "ja": "ここがロボス高地であれば、\n夜になれば戦闘は止まるはずですが――",
+    "en": "If this is the Lobos Highlands, the fighting ought to stop at nightfall…"
+  },
+  {
+    "id": "section/8031/line/51/msg_text",
+    "ja": "ヴィルヘルムならばそう提案することを\nスバルは知っていた。",
+    "en": "Subaru knew that was what Wilhelm would suggest."
+  },
+  {
+    "id": "section/8031/line/52/msg_text",
+    "ja": "しかし、実際は夜間にも戦闘は行われ、\n王国軍は今晩のうちに\n頂上の砦を追われることになる。",
+    "en": "But there would be fighting by night, too. The Royal Army would be driven out of the summit fortress before morning."
+  },
+  {
+    "id": "section/8031/line/52185/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/52185/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8031/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/53/msg_text",
+    "ja": "けど、少なくとも\n王国軍は戦闘を止めてたんだよな",
+    "en": "Still, the Royal Army did stop fighting, at least."
+  },
+  {
+    "id": "section/8031/line/54/msg_text",
+    "ja": "あのとき奇襲を仕掛けてきたのは、\n獣化したタルコだ。",
+    "en": "It had been Tarco in his beast form who launched the surprise attack."
+  },
+  {
+    "id": "section/8031/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/55/msg_text",
+    "ja": "こいつはもしかして、\n再現者の行動は環境を変えることで、\nある程度操れるってことなんじゃ……？",
+    "en": "Maybe you can influence how recreations behave, up to a point, by changing what’s around them…"
+  },
+  {
+    "id": "section/8031/line/56/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8031/line/56/msg_text",
+    "ja": "スバル、何をぶつぶつ言ってるの？",
+    "en": "What are you muttering about, Subaru?"
+  },
+  {
+    "id": "section/8031/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/57/msg_text",
+    "ja": "エミリアたん！\n確か、ここでも魔法使えるんだよね？",
+    "en": "Emilia-tan! You can use magic in here, right?"
+  },
+  {
+    "id": "section/8031/line/58/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8031/line/58/msg_text",
+    "ja": "え？　ええ……ってあれ？\nそのこと、もうスバルに言ってたっけ？",
+    "en": "Huh? Yes… Wait, did I tell you that already?"
+  },
+  {
+    "id": "section/8031/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/59/msg_text",
+    "ja": "細かいことはいいから。\nちょっと、試してみてほしいことがあるんだ",
+    "en": "Never mind the details. There’s something I’d like you to try."
+  },
+  {
+    "id": "section/8031/line/6/msg_text",
+    "ja": "獣化したタルコ。その狂気に血走った\n双眸のギラつきが、網膜に焼きついている。",
+    "en": "Tarco in his beast form. The mad gleam in those bloodshot eyes was burned into Subaru’s vision."
+  },
+  {
+    "id": "section/8031/line/60/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8031/line/60/msg_text",
+    "ja": "スバル殿？",
+    "en": "Master Subaru?"
+  },
+  {
+    "id": "section/8031/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/61/msg_text",
+    "ja": "すみません、ヴィルヘルムさん。\nこれだけ試させてください",
+    "en": "Sorry, Wilhelm. Just let me try this one thing."
+  },
+  {
+    "id": "section/8031/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/62/msg_text",
+    "ja": "《主人公》が戦争をしたがってるなら、\n俺たちの手でそれを止めれば、\n《主人公》を釣れると思いませんか？",
+    "en": "If the “Protagonist” is set on fighting a war, don’t you think we could draw them out by stopping it ourselves?"
+  },
+  {
+    "id": "section/8031/line/63/msg_text",
+    "ja": "スバルが真剣な瞳で訴えかけると、\nヴィルヘルムは少しの間黙考したのち――。",
+    "en": "Subaru looked him earnestly in the eye. Wilhelm considered it in silence for a moment."
+  },
+  {
+    "id": "section/8031/line/64/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8031/line/64/msg_text",
+    "ja": "確かに、それが可能であれば、\n上手くいくかもしれませんが……\nいったい、どうやって？",
+    "en": "It might work, if it’s possible… But how would we do it?"
+  },
+  {
+    "id": "section/8031/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/65/msg_text",
+    "ja": "そりゃあもう、\n俺のヒロインの出番ですよ！",
+    "en": "Well, that’s where my heroine comes in!"
+  },
+  {
+    "id": "section/8031/line/66/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8031/line/66/msg_text",
+    "ja": "――ん？",
+    "en": "—Hm?"
+  },
+  {
+    "id": "section/8031/line/67/msg_text",
+    "ja": "――半刻後。",
+    "en": "—A short while later."
+  },
+  {
+    "id": "section/8031/line/67053/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/67053/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8031/line/68/msg_text",
+    "ja": "ロボス高地の戦場は、水を入れたコップの\n中にミルクを垂らしたような、\n濃い霧に覆われていた。",
+    "en": "A thick fog had settled over the battlefield in the Lobos Highlands, like milk poured into a glass of water."
+  },
+  {
+    "id": "section/8031/line/69/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8031/line/69/msg_text",
+    "ja": "――スバル、こんな感じでいいの？",
+    "en": "—Is this what you wanted, Subaru?"
+  },
+  {
+    "id": "section/8031/line/7/msg_text",
+    "ja": "迷いがあったとはいえ、\nヴィルヘルムでさえ膝をついた強敵。",
+    "en": "An enemy strong enough to bring even Wilhelm to his knees, however much he might have hesitated."
+  },
+  {
+    "id": "section/8031/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/70/msg_text",
+    "ja": "ああ、ばっちりだぜ！",
+    "en": "Yeah, it’s perfect!"
+  },
+  {
+    "id": "section/8031/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/71/msg_text",
+    "ja": "前にパックからエミリアたんの魔法は\n熱移動で氷を作ってるって聞いてから、",
+    "en": "Puck told me before that your magic makes ice by moving heat around, Emilia-tan."
+  },
+  {
+    "id": "section/8031/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/72/msg_text",
+    "ja": "もっと色んなことが\nできるんじゃないかって思ってたんだ！",
+    "en": "Ever since then I’ve wondered if you could do a bunch of other things with it!"
+  },
+  {
+    "id": "section/8031/line/73/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8031/line/73/msg_text",
+    "ja": "お見事です。\n確かに、これならば……",
+    "en": "Splendid. Yes, this might well…"
+  },
+  {
+    "id": "section/8031/line/74/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8031/line/74/msg_text",
+    "ja": "本当に、戦闘が止まるの？",
+    "en": "Will it really stop the fighting?"
+  },
+  {
+    "id": "section/8031/line/75/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8031/line/75/msg_text",
+    "ja": "止まるでしょう。\n魔石砲の着弾音も聞こえなくなりました",
+    "en": "It will. I can’t hear the shells landing anymore."
+  },
+  {
+    "id": "section/8031/line/76/msg_text",
+    "ja": "ヴィルヘルムの言葉通り、\n先ほどまで戦場のいたるところで響いていた\n爆音も絶叫も聞こえなくなっていた。",
+    "en": "Just as Wilhelm said, the explosions and shrieks that had been coming from every part of the battlefield had fallen silent."
+  },
+  {
+    "id": "section/8031/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/77/msg_text",
+    "ja": "関ヶ原の合戦だって\n始められなかったんだからな。\n惰性の戦場なんかひとたまりもねぇぜ！",
+    "en": "Even the Battle of Sekigahara couldn’t get started in fog like this. A battle nobody really wants to fight doesn’t stand a chance!"
+  },
+  {
+    "id": "section/8031/line/77315/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8031/line/77315/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8031/line/78/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8031/line/78/msg_text",
+    "ja": "セキガハラノカッセン……",
+    "en": "The Battle of Se-ki-ga-hara…"
+  },
+  {
+    "id": "section/8031/line/78401/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/78401/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8031/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/79/msg_text",
+    "ja": "天下分け目の大勝負ってやつだよ。\nそれと比べたら、ここのモチベは低い",
+    "en": "It was a huge showdown for control of the country. These guys aren’t nearly as motivated."
+  },
+  {
+    "id": "section/8031/line/8/msg_text",
+    "ja": "レムを助け、元の世界に帰るために、\nあんな化け物と対峙しなければ\nならないのか？",
+    "en": "Would they have to face that monster to save Rem and get home?"
+  },
+  {
+    "id": "section/8031/line/80/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8031/line/80/msg_text",
+    "ja": "それにしても惰性の戦場とは……\nスバル殿はロボス高地の攻防戦について、\nご存知だったのですか？",
+    "en": "Still, “a battle nobody wants to fight”… Did you know about the battles here in the Lobos Highlands, Master Subaru?"
+  },
+  {
+    "id": "section/8031/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/81/msg_text",
+    "ja": "ああ、いや……そういえば、\n前にちょろっと本で読んだなって……",
+    "en": "Oh, uh… Now that you mention it, I think I read a little about it in a book somewhere…"
+  },
+  {
+    "id": "section/8031/line/82/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8031/line/82/msg_text",
+    "ja": "スバルってば、一人でこっそり\n勉強してたなんてずるっこなんだから",
+    "en": "You secretly studied all by yourself, Subaru? No fair."
+  },
+  {
+    "id": "section/8031/line/83/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8031/line/83/msg_text",
+    "ja": "勉強だったら、一緒にしましょ",
+    "en": "If you’re going to study, let’s do it together."
+  },
+  {
+    "id": "section/8031/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/84/msg_text",
+    "ja": "それはもう喜んで！",
+    "en": "I’d love to!"
+  },
+  {
+    "id": "section/8031/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/85/msg_text",
+    "ja": "って、今はこんな心温まる\n約束してる場合じゃねぇ！",
+    "en": "Hang on, this isn’t the time to be making heartwarming promises!"
+  },
+  {
+    "id": "section/8031/line/86/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8031/line/86/msg_text",
+    "ja": "濃霧で戦闘が止まった戦場で、怪しい動きを\nしている者がいないか、探るんですな",
+    "en": "Now that the fog has stopped the fighting, you mean to search the battlefield for anyone acting suspiciously."
+  },
+  {
+    "id": "section/8031/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/87/msg_text",
+    "ja": "――はい。まずはすぐそこを行軍している、\n亜人連合の軍から調べましょう",
+    "en": "—Yes. Let’s start with the Demi-Human Alliance soldiers marching just over there."
+  },
+  {
+    "id": "section/8031/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/88/msg_text",
+    "ja": "慌てふためいている奴を見付けるなら、\n何よりも時間が重要です",
+    "en": "If we want to spot anyone in a panic, we have to move fast."
+  },
+  {
+    "id": "section/8031/line/89/msg_text",
+    "ja": "スバルの提案にエミリアとヴィルヘルムは\n頷き、早速行動を開始する――。",
+    "en": "Emilia and Wilhelm nodded at Subaru’s suggestion and got moving at once."
+  },
+  {
+    "id": "section/8031/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8031/line/9/msg_text",
+    "ja": "はぁ、はぁ、はぁ――",
+    "en": "Hah, hah, hah…"
+  },
+  {
+    "id": "section/8031/scene/10/name",
+    "ja": "孤独な戦場",
+    "en": "A Lonely Battlefield"
+  },
+  {
+    "id": "section/8031/scene/10/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

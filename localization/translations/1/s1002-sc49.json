@@ -1,0 +1,187 @@
+[
+  {
+    "id": "section/1002/line/229/msg_text",
+    "ja": "――盗まれた物を銀髪の少女に取り戻して\nあげたい、しかし盗品蔵に自分だけでいく\nのは心許ないことを説明したスバルは……",
+    "en": "Subaru explains that he wants to recover what was stolen from the silver-haired girl, but doesn’t like his chances at the loot house alone…"
+  },
+  {
+    "id": "section/1002/line/230/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/230/msg_text",
+    "ja": "事情は概ね理解した。\nまさか、行きずりの女性のために\nそこまで危険を冒すとはね",
+    "en": "I believe I understand. I hadn’t expected you to take such a risk for a woman you met by chance."
+  },
+  {
+    "id": "section/1002/line/231/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/231/msg_text",
+    "ja": "ともあれ、市民の危険は見過ごせない。\n君の考えはわかった。\nこのまま同行させてもらおう",
+    "en": "In any case, I can hardly ignore a citizen in danger. I understand what you intend to do. Allow me to accompany you."
+  },
+  {
+    "id": "section/1002/line/232/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/232/msg_text",
+    "ja": "助かったぜ、ユリウス。\nそうこなくちゃな！",
+    "en": "You’re a lifesaver, Julius. That’s what I’m talking about!"
+  },
+  {
+    "id": "section/1002/line/233/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1002/line/233/msg_text",
+    "ja": "あいつが一人になったとこで\n仕掛けてやろうと思ってたんだが……",
+    "en": "I was gonna make a move once that guy was alone, but…"
+  },
+  {
+    "id": "section/1002/line/234/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1002/line/234/msg_text",
+    "ja": "連れがいやがるとは、\n予想外だったぜ",
+    "en": "Wasn’t counting on him having company."
+  },
+  {
+    "id": "section/1002/line/235/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1002/line/235/msg_text",
+    "ja": "間が悪かったみてーだな。いこうぜ",
+    "en": "Guess our timing stinks. Let’s go."
+  },
+  {
+    "id": "section/1002/line/236/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/236/msg_text",
+    "ja": "時に、このまま貧民街へ向かうと\n騒ぎになるかもしれない。\nこの騎士団の制服は目立ちすぎる……",
+    "en": "Incidentally, going straight into the slums like this might cause a stir. My knight’s uniform is rather conspicuous…"
+  },
+  {
+    "id": "section/1002/line/236/option/0/msg_quote",
+    "ja": "変装でもしてみるか？",
+    "en": "Wanna try a disguise?"
+  },
+  {
+    "id": "section/1002/line/236/option/0/msg_quote_subject",
+    "ja": "提案する",
+    "en": "Suggest a disguise"
+  },
+  {
+    "id": "section/1002/line/236/option/1/msg_quote",
+    "ja": "着替えとか持ってないのか？",
+    "en": "You got a change of clothes or anything?"
+  },
+  {
+    "id": "section/1002/line/236/option/1/msg_quote_subject",
+    "ja": "相談する",
+    "en": "Ask about a change of clothes"
+  },
+  {
+    "id": "section/1002/line/237/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/237/msg_text",
+    "ja": "変装か……良い考えだが、\n今は一刻を争うのだろう？",
+    "en": "A disguise… A good idea, but aren’t we pressed for time?"
+  },
+  {
+    "id": "section/1002/line/238/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/238/msg_text",
+    "ja": "けど、目立つのは事実だよな……。\nわかった、俺のジャージの上着でどうだ？\nこれ羽織るだけでもだいぶ違うだろ",
+    "en": "True, but you do stick out… I’ve got it. How about my tracksuit jacket? Just throwing it on oughta make a big difference."
+  },
+  {
+    "id": "section/1002/line/239/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/239/msg_text",
+    "ja": "ふむ。\n珍しい服だ。興味深い",
+    "en": "Hmm. An unusual garment. How interesting."
+  },
+  {
+    "id": "section/1002/line/240/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/240/msg_text",
+    "ja": "身長差の分、合わない心配があったが……\n杞憂だったようだ。ちょうどいい大きさだよ",
+    "en": "I was concerned it might not fit given the difference in our heights… My worries were unfounded. It fits just right."
+  },
+  {
+    "id": "section/1002/line/241/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/241/msg_text",
+    "ja": "そうね！　俺が胴長短足だから\nちょうどいいね！　クソ、イケメンは\nジャージ着てもイケメンだな……！",
+    "en": "Yep! It fits ’cause I’ve got a long torso and short legs! Damn it, a handsome guy’s still handsome in a tracksuit…!"
+  },
+  {
+    "id": "section/1002/line/242/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/242/msg_text",
+    "ja": "こうなると、名前も隠すべきだろう。\n今から私はユーリと、そう呼んでくれ",
+    "en": "In that case, I should conceal my name as well. From now on, call me Juli."
+  },
+  {
+    "id": "section/1002/line/243/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/243/msg_text",
+    "ja": "案外ノリノリなとこ悪いけど、\nとっとといくぞ、ユーリ！",
+    "en": "Sorry to interrupt while you’re getting into character, but let’s get moving, Juli!"
+  },
+  {
+    "id": "section/1002/line/244/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1002/line/244/msg_text",
+    "ja": "生憎、着替えを持ち歩いてはいないな",
+    "en": "Unfortunately, I don’t carry a change of clothes."
+  },
+  {
+    "id": "section/1002/scene/49/name",
+    "ja": "はじめてのジャージ[♪]",
+    "en": "First Time in a Tracksuit[♪]"
+  },
+  {
+    "id": "section/1002/scene/49/route",
+    "ja": "本編：ユリウスVer.",
+    "en": "Main Story: Julius Version"
+  }
+]

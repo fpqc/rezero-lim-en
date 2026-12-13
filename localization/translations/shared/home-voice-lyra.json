@@ -1,0 +1,317 @@
+[
+  {
+    "id": "data/home_voices.json/models/lilac01/birthday/0/t",
+    "ja": "誕生日を祝われたことはないわね。試練を乗り越えるまで、名前すら与えられない。それが私たちの宿命だったもの。",
+    "en": "I've never had anyone celebrate my birthday. We weren't even given names until we overcame our trial. That was the life set out for us."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/christmas/0/t",
+    "ja": "サンタクロース、あなたの記憶では女の子が妙に露出度の高い真っ赤な服を着ているけれど、これが清掃なのかしら？",
+    "en": "Santa Claus. In your memories girls wear surprisingly revealing bright red costumes. Is that supposed to be formal attire?"
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/idle/0/t",
+    "ja": "ちょっと。私を放っておくって。どういうことなの。少しは、私に気を使いなさい。",
+    "en": "Excuse me. What do you mean by ignoring me? Show a little consideration."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/idle/1/t",
+    "ja": "休憩するならするで。何か面白い話でもしてくれない？退屈なのは嫌いなの。",
+    "en": "If we're taking a break, could you at least tell me something interesting? I hate being bored."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/idle/2/t",
+    "ja": "今は息抜きの時間ということかしら、意外と軟気なのねまあいいけれど。",
+    "en": "Is it time to take a breather? You're more laid-back than I thought. Well, I don't mind."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/morning/0/t",
+    "ja": "おはよう。いい夢は見られたかしら？夢の中で夢を見るというのも、考えてみれば妙な話よね。",
+    "en": "Good morning. Did you have a nice dream? It's strange to dream inside a dream, when you think about it."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/morning/1/t",
+    "ja": "今朝も元気そうね。せいぜい体には気をつけなさい。あなたが急に死んだら、あなたの夢の中にいる私まで道連れだもの。",
+    "en": "You look well this morning. See that you stay that way. If you suddenly died, you'd take me with you while I'm inside your dream."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/newyear/0/t",
+    "ja": "アケオメ・コトヨロって、こういう使い方で合ってるのよね？あなたの記憶、よくわからない言葉が多すぎない？",
+    "en": "Akeome, kotoyoro. That's how you use it, right? Don't your memories have an awful lot of baffling words in them?"
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/night/0/t",
+    "ja": "睡眠時間は十分にとるわよ。こんなところで衰弱死なんて馬鹿らしいもの。生き残るために決して手を抜かないのが心情なの。",
+    "en": "I get my sleep. It'd be ridiculous to die of exhaustion here. I make it a point to take every precaution I can to survive."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/night/1/t",
+    "ja": "あなたの記憶には、星の配置がここと全く違う夜空がある。不思議なものね。別々の世界が存在するなんて。",
+    "en": "In your memories, the night sky's stars are arranged completely differently from ours. Isn't it strange that entirely separate worlds exist?"
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/noon/0/t",
+    "ja": "マヨネーズ、出してあげるのはいいけれど、私の前で食事に山盛りにかけるのはやめなさい。気分が悪くなるわ。",
+    "en": "I don't mind making you mayonnaise, but don't pile it onto your food in front of me. It makes me feel ill."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/noon/1/t",
+    "ja": "食事をしたいなら、お望みのものを出してあげるわよ。追憶鏡での無限術師の力を侮らないことね。",
+    "en": "If you'd like to eat, I'll make whatever you want. Never underestimate a dream mage in the Realm of Recollection."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/touch/0/t",
+    "ja": "お前とか、オイとか、存在に呼ばれるのは好きではないの。シオンのそっくりさんなんて言った日には、覚悟なさい。",
+    "en": "I don't like people addressing me as \"you\" or \"hey\" like I don't matter. And if you call me Shion's lookalike, be ready for what follows."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/touch/1/t",
+    "ja": "誰かと喧嘩でもしたの？顔がめちゃくちゃになっているわよ。あら、ごめんなさい。最初からそうだったわね。",
+    "en": "Did you get into a fight? Your face is a mess. Oh, forgive me. It looked like that from the beginning."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/touch/2/t",
+    "ja": "強敵が味方になると、急に弱くなる法則？何それ、もしかして私を馬鹿にしているの？いい度胸ね。",
+    "en": "A rule where a formidable enemy suddenly gets weaker after joining your side? What are you saying? Are you making fun of me? You've got nerve."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/touch/3/t",
+    "ja": "一人の人間が追憶鏡の中でこんなにも長い間活動するのは稀なの、無限術師としてあなたは興味深い観察対象よ。",
+    "en": "It's rare for one person to remain active in the Realm of Recollection so long. To a dream mage, you're an intriguing subject."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/touch/4/t",
+    "ja": "あなた、冴えないのに勘は悪くないのよね。そこは頼りにさせてもらうわ。それ以外は本当にパッとしないけれど。",
+    "en": "You don't look like much, but your instincts aren't bad. I'll rely on you for that. You really are unimpressive in every other respect, though."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/touch/5/t",
+    "ja": "もし、どこか体を痛めているなら言いなさい。何か処置ができるかもしれない。追憶鏡でなら、無限術師にはやれることが多いのよ。",
+    "en": "Tell me if you've hurt yourself somewhere. I might be able to treat it. A dream mage can do a great deal in the Realm of Recollection."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/touch/6/t",
+    "ja": "私は、私が生きることを誰にも邪魔させたりしない。泡沫の夢のように弾けて消えてしまうなんてごめんだわ。",
+    "en": "I won't let anyone get in the way of my living. I refuse to pop and vanish like a fleeting dream."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/touch/7/t",
+    "ja": "あなたの過去と現在は覗けても、未来を読むことなんてできない。あなたの旅がどこへ向かうのか、私にもわからないわ。",
+    "en": "I can look into your past and present, but I can't read the future. I don't know where your journey will take you, either."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac01/valentine/0/t",
+    "ja": "あなたの記憶にある黒い板のようなお菓子、本当に美味しいの？あなたの味覚は今一つ信用できないのよね。",
+    "en": "That flat black sweet in your memories actually tastes good? I don't entirely trust your palate."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/birthday/0/t",
+    "ja": "誕生日を祝われたことはないわね。試練を乗り越えるまで、名前すら与えられない。それが私たちの宿命だったもの。",
+    "en": "I've never had anyone celebrate my birthday. We weren't even given names until we overcame our trial. That was the life set out for us."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/christmas/0/t",
+    "ja": "サンタクロース、あなたの記憶では女の子が妙に露出度の高い真っ赤な服を着ているけれど、これが清掃なのかしら？",
+    "en": "Santa Claus. In your memories girls wear surprisingly revealing bright red costumes. Is that supposed to be formal attire?"
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/idle/0/t",
+    "ja": "ちょっと。私を放っておくって。どういうことなの。少しは、私に気を使いなさい。",
+    "en": "Excuse me. What do you mean by ignoring me? Show a little consideration."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/idle/1/t",
+    "ja": "休憩するならするで。何か面白い話でもしてくれない？退屈なのは嫌いなの。",
+    "en": "If we're taking a break, could you at least tell me something interesting? I hate being bored."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/idle/2/t",
+    "ja": "今は息抜きの時間ということかしら、意外と軟気なのねまあいいけれど。",
+    "en": "Is it time to take a breather? You're more laid-back than I thought. Well, I don't mind."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/morning/0/t",
+    "ja": "おはよう。いい夢は見られたかしら？夢の中で夢を見るというのも、考えてみれば妙な話よね。",
+    "en": "Good morning. Did you have a nice dream? It's strange to dream inside a dream, when you think about it."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/morning/1/t",
+    "ja": "今朝も元気そうね。せいぜい体には気をつけなさい。あなたが急に死んだら、あなたの夢の中にいる私まで道連れだもの。",
+    "en": "You look well this morning. See that you stay that way. If you suddenly died, you'd take me with you while I'm inside your dream."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/newyear/0/t",
+    "ja": "アケオメ・コトヨロって、こういう使い方で合ってるのよね？あなたの記憶、よくわからない言葉が多すぎない？",
+    "en": "Akeome, kotoyoro. That's how you use it, right? Don't your memories have an awful lot of baffling words in them?"
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/night/0/t",
+    "ja": "睡眠時間は十分にとるわよ。こんなところで衰弱死なんて馬鹿らしいもの。生き残るために決して手を抜かないのが心情なの。",
+    "en": "I get my sleep. It'd be ridiculous to die of exhaustion here. I make it a point to take every precaution I can to survive."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/night/1/t",
+    "ja": "あなたの記憶には、星の配置がここと全く違う夜空がある。不思議なものね。別々の世界が存在するなんて。",
+    "en": "In your memories, the night sky's stars are arranged completely differently from ours. Isn't it strange that entirely separate worlds exist?"
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/noon/0/t",
+    "ja": "マヨネーズ、出してあげるのはいいけれど、私の前で食事に山盛りにかけるのはやめなさい。気分が悪くなるわ。",
+    "en": "I don't mind making you mayonnaise, but don't pile it onto your food in front of me. It makes me feel ill."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/noon/1/t",
+    "ja": "食事をしたいなら、お望みのものを出してあげるわよ。追憶鏡での無限術師の力を侮らないことね。",
+    "en": "If you'd like to eat, I'll make whatever you want. Never underestimate a dream mage in the Realm of Recollection."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/touch/0/t",
+    "ja": "一人で静かに過ごすのが好きね。大勢で集まって騒ぐなんて趣味じゃないわ。まあ、たまになら付き合ってもいいけど。",
+    "en": "I like peace and quiet. Getting together in a crowd and making a racket isn't my idea of fun. Well, I might join you once in a while."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/touch/1/t",
+    "ja": "バニーガールの衣装って本当に新年の祝いの席にふさわしいの？あなたの世界ってよくわからない風習が多すぎない？",
+    "en": "Are bunny outfits really suitable for a New Year's celebration? Doesn't your world have far too many inexplicable customs?"
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/touch/2/t",
+    "ja": "シオンとお揃いでこんな格好をするなんて。確かに無限術師は他人の夢の中でこういうのを着ることもままあるけどね。",
+    "en": "To think I'm dressed to match Shion. I suppose dream mages do sometimes wear things like this in other people's dreams."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/touch/3/t",
+    "ja": "一人の人間が追憶鏡の中でこんなにも長い間活動するのは稀なの、無限術師としてあなたは興味深い観察対象よ。",
+    "en": "It's rare for one person to remain active in the Realm of Recollection so long. To a dream mage, you're an intriguing subject."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/touch/4/t",
+    "ja": "あなた、冴えないのに勘は悪くないのよね。そこは頼りにさせてもらうわ。それ以外は本当にパッとしないけれど。",
+    "en": "You don't look like much, but your instincts aren't bad. I'll rely on you for that. You really are unimpressive in every other respect, though."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/touch/5/t",
+    "ja": "もし、どこか体を痛めているなら言いなさい。何か処置ができるかもしれない。追憶鏡でなら、無限術師にはやれることが多いのよ。",
+    "en": "Tell me if you've hurt yourself somewhere. I might be able to treat it. A dream mage can do a great deal in the Realm of Recollection."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/touch/6/t",
+    "ja": "私は、私が生きることを誰にも邪魔させたりしない。泡沫の夢のように弾けて消えてしまうなんてごめんだわ。",
+    "en": "I won't let anyone get in the way of my living. I refuse to pop and vanish like a fleeting dream."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/touch/7/t",
+    "ja": "あなたの過去と現在は覗けても、未来を読むことなんてできない。あなたの旅がどこへ向かうのか、私にもわからないわ。",
+    "en": "I can look into your past and present, but I can't read the future. I don't know where your journey will take you, either."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_bunny01/valentine/0/t",
+    "ja": "あなたの記憶にある黒い板のようなお菓子、本当に美味しいの？あなたの味覚は今一つ信用できないのよね。",
+    "en": "That flat black sweet in your memories actually tastes good? I don't entirely trust your palate."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/birthday/0/t",
+    "ja": "誕生日を祝われたことはないわね。試練を乗り越えるまで、名前すら与えられない。それが私たちの宿命だったもの。",
+    "en": "I've never had anyone celebrate my birthday. We weren't even given names until we overcame our trial. That was the life set out for us."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/christmas/0/t",
+    "ja": "サンタクロース、あなたの記憶では女の子が妙に露出度の高い真っ赤な服を着ているけれど、これが清掃なのかしら？",
+    "en": "Santa Claus. In your memories girls wear surprisingly revealing bright red costumes. Is that supposed to be formal attire?"
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/idle/0/t",
+    "ja": "ちょっと。私を放っておくって。どういうことなの。少しは、私に気を使いなさい。",
+    "en": "Excuse me. What do you mean by ignoring me? Show a little consideration."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/idle/1/t",
+    "ja": "休憩するならするで。何か面白い話でもしてくれない？退屈なのは嫌いなの。",
+    "en": "If we're taking a break, could you at least tell me something interesting? I hate being bored."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/idle/2/t",
+    "ja": "今は息抜きの時間ということかしら、意外と軟気なのねまあいいけれど。",
+    "en": "Is it time to take a breather? You're more laid-back than I thought. Well, I don't mind."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/morning/0/t",
+    "ja": "おはよう。いい夢は見られたかしら？夢の中で夢を見るというのも、考えてみれば妙な話よね。",
+    "en": "Good morning. Did you have a nice dream? It's strange to dream inside a dream, when you think about it."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/morning/1/t",
+    "ja": "今朝も元気そうね。せいぜい体には気をつけなさい。あなたが急に死んだら、あなたの夢の中にいる私まで道連れだもの。",
+    "en": "You look well this morning. See that you stay that way. If you suddenly died, you'd take me with you while I'm inside your dream."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/newyear/0/t",
+    "ja": "アケオメ・コトヨロって、こういう使い方で合ってるのよね？あなたの記憶、よくわからない言葉が多すぎない？",
+    "en": "Akeome, kotoyoro. That's how you use it, right? Don't your memories have an awful lot of baffling words in them?"
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/night/0/t",
+    "ja": "睡眠時間は十分にとるわよ。こんなところで衰弱死なんて馬鹿らしいもの。生き残るために決して手を抜かないのが心情なの。",
+    "en": "I get my sleep. It'd be ridiculous to die of exhaustion here. I make it a point to take every precaution I can to survive."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/night/1/t",
+    "ja": "あなたの記憶には、星の配置がここと全く違う夜空がある。不思議なものね。別々の世界が存在するなんて。",
+    "en": "In your memories, the night sky's stars are arranged completely differently from ours. Isn't it strange that entirely separate worlds exist?"
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/noon/0/t",
+    "ja": "マヨネーズ、出してあげるのはいいけれど、私の前で食事に山盛りにかけるのはやめなさい。気分が悪くなるわ。",
+    "en": "I don't mind making you mayonnaise, but don't pile it onto your food in front of me. It makes me feel ill."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/noon/1/t",
+    "ja": "食事をしたいなら、お望みのものを出してあげるわよ。追憶鏡での無限術師の力を侮らないことね。",
+    "en": "If you'd like to eat, I'll make whatever you want. Never underestimate a dream mage in the Realm of Recollection."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/touch/0/t",
+    "ja": "温泉は素晴らしいわね。体を心から温めるお湯、静かで澄んだ空気……。桃源郷って、こんな感じなのかしら？",
+    "en": "Hot springs are wonderful. Water that warms you to the core, air so clear and quiet… I wonder if this is what paradise is like."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/touch/1/t",
+    "ja": "温泉に数週間も滞在して体を休める湯治…あなたの世界には素敵な習わしがあるのねあなた自身は本当？パッとしないのにね。",
+    "en": "Staying at a hot spring for weeks to let the body recover. Your world does have some lovely customs. Hard to believe, considering how unimpressive you are."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/touch/2/t",
+    "ja": "メイザース・辺境伯の屋敷では、お風呂にマヨネーズを入れるらしいけど。この温泉で、そんなおぞましい所業は許さないわよ。",
+    "en": "I hear they put mayonnaise in the bath at Margrave Mathers's mansion. I won't permit anything so appalling at this hot spring."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/touch/3/t",
+    "ja": "一人の人間が追憶鏡の中でこんなにも長い間活動するのは稀なの、無限術師としてあなたは興味深い観察対象よ。",
+    "en": "It's rare for one person to remain active in the Realm of Recollection so long. To a dream mage, you're an intriguing subject."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/touch/4/t",
+    "ja": "あなた、冴えないのに勘は悪くないのよね。そこは頼りにさせてもらうわ。それ以外は本当にパッとしないけれど。",
+    "en": "You don't look like much, but your instincts aren't bad. I'll rely on you for that. You really are unimpressive in every other respect, though."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/touch/5/t",
+    "ja": "もし、どこか体を痛めているなら言いなさい。何か処置ができるかもしれない。追憶鏡でなら、無限術師にはやれることが多いのよ。",
+    "en": "Tell me if you've hurt yourself somewhere. I might be able to treat it. A dream mage can do a great deal in the Realm of Recollection."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/touch/6/t",
+    "ja": "私は、私が生きることを誰にも邪魔させたりしない。泡沫の夢のように弾けて消えてしまうなんてごめんだわ。",
+    "en": "I won't let anyone get in the way of my living. I refuse to pop and vanish like a fleeting dream."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/touch/7/t",
+    "ja": "あなたの過去と現在は覗けても、未来を読むことなんてできない。あなたの旅がどこへ向かうのか、私にもわからないわ。",
+    "en": "I can look into your past and present, but I can't read the future. I don't know where your journey will take you, either."
+  },
+  {
+    "id": "data/home_voices.json/models/lilac_spa01/valentine/0/t",
+    "ja": "あなたの記憶にある黒い板のようなお菓子、本当に美味しいの？あなたの味覚は今一つ信用できないのよね。",
+    "en": "That flat black sweet in your memories actually tastes good? I don't entirely trust your palate."
+  }
+]

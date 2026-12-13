@@ -1,0 +1,437 @@
+[
+  {
+    "id": "section/1003/line/113/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1003/line/113/msg_text",
+    "ja": "なんだぁ？　その態度はぁ！？",
+    "en": "What the hell’s with that attitude?!"
+  },
+  {
+    "id": "section/1003/line/21/msg_text",
+    "ja": "――誤解を解くため、銀髪の少女を追うスバ\nル。混乱し、精神の余裕を失ったまま、路地\n裏に駆け込んでいくと……",
+    "en": "Subaru chases the silver-haired girl to clear up the misunderstanding. Shaken and confused, he dashes into a back alley…"
+  },
+  {
+    "id": "section/1003/line/22/msg_text",
+    "ja": "――王都の裏通り・昼",
+    "en": "Royal Capital, Back Alley — Day"
+  },
+  {
+    "id": "section/1003/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/23/msg_text",
+    "ja": "はぁっ……はぁっ……",
+    "en": "Hah… hah…"
+  },
+  {
+    "id": "section/1003/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/24/msg_text",
+    "ja": "クソッ……！\n誰かもっと……俺に優しくしろよ……！\n何のための……異世界召喚だよ……！",
+    "en": "Damn it…! Can’t somebody… cut me a little slack…?! What’s the point… of getting summoned to another world…?!"
+  },
+  {
+    "id": "section/1003/line/25/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1003/line/25/msg_text",
+    "ja": "てめえ、なにブツブツ言ってんだぁ？",
+    "en": "The hell are you mumbling about?"
+  },
+  {
+    "id": "section/1003/line/26/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1003/line/26/msg_text",
+    "ja": "痛え思いしたくなきゃ、\n出すもん出しな",
+    "en": "Hand it over unless you wanna get hurt."
+  },
+  {
+    "id": "section/1003/line/26/option/0/msg_quote",
+    "ja": "……嘘だろ、オイ",
+    "en": "…You’ve gotta be kidding me."
+  },
+  {
+    "id": "section/1003/line/26/option/0/msg_quote_subject",
+    "ja": "落胆する",
+    "en": "Feel disheartened"
+  },
+  {
+    "id": "section/1003/line/26/option/1/msg_quote",
+    "ja": "いい加減にしろよ！\n性懲りもないにもほどがあんだろうがぁ！",
+    "en": "Give it a rest already! How many times does it take for you to learn?!"
+  },
+  {
+    "id": "section/1003/line/26/option/1/msg_quote_subject",
+    "ja": "いら立つ",
+    "en": "Snap at them"
+  },
+  {
+    "id": "section/1003/line/27/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1003/line/27/msg_text",
+    "ja": "ビビんのも無理ねえが、\n素直に従えば痛ぇ思いはしねえで済むぜ",
+    "en": "Can’t blame you for being scared. Just do what we say and you won’t get hurt."
+  },
+  {
+    "id": "section/1003/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/28/msg_text",
+    "ja": "邪魔、すんな！\n俺はいかなきゃいけねぇところが\nあるんだよ！",
+    "en": "Get out… of my way! I’ve got somewhere I need to be!"
+  },
+  {
+    "id": "section/1003/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/29/msg_text",
+    "ja": "――ぇ？",
+    "en": "…Huh?"
+  },
+  {
+    "id": "section/1003/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/30/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1003/line/31/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1003/line/31/msg_text",
+    "ja": "ああ、やっちまった……",
+    "en": "Ah, crap. I did it…"
+  },
+  {
+    "id": "section/1003/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/32/msg_text",
+    "ja": "ごぁっ……がっ……",
+    "en": "Guh… agh…"
+  },
+  {
+    "id": "section/1003/line/33/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1003/line/33/msg_text",
+    "ja": "おい！　刺しちまったのかよ！？",
+    "en": "Hey! Did you just stab him?!"
+  },
+  {
+    "id": "section/1003/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/34/msg_text",
+    "ja": "（冗談じゃねぇ……痛ぇ……痛い……）",
+    "en": "(You’ve gotta be kidding me… It hurts… It hurts…)"
+  },
+  {
+    "id": "section/1003/line/35/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1003/line/35/msg_text",
+    "ja": "ち、ちげーよ！　こいつが勝手に\n自分からぶつかってきて――",
+    "en": "N-no! He just ran into me on his own—"
+  },
+  {
+    "id": "section/1003/line/35/option/0/msg_quote",
+    "ja": "――ぉぅぐ",
+    "en": "…Ghhk."
+  },
+  {
+    "id": "section/1003/line/35/option/0/msg_quote_subject",
+    "ja": "苦悶する",
+    "en": "Gasp in pain"
+  },
+  {
+    "id": "section/1003/line/35/option/1/msg_quote",
+    "ja": "だれ……か……たすけ……",
+    "en": "Some…body… help…"
+  },
+  {
+    "id": "section/1003/line/35/option/1/msg_quote_subject",
+    "ja": "助けを願う",
+    "en": "Beg for help"
+  },
+  {
+    "id": "section/1003/line/36/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1003/line/36/msg_text",
+    "ja": "あー、こりゃ駄目だ。\n腹の中身が傷付いてっから死ぬぞ、こいつ",
+    "en": "Aw, that’s bad. Got him in the guts. He’s gonna die."
+  },
+  {
+    "id": "section/1003/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/37/msg_text",
+    "ja": "――――う？",
+    "en": "…Huh?"
+  },
+  {
+    "id": "section/1003/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/38/msg_text",
+    "ja": "（俺の……コンポタ……\n　ロム爺に食われたはず……\n　なんでだ……？）",
+    "en": "(My… corn potage… Old Man Rom ate it… So why…?)"
+  },
+  {
+    "id": "section/1003/line/39/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1003/line/39/msg_text",
+    "ja": "……にか、金目……でも持っ……",
+    "en": "…got any… valuables…?"
+  },
+  {
+    "id": "section/1003/line/40/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1003/line/40/msg_text",
+    "ja": "……った！　衛兵が……つけ……る！",
+    "en": "…it! A guard… spot… us!"
+  },
+  {
+    "id": "section/1003/line/41/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1003/line/41/msg_text",
+    "ja": "……げろ！　ヤバい！",
+    "en": "…Run! We’re in trouble!"
+  },
+  {
+    "id": "section/1003/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/42/msg_text",
+    "ja": "（寒い、体に力が入らない……）",
+    "en": "(I’m cold. Can’t make my body move…)"
+  },
+  {
+    "id": "section/1003/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/43/msg_text",
+    "ja": "（俺、また、死ぬのか？\n　何も出来ないまま、また……）",
+    "en": "(Am I gonna die again? Without doing anything, again…)"
+  },
+  {
+    "id": "section/1003/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/44/msg_text",
+    "ja": "（また？　またってなんだ？\n死んだら終わりなのに、なんで？）",
+    "en": "(Again? What do I mean, again? When you die, it’s over. So why…?)"
+  },
+  {
+    "id": "section/1003/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/45/msg_text",
+    "ja": "（ダメだ。頭が全然回らない。\n　どんどん血が抜けて、何も考えられない）",
+    "en": "(It’s no good. My head won’t work. I’m losing blood so fast I can’t think.)"
+  },
+  {
+    "id": "section/1003/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/46/msg_text",
+    "ja": "（せめて、何か……）",
+    "en": "(If only I could…)"
+  },
+  {
+    "id": "section/1003/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/47/msg_text",
+    "ja": "（せめて？　せめて、なんだ？）",
+    "en": "(Could? Could what?)"
+  },
+  {
+    "id": "section/1003/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/48/msg_text",
+    "ja": "（わからない。\n　ただ、このまま死んでしまったら、\n　あの子は……）",
+    "en": "(I don’t know. But if I die right here, that girl…)"
+  },
+  {
+    "id": "section/1003/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/49/msg_text",
+    "ja": "（あの子って、なんだっけ――？）",
+    "en": "(Who was that girl again—?)"
+  },
+  {
+    "id": "section/1003/line/50/msg_text",
+    "ja": "――果物屋の前・昼",
+    "en": "Outside the Fruit Shop — Day"
+  },
+  {
+    "id": "section/1003/line/51/msg_character",
+    "ja": "果物屋の店主",
+    "en": "Fruit Seller"
+  },
+  {
+    "id": "section/1003/line/51/msg_text",
+    "ja": "兄ちゃん、リンガは？",
+    "en": "Lad, how about an appa?"
+  },
+  {
+    "id": "section/1003/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/52/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1003/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/53/msg_text",
+    "ja": "……なぁ、オッチャン。\n俺のこの顔を見るのって、何回目？",
+    "en": "…Hey, pops. How many times have you seen this face of mine?"
+  },
+  {
+    "id": "section/1003/line/54/msg_character",
+    "ja": "果物屋の店主",
+    "en": "Fruit Seller"
+  },
+  {
+    "id": "section/1003/line/54/msg_text",
+    "ja": "何回も何も、初めてだろが。\nで、兄ちゃん、リンガは？",
+    "en": "How many times? This is the first. So, lad, how about an appa?"
+  },
+  {
+    "id": "section/1003/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/55/msg_text",
+    "ja": "悪いけど、天壌無窮の一文無し！",
+    "en": "Sorry, I’m penniless till the end of time!"
+  },
+  {
+    "id": "section/1003/line/56/msg_character",
+    "ja": "果物屋の店主",
+    "en": "Fruit Seller"
+  },
+  {
+    "id": "section/1003/line/56/msg_text",
+    "ja": "とっとと失せろ！",
+    "en": "Get the hell outta here!"
+  },
+  {
+    "id": "section/1003/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/57/msg_text",
+    "ja": "ったく、いつ会っても\n短気なオッチャンだぜ……",
+    "en": "Geez, you’re short-tempered every time I see you, pops…"
+  },
+  {
+    "id": "section/1003/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1003/line/58/msg_text",
+    "ja": "……ホント、いつ会っても、な。",
+    "en": "…You really are. Every single time."
+  },
+  {
+    "id": "section/1003/line/59/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1003/line/59/msg_text",
+    "ja": "誰かに見つかると面倒なことになる。\nおい、とっととずらかるぞ！",
+    "en": "We’ll be in a whole lot of trouble if anybody finds us. Come on, let’s get outta here!"
+  },
+  {
+    "id": "section/1003/scene/2/name",
+    "ja": "またもチンピラと[♪]",
+    "en": "Those Thugs Again[♪]"
+  },
+  {
+    "id": "section/1003/scene/2/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

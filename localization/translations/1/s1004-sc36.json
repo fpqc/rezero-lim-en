@@ -1,0 +1,342 @@
+[
+  {
+    "id": "section/1004/line/287/msg_text",
+    "ja": "盗品蔵に到着したスバルたちだが、フェ\nルトとエルザの姿はなかった。それ以前に、\nスバルたちにはある問題が残されていた……",
+    "en": "Subaru and the others reach the loot house. There’s no sign of Felt or Elsa, and there’s another problem to deal with first…"
+  },
+  {
+    "id": "section/1004/line/288/msg_text",
+    "ja": "――盗品蔵の前・夕刻",
+    "en": "Outside the Loot House — Dusk"
+  },
+  {
+    "id": "section/1004/line/289/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1004/line/289/msg_text",
+    "ja": "――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1004/line/290/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/290/msg_text",
+    "ja": "――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1004/line/291/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/291/msg_text",
+    "ja": "……いや、\nやっぱなんか因縁があるよね？\n間違いなくありますよね？",
+    "en": "…Okay, there’s history here, isn’t there? There’s definitely history here."
+  },
+  {
+    "id": "section/1004/line/292/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1004/line/292/msg_text",
+    "ja": "まさか。\nこのような御仁は存じ上げませんな。\n何も含むところはありません",
+    "en": "Not in the least. I am unacquainted with this gentleman. I bear him no ill will."
+  },
+  {
+    "id": "section/1004/line/293/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/293/msg_text",
+    "ja": "……儂もこんなジジイ知らんわい",
+    "en": "…Never seen this old codger in my life, either."
+  },
+  {
+    "id": "section/1004/line/294/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/294/msg_text",
+    "ja": "いやいやいや、\nいくら何でも無理があるだろ、それ！\nどう考えたってこの空気は……",
+    "en": "No, no, no. You can’t seriously expect me to buy that! The tension in the air—"
+  },
+  {
+    "id": "section/1004/line/295/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1004/line/295/msg_text",
+    "ja": "ス〜バ〜ル〜きゅん。\nこの問題、深く立ち入らない方がいいって\nフェリちゃん思うな〜",
+    "en": "Suuuubaru, sweetie. Ferris thinks you’d be better off leaving this one alone."
+  },
+  {
+    "id": "section/1004/line/296/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/296/msg_text",
+    "ja": "ふん。ここはお前さんたちのような連中が\nきていい場所じゃないわい。\nさっさと帰るんじゃな。しっしっ",
+    "en": "Hmph. This is no place for the likes of you. Go on, go home. Shoo, shoo."
+  },
+  {
+    "id": "section/1004/line/296/option/0/msg_quote",
+    "ja": "待ってくれ！\n俺はあんたらを守りにきたんだ！",
+    "en": "Wait! I came here to protect you!"
+  },
+  {
+    "id": "section/1004/line/296/option/0/msg_quote_subject",
+    "ja": "守りたい",
+    "en": "Offer to protect them"
+  },
+  {
+    "id": "section/1004/line/296/option/1/msg_quote",
+    "ja": "あんたらのためなんだ！\n頼むから俺の話を聞いてくれ",
+    "en": "This is for your own good! Please, just hear me out."
+  },
+  {
+    "id": "section/1004/line/296/option/1/msg_quote_subject",
+    "ja": "話を聞け",
+    "en": "Ask him to listen"
+  },
+  {
+    "id": "section/1004/line/297/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/297/msg_text",
+    "ja": "守るじゃと？\n何を言っとるのかさっぱりわからんぞ",
+    "en": "Protect us, you say? I haven’t the faintest idea what you’re talking about."
+  },
+  {
+    "id": "section/1004/line/298/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/298/msg_text",
+    "ja": "……いや、待て。\n今の口ぶりだと、用があるのは\n儂にだけではないように聞こえたぞ？",
+    "en": "…No, hold on. The way you said that, it sounds like I’m not the only one you’re here to see."
+  },
+  {
+    "id": "section/1004/line/299/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/299/msg_text",
+    "ja": "ああ、そうなんだよ。\nもうすぐここに、\nかなり危ねぇ殺し屋の女がくる",
+    "en": "Right, I’m not. A seriously dangerous assassin is going to show up here any minute."
+  },
+  {
+    "id": "section/1004/line/300/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1004/line/300/msg_text",
+    "ja": "殺し屋、ですか。\nそれは穏やかな話ではありませんな",
+    "en": "An assassin, you say. That sounds rather troubling."
+  },
+  {
+    "id": "section/1004/line/301/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/301/msg_text",
+    "ja": "その女がきたら、関わった奴は\nみんな殺されちまうかもしれねぇんだ",
+    "en": "When she gets here, she could kill everyone involved."
+  },
+  {
+    "id": "section/1004/line/302/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/1004/line/302/msg_text",
+    "ja": "殺されるだぁ？",
+    "en": "Kill everyone, huh?"
+  },
+  {
+    "id": "section/1004/line/303/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/303/msg_text",
+    "ja": "おいおい……人が到着するなり、\nずいぶんと物騒な話してるじゃねーか",
+    "en": "Hey, hey… I just got here, and you’re already talking about something nasty."
+  },
+  {
+    "id": "section/1004/line/304/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/304/msg_text",
+    "ja": "おお、きたかフェルト。\nお前さんを待っている間に、\n珍妙な客どもが押しかけてきおってな",
+    "en": "Ah, there you are, Felt. This strange lot turned up while I was waiting for you."
+  },
+  {
+    "id": "section/1004/line/305/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/305/msg_text",
+    "ja": "外で騒いでたから、聞こえてたぜ。\n殺し屋って、何の話――",
+    "en": "You were making a racket outside, so I heard. What’s this about an assassin—"
+  },
+  {
+    "id": "section/1004/line/306/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/306/msg_text",
+    "ja": "って、さっきのやベー爺さん！？",
+    "en": "Wait, you’re that scary old guy from earlier?!"
+  },
+  {
+    "id": "section/1004/line/307/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1004/line/307/msg_text",
+    "ja": "これは奇遇ですな",
+    "en": "What a coincidence."
+  },
+  {
+    "id": "section/1004/line/308/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/308/msg_text",
+    "ja": "な、なんだか知らねーけど、\nよってたかっていちゃもんでもつけて、\n人の儲け話を邪魔しよーってのか？",
+    "en": "I-I don’t know what this is about, but did you all come to make trouble and ruin my deal?"
+  },
+  {
+    "id": "section/1004/line/308/option/0/msg_quote",
+    "ja": "違うっつの。その依頼主が、\nお前のことも殺すような超危険人物なんだよ",
+    "en": "No! The person who hired you is dangerous enough to kill you, too."
+  },
+  {
+    "id": "section/1004/line/308/option/0/msg_quote_subject",
+    "ja": "凶悪な相手",
+    "en": "Warn her about the client"
+  },
+  {
+    "id": "section/1004/line/308/option/1/msg_quote",
+    "ja": "お前の商売を邪魔するつもりはねぇよ。\nただ、命が大事なら俺の話を聞いてくれ",
+    "en": "I’m not here to ruin your deal. But if you value your life, hear me out."
+  },
+  {
+    "id": "section/1004/line/308/option/1/msg_quote_subject",
+    "ja": "生命の危機",
+    "en": "Tell her she’s in danger"
+  },
+  {
+    "id": "section/1004/line/309/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/309/msg_text",
+    "ja": "盗みの依頼人だぜ？　訳ありなのは当たり前だ\nろーが。そんなんで、兄ちゃん信じて\nわかりましたってなるわけねーだろ",
+    "en": "She hired me to steal something, remember? Of course she’s got secrets. You think I’m just gonna take your word for it?"
+  },
+  {
+    "id": "section/1004/line/310/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/310/msg_text",
+    "ja": "その爺さんが傍にいる方が、\nよっぽど命の危険を感じるっての！",
+    "en": "I feel a lot more like my life’s in danger with that old guy standing there!"
+  },
+  {
+    "id": "section/1004/line/311/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/311/msg_text",
+    "ja": "このビビりよう……。\nヴィルヘルムさん、\nフェルトと何があったんですか……？",
+    "en": "She’s terrified… Mr. Wilhelm, what happened between you two…?"
+  },
+  {
+    "id": "section/1004/line/312/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/1004/line/312/msg_text",
+    "ja": "言わぬが華、でしょうな",
+    "en": "Some things are better left unsaid."
+  },
+  {
+    "id": "section/1004/line/313/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/313/msg_text",
+    "ja": "とにかく、こっちの話を聞いてくれ……！",
+    "en": "Anyway, please just hear me out…!"
+  },
+  {
+    "id": "section/1004/line/314/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1004/line/314/msg_text",
+    "ja": "なんか必死なのはわかっけどさ。\n兄ちゃん、むちゃくちゃ怪しーぜ？",
+    "en": "I can tell you’re desperate, but you’re suspicious as hell, big bro."
+  },
+  {
+    "id": "section/1004/line/315/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/1004/line/315/msg_text",
+    "ja": "まぁ、当然の反応だよネ",
+    "en": "Can’t say I blame her, mew know."
+  },
+  {
+    "id": "section/1004/line/316/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1004/line/316/msg_text",
+    "ja": "ずいぶんと前のめりじゃが、\nお前さんらとする話なんぞ儂にはないわい",
+    "en": "You’re certainly eager, but I have nothing to say to the likes of you."
+  },
+  {
+    "id": "section/1004/scene/36/name",
+    "ja": "不和と警告",
+    "en": "Discord and a Warning"
+  },
+  {
+    "id": "section/1004/scene/36/route",
+    "ja": "本編：ヴィルヘルムVer.",
+    "en": "Main Story: Wilhelm Version"
+  }
+]

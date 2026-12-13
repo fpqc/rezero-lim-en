@@ -1,0 +1,487 @@
+[
+  {
+    "id": "character/rem01/greetLines/0",
+    "ja": "スバルくんのレムです",
+    "en": "I'm your Rem, Subaru."
+  },
+  {
+    "id": "character/rem01/greetLines/1",
+    "ja": "メイザース辺境伯の使用人、レムと申します",
+    "en": "I'm Rem, a servant of Margrave Mathers."
+  },
+  {
+    "id": "character/rem01/greetLines/2",
+    "ja": "お帰りをお待ちしておりました",
+    "en": "I've been waiting for you to come home."
+  },
+  {
+    "id": "character/rem01/greetLines/3",
+    "ja": "今日もレムが精一杯お仕えいたします",
+    "en": "I'll give my all to serving you today as well."
+  },
+  {
+    "id": "character/rem01/quote",
+    "ja": "スバルくんのレムです",
+    "en": "I'm your Rem, Subaru."
+  },
+  {
+    "id": "character/rem01/tapLines/0",
+    "ja": "スバルくん、レムの頭を撫でてくれるのですか？",
+    "en": "Are you going to pat my head, Subaru?"
+  },
+  {
+    "id": "character/rem01/tapLines/1",
+    "ja": "ふふっ、スバルくんなら何でも許してしまいます",
+    "en": "Hehe, I'd forgive you anything, Subaru."
+  },
+  {
+    "id": "character/rem01/tapLines/2",
+    "ja": "レムはここにいますよ",
+    "en": "I'm right here."
+  },
+  {
+    "id": "character/rem01/tapLines/3",
+    "ja": "スバルくん、大好きです",
+    "en": "I love you, Subaru."
+  },
+  {
+    "id": "character/rem01/tapLines/4",
+    "ja": "えへへ…もっと触ってください",
+    "en": "Ehehe… Please, a little more."
+  },
+  {
+    "id": "character/rem01/tapLines/5",
+    "ja": "ここから、始めましょう。一から…いいえ、ゼロから！",
+    "en": "Let's start from here. From one… No, from zero!"
+  },
+  {
+    "id": "character/rem_2ndidle01/greetLines/0",
+    "ja": "おかえりなさい！レムです",
+    "en": "Welcome back! It's Rem."
+  },
+  {
+    "id": "character/rem_2ndidle01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/rem_2ndidle01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/rem_2ndidle01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/rem_amusementpark01/greetLines/0",
+    "ja": "おかえりなさい！レムです",
+    "en": "Welcome back! It's Rem."
+  },
+  {
+    "id": "character/rem_amusementpark01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/rem_amusementpark01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/rem_amusementpark01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/rem_childhood01/greetLines/0",
+    "ja": "姉様のお手伝い、レムもがんばります！",
+    "en": "I'll work hard so I can help Big Sis, too!"
+  },
+  {
+    "id": "character/rem_childhood01/greetLines/1",
+    "ja": "あの…レムに何か用ですか？",
+    "en": "Um… Did you need me for something?"
+  },
+  {
+    "id": "character/rem_childhood01/quote",
+    "ja": "姉様と一緒なら…",
+    "en": "As long as I'm with Big Sis…"
+  },
+  {
+    "id": "character/rem_childhood01/tapLines/0",
+    "ja": "姉様はレムの自慢なんです！",
+    "en": "I'm proud of my big sister!"
+  },
+  {
+    "id": "character/rem_childhood01/tapLines/1",
+    "ja": "えへへ、頭撫でてくれるの…？",
+    "en": "Hehe, are you going to pat my head…?"
+  },
+  {
+    "id": "character/rem_childhood01/tapLines/2",
+    "ja": "もっと役に立てるようにがんばる！",
+    "en": "I'll try hard to be more helpful!"
+  },
+  {
+    "id": "character/rem_chocolatier01/greetLines/0",
+    "ja": "ショコラティエのレムです！美味しいお菓子をお届けします",
+    "en": "I'm Rem the chocolatier! I bring delicious sweets."
+  },
+  {
+    "id": "character/rem_chocolatier01/greetLines/1",
+    "ja": "スバルくんの好みに合わせて作りました",
+    "en": "I made them just the way you like them, Subaru."
+  },
+  {
+    "id": "character/rem_chocolatier01/quote",
+    "ja": "甘いチョコレートをどうぞ",
+    "en": "Please have some sweet chocolate."
+  },
+  {
+    "id": "character/rem_chocolatier01/tapLines/0",
+    "ja": "味見、お願いしてもいいですか？",
+    "en": "Would you try a little?"
+  },
+  {
+    "id": "character/rem_chocolatier01/tapLines/1",
+    "ja": "エプロン姿、似合っていますか？",
+    "en": "Does this apron look good on me?"
+  },
+  {
+    "id": "character/rem_chocolatier01/tapLines/2",
+    "ja": "甘いひとときをご一緒に",
+    "en": "Let's share a sweet moment."
+  },
+  {
+    "id": "character/rem_dress01/greetLines/0",
+    "ja": "華やかな装いで、スバルくんをお出迎えします",
+    "en": "I dressed up to welcome you, Subaru."
+  },
+  {
+    "id": "character/rem_dress01/greetLines/1",
+    "ja": "今日のエスコート、期待していますね",
+    "en": "I'm looking forward to being escorted by you today."
+  },
+  {
+    "id": "character/rem_dress01/quote",
+    "ja": "華やかな装いです",
+    "en": "Dressed for the Occasion"
+  },
+  {
+    "id": "character/rem_dress01/tapLines/0",
+    "ja": "ドレス姿のレムも、好きですか？",
+    "en": "Do you like me in a dress, too?"
+  },
+  {
+    "id": "character/rem_dress01/tapLines/1",
+    "ja": "ふふっ、手をお取りください",
+    "en": "Hehe, please take my hand."
+  },
+  {
+    "id": "character/rem_dress01/tapLines/2",
+    "ja": "ずっと見つめていてほしいです",
+    "en": "I hope you keep looking at me like that."
+  },
+  {
+    "id": "character/rem_kenkibanka01/greetLines/0",
+    "ja": "おかえりなさい！レムです",
+    "en": "Welcome back! It's Rem."
+  },
+  {
+    "id": "character/rem_kenkibanka01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/rem_kenkibanka01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/rem_kenkibanka01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/rem_magical01/greetLines/0",
+    "ja": "愛と正義の魔法少女、レムりんです！",
+    "en": "Rem-rin, magical girl of love and justice!"
+  },
+  {
+    "id": "character/rem_magical01/greetLines/1",
+    "ja": "スバルくんのために魔法をかけちゃいます！",
+    "en": "I'm going to cast a spell for you, Subaru!"
+  },
+  {
+    "id": "character/rem_magical01/quote",
+    "ja": "魔法少女レムりんです！",
+    "en": "I'm Magical Girl Rem-rin!"
+  },
+  {
+    "id": "character/rem_magical01/tapLines/0",
+    "ja": "えへへ、ポーズ決まってましたか？",
+    "en": "Hehe, did I strike the pose right?"
+  },
+  {
+    "id": "character/rem_magical01/tapLines/1",
+    "ja": "ステッキを振るとハートが出るんですよ！",
+    "en": "Hearts come out when I wave my wand!"
+  },
+  {
+    "id": "character/rem_magical01/tapLines/2",
+    "ja": "スバルくんの笑顔がレムの魔法です！",
+    "en": "Your smile is my magic, Subaru!"
+  },
+  {
+    "id": "character/rem_mizugi01/greetLines/0",
+    "ja": "海でもレムがスバルくんをお守りします！",
+    "en": "I'll protect you at the beach too, Subaru!"
+  },
+  {
+    "id": "character/rem_mizugi01/greetLines/1",
+    "ja": "水着姿、似合っていますでしょうか…？",
+    "en": "Does this swimsuit suit me…?"
+  },
+  {
+    "id": "character/rem_mizugi01/quote",
+    "ja": "波風に揺れる花",
+    "en": "A Flower Swaying in the Sea Breeze"
+  },
+  {
+    "id": "character/rem_mizugi01/tapLines/0",
+    "ja": "スバルくんの視線、嬉しいです",
+    "en": "I'm happy to have your eyes on me, Subaru."
+  },
+  {
+    "id": "character/rem_mizugi01/tapLines/1",
+    "ja": "ふふっ、水遊びしましょう！",
+    "en": "Hehe, let's play in the water!"
+  },
+  {
+    "id": "character/rem_mizugi01/tapLines/2",
+    "ja": "日焼け止め、塗っていただけますか？",
+    "en": "Would you put some sunscreen on me?"
+  },
+  {
+    "id": "character/rem_nemaki01/greetLines/0",
+    "ja": "おやすみなさい、スバルくん",
+    "en": "Good night, Subaru."
+  },
+  {
+    "id": "character/rem_nemaki01/greetLines/1",
+    "ja": "良い夢が見られますように…",
+    "en": "I hope you have sweet dreams…"
+  },
+  {
+    "id": "character/rem_nemaki01/quote",
+    "ja": "おやすみなさい、スバルくん",
+    "en": "Good night, Subaru."
+  },
+  {
+    "id": "character/rem_nemaki01/tapLines/0",
+    "ja": "スバルくんの夢を見られたらいいな",
+    "en": "It would be lovely to dream about you, Subaru."
+  },
+  {
+    "id": "character/rem_nemaki01/tapLines/1",
+    "ja": "ふふっ、少し眠くなってきました",
+    "en": "Hehe, I'm getting a little sleepy."
+  },
+  {
+    "id": "character/rem_nemaki01/tapLines/2",
+    "ja": "朝一番に起こしに参りますね",
+    "en": "I'll come wake you up first thing in the morning."
+  },
+  {
+    "id": "character/rem_ogre01/greetLines/0",
+    "ja": "スバルくんに危害を加える者は、レムが絶対に許しません！",
+    "en": "I will never forgive anyone who hurts you, Subaru!"
+  },
+  {
+    "id": "character/rem_ogre01/greetLines/1",
+    "ja": "鬼の力を、スバルくんのために",
+    "en": "My oni strength is yours, Subaru."
+  },
+  {
+    "id": "character/rem_ogre01/quote",
+    "ja": "スバルくんはレムが守ります",
+    "en": "I'll protect you, Subaru."
+  },
+  {
+    "id": "character/rem_ogre01/tapLines/0",
+    "ja": "レムの角…怖くありませんか？",
+    "en": "My horn… Doesn't it scare you?"
+  },
+  {
+    "id": "character/rem_ogre01/tapLines/1",
+    "ja": "スバルくんの前では、優しい鬼でいたいです",
+    "en": "I want to be a gentle oni when I'm with you, Subaru."
+  },
+  {
+    "id": "character/rem_ogre01/tapLines/2",
+    "ja": "どんな敵でも薙ぎ払ってみせます！",
+    "en": "I'll sweep away anyone who stands against us!"
+  },
+  {
+    "id": "character/rem_quest01/greetLines/0",
+    "ja": "おかえりなさい！レムです",
+    "en": "Welcome back! It's Rem."
+  },
+  {
+    "id": "character/rem_quest01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/rem_quest01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/rem_quest01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/rem_sports01/greetLines/0",
+    "ja": "おかえりなさい！レムです",
+    "en": "Welcome back! It's Rem."
+  },
+  {
+    "id": "character/rem_sports01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/rem_sports01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/rem_sports01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/rem_valentine01/greetLines/0",
+    "ja": "スバルくん！心を込めてチョコを作りました！",
+    "en": "Subaru! I put my whole heart into making this chocolate!"
+  },
+  {
+    "id": "character/rem_valentine01/greetLines/1",
+    "ja": "受け取っていただけますか？",
+    "en": "Will you accept it?"
+  },
+  {
+    "id": "character/rem_valentine01/quote",
+    "ja": "レムの想いを込めて",
+    "en": "With All My Love"
+  },
+  {
+    "id": "character/rem_valentine01/tapLines/0",
+    "ja": "甘いですか？よかったです！",
+    "en": "It's sweet? I'm so glad!"
+  },
+  {
+    "id": "character/rem_valentine01/tapLines/1",
+    "ja": "ふふっ、隠し味はレムの愛です",
+    "en": "Hehe, the secret ingredient is my love."
+  },
+  {
+    "id": "character/rem_valentine01/tapLines/2",
+    "ja": "来年も再来年も、渡させてくださいね",
+    "en": "Let me give you some next year and the year after, too."
+  },
+  {
+    "id": "character/rem_wedding01/greetLines/0",
+    "ja": "スバルくんのお嫁さんになれるなんて…夢のようです",
+    "en": "Becoming your bride, Subaru… It feels like a dream."
+  },
+  {
+    "id": "character/rem_wedding01/greetLines/1",
+    "ja": "永遠の誓いをお捧げします",
+    "en": "My vows are yours forever."
+  },
+  {
+    "id": "character/rem_wedding01/quote",
+    "ja": "スバルくんのお嫁さん…",
+    "en": "Subaru's bride…"
+  },
+  {
+    "id": "character/rem_wedding01/tapLines/0",
+    "ja": "スバルくん、ずっと愛しています",
+    "en": "I'll always love you, Subaru."
+  },
+  {
+    "id": "character/rem_wedding01/tapLines/1",
+    "ja": "レムは世界一の幸せ者です",
+    "en": "I'm the happiest person in the world."
+  },
+  {
+    "id": "character/rem_wedding01/tapLines/2",
+    "ja": "ふふっ、離さないでくださいね",
+    "en": "Hehe, please don't let go."
+  },
+  {
+    "id": "character/rem_winter01/greetLines/0",
+    "ja": "雪の日でも、レムはスバルくんのお側におります",
+    "en": "I'll stay right by your side, even in the snow, Subaru."
+  },
+  {
+    "id": "character/rem_winter01/greetLines/1",
+    "ja": "風邪を引かないよう、暖かくしてくださいね",
+    "en": "Please keep warm so you don't catch a cold."
+  },
+  {
+    "id": "character/rem_winter01/quote",
+    "ja": "暖かくしてお出かけしましょう",
+    "en": "Bundle up before we go out."
+  },
+  {
+    "id": "character/rem_winter01/tapLines/0",
+    "ja": "スバルくんの手、温かいです…",
+    "en": "Your hand is so warm, Subaru…"
+  },
+  {
+    "id": "character/rem_winter01/tapLines/1",
+    "ja": "ふふっ、マフラーお揃いですね",
+    "en": "Hehe, our scarves match."
+  },
+  {
+    "id": "character/rem_winter01/tapLines/2",
+    "ja": "雪だるま、一緒に作りましょう！",
+    "en": "Let's make a snowman together!"
+  },
+  {
+    "id": "character/rem_xmas01/greetLines/0",
+    "ja": "メリークリスマス、スバルくん！",
+    "en": "Merry Christmas, Subaru!"
+  },
+  {
+    "id": "character/rem_xmas01/greetLines/1",
+    "ja": "聖夜をご一緒できて幸せです",
+    "en": "I'm so happy we get to spend Christmas Eve together."
+  },
+  {
+    "id": "character/rem_xmas01/quote",
+    "ja": "聖夜をご一緒に",
+    "en": "Christmas Eve Together"
+  },
+  {
+    "id": "character/rem_xmas01/tapLines/0",
+    "ja": "スバルくんへのプレゼントを用意しました",
+    "en": "I got you a present, Subaru."
+  },
+  {
+    "id": "character/rem_xmas01/tapLines/1",
+    "ja": "雪が綺麗ですね…",
+    "en": "The snow is beautiful…"
+  },
+  {
+    "id": "character/rem_xmas01/tapLines/2",
+    "ja": "あったかいココアを淹れてきますね",
+    "en": "I'll make us some hot cocoa."
+  }
+]

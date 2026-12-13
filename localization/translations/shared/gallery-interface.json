@@ -1,0 +1,117 @@
+[
+  {
+    "id": "ui/text.json/gallery_acquire_num",
+    "ja": "獲得数",
+    "en": "Obtained"
+  },
+  {
+    "id": "ui/text.json/gallery_acquire_num_support",
+    "ja": "獲得種類",
+    "en": "Types Obtained"
+  },
+  {
+    "id": "ui/text.json/gallery_battle_card_favor",
+    "ja": "親愛度",
+    "en": "Affinity"
+  },
+  {
+    "id": "ui/text.json/gallery_battle_card_no_awake",
+    "ja": "未開放",
+    "en": "Locked"
+  },
+  {
+    "id": "ui/text.json/gallery_card_not_awake_zoom_msg",
+    "ja": "未開放イラストのため、\n表示できません",
+    "en": "This artwork can't be viewed until it's unlocked."
+  },
+  {
+    "id": "ui/text.json/gallery_go_to_grow",
+    "ja": "強化する",
+    "en": "Enhance"
+  },
+  {
+    "id": "ui/text.json/gallery_level",
+    "ja": "ギャラリーLv",
+    "en": "Gallery Lv."
+  },
+  {
+    "id": "ui/text.json/gallery_memory_board_open_title",
+    "ja": "メモリーボード解放率",
+    "en": "Memory Board Completion"
+  },
+  {
+    "id": "ui/text.json/gallery_prize_button",
+    "ja": "報酬",
+    "en": "Rewards"
+  },
+  {
+    "id": "ui/text.json/gallery_reward_cell_message",
+    "ja": "{0}\n{1}達成",
+    "en": "{0}\nReached {1}"
+  },
+  {
+    "id": "ui/text.json/gallery_reward_cell_obtained",
+    "ja": "受取済み",
+    "en": "Claimed"
+  },
+  {
+    "id": "ui/text.json/gallery_reward_cell_title",
+    "ja": "Lv{0}",
+    "en": "Lv. {0}"
+  },
+  {
+    "id": "ui/text.json/gallery_reward_cell_unacquired",
+    "ja": "受取",
+    "en": "Claim"
+  },
+  {
+    "id": "ui/text.json/gallery_reward_not_acquire",
+    "ja": "未獲得",
+    "en": "Not obtained"
+  },
+  {
+    "id": "ui/text.json/gallery_reward_receive_message",
+    "ja": "報酬を受け取りました",
+    "en": "Reward claimed"
+  },
+  {
+    "id": "ui/text.json/gallery_reward_receive_title",
+    "ja": "ギャラリー報酬",
+    "en": "Gallery Rewards"
+  },
+  {
+    "id": "ui/text.json/gallery_reward_title_label",
+    "ja": "ギャラリー報酬",
+    "en": "Gallery Rewards"
+  },
+  {
+    "id": "ui/text.json/gallery_single_point",
+    "ja": "ギャラリーPt",
+    "en": "Gallery Points"
+  },
+  {
+    "id": "ui/text.json/gallery_support_card_grow_memory",
+    "ja": "想い出・カスタム記憶結晶のため、\nボーナス効果は変動します",
+    "en": "Bonus effects vary for Keepsake and Custom Memory Crystals."
+  },
+  {
+    "id": "ui/text.json/gallery_support_list_title_event",
+    "ja": "想い出・カスタム記憶結晶",
+    "en": "Keepsake and Custom Memory Crystals"
+  },
+  {
+    "id": "ui/text.json/gallery_support_list_title_premium",
+    "ja": "プレミアム記憶結晶",
+    "en": "Premium Memory Crystals"
+  },
+  {
+    "id": "ui/text.json/gallery_tab_event_still",
+    "ja": "イベントスチル",
+    "en": "Event Stills"
+  },
+  {
+    "id": "ui/text.json/gallery_total_point",
+    "ja": "総ギャラリーPt",
+    "en": "Total Gallery Points"
+  }
+]

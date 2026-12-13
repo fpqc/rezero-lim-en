@@ -1,0 +1,902 @@
+[
+  {
+    "id": "section/2514/line/100/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/100/msg_text",
+    "ja": "さ、イメージしてごらん。\n君の体のマナの流れを。そして、\nその一部をゲートから体の外へ吐き出すんだ",
+    "en": "Now picture the mana flowing inside you. Then push some of it out of your body through the gate."
+  },
+  {
+    "id": "section/2514/line/101/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/101/msg_text",
+    "ja": "イメージなら任せろ。妄想は得意だぜ。\nみょんみょんみょんみょん……",
+    "en": "Leave the visualization to me. I’m great at making stuff up. Myon myon myon myon…"
+  },
+  {
+    "id": "section/2514/line/102/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/102/msg_text",
+    "ja": "……あれ、困ったな。ちょっと急にゲートが",
+    "en": "…Oh, that’s not good. Your gate just—"
+  },
+  {
+    "id": "section/2514/line/103/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/103/msg_text",
+    "ja": "ぶぼっ！",
+    "en": "Pffbbt!"
+  },
+  {
+    "id": "section/2514/line/104/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/104/msg_text",
+    "ja": "結論から言うと、スバルのゲートは\n制御が甘すぎるから無理しない方がいいね",
+    "en": "Long story short, Subaru, you’ve got so little control over your gate that you’re better off taking it easy."
+  },
+  {
+    "id": "section/2514/line/105/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/105/msg_text",
+    "ja": "大丈夫って言ったのはテメェだろ",
+    "en": "You’re the one who said I’d be fine."
+  },
+  {
+    "id": "section/2514/line/106/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/106/msg_text",
+    "ja": "てへへ",
+    "en": "Teehee."
+  },
+  {
+    "id": "section/2514/line/107/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/107/msg_text",
+    "ja": "可愛くねぇよ！？",
+    "en": "That’s not cute!"
+  },
+  {
+    "id": "section/2514/line/108/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/108/msg_text",
+    "ja": "良くも悪くもスバルのゲートは\n使い込まれてないからね",
+    "en": "For better or worse, you’ve never put your gate through much use."
+  },
+  {
+    "id": "section/2514/line/109/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/109/msg_text",
+    "ja": "だから使う側の意思を無視して、\n中身がどばっと外に出ちゃったんだよ",
+    "en": "So it let everything pour out in one go, regardless of what you wanted."
+  },
+  {
+    "id": "section/2514/line/110/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/110/msg_text",
+    "ja": "ちゃんと、蓋閉めてない……醤油か、\n俺は……あれ？　身体が……",
+    "en": "You gotta close the lid properly… Am I a bottle of soy sauce…? Huh? My body…"
+  },
+  {
+    "id": "section/2514/line/111/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2514/line/111/msg_text",
+    "ja": "動いちゃダメ。\n体中のマナを出し切っちゃったんだから、\n今日はもうお仕事できないかも",
+    "en": "Don’t move. You used up all the mana in your body. You might be done working for today."
+  },
+  {
+    "id": "section/2514/line/112/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/112/msg_text",
+    "ja": "それは困る！",
+    "en": "I can’t have that!"
+  },
+  {
+    "id": "section/2514/line/113/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/113/msg_text",
+    "ja": "ぬぐぐぐ……！",
+    "en": "Ngggh…!"
+  },
+  {
+    "id": "section/2514/line/114/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2514/line/114/msg_text",
+    "ja": "無理したらダメだってば",
+    "en": "I told you not to push yourself."
+  },
+  {
+    "id": "section/2514/line/115/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/115/msg_text",
+    "ja": "今が無理のしどころなんだよ！\n一日だって無駄にできねぇ",
+    "en": "Now’s exactly when I have to push myself! I can’t afford to waste a single day."
+  },
+  {
+    "id": "section/2514/line/116/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2514/line/116/msg_text",
+    "ja": "ホントに仕方ないんだから、もう",
+    "en": "Honestly, what am I going to do with you?"
+  },
+  {
+    "id": "section/2514/line/117/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/117/msg_text",
+    "ja": "……？　エミリアたん、何をもがっ",
+    "en": "…? Emilia-tan, what are you— Mmfg!"
+  },
+  {
+    "id": "section/2514/line/118/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2514/line/118/msg_text",
+    "ja": "噛んで",
+    "en": "Chew."
+  },
+  {
+    "id": "section/2514/line/119/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2514/line/119/msg_text",
+    "ja": "噛んで、呑み込む。さん、はい",
+    "en": "Chew, then swallow. One, two, there you go."
+  },
+  {
+    "id": "section/2514/line/120/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/120/msg_text",
+    "ja": "ゴクッ……",
+    "en": "Gulp…"
+  },
+  {
+    "id": "section/2514/line/121/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/121/msg_text",
+    "ja": "ふぉおおおおおおお――！？",
+    "en": "Whooooooa?!"
+  },
+  {
+    "id": "section/2514/line/122/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/122/msg_text",
+    "ja": "……い、今のって……？",
+    "en": "…Wh-what was that…?"
+  },
+  {
+    "id": "section/2514/line/123/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2514/line/123/msg_text",
+    "ja": "ボッコの実っていう果物",
+    "en": "It’s a fruit called a bokko."
+  },
+  {
+    "id": "section/2514/line/124/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2514/line/124/msg_text",
+    "ja": "食べると体の中のマナが活性化して、\nほんの気休めだけどゲートが力を取り戻すの",
+    "en": "Eating one stimulates the mana in your body. It only helps a little, but your gate gets some of its strength back."
+  },
+  {
+    "id": "section/2514/line/125/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/125/msg_text",
+    "ja": "ごめん……。なんか迷惑かけちまって",
+    "en": "Sorry… I’m causing you trouble again."
+  },
+  {
+    "id": "section/2514/line/126/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2514/line/126/msg_text",
+    "ja": "スバルはわかってないんだから",
+    "en": "You don’t get it, Subaru."
+  },
+  {
+    "id": "section/2514/line/127/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/127/msg_text",
+    "ja": "へ？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/2514/line/128/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2514/line/128/msg_text",
+    "ja": "ゴメンって何度も言われるより、\nありがとうって一回言ってくれたら\n相手は満足するの",
+    "en": "One thank-you will make someone happier than hearing you say sorry over and over."
+  },
+  {
+    "id": "section/2514/line/129/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2514/line/129/msg_text",
+    "ja": "謝ってほしいんじゃなくて、\nしてあげたくてしたことなんだから、ね",
+    "en": "I did it because I wanted to help. I don’t need you to apologize, okay?"
+  },
+  {
+    "id": "section/2514/line/15599/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/15599/msg_text",
+    "ja": "……？",
+    "en": "…?"
+  },
+  {
+    "id": "section/2514/line/180/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/180/msg_text",
+    "ja": "敵の数が多いときに効果を発揮しそうだな。\n案外頭脳派の俺向きかも？",
+    "en": "Sounds like it’d come in handy against a crowd. Maybe it’s a good fit for a strategist like me."
+  },
+  {
+    "id": "section/2514/line/181/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/181/msg_text",
+    "ja": "大興奮だね",
+    "en": "You’re really excited, huh?"
+  },
+  {
+    "id": "section/2514/line/32118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/32118/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/2514/line/38868/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/38868/msg_text",
+    "ja": "…………",
+    "en": "……"
+  },
+  {
+    "id": "section/2514/line/48/msg_text",
+    "ja": "――死のループを切り抜けるために奮戦する\nスバル。パックから魔法に関する手ほどきを\n受ける。",
+    "en": "As Subaru fought to escape the loop of death, Puck gave him a lesson in magic."
+  },
+  {
+    "id": "section/2514/line/49/msg_text",
+    "ja": "――ロズワール邸の庭・昼",
+    "en": "Roswaal Manor, Garden — Day"
+  },
+  {
+    "id": "section/2514/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/50/msg_text",
+    "ja": "疲れた〜っ",
+    "en": "I’m beat!"
+  },
+  {
+    "id": "section/2514/line/51/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/51/msg_text",
+    "ja": "ずいぶんと働き者だね",
+    "en": "You’ve been working hard."
+  },
+  {
+    "id": "section/2514/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/52/msg_text",
+    "ja": "まだまだ終わりじゃねぇ。\n夕飯の準備に風呂掃除。\nちょっと休憩したら仕事に戻らねぇと",
+    "en": "I’m nowhere near done. Gotta help with dinner, clean the bath… I’ll be back at it after a short break."
+  },
+  {
+    "id": "section/2514/line/53/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/53/msg_text",
+    "ja": "初日から気合が入ってるね",
+    "en": "Going all out on day one, huh?"
+  },
+  {
+    "id": "section/2514/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/54/msg_text",
+    "ja": "そりゃまあ、いろいろ大事なものが\nかかってるからな……",
+    "en": "Yeah, well, there’s a lot riding on this…"
+  },
+  {
+    "id": "section/2514/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/55/msg_text",
+    "ja": "……そういえば、エミリアたんって\nどんな魔法が使える魔法使いなの？",
+    "en": "…Actually, what kind of magic can Emilia-tan use?"
+  },
+  {
+    "id": "section/2514/line/56/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/56/msg_text",
+    "ja": "厳密にいえば、リアは魔法使いじゃないよ。\n僕との契約もそうだけど精霊使いだから",
+    "en": "Strictly speaking, Lia isn’t a mage. She’s a spirit arts user. Her contract with me is part of that."
+  },
+  {
+    "id": "section/2514/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/57/msg_text",
+    "ja": "魔法使いと精霊使いって、\n違うもんなんだ……",
+    "en": "So mages and spirit arts users are different…"
+  },
+  {
+    "id": "section/2514/line/58/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/58/msg_text",
+    "ja": "魔法使いは自分の中のマナを使って\n魔法を使う",
+    "en": "Mages cast spells with the mana inside them."
+  },
+  {
+    "id": "section/2514/line/59/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/59/msg_text",
+    "ja": "逆に精霊使いは大気中のマナを使って\n術を使うんだよ",
+    "en": "Spirit arts users draw on mana in the air around them."
+  },
+  {
+    "id": "section/2514/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/60/msg_text",
+    "ja": "それって、どんな違いになるわけですか、\n先生！",
+    "en": "And what difference does that make, Professor?"
+  },
+  {
+    "id": "section/2514/line/61/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/61/msg_text",
+    "ja": "ずばり、ゲートを用いるかどうかだね",
+    "en": "It comes down to whether you use a gate."
+  },
+  {
+    "id": "section/2514/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/62/msg_text",
+    "ja": "ゲート？",
+    "en": "A gate?"
+  },
+  {
+    "id": "section/2514/line/63/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/63/msg_text",
+    "ja": "体の中にあるマナを通す門のことだよ。\nゲートを通じてマナを取り込み、\nゲートを通じてマナを放出する",
+    "en": "It’s a doorway inside your body for mana. You take mana in through your gate and send it out through the same gate."
+  },
+  {
+    "id": "section/2514/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/64/msg_text",
+    "ja": "なーる。MP関連の蛇口のことね……",
+    "en": "Gotcha. It’s basically a faucet for your MP…"
+  },
+  {
+    "id": "section/2514/line/65/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/65/msg_text",
+    "ja": "スバルにもあるはずだよ",
+    "en": "You should have one too, Subaru."
+  },
+  {
+    "id": "section/2514/line/65/option/0/msg_quote",
+    "ja": "マジ！？\nてことは、俺も魔法が使えるってこと！？",
+    "en": "Seriously?! Does that mean I can use magic too?!"
+  },
+  {
+    "id": "section/2514/line/65/option/0/msg_quote_subject",
+    "ja": "感激する",
+    "en": "Be amazed"
+  },
+  {
+    "id": "section/2514/line/65/option/1/msg_quote",
+    "ja": "ついにキター！\nこういう展開を待っていたぁーー！！",
+    "en": "It finally happened! This is the moment I’ve been waiting for!!"
+  },
+  {
+    "id": "section/2514/line/65/option/1/msg_quote_subject",
+    "ja": "興奮する",
+    "en": "Get excited"
+  },
+  {
+    "id": "section/2514/line/66/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/66/msg_text",
+    "ja": "そういうことになるね",
+    "en": "That’s right."
+  },
+  {
+    "id": "section/2514/line/67/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/67/msg_text",
+    "ja": "とりあえず、スバルの属性を調べてみる？\n魔法には、火・水・風・土の\n四つのマナ属性があるんだけど……",
+    "en": "Want me to check your affinity? There are four basic mana affinities in magic: fire, water, wind, and earth…"
+  },
+  {
+    "id": "section/2514/line/68/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/68/msg_text",
+    "ja": "みょんみょんみょんみょん",
+    "en": "Myon myon myon myon…"
+  },
+  {
+    "id": "section/2514/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/69/msg_text",
+    "ja": "うおお！　魔法っぽい効果音！",
+    "en": "Whoa! Magic sound effects!"
+  },
+  {
+    "id": "section/2514/line/70/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/70/msg_text",
+    "ja": "……わかったよ。スバルの属性",
+    "en": "…I’ve figured out your affinity, Subaru."
+  },
+  {
+    "id": "section/2514/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/71/msg_text",
+    "ja": "きた、待ってました。\nやっぱ情熱の火？\nそれとも冷静沈着クールガイな水？",
+    "en": "Here we go! I’ve been waiting for this. Is it fire for my burning passion? Or water because I’m so cool under pressure?"
+  },
+  {
+    "id": "section/2514/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/72/msg_text",
+    "ja": "あるいは草原を吹き抜ける爽やかな風？\nそれともどっしり大地のように頼れる土？",
+    "en": "Maybe the refreshing wind that sweeps across the plains? Or earth, because I’m as solid and dependable as the ground?"
+  },
+  {
+    "id": "section/2514/line/73/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/73/msg_text",
+    "ja": "『陰』だね",
+    "en": "It’s Yin."
+  },
+  {
+    "id": "section/2514/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/74/msg_text",
+    "ja": "ALL却下！？",
+    "en": "None of the above?!"
+  },
+  {
+    "id": "section/2514/line/75/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2514/line/75/msg_text",
+    "ja": "へえ、珍しい。『陰』属性なんて",
+    "en": "Oh, that’s rare. A Yin affinity."
+  },
+  {
+    "id": "section/2514/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/76/msg_text",
+    "ja": "ってか、陰ってなんだよ！\n分類は四つじゃねぇの？\nカテゴリーエラーしてるよ！",
+    "en": "What even is Yin?! Weren’t there four? That’s a category error!"
+  },
+  {
+    "id": "section/2514/line/77/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/77/msg_text",
+    "ja": "四つの基本属性の他に『陰』と『陽』って\n属性もあるんだよ",
+    "en": "Besides the four basic affinities, there’s also Yin and Yang."
+  },
+  {
+    "id": "section/2514/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/78/msg_text",
+    "ja": "なんか実はすげぇ属性なのか？\n五千年に一度の逸材！　みたいな！？",
+    "en": "So is it actually something amazing? A talent that comes along once every five thousand years?!"
+  },
+  {
+    "id": "section/2514/line/79/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2514/line/79/msg_text",
+    "ja": "『陰』属性の魔法だと、有名なのは、\n相手の視界を塞いだり、音を遮断したり、\n動きを遅くしたりとかかな……",
+    "en": "The best-known Yin spells block someone’s sight, cut off sound, or slow them down. Things like that…"
+  },
+  {
+    "id": "section/2514/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/80/msg_text",
+    "ja": "デバフ特化！？",
+    "en": "It’s a debuff build?!"
+  },
+  {
+    "id": "section/2514/line/81/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/81/msg_text",
+    "ja": "簡単なのだと、シャマクとかかな",
+    "en": "A simple one would be Shamak."
+  },
+  {
+    "id": "section/2514/line/82/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2514/line/82/msg_text",
+    "ja": "確か、目くらましの魔法よね……",
+    "en": "That’s the blinding spell, right…?"
+  },
+  {
+    "id": "section/2514/line/82/option/0/msg_quote",
+    "ja": "目くらまし……地味だな……",
+    "en": "A blinding spell… Sounds underwhelming."
+  },
+  {
+    "id": "section/2514/line/82/option/0/msg_quote_subject",
+    "ja": "後ろ向きに",
+    "en": "Downplay it"
+  },
+  {
+    "id": "section/2514/line/82/option/1/msg_quote",
+    "ja": "目くらまし……使い方次第ってことか",
+    "en": "A blinding spell… Guess it depends how you use it."
+  },
+  {
+    "id": "section/2514/line/82/option/1/msg_quote_subject",
+    "ja": "前向きに",
+    "en": "See the potential"
+  },
+  {
+    "id": "section/2514/line/83/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/83/msg_text",
+    "ja": "そう思えるだろうけど、\n使い方次第だと思うよ？",
+    "en": "It might sound that way, but it depends what you do with it, you know?"
+  },
+  {
+    "id": "section/2514/line/84/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/84/msg_text",
+    "ja": "ちょっとやってみようか？",
+    "en": "Shall I give you a demonstration?"
+  },
+  {
+    "id": "section/2514/line/85/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2514/line/85/msg_text",
+    "ja": "え、ちょっと、パック……",
+    "en": "Oh, wait a second, Puck…"
+  },
+  {
+    "id": "section/2514/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/86/msg_text",
+    "ja": "マジ！？　見せて見せて！",
+    "en": "Really?! Show me, show me!"
+  },
+  {
+    "id": "section/2514/line/87/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/87/msg_text",
+    "ja": "シャマク……",
+    "en": "Shamak…"
+  },
+  {
+    "id": "section/2514/line/89/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/89/msg_text",
+    "ja": "どう？　今のがシャマクだよ",
+    "en": "Well? That was Shamak."
+  },
+  {
+    "id": "section/2514/line/90/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2514/line/90/msg_text",
+    "ja": "大丈夫……？",
+    "en": "Are you all right…?"
+  },
+  {
+    "id": "section/2514/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/91/msg_text",
+    "ja": "だ、大丈夫……。\n地味だけど、効果はかなり強めじゃね？",
+    "en": "I-I’m okay… It’s not flashy, but that hit a lot harder than I expected."
+  },
+  {
+    "id": "section/2514/line/92/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/92/msg_text",
+    "ja": "俺もそのシャマクって魔法が使えるって\nことだよね？",
+    "en": "That means I could use that Shamak spell too, right?"
+  },
+  {
+    "id": "section/2514/line/93/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/93/msg_text",
+    "ja": "ま、修行次第だね。体験入学してみる？",
+    "en": "Well, that depends on your training. Want a trial lesson?"
+  },
+  {
+    "id": "section/2514/line/94/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/94/msg_text",
+    "ja": "お願いします！　師匠！",
+    "en": "Please teach me, Master!"
+  },
+  {
+    "id": "section/2514/line/95/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/95/msg_text",
+    "ja": "ボクが補助して、\nスバルの中のマナを使うから、\n魔法自体はスバルのゲートから出るよ？",
+    "en": "I’ll help you draw on the mana inside your body. The spell itself will come out through your gate, okay?"
+  },
+  {
+    "id": "section/2514/line/96/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/96/msg_text",
+    "ja": "リアはまさかの展開でマナが暴走して\nスバルが弾けちゃったら、\n服が汚れちゃうから、離れててね",
+    "en": "Lia, stand back in case Subaru’s mana runs wild and he bursts. It’ll stain your clothes."
+  },
+  {
+    "id": "section/2514/line/97/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2514/line/97/msg_text",
+    "ja": "えーっと……このくらい？",
+    "en": "Um… Here far enough?"
+  },
+  {
+    "id": "section/2514/line/98/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2514/line/98/msg_text",
+    "ja": "本当にあり得ないくらい失敗したとき\nだけだよねそれ！",
+    "en": "That’s only if it goes really, really wrong, right?!"
+  },
+  {
+    "id": "section/2514/line/99/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2514/line/99/msg_text",
+    "ja": "軽口叩く余裕があるなら大丈夫",
+    "en": "If you’ve still got energy to crack jokes, you’ll be fine."
+  },
+  {
+    "id": "section/2514/scene/5020/name",
+    "ja": "デバフ特化の『陰』属性",
+    "en": "Yin Magic: All Debuffs"
+  },
+  {
+    "id": "section/2514/scene/5020/route",
+    "ja": "IFルート：姉妹",
+    "en": "IF Route: Sisters"
+  }
+]

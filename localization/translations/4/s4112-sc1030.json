@@ -1,0 +1,802 @@
+[
+  {
+    "id": "section/4112/line/293/msg_text",
+    "ja": "――エミリアを元気づけることに成功したス\nバル。浮かれた日々が始まるが……",
+    "en": "—Subaru managed to cheer Emilia up. His carefree days were only beginning. Or so he thought..."
+  },
+  {
+    "id": "section/4112/line/294/msg_text",
+    "ja": "――クルシュ邸・昼",
+    "en": "—Crusch's estate, daytime"
+  },
+  {
+    "id": "section/4112/line/295/msg_text",
+    "ja": "翌日……",
+    "en": "The next day..."
+  },
+  {
+    "id": "section/4112/line/296/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/296/msg_text",
+    "ja": "というわけで――",
+    "en": "So anyway..."
+  },
+  {
+    "id": "section/4112/line/297/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/297/msg_text",
+    "ja": "それ以来、かなりエミリアたんと\nいい感じの雰囲気なんですよ！\nいやぁ、まいったなぁ",
+    "en": "Ever since then, things have been going really well between me and Emilia-tan! Ah, what am I gonna do with myself?"
+  },
+  {
+    "id": "section/4112/line/298/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/4112/line/298/msg_text",
+    "ja": "それは喜ばしいことですな",
+    "en": "What happy news."
+  },
+  {
+    "id": "section/4112/line/299/msg_text",
+    "ja": "ここは王候補の一人、クルシュの館。",
+    "en": "This was the home of Crusch, one of the royal candidates."
+  },
+  {
+    "id": "section/4112/line/300/msg_text",
+    "ja": "スバルはゲートをフェリスに\n治療してもらうべく――",
+    "en": "Ferris was treating Subaru's Gate..."
+  },
+  {
+    "id": "section/4112/line/301/msg_text",
+    "ja": "フェリスの仕えるクルシュの館へと\n毎日、通うことになっていた。",
+    "en": "...so Subaru had begun coming to the estate where Ferris served every day."
+  },
+  {
+    "id": "section/4112/line/302/msg_text",
+    "ja": "ちなみに今は空き時間を利用して、\nあのときの御者、ヴィル爺ことヴィルヘルム\nに剣を教わっているところである。",
+    "en": "At the moment he was spending his free time learning swordsmanship from the carriage driver he'd met before, Old Man Wil, otherwise known as Wilhelm."
+  },
+  {
+    "id": "section/4112/line/303/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/4112/line/303/msg_text",
+    "ja": "想い人との仲が進展し、気分が高揚して\nいらっしゃるご様子。しかし……",
+    "en": "You seem rather elated at how well things are going with the lady you fancy. However..."
+  },
+  {
+    "id": "section/4112/line/304/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/304/msg_text",
+    "ja": "ぐふぅっ！？",
+    "en": "Oof?!"
+  },
+  {
+    "id": "section/4112/line/305/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/4112/line/305/msg_text",
+    "ja": "構えは隙だらけ。\n恋話の添え物として\n木剣を握っているのではありますまい",
+    "en": "Your guard is full of openings. I assume you didn't take up that wooden sword just to have something to hold while you talk about your love life."
+  },
+  {
+    "id": "section/4112/line/306/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/4112/line/306/msg_text",
+    "ja": "そろそろ終わりにしますかな？",
+    "en": "Shall we call it a day?"
+  },
+  {
+    "id": "section/4112/line/306/option/0/msg_quote",
+    "ja": "いててて……\nすいません、さすがに調子乗ってました",
+    "en": "Ow, ow... Sorry. I was getting pretty carried away."
+  },
+  {
+    "id": "section/4112/line/306/option/0/msg_quote_subject",
+    "ja": "やめる",
+    "en": "Stop for today"
+  },
+  {
+    "id": "section/4112/line/306/option/1/msg_quote",
+    "ja": "ふふ、ふ……はっはっは！",
+    "en": "Heh, heh... Hahahaha!"
+  },
+  {
+    "id": "section/4112/line/306/option/1/msg_quote_subject",
+    "ja": "やめない",
+    "en": "Keep practicing"
+  },
+  {
+    "id": "section/4112/line/307/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/307/msg_text",
+    "ja": "今日はこの辺で勘弁してください",
+    "en": "Please let me off here for today."
+  },
+  {
+    "id": "section/4112/line/308/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/4112/line/308/msg_text",
+    "ja": "それがいいでしょう。\n実戦でなくとも不注意は惨事を招きます",
+    "en": "That would be wise. Carelessness can end in disaster even outside of battle."
+  },
+  {
+    "id": "section/4112/line/309/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/4112/line/309/msg_text",
+    "ja": "まったくも〜！\nスバルきゅんてば浮かれすぎ！",
+    "en": "Oh, honestly! You're far too pleased with yourself, Subaru sweetie!"
+  },
+  {
+    "id": "section/4112/line/310/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/4112/line/310/msg_text",
+    "ja": "治療にきといてケガしてるんじゃ\n世話にゃいでしょ！\n余計な仕事増やさないでよネ！",
+    "en": "You're here for treatment, so what's the point of getting hurt while you're here? Don't make extra work for me!"
+  },
+  {
+    "id": "section/4112/line/311/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/4112/line/311/msg_text",
+    "ja": "ヴィル爺も\nいちいち相手しにゃくていいんだから",
+    "en": "And Old Man Wil, you don't have to go along with him every time, you know."
+  },
+  {
+    "id": "section/4112/line/312/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/4112/line/312/msg_text",
+    "ja": "いえ、私も若者の、\nええと何と言いましたかな、その――",
+    "en": "Oh, I don't mind hearing young people talk about their... What did you call it again?"
+  },
+  {
+    "id": "section/4112/line/313/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/313/msg_text",
+    "ja": "コイバナ！",
+    "en": "Love talk!"
+  },
+  {
+    "id": "section/4112/line/314/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/4112/line/314/msg_text",
+    "ja": "若者のコイバナを聞くのは嫌いでないので",
+    "en": "I am rather fond of hearing young people engage in love talk."
+  },
+  {
+    "id": "section/4112/line/315/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/4112/line/315/msg_text",
+    "ja": "ヴィル爺、\n意外とそういうとこあるよネ……",
+    "en": "I didn't expect that from you, Old Man Wil..."
+  },
+  {
+    "id": "section/4112/line/316/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/4112/line/316/msg_text",
+    "ja": "けどスバルきゅん、いい加減に帰って！\nヴィル爺も忙しいんだからさ",
+    "en": "But Subaru sweetie, go home already! Old Man Wil is busy too!"
+  },
+  {
+    "id": "section/4112/line/317/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/317/msg_text",
+    "ja": "へいへい。\nヴィルヘルムさん、ありがとうございます！\nまた明日ー！",
+    "en": "Yeah, yeah. Thanks so much, Mr. Wilhelm! See you tomorrow!"
+  },
+  {
+    "id": "section/4112/line/318/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/4112/line/318/msg_text",
+    "ja": "ご壮健で",
+    "en": "Take care of yourself."
+  },
+  {
+    "id": "section/4112/line/319/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/4112/line/319/msg_text",
+    "ja": "フェリちゃんへの感謝はー！？\nゲートの治療してあげてるのにー！",
+    "en": "What about thanking Ferri?! I'm the one healing your Gate!"
+  },
+  {
+    "id": "section/4112/line/320/msg_text",
+    "ja": "フェリスの言うように\n浮かれすぎのスバルではあったが",
+    "en": "Subaru was as giddy as Ferris said."
+  },
+  {
+    "id": "section/4112/line/321/msg_text",
+    "ja": "事実、彼とエミリアとの仲は\n今までになく良好。",
+    "en": "And in truth, things between him and Emilia had never been better."
+  },
+  {
+    "id": "section/4112/line/322/msg_text",
+    "ja": "この浮かれぶりも、\n多少は仕方ないというものだろう。\nだが――",
+    "en": "He could perhaps be forgiven for being so pleased with himself. But..."
+  },
+  {
+    "id": "section/4112/line/323/msg_text",
+    "ja": "幸せの終わりが\n近付いているかもしれないことを、\n彼はまだ知らない……",
+    "en": "...he didn't know that his happiness might be coming to an end."
+  },
+  {
+    "id": "section/4112/line/324/msg_text",
+    "ja": "――王都の迎賓館・夜",
+    "en": "—The capital's guesthouse, night"
+  },
+  {
+    "id": "section/4112/line/325/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/325/msg_text",
+    "ja": "え！？　帰る！？",
+    "en": "What?! You're leaving?!"
+  },
+  {
+    "id": "section/4112/line/326/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/326/msg_text",
+    "ja": "帰るって、ロズワールの屋敷にか？",
+    "en": "Leaving for Roswaal Manor?"
+  },
+  {
+    "id": "section/4112/line/327/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4112/line/327/msg_text",
+    "ja": "そうよ。\n王選の開幕式が終わったんだもん。\n王都にいる理由がないでしょ？",
+    "en": "Yes. The opening of the Royal Selection is over. There isn't any reason to stay in the capital, is there?"
+  },
+  {
+    "id": "section/4112/line/328/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/328/msg_text",
+    "ja": "そっか、そりゃそうだよな",
+    "en": "Oh. I guess that's true."
+  },
+  {
+    "id": "section/4112/line/329/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/329/msg_text",
+    "ja": "じゃ、俺も仕度する。出発はいつなんだ？\n早く言ってくれよ、もう",
+    "en": "Then I'll pack too. When are we leaving? You should've told me sooner!"
+  },
+  {
+    "id": "section/4112/line/330/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4112/line/330/msg_text",
+    "ja": "ええと、それなんだけど……\nスバルには王都に残ってもらわないと",
+    "en": "Well, that's the thing... You'll have to stay in the capital, Subaru."
+  },
+  {
+    "id": "section/4112/line/331/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/331/msg_text",
+    "ja": "ええ！？　な、なんで！？",
+    "en": "What?! Wh-why?!"
+  },
+  {
+    "id": "section/4112/line/332/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4112/line/332/msg_text",
+    "ja": "だって、スバルは\n治療のために王都にきたのよ。\nそれがまだ終わってないじゃない",
+    "en": "You came to the capital for treatment, Subaru. You haven't finished it yet."
+  },
+  {
+    "id": "section/4112/line/333/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/333/msg_text",
+    "ja": "待てよ、治療なんてまだ何日もかかるぞ？\nこれじゃ屋敷で待ってた方が\nエミリアたんと一緒にいられたじゃん！？",
+    "en": "Wait, that's going to take days! I'd have gotten to spend more time with you if I'd just stayed at the manor, Emilia-tan!"
+  },
+  {
+    "id": "section/4112/line/334/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4112/line/334/msg_text",
+    "ja": "そんなの最初っからわかってたじゃない。\nスバル、ちゃんと話、聞いてたの？",
+    "en": "We knew that from the start. Were you listening when I told you, Subaru?"
+  },
+  {
+    "id": "section/4112/line/335/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/335/msg_text",
+    "ja": "うぐっ、そ、それは……",
+    "en": "Urgh. W-well..."
+  },
+  {
+    "id": "section/4112/line/336/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4112/line/336/msg_text",
+    "ja": "それに心配しないで。\nレムはスバルのお世話に残ってくれるから、\n二人で仲良くゲートの治療をすること！",
+    "en": "Don't worry. Rem's staying to look after you. You two can get along nicely while you have your Gate treated!"
+  },
+  {
+    "id": "section/4112/line/337/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4112/line/337/msg_text",
+    "ja": "はい、お任せください。\n引き続きよろしくお願いします、スバルくん",
+    "en": "Yes, leave it to me. I'll go on taking care of you, Subaru."
+  },
+  {
+    "id": "section/4112/line/338/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/338/msg_text",
+    "ja": "エミリアたん……\n俺、どうすれば……ここは……",
+    "en": "Emilia-tan... What should I do? I guess I could..."
+  },
+  {
+    "id": "section/4112/line/338/option/0/msg_quote",
+    "ja": "……そっか、仕方ねぇな",
+    "en": "...Yeah. I guess it can't be helped."
+  },
+  {
+    "id": "section/4112/line/338/option/0/msg_quote_subject",
+    "ja": "笑って見送る",
+    "en": "See her off with a smile"
+  },
+  {
+    "id": "section/4112/line/338/option/1/msg_quote",
+    "ja": "やだいやだいやだいっ！\nエミリアたんと一緒がいい一っ！",
+    "en": "No, no, no, nooo! I wanna stay with Emilia-tan!"
+  },
+  {
+    "id": "section/4112/line/338/option/1/msg_quote_subject",
+    "ja": "駄々をこねる",
+    "en": "Throw a tantrum"
+  },
+  {
+    "id": "section/4112/line/339/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/339/msg_text",
+    "ja": "わかった。\nエミリアたん、くれぐれも気を付けて",
+    "en": "All right. Please be careful, Emilia-tan."
+  },
+  {
+    "id": "section/4112/line/340/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/340/msg_text",
+    "ja": "俺も早くゲートを治して、\n一刻も早く屋敷に帰る！\n待っててくれよな！",
+    "en": "I'll hurry up and get my Gate fixed, then come straight back to the manor! Wait for me, okay?"
+  },
+  {
+    "id": "section/4112/line/341/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4112/line/341/msg_text",
+    "ja": "うん……\n待ってるからね",
+    "en": "Yes... I'll be waiting."
+  },
+  {
+    "id": "section/4112/line/342/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/342/msg_text",
+    "ja": "そうと決まれば、レム！\n晩飯は何か元気が出るもの作ってくれよ！",
+    "en": "Well then, Rem! Make me something for dinner that'll put some energy back into me!"
+  },
+  {
+    "id": "section/4112/line/343/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4112/line/343/msg_text",
+    "ja": "はい、お任せください！",
+    "en": "Yes! Leave it to me!"
+  },
+  {
+    "id": "section/4112/line/446/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4112/line/446/msg_text",
+    "ja": "もうっ、スバル！\n子どもみたいに駄々こねないのっ",
+    "en": "Oh, Subaru! Don't throw a tantrum like a little boy!"
+  },
+  {
+    "id": "section/4112/line/447/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4112/line/447/msg_text",
+    "ja": "子どもみたいなスバルくん、可愛い……",
+    "en": "Subaru really is cute when he acts like a little boy..."
+  },
+  {
+    "id": "section/4112/line/448/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/448/msg_text",
+    "ja": "お願い、エミリアたん\n俺も一緒に屋敷に戻してくれよー！",
+    "en": "Please, Emilia-tan! Let me go back to the manor with you!"
+  },
+  {
+    "id": "section/4112/line/449/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/449/msg_text",
+    "ja": "頼むよ、一生のお願い！",
+    "en": "Come on, I'll never ask you for anything again!"
+  },
+  {
+    "id": "section/4112/line/450/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4112/line/450/msg_text",
+    "ja": "ダーメ。\nそんな風に甘えんぼのうちは許しません",
+    "en": "Nooo. I won't agree as long as you're acting this spoiled."
+  },
+  {
+    "id": "section/4112/line/451/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/451/msg_text",
+    "ja": "じゃあ、帰るのをやめよう。\nエミリアたんも王都に残る！　これは？",
+    "en": "Then don't go back. You can stay in the capital too, Emilia-tan! How's that?"
+  },
+  {
+    "id": "section/4112/line/452/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4112/line/452/msg_text",
+    "ja": "もう、またそんな無茶言って――、",
+    "en": "Honestly, you're being unreasonable again—"
+  },
+  {
+    "id": "section/4112/line/453/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4112/line/453/msg_text",
+    "ja": "――ふむ。\nしかし、意外とそうでもないかもですねーぇ",
+    "en": "—Hmm. Perhaps it's not as unreasonable as all that."
+  },
+  {
+    "id": "section/4112/line/454/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/454/msg_text",
+    "ja": "え！？",
+    "en": "What?!"
+  },
+  {
+    "id": "section/4112/line/455/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4112/line/455/msg_text",
+    "ja": "ロズワール、どういうことなの？",
+    "en": "Roswaal, what do you mean?"
+  },
+  {
+    "id": "section/4112/line/456/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4112/line/456/msg_text",
+    "ja": "この数日、王都で過ごしてわかりましたが、\nエミリア様はあまりこの地に慣れて\nおられません。王選も始まったところです",
+    "en": "After several days here, it is clear Lady Emilia doesn't know the capital very well. The Royal Selection has only just begun."
+  },
+  {
+    "id": "section/4112/line/457/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4112/line/457/msg_text",
+    "ja": "今後、本格的に忙しくなる前に、\n王都の空気に慣れ親しんでおくのも\n悪くはなーぁいかもですよ？",
+    "en": "Before you're terribly busy with it, there might be some value in growing more accustomed to life in the capital."
+  },
+  {
+    "id": "section/4112/line/458/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4112/line/458/msg_text",
+    "ja": "つまり、\n居残りするのもお勉強ってこと？",
+    "en": "So staying here would be a way to learn?"
+  },
+  {
+    "id": "section/4112/line/459/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4112/line/459/msg_text",
+    "ja": "そうです。\nあとは滞在ついでに、他の候補者や貴族と\n交流を深めておくのも手でしょう",
+    "en": "Exactly. You could also use the time to get to know the other candidates and the nobility better."
+  },
+  {
+    "id": "section/4112/line/460/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4112/line/460/msg_text",
+    "ja": "そう……そうね、確かに大事かも。\nでも…",
+    "en": "I see... Yes, that could be important. But..."
+  },
+  {
+    "id": "section/4112/line/461/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/461/msg_text",
+    "ja": "じー。",
+    "en": "Staaare."
+  },
+  {
+    "id": "section/4112/line/462/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4112/line/462/msg_text",
+    "ja": "お屋敷でやり残してることもあるし、\nそっちだって大事なことだと思うし……",
+    "en": "I have things I need to finish at the manor too. I do think those matter..."
+  },
+  {
+    "id": "section/4112/line/463/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/463/msg_text",
+    "ja": "じー、じー、じー……！",
+    "en": "Staaare. Staaare. Staaare...!"
+  },
+  {
+    "id": "section/4112/line/464/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4112/line/464/msg_text",
+    "ja": "もう、わかりました！\nスバルったらホントに甘えん坊なんだから",
+    "en": "Oh, all right! You really are spoiled, Subaru."
+  },
+  {
+    "id": "section/4112/line/465/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4112/line/465/msg_text",
+    "ja": "私も、スバルたちと王都に残ります。\nこれでいいんでしょ？",
+    "en": "I'll stay in the capital with you and Rem. Is that enough for you?"
+  },
+  {
+    "id": "section/4112/line/466/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/466/msg_text",
+    "ja": "よっしゃ！！\nロズっち、ナイスアシスト！",
+    "en": "Yes! Nice assist, Ros!"
+  },
+  {
+    "id": "section/4112/line/467/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4112/line/467/msg_text",
+    "ja": "あしすと、が何かはわからないが、\n喜んでもらえて何よりだーぁよ",
+    "en": "I'm not sure what you mean by “assist,” but I'm glad you're pleased."
+  },
+  {
+    "id": "section/4112/line/468/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4112/line/468/msg_text",
+    "ja": "そんなにはしゃがないの。\n遊びに残るわけじゃないんだからね？",
+    "en": "Don't get carried away. I'm not staying here to have fun, you know."
+  },
+  {
+    "id": "section/4112/line/469/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/469/msg_text",
+    "ja": "わかってるわかってる！",
+    "en": "I know, I know!"
+  },
+  {
+    "id": "section/4112/line/470/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4112/line/470/msg_text",
+    "ja": "さて、話はまとまったみたいだし、\n私は一足先に屋敷に戻るとするからねーえ",
+    "en": "Well, now that that's settled, I think I'll head back to the manor before you do."
+  },
+  {
+    "id": "section/4112/line/471/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4112/line/471/msg_text",
+    "ja": "レム、あとのことは頼んだよ",
+    "en": "I'll leave things in your hands, Rem."
+  },
+  {
+    "id": "section/4112/line/472/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4112/line/472/msg_text",
+    "ja": "はい、お任せください。\nロズワール様、道中お気を付けて。\n姉様にも、よろしくお伝えください",
+    "en": "Yes, leave it to me. Have a safe journey, Lord Roswaal. And please give my sister my regards."
+  },
+  {
+    "id": "section/4112/line/473/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/473/msg_text",
+    "ja": "幸せだから、\nこれっぽっちも痛くありませんて",
+    "en": "I'm so happy I don't feel a thing."
+  },
+  {
+    "id": "section/4112/line/474/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4112/line/474/msg_text",
+    "ja": "さあ、こっからが本番だぜ！\n剣の修行も！　コイバナも！",
+    "en": "We're only getting started! With the sword lessons and the love talk!"
+  },
+  {
+    "id": "section/4112/line/475/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/4112/line/475/msg_text",
+    "ja": "おやおや",
+    "en": "My, my."
+  },
+  {
+    "id": "section/4112/scene/1030/name",
+    "ja": "スバル薔薇色の日々[♪]",
+    "en": "Subaru's Rosy Days[♪]"
+  },
+  {
+    "id": "section/4112/scene/1030/route",
+    "ja": "IFルート：共通",
+    "en": "IF Route: Common"
+  }
+]

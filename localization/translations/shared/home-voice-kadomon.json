@@ -1,0 +1,282 @@
+[
+  {
+    "id": "data/home_voices.json/models/kadomon01/aprilfool/0/t",
+    "ja": "あ？嘘をついていい日だ？そうやって俺を担ごったってそうはいかねえぞ。",
+    "en": "Huh? A day when you're allowed to lie? You won't fool me with that one."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/aprilfool/1/t",
+    "ja": "あ？嘘をついていい日だ？そうやって俺を担ごったってそうはいかねえぞ。",
+    "en": "Huh? A day when you're allowed to lie? You won't fool me with that one."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/birthday/0/t",
+    "ja": "俺の誕生日だってんで、嫁さんと娘が何やら準備してんだけど、気づかねえふりしてたほうがいいよな。",
+    "en": "It's my birthday, and my wife and daughter are getting something ready. I should pretend I haven't noticed, right?"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/birthday/1/t",
+    "ja": "俺の誕生日だってんで、嫁さんと娘が何やら準備してんだけど、気づかねえふりしてたほうがいいよな。",
+    "en": "It's my birthday, and my wife and daughter are getting something ready. I should pretend I haven't noticed, right?"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/christmas/0/t",
+    "ja": "贈り物なら綺麗な包装紙に包んでやるぜ。前取り！",
+    "en": "If it's a gift, I'll wrap it up in nice paper. Pay in advance!"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/christmas/1/t",
+    "ja": "贈り物なら綺麗な包装紙に包んでやるぜ。前取り！",
+    "en": "If it's a gift, I'll wrap it up in nice paper. Pay in advance!"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/halloween/0/t",
+    "ja": "うちの店にカボチャはねえっつってんだろうが！",
+    "en": "I told you, we don't sell pumpkins!"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/halloween/1/t",
+    "ja": "うちの店にカボチャはねえっつってんだろうが！",
+    "en": "I told you, we don't sell pumpkins!"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/idle/0/t",
+    "ja": "あ、もうあそこにいたのかよ。用があるなら声かけてくれていいんだぜ。",
+    "en": "Oh, you've been there already? If you need something, say so."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/idle/1/t",
+    "ja": "またなんか、厄介なこと考えてるんじゃねえだろうな。巻き添えはごめんだぞ。",
+    "en": "You're not thinking up some troublesome idea again, are you? Leave me out of it."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/idle/2/t",
+    "ja": "おとなしくされたらされたで、不安になってくるな。なんだ、言いたいことがあるなら言ってみな。",
+    "en": "When you're quiet, that makes me worry in a different way. Come on, if you've got something to say, say it."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/idle/3/t",
+    "ja": "あ、もうあそこにいたのかよ。用があるなら声かけてくれていいんだぜ。",
+    "en": "Oh, you've been there already? If you need something, say so."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/idle/4/t",
+    "ja": "そう黙りこくられるとこっちが焦るぜなんか突拍子もねえこと考えてるんじゃねえだろうな。",
+    "en": "Going all quiet like that gets me nervous. You aren't about to do anything out of the blue, are you?"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/idle/5/t",
+    "ja": "物欲しそうに見てても、リンガはやらねえぞ。金持ってきたらお客さんだ。",
+    "en": "Looking hungry won't get you an appa. Bring money and then you're a customer."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/morning/0/t",
+    "ja": "随分と早起きじゃねえか。",
+    "en": "You're up pretty early."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/morning/1/t",
+    "ja": "うん、今日も早いな。なんかいいことあったか？",
+    "en": "You're early again today. Something good happen?"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/morning/2/t",
+    "ja": "随分と早起きじゃねえか。",
+    "en": "You're up pretty early."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/morning/3/t",
+    "ja": "うん、今日も早いな。なんかいいことあったか？",
+    "en": "You're early again today. Something good happen?"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/newyear/0/t",
+    "ja": "今年も一年頑張って稼がねえとな。",
+    "en": "Gotta work hard and make money this year, too."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/newyear/1/t",
+    "ja": "今年も一年頑張って稼がねえとな。",
+    "en": "Gotta work hard and make money this year, too."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/newyeareve/0/t",
+    "ja": "今年も今日で終わりか来年も引き続きご愛顧よろしく。",
+    "en": "The year's done already. I look forward to your custom next year, too."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/newyeareve/1/t",
+    "ja": "今年も今日で終わりか来年も引き続きご愛顧よろしく。",
+    "en": "The year's done already. I look forward to your custom next year, too."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/night/0/t",
+    "ja": "そろそろ店じまいの時間だぜ。",
+    "en": "It's nearly closing time."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/night/1/t",
+    "ja": "遅くまで頑張ってんな。けどよ、無理は禁物だぜ。",
+    "en": "Working hard this late, huh? Just don't overdo it."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/night/2/t",
+    "ja": "そろそろ店じまいの時間だぜ。",
+    "en": "It's nearly closing time."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/night/3/t",
+    "ja": "遅くまで頑張ってんな。けどよ、無理は禁物だぜ。",
+    "en": "Working hard this late, huh? Just don't overdo it."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/noon/0/t",
+    "ja": "もうお天道様もだいぶ高え飯食ってもう一頑張りしねえとな。",
+    "en": "The sun's pretty high. Time to eat and get back to work."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/noon/1/t",
+    "ja": "たまにはうちで買い物してくって。",
+    "en": "How about you buy something from my shop once in a while?"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/noon/2/t",
+    "ja": "もうお天道様もだいぶ高え飯食ってもう一頑張りしねえとな。",
+    "en": "The sun's pretty high. Time to eat and get back to work."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/noon/3/t",
+    "ja": "たまにはうちで買い物してくって。",
+    "en": "How about you buy something from my shop once in a while?"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/present/0/t",
+    "ja": "何か届いてるとさ、何なら俺が開けてやろうか？",
+    "en": "I hear something arrived for you. If you want, I'll open it."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/present/1/t",
+    "ja": "何か届いてるとさ、何なら俺が開けてやろうか？",
+    "en": "I hear something arrived for you. If you want, I'll open it."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/setsubun/0/t",
+    "ja": "豆は置いてねえぞうちは果物屋だからね。",
+    "en": "We don't sell beans. It's a fruit shop."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/setsubun/1/t",
+    "ja": "豆は置いてねえぞうちは果物屋だからね。",
+    "en": "We don't sell beans. It's a fruit shop."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/tanabata/0/t",
+    "ja": "これに書いたら願い事が叶うのか？娘の字の練習にちょうどいいかもな。",
+    "en": "Write something on this and your wish comes true? Might be good handwriting practice for my daughter."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/tanabata/1/t",
+    "ja": "これに書いたら願い事が叶うのか？娘の字の練習にちょうどいいかもな。",
+    "en": "Write something on this and your wish comes true? Might be good handwriting practice for my daughter."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/touch/0/t",
+    "ja": "ああ、どうした？リンガ持ってくか？リンガ、安くしとくぜ。",
+    "en": "What do you need? Taking an appa? I'll give you a good price."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/touch/1/t",
+    "ja": "口が悪いのはご愛嬌ってことで、大目に見てくれ。いや、自覚はあるんだって。",
+    "en": "Put the foul mouth down to charm and cut me some slack. Yes, I know I do it."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/touch/10/t",
+    "ja": "王様が亡くなってからこっち、王都でも騒ぎが増えてな。お前もブワッとしてねえで、気をつけろよ。",
+    "en": "Since the king died, the capital's seen more trouble. Pay attention and look after yourself."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/touch/11/t",
+    "ja": "この間、俺が嫁さんの旦那を殺して店を奪っただの。失礼なことぬかす奴がいたんだが。そんなに怖い顔してるか？俺。",
+    "en": "Some rude bastard said I'd killed my wife's husband and taken over his shop. Do I really look that scary?"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/touch/12/t",
+    "ja": "迷子になってた娘をわざわざ店まで連れてきてくれた親切な子がいてよ世の中捨てたもんじゃねえよな。",
+    "en": "A kind kid went out of their way to bring my daughter back to the shop when she got lost. The world's not all bad, is it?"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/touch/13/t",
+    "ja": "娘が嫁さんに似てくれて一安心なんだが、最近いろいろ口うるさいとこまで似てきやがってな。まいったぜ。",
+    "en": "I was relieved my daughter took after my wife, but lately she's starting to nag like her, too. I'm in trouble."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/touch/14/t",
+    "ja": "けど王様選びとはまた、ややこしいことになったもんだな。候補者の顔ぶれだって、何かの冗談としか思えねえ。",
+    "en": "This business of picking a king has gotten complicated, hasn't it? The list of candidates sounds like somebody's joke."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/touch/15/t",
+    "ja": "俺の顔が堅気に見えないって？ほっとけ！自分でも気にしてんだよ！",
+    "en": "You think I don't look like an honest man? Leave it alone! It bothers me, too!"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/touch/2/t",
+    "ja": "王様が亡くなってからこっち、王都でも騒ぎが増えてな。お前もブワッとしてねえで、気をつけろよ。",
+    "en": "Since the king died, the capital's seen more trouble. Pay attention and look after yourself."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/touch/3/t",
+    "ja": "この間、俺が嫁さんの旦那を殺して店を奪っただの。失礼なことぬかす奴がいたんだが。そんなに怖い顔してるか？俺。",
+    "en": "Some rude bastard said I'd killed my wife's husband and taken over his shop. Do I really look that scary?"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/touch/4/t",
+    "ja": "迷子になってた娘をわざわざ店まで連れてきてくれた親切な子がいてよ世の中捨てたもんじゃねえよな。",
+    "en": "A kind kid went out of their way to bring my daughter back to the shop when she got lost. The world's not all bad, is it?"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/touch/5/t",
+    "ja": "娘が嫁さんに似てくれて一安心なんだが、最近いろいろ口うるさいとこまで似てきやがってな。まいったぜ。",
+    "en": "I was relieved my daughter took after my wife, but lately she's starting to nag like her, too. I'm in trouble."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/touch/6/t",
+    "ja": "トウヒングラの爺さん？あれはまあ、ちょっとした知り合いってとこだ。",
+    "en": "The old man at the loot house? Well, you could call him an acquaintance."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/touch/7/t",
+    "ja": "俺の面倒見がいいんじゃねえ。そっちが面倒事を運んでくるんだろうが。",
+    "en": "It's not that I'm good at looking out for you. You're the one who keeps bringing me trouble."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/touch/8/t",
+    "ja": "ああ、どうした？リンガ持ってくか？リンガ、安くしとくぜ。",
+    "en": "What do you need? Taking an appa? I'll give you a good price."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/touch/9/t",
+    "ja": "口が悪いのはご愛嬌ってことで、大目に見てくれ。いや、自覚はあるんだって。",
+    "en": "Put the foul mouth down to charm and cut me some slack. Yes, I know I do it."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/valentine/0/t",
+    "ja": "そのチョコレートとやらに干した果物を添えるってのもオツなもんだろ？",
+    "en": "A little dried fruit with that chocolate stuff would be a fine touch, wouldn't it?"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/valentine/1/t",
+    "ja": "そのチョコレートとやらに干した果物を添えるってのもオツなもんだろ？",
+    "en": "A little dried fruit with that chocolate stuff would be a fine touch, wouldn't it?"
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/whiteday/0/t",
+    "ja": "嬢ちゃんたちへのお返しの品なら、うちの店の果物がうってつけだぜ。",
+    "en": "If it's a gift in return for the young ladies, fruit from my shop is perfect."
+  },
+  {
+    "id": "data/home_voices.json/models/kadomon01/whiteday/1/t",
+    "ja": "嬢ちゃんたちへのお返しの品なら、うちの店の果物がうってつけだぜ。",
+    "en": "If it's a gift in return for the young ladies, fruit from my shop is perfect."
+  }
+]

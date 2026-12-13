@@ -1,0 +1,522 @@
+[
+  {
+    "id": "section/914007/line/1/msg_text",
+    "ja": "――偶然フェルトたちと出会ったプリシラ陣\n営。彼女らは、ホロゥ船が出る夜まで何をし\nていたのか？　それは……",
+    "en": "Priscilla's camp met Felt and Reinhard by chance. How did they pass the time until the Hollow ship appeared that night?"
+  },
+  {
+    "id": "section/914007/line/10/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/10/msg_text",
+    "ja": "その殊勝な態度に免じて、\n今この場で大瀑布の水竜の餌にすることは\n許してやるとしよう",
+    "en": "In recognition of that admirable attitude, I'll spare you the fate of being fed to a water dragon here and now."
+  },
+  {
+    "id": "section/914007/line/11/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/11/msg_text",
+    "ja": "何の罪もない水竜が\n芸もできぬ道化を喰らい、腹を痛めるのも\n考えようによっては不憫であろうからな",
+    "en": "An innocent water dragon might get a stomachache after swallowing a jester who can't even entertain. One could pity it."
+  },
+  {
+    "id": "section/914007/line/12/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/12/msg_text",
+    "ja": "あー……寛大なお心遣い、痛み入りますわ",
+    "en": "Ah... Your generosity overwhelms me."
+  },
+  {
+    "id": "section/914007/line/13/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914007/line/13/msg_text",
+    "ja": "ま、ホロゥ船も\n夜までは出ないって話だし、\nそれまでは休んでりゃいいんじゃねーか？",
+    "en": "Well, they say the Hollow ship won't show up until night anyway, so you can rest till then."
+  },
+  {
+    "id": "section/914007/line/14/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/14/msg_text",
+    "ja": "なんと、ホロゥとは\n夜しか出ぬものなのか？",
+    "en": "What? Hollows only appear at night?"
+  },
+  {
+    "id": "section/914007/line/15/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914007/line/15/msg_text",
+    "ja": "なんだ、そんなもん常識だろーよ",
+    "en": "What, everybody knows that!"
+  },
+  {
+    "id": "section/914007/line/16/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/16/msg_text",
+    "ja": "今何時だと思っておる。妾の時間は\n有限じゃ。即刻あの太陽を沈めて夜にせよ",
+    "en": "Do you know what time it is? My time is finite. Set that sun at once and make it night."
+  },
+  {
+    "id": "section/914007/line/17/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/17/msg_text",
+    "ja": "出たー！　姫さんの無茶振り！",
+    "en": "There it is! Another impossible demand from the Princess!"
+  },
+  {
+    "id": "section/914007/line/18/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914007/line/18/msg_text",
+    "ja": "おい、おっかねーこと言うんじゃねーよ。\n冗談の通じねー『剣聖』さんが\n本気にしたらどーすんだよ",
+    "en": "Hey, don't say scary stuff like that. What if Mr. Sword Saint, who can't take a joke, takes you seriously?"
+  },
+  {
+    "id": "section/914007/line/19/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/19/msg_text",
+    "ja": "無茶振りじゃないのかよ！？",
+    "en": "You're saying it isn't impossible?!"
+  },
+  {
+    "id": "section/914007/line/2/msg_text",
+    "ja": "――バーリエル家の船・昼",
+    "en": "The Barielle family's ship, daytime"
+  },
+  {
+    "id": "section/914007/line/20/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914007/line/20/msg_text",
+    "ja": "フェルト様、\nさすがに僕でも太陽を沈めることは……",
+    "en": "Lady Felt, I fear setting the sun may be beyond even my..."
+  },
+  {
+    "id": "section/914007/line/21/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/21/msg_text",
+    "ja": "できないってはっきり言ってくれよ！",
+    "en": "Tell us straight out you can't do it!"
+  },
+  {
+    "id": "section/914007/line/22/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/22/msg_text",
+    "ja": "クソ！　こちとら頭がガンガンいってるって\nのに、このままじゃ突っ込みが追いつか\nなくて、おちおち休んでもいられねぇ！",
+    "en": "Damn it! My head's pounding, and I can't keep up with all the things I ought to say. How am I supposed to rest?"
+  },
+  {
+    "id": "section/914007/line/23/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/23/msg_text",
+    "ja": "こんなこともあろうかと\n釣り道具を持ってきたから、\nそれで暇潰しでもしててくれ！",
+    "en": "I brought fishing gear in case something like this came up. Go kill some time with that!"
+  },
+  {
+    "id": "section/914007/line/24/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/24/msg_text",
+    "ja": "妾に釣りで暇を潰せ、じゃと？",
+    "en": "You bid me pass the time fishing?"
+  },
+  {
+    "id": "section/914007/line/25/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/25/msg_text",
+    "ja": "あ、ああ、そうだぜ。\n機嫌を損ねるかどうかの瀬戸際と思って、\nここまで温存してきたが……どうだ！？",
+    "en": "Y-yeah. I was saving it for when your good mood hung in the balance. Well? What do you say?!"
+  },
+  {
+    "id": "section/914007/line/26/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/26/msg_text",
+    "ja": "――言われてみれば、釣りをするのは\n初めてじゃな。よかろう。何事も経験じゃ",
+    "en": "Come to think of it, I've never been fishing. Very well. One should experience everything."
+  },
+  {
+    "id": "section/914007/line/27/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/27/msg_text",
+    "ja": "竿を持て――！",
+    "en": "Take up the rods!"
+  },
+  {
+    "id": "section/914007/line/28/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914007/line/28/msg_text",
+    "ja": "で、ここの釣り鈎に餌を付けて……\nって、なんでアタシが全部やってんだ！？",
+    "en": "Then you put the bait on this hook... Wait, how come I'm doing everything?!"
+  },
+  {
+    "id": "section/914007/line/29/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/29/msg_text",
+    "ja": "妾は釣りなど初めてじゃと言ったであろう。\nそも、かような仕事は下々の役目……\nつまり貴様が適任ということじゃ",
+    "en": "I told you I have never fished. Work of this sort is for my inferiors. In other words, it suits you perfectly."
+  },
+  {
+    "id": "section/914007/line/3/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914007/line/3/msg_text",
+    "ja": "おい、オッサン大丈夫かよ",
+    "en": "Hey, you okay, old man?"
+  },
+  {
+    "id": "section/914007/line/30/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914007/line/30/msg_text",
+    "ja": "誰が下々の者だよ。ったく、ほらよ！",
+    "en": "Who are you calling inferior? Sheesh. Here!"
+  },
+  {
+    "id": "section/914007/line/31/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/31/msg_text",
+    "ja": "これを水の中に垂らせばよいのじゃな。\nどれ――",
+    "en": "Now I drop this into the water, yes? Let us see..."
+  },
+  {
+    "id": "section/914007/line/32/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/32/msg_text",
+    "ja": "おお、初めてにしちゃ\n堂に入った竿捌きだな",
+    "en": "Oh, you're handling that rod pretty well for your first time."
+  },
+  {
+    "id": "section/914007/line/33/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/33/msg_text",
+    "ja": "当然よ。この程度のこと、\n妾にとっては造作もない",
+    "en": "Naturally. This much is child's play to me."
+  },
+  {
+    "id": "section/914007/line/34/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/34/msg_text",
+    "ja": "ふん、投げたそばから、\nもう飢えた魚がかかったようじゃな",
+    "en": "Hmph. I've barely cast the line and already a hungry fish has bitten."
+  },
+  {
+    "id": "section/914007/line/35/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914007/line/35/msg_text",
+    "ja": "え、ホントかよ！？\n早すぎねーか？",
+    "en": "Huh, really?! That fast?"
+  },
+  {
+    "id": "section/914007/line/36/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/36/msg_text",
+    "ja": "雑魚といえども妾の美貌を前にすれば\n群がらずにはおられぬ……\nそれほど驚くようなことでもあるまい",
+    "en": "Even the smallest fry cannot help but flock to me when faced with such beauty. Is it so very surprising?"
+  },
+  {
+    "id": "section/914007/line/37/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/37/msg_text",
+    "ja": "さぁ、妾にいの一番で釣り上げられる\n栄誉に浴するのは、どんな雑魚じゃ？\n疾く顔を見せよ――",
+    "en": "Now, which lowly fish will have the honor of being the first I catch? Show yourself at once!"
+  },
+  {
+    "id": "section/914007/line/38/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/914007/line/38/msg_text",
+    "ja": "ギャオオオオオオオオオオオ\nス！",
+    "en": "GRAAAAAAAAARGH!"
+  },
+  {
+    "id": "section/914007/line/39/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914007/line/39/msg_text",
+    "ja": "うおおっ！？　でっけー水竜！\n初めて見た！",
+    "en": "Whoa?! That's a huge water dragon! Never seen one before!"
+  },
+  {
+    "id": "section/914007/line/4/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/4/msg_text",
+    "ja": "いやー……大瀑布の夏の日射しを\nちょっくら侮ってたわ。\nこりゃ完全に熱中症ってヤツだ",
+    "en": "Well... I underestimated the summer sun at the Great Waterfall a bit. Pretty sure I've got heatstroke."
+  },
+  {
+    "id": "section/914007/line/40/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/40/msg_text",
+    "ja": "さっすが姫さん、\n華麗な伏線回収だぜ",
+    "en": "That's my Princess. Way to pay off the setup."
+  },
+  {
+    "id": "section/914007/line/41/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/41/msg_text",
+    "ja": "なるほど伏線回収。つまりここは、\n餌たる貴様の出番ということじゃな？",
+    "en": "Pay off the setup, you say? Then this is where you come in as the bait."
+  },
+  {
+    "id": "section/914007/line/42/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/42/msg_text",
+    "ja": "よかろう。汚名返上の機会を与える\n妾の慈悲深さに感謝せよ",
+    "en": "Very well. Be grateful for my mercy in granting you a chance to redeem yourself."
+  },
+  {
+    "id": "section/914007/line/43/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/43/msg_text",
+    "ja": "え？　あ、ちょっと待って……！\nこれマジでそういう流れ？",
+    "en": "Huh? Oh, hold on...! Are we seriously going there?"
+  },
+  {
+    "id": "section/914007/line/44/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/914007/line/44/msg_text",
+    "ja": "――ギャオオオオオオオス！",
+    "en": "GRAAAAAARGH!"
+  },
+  {
+    "id": "section/914007/line/45/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/45/msg_text",
+    "ja": "うわああぁっ！　タンマタンマ！\nオレ食ってもうまくねぇから！\nホントに腹壊すから！？",
+    "en": "Aaaah! Time out! I don't taste good! I really will give you a stomachache!"
+  },
+  {
+    "id": "section/914007/line/46/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/46/msg_text",
+    "ja": "いや、おススメしねぇって。\nだから、あ、ああっ……！",
+    "en": "No, I seriously wouldn't recommend it. So, ah... Ahhh...!"
+  },
+  {
+    "id": "section/914007/line/47/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/47/msg_text",
+    "ja": "あああああーっ！！",
+    "en": "AAAAAAAH!!"
+  },
+  {
+    "id": "section/914007/line/48/msg_text",
+    "ja": "釣り上げられた水竜は、\nラインハルトが責任を持って宥め、\n水底に返したという――。",
+    "en": "They say Reinhard took responsibility for calming the water dragon and returning it to the deep."
+  },
+  {
+    "id": "section/914007/line/48547/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/48547/msg_text",
+    "ja": "あー……",
+    "en": "Ugh..."
+  },
+  {
+    "id": "section/914007/line/49/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/49/msg_text",
+    "ja": "うむ、それなりに楽しめた。\n釣りというのも悪くはないな",
+    "en": "Mm. That was reasonably diverting. Fishing isn't so bad."
+  },
+  {
+    "id": "section/914007/line/5/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/5/msg_text",
+    "ja": "まぁ、水は飲んだし、\n日陰で休んでりゃよくなると思うからよ、\nちょっと姫さんの相手頼まぁ……",
+    "en": "I drank some water. I figure I'll feel better if I rest in the shade. Can you keep the Princess company a little while?"
+  },
+  {
+    "id": "section/914007/line/6/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914007/line/6/msg_text",
+    "ja": "体調が悪ぃなら、\n兜は取った方がいいんじゃねーか？",
+    "en": "If you're feeling lousy, shouldn't you take that helmet off?"
+  },
+  {
+    "id": "section/914007/line/61499/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/61499/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/914007/line/66402/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914007/line/66402/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/914007/line/7/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/7/msg_text",
+    "ja": "いやぁ、こいつは外すわけにはいかねぇ。\n色々事情があってな",
+    "en": "Nah, this thing has to stay on. It's a long story."
+  },
+  {
+    "id": "section/914007/line/8/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914007/line/8/msg_text",
+    "ja": "傷痕だらけの二目と見られねぇ顔を晒して\nわざわざお嬢ちゃんに\nトラウマを植え付ける必要もねぇだろ",
+    "en": "No need to scar you for life by showing you a face this ugly and covered in scars, kid."
+  },
+  {
+    "id": "section/914007/line/9/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914007/line/9/msg_text",
+    "ja": "自分の醜い容貌をよく理解しておる",
+    "en": "At least you understand how ugly you are."
+  },
+  {
+    "id": "section/914007/name",
+    "ja": "幕間:プリシラ　陽光の幕間",
+    "en": "Priscilla Interlude · An Interlude in the Sun"
+  },
+  {
+    "id": "section/914007/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/914007/summary",
+    "ja": "幕間:プリシラ　陽光の幕間",
+    "en": "Priscilla Interlude · An Interlude in the Sun"
+  }
+]

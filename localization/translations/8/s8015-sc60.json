@@ -1,0 +1,1512 @@
+[
+  {
+    "id": "section/8015/line/1/msg_text",
+    "ja": "――少ない情報から塹壕の中で今後の方針を\n練ったスバルたち。夜が訪れ、頂上の砦を目\n指す……",
+    "en": "—With little to go on, Subaru and the others made a plan in the trench. When night fell, they made for the fortress on the summit…"
+  },
+  {
+    "id": "section/8015/line/10/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/10/msg_text",
+    "ja": "ま、魔法を使えば、なんとか……",
+    "en": "W-With magic, I could manage, somehow…"
+  },
+  {
+    "id": "section/8015/line/100/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/100/msg_text",
+    "ja": "「主人公」を殺めてしまった場合は、\nいったいどのようになるのでしょうか？",
+    "en": "I wonder what would happen if we killed the “Protagonist.”"
+  },
+  {
+    "id": "section/8015/line/101/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/101/msg_text",
+    "ja": "そのことも、パックたちから聞けてたら\nよかったんだけど……",
+    "en": "I wish we’d been able to ask Puck and Beatrice about that, too…"
+  },
+  {
+    "id": "section/8015/line/102/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/102/msg_text",
+    "ja": "まぁ、悔やんでもしょうがない。\nこの中にいる奴については、\nひとまず縛り上げて話し合いといきましょう",
+    "en": "Well, there’s no point wishing. Let’s tie up whoever’s inside and have a talk."
+  },
+  {
+    "id": "section/8015/line/103/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/103/msg_text",
+    "ja": "いきなり戦火に放り込まれた以上は、\nやむを得ませんな",
+    "en": "Given that we’ve been dropped in the middle of a war, I suppose it can’t be helped."
+  },
+  {
+    "id": "section/8015/line/104/msg_text",
+    "ja": "見張りを倒したときと同じように、\nヴィルヘルムが先陣を切って\n素早く指揮所に飛び込んだ。",
+    "en": "Just as he had with the guards, Wilhelm took the lead and rushed into the command post."
+  },
+  {
+    "id": "section/8015/line/105/msg_character",
+    "ja": "王国軍指揮官",
+    "en": "Royal Army Commander"
+  },
+  {
+    "id": "section/8015/line/105/msg_text",
+    "ja": "――な、何だ貴様はっ！？",
+    "en": "—Wh-Who are you?!"
+  },
+  {
+    "id": "section/8015/line/106/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/106/msg_text",
+    "ja": "――御免！",
+    "en": "—Forgive me!"
+  },
+  {
+    "id": "section/8015/line/107/msg_character",
+    "ja": "王国軍指揮官",
+    "en": "Royal Army Commander"
+  },
+  {
+    "id": "section/8015/line/107/msg_text",
+    "ja": "だ、だれ――ふごっ！",
+    "en": "S-Someone—mmph!"
+  },
+  {
+    "id": "section/8015/line/108/msg_text",
+    "ja": "助けを呼ぼうとした指揮官の口に、\n相手のマントを切り裂いて作った\n猿ぐつわを噛ませて声を封じる。",
+    "en": "The commander tried to call for help. Wilhelm cut a strip from the man’s cloak and gagged him with it."
+  },
+  {
+    "id": "section/8015/line/109/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/109/msg_text",
+    "ja": "静かに。我々は、\nあなたの命を取るつもりはありません",
+    "en": "Quiet. We’ve no intention of taking your life."
+  },
+  {
+    "id": "section/8015/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/11/msg_text",
+    "ja": "あ、ズルい！\nてか、『夢幻写本』の中でも\n魔法を使えるのかどうか聞いてなかったわ！",
+    "en": "Hey, that’s cheating! Come to think of it, I never asked whether magic even works inside the Dream Codex!"
+  },
+  {
+    "id": "section/8015/line/110/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/110/msg_text",
+    "ja": "――ひとまず、\n黙って聞いてくれ",
+    "en": "—Just listen for now."
+  },
+  {
+    "id": "section/8015/line/111/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/111/msg_text",
+    "ja": "俺たちは間違ってこの本の中に入っちまった\n女の子を探すためにここにきた",
+    "en": "We’re here looking for a girl who got pulled into this book by accident."
+  },
+  {
+    "id": "section/8015/line/112/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/112/msg_text",
+    "ja": "あんたらのやってることについて、\nとやかく言うつもりは今のところはない",
+    "en": "I’m not here to pass judgment on what you’re doing. For now, anyway."
+  },
+  {
+    "id": "section/8015/line/113/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/113/msg_text",
+    "ja": "ただ、そのレムって女の子を見付けて、\n外に帰りたい――それだけなんだ",
+    "en": "We just want to find the girl, Rem, and get back outside. That’s it."
+  },
+  {
+    "id": "section/8015/line/114/msg_text",
+    "ja": "指揮官は眉をひそめ、首を傾げる。",
+    "en": "The commander furrowed his brow and tilted his head."
+  },
+  {
+    "id": "section/8015/line/115/msg_text",
+    "ja": "あからさまに、スバルが何を言っているのか\n理解できないという態度だ。",
+    "en": "His expression made it abundantly clear he had no idea what Subaru was talking about."
+  },
+  {
+    "id": "section/8015/line/116/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/116/msg_text",
+    "ja": "じゃあ……『はい』なら一回、\n『いいえ』なら二回、頷いてくれ",
+    "en": "Okay… Nod once for “yes” and twice for “no.”"
+  },
+  {
+    "id": "section/8015/line/117/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/117/msg_text",
+    "ja": "メイド服――は着てないだろうから、\n青い髪の女の子を見た覚えはないか？",
+    "en": "Do you remember seeing a girl in a maid’s… well, she probably isn’t wearing it. A girl with blue hair?"
+  },
+  {
+    "id": "section/8015/line/118/msg_text",
+    "ja": "指揮官は、二回首を縦に振る。",
+    "en": "The commander nodded twice."
+  },
+  {
+    "id": "section/8015/line/119/msg_text",
+    "ja": "指揮官は再び、問いの意味が\nわからないと言いたげに首を傾げた。",
+    "en": "Again, he tilted his head as if to say he didn’t understand the question."
+  },
+  {
+    "id": "section/8015/line/12/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/12/msg_text",
+    "ja": "ええ、使えるみたい。\nこの世界にも微精霊がいるから、\nその子たちの力を借りられそう",
+    "en": "Yes, it seems to. There are lesser spirits in this world, so I think I can ask them for help."
+  },
+  {
+    "id": "section/8015/line/121/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/121/msg_text",
+    "ja": "――スバル、\nその人は違うんじゃないかしら",
+    "en": "—Subaru, I don’t think he’s the one."
+  },
+  {
+    "id": "section/8015/line/122/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/122/msg_text",
+    "ja": "俺も、そんな気がする。\nヴィルヘルムさんは――",
+    "en": "That’s what I’m thinking. Wilhelm, what do you—"
+  },
+  {
+    "id": "section/8015/line/123/msg_text",
+    "ja": "そこで、外から鐘の音が聞こえてきた。",
+    "en": "A bell rang outside."
+  },
+  {
+    "id": "section/8015/line/124/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/124/msg_text",
+    "ja": "――侵入者を知らせる音です",
+    "en": "—The alarm for intruders."
+  },
+  {
+    "id": "section/8015/line/125/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/125/msg_text",
+    "ja": "なっ！？\n俺たちのことが――",
+    "en": "What?! They know we’re—"
+  },
+  {
+    "id": "section/8015/line/126/msg_text",
+    "ja": "次の瞬間、スバルの視界は\n横殴りの暴風に破り裂かれた。",
+    "en": "An instant later a crosswise gale tore through Subaru’s field of vision."
+  },
+  {
+    "id": "section/8015/line/127/msg_text",
+    "ja": "完全に意識の外からもたらされた衝撃は\n一方的にスバルの体を嬲り、\n気がつけば彼は宙に浮いていた。",
+    "en": "The blow came from beyond anything he’d been watching for. It battered him helplessly, and the next thing he knew he was airborne."
+  },
+  {
+    "id": "section/8015/line/128/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/128/msg_text",
+    "ja": "――ガハッ！！",
+    "en": "—Gah!"
+  },
+  {
+    "id": "section/8015/line/129/msg_text",
+    "ja": "背中から全身を駆け巡る衝撃。\n自分が打ち据えられたのが壁なのか、\n地面なのかもわからない。",
+    "en": "The impact shot from his back through his whole body. He couldn’t tell whether he’d hit a wall or the ground."
+  },
+  {
+    "id": "section/8015/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/13/msg_text",
+    "ja": "そ、そうなのか。\nその微精霊も再現者扱いなのかな",
+    "en": "I-Is that so? Do lesser spirits count as recreations, too?"
+  },
+  {
+    "id": "section/8015/line/130/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/130/msg_text",
+    "ja": "え、エミリア――",
+    "en": "E-Emilia…"
+  },
+  {
+    "id": "section/8015/line/131/msg_text",
+    "ja": "エミリアの姿を探す。見つからない。",
+    "en": "He searched for Emilia. He couldn’t see her."
+  },
+  {
+    "id": "section/8015/line/132/msg_text",
+    "ja": "ヴィルヘルムはいた。無事だ。",
+    "en": "There was Wilhelm. He was safe."
+  },
+  {
+    "id": "section/8015/line/133/msg_text",
+    "ja": "王国軍の指揮官は首が変な方向に曲がって\nいて、白い光の粒となって爆ぜた。",
+    "en": "The Royal Army commander’s neck bent at a strange angle. He burst into motes of white light."
+  },
+  {
+    "id": "section/8015/line/134/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/134/msg_text",
+    "ja": "――エミリア！",
+    "en": "—Emilia!"
+  },
+  {
+    "id": "section/8015/line/135/msg_text",
+    "ja": "指揮所の天井がなくなっていて、\n夜空が見えた。",
+    "en": "The roof of the command post was gone. He could see the night sky."
+  },
+  {
+    "id": "section/8015/line/136/msg_text",
+    "ja": "なくなっているのは天井だけではない。\n強烈な一撃で、指揮所が半壊している。",
+    "en": "And it wasn’t just the roof. A single devastating blow had demolished half the building."
+  },
+  {
+    "id": "section/8015/line/137/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/137/msg_text",
+    "ja": "この技はまさか――タルコ？\n何故……！？",
+    "en": "That technique… Tarco? But why…?!"
+  },
+  {
+    "id": "section/8015/line/138/msg_text",
+    "ja": "――タルコ？",
+    "en": "—Tarco?"
+  },
+  {
+    "id": "section/8015/line/139/msg_text",
+    "ja": "濛々と立ち込める砂煙の奥に、\nスバルは巨大な影を見る。",
+    "en": "Through the billowing dust, Subaru made out a gigantic shape."
+  },
+  {
+    "id": "section/8015/line/14/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/14/msg_text",
+    "ja": "それは朗報です。しかし、この崖路は\n頂上から監視されているはずですので\nひと息で登る必要があります",
+    "en": "That is good news. But the path is likely watched from the summit, so we’ll have to go up in a single dash."
+  },
+  {
+    "id": "section/8015/line/140/msg_text",
+    "ja": "二本足で歩いてはいるが、\nあれは人間ではない。獣だ。",
+    "en": "It walked on two legs, but it wasn’t human. It was a beast."
+  },
+  {
+    "id": "section/8015/line/141/msg_text",
+    "ja": "異様に肥大化した上半身は熊か何かの\nようだが、顔の輪郭は犬を想起させた。",
+    "en": "Its grotesquely large upper body reminded him of a bear, but the shape of its face was more like a dog’s."
+  },
+  {
+    "id": "section/8015/line/142/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/142/msg_text",
+    "ja": "――スバル",
+    "en": "—Subaru."
+  },
+  {
+    "id": "section/8015/line/143/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/143/msg_text",
+    "ja": "――エミリア？",
+    "en": "—Emilia?"
+  },
+  {
+    "id": "section/8015/line/144/msg_text",
+    "ja": "声のした方に目をむけて、\nようやく最愛の少女を見付ける。",
+    "en": "He looked toward the voice and finally saw the girl he loved."
+  },
+  {
+    "id": "section/8015/line/145/msg_text",
+    "ja": "足を挫いたらしく座り込んだエミリア。\nその頭上には折れた天井の梁がぶら下がって\nいて、今まさに、落ちようとして――。",
+    "en": "Emilia sat on the ground, her ankle apparently twisted. A broken beam dangled over her head, about to fall."
+  },
+  {
+    "id": "section/8015/line/146/msg_text",
+    "ja": "――動け。",
+    "en": "—Move."
+  },
+  {
+    "id": "section/8015/line/147/msg_text",
+    "ja": "――今動かなければ、お前の足には\n金輪際動く価値はない。",
+    "en": "—If you don’t move now, your legs will never be worth moving again."
+  },
+  {
+    "id": "section/8015/line/148/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/148/msg_text",
+    "ja": "――エミリア！",
+    "en": "—Emilia!"
+  },
+  {
+    "id": "section/8015/line/149/msg_text",
+    "ja": "弾かれるように走り出したスバルの記憶は、\nそこから先は途切れ途切れだ。",
+    "en": "Subaru sprang into a run. His memories of what came next were in pieces."
+  },
+  {
+    "id": "section/8015/line/15/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/15/msg_text",
+    "ja": "故に、お二人とも私の背中に\n乗っていただくのがよろしいでしょう",
+    "en": "Therefore, I suggest you both get on my back."
+  },
+  {
+    "id": "section/8015/line/150/msg_text",
+    "ja": "エミリアを突き飛ばし、\n天井の梁を背中で受け止めた。",
+    "en": "He shoved Emilia clear and caught the falling beam with his back."
+  },
+  {
+    "id": "section/8015/line/151/msg_text",
+    "ja": "ちょうど折れて槍のごとく尖っていた\n梁の先は、狙い澄ましたかのごとく\nスバルの胸を貫く。",
+    "en": "The broken end, as sharp as a spear, pierced his chest as if someone had aimed it there."
+  },
+  {
+    "id": "section/8015/line/15170/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/15170/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8015/line/152/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/152/msg_text",
+    "ja": "――っぁあっっ！",
+    "en": "—Aagh!"
+  },
+  {
+    "id": "section/8015/line/153/msg_text",
+    "ja": "痛みはスバルの思考を真っ黒に塗り潰し、\n意識が飛びかける。",
+    "en": "Pain blotted out Subaru’s thoughts and almost took consciousness with them."
+  },
+  {
+    "id": "section/8015/line/154/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/154/msg_text",
+    "ja": "――スバル！",
+    "en": "—Subaru!"
+  },
+  {
+    "id": "section/8015/line/155/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/155/msg_text",
+    "ja": "――スバル殿！？",
+    "en": "—Master Subaru?!"
+  },
+  {
+    "id": "section/8015/line/156/msg_text",
+    "ja": "エミリアとヴィルヘルムの呼びかける声が\n聞こえて、わずかに、スバルの意識は\n繋ぎ止められる。",
+    "en": "He could hear Emilia and Wilhelm calling him. Their voices just barely kept him conscious."
+  },
+  {
+    "id": "section/8015/line/157/msg_text",
+    "ja": "しかし、体は動かない。\n顔を上げて、エミリアたちの顔を\n見ることは叶わない。",
+    "en": "His body wouldn’t move. He couldn’t raise his head to look at their faces."
+  },
+  {
+    "id": "section/8015/line/158/msg_text",
+    "ja": "真っ赤な血が、自分の命が、\n体の外に流れ出ていってること\nだけがはっきりとわかる。",
+    "en": "The only thing he knew for sure was that bright red blood was flowing out of him, taking his life with it."
+  },
+  {
+    "id": "section/8015/line/159/msg_text",
+    "ja": "肺が潰れて、息ができない。\n全神経が悲鳴を上げて、\n手足の先がガクガクと震えている。",
+    "en": "His lungs had collapsed. He couldn’t breathe. Every nerve screamed and his hands and feet shook."
+  },
+  {
+    "id": "section/8015/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/16/msg_text",
+    "ja": "『故に』から先が『剣鬼』基準！！",
+    "en": "That “therefore” is doing some heavy lifting, Sword Devil!!"
+  },
+  {
+    "id": "section/8015/line/160/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/160/msg_text",
+    "ja": "いやぁっ！\nスバル、スバルぅっ！",
+    "en": "No! Subaru, Subaruu!"
+  },
+  {
+    "id": "section/8015/line/161/msg_text",
+    "ja": "エミリアが治癒魔法をかけてくれているが、\nたぶん、もう間に合わない。",
+    "en": "Emilia was casting healing magic on him, but she was probably too late."
+  },
+  {
+    "id": "section/8015/line/162/msg_text",
+    "ja": "――地面に磔にされて、\n虫の標本みたいな、不格好な死に様だ。",
+    "en": "—Pinned to the ground like a bug in a collection. An ugly way to die."
+  },
+  {
+    "id": "section/8015/line/164/msg_text",
+    "ja": "――いや、\nこれまでの死に方よりはだいぶマシだ。",
+    "en": "—No. It’s a lot better than the ways I’ve died before."
+  },
+  {
+    "id": "section/8015/line/165/msg_text",
+    "ja": "頭の片隅で、\n誰かが話しているのが聞こえる。",
+    "en": "In a corner of his mind, he heard someone talking."
+  },
+  {
+    "id": "section/8015/line/166/msg_text",
+    "ja": "どちらもナツキ・スバルの声で\n会話をしている。",
+    "en": "Both voices in that conversation belonged to Subaru Natsuki."
+  },
+  {
+    "id": "section/8015/line/167/msg_text",
+    "ja": "――エミリアを庇って死んだんだ。\n今までを思えば、だいぶ価値がある",
+    "en": "—I died protecting Emilia. Compared to the other times, this one meant something."
+  },
+  {
+    "id": "section/8015/line/168/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/168/msg_text",
+    "ja": "ああ、そうかもな――",
+    "en": "Yeah. Maybe it did…"
+  },
+  {
+    "id": "section/8015/line/169/msg_text",
+    "ja": "ナツキ・スバルの意識は、\n今度こそ闇に落ちる。",
+    "en": "This time, Subaru Natsuki’s consciousness fell into darkness."
+  },
+  {
+    "id": "section/8015/line/17/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/17/msg_text",
+    "ja": "スバル、大声を出すと見張りの人に\n見つかっちゃうかもしれないわよ",
+    "en": "Subaru, if you shout, the guards might find us."
+  },
+  {
+    "id": "section/8015/line/171/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/171/msg_text",
+    "ja": "マジかよ……昔の王国軍って、\nかなりちゃらんぽらんしてたんだな",
+    "en": "Seriously… The old Royal Army was pretty damn sloppy."
+  },
+  {
+    "id": "section/8015/line/172/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/172/msg_text",
+    "ja": "スバル、違うんじゃないかしら。\nたぶんヴィルヘルムさんが言いたいのは――",
+    "en": "Subaru, I don’t think that’s it. I think what Wilhelm means is…"
+  },
+  {
+    "id": "section/8015/line/173/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/173/msg_text",
+    "ja": "――はい。私が伝え聞いた\nロボス高地の状況と酷似しています",
+    "en": "—Yes. It closely resembles what I was told of conditions in the Lobos Highlands."
+  },
+  {
+    "id": "section/8015/line/17477/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/17477/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8015/line/17625/msg_character",
+    "ja": "王国軍指揮官",
+    "en": "Royal Army Commander"
+  },
+  {
+    "id": "section/8015/line/17625/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8015/line/18/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/18/msg_text",
+    "ja": "エミリア様のおっしゃる通りです。\nこの辺りまで見張りはいないと思いますが、\n用心するに越したことはないでしょう",
+    "en": "Lady Emilia is right. I doubt the guards come this far down, but it pays to be careful."
+  },
+  {
+    "id": "section/8015/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/19/msg_text",
+    "ja": "わかりました……じゃあ、失礼します",
+    "en": "Understood… Here goes, then."
+  },
+  {
+    "id": "section/8015/line/2/msg_text",
+    "ja": "――ロボス高地北西の崖路・夜",
+    "en": "—Northwest cliff path, Lobos Highlands. Night."
+  },
+  {
+    "id": "section/8015/line/20/msg_text",
+    "ja": "スバルはヴィルヘルムの背中に乗り、次いで\nエミリアに手を差しのべて引っ張り上げる。",
+    "en": "Subaru climbed onto Wilhelm’s back, then took Emilia’s hand and pulled her up after him."
+  },
+  {
+    "id": "section/8015/line/22/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/22/msg_text",
+    "ja": "――ありがと。\nヴィルヘルムさん、大丈夫？",
+    "en": "—Thanks. Are you all right, Wilhelm?"
+  },
+  {
+    "id": "section/8015/line/23/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/23/msg_text",
+    "ja": "ええ、問題ありません。\n――それではいきます。\nしっかり掴まっていてください",
+    "en": "Yes, quite all right. —Off we go. Hold tight, please."
+  },
+  {
+    "id": "section/8015/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/24/msg_text",
+    "ja": "お、おぅ――おわぁぁぁっ！",
+    "en": "Y-Yeah—whoaaaa!"
+  },
+  {
+    "id": "section/8015/line/25/msg_text",
+    "ja": "夜陰に紛れて、一つになった三人の影が\n切り立った崖を登っていく。",
+    "en": "Under cover of darkness, the three silhouettes climbed the sheer cliff as one."
+  },
+  {
+    "id": "section/8015/line/26/msg_text",
+    "ja": "ヴィルヘルムの言っていた通り、\n頂上の砦の見張り櫓からは探照灯の光線が\n崖路を照らして侵入者を阻んでいた。",
+    "en": "Just as Wilhelm had said, a searchlight shone down from the fortress watchtower, sweeping the cliff path for intruders."
+  },
+  {
+    "id": "section/8015/line/27/msg_text",
+    "ja": "ヴィルヘルムはその光を難なくかいくぐり、\n砦の裏手で背負った二人を下ろした。",
+    "en": "Wilhelm slipped past the beam with ease and set them down behind the fortress."
+  },
+  {
+    "id": "section/8015/line/28/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/28/msg_text",
+    "ja": "すごい……本当にヴィルヘルムさんの\n言ってた通り、頂上の砦に\nどんぴしゃりで着いたわね",
+    "en": "Amazing… We made it smack-dab to the fortress on the summit, just like you said, Wilhelm."
+  },
+  {
+    "id": "section/8015/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/29/msg_text",
+    "ja": "どんぴしゃりって、きょうび聞かねぇな……",
+    "en": "You don’t hear “smack-dab” much these days…"
+  },
+  {
+    "id": "section/8015/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/3/msg_text",
+    "ja": "こ、ここを登るんですか……？",
+    "en": "W-We’re climbing this…?"
+  },
+  {
+    "id": "section/8015/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/30/msg_text",
+    "ja": "それより、エミリアたんも言ってたけど、\n地理の把握が完璧ですね",
+    "en": "Anyway, like Emilia-tan says, you know this place by heart."
+  },
+  {
+    "id": "section/8015/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/31/msg_text",
+    "ja": "もしかして、ヴィルヘルムさんも\nロボス高地で戦ってたりとかしたんですか？",
+    "en": "Did you fight in the Lobos Highlands, too, Wilhelm?"
+  },
+  {
+    "id": "section/8015/line/31580/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/31580/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8015/line/32/msg_text",
+    "ja": "スバルの問いかけに、ヴィルヘルムは\n一瞬躊躇うような表情を見せたあと、\n沈黙を守った。",
+    "en": "At Subaru’s question, hesitation passed over Wilhelm’s face. Then he remained silent."
+  },
+  {
+    "id": "section/8015/line/32113/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/32113/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8015/line/33/msg_text",
+    "ja": "何かがあったのは、間違いない。",
+    "en": "Something had happened. That much was clear."
+  },
+  {
+    "id": "section/8015/line/34/msg_text",
+    "ja": "しかし、そのことについて今\n尋ねるべきではないとスバルは判断する。",
+    "en": "But Subaru decided this wasn’t the time to ask."
+  },
+  {
+    "id": "section/8015/line/35/msg_text",
+    "ja": "脳裏に蘇ったのは、先刻\n塹壕の中で見た爆死死体である。",
+    "en": "His mind returned to the soldier he’d seen blown apart in the trench."
+  },
+  {
+    "id": "section/8015/line/36/msg_text",
+    "ja": "戦争中のことだ。言いづらいことの\n一つや二つ、あるに決まっている。",
+    "en": "It was a war. There were bound to be things Wilhelm found difficult to talk about."
+  },
+  {
+    "id": "section/8015/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/37/msg_text",
+    "ja": "すみません、ヴィルヘルムさん。\n今はこっちに集中します",
+    "en": "Sorry, Wilhelm. I’ll focus on what we’re doing now."
+  },
+  {
+    "id": "section/8015/line/37491/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/37491/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8015/line/38/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/38/msg_text",
+    "ja": "いえ、私の方こそ、\n申し訳ありませんでした",
+    "en": "Please, it’s I who should apologize."
+  },
+  {
+    "id": "section/8015/line/39/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/39/msg_text",
+    "ja": "こちらからいけば、見張りに見つからずに\n潜入できるはずです。慎重にいきましょう",
+    "en": "We should be able to get in this way without the guards seeing us. Let’s proceed with care."
+  },
+  {
+    "id": "section/8015/line/39708/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/39708/msg_text",
+    "ja": "――っ！",
+    "en": "—!"
+  },
+  {
+    "id": "section/8015/line/4/msg_text",
+    "ja": "日が沈み、夜の帳が下りだしたロボス高地。",
+    "en": "The sun had set, and night was falling over the Lobos Highlands."
+  },
+  {
+    "id": "section/8015/line/40/msg_text",
+    "ja": "ヴィルヘルムの指示で、\nスバルたちは見張りの死角から塀を越えて、\n頂上の砦の中に潜入を果たす――。",
+    "en": "Following Wilhelm, they crossed the wall out of the guards’ sight and entered the summit fortress."
+  },
+  {
+    "id": "section/8015/line/41/msg_text",
+    "ja": "――ロボス高地頂上の砦・夜",
+    "en": "—Summit fortress, Lobos Highlands. Night."
+  },
+  {
+    "id": "section/8015/line/42/msg_character",
+    "ja": "王国軍兵士",
+    "en": "Royal Army Soldier"
+  },
+  {
+    "id": "section/8015/line/42/msg_text",
+    "ja": "そいつ当たりだ！",
+    "en": "That’s the one!"
+  },
+  {
+    "id": "section/8015/line/43/msg_character",
+    "ja": "別の王国軍兵士",
+    "en": "Another Royal Army Soldier"
+  },
+  {
+    "id": "section/8015/line/43/msg_text",
+    "ja": "またお前の勝ちかよ！\nクソ、持ってけ！",
+    "en": "You win again?! Damn it. Here, take it!"
+  },
+  {
+    "id": "section/8015/line/43546/msg_character",
+    "ja": "王国軍指揮官",
+    "en": "Royal Army Commander"
+  },
+  {
+    "id": "section/8015/line/43546/msg_text",
+    "ja": "――？",
+    "en": "—?"
+  },
+  {
+    "id": "section/8015/line/44/msg_character",
+    "ja": "王国軍兵士",
+    "en": "Royal Army Soldier"
+  },
+  {
+    "id": "section/8015/line/44/msg_text",
+    "ja": "へへ、悪ぃな！\nんぐ、んぐ、んぐ……ああっー！",
+    "en": "Heh, better luck next time! Glug, glug, glug… Aaah!"
+  },
+  {
+    "id": "section/8015/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/45/msg_text",
+    "ja": "カードで遊んでる上に、\n酒まで飲んでやがる……",
+    "en": "They’re playing cards, and they’ve even got booze…"
+  },
+  {
+    "id": "section/8015/line/46/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/46/msg_text",
+    "ja": "う、煙草の臭いもすごいわね。\n目がしぱしぱしちゃう……",
+    "en": "Ugh, it reeks of tobacco, too. Makes my eyes sting…"
+  },
+  {
+    "id": "section/8015/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/47/msg_text",
+    "ja": "――ヴィルヘルムさん？",
+    "en": "—Wilhelm?"
+  },
+  {
+    "id": "section/8015/line/48/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/48/msg_text",
+    "ja": "ああ、すみません……\n少し、考え事をしていました",
+    "en": "Ah, forgive me. I was thinking about something."
+  },
+  {
+    "id": "section/8015/line/49/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/49/msg_text",
+    "ja": "この世界を作った《主人公》とは、\nいったいどんな人物なのだろうと……",
+    "en": "Wondering what kind of person the “Protagonist” who made this world could possibly be…"
+  },
+  {
+    "id": "section/8015/line/5/msg_text",
+    "ja": "ヴィルヘルムとスバルの読み通り、\n王国軍と亜人連合の戦闘はいったん休止し、\nロボス高地は静寂に包まれた。",
+    "en": "Just as Wilhelm and Subaru expected, the fighting between the Royal Army and the Demi-Human Alliance stopped for the time being. The highlands fell silent."
+  },
+  {
+    "id": "section/8015/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/50/msg_text",
+    "ja": "それって、つまり――",
+    "en": "By that, you mean…"
+  },
+  {
+    "id": "section/8015/line/50/option/0/msg_quote",
+    "ja": "この光景が、\n事実に即してるってことですか?",
+    "en": "You mean this is how it really was?"
+  },
+  {
+    "id": "section/8015/line/50/option/0/msg_quote_subject",
+    "ja": "合ってる？",
+    "en": "Ask if it’s accurate"
+  },
+  {
+    "id": "section/8015/line/50/option/1/msg_quote",
+    "ja": "こんな光景は、\n間違ってるって事ですか？",
+    "en": "You mean it shouldn’t look like this?"
+  },
+  {
+    "id": "section/8015/line/50/option/1/msg_quote_subject",
+    "ja": "間違ってる？",
+    "en": "Ask if it’s wrong"
+  },
+  {
+    "id": "section/8015/line/51/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/51/msg_text",
+    "ja": "――はい。私が伝え聞いた\nロボス高地の状況と酷似しています",
+    "en": "—Yes. It closely resembles what I was told of conditions in the Lobos Highlands."
+  },
+  {
+    "id": "section/8015/line/52/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/52/msg_text",
+    "ja": "亜人戦争時代の王国軍って、今に比べると\nずいぶんだらしなかったのね",
+    "en": "It seems the Royal Army during the Demi-Human War was quite a bit less disciplined than it is now."
+  },
+  {
+    "id": "section/8015/line/53/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/53/msg_text",
+    "ja": "戦友たちの名誉のためにも、\nこのような状況は\n当時でも珍しかったと釈明させてください",
+    "en": "For the honor of my comrades, allow me to say this was unusual even at the time."
+  },
+  {
+    "id": "section/8015/line/54/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/54/msg_text",
+    "ja": "ロボス高地は、特殊な戦場なのです",
+    "en": "The Lobos Highlands were an unusual battlefield."
+  },
+  {
+    "id": "section/8015/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/55/msg_text",
+    "ja": "――特殊？\nこの頂上を取り合って、何度も激しい戦いが\nくり返されてたって話ですか",
+    "en": "—Unusual? You mean how they kept fighting these fierce battles for the summit?"
+  },
+  {
+    "id": "section/8015/line/56/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/56/msg_text",
+    "ja": "ええ。攻めるに易く、守るに難いこの砦は\nあの行軍度合からすると、おそらく\n明後日には亜人連合の手に落ちるでしょう",
+    "en": "Yes. This fortress is easy to take and hard to hold. At the rate they’re advancing, I expect it to fall to the Demi-Human Alliance the day after tomorrow."
+  },
+  {
+    "id": "section/8015/line/57/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/57/msg_text",
+    "ja": "そうすると、王国軍の兵士は\nこの拠点を逃げ延び、部隊を再編して\n頂上を奪還するために猛火にさらされます",
+    "en": "The Royal Army soldiers who escape will regroup, then face heavy fire themselves in an attempt to retake the summit."
+  },
+  {
+    "id": "section/8015/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/58/msg_text",
+    "ja": "取っては取られ、\n取られては取り返すをくり返す……",
+    "en": "They take it, they lose it, and then they take it back again…"
+  },
+  {
+    "id": "section/8015/line/59/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/59/msg_text",
+    "ja": "いつ終わるともわからない、ただこの地の\n膠着状態を長引かせるためだけの戦い……",
+    "en": "A battle that could go on without end, serving only to prolong the stalemate here…"
+  },
+  {
+    "id": "section/8015/line/6/msg_text",
+    "ja": "昼間の打ち合わせ通り王国軍に潜入するべく\n頂上の砦を目指すスバルたちは、\nロボス高地西端の崖路にいた。",
+    "en": "As planned that afternoon, they made for the summit fortress to infiltrate the Royal Army. Now they stood at the cliff on the western edge of the highlands."
+  },
+  {
+    "id": "section/8015/line/60/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/60/msg_text",
+    "ja": "……ひどい",
+    "en": "…That’s awful."
+  },
+  {
+    "id": "section/8015/line/61/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/61/msg_text",
+    "ja": "昼間の戦闘が激しければ激しいほど\n兵士たちの感覚は麻痺し、惰性の戦場として\nいたずらに犠牲者が増えていった――",
+    "en": "The fiercer the fighting by day, the more numb the soldiers grew. The battle ground on by sheer inertia, and more lives were needlessly lost."
+  },
+  {
+    "id": "section/8015/line/62/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/62/msg_text",
+    "ja": "ロボス高地とは、そういう場所なのです",
+    "en": "That’s what the Lobos Highlands were like."
+  },
+  {
+    "id": "section/8015/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/63/msg_text",
+    "ja": "そんなのって、上の連中が責任持って\nどうにかするもんじゃねぇのかよ……",
+    "en": "Isn’t that the sort of thing the people in charge have a responsibility to put a stop to?"
+  },
+  {
+    "id": "section/8015/line/64/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/64/msg_text",
+    "ja": "だから――",
+    "en": "That’s why…"
+  },
+  {
+    "id": "section/8015/line/65/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/65/msg_text",
+    "ja": "だからマダラ中隊みたいな。\nきっと王国軍の中でも\n肩身の狭い人たちが送り込まれたのね……",
+    "en": "That’s why they sent people who didn’t belong in the Royal Army, people like Madara Company. They sent them here…"
+  },
+  {
+    "id": "section/8015/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/66/msg_text",
+    "ja": "なんだよそれ……！\nあんまりにもほどがあるじゃねぇか……",
+    "en": "What the hell…! How could anyone do that?"
+  },
+  {
+    "id": "section/8015/line/67/msg_text",
+    "ja": "永遠に戦いをくり返す――。",
+    "en": "Fighting the same battle forever…"
+  },
+  {
+    "id": "section/8015/line/68/msg_text",
+    "ja": "昼間簡単に口した言葉の意味を、\nまるで理解していなかったのだと\nスバルは思い知った。",
+    "en": "Subaru realized he hadn’t understood a thing about the words he’d tossed out so easily that afternoon."
+  },
+  {
+    "id": "section/8015/line/68842/msg_character",
+    "ja": "王国軍指揮官",
+    "en": "Royal Army Commander"
+  },
+  {
+    "id": "section/8015/line/68842/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8015/line/69/msg_text",
+    "ja": "繰り返す戦いの中で磨り減らされる精神。\n消耗される兵士たちの命。",
+    "en": "The repeated battles wore away at people’s minds and used up soldiers’ lives."
+  },
+  {
+    "id": "section/8015/line/7/msg_text",
+    "ja": "ただし、それは本当に断崖絶壁。\n登ろうなどと、正気の沙汰ではない。",
+    "en": "The cliff face was sheer. No one in their right mind would climb it."
+  },
+  {
+    "id": "section/8015/line/70/msg_text",
+    "ja": "たとえ彼らが再現者であったとしても\nこんなものをわざわざ生み出した\n《主人公》の気が知れない。",
+    "en": "Recreations or otherwise, he couldn’t fathom why the “Protagonist” would go out of their way to make this."
+  },
+  {
+    "id": "section/8015/line/71/msg_text",
+    "ja": "会ったら、その理由を\n問いたださずにはいられないだろう。",
+    "en": "If he met them, he wouldn’t be able to hold back from demanding an answer."
+  },
+  {
+    "id": "section/8015/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/72/msg_text",
+    "ja": "これは過去に起きたことで、\n今さら俺たちにどうにかできることじゃ\nないんだよな……",
+    "en": "It happened in the past. There’s nothing we can do about it now, is there?"
+  },
+  {
+    "id": "section/8015/line/73/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/73/msg_text",
+    "ja": "この世界が夢でも、夢を見ている《主人公》\nなる者がいることと、それに囚われて\nしまったレム殿がいることは現実です",
+    "en": "This world may be a dream, but the dreamer called the “Protagonist” is real, and so is Rem, who’s trapped inside."
+  },
+  {
+    "id": "section/8015/line/74/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/74/msg_text",
+    "ja": "我々は、今できる\n最善を尽くしましょう",
+    "en": "Let us do the best we can with what we have now."
+  },
+  {
+    "id": "section/8015/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/75/msg_text",
+    "ja": "はい……予定通り、ここの一番偉い奴に\n会いにいくとしようぜ",
+    "en": "Yes… Let’s go meet whoever’s in charge here, as planned."
+  },
+  {
+    "id": "section/8015/line/76/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/76/msg_text",
+    "ja": "あそこが、この砦の指揮所です",
+    "en": "That is the fortress command post."
+  },
+  {
+    "id": "section/8015/line/77/msg_text",
+    "ja": "建物の陰から建物の陰へと移動して、\n三人は一際大きな木造の建物を\n視界に収める。",
+    "en": "Keeping in the shadows of one building after another, the three came in sight of a particularly large wooden structure."
+  },
+  {
+    "id": "section/8015/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/78/msg_text",
+    "ja": "なんか、全体的にぼろっちぃですね……",
+    "en": "The whole thing looks pretty ramshackle…"
+  },
+  {
+    "id": "section/8015/line/79/msg_text",
+    "ja": "装飾性は一切なく、突貫工事で\nひとまず丸太を並べて囲いましたと\n言わんばかりの急拵えの建物だ。",
+    "en": "It had no ornament of any kind. It looked like someone had thrown up walls of logs as fast as they could and called it done."
+  },
+  {
+    "id": "section/8015/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/8/msg_text",
+    "ja": "いや、無理無理無理！\n無理ですって！　朝までかかっても\nたぶん半分もいけませんよ！",
+    "en": "No, no, no! No way! I wouldn’t even get halfway by morning!"
+  },
+  {
+    "id": "section/8015/line/80/msg_text",
+    "ja": "一応王国軍の旗が立ってはいるが、\nあれならばアーラム村のムラオサの家の方が\nよほど豪華である。",
+    "en": "A Royal Army flag stood over it, but Muraosa’s house in Arlam Village looked grand by comparison."
+  },
+  {
+    "id": "section/8015/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/81/msg_text",
+    "ja": "あっちの方にある建物の方が\nまだしもしっかりしてそうだけど……",
+    "en": "That building over there looks a bit more solid, at least…"
+  },
+  {
+    "id": "section/8015/line/81115/msg_character",
+    "ja": "王国軍番兵",
+    "en": "Royal Army Sentry"
+  },
+  {
+    "id": "section/8015/line/81115/msg_text",
+    "ja": "――っ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/8015/line/82/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/82/msg_text",
+    "ja": "おそらく、指揮所は度重なる戦いで\n何度も破壊されているのでしょう",
+    "en": "I imagine the command post has been destroyed time and again in the fighting."
+  },
+  {
+    "id": "section/8015/line/82016/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/82016/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8015/line/83/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/83/msg_text",
+    "ja": "あちらの倉庫や兵舎を傷つけてしまったら\nあとで自分たちが使うときに困るから、\n被害が及んでいないのではないかと",
+    "en": "Those are the stores and barracks. Damaging them would make it harder for either side to use them later, which is probably why they’re intact."
+  },
+  {
+    "id": "section/8015/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/84/msg_text",
+    "ja": "惰性の戦場、か……",
+    "en": "A battle that grinds on by inertia, huh…"
+  },
+  {
+    "id": "section/8015/line/84187/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/84187/msg_text",
+    "ja": "――っ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/8015/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/85/msg_text",
+    "ja": "ヴィルヘルムさんが夜になったら戦闘が\n止まるって言ったとき、奇襲の可能性も\nあるんじゃないかなって思いましたけど",
+    "en": "When you said the fighting would stop at night, I thought one side might still try a surprise attack."
+  },
+  {
+    "id": "section/8015/line/85305/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/85305/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/8015/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/86/msg_text",
+    "ja": "なんか腑に落ちました。阿吽の呼吸って\nいうか、ダンスでも踊ってるみたいだ",
+    "en": "Now I get it. They know each other’s moves. It’s almost as if they’re dancing."
+  },
+  {
+    "id": "section/8015/line/87/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/87/msg_text",
+    "ja": "夜に少数であそこを襲うのが、\nこの戦いを止める最も効率のいい方法です",
+    "en": "A small force attacking that building at night would be the quickest way to end this battle."
+  },
+  {
+    "id": "section/8015/line/88/msg_text",
+    "ja": "短い沈黙を挟んで答えたヴィルヘルムに\nスバルは鬼気迫るものを感じた。",
+    "en": "Wilhelm paused before he answered. Subaru sensed a frightening intensity in him."
+  },
+  {
+    "id": "section/8015/line/89/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/8015/line/89/msg_text",
+    "ja": "――ヴィルヘルムさんは、\nロボス高地の戦いを止めようとしていたの？",
+    "en": "—Were you trying to stop the battle for the Lobos Highlands, Wilhelm?"
+  },
+  {
+    "id": "section/8015/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/9/msg_text",
+    "ja": "エミリアたんも\nさすがに厳しいでしょ！？",
+    "en": "Even you’d have a hard time with this, Emilia-tan, right?!"
+  },
+  {
+    "id": "section/8015/line/90/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/90/msg_text",
+    "ja": "――過去のことです。\n気付いたときには、何もかもが遅かった",
+    "en": "—It’s in the past. By the time I realized, it was too late for anything."
+  },
+  {
+    "id": "section/8015/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/91/msg_text",
+    "ja": "ヴィルヘルムさん……？",
+    "en": "Wilhelm…?"
+  },
+  {
+    "id": "section/8015/line/92/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/92/msg_text",
+    "ja": "――いきます。合図を出しましたら、\nお二人はあとに続いてください",
+    "en": "—I’m going. When I signal, please follow me."
+  },
+  {
+    "id": "section/8015/line/93/msg_text",
+    "ja": "腰に差した剣の柄に手を添えながら、\nヴィルヘルムが駆け出す。",
+    "en": "Wilhelm took off, his hand on the hilt of the sword at his waist."
+  },
+  {
+    "id": "section/8015/line/94/msg_text",
+    "ja": "指揮所の入り口の前には二人の見張りがおり\n彼らはさすがに緊張感を持って\n任務に就いていた。",
+    "en": "Two guards were posted at the entrance to the command post. These soldiers, at least, were alert."
+  },
+  {
+    "id": "section/8015/line/95/msg_text",
+    "ja": "しかし――。",
+    "en": "And yet…"
+  },
+  {
+    "id": "section/8015/line/96/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8015/line/96/msg_text",
+    "ja": "――しいっ！",
+    "en": "—Hssh!"
+  },
+  {
+    "id": "section/8015/line/97/msg_text",
+    "ja": "ヴィルヘルムの神速の剣は、\n彼らが反応する暇も与えずに\n意識のみを刈り取った。",
+    "en": "Wilhelm struck with such speed that they lost consciousness before they could react."
+  },
+  {
+    "id": "section/8015/line/98/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/98/msg_text",
+    "ja": "――意識を失ってるだけじゃ消えないか。\n消えてくれたら、再現者ってことで\nいろいろ捗るんだけどな",
+    "en": "—They don’t disappear just from being knocked out. It’d make things a lot easier if we could tell they were recreations that way."
+  },
+  {
+    "id": "section/8015/line/99/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/8015/line/99/msg_text",
+    "ja": "今のとこ、死んだら消えるのが再現者……\nって情報しかないからシビアだぜ",
+    "en": "All we know so far is that recreations disappear when they die. That puts us in a tight spot."
+  },
+  {
+    "id": "section/8015/scene/60/name",
+    "ja": "頂上の砦[♪]",
+    "en": "The Fortress on the Summit[♪]"
+  },
+  {
+    "id": "section/8015/scene/60/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

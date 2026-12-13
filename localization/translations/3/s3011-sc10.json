@@ -1,0 +1,967 @@
+[
+  {
+    "id": "section/3011/line/1/msg_text",
+    "ja": "これはナツキ・スバルの『可能性の記憶』。\nあり得たかもしれない可能性の物語……",
+    "en": "This is a “Memory of Possibility” for Subaru Natsuki. A story of what might have been…"
+  },
+  {
+    "id": "section/3011/line/10/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3011/line/10/msg_text",
+    "ja": "パックはどうだった？",
+    "en": "What did you think, Puck?"
+  },
+  {
+    "id": "section/3011/line/11/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/3011/line/11/msg_text",
+    "ja": "んー、たった一度パンを盗んだ罪で、\n追われ続ける主人公の心情を、\nあの俳優はまだ捉えきれてなかったね",
+    "en": "Hmm. The lead spends his life on the run for stealing bread just once. I don’t think the actor quite captured how that felt."
+  },
+  {
+    "id": "section/3011/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/12/msg_text",
+    "ja": "さすがはパックさん、\n辛口な批評をしますなぁ",
+    "en": "Leave it to you to write a scathing review, Puck."
+  },
+  {
+    "id": "section/3011/line/13/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/3011/line/13/msg_text",
+    "ja": "まぁ、ボクぐらい人生経験豊富だと、\n色々と見えてくるものがあるんだよ。\n……ふわーぁ",
+    "en": "Well, when you’ve lived as long as I have, there’s a lot you start to notice. …Yaaawn."
+  },
+  {
+    "id": "section/3011/line/14/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/3011/line/14/msg_text",
+    "ja": "ん……ちょっと眠くなってきちゃった……",
+    "en": "Hmm… I’m getting a little sleepy…"
+  },
+  {
+    "id": "section/3011/line/15/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3011/line/15/msg_text",
+    "ja": "もう遅いもんね。そろそろ、\n部屋に戻って休みましょうか",
+    "en": "It is late, isn’t it? Shall we go back to our rooms and get some rest?"
+  },
+  {
+    "id": "section/3011/line/16/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/3011/line/16/msg_text",
+    "ja": "そうだね……おやすみぃ〜",
+    "en": "Good idea… Good niiight…"
+  },
+  {
+    "id": "section/3011/line/17/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3011/line/17/msg_text",
+    "ja": "スバルくん、レムはすぐ隣の部屋ですので、\n何かあったらすぐに声をかけてくださいね",
+    "en": "My room is right next to yours, Subaru. Please call me right away if anything comes up."
+  },
+  {
+    "id": "section/3011/line/18/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3011/line/18/msg_text",
+    "ja": "おやすみなさい、スバル。\n今夜はいい夢を見てね",
+    "en": "Good night, Subaru. Sweet dreams."
+  },
+  {
+    "id": "section/3011/line/19/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3011/line/19/msg_text",
+    "ja": "おやすみなさい、スバルくん",
+    "en": "Good night, Subaru."
+  },
+  {
+    "id": "section/3011/line/2/msg_text",
+    "ja": "――有名な劇団の興行を目当てに王都へきた\nスバル、エミリア、レム。観劇を満喫した三\n人は、王都の宿に泊まることになり……",
+    "en": "Subaru, Emilia, and Rem come to the Royal Capital to see a celebrated troupe perform. After enjoying the play, they spend the night at an inn…"
+  },
+  {
+    "id": "section/3011/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/20/msg_text",
+    "ja": "おう、おやすみ。\nエミリアたん、レム",
+    "en": "Yeah, night. Emilia-tan, Rem."
+  },
+  {
+    "id": "section/3011/line/209/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/209/msg_text",
+    "ja": "血液の凝固具合から\n死亡推定時刻を割り出す……！",
+    "en": "We determine the time of death by how far the blood’s clotted…!"
+  },
+  {
+    "id": "section/3011/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/21/msg_text",
+    "ja": "はー……楽しかったなー……",
+    "en": "Ahh… That was fun…"
+  },
+  {
+    "id": "section/3011/line/210/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/210/msg_text",
+    "ja": "な、なんか賢そうなこと言い出した！\nそんなことできるんですか！？",
+    "en": "Th-that actually sounds clever! Can you do that?!"
+  },
+  {
+    "id": "section/3011/line/211/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/211/msg_text",
+    "ja": "悪い、無理だ。\n俺も動揺が激しい……",
+    "en": "Sorry, no. I’m freaking out too much…"
+  },
+  {
+    "id": "section/3011/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/22/msg_text",
+    "ja": "劇を見てるときのエミリアたんの\n超ラブリーな横顔を堪能できて、\n今夜はいい夢が見られそう……",
+    "en": "I got to admire Emilia-tan’s super-lovely profile all through the play. I’m definitely having sweet dreams tonight…"
+  },
+  {
+    "id": "section/3011/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/23/msg_text",
+    "ja": "……って、これだと俺も、\nレムのことを言えた義理じゃねぇな……",
+    "en": "…And here I was telling Rem to watch the play…"
+  },
+  {
+    "id": "section/3011/line/23309/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/23309/msg_text",
+    "ja": "――――。",
+    "en": "——."
+  },
+  {
+    "id": "section/3011/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/24/msg_text",
+    "ja": "つか、待て待てナツキ・スバル！\nおやすみ〜、って別れたけど、\nまだ宵の口じゃねぇか！",
+    "en": "Wait a second, Subaru Natsuki! You said good night, but the night’s still young!"
+  },
+  {
+    "id": "section/3011/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/25/msg_text",
+    "ja": "ここでこのまま何事もなく朝を迎えて、\n明日の昼には屋敷に帰っていつもの、\n日常がまた始まる……それでいいのか？",
+    "en": "Am I really gonna sit here till morning, go back to the manor at noon, and let everything go straight back to normal?"
+  },
+  {
+    "id": "section/3011/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/26/msg_text",
+    "ja": "せっかくのお出かけだってのに\n俺とエミリアたんとの関係は、\n一歩どころか半歩も縮まってねぇぞ！",
+    "en": "We finally got out together, and Emilia-tan and I are no closer than before. Not by a step, not even by half a step!"
+  },
+  {
+    "id": "section/3011/line/26361/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/26361/msg_text",
+    "ja": "――――。",
+    "en": "——."
+  },
+  {
+    "id": "section/3011/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/27/msg_text",
+    "ja": "駄目でもともと当たって砕けろ。\nここはエミリアたんを夜の街に誘って、\nみるべきだ",
+    "en": "Nothing to lose. I should ask Emilia-tan out for a night on the town and take my chances."
+  },
+  {
+    "id": "section/3011/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/28/msg_text",
+    "ja": "とはいえ、どう誘ったものか",
+    "en": "But how do I ask?"
+  },
+  {
+    "id": "section/3011/line/28/option/0/msg_quote",
+    "ja": "うぇーい、エミリアたーん！\n俺と夜の街をテンアゲで堪能しようじゃーん",
+    "en": "Heeey, Emilia-taaan! Wanna hit the town with me and have an awesome night?"
+  },
+  {
+    "id": "section/3011/line/28/option/0/msg_quote_subject",
+    "ja": "軽いノリで",
+    "en": "Keep it casual"
+  },
+  {
+    "id": "section/3011/line/28/option/1/msg_quote",
+    "ja": "エミリア様、私に夜の街をエスコートさせて\nいただけませんか……まぁ如何なる夜景も\nあなたの美しさには比ぶべくもなく……",
+    "en": "Lady Emilia, might I escort you on a moonlit stroll? Though no view this city offers could possibly rival your beauty…"
+  },
+  {
+    "id": "section/3011/line/28/option/1/msg_quote_subject",
+    "ja": "キザなノリで",
+    "en": "Lay on the charm"
+  },
+  {
+    "id": "section/3011/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/29/msg_text",
+    "ja": "いやいや、軽すぎるだろ、これじゃあ！\nぽかんとする顔が瞼に浮かぶわ！\nんでその顔も超可愛いのな！",
+    "en": "No, no, way too casual! I can already picture her staring at me blankly! And wow, does she look cute doing it!"
+  },
+  {
+    "id": "section/3011/line/3/msg_text",
+    "ja": "――王都の宿・夜",
+    "en": "—An inn in the Royal Capital, night"
+  },
+  {
+    "id": "section/3011/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/30/msg_text",
+    "ja": "うーん……",
+    "en": "Hmm…"
+  },
+  {
+    "id": "section/3011/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/31/msg_text",
+    "ja": "誰だよ！\nキャラが違いすぎるだろ、これ！",
+    "en": "Who even talks like that?! That sounds nothing like me!"
+  },
+  {
+    "id": "section/3011/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/32/msg_text",
+    "ja": "うーん……",
+    "en": "Hmm…"
+  },
+  {
+    "id": "section/3011/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/33/msg_text",
+    "ja": "って、悩んでても始まらねぇな。\n腹を決めろ、俺！",
+    "en": "Ugh, I’m getting nowhere just thinking about it. Get a grip, Subaru!"
+  },
+  {
+    "id": "section/3011/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/34/msg_text",
+    "ja": "さりげなく、ちょっと小腹が空いたから\n「一緒に出店にでもいかない？」\nとか、そんなノリで――",
+    "en": "Keep it casual. I’m a little hungry, so maybe, “Want to check out the food stalls with me?” Something like that—"
+  },
+  {
+    "id": "section/3011/line/35/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/3011/line/35/msg_text",
+    "ja": "――もし、ナツキ・スバル様ですか？",
+    "en": "—Excuse me, are you Mr. Subaru Natsuki?"
+  },
+  {
+    "id": "section/3011/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/36/msg_text",
+    "ja": "ん？　衛兵さん？\n俺は確かにナツキ・スバルだけども……",
+    "en": "Hm? A guard? Yeah, I’m Subaru Natsuki…"
+  },
+  {
+    "id": "section/3011/line/37/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/3011/line/37/msg_text",
+    "ja": "お会いできてよかった。\n少しお時間いただけませんか？",
+    "en": "I’m glad I found you. May I have a moment of your time?"
+  },
+  {
+    "id": "section/3011/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/38/msg_text",
+    "ja": "はい？",
+    "en": "Yes?"
+  },
+  {
+    "id": "section/3011/line/39/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/3011/line/39/msg_text",
+    "ja": "どうしても、ナツキ・スバル様に\nお会いしたいという方がいらっしゃい\nまして、ご同行願えませんでしょうか？",
+    "en": "Someone is very keen to meet you, Mr. Natsuki. Would you mind coming with me?"
+  },
+  {
+    "id": "section/3011/line/4/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3011/line/4/msg_text",
+    "ja": "――すごーく素敵な劇だったわね",
+    "en": "That was a reeeally wonderful play, wasn’t it?"
+  },
+  {
+    "id": "section/3011/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/40/msg_text",
+    "ja": "俺を呼んでるって……？\nいったい、どんな用件で？",
+    "en": "Someone wants to see me…? What for?"
+  },
+  {
+    "id": "section/3011/line/41/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/3011/line/41/msg_text",
+    "ja": "王選と関係のあることと、\nそうお伝えするよう聞いております",
+    "en": "I was told to tell you it concerns the Royal Selection."
+  },
+  {
+    "id": "section/3011/line/42/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/3011/line/42/msg_text",
+    "ja": "ご同行いただけますか？",
+    "en": "Will you come with me?"
+  },
+  {
+    "id": "section/3011/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/43/msg_text",
+    "ja": "……エミリアたんとのデートはお預けか。\nわかった、連れてってくれ",
+    "en": "…Guess my date with Emilia-tan will have to wait. All right. Lead the way."
+  },
+  {
+    "id": "section/3011/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/44/msg_text",
+    "ja": "エミリアたんの役に立てるんなら、\nたとえ火の中水の中、だ",
+    "en": "If it’ll help Emilia-tan, I’ll go through fire and water."
+  },
+  {
+    "id": "section/3011/line/45/msg_text",
+    "ja": "――王都の路地裏・夜",
+    "en": "—A back alley in the Royal Capital, night"
+  },
+  {
+    "id": "section/3011/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/46/msg_text",
+    "ja": "いや、たとえ\n火の中水の中とは言ったんだけど……",
+    "en": "I know I said through fire and water, but…"
+  },
+  {
+    "id": "section/3011/line/47/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/3011/line/47/msg_text",
+    "ja": "こちら、この先です",
+    "en": "It’s just up ahead, sir."
+  },
+  {
+    "id": "section/3011/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/48/msg_text",
+    "ja": "これはさすがに予想外",
+    "en": "I really wasn’t expecting this."
+  },
+  {
+    "id": "section/3011/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/49/msg_text",
+    "ja": "何の変哲もないっつーか、\n路地裏でしかないんだけど、\nどんな奴が俺に密談を持ちかけてきたんだ？",
+    "en": "It’s a back alley. Nothing special about it at all. What kind of person picked this place for a private chat?"
+  },
+  {
+    "id": "section/3011/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/5/msg_text",
+    "ja": "ああ、特に最後のところな！",
+    "en": "Yeah, especially the ending!"
+  },
+  {
+    "id": "section/3011/line/50/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/3011/line/50/msg_text",
+    "ja": "申し訳ありません。\n私はあくまで、こちらへお連れするように\n指示された立場ですので……",
+    "en": "My apologies. My instructions were simply to bring you here, sir."
+  },
+  {
+    "id": "section/3011/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/51/msg_text",
+    "ja": "うーん、頼りにならない。\nこれはちょっと早まったか――、",
+    "en": "Hmm. You’re no help. Maybe I was a little too quick to—"
+  },
+  {
+    "id": "section/3011/line/52/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/3011/line/52/msg_text",
+    "ja": "う、うわぁぁーっ！？",
+    "en": "W-waaah?!"
+  },
+  {
+    "id": "section/3011/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/53/msg_text",
+    "ja": "な……っ！？\n今のって、悲鳴か！？",
+    "en": "Wh—?! Was that a scream?!"
+  },
+  {
+    "id": "section/3011/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/54/msg_text",
+    "ja": "ますますヤバい感じになったが……\nええい、クソ！　衛兵さん！",
+    "en": "This is getting worse by the second… Ah, damn it! Hey, guard!"
+  },
+  {
+    "id": "section/3011/line/55/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/3011/line/55/msg_text",
+    "ja": "は。",
+    "en": "Sir?"
+  },
+  {
+    "id": "section/3011/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/56/msg_text",
+    "ja": "あんたは人を呼んできてくれ！\n俺が見てくる！",
+    "en": "Go get help! I’ll see what happened!"
+  },
+  {
+    "id": "section/3011/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/57/msg_text",
+    "ja": "悲鳴がしたのはこっちだったが……",
+    "en": "The scream came from this way…"
+  },
+  {
+    "id": "section/3011/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/58/msg_text",
+    "ja": "どうした！？　何があった！？",
+    "en": "What’s wrong?! What happened?!"
+  },
+  {
+    "id": "section/3011/line/59/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/59/msg_text",
+    "ja": "――っ！　ま、待ってください！\nこれは、僕じゃない！　僕じゃありません！\n怪しい現場なのはわかりますが……",
+    "en": "—! W-wait! It wasn’t me! I didn’t do it! I know how this looks…"
+  },
+  {
+    "id": "section/3011/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/6/msg_text",
+    "ja": "最後に囚人服のまま王宮に乗り込んでって、\n無実を晴らすのには痺れたね！",
+    "en": "When he stormed the palace in his prison clothes and cleared his name? That gave me chills!"
+  },
+  {
+    "id": "section/3011/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/60/msg_text",
+    "ja": "お前、オットー！？",
+    "en": "Otto?! That’s you?!"
+  },
+  {
+    "id": "section/3011/line/61/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/61/msg_text",
+    "ja": "な、ナツキさん！？",
+    "en": "M-Mr. Natsuki?!"
+  },
+  {
+    "id": "section/3011/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/62/msg_text",
+    "ja": "お前、こんな夜中に何騒いでんだよ。\n何事かと思って焦ったじゃ……え",
+    "en": "What are you making all that noise for this late, Otto? You scared the life out of—huh?"
+  },
+  {
+    "id": "section/3011/line/63/msg_text",
+    "ja": "スバルの目に飛び込んできたのは、\n胸から血を流して倒れる男の影だった。\n脇にはひと振りの剣が落ちている。",
+    "en": "Subaru spotted a man slumped on the ground, blood pouring from his chest. A sword lay beside him."
+  },
+  {
+    "id": "section/3011/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/64/msg_text",
+    "ja": "し、死んでる……？",
+    "en": "I-is he dead…?"
+  },
+  {
+    "id": "section/3011/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/65/msg_text",
+    "ja": "死んでる……よな……？",
+    "en": "He’s dead… isn’t he…?"
+  },
+  {
+    "id": "section/3011/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/66/msg_text",
+    "ja": "ひ、人殺し――！！",
+    "en": "M-murderer!!"
+  },
+  {
+    "id": "section/3011/line/67/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/67/msg_text",
+    "ja": "違いますよ！！",
+    "en": "I am not!!"
+  },
+  {
+    "id": "section/3011/line/68/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/68/msg_text",
+    "ja": "僕がやったんじゃありません！\n通りがかったらこの有様で……",
+    "en": "I didn’t do it! I was just passing by and found him like this…"
+  },
+  {
+    "id": "section/3011/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/69/msg_text",
+    "ja": "お、落ち着け！　冷静になれ！\nお前がやったわけじゃないのは信じる！",
+    "en": "C-calm down! Keep a clear head! I believe you didn’t do it!"
+  },
+  {
+    "id": "section/3011/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/7/msg_text",
+    "ja": "レムもそう思うだろ？",
+    "en": "Right, Rem?"
+  },
+  {
+    "id": "section/3011/line/70/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/70/msg_text",
+    "ja": "信じるから、今はとにかく――、",
+    "en": "I believe you. Right now, we just need to—"
+  },
+  {
+    "id": "section/3011/line/70/option/0/msg_quote",
+    "ja": "逃げるぞ！",
+    "en": "Let’s get out of here!"
+  },
+  {
+    "id": "section/3011/line/70/option/0/msg_quote_subject",
+    "ja": "逃げる",
+    "en": "Run away"
+  },
+  {
+    "id": "section/3011/line/70/option/1/msg_quote",
+    "ja": "現場検証だ",
+    "en": "We need to examine the scene."
+  },
+  {
+    "id": "section/3011/line/70/option/1/msg_quote_subject",
+    "ja": "現場検証",
+    "en": "Inspect the scene"
+  },
+  {
+    "id": "section/3011/line/71/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/71/msg_text",
+    "ja": "ま、待ってくださいよ、\nナツキさん！\n逃げたら余計に怪しまれますよ！",
+    "en": "W-wait, Mr. Natsuki! We’ll look even more suspicious if we run!"
+  },
+  {
+    "id": "section/3011/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/72/msg_text",
+    "ja": "そ、それもそうだな……\n悪い、俺も気が動転してて……\nこういうときは現場検証だ",
+    "en": "Y-yeah, you’re right… Sorry. I’m freaking out too. This is when you’re supposed to examine the scene."
+  },
+  {
+    "id": "section/3011/line/72504/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/72504/msg_text",
+    "ja": "王選……！",
+    "en": "The Royal Selection…!"
+  },
+  {
+    "id": "section/3011/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/73/msg_text",
+    "ja": "斬られた死体……\n凶器はこの剣で間違いないだろうけど……",
+    "en": "A body with a sword wound… This sword’s got to be the murder weapon, but…"
+  },
+  {
+    "id": "section/3011/line/74/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/74/msg_text",
+    "ja": "あ、あんまり迂闊に触らない方が……",
+    "en": "Y-you probably shouldn’t just pick that up…"
+  },
+  {
+    "id": "section/3011/line/75/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/3011/line/75/msg_text",
+    "ja": "――そこでいったい何をしている！？",
+    "en": "—What exactly are you doing there?!"
+  },
+  {
+    "id": "section/3011/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/76/msg_text",
+    "ja": "ええっ！？",
+    "en": "What?!"
+  },
+  {
+    "id": "section/3011/line/77/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/77/msg_text",
+    "ja": "はい！？",
+    "en": "Yes?!"
+  },
+  {
+    "id": "section/3011/line/78/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/3011/line/78/msg_text",
+    "ja": "……こ、これは！？",
+    "en": "…Wh-what is this?!"
+  },
+  {
+    "id": "section/3011/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/79/msg_text",
+    "ja": "きてくれたのか、衛兵さん！\n実は、見ての通りで……",
+    "en": "You came! Thank goodness! Well, it’s just like it looks…"
+  },
+  {
+    "id": "section/3011/line/8/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3011/line/8/msg_text",
+    "ja": "はい！　目を輝かせて舞台を見ている\nスバルくんがとても可愛かったです",
+    "en": "Yes! You looked absolutely adorable watching the play with your eyes all lit up, Subaru."
+  },
+  {
+    "id": "section/3011/line/80/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/3011/line/80/msg_text",
+    "ja": "貴様らの仕業か！\n殺人の現行犯だ！　逮捕する！",
+    "en": "You did this! Caught in the act of murder! You’re under arrest!"
+  },
+  {
+    "id": "section/3011/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/81/msg_text",
+    "ja": "って、待て待て待て！！\n違う、誤解だ！　俺じゃない！",
+    "en": "Wait, wait, wait! This is all a misunderstanding! I didn’t do it!"
+  },
+  {
+    "id": "section/3011/line/82/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/3011/line/82/msg_text",
+    "ja": "誤解だと？\nだったらその手に持ってる剣はなんだ！？",
+    "en": "A misunderstanding? Then what’s that sword doing in your hand?!"
+  },
+  {
+    "id": "section/3011/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/83/msg_text",
+    "ja": "こ、これは落ちてたのを拾っただけで……",
+    "en": "I-I just picked it up off the ground…"
+  },
+  {
+    "id": "section/3011/line/84/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/3011/line/84/msg_text",
+    "ja": "苦しい言い訳だな！\nそこの貴様も共犯だろう！",
+    "en": "A likely story! And you there. You must be his accomplice!"
+  },
+  {
+    "id": "section/3011/line/85/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/85/msg_text",
+    "ja": "ち、ちち、違いますよ！\n僕はただの通りすがりで……",
+    "en": "N-n-no, I’m not! I was just passing by…"
+  },
+  {
+    "id": "section/3011/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/86/msg_text",
+    "ja": "そうだ！　俺たちは関係ない！\nそもそも、俺は衛兵に呼ばれてここに……\nあの衛兵はどこいったんだよ！？",
+    "en": "Right! We’ve got nothing to do with it! A guard brought me here in the first place… Where’d he go?!"
+  },
+  {
+    "id": "section/3011/line/87/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/3011/line/87/msg_text",
+    "ja": "ええい！　わけのわからんことを！\nすぐに他の衛兵も駆け付ける！\n馬鹿なことは考えるなよ！",
+    "en": "Enough of this nonsense! The other guards will be here any minute. Don’t try anything stupid!"
+  },
+  {
+    "id": "section/3011/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/88/msg_text",
+    "ja": "く、クソ！　弁護士！\n弁護士を呼べーーッ！！",
+    "en": "D-damn it! A lawyer! Get me a lawyerrr!"
+  },
+  {
+    "id": "section/3011/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/9/msg_text",
+    "ja": "いや、お前はちゃんと劇を見ろよ……",
+    "en": "You were supposed to be watching the play…"
+  },
+  {
+    "id": "section/3011/scene/10/name",
+    "ja": "王都の夜[♪]",
+    "en": "A Night in the Royal Capital[♪]"
+  },
+  {
+    "id": "section/3011/scene/10/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

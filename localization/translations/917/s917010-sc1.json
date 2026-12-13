@@ -1,0 +1,382 @@
+[
+  {
+    "id": "section/917010/line/1/msg_text",
+    "ja": "――どこか知らない場所・昼",
+    "en": "An Unfamiliar Place, Day"
+  },
+  {
+    "id": "section/917010/line/10/msg_character",
+    "ja": "謎の声",
+    "en": "Mysterious Voice"
+  },
+  {
+    "id": "section/917010/line/10/msg_text",
+    "ja": "悩まず、思った通りの、ことを\n答えて、ね",
+    "en": "Don't think too hard. Just... say what comes to mind, okay?"
+  },
+  {
+    "id": "section/917010/line/11/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917010/line/11/msg_text",
+    "ja": "よくわからないけど、\n質問に答えればいいのよね？\nん、いいわ。何でも聞いて",
+    "en": "I don't quite understand, but I just have to answer questions, right? Okay. Ask me anything."
+  },
+  {
+    "id": "section/917010/line/12/msg_character",
+    "ja": "謎の声",
+    "en": "Mysterious Voice"
+  },
+  {
+    "id": "section/917010/line/12/msg_text",
+    "ja": "ありがとう。\nそれじゃあねえ――",
+    "en": "Thanks. Now then..."
+  },
+  {
+    "id": "section/917010/line/13/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917010/line/13/msg_text",
+    "ja": "――ってことがあったの",
+    "en": "...And that's what happened."
+  },
+  {
+    "id": "section/917010/line/14/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917010/line/14/msg_text",
+    "ja": "王様に会いにいく日に\nこんなことがあるなんて、不思議よね",
+    "en": "Something like that happening on the day I go to see the king. Isn't it strange?"
+  },
+  {
+    "id": "section/917010/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917010/line/15/msg_text",
+    "ja": "ははぁ、なるほど……\nそういうところもお約束だな",
+    "en": "Aha, I get it... That's straight out of the playbook, too."
+  },
+  {
+    "id": "section/917010/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917010/line/16/msg_text",
+    "ja": "まさに勇者の目覚めって感じだ",
+    "en": "A classic Hero's awakening."
+  },
+  {
+    "id": "section/917010/line/17/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917010/line/17/msg_text",
+    "ja": "そうなの？\nただの変な夢だと思ってたんだけど……",
+    "en": "Is it? I thought it was just a strange dream..."
+  },
+  {
+    "id": "section/917010/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917010/line/18/msg_text",
+    "ja": "いや、その夢は大事なパラメーター決めだ。\nわりと先々を左右する重要選択肢",
+    "en": "No, that dream sets your stats. Those choices can make a pretty big difference later."
+  },
+  {
+    "id": "section/917010/line/19/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917010/line/19/msg_text",
+    "ja": "ごめん、\nちょっと何言ってるのかわかんない",
+    "en": "Sorry, I don't understand what you're talking about."
+  },
+  {
+    "id": "section/917010/line/2/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/917010/line/2/msg_text",
+    "ja": "目覚めなさい。\n目覚めなさいエミリア――",
+    "en": "Awaken. Awaken, Emilia..."
+  },
+  {
+    "id": "section/917010/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917010/line/20/msg_text",
+    "ja": "いいからいいから！\nで、で、どんなこと聞かれたの？",
+    "en": "Never mind that! Wh-what kinds of questions did it ask?"
+  },
+  {
+    "id": "section/917010/line/21/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917010/line/21/msg_text",
+    "ja": "ええとね",
+    "en": "Let's see..."
+  },
+  {
+    "id": "section/917010/line/22/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917010/line/22/msg_text",
+    "ja": "剣と魔法、どっちで戦うのが好きか、とか、\n空を飛びたいか、とか",
+    "en": "Whether I like fighting with swords or magic, and whether I'd like to fly, things like that."
+  },
+  {
+    "id": "section/917010/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917010/line/23/msg_text",
+    "ja": "ファンタジーRPGらしい質問だな。\n剣の達人な勇者もいいけど、エミリアたんは\n魔法使いとか魔法剣士っぽいし！",
+    "en": "Classic fantasy RPG questions. A Hero who's a master swordsman is nice, but I could see you as a Mage or a Spellblade!"
+  },
+  {
+    "id": "section/917010/line/24/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917010/line/24/msg_text",
+    "ja": "あと、どんな精霊が好きかとか",
+    "en": "Oh, and what kinds of spirits I like."
+  },
+  {
+    "id": "section/917010/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917010/line/25/msg_text",
+    "ja": "うんうん。\nやっぱエミリアたんといえば精霊だもんな",
+    "en": "Right, right. Spirits are a big part of who you are, Emilia-tan."
+  },
+  {
+    "id": "section/917010/line/26/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917010/line/26/msg_text",
+    "ja": "近くにいる愛らしい精霊のことを\nどう思ってるか、とか",
+    "en": "And what I thought of the adorable spirit close to me."
+  },
+  {
+    "id": "section/917010/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917010/line/27/msg_text",
+    "ja": "――うん？",
+    "en": "...Hm?"
+  },
+  {
+    "id": "section/917010/line/28/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917010/line/28/msg_text",
+    "ja": "今よりもっと精霊に愛情を注いだら\nいいことがあるよ、とか",
+    "en": "And it said good things would happen if I showered my spirit with even more affection."
+  },
+  {
+    "id": "section/917010/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917010/line/29/msg_text",
+    "ja": "エミリアたん、ちょっといい？",
+    "en": "Emilia-tan, can I ask you something?"
+  },
+  {
+    "id": "section/917010/line/3/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917010/line/3/msg_text",
+    "ja": "ん……誰……？",
+    "en": "Hm... Who's there...?"
+  },
+  {
+    "id": "section/917010/line/30/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917010/line/30/msg_text",
+    "ja": "うん？　どうしたの？",
+    "en": "Hm? What is it?"
+  },
+  {
+    "id": "section/917010/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917010/line/31/msg_text",
+    "ja": "もしかして、もしかしてなんだけど",
+    "en": "Just throwing this out there, but..."
+  },
+  {
+    "id": "section/917010/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917010/line/32/msg_text",
+    "ja": "灰色のもふもふした大精霊様に\n騙されてたりしない？",
+    "en": "Is there any chance you're being had by a certain fluffy gray Great Spirit?"
+  },
+  {
+    "id": "section/917010/line/33/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917010/line/33/msg_text",
+    "ja": "それってパックのこと？",
+    "en": "Do you mean Puck?"
+  },
+  {
+    "id": "section/917010/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917010/line/34/msg_text",
+    "ja": "他にいないよね！？\n急に質問の距離感おかしくなったし！",
+    "en": "Who else?! The questions suddenly got way too personal!"
+  },
+  {
+    "id": "section/917010/line/35/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917010/line/35/msg_text",
+    "ja": "パックはそんなへんてこなことしません。\nあんまりパックに酷いこと言って、\n怒らせたら怖いんだからね",
+    "en": "Puck wouldn't do something that silly. If you say mean things about him and make him angry, he can be scary, you know."
+  },
+  {
+    "id": "section/917010/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917010/line/36/msg_text",
+    "ja": "は、はは……",
+    "en": "Ha... haha..."
+  },
+  {
+    "id": "section/917010/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917010/line/37/msg_text",
+    "ja": "あとで恨まれるよりも、\n現在進行形で変なことしでかしてないか、\nそっちの方が心配になってきたぜ……",
+    "en": "I'm starting to worry less about whether he'll hold it against me and more about what he's already getting up to..."
+  },
+  {
+    "id": "section/917010/line/4/msg_character",
+    "ja": "謎の声",
+    "en": "Mysterious Voice"
+  },
+  {
+    "id": "section/917010/line/4/msg_text",
+    "ja": "ボ――こほん",
+    "en": "I... Ahem."
+  },
+  {
+    "id": "section/917010/line/5/msg_character",
+    "ja": "謎の声",
+    "en": "Mysterious Voice"
+  },
+  {
+    "id": "section/917010/line/5/msg_text",
+    "ja": "お前には、やがて、真の勇者として\n覚醒するときがくるだろう",
+    "en": "The time will come when you awaken as a true Hero."
+  },
+  {
+    "id": "section/917010/line/6/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917010/line/6/msg_text",
+    "ja": "私が、勇者……？",
+    "en": "Me, a Hero...?"
+  },
+  {
+    "id": "section/917010/line/7/msg_character",
+    "ja": "謎の声",
+    "en": "Mysterious Voice"
+  },
+  {
+    "id": "section/917010/line/7/msg_text",
+    "ja": "だが　その前に　お前が\nいかなる　存在なのか　教えて　もらおう",
+    "en": "But first, you must tell me what manner of being you are."
+  },
+  {
+    "id": "section/917010/line/8/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917010/line/8/msg_text",
+    "ja": "教えるって、どうすればいいのかしら。\nお話すればいいの？",
+    "en": "Tell you? How do I do that? Should I just talk?"
+  },
+  {
+    "id": "section/917010/line/9/msg_character",
+    "ja": "謎の声",
+    "en": "Mysterious Voice"
+  },
+  {
+    "id": "section/917010/line/9/msg_text",
+    "ja": "うん　その通り。\nこれから　ボクが　いくつか\n質問　するから",
+    "en": "Yes... Just so. Now I shall... ask you... some questions."
+  },
+  {
+    "id": "section/917010/name",
+    "ja": "幕間:エミリア　勇者の目覚め",
+    "en": "Interlude: Emilia, the Hero Awakens"
+  },
+  {
+    "id": "section/917010/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/917010/summary",
+    "ja": "幕間:エミリア　勇者の目覚め",
+    "en": "Interlude: Emilia, the Hero Awakens"
+  }
+]

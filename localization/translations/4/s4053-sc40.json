@@ -1,0 +1,842 @@
+[
+  {
+    "id": "section/4053/line/1/msg_text",
+    "ja": "――スバルとレムはアナスタシアのつてで手\nに入れた竜車で、メイザース領へと向かう。\n何の援軍もないままに……",
+    "en": "—With the dragon carriage they obtained through Anastasia, Subaru and Rem head for the Mathers domain without reinforcements..."
+  },
+  {
+    "id": "section/4053/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/10/msg_text",
+    "ja": "ああ",
+    "en": "Yeah."
+  },
+  {
+    "id": "section/4053/line/11/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/11/msg_text",
+    "ja": "もう夜ですし、危険では？　僕たちは\n今夜はここで野営するつもりなので、\nよければご一緒されませんか？",
+    "en": "Isn't that dangerous this late? We're planning to camp here tonight. Would you care to join us?"
+  },
+  {
+    "id": "section/4053/line/12/msg_character",
+    "ja": "バンダナの行商人",
+    "en": "Merchant in a Bandanna"
+  },
+  {
+    "id": "section/4053/line/12/msg_text",
+    "ja": "そんなこと言って、オットー。\nお前、時期外して在庫にした油を\n少しでも減らしたいだけなんじゃねえか？",
+    "en": "Come on, Otto. You just want to get rid of some of that oil you let sit till it went out of season, don't you?"
+  },
+  {
+    "id": "section/4053/line/13/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/13/msg_text",
+    "ja": "そんなつもりじゃありませんよ。\nまあ、少しでも油をご利用いただければ……\nという欲がないわけではありませんが",
+    "en": "That's no such thing! Well, I won't deny I wouldn't mind seeing you put even a little of the oil to use."
+  },
+  {
+    "id": "section/4053/line/14/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4053/line/14/msg_text",
+    "ja": "油が、どうかされたんですか？",
+    "en": "Is there a problem with the oil?"
+  },
+  {
+    "id": "section/4053/line/15/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/15/msg_text",
+    "ja": "いえ、ちょっとヘマをやらかしてしまい\nまして。今の時期、売り物として価値が\n微妙な油を大量に抱えているんです",
+    "en": "No, I just made a bit of a blunder. I have a large stock of oil that's hard to sell at this time of year."
+  },
+  {
+    "id": "section/4053/line/16/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/16/msg_text",
+    "ja": "王都に行っても、この油を全部\n捌けるかはわかりません。\nそしたら、僕は破産です。――破産です",
+    "en": "Even if I go to the capital, I don't know if I'll be able to sell it all. And then I'll be ruined. Utterly ruined."
+  },
+  {
+    "id": "section/4053/line/17/msg_text",
+    "ja": "スバルにとって、全く知らぬ相手ではない。\n助けてやりたい気持ちもなくはないが、\nしかし今はそれどころでは――",
+    "en": "He wasn't a complete stranger to Subaru. He wouldn't have minded helping him, but now was hardly the time..."
+  },
+  {
+    "id": "section/4053/line/18/msg_text",
+    "ja": "――と、そこでスバルは閃いた。\n信用で何も動かせないのなら\n代わりに金で動かせばいい、と。",
+    "en": "Then it occurred to him. If no one would act on trust alone, he could pay them to act."
+  },
+  {
+    "id": "section/4053/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/19/msg_text",
+    "ja": "オットー、話……いや商談がある",
+    "en": "Otto, I'd like to talk. No, I'd like to do business."
+  },
+  {
+    "id": "section/4053/line/2/msg_text",
+    "ja": "――リーファウス街道・夕刻",
+    "en": "—Lifaus Highway, evening"
+  },
+  {
+    "id": "section/4053/line/20/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/20/msg_text",
+    "ja": "え？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/4053/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/21/msg_text",
+    "ja": "お前の竜車に積んでる油、\n全部買い取ってやる。\n代わりに足を貸してくれ",
+    "en": "I'll buy every drop of oil in your carriage. In return, I need you to carry something for me."
+  },
+  {
+    "id": "section/4053/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/22/msg_text",
+    "ja": "ここにいる商人と竜車――\n足を金で売ってくれる奴は、\n全員俺に買われてくれ！",
+    "en": "All the merchants here with dragon carriages! If you're willing to sell me your services, I'll hire every one of you!"
+  },
+  {
+    "id": "section/4053/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/23/msg_text",
+    "ja": "運ぶのは、人だ",
+    "en": "What we're transporting is people."
+  },
+  {
+    "id": "section/4053/line/24/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/24/msg_text",
+    "ja": "人！？　人身売買は勘弁ですよ！？",
+    "en": "People?! I want no part of human trafficking!"
+  },
+  {
+    "id": "section/4053/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/25/msg_text",
+    "ja": "そんなサイドビジネスはしねぇよ。\nメイザース領の屋敷近くに村がある。\nそこの村民達を、乗っけて移動させたいんだ",
+    "en": "I'm not in that line of work. There's a village near the manor in the Mathers domain. I want to get the villagers on board and take them somewhere else."
+  },
+  {
+    "id": "section/4053/line/26/msg_text",
+    "ja": "いぶかしむ商人たちに、\nスバルは多少の嘘を交えて言葉を紡ぐ――",
+    "en": "The merchants looked skeptical. Subaru mixed a few lies into his explanation."
+  },
+  {
+    "id": "section/4053/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/27/msg_text",
+    "ja": "実は、あのへんは魔獣が出てさ\n俺の主人である辺境伯は、近々、\n大規模な駆除をする気なんだ",
+    "en": "See, there are mabeasts in the area. My master, the margrave, is getting ready to clear out a whole pack of them."
+  },
+  {
+    "id": "section/4053/line/28/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/28/msg_text",
+    "ja": "駆除、ですか？",
+    "en": "A cull, you mean?"
+  },
+  {
+    "id": "section/4053/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/29/msg_text",
+    "ja": "そうだ。辺境伯は村人たちを避難させずに\n魔獣退治をしようとお思いなんだが、\nここだけの話",
+    "en": "That's right. The margrave intends to do it without evacuating the village. But between you and me..."
+  },
+  {
+    "id": "section/4053/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/3/msg_text",
+    "ja": "（今のペースなら、三日目の\n朝には屋敷に着ける）",
+    "en": "(At this pace, we can reach the manor on the morning of the third day.)"
+  },
+  {
+    "id": "section/4053/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/30/msg_text",
+    "ja": "辺境伯は、魔獣の恐ろしさをわかってない。\n俺は前に襲われたからわかる。\n住民はどっかに逃がしておいた方がいい",
+    "en": "...he doesn't know how dangerous mabeasts are. I've been attacked by them before. We'd be better off getting the villagers out of there."
+  },
+  {
+    "id": "section/4053/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/31/msg_text",
+    "ja": "なので俺は主人に代わって、\n村人を避難させたいんだ。\n叱られないように、主に内緒でな",
+    "en": "So I'd like to evacuate them on my master's behalf, without telling him and getting myself in trouble."
+  },
+  {
+    "id": "section/4053/line/32/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/32/msg_text",
+    "ja": "なるほど",
+    "en": "I see."
+  },
+  {
+    "id": "section/4053/line/33/msg_text",
+    "ja": "危機に瀕した村人のため。\n主人のせいで苦労する使用人のため。\n――理由を知り、オットーは",
+    "en": "For villagers in danger and a servant trying to make up for his master's plans. Once Otto heard that..."
+  },
+  {
+    "id": "section/4053/line/33874/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/33874/msg_text",
+    "ja": "……お",
+    "en": "...Oh."
+  },
+  {
+    "id": "section/4053/line/34/msg_text",
+    "ja": "急速に、商売人の顔から善人の顔へと\n変わっていった。――根が甘すぎるのでは\nとスバルは気になったが、",
+    "en": "...the merchant in him gave way to the decent man. Subaru wondered if he was too soft for his own good..."
+  },
+  {
+    "id": "section/4053/line/35/msg_text",
+    "ja": "他の商人たちも似たようなものだった。\n――この場で悪人は、嘘吐きの自分だけだ。",
+    "en": "...but the other merchants weren't much different. The only bad person here was the one lying to them."
+  },
+  {
+    "id": "section/4053/line/36/msg_text",
+    "ja": "そして、最後の駄目押し――",
+    "en": "Then Rem sealed the deal."
+  },
+  {
+    "id": "section/4053/line/37/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4053/line/37/msg_text",
+    "ja": "お礼はきちんとさせて頂きます",
+    "en": "You will be properly compensated."
+  },
+  {
+    "id": "section/4053/line/38/msg_character",
+    "ja": "オットー・商人たち",
+    "en": "Otto and the Merchants"
+  },
+  {
+    "id": "section/4053/line/38/msg_text",
+    "ja": "！？",
+    "en": "?!"
+  },
+  {
+    "id": "section/4053/line/39/msg_text",
+    "ja": "レムが有り金全部の入った袋を見せることで\n商人たちは足を貸すことに合意した。",
+    "en": "Rem showed them the bag containing all their money, and the merchants agreed to provide transport."
+  },
+  {
+    "id": "section/4053/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/4/msg_text",
+    "ja": "（そうすれば、エミリアたちを連れ出し、\n　魔女教から逃げる時間は十分にある。\n　問題は、どうやって運ぶかだ……）",
+    "en": "(That gives us plenty of time to get Emilia and the others away from the Witch's Cult. The problem is how to carry everyone...)"
+  },
+  {
+    "id": "section/4053/line/40/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/40/msg_text",
+    "ja": "夜半の間も走り続けて、\nメイザース領へ入るのは\n朝方になるでしょうかね",
+    "en": "If we keep going through the night, we should enter the Mathers domain around dawn."
+  },
+  {
+    "id": "section/4053/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/41/msg_text",
+    "ja": "休憩なしで悪いな",
+    "en": "Sorry we're doing it without a break."
+  },
+  {
+    "id": "section/4053/line/42/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/42/msg_text",
+    "ja": "いえいえ！　文句なんてありませんとも。\n在庫処分ができる上に、運賃も弾んで\nもらえるとなれば僕は無敵です",
+    "en": "Not at all! No complaints from me. I get to clear my stock and collect a generous fare on top. I'm invincible!"
+  },
+  {
+    "id": "section/4053/line/43/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/43/msg_text",
+    "ja": "三日三晩、走りっ放しだってやれますよ！",
+    "en": "I could keep going for three days and three nights at this rate!"
+  },
+  {
+    "id": "section/4053/line/44/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4053/line/44/msg_text",
+    "ja": "スバルくん、ごめんなさい、\n残りの距離を確かめたくて、\n地図を確認したいんです",
+    "en": "Sorry to bother you, Subaru. I'd like to check the map to see how much farther we have to go."
+  },
+  {
+    "id": "section/4053/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/45/msg_text",
+    "ja": "地図？",
+    "en": "The map?"
+  },
+  {
+    "id": "section/4053/line/46/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4053/line/46/msg_text",
+    "ja": "スバルくんの足下の荷物に\n入っているんです。\nそれを出してほしいんですけど",
+    "en": "It's in the luggage by your feet. Could you take it out for me?"
+  },
+  {
+    "id": "section/4053/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/47/msg_text",
+    "ja": "足下って、これか",
+    "en": "By my feet... This one?"
+  },
+  {
+    "id": "section/4053/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/48/msg_text",
+    "ja": "て、この暗さじゃ何も見えないな",
+    "en": "It's too dark to see anything, though."
+  },
+  {
+    "id": "section/4053/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/49/msg_text",
+    "ja": "そうだ！",
+    "en": "Wait, I've got it!"
+  },
+  {
+    "id": "section/4053/line/5/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4053/line/5/msg_text",
+    "ja": "スバルくん、人が集まっています",
+    "en": "Subaru, there are people gathered up ahead."
+  },
+  {
+    "id": "section/4053/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/50/msg_text",
+    "ja": "しばらく電源入れてなかったけど、\n電池切れてるなよ",
+    "en": "I haven't turned it on in a while. Please tell me the battery isn't dead."
+  },
+  {
+    "id": "section/4053/line/51/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4053/line/51/msg_text",
+    "ja": "スバルくん、それって？",
+    "en": "Subaru, what's that?"
+  },
+  {
+    "id": "section/4053/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/52/msg_text",
+    "ja": "失われたロストテクノロジー、\nいや未来テクノロジーの携帯電話だ",
+    "en": "A cell phone. Lost technology from a bygone age! Or, I guess, technology from the future."
+  },
+  {
+    "id": "section/4053/line/52951/msg_character",
+    "ja": "オットー・商人たち",
+    "en": "Otto and the Merchants"
+  },
+  {
+    "id": "section/4053/line/52951/msg_text",
+    "ja": "…………",
+    "en": "..."
+  },
+  {
+    "id": "section/4053/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/53/msg_text",
+    "ja": "かろうじて充電が生きてたみたいで、\n助かったっていうべきか。これで見てみ",
+    "en": "Looks like there's just enough battery left. Lucky us. Try looking with this."
+  },
+  {
+    "id": "section/4053/line/54/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4053/line/54/msg_text",
+    "ja": "はい。ありがとうございます",
+    "en": "Yes. Thank you."
+  },
+  {
+    "id": "section/4053/line/55/msg_text",
+    "ja": "灯りに引き寄せられたかのように、\n隣の竜車から、オットーが声をかけてきた。",
+    "en": "As if drawn by the light, Otto called over from the next carriage."
+  },
+  {
+    "id": "section/4053/line/56/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/56/msg_text",
+    "ja": "ナツキさん、なんですか、それ",
+    "en": "Mr. Natsuki, what's that?"
+  },
+  {
+    "id": "section/4053/line/57/msg_text",
+    "ja": "すると今度は、逆の側を走る竜車からも\nバンダナを巻いた商人が話しかけてくる――",
+    "en": "Then the merchant in the bandanna called over from the carriage on the other side."
+  },
+  {
+    "id": "section/4053/line/58/msg_character",
+    "ja": "バンダナの行商人",
+    "en": "Merchant in a Bandanna"
+  },
+  {
+    "id": "section/4053/line/58/msg_text",
+    "ja": "見たことない結晶灯だな",
+    "en": "I've never seen that kind of crystal lamp before."
+  },
+  {
+    "id": "section/4053/line/58/option/0/msg_quote",
+    "ja": "辺境伯に持たされてる秘密の道具なんだよ",
+    "en": "It's a secret device the margrave entrusted to me."
+  },
+  {
+    "id": "section/4053/line/58/option/0/msg_quote_subject",
+    "ja": "ごまかす",
+    "en": "Make something up"
+  },
+  {
+    "id": "section/4053/line/58/option/1/msg_quote",
+    "ja": "機械だよ。精密な電子機器だ",
+    "en": "It's a machine. Precision electronics."
+  },
+  {
+    "id": "section/4053/line/58/option/1/msg_quote_subject",
+    "ja": "説明する",
+    "en": "Explain it"
+  },
+  {
+    "id": "section/4053/line/58086/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/58086/msg_text",
+    "ja": "――――ッ！",
+    "en": "—!"
+  },
+  {
+    "id": "section/4053/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/59/msg_text",
+    "ja": "悪いけど、見たことは忘れた方がいいぞ",
+    "en": "Sorry, but you'd better forget you saw it."
+  },
+  {
+    "id": "section/4053/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/6/msg_text",
+    "ja": "え？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/4053/line/60/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/60/msg_text",
+    "ja": "うわぁ、なんですか、その\nお金の臭いしかしない裏事情は",
+    "en": "Oh, my. Secret dealings like that practically smell of money!"
+  },
+  {
+    "id": "section/4053/line/61/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4053/line/61/msg_text",
+    "ja": "もう少し走った先にフリューゲルの大樹が\n見えてくるはずです。そこから北東に\n向かえば、もうすぐメイザース領ですよ",
+    "en": "We should see the Great Tree of Flugel a little farther on. If we head northeast from there, the Mathers domain is close."
+  },
+  {
+    "id": "section/4053/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/62/msg_text",
+    "ja": "フリューゲルの大樹？",
+    "en": "The Great Tree of Flugel?"
+  },
+  {
+    "id": "section/4053/line/63/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/63/msg_text",
+    "ja": "リーファウス街道の真ん中にそびえる、\n雲を突くようなでっかい木です",
+    "en": "A huge tree that reaches into the clouds in the middle of the Lifaus Highway."
+  },
+  {
+    "id": "section/4053/line/64/msg_character",
+    "ja": "バンダナの行商人",
+    "en": "Merchant in a Bandanna"
+  },
+  {
+    "id": "section/4053/line/64/msg_text",
+    "ja": "なんでも数百年前、フリューゲルって賢者が\n植えたって伝承が残ってる大きな木でな",
+    "en": "Legend says it was planted hundreds of years ago by a sage called Flugel."
+  },
+  {
+    "id": "section/4053/line/65/msg_character",
+    "ja": "バンダナの行商人",
+    "en": "Merchant in a Bandanna"
+  },
+  {
+    "id": "section/4053/line/65/msg_text",
+    "ja": "――見えるか、あの木だ",
+    "en": "—Can you see it? That tree there."
+  },
+  {
+    "id": "section/4053/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/66/msg_text",
+    "ja": "なるほど……\nこれはすげぇとしか言えねぇな",
+    "en": "I see... Wow. I don't know what else to say."
+  },
+  {
+    "id": "section/4053/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/67/msg_text",
+    "ja": "なぁ――",
+    "en": "Hey—"
+  },
+  {
+    "id": "section/4053/line/68/msg_text",
+    "ja": "隣の竜車に声をかけようと\n向き直るスバルだったが――",
+    "en": "Subaru turned to speak to the carriage beside them, but..."
+  },
+  {
+    "id": "section/4053/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/69/msg_text",
+    "ja": "……？",
+    "en": "...Hm?"
+  },
+  {
+    "id": "section/4053/line/7/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/7/msg_text",
+    "ja": "おーい！　情報交換なんていかがですかー！\nおーい！",
+    "en": "Hellooo! Anyone care to exchange news? Over here!"
+  },
+  {
+    "id": "section/4053/line/70/msg_text",
+    "ja": "――なぜか、誰もいない。\n竜車は走っていなかった。",
+    "en": "—For some reason, there was no one there. No carriage beside them."
+  },
+  {
+    "id": "section/4053/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/71/msg_text",
+    "ja": "さっきまで隣走ってたバンダナのオッサン、\nどこにいった？",
+    "en": "Where'd the guy with the bandanna go? He was driving right alongside us."
+  },
+  {
+    "id": "section/4053/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/72/msg_text",
+    "ja": "まさか、大樹に見惚れて\nはぐれたんじゃねぇだろうな",
+    "en": "He didn't get distracted looking at the great tree and fall behind, did he?"
+  },
+  {
+    "id": "section/4053/line/73/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/73/msg_text",
+    "ja": "どうしました、ナツキさん。\n何かお探し物でも？",
+    "en": "What's wrong, Mr. Natsuki? Have you lost something?"
+  },
+  {
+    "id": "section/4053/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/74/msg_text",
+    "ja": "お探しも何も、お前らの仲間だよ。\nさっきまでこっち側を走ってた、\nバンダナの似合う渋い旦那は",
+    "en": "I mean one of your friends. The cool-looking guy in the bandanna who was right over here."
+  },
+  {
+    "id": "section/4053/line/75/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/75/msg_text",
+    "ja": "何を言ってるんですか。僕の反対側なんて、\n誰も走っていませんでしたよ",
+    "en": "What are you talking about? There wasn't anyone on the other side from me."
+  },
+  {
+    "id": "section/4053/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/76/msg_text",
+    "ja": "――は？",
+    "en": "—What?"
+  },
+  {
+    "id": "section/4053/line/77/msg_text",
+    "ja": "再び右を振り返るが、そこには変わらぬ空白\nが広がり、いたはずの存在は見当たらない。",
+    "en": "Subaru looked to his right again. There was only empty space, and no sign of anyone who should have been there."
+  },
+  {
+    "id": "section/4053/line/78/msg_text",
+    "ja": "と、その空白を睨みつけていたスバルの\n視界が、不意にぼんやりと滲んだ。",
+    "en": "As he stared into that emptiness, it suddenly blurred before his eyes."
+  },
+  {
+    "id": "section/4053/line/78917/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/78917/msg_text",
+    "ja": "――――？",
+    "en": "—?"
+  },
+  {
+    "id": "section/4053/line/79/msg_text",
+    "ja": "まるで目の前に靄がかかったような\n不鮮明な感覚。何度か瞬きしたが、\nその違和感は拭い去れない。",
+    "en": "It looked as though mist had seeped into his field of vision. He blinked several times, but the feeling didn't go away."
+  },
+  {
+    "id": "section/4053/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/8/msg_text",
+    "ja": "あいつは……！",
+    "en": "That's..."
+  },
+  {
+    "id": "section/4053/line/80/msg_text",
+    "ja": "空白の闇はそのまま、スバルたちの竜車と\n並走している。",
+    "en": "The empty dark traveled alongside Subaru's carriage."
+  },
+  {
+    "id": "section/4053/line/81/msg_text",
+    "ja": "その闇がどうにも不気味で、不安感を\n煽るものに思えてならなかった。",
+    "en": "Something about it was deeply uncanny. It filled him with dread."
+  },
+  {
+    "id": "section/4053/line/82/msg_text",
+    "ja": "畳んでいた携帯を開き、\nその空白に光を当てて闇を追い払う。",
+    "en": "He flipped the phone open and shone its light into that blank space to drive back the dark."
+  },
+  {
+    "id": "section/4053/line/83/msg_text",
+    "ja": "そして、照らし出される光の中に―",
+    "en": "There, in the light..."
+  },
+  {
+    "id": "section/4053/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/84/msg_text",
+    "ja": "……あ？",
+    "en": "...Huh?"
+  },
+  {
+    "id": "section/4053/line/85/msg_text",
+    "ja": "空白の中に浮かび上がる、\nあまりに巨大な眼と目が合った。",
+    "en": "An impossibly huge eye emerged from the darkness and met his gaze."
+  },
+  {
+    "id": "section/4053/line/86/msg_text",
+    "ja": "飛沫を伴う突風と、咆哮が轟く。\nそして――",
+    "en": "A roaring gust hit them, bringing a spray of droplets. And then..."
+  },
+  {
+    "id": "section/4053/line/87/msg_text",
+    "ja": "――リーファウス平原に霧がかかる。",
+    "en": "—Fog descended on the Lifaus Plains."
+  },
+  {
+    "id": "section/4053/line/88/msg_character",
+    "ja": "バンダナの行商人",
+    "en": "Merchant in a Bandanna"
+  },
+  {
+    "id": "section/4053/line/88/msg_text",
+    "ja": "よくわからねえが、普通の結晶灯じゃねえな\n……もしかしてミーティアか？",
+    "en": "I don't follow, but it sure isn't a regular crystal lamp. ...Is it a metia, by any chance?"
+  },
+  {
+    "id": "section/4053/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4053/line/89/msg_text",
+    "ja": "……ああ、そうだよ、ミーティアだ",
+    "en": "...Yeah. That's right. A metia."
+  },
+  {
+    "id": "section/4053/line/9/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/4053/line/9/msg_text",
+    "ja": "これからメイザース領まで？",
+    "en": "You're on your way to the Mathers domain?"
+  },
+  {
+    "id": "section/4053/scene/40/name",
+    "ja": "絶望の街道",
+    "en": "The Road of Despair"
+  },
+  {
+    "id": "section/4053/scene/40/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

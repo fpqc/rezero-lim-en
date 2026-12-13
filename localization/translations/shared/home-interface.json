@@ -1,0 +1,177 @@
+[
+  {
+    "id": "ui/text.json/home_boost_term_end_go_shop",
+    "ja": "ショップへ",
+    "en": "Go to Shop"
+  },
+  {
+    "id": "ui/text.json/home_boost_term_end_mes_1day_left",
+    "ja": "の効果が本日をもって終了します。",
+    "en": " expires today."
+  },
+  {
+    "id": "ui/text.json/home_boost_term_end_mes_continue",
+    "ja": "継続しますか？",
+    "en": "Renew?"
+  },
+  {
+    "id": "ui/text.json/home_boost_term_end_mes_over",
+    "ja": "の効果が終了しました。",
+    "en": " has expired."
+  },
+  {
+    "id": "ui/text.json/home_boost_term_end_title",
+    "ja": "継続商品の期限切れ",
+    "en": "Ongoing Purchase Expired"
+  },
+  {
+    "id": "ui/text.json/home_btn_deco_adv",
+    "ja": "story",
+    "en": "story"
+  },
+  {
+    "id": "ui/text.json/home_btn_deco_arena",
+    "ja": "arena",
+    "en": "arena"
+  },
+  {
+    "id": "ui/text.json/home_btn_deco_attribute",
+    "ja": "enhance",
+    "en": "enhance"
+  },
+  {
+    "id": "ui/text.json/home_btn_deco_battlecard",
+    "ja": "growup",
+    "en": "upgrade"
+  },
+  {
+    "id": "ui/text.json/home_btn_deco_gallery",
+    "ja": "gallery",
+    "en": "gallery"
+  },
+  {
+    "id": "ui/text.json/home_btn_deco_item",
+    "ja": "item",
+    "en": "item"
+  },
+  {
+    "id": "ui/text.json/home_btn_deco_quest",
+    "ja": "quest",
+    "en": "quest"
+  },
+  {
+    "id": "ui/text.json/home_btn_deco_supportcard",
+    "ja": "growup",
+    "en": "upgrade"
+  },
+  {
+    "id": "ui/text.json/home_btn_title_arena",
+    "ja": "アリーナ",
+    "en": "Arena"
+  },
+  {
+    "id": "ui/text.json/home_btn_title_arena_busy",
+    "ja": "アリーナ期間外集計中",
+    "en": "Arena results are being tallied"
+  },
+  {
+    "id": "ui/text.json/home_btn_title_attribute_grow",
+    "ja": "属性\n強化",
+    "en": "Enhance\nAttributes"
+  },
+  {
+    "id": "ui/text.json/home_btn_title_battlecard",
+    "ja": "キャラクター\n強化",
+    "en": "Enhance\nCharacters"
+  },
+  {
+    "id": "ui/text.json/home_btn_title_gallery",
+    "ja": "ギャラリー",
+    "en": "Gallery"
+  },
+  {
+    "id": "ui/text.json/home_btn_title_item",
+    "ja": "アイテム確認",
+    "en": "Items"
+  },
+  {
+    "id": "ui/text.json/home_btn_title_quest",
+    "ja": "クエスト",
+    "en": "Quests"
+  },
+  {
+    "id": "ui/text.json/home_btn_title_supportcard",
+    "ja": "記憶結晶\n強化",
+    "en": "Enhance\nMemory Crystals"
+  },
+  {
+    "id": "ui/text.json/home_main_mission_reward",
+    "ja": "メインミッション報酬",
+    "en": "Main Mission Reward"
+  },
+  {
+    "id": "ui/text.json/home_main_mission_reward_goal",
+    "ja": "最後のミッションで魔法石1000個獲得!",
+    "en": "Earn 1,000 Magic Stones in the final mission!"
+  },
+  {
+    "id": "ui/text.json/home_main_mission_reward_received",
+    "ja": "報酬を受け取りました",
+    "en": "Reward claimed"
+  },
+  {
+    "id": "ui/text.json/home_memory_road_title",
+    "ja": "記憶の道標",
+    "en": "Memory Milestones"
+  },
+  {
+    "id": "ui/text.json/home_mission_btn_go",
+    "ja": "GO",
+    "en": "GO"
+  },
+  {
+    "id": "ui/text.json/home_mission_btn_receive",
+    "ja": "受取",
+    "en": "Claim"
+  },
+  {
+    "id": "ui/text.json/home_mission_mission",
+    "ja": "MISSION",
+    "en": "MISSION"
+  },
+  {
+    "id": "ui/text.json/home_play_movie",
+    "ja": "オープニングムービー",
+    "en": "Opening Movie"
+  },
+  {
+    "id": "ui/text.json/home_root_home_info_title",
+    "ja": "お知らせ",
+    "en": "Notices"
+  },
+  {
+    "id": "ui/text.json/home_root_home_news_title",
+    "ja": "ニュース",
+    "en": "News"
+  },
+  {
+    "id": "ui/text.json/home_root_mission_title",
+    "ja": "MISSION",
+    "en": "MISSION"
+  },
+  {
+    "id": "ui/text.json/home_root_present_title",
+    "ja": "BOX",
+    "en": "BOX"
+  },
+  {
+    "id": "ui/text.json/home_root_title",
+    "ja": "MENU",
+    "en": "MENU"
+  },
+  {
+    "id": "ui/text.json/home_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  }
+]

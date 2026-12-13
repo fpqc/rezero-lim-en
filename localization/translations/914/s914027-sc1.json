@@ -1,0 +1,562 @@
+[
+  {
+    "id": "section/914027/line/1/msg_text",
+    "ja": "――フェルト、プリシラ陣営と共に、近付い\nてくる謎の船に向かうエミリア陣営。その先\nに待ち受けていたのは……",
+    "en": "Emilia's camp joins Felt and Priscilla to meet the approaching ship. What awaits them there?"
+  },
+  {
+    "id": "section/914027/line/10/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914027/line/10/msg_text",
+    "ja": "勝手なこと言ってんな！\nテキトーなこと言うと船から突き落とすぞ！",
+    "en": "Stop making stuff up! Keep talking and I'll chuck you overboard!"
+  },
+  {
+    "id": "section/914027/line/11/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914027/line/11/msg_text",
+    "ja": "フェルト様……\n今度はロム殿も連れて大瀑布にきましょう",
+    "en": "Lady Felt... Next time, let's bring Sir Rom to the Great Waterfall with us."
+  },
+  {
+    "id": "section/914027/line/12/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914027/line/12/msg_text",
+    "ja": "お前も空気読めよ！\nお前の主人が舐められてんだぞ！",
+    "en": "Read the room, will ya?! They're makin' fun of your lady!"
+  },
+  {
+    "id": "section/914027/line/13/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914027/line/13/msg_text",
+    "ja": "ううん、私、フェルトちゃんって\nお爺さん思いのすごーく優しい子なんだって\n感心してたんだけど",
+    "en": "Oh, I'm just impressed, Felt. You're so kind and thoughtful toward your grandfather."
+  },
+  {
+    "id": "section/914027/line/14/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914027/line/14/msg_text",
+    "ja": "うがー！",
+    "en": "Graaah!"
+  },
+  {
+    "id": "section/914027/line/15/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914027/line/15/msg_text",
+    "ja": "楽しんでるとこ悪ぃけど、\nそろそろ例の船と接触するぜ",
+    "en": "Sorry to spoil the fun, but we're about to make contact with that ship."
+  },
+  {
+    "id": "section/914027/line/16/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914027/line/16/msg_text",
+    "ja": "あの船――ヴォラキアのものじゃな",
+    "en": "That vessel is Vollachian."
+  },
+  {
+    "id": "section/914027/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914027/line/17/msg_text",
+    "ja": "ヴォラキアって……",
+    "en": "Vollachian...?"
+  },
+  {
+    "id": "section/914027/line/18/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914027/line/18/msg_text",
+    "ja": "ヴォラキア帝国……\nルグニカの南に位置する大国です",
+    "en": "The Vollachian Empire. It's a great nation south of Lugunica."
+  },
+  {
+    "id": "section/914027/line/19/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914027/line/19/msg_text",
+    "ja": "ちなみに、ルグニカとヴォラキアは、\nはっきり言って仲が悪いわ",
+    "en": "To put it plainly, Lugunica and Vollachia do not get along."
+  },
+  {
+    "id": "section/914027/line/2/msg_text",
+    "ja": "――バーリエル家の船・夜",
+    "en": "The Barielle family's ship, nighttime"
+  },
+  {
+    "id": "section/914027/line/20/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914027/line/20/msg_text",
+    "ja": "下手に動くと簡単に国家間の問題に発展して\n最悪戦争になるわよ",
+    "en": "One wrong move could turn this into an international incident. It might even start a war."
+  },
+  {
+    "id": "section/914027/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914027/line/21/msg_text",
+    "ja": "なるほどね……",
+    "en": "I see..."
+  },
+  {
+    "id": "section/914027/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914027/line/22/msg_text",
+    "ja": "この面子でこっちにきたの\n失敗だったんじゃねぇか！？",
+    "en": "Did we make a mistake coming over here with this lot?!"
+  },
+  {
+    "id": "section/914027/line/23/msg_text",
+    "ja": "バーリエル家の船と同じくらいの大きさの\n船が横に着けられて、船縁に人影が現れる。",
+    "en": "A ship the size of the Barielle family's came alongside them, and figures appeared at the rail."
+  },
+  {
+    "id": "section/914027/line/24/msg_character",
+    "ja": "謎の男",
+    "en": "Mysterious Man"
+  },
+  {
+    "id": "section/914027/line/24/msg_text",
+    "ja": "ヌァーッハッハッハッハッハ！\nヨーホー！",
+    "en": "Nwa-ha-ha-ha-ha! Yo-ho!"
+  },
+  {
+    "id": "section/914027/line/26/msg_character",
+    "ja": "謎の男の取り巻き",
+    "en": "Mysterious Man's Followers"
+  },
+  {
+    "id": "section/914027/line/26/msg_text",
+    "ja": "ヨホヨホヨーホー！\nヨホ、ヨーホー！",
+    "en": "Yo-ho, yo-ho, yo-ho! Yo-ho! Yo-ho!"
+  },
+  {
+    "id": "section/914027/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914027/line/27/msg_text",
+    "ja": "な、なんだ……？\n頭やべぇ連中か……！？",
+    "en": "Wh-what is this? Are these guys out of their minds?!"
+  },
+  {
+    "id": "section/914027/line/28/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914027/line/28/msg_text",
+    "ja": "ゆーほー？",
+    "en": "Yoo-hoo?"
+  },
+  {
+    "id": "section/914027/line/29/msg_character",
+    "ja": "謎の男",
+    "en": "Mysterious Man"
+  },
+  {
+    "id": "section/914027/line/29/msg_text",
+    "ja": "ユーホーではない！\nヨーホーだ！",
+    "en": "It isn't \"yoo-hoo\"! It's \"yo-ho\"!"
+  },
+  {
+    "id": "section/914027/line/3/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914027/line/3/msg_text",
+    "ja": "なんだ、姉ちゃんたちは\n単に遊びにきてただけなのかよ",
+    "en": "Oh, so you lot just came here to play, Sis."
+  },
+  {
+    "id": "section/914027/line/30/msg_character",
+    "ja": "謎の男",
+    "en": "Mysterious Man"
+  },
+  {
+    "id": "section/914027/line/30/msg_text",
+    "ja": "かような深夜の大瀑布に\n我らの船にも負けぬほどの大型船！",
+    "en": "A ship as large as our own, out on the Great Waterfall at such a late hour!"
+  },
+  {
+    "id": "section/914027/line/31/msg_character",
+    "ja": "謎の男",
+    "en": "Mysterious Man"
+  },
+  {
+    "id": "section/914027/line/31/msg_text",
+    "ja": "貴殿らは何者だ！\nここが我らの縄張りと知っての狼藉か！？",
+    "en": "Who are you?! Do you trespass knowing that these waters are ours?!"
+  },
+  {
+    "id": "section/914027/line/32/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914027/line/32/msg_text",
+    "ja": "レム、どこかに毛布がなかったかしら。\nもう遅いし、ラムは寝ることにするわ",
+    "en": "Rem, was there a blanket somewhere? It's late. Ram will go to sleep."
+  },
+  {
+    "id": "section/914027/line/33/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914027/line/33/msg_text",
+    "ja": "はい、姉様、\n毛布はこちらに！",
+    "en": "Yes, Sister. Here's a blanket!"
+  },
+  {
+    "id": "section/914027/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914027/line/34/msg_text",
+    "ja": "待て！　いかにも相手するのがダルそうな\n奴がきたからって寝るなって！",
+    "en": "Wait! Don't go to sleep just because he looks exhausting to talk to!"
+  },
+  {
+    "id": "section/914027/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914027/line/35/msg_text",
+    "ja": "つか、縄張りってどういうことだよ。\nあいつらはヴォラキアの船で、\nここはルグニカのはずだろ？",
+    "en": "What does he mean, his waters? That ship's Vollachian, and this should be Lugunica."
+  },
+  {
+    "id": "section/914027/line/36/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914027/line/36/msg_text",
+    "ja": "いや、この辺りはもう\nルグニカの外なんだ",
+    "en": "Actually, this part is already outside Lugunica."
+  },
+  {
+    "id": "section/914027/line/37/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914027/line/37/msg_text",
+    "ja": "どこの国にも属していない大瀑布の領域\n――公瀑布と呼ばれるね",
+    "en": "This stretch of the Great Waterfall belongs to no nation. They call it the Public Waterfall."
+  },
+  {
+    "id": "section/914027/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914027/line/38/msg_text",
+    "ja": "――公瀑布！？",
+    "en": "The Public Waterfall?!"
+  },
+  {
+    "id": "section/914027/line/39/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914027/line/39/msg_text",
+    "ja": "んだよ、でけー声出して。\nそんくらいのこと、アタシでも知ってるぜ",
+    "en": "What's with the shouting? Even I knew that much."
+  },
+  {
+    "id": "section/914027/line/4/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914027/line/4/msg_text",
+    "ja": "屋敷のメイド連れて\nのんびり旅行とは、羨ましーぜ",
+    "en": "Must be nice, going on a relaxing trip with your maids in tow."
+  },
+  {
+    "id": "section/914027/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914027/line/40/msg_text",
+    "ja": "いや、なんつうか、\nあんまりにも間が抜けてるっていうか……",
+    "en": "No, it's just... That name sounds so lame!"
+  },
+  {
+    "id": "section/914027/line/41/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914027/line/41/msg_text",
+    "ja": "公瀑布はみんなの場所のはずでしょ？\nあなたたちの縄張りって、どういうこと？",
+    "en": "The Public Waterfall is for everyone, isn't it? What do you mean by calling it your waters?"
+  },
+  {
+    "id": "section/914027/line/42/msg_character",
+    "ja": "謎の男",
+    "en": "Mysterious Man"
+  },
+  {
+    "id": "section/914027/line/42/msg_text",
+    "ja": "ヌァーッハッハッハッハッハ！\nよくぞ聞いてくれた！",
+    "en": "Nwa-ha-ha-ha-ha! I'm glad you asked!"
+  },
+  {
+    "id": "section/914027/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914027/line/43/msg_text",
+    "ja": "よくぞって、突っ込み待ちだったのかよ！",
+    "en": "Glad I asked? You were waiting for someone to ask?!"
+  },
+  {
+    "id": "section/914027/line/44/msg_character",
+    "ja": "謎の男",
+    "en": "Mysterious Man"
+  },
+  {
+    "id": "section/914027/line/44/msg_text",
+    "ja": "なぜならば、我こそは七つの大瀑布を\n股にかける瀑布賊の中の瀑布賊",
+    "en": "Because I am the greatest of all Waterfall Pirates, roving the seven Great Waterfalls!"
+  },
+  {
+    "id": "section/914027/line/45/msg_character",
+    "ja": "謎の男",
+    "en": "Mysterious Man"
+  },
+  {
+    "id": "section/914027/line/45/msg_text",
+    "ja": "――バルバロス船長だからだ！",
+    "en": "I am Captain Barbaros!"
+  },
+  {
+    "id": "section/914027/line/46/msg_character",
+    "ja": "バルバロス",
+    "en": "Barbaros"
+  },
+  {
+    "id": "section/914027/line/46/msg_text",
+    "ja": "七つの大瀑布は我の大瀑布。\n我の果てしなき憧れにして、\n全て我が縄張りよ！",
+    "en": "All seven Great Waterfalls are mine. I dream of them without end, and I claim them all as my own!"
+  },
+  {
+    "id": "section/914027/line/47/msg_character",
+    "ja": "バルバロスの部下たち",
+    "en": "Barbaros's Crew"
+  },
+  {
+    "id": "section/914027/line/47/msg_text",
+    "ja": "おおおおーっ！\n旦那様決まったー！",
+    "en": "Ooooh! The master nailed it!"
+  },
+  {
+    "id": "section/914027/line/48/msg_character",
+    "ja": "バルバロス",
+    "en": "Barbaros"
+  },
+  {
+    "id": "section/914027/line/48/msg_text",
+    "ja": "旦那様ではない！\n船の上では船長と呼べと何度言ったらわかる。",
+    "en": "Not \"master\"! How many times must I tell you? While we are on a ship, you call me Captain!"
+  },
+  {
+    "id": "section/914027/line/49/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914027/line/49/msg_text",
+    "ja": "ふふ、姉様の寝顔、素敵です",
+    "en": "Hee hee. Sister's sleeping face is lovely."
+  },
+  {
+    "id": "section/914027/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914027/line/5/msg_text",
+    "ja": "その遊ぶ気満々の格好で\n王選候補としての務めを果たしてます\nアピールもどうかと思うけどな……",
+    "en": "And you're really leaning into doing your duty as a candidate for someone dressed like she's ready to have fun."
+  },
+  {
+    "id": "section/914027/line/50/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914027/line/50/msg_text",
+    "ja": "――不敬な凡愚共よな",
+    "en": "What insolent fools."
+  },
+  {
+    "id": "section/914027/line/51/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914027/line/51/msg_text",
+    "ja": "ちょっ、待って！　待てって姫さん！\nあいつ旦那様とか呼ばれてるし、\nたぶん貴族かなんかだわ！",
+    "en": "Whoa, wait! Wait, Princess! They're calling him master, so he's probably a noble or something!"
+  },
+  {
+    "id": "section/914027/line/52/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914027/line/52/msg_text",
+    "ja": "さすがにルグニカの領内に入ったわけでも\nないヴォラキア貴族を手打ちにしたら\n色々問題起こるから！",
+    "en": "If you cut down a Vollachian noble who hasn't so much as entered Lugunican territory, there'll be all kinds of trouble!"
+  },
+  {
+    "id": "section/914027/line/53/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914027/line/53/msg_text",
+    "ja": "ぐっだぐだだな……",
+    "en": "What a mess..."
+  },
+  {
+    "id": "section/914027/line/54/msg_character",
+    "ja": "バルバロスの部下たち",
+    "en": "Barbaros's Crew"
+  },
+  {
+    "id": "section/914027/line/54/msg_text",
+    "ja": "おおおおーっ！\n旦那様決まったー！",
+    "en": "Ooooh! The master nailed it!"
+  },
+  {
+    "id": "section/914027/line/54496/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914027/line/54496/msg_text",
+    "ja": "うう〜……",
+    "en": "Uuugh..."
+  },
+  {
+    "id": "section/914027/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914027/line/6/msg_text",
+    "ja": "つか、エミリアたんも気にすることないぜ？",
+    "en": "Anyway, you don't need to worry about it, Emilia-tan."
+  },
+  {
+    "id": "section/914027/line/63228/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/914027/line/63228/msg_text",
+    "ja": "――――。",
+    "en": "..."
+  },
+  {
+    "id": "section/914027/line/7/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914027/line/7/msg_text",
+    "ja": "で、でも……大瀑布にホロゥ船が出て、\n周りの人が困ってたなんて、\n私は全然知らなかったし………",
+    "en": "B-but I had no idea a Hollow ship had been appearing at the Great Waterfall or causing people trouble..."
+  },
+  {
+    "id": "section/914027/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914027/line/8/msg_text",
+    "ja": "フェルトのあれは、同じ立場なら\nロム爺に孝行して小旅行に連れ出したいけど",
+    "en": "Felt only said that 'cause if she were in your shoes, she'd want to take Old Man Rom on a nice little trip herself."
+  },
+  {
+    "id": "section/914027/line/89746/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914027/line/89746/msg_text",
+    "ja": "う……",
+    "en": "Uh..."
+  },
+  {
+    "id": "section/914027/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914027/line/9/msg_text",
+    "ja": "それを口にするのも小っ恥ずかしいから\nイライラして\nちょっと口が悪くなってただけだって",
+    "en": "She's too embarrassed to say that, so she's getting irritable and running her mouth a little."
+  },
+  {
+    "id": "section/914027/name",
+    "ja": "第11話B　謎の船",
+    "en": "Episode 11B · The Mystery Ship"
+  },
+  {
+    "id": "section/914027/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/914027/summary",
+    "ja": "第11話B　謎の船",
+    "en": "Episode 11B · The Mystery Ship"
+  }
+]

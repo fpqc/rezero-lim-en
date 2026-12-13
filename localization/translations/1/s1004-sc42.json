@@ -1,0 +1,412 @@
+[
+  {
+    "id": "section/1004/line/321/msg_text",
+    "ja": "――これまでの経験から、スナック菓子の袋\nを開けると彼女が現れる可能性に気づいたス\nバルが、袋を開けると……",
+    "en": "Remembering what happened before, Subaru realizes opening the snack bag might bring her running. He opens it to see…"
+  },
+  {
+    "id": "section/1004/line/322/msg_text",
+    "ja": "――王都の噴水前・昼",
+    "en": "At the Royal Capital Fountain — Day"
+  },
+  {
+    "id": "section/1004/line/323/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1004/line/323/msg_text",
+    "ja": "すんすん、すんすん。\nおにーさん、それなにー？\nすごーいい匂いするー",
+    "en": "Sniff, sniff. Sniff, sniff. Mister, what’s that? It smells soooo good!"
+  },
+  {
+    "id": "section/1004/line/323/option/0/msg_quote",
+    "ja": "……やっぱり、そういうことだよな",
+    "en": "…So that really is how it works."
+  },
+  {
+    "id": "section/1004/line/323/option/0/msg_quote_subject",
+    "ja": "納得する",
+    "en": "Take it in"
+  },
+  {
+    "id": "section/1004/line/323/option/1/msg_quote",
+    "ja": "予想はしてたけど、やっぱそうか",
+    "en": "I figured that might happen. Looks like I was right."
+  },
+  {
+    "id": "section/1004/line/323/option/1/msg_quote_subject",
+    "ja": "確信する",
+    "en": "Confirm your hunch"
+  },
+  {
+    "id": "section/1004/line/324/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/324/msg_text",
+    "ja": "お前、どこでもこの匂いに\n釣られて現れるんだな",
+    "en": "Doesn’t matter where I am, that smell always brings you running, huh?"
+  },
+  {
+    "id": "section/1004/line/325/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/325/msg_text",
+    "ja": "狙い通り、ってのもあれだが、\nこうやってきてくれたのはありがたいぜ",
+    "en": "I mean, I did plan it, but I’m glad you showed up."
+  },
+  {
+    "id": "section/1004/line/326/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1004/line/326/msg_text",
+    "ja": "ねえねえ、おにーさん、\nミミ、それほしー！　ダメ？",
+    "en": "Hey, hey, mister! Mimi wants some! Can I?"
+  },
+  {
+    "id": "section/1004/line/326/option/0/msg_quote",
+    "ja": "よし、いいぞ。好きなだけ食ってくれ",
+    "en": "Sure, go ahead. Have all you want."
+  },
+  {
+    "id": "section/1004/line/326/option/0/msg_quote_subject",
+    "ja": "気前良く",
+    "en": "Be generous"
+  },
+  {
+    "id": "section/1004/line/326/option/1/msg_quote",
+    "ja": "わかった。\nその代わり俺の話を聞いてくれ",
+    "en": "Okay. But in return, I want you to hear me out."
+  },
+  {
+    "id": "section/1004/line/326/option/1/msg_quote_subject",
+    "ja": "調子良く",
+    "en": "Ask for something in return"
+  },
+  {
+    "id": "section/1004/line/327/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1004/line/327/msg_text",
+    "ja": "うひゃー！　おにーさんいいひとー！\nミミ、すごー感謝！",
+    "en": "Yippee! Mister, you’re so nice! Mimi’s super grateful!"
+  },
+  {
+    "id": "section/1004/line/328/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/328/msg_text",
+    "ja": "で、ミミが現れたってことは、\n当然、その保護者も……",
+    "en": "And if Mimi’s here, naturally her guardian will be…"
+  },
+  {
+    "id": "section/1004/line/329/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1004/line/329/msg_text",
+    "ja": "おうおう、そこの兄ちゃん！\nうちのミミと何の話しとるんや？",
+    "en": "Oi, lad! What’re ya talking to our Mimi about?"
+  },
+  {
+    "id": "section/1004/line/330/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/330/msg_text",
+    "ja": "よし、ちゃんときてくれたな！\n待ってたぜ！",
+    "en": "Yes! You showed up. I’ve been waiting for you!"
+  },
+  {
+    "id": "section/1004/line/331/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1004/line/331/msg_text",
+    "ja": "は？　待ってた？\nワイをかいな。いったいなんやねん",
+    "en": "Huh? Waiting for me? What’s this about?"
+  },
+  {
+    "id": "section/1004/line/332/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1004/line/332/msg_text",
+    "ja": "あ、ダンチョー！\nこのおにーさん、オヒトヨシ！\nすごーおいしいものくれた！",
+    "en": "Oh, Captain! This mister’s a total softie! He gave Mimi something reeeally yummy!"
+  },
+  {
+    "id": "section/1004/line/333/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1004/line/333/msg_text",
+    "ja": "なんや、餌付けされとんのか、ミミ。\nえらいご機嫌やないか。\nこれやと、なんか礼をせなあかんな",
+    "en": "What’s this, Mimi? He’s been feedin’ ya treats? You look pleased as anything. Guess I owe him something now."
+  },
+  {
+    "id": "section/1004/line/333/option/0/msg_quote",
+    "ja": "そういうことなら、\nぜひ頼みたいことがあるんだ",
+    "en": "In that case, there’s something I’d really like to ask you."
+  },
+  {
+    "id": "section/1004/line/333/option/0/msg_quote_subject",
+    "ja": "真剣に頼む",
+    "en": "Ask earnestly"
+  },
+  {
+    "id": "section/1004/line/333/option/1/msg_quote",
+    "ja": "だったら頼む！\n俺に力を貸してほしいんだ！！",
+    "en": "Then please! I need you to help me!!"
+  },
+  {
+    "id": "section/1004/line/333/option/1/msg_quote_subject",
+    "ja": "力強く頼む",
+    "en": "Ask urgently"
+  },
+  {
+    "id": "section/1004/line/334/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1004/line/334/msg_text",
+    "ja": "頼み事やと？\nなんやようわからんけど、\nずいぶんと必死に頼むやないか",
+    "en": "A favor, is it? I don’t quite follow, but you’re awfully desperate to ask it."
+  },
+  {
+    "id": "section/1004/line/335/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1004/line/335/msg_text",
+    "ja": "とりあえず、話は聞こうやないか。\n協力するかはそれからの話や",
+    "en": "Let’s hear him out, at least. We can decide whether to help after that."
+  },
+  {
+    "id": "section/1004/line/336/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/336/msg_text",
+    "ja": "ああ、時間がないから手短に話す。\n実はだな――、",
+    "en": "Yeah. We don’t have much time, so I’ll keep it brief. Here’s what happened—"
+  },
+  {
+    "id": "section/1004/line/337/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1004/line/337/msg_text",
+    "ja": "つまり、兄ちゃんは探し物の真っ最中。\nで、物騒なとこにいく予定やから、\nワイらに一緒にきてほしいと",
+    "en": "So you’re lookin’ for something, lad. And you’re headed someplace dangerous, so ya want us along."
+  },
+  {
+    "id": "section/1004/line/338/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/338/msg_text",
+    "ja": "ああ、そういうことなんだ",
+    "en": "Yeah, that’s it exactly."
+  },
+  {
+    "id": "section/1004/line/339/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1004/line/339/msg_text",
+    "ja": "なるほどなぁ……。\nとはいえ、ワイらも本業は傭兵や。\n本当なら銭払ぅてもらわんとやが……",
+    "en": "Gotcha… But we’re mercenaries by trade. Ordinarily we’d have to charge ya…"
+  },
+  {
+    "id": "section/1004/line/340/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/340/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1004/line/341/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1004/line/341/msg_text",
+    "ja": "ま、ミミが世話になったことやしな。\n今日はお嬢から何にも言われてへんし、\n特別に引き受けたるわ",
+    "en": "Then again, ya did look after Mimi. The lady hasn’t given us orders today, either, so I’ll take this one as a special favor."
+  },
+  {
+    "id": "section/1004/line/342/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/342/msg_text",
+    "ja": "――！　本当か！　助かる！",
+    "en": "—! Really?! That’s a huge help!"
+  },
+  {
+    "id": "section/1004/line/343/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1004/line/343/msg_text",
+    "ja": "おー、お値打ち価格！",
+    "en": "Oooh, bargain price!"
+  },
+  {
+    "id": "section/1004/line/344/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1004/line/344/msg_text",
+    "ja": "そう、それや。\n次また雇われるときはこうはいかんからな。\nよう覚えといたってや！",
+    "en": "Aye, that’s what it is. Next time ya hire us, it won’t go like this. Remember that, all right?"
+  },
+  {
+    "id": "section/1004/line/345/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/345/msg_text",
+    "ja": "もちろんだ。すげぇ助かるよ",
+    "en": "Of course. You’re really helping me out here."
+  },
+  {
+    "id": "section/1004/line/346/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1004/line/346/msg_text",
+    "ja": "で、探し物はええけど、\nどこからぐるっと回るつもりや？",
+    "en": "Now, about that thing you’re lookin’ for. Where do ya want to start?"
+  },
+  {
+    "id": "section/1004/line/347/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/347/msg_text",
+    "ja": "ああ、それなんだが……貧民街で、\nちょっと探し人ってとこから始めたい",
+    "en": "Yeah, about that… I’d like to start by looking for somebody in the slums."
+  },
+  {
+    "id": "section/1004/line/348/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1004/line/348/msg_text",
+    "ja": "貧民街？",
+    "en": "The slums?"
+  },
+  {
+    "id": "section/1004/line/349/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/349/msg_text",
+    "ja": "そこに住んでる奴に用がある。\n……できれば、盗品蔵でヤバい奴と\n交渉が始まる前に徽章を買い取っておきたい",
+    "en": "I’ve got business with someone who lives there. …If I can, I want to buy the insignia before she starts negotiating with someone dangerous at the loot house."
+  },
+  {
+    "id": "section/1004/line/350/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/350/msg_text",
+    "ja": "ってわけで、地道な聞き込みからだ。\nちょいと地味だが、張り切っていこう！",
+    "en": "So we’ll start the old-fashioned way, asking around. It isn’t flashy, but let’s give it everything we’ve got!"
+  },
+  {
+    "id": "section/1004/line/351/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1004/line/351/msg_text",
+    "ja": "おー！　はりきりーっ！",
+    "en": "Oooh! Everything we’ve got!"
+  },
+  {
+    "id": "section/1004/line/352/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1004/line/352/msg_text",
+    "ja": "ま、何でもええけど\n夕飯までには片付けたいとこやな！",
+    "en": "Works for me. Let’s just get it done by dinner!"
+  },
+  {
+    "id": "section/1004/line/461/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/1004/line/461/msg_text",
+    "ja": "なんや急に？\nえらい気合い入った言い方やけど、\nワイらの力が必要なんか？",
+    "en": "Where’d that come from? You’re askin’ with a lot of fire in ya. Do you need our help?"
+  },
+  {
+    "id": "section/1004/line/462/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/1004/line/462/msg_text",
+    "ja": "やたー！\nおにーさん太っ腹ですなー！",
+    "en": "Yaaay! Mister’s so generous!"
+  },
+  {
+    "id": "section/1004/line/463/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/463/msg_text",
+    "ja": "このコンポタの匂いを\n嗅ぎつけてくれたってわけだな",
+    "en": "So you did pick up the scent of the corn potage."
+  },
+  {
+    "id": "section/1004/scene/42/name",
+    "ja": "誘引力",
+    "en": "An Irresistible Scent"
+  },
+  {
+    "id": "section/1004/scene/42/route",
+    "ja": "本編：ミミVer.",
+    "en": "Main Story: Mimi Version"
+  }
+]

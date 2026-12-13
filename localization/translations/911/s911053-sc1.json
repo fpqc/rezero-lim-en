@@ -1,0 +1,527 @@
+[
+  {
+    "id": "section/911053/line/1/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/911053/line/1/msg_text",
+    "ja": "だーれだ？",
+    "en": "Guess whooo?"
+  },
+  {
+    "id": "section/911053/line/10/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/10/msg_text",
+    "ja": "そして、勝負をかけるとまで言うなら\n細部にまでこだわるべきだろうと思い、\nこうして相応しい舞台を用意したわけさ",
+    "en": "And if one is to go so far as to make one's move, I thought every detail should be just so. Hence this fitting stage."
+  },
+  {
+    "id": "section/911053/line/11/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/11/msg_text",
+    "ja": "もちろん、格好だって抜かりはないよ？\n少し着飾ってみたんだけど、どう思う？",
+    "en": "Naturally, I haven't neglected my appearance. I dressed up a little. What do you think?"
+  },
+  {
+    "id": "section/911053/line/12/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/12/msg_text",
+    "ja": "一人の乙女であるボクとしては、\n誉め言葉の一つももらえると、ここまで\n頑張った甲斐もあるというものなんだけどね",
+    "en": "Speaking as a maiden myself, even a single compliment would make all this effort worthwhile."
+  },
+  {
+    "id": "section/911053/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/13/msg_text",
+    "ja": "あー、まぁいいんじゃねぇの？",
+    "en": "Uh, yeah. It's fine, I guess."
+  },
+  {
+    "id": "section/911053/line/14/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/14/msg_text",
+    "ja": "なんだい、その生返事は。\nそんなんじゃ、うら若き乙女であるところの\nボクの心には、まるで響かないよ",
+    "en": "What sort of half-hearted answer is that? You won't move a young maiden's heart like mine with a reply like that."
+  },
+  {
+    "id": "section/911053/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/15/msg_text",
+    "ja": "そもそも\n響かせようと思っちゃいないからな！",
+    "en": "I wasn't trying to move it in the first place!"
+  },
+  {
+    "id": "section/911053/line/16/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/16/msg_text",
+    "ja": "……まぁいいさ",
+    "en": "...Ah, well."
+  },
+  {
+    "id": "section/911053/line/17/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/17/msg_text",
+    "ja": "実のところ、ボクの本当の目的は、\nバレンタインについての疑問に対する答えを\n君から引き出すことだからね",
+    "en": "My real objective, to be honest, is to get you to answer a question about Valentine's Day."
+  },
+  {
+    "id": "section/911053/line/18/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/18/msg_text",
+    "ja": "形式に則ったやり取りへの協力が見込めない\n以上、普通に質問させてもらうとするよ",
+    "en": "Since you won't play along with the traditional exchange, I'll simply ask it straight."
+  },
+  {
+    "id": "section/911053/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/19/msg_text",
+    "ja": "最初っからそうしてくれると、\nこっちも身構えずに答えられるんだけどな。\nんで、何が聞きたいんだ？",
+    "en": "If you'd done that from the start, I could've answered without getting so defensive. So what do you want to know?"
+  },
+  {
+    "id": "section/911053/line/2/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/2/msg_text",
+    "ja": "エキドナだとわかっちゃいるが、\n愛想の良い返事は品切れ中だ。以上",
+    "en": "I know it's Echidna, but I'm fresh out of charming replies. The end."
+  },
+  {
+    "id": "section/911053/line/20/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/20/msg_text",
+    "ja": "では遠慮なく質問させてもらうよ",
+    "en": "Very well. I won't hold back."
+  },
+  {
+    "id": "section/911053/line/21/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/21/msg_text",
+    "ja": "母親から貰ったチョコレートは\nバレンタインでもらったチョコレートの数に\n計上していいものなのだろうか？",
+    "en": "When you count the chocolates you got for Valentine's Day, are you allowed to include the chocolate your mother gave you?"
+  },
+  {
+    "id": "section/911053/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/22/msg_text",
+    "ja": "は……？",
+    "en": "Huh...?"
+  },
+  {
+    "id": "section/911053/line/23/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/23/msg_text",
+    "ja": "少し言い方が悪かったかな？\nなに、数に入れることに\n疑問を抱いているわけじゃないんだよ",
+    "en": "Perhaps I phrased that poorly. I don't mean that I myself have any objections to counting it."
+  },
+  {
+    "id": "section/911053/line/24/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/24/msg_text",
+    "ja": "むしろ他のチョコレートと同じく\n物体として目の前に存在するにもかかわらず。",
+    "en": "It exists in front of you as a physical object, just like all the other chocolate."
+  },
+  {
+    "id": "section/911053/line/25/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/25/msg_text",
+    "ja": "贈ったのが母親というだけで、\nなぜそれを計上することに躊躇が生じるのか",
+    "en": "So why does the mere fact that it came from your mother make you hesitate to count it?"
+  },
+  {
+    "id": "section/911053/line/26/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/26/msg_text",
+    "ja": "心理的なものなのか、外的要因なのか、\nはたまたそれはすでに別種の催しになって\nいて、偶然同じ形をしているだけなのか",
+    "en": "Is it psychological? An outside influence? Or is it a different custom that just happens to take the same form?"
+  },
+  {
+    "id": "section/911053/line/27/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/27/msg_text",
+    "ja": "ボクの知識では、答えが導き出せなくてね",
+    "en": "I haven't been able to deduce the answer from what I know."
+  },
+  {
+    "id": "section/911053/line/28/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/28/msg_text",
+    "ja": "それでも、『強欲の魔女』としてこの問題を\n解かずにおくわけにはいかないのさ。\n厄介な性分だと、自覚はしているとも",
+    "en": "As the Witch of Greed, I simply cannot leave the question unanswered. I am aware it's a troublesome trait."
+  },
+  {
+    "id": "section/911053/line/29/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/29/msg_text",
+    "ja": "で、どうなんだい？\n君の答えを聞かせてくれ",
+    "en": "So, what do you think? Tell me your answer."
+  },
+  {
+    "id": "section/911053/line/3/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/3/msg_text",
+    "ja": "……おかしいな、ボクの知る限りでは",
+    "en": "...How strange. As far as I know, you're supposed to say something like..."
+  },
+  {
+    "id": "section/911053/line/30/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/30/msg_text",
+    "ja": "の？",
+    "en": "Your...?"
+  },
+  {
+    "id": "section/911053/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/31/msg_text",
+    "ja": "ノーコメント！",
+    "en": "No comment!"
+  },
+  {
+    "id": "section/911053/line/32/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/32/msg_text",
+    "ja": "ええっ！？",
+    "en": "What?!"
+  },
+  {
+    "id": "section/911053/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/33/msg_text",
+    "ja": "俺みたいな、母親からもらうチョコが貴重な\n数字の人間だって、本当はそんなこと……",
+    "en": "For a guy like me, Mom's chocolate goes a long way toward making up the numbers. It isn't like I actually..."
+  },
+  {
+    "id": "section/911053/line/34/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/34/msg_text",
+    "ja": "興味深い反応だね。ぜひとも\nその先の話をきちんと聞かせてくれないか？",
+    "en": "What an intriguing reaction. I'd love to hear the rest of that thought."
+  },
+  {
+    "id": "section/911053/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/35/msg_text",
+    "ja": "悪魔か！？",
+    "en": "Are you a demon?!"
+  },
+  {
+    "id": "section/911053/line/36/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/36/msg_text",
+    "ja": "ひどいなぁ。ボクはただの魔女だよ",
+    "en": "How rude. I'm only a witch."
+  },
+  {
+    "id": "section/911053/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/37/msg_text",
+    "ja": "ああそうだよな！　魔女だよな！！\n今までで一番魔女だわ！",
+    "en": "Yeah, you sure are! I've never met anyone more of a witch in my life!"
+  },
+  {
+    "id": "section/911053/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/38/msg_text",
+    "ja": "とにかくノーコメントだ。\nこれ以上は、思春期男子のガラスのハートに\n二度と直せない亀裂が入るからな！",
+    "en": "Anyway, no comment. One more word and you'll crack this teenage boy's delicate glass heart beyond repair!"
+  },
+  {
+    "id": "section/911053/line/39/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/39/msg_text",
+    "ja": "ふむ、これ以上の答えは望めないようだね。\n君の意思を支配し、望む答えが引き出せる\nまでここに留め置くのも吝かではないが――",
+    "en": "Hmm, I doubt I'll get more of an answer from you. I wouldn't be averse to taking away your free will and keeping you until I did, but..."
+  },
+  {
+    "id": "section/911053/line/4/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/4/msg_text",
+    "ja": "『えー、誰だろう。わからないなー』",
+    "en": "“Oh, who could it be? I can't tell!”"
+  },
+  {
+    "id": "section/911053/line/40/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/40/msg_text",
+    "ja": "今日のところは諦めるとしよう",
+    "en": "I suppose I'll give up for today."
+  },
+  {
+    "id": "section/911053/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/42/msg_text",
+    "ja": "そこは吝かに思ってくれよ！",
+    "en": "You should absolutely be averse to that!"
+  },
+  {
+    "id": "section/911053/line/43/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/43/msg_text",
+    "ja": "知識欲の権化『強欲の魔女』たるボクには\nなかなかに難しい相談だね、それは",
+    "en": "I'm the Witch of Greed, the very embodiment of the thirst for knowledge. That's rather a lot to ask of me."
+  },
+  {
+    "id": "section/911053/line/44/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/44/msg_text",
+    "ja": "さて、今日はこれでお開きとしようか",
+    "en": "Well, let's call it a day, shall we?"
+  },
+  {
+    "id": "section/911053/line/45/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/45/msg_text",
+    "ja": "――と、そうだ。\n最後に一つ、別の質問をさせてもらうよ",
+    "en": "...Oh, that's right. There's one last thing I'd like to ask you."
+  },
+  {
+    "id": "section/911053/line/46/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/46/msg_text",
+    "ja": "明言せずに渡したとき、本命チョコと\n義理チョコを見分ける方法ってあるのかい？",
+    "en": "When no one says it outright, is there a way to tell chocolate given for love from chocolate given out of obligation?"
+  },
+  {
+    "id": "section/911053/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/47/msg_text",
+    "ja": "なんでそんなことを――",
+    "en": "Why would you ask me that...?"
+  },
+  {
+    "id": "section/911053/line/48/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/48/msg_text",
+    "ja": "というわけで、はい、\nこれはボクからのほんの気持ちだよ",
+    "en": "And with that said, here. A little something from me."
+  },
+  {
+    "id": "section/911053/line/49/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/49/msg_text",
+    "ja": "じゃあ、これで本当にお開きだ。\nまた会おう",
+    "en": "Now we're really done for today. Until next time."
+  },
+  {
+    "id": "section/911053/line/5/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/5/msg_text",
+    "ja": "みたいなやり取りが続くはずなんだけど。\nもしかして、何か間違っていたかな？",
+    "en": "That's how the conversation is meant to go. Did I get something wrong?"
+  },
+  {
+    "id": "section/911053/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/50/msg_text",
+    "ja": "あっ、おい！\nこっちの質問にも答えて――",
+    "en": "Hey, wait! Answer my question, too...!"
+  },
+  {
+    "id": "section/911053/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/51/msg_text",
+    "ja": "っていうか、どうやって帰ればいいんだよ！\nおい、エキドナ！　カムバーック！",
+    "en": "And how am I supposed to get home?! Hey, Echidna! Come baaaack!"
+  },
+  {
+    "id": "section/911053/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/6/msg_text",
+    "ja": "別に間違ってないけど、なんでお前の知識は\nそう変な方向に偏ってるんだ……？",
+    "en": "You didn't, exactly. Why does everything you know skew in such a weird direction, though?"
+  },
+  {
+    "id": "section/911053/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/7/msg_text",
+    "ja": "っていうかまず、なんで遊園地？",
+    "en": "And first things first, why an amusement park?"
+  },
+  {
+    "id": "section/911053/line/73233/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/911053/line/73233/msg_text",
+    "ja": "の――",
+    "en": "My..."
+  },
+  {
+    "id": "section/911053/line/8/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/8/msg_text",
+    "ja": "偏っているとは、ひどい言われようだ。\nとはいえ、この状況の意図が気になるのは\n無理もない話かもしれないね",
+    "en": "Skewed? How unkind. Still, I suppose I can't blame you for wondering what all this is for."
+  },
+  {
+    "id": "section/911053/line/9/msg_character",
+    "ja": "エキドナ",
+    "en": "Echidna"
+  },
+  {
+    "id": "section/911053/line/9/msg_text",
+    "ja": "実は今、乙女の勝負の日とも言われる催事、\n『ばれんたいん』への興味が\n湧きに湧いて止まらないんだ",
+    "en": "You see, my curiosity about “Valentine's Day,” sometimes called the day a maiden makes her move, simply won't stop growing."
+  },
+  {
+    "id": "section/911053/name",
+    "ja": "2023年2月　ガチャ登場　【魔女のバレンタイン】エキドナ",
+    "en": "February 2023 · Gacha Debut · [A Witch's Valentine] Echidna"
+  },
+  {
+    "id": "section/911053/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/911053/summary",
+    "ja": "2023年2月　ガチャ登場　【魔女のバレンタイン】エキドナ",
+    "en": "February 2023 · Gacha Debut · [A Witch's Valentine] Echidna"
+  }
+]

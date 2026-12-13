@@ -1,0 +1,972 @@
+[
+  {
+    "id": "section/7016/line/1/msg_text",
+    "ja": "――雪祭りも無事に閉幕となり、ロズワール\n邸ではその打ち上げとして酒宴が催される。",
+    "en": "The snow festival ends without a hitch. Roswaal’s mansion hosts a banquet to celebrate."
+  },
+  {
+    "id": "section/7016/line/10/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/7016/line/10/msg_text",
+    "ja": "大丈夫ですよ。\n代わりにスバルくんの寝顔を今夜は普段より\n長く見させてもらうことにしますから",
+    "en": "It’s all right. I’ll just watch you sleep a little longer than usual tonight."
+  },
+  {
+    "id": "section/7016/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/11/msg_text",
+    "ja": "そうかそうか、欲のない……ん？",
+    "en": "I see. You really don’t ask for much… Hmm?"
+  },
+  {
+    "id": "section/7016/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/12/msg_text",
+    "ja": "今なんか変なこと言った？　寝顔？",
+    "en": "Did you just say something strange? Watch me sleep?"
+  },
+  {
+    "id": "section/7016/line/13/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/7016/line/13/msg_text",
+    "ja": "いいえ？\n何にも変なことなんて言ってませんよー",
+    "en": "Did I? I didn’t say anything strange at all."
+  },
+  {
+    "id": "section/7016/line/14/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/7016/line/14/msg_text",
+    "ja": "それにしても、これだけのお酒が\nこの屋敷の地下に残っていたとはねーぇ",
+    "en": "Still, to think all this liquor was left under the mansion."
+  },
+  {
+    "id": "section/7016/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/15/msg_text",
+    "ja": "ああ。っていうか、ロズっちもありがとな。\nお祖母さんのお酒、\nこの宴会で使わせてもらっちゃってさ",
+    "en": "Yeah. Thanks, Rozzy. It was nice of you to let us serve your grandmother’s liquor at the party."
+  },
+  {
+    "id": "section/7016/line/16/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/7016/line/16/msg_text",
+    "ja": "構わないとも。\nお酒は飲まれてこそだからねーぇ。\n私も祖母ほどの酒豪ではないのだし",
+    "en": "Of course. Liquor is meant to be drunk, you kno-o-ow. I’m hardly the drinker my grandmother was, anyway."
+  },
+  {
+    "id": "section/7016/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/17/msg_text",
+    "ja": "ロズっちのお祖母さんって\nどんな人だったんだろうな。\n想像がつかねぇ",
+    "en": "I wonder what your grandma was like, Rozzy. I can’t picture her."
+  },
+  {
+    "id": "section/7016/line/18/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/7016/line/18/msg_text",
+    "ja": "さぁ？　我が家は代々短命でね。\n私も、祖母とは面識がないのさ",
+    "en": "Who knows? My family has been short-lived for generations. I never met her."
+  },
+  {
+    "id": "section/7016/line/19/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/7016/line/19/msg_text",
+    "ja": "父や母と過ごした時間も\nそれほど長くはないしねーぇ",
+    "en": "I didn’t spend much time with my father and mother, either."
+  },
+  {
+    "id": "section/7016/line/199/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/199/msg_text",
+    "ja": "ほら、レム、立てるか？\nエミリアたんも大丈夫？",
+    "en": "Come on, Rem. Can you stand? Are you all right, Emilia-tan?"
+  },
+  {
+    "id": "section/7016/line/2/msg_text",
+    "ja": "――ロズワール邸内の宴会場・夜",
+    "en": "—Roswaal’s mansion, banquet hall. Night."
+  },
+  {
+    "id": "section/7016/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/20/msg_text",
+    "ja": "あー、悪い。聞くつもりはなかったんだ",
+    "en": "Oh, sorry. I didn’t mean to pry."
+  },
+  {
+    "id": "section/7016/line/200/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/7016/line/200/msg_text",
+    "ja": "はい、立てますスバルくんスバルくん\nろこに、いきますかー？",
+    "en": "Yes, I can stand, Subaru, Subaru. Where are we goin’?"
+  },
+  {
+    "id": "section/7016/line/201/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7016/line/201/msg_text",
+    "ja": "大丈夫ってなーにー？\nスバルはまだ12歳なんだからー\n私にちゃーんとまかせてー",
+    "en": "What’s “all right” mean? You’re only twelve, Subaru. Leave everything to meee."
+  },
+  {
+    "id": "section/7016/line/202/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/202/msg_text",
+    "ja": "うおおお、\n酔ってる女の子たちの対応って大変！",
+    "en": "Aaah, drunk girls are a lot of work!"
+  },
+  {
+    "id": "section/7016/line/203/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/203/msg_text",
+    "ja": "でも、今、世界で一番幸せな苦労を\n背負っている気がする！",
+    "en": "But I feel like I’ve got the happiest burden in the world right now!"
+  },
+  {
+    "id": "section/7016/line/21/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/7016/line/21/msg_text",
+    "ja": "気にしてはいないさ。\nちなみにスバルくん、\n君はお酒はどうなんだい？",
+    "en": "It doesn’t bother me. But tell me, Subaru, what kind of drinker are you?"
+  },
+  {
+    "id": "section/7016/line/22/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/7016/line/22/msg_text",
+    "ja": "いくらでも飲めちゃう方かな？　それとも、\n匂いを嗅いだだけで真っ赤になって",
+    "en": "Can you drink as much as you like? Or do you turn bright red at the mere smell of alcohol and say…"
+  },
+  {
+    "id": "section/7016/line/23/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/7016/line/23/msg_text",
+    "ja": "『今夜は、帰りたくないの……』",
+    "en": "“I don’t want to go home tonight…”"
+  },
+  {
+    "id": "section/7016/line/24/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/7016/line/24/msg_text",
+    "ja": "とか、言い出しちゃう方かーぁな？",
+    "en": "Is that the kind you a-a-are?"
+  },
+  {
+    "id": "section/7016/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/25/msg_text",
+    "ja": "その合コンで出るという噂の発言、\nこっちでもあるのか……",
+    "en": "I heard people say that at singles mixers back home. You say it here, too?"
+  },
+  {
+    "id": "section/7016/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/26/msg_text",
+    "ja": "俺はあんまり積極的に酒飲んだことないよ。\nお酒は二十歳になってから",
+    "en": "I’ve never made a point of drinking much. Wait till you’re twenty to drink, and all that."
+  },
+  {
+    "id": "section/7016/line/27/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/7016/line/27/msg_text",
+    "ja": "おやおや、それはそれは、\nずいぶんと気の長い考えだーぁね",
+    "en": "My, my. You’re prepared to wait quite a lo-o-ong time."
+  },
+  {
+    "id": "section/7016/line/28/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/7016/line/28/msg_text",
+    "ja": "スバルくんの性格からしたら\n絶対にいきがって、嗜好品には\n手を出すものだと思っていたのに……",
+    "en": "Knowing you, I thought you’d want to act grown up and try all sorts of indulgences…"
+  },
+  {
+    "id": "section/7016/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/29/msg_text",
+    "ja": "なかったとは言わねぇよ。\nでも、一回やろうとして\n親父にしこたま怒られた",
+    "en": "Can’t say I didn’t. But when I tried once, Dad gave me hell."
+  },
+  {
+    "id": "section/7016/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/3/msg_text",
+    "ja": "えー、本日はロズワール邸雪祭りに\nご参加ありがとうございました！\nそしてお疲れ様でした！",
+    "en": "Ahem. Thank you for coming to the Roswaal Mansion Snow Festival! And thank you for all your hard work!"
+  },
+  {
+    "id": "section/7016/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/30/msg_text",
+    "ja": "母ちゃんも見当違いの叱り方してくるし",
+    "en": "And Mom yelled at me about something totally different."
+  },
+  {
+    "id": "section/7016/line/31/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7016/line/31/msg_text",
+    "ja": "お酒って子どもが飲んじゃいけないのよ。\n背が伸びなくなるんだから",
+    "en": "Children aren’t supposed to drink. It stops them from growing taller."
+  },
+  {
+    "id": "section/7016/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/32/msg_text",
+    "ja": "言っとくけど、俺って王国の法律破るほど\n子どもじゃないからね！",
+    "en": "Just so you know, I’m not so young that I’d be breaking the kingdom’s laws!"
+  },
+  {
+    "id": "section/7016/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/33/msg_text",
+    "ja": "今年で18だから！　大人、大人！",
+    "en": "I’m turning eighteen this year! I’m an adult, an adult!"
+  },
+  {
+    "id": "section/7016/line/34/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7016/line/34/msg_text",
+    "ja": "大人ってそんな風に大騒ぎしないと思うの。\nでも、スバルって18歳なんだ。\nすごーく意外……もっと若いと思ってた",
+    "en": "I don’t think adults shout about it like that. But you’re eighteen? I’m reeeally surprised… I thought you were younger."
+  },
+  {
+    "id": "section/7016/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/35/msg_text",
+    "ja": "ちなみに何歳に見えてた？",
+    "en": "How old did you think I looked?"
+  },
+  {
+    "id": "section/7016/line/36/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7016/line/36/msg_text",
+    "ja": "12……ううん、13歳！　13歳ぐらい！",
+    "en": "Twelve… No, thirteen! Around thirteen!"
+  },
+  {
+    "id": "section/7016/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/37/msg_text",
+    "ja": "フェルトより年下じゃねぇか！\n言い直しても大差ないからね！",
+    "en": "That’s younger than Felt! And changing your answer made hardly any difference!"
+  },
+  {
+    "id": "section/7016/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/38/msg_text",
+    "ja": "それよりエミリアたんの方こそどうよ？",
+    "en": "What about you, Emilia-tan?"
+  },
+  {
+    "id": "section/7016/line/39/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7016/line/39/msg_text",
+    "ja": "私もお酒って飲んだことないの。\nあ、私もちゃんとお酒が飲める歳です。\n13歳じゃありません",
+    "en": "I’ve never had a drink, either. Oh, but I’m old enough, really. I’m not thirteen."
+  },
+  {
+    "id": "section/7016/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/4/msg_text",
+    "ja": "俺もなんだかんだで楽しかった。\n来年またパックが発魔期になったら、\nそのときはまた雪祭りを！",
+    "en": "I wound up having a good time myself. If Puck has another mana season next year, let’s throw another snow festival!"
+  },
+  {
+    "id": "section/7016/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/40/msg_text",
+    "ja": "そこは疑ってないし、\nエミリアたんが13なら俺が犯罪になるよ",
+    "en": "I wasn’t worried about that. If you were thirteen, I’d be the one in trouble with the law."
+  },
+  {
+    "id": "section/7016/line/41/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7016/line/41/msg_text",
+    "ja": "なんでスバルが犯罪になるの？　",
+    "en": "Why would you be in trouble?"
+  },
+  {
+    "id": "section/7016/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/42/msg_text",
+    "ja": "それはエミリアたんが\n罪を犯したくなるぐらい可愛いから……",
+    "en": "Because you’re so adorable I could be tempted to break the law…"
+  },
+  {
+    "id": "section/7016/line/43/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7016/line/43/msg_text",
+    "ja": "それでね、お酒なんだけど\nパックが飲んじゃダメだよーって",
+    "en": "Anyway, about the drink. Puck told me I shouldn’t have any."
+  },
+  {
+    "id": "section/7016/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/44/msg_text",
+    "ja": "聞いたのにスルーすんの！？",
+    "en": "You asked, and now you’re just ignoring me?!"
+  },
+  {
+    "id": "section/7016/line/45/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/7016/line/45/msg_text",
+    "ja": "当たり前だよ。お酒なんて\n悪い大人の飲み物さ。ボクの可愛い娘は、\nそんなものに手を出す必要なんてありません",
+    "en": "Of course. Alcohol is for wicked grown-ups. My darling daughter doesn’t need to touch the stuff."
+  },
+  {
+    "id": "section/7016/line/46/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/7016/line/46/msg_text",
+    "ja": "リアの前に出てくるお酒は、\n片っ端からボクが飲み尽くすからね。\nリアはやらせないぞー。シュッシュッ",
+    "en": "If any liquor comes Lia’s way, I’ll drink it all myself. You’re not getting to her! Hyah, hyah!"
+  },
+  {
+    "id": "section/7016/line/47/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/7016/line/47/msg_text",
+    "ja": "まぁ、今宵くらいはいいんじゃないかい？\nほら、せっかく酒蔵から見つかった\n年代物のお酒がこんなにあるのだからねーぇ",
+    "en": "Surely tonight’s an exception? Look at all this fine old liquor we found in the cellar."
+  },
+  {
+    "id": "section/7016/line/48/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/7016/line/48/msg_text",
+    "ja": "どうぞ、エミリア様",
+    "en": "Here you are, Lady Emilia."
+  },
+  {
+    "id": "section/7016/line/49/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7016/line/49/msg_text",
+    "ja": "あ、ありがとう。ロズワール……",
+    "en": "Oh, thank you, Roswaal…"
+  },
+  {
+    "id": "section/7016/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/5/msg_text",
+    "ja": "今度はもっと派手にやろう！",
+    "en": "And next time, let’s make it even bigger!"
+  },
+  {
+    "id": "section/7016/line/50/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7016/line/50/msg_text",
+    "ja": "んー？　どしたの、スバル。\nにゃんだか……あは、すごーく変な顔",
+    "en": "Hmm? What’s wrong, Subaru? You’ve got a reeeally funny face all of a sudden. Hehe."
+  },
+  {
+    "id": "section/7016/line/51/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7016/line/51/msg_text",
+    "ja": "それにこんなにいっぱい\n増えちゃって、ズルい。\nスバルみんなでお菓子を独り占めするんだー",
+    "en": "And you’ve gone and made so many of yourself. That’s cheating. The Subarus will keep all the sweets to themselves."
+  },
+  {
+    "id": "section/7016/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/52/msg_text",
+    "ja": "変な顔は傷付くし、増えてねえ！\nあー、もう、エミリアたんダメだってば。\nほら、こんなにポロポロこぼしちゃって……",
+    "en": "Calling my face funny hurts, and there’s still only one of me! Come on, Emilia-tan, stop. Look, you’re dropping crumbs everywhere…"
+  },
+  {
+    "id": "section/7016/line/53/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7016/line/53/msg_text",
+    "ja": "うみゅ……お酒おいしぃ。\nこんなの、今まで内緒にしてたなんてズルい。",
+    "en": "Mmmya… This is good. It isn’t fair you’ve kept it a secret from me all this time."
+  },
+  {
+    "id": "section/7016/line/54/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7016/line/54/msg_text",
+    "ja": "みんなで私に隠れてこっそり……こっそり？\nこっそりなんでしょー、ふふふっ",
+    "en": "All of you sneaking around behind my back… Sneaking? That’s what you were doing, riiight? Hehehe."
+  },
+  {
+    "id": "section/7016/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/55/msg_text",
+    "ja": "ああ、もう、可愛いなこの子！",
+    "en": "Oh, come on. She’s too cute!"
+  },
+  {
+    "id": "section/7016/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/56/msg_text",
+    "ja": "想像通りといえば想像通りだし、\nイメージ通りといえばイメージ通りだけど",
+    "en": "I guess it’s what I pictured. Pretty much exactly what I pictured, even."
+  },
+  {
+    "id": "section/7016/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/57/msg_text",
+    "ja": "やっぱりエミリアたんは酒に弱い上に\n酒癖も悪かったか……",
+    "en": "Emilia-tan can’t handle a drink, and sure enough, she gets messy when she’s drunk…"
+  },
+  {
+    "id": "section/7016/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/58/msg_text",
+    "ja": "できれば飲むのを無理やり止めて、\n子守歌でも歌って寝かしつけたいとこだけど",
+    "en": "If I could, I’d take the drink away and sing her a lullaby till she went to sleep…"
+  },
+  {
+    "id": "section/7016/line/59/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/7016/line/59/msg_text",
+    "ja": "――スバルくん",
+    "en": "—Subaru."
+  },
+  {
+    "id": "section/7016/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/6/msg_text",
+    "ja": "ってことで……乾杯！",
+    "en": "So, without further ado… Cheers!"
+  },
+  {
+    "id": "section/7016/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/60/msg_text",
+    "ja": "はい、なんでしょう、レムさん",
+    "en": "Yes? What is it, Rem?"
+  },
+  {
+    "id": "section/7016/line/61/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/7016/line/61/msg_text",
+    "ja": "かぷり",
+    "en": "Chomp."
+  },
+  {
+    "id": "section/7016/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/62/msg_text",
+    "ja": "痛いんですけど、レムさん",
+    "en": "That hurts, Rem."
+  },
+  {
+    "id": "section/7016/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/63/msg_text",
+    "ja": "しかし、よもやレムも酒乱だったか。\nまさか酒の匂いだけで\nこんなぐでんぐでんになるとは",
+    "en": "To think Rem’s a messy drunk too. I never thought she could get this plastered just from the smell."
+  },
+  {
+    "id": "section/7016/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/64/msg_text",
+    "ja": "けど、それなら料理とかで酒を使うときは\nどうなんだよ。ロズっちにワインとか注ぐ\nときもあるだろうに",
+    "en": "How do you manage when you cook with liquor, then? You have to pour wine for Rozzy, too."
+  },
+  {
+    "id": "section/7016/line/65/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/7016/line/65/msg_text",
+    "ja": "バカにしないでくらさい、スバルくん。\nスバルくん。スバルくん",
+    "en": "Don’t make fun of me, Shubaru. Subaru. Subaru."
+  },
+  {
+    "id": "section/7016/line/65692/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/7016/line/65692/msg_text",
+    "ja": "……ゴロゴロ",
+    "en": "…Purr, purr."
+  },
+  {
+    "id": "section/7016/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/66/msg_text",
+    "ja": "いつもの三倍呼んでくれるな。\nえっと、どういうこと？",
+    "en": "Three times as many “Subarus” as usual. Uh, what do you mean?"
+  },
+  {
+    "id": "section/7016/line/67/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/7016/line/67/msg_text",
+    "ja": "いつもは大事なお仕事なんれすから\n気を張っていまふ",
+    "en": "Normally I’m doing important work, so I stay on my toesies."
+  },
+  {
+    "id": "section/7016/line/68/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/7016/line/68/msg_text",
+    "ja": "れも、今日は楽しい席なのれ、\nちょっと気が緩んでしまいまひた。\nらから、スバルくんのせーれす",
+    "en": "But thish is a fun party, so I let my guard down a li’l. Thass why it’s your fault, Subaru."
+  },
+  {
+    "id": "section/7016/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/69/msg_text",
+    "ja": "猫か！　鬼のはずだろ……ってか、\n俺の知識だと\n鬼って酒に強いイメージなんだが",
+    "en": "Are you a cat?! I thought you were an oni… Actually, I always pictured oni being able to drink a lot."
+  },
+  {
+    "id": "section/7016/line/7/msg_character",
+    "ja": "一同",
+    "en": "Everyone"
+  },
+  {
+    "id": "section/7016/line/7/msg_text",
+    "ja": "乾杯！",
+    "en": "Cheers!"
+  },
+  {
+    "id": "section/7016/line/70/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/7016/line/70/msg_text",
+    "ja": "鬼族が種族的に酒に強いのは事実ね。\n小さい頃からラムもよく、\n大人たちと酒宴で飲み比べをしたものだわ",
+    "en": "It’s true oni can hold their liquor. When I was little, I often took on the adults in drinking contests at banquets."
+  },
+  {
+    "id": "section/7016/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/71/msg_text",
+    "ja": "当たり前のように未成年時代の飲酒を\n告白してくれたな。\n鬼のルールに口出しするつもりはねぇけど",
+    "en": "You just admitted you drank underage like it was nothing. I’m not about to tell oni what their rules should be, though."
+  },
+  {
+    "id": "section/7016/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/72/msg_text",
+    "ja": "でも、実際、ラムは顔色も呂律も\n怪しくなってないな",
+    "en": "But you haven’t changed color or started slurring, Ram."
+  },
+  {
+    "id": "section/7016/line/73/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/7016/line/73/msg_text",
+    "ja": "当然でしょう。鍛え方が違うわ",
+    "en": "Of course. I’m better trained."
+  },
+  {
+    "id": "section/7016/line/74/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/7016/line/74/msg_text",
+    "ja": "レムも酒席を堪能しているようね。\n微笑ましいわ",
+    "en": "Rem seems to be enjoying the party too. How sweet."
+  },
+  {
+    "id": "section/7016/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/75/msg_text",
+    "ja": "これが堪能……まぁ、この上なく\n堪能してるように見えるけど",
+    "en": "Enjoying it… Well, she does look like she couldn’t be enjoying it more."
+  },
+  {
+    "id": "section/7016/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/76/msg_text",
+    "ja": "そして悲しいことに、\n俺も鬼ほどじゃないにしても\n酒には強いみたいだ",
+    "en": "Sadly, it seems I can hold my drink too, even if I’m not on the level of an oni."
+  },
+  {
+    "id": "section/7016/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/77/msg_text",
+    "ja": "エミリアたんやレムみたいに\n酔っぱらって新たな魅力が\n開花してくれりゃよかったんだが",
+    "en": "I wouldn’t have minded getting drunk and discovering a hidden charm like Emilia-tan and Rem."
+  },
+  {
+    "id": "section/7016/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/78/msg_text",
+    "ja": "結局、この席で俺が得た収穫は、\n酒の味と、女の子にはうかつに\n酒を飲ませちゃいけないって教訓か",
+    "en": "So all I got out of this party was a taste of liquor and a lesson about letting girls drink without thinking it through."
+  },
+  {
+    "id": "section/7016/line/79/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/7016/line/79/msg_text",
+    "ja": "それも極端な話の気がするわね",
+    "en": "That seems like an extreme conclusion."
+  },
+  {
+    "id": "section/7016/line/8/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/7016/line/8/msg_text",
+    "ja": "お疲れ様です、スバルくん",
+    "en": "Well done today, Subaru."
+  },
+  {
+    "id": "section/7016/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/80/msg_text",
+    "ja": "ラムは予想通りの酒豪、\nロズっちもまあまあ普通に飲めてて\nこれも予想通り、パックは――",
+    "en": "Ram can drink anyone under the table as expected, Rozzy holds his own as expected, and Puck…"
+  },
+  {
+    "id": "section/7016/line/81/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/7016/line/81/msg_text",
+    "ja": "あは、あはは〜",
+    "en": "Ah, ahaha…"
+  },
+  {
+    "id": "section/7016/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/82/msg_text",
+    "ja": "酒の入った器でアルコール風呂か。\nエミリアたんの酒は全部飲み尽くすって\n言うだけのことはあるわ",
+    "en": "An alcohol bath in a bowl of liquor. Well, you did say you’d drink anything meant for Emilia-tan."
+  },
+  {
+    "id": "section/7016/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/83/msg_text",
+    "ja": "エミリアたんに酒は飲ませないなんて\n言ってたくせに、その心意気は\nすっかり忘れてやがるようだが……",
+    "en": "You were so determined not to let her have any, too. Think you’ve forgotten all about that…"
+  },
+  {
+    "id": "section/7016/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/84/msg_text",
+    "ja": "ま、でもみんな打ち上げを\n楽しめてるようで何より――と、\nそういやベア子は？",
+    "en": "Still, at least everyone’s enjoying the party… Wait, where’s Beako?"
+  },
+  {
+    "id": "section/7016/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/85/msg_text",
+    "ja": "あ、なんだ、ベア子、あの野郎……。\nどれ、ちょっとからかってくるか",
+    "en": "Oh, I see you, Beako, you little… Right, I’m going to go tease her."
+  },
+  {
+    "id": "section/7016/line/86/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/86/msg_text",
+    "ja": "とはいえ、レムに寄っかかられてる\nこの状態だと……",
+    "en": "Although, with Rem leaning on me like this…"
+  },
+  {
+    "id": "section/7016/line/86/option/0/msg_quote",
+    "ja": "エミリアたん、悪いけど\nレム預かってて",
+    "en": "Emilia-tan, could you look after Rem for a second?"
+  },
+  {
+    "id": "section/7016/line/86/option/0/msg_quote_subject",
+    "ja": "エミリアに頼む",
+    "en": "Ask Emilia"
+  },
+  {
+    "id": "section/7016/line/86/option/1/msg_quote",
+    "ja": "さすがにこっちも\n放置ってわけにはいかねぇか",
+    "en": "I guess I can’t just leave these two here."
+  },
+  {
+    "id": "section/7016/line/86/option/1/msg_quote_subject",
+    "ja": "自分でどうにか",
+    "en": "Handle it yourself"
+  },
+  {
+    "id": "section/7016/line/87/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/7016/line/87/msg_text",
+    "ja": "んー？　ん、わかった。\nほらほら、レムおいでー。\nんふふ、すごーく可愛い",
+    "en": "Hmm? Okay. Come here, Rem. Mmm, you’re reeeally cute."
+  },
+  {
+    "id": "section/7016/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/88/msg_text",
+    "ja": "う、おお……。可憐な少女二人の頬ずり。\n……写真撮りたい",
+    "en": "Oh, wow… Two lovely girls rubbing cheeks. …I wish I could take a picture."
+  },
+  {
+    "id": "section/7016/line/89/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/7016/line/89/msg_text",
+    "ja": "ラムは瞼に焼き付けておくわ",
+    "en": "I’ll burn it into my memory."
+  },
+  {
+    "id": "section/7016/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/7016/line/9/msg_text",
+    "ja": "レムもお疲れ。\n色々手伝ってもらって大変だったろ。\n今度きっとなんかで埋め合わせするからな",
+    "en": "You too, Rem. You did a ton of work helping us out. I’ll find some way to make it up to you."
+  },
+  {
+    "id": "section/7016/scene/70/name",
+    "ja": "アルコール・パニック",
+    "en": "Panic at the Banquet"
+  },
+  {
+    "id": "section/7016/scene/70/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

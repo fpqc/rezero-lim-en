@@ -1,0 +1,917 @@
+[
+  {
+    "id": "section/919002/line/1/msg_text",
+    "ja": "――鬱蒼とした森の中で、スバルは目を覚ま\nした。ここは一体、どこなのだろう？",
+    "en": "Subaru woke in a dense forest. Where on earth was he?"
+  },
+  {
+    "id": "section/919002/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/10/msg_text",
+    "ja": "ちょっと気が長すぎる作戦だから、\n近道できるなら大歓迎だけども――、",
+    "en": "That plan calls for a little more patience than I’ve got, though. If there’s a shortcut, I’m all ears—"
+  },
+  {
+    "id": "section/919002/line/100021/msg_character",
+    "ja": "緑髪の少女",
+    "en": "Green-Haired Girl"
+  },
+  {
+    "id": "section/919002/line/100021/msg_text",
+    "ja": "そんなこと言ってる場合じゃないですよ！\n拒否権はありません！",
+    "en": "There’s no time for that! You don’t get to say no!"
+  },
+  {
+    "id": "section/919002/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/11/msg_text",
+    "ja": "――！　今の音は、\nもしかして、困った俺を助けてくれる\n救世主的な美少女の登場……",
+    "en": "Wait! That noise! Could it be a beautiful girl, here to save me in my hour of need…?"
+  },
+  {
+    "id": "section/919002/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/12/msg_text",
+    "ja": "……じゃ、なさそう。\nっていうか、こっちにくる――！？",
+    "en": "…Guess not. Wait, is that thing coming right at me?!"
+  },
+  {
+    "id": "section/919002/line/12/option/0/msg_quote",
+    "ja": "ちょ、待て待て待て！\n冗談じゃねぇ！　こっちにくるな！",
+    "en": "Whoa, wait, wait, wait! You’ve gotta be kidding me! Stay back!"
+  },
+  {
+    "id": "section/919002/line/12/option/0/msg_quote_subject",
+    "ja": "逃げる",
+    "en": "Run away"
+  },
+  {
+    "id": "section/919002/line/12/option/1/msg_quote",
+    "ja": "おいおいおい、なんだよ！？\nだ、誰か！　誰かいないのか！？\n助けてくれ――っ！！",
+    "en": "Hey, hey, hey! What the hell?! S-somebody! Is anyone there?! Help me!"
+  },
+  {
+    "id": "section/919002/line/12/option/1/msg_quote_subject",
+    "ja": "助けを呼ぶ",
+    "en": "Call for help"
+  },
+  {
+    "id": "section/919002/line/13/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/919002/line/13/msg_text",
+    "ja": "――伏せて！　スバルさん！",
+    "en": "Get down, Subaru!"
+  },
+  {
+    "id": "section/919002/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/14/msg_text",
+    "ja": "え、あ、うお――！？",
+    "en": "Huh? Ah, whoa—?!"
+  },
+  {
+    "id": "section/919002/line/15/msg_character",
+    "ja": "緑髪の少女",
+    "en": "Green-Haired Girl"
+  },
+  {
+    "id": "section/919002/line/15/msg_text",
+    "ja": "ご無事ですか、スバルさん！\nああ！　大変！　顔がめちゃくちゃです！",
+    "en": "Are you all right, Subaru? Oh, no! Your face is a mess!"
+  },
+  {
+    "id": "section/919002/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/16/msg_text",
+    "ja": "何もされてねぇよ！　デフォルトだよ！\nいや、そんなことより、君は……",
+    "en": "Nothing hit me! My face came like this! More importantly, who are you…?"
+  },
+  {
+    "id": "section/919002/line/17/msg_character",
+    "ja": "緑髪の少女",
+    "en": "Green-Haired Girl"
+  },
+  {
+    "id": "section/919002/line/17/msg_text",
+    "ja": "話はあとです！　まずはあいつを、\nズバーン！　と倒してからにしましょう！",
+    "en": "We can talk later! First let’s give that thing one good WHAM and finish it off!"
+  },
+  {
+    "id": "section/919002/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/18/msg_text",
+    "ja": "倒す！？　倒すっつったって、\n俺と君でどうやって！？　愛と勇気！？",
+    "en": "Finish it off?! How are the two of us supposed to do that?! With love and courage?!"
+  },
+  {
+    "id": "section/919002/line/19/msg_character",
+    "ja": "緑髪の少女",
+    "en": "Green-Haired Girl"
+  },
+  {
+    "id": "section/919002/line/19/msg_text",
+    "ja": "もっと具体的なやり方でです！\n力を貸してください！　スバルさん",
+    "en": "I had something a little more concrete in mind! Please, Subaru, lend me a hand!"
+  },
+  {
+    "id": "section/919002/line/19/option/0/msg_quote",
+    "ja": "ええい！ 乗りかかった船だ！\nこうなりゃ最後まで乗り込んでやる！\n俺は何をしたらいい！",
+    "en": "Oh, hell! I’m already on board. Might as well ride this thing to the end! What do you need me to do?"
+  },
+  {
+    "id": "section/919002/line/19/option/0/msg_quote_subject",
+    "ja": "わかった",
+    "en": "I’m in"
+  },
+  {
+    "id": "section/919002/line/19/option/1/msg_quote",
+    "ja": "そんなふわっとやれるか！\n無理無理無理、逃げた方がいいぜ！？",
+    "en": "How am I supposed to work with instructions that vague?! No, no, no! Shouldn’t we run for it?!"
+  },
+  {
+    "id": "section/919002/line/19/option/1/msg_quote_subject",
+    "ja": "無理",
+    "en": "No way"
+  },
+  {
+    "id": "section/919002/line/2/msg_text",
+    "ja": "――森の中",
+    "en": "In the Forest"
+  },
+  {
+    "id": "section/919002/line/20/msg_character",
+    "ja": "緑髪の少女",
+    "en": "Green-Haired Girl"
+  },
+  {
+    "id": "section/919002/line/20/msg_text",
+    "ja": "さっすがー！\n記憶がなくても適応力バッチシですね！",
+    "en": "That’s our Subaru! Even without your memories, you sure catch on fast!"
+  },
+  {
+    "id": "section/919002/line/200042/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/200042/msg_text",
+    "ja": "わかりました、ザビエルさん！\n今後はそれでいきましょう！",
+    "en": "Understood, Mr. Xavier! That’s what I’ll call you from now on!"
+  },
+  {
+    "id": "section/919002/line/200043/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/200043/msg_text",
+    "ja": "違うよ！　悪かったよ！\nてか、さっきからスバルさんって呼ばれてた\nじゃん！　ナツキ・スバルです！",
+    "en": "That’s not my name! Sorry! Anyway, you’ve been calling me Subaru this whole time! It’s Subaru Natsuki!"
+  },
+  {
+    "id": "section/919002/line/21/msg_character",
+    "ja": "緑髪の少女",
+    "en": "Green-Haired Girl"
+  },
+  {
+    "id": "section/919002/line/21/msg_text",
+    "ja": "では、ババーンとかましましょう！",
+    "en": "Now let’s hit it with a great big KABOOM!"
+  },
+  {
+    "id": "section/919002/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/22/msg_text",
+    "ja": "はぁ、はぁ、ぜはぁ……。\nた、倒したのか……？",
+    "en": "Hah… hah… whew… D-did we get it…?"
+  },
+  {
+    "id": "section/919002/line/23/msg_character",
+    "ja": "緑髪の少女",
+    "en": "Green-Haired Girl"
+  },
+  {
+    "id": "section/919002/line/23/msg_text",
+    "ja": "はい、ご覧の通りです！\nシュワァーって、塵にしてやりましたよ！",
+    "en": "Yes! See for yourself! Pssshhh! We turned it to dust!"
+  },
+  {
+    "id": "section/919002/line/24/msg_character",
+    "ja": "緑髪の少女",
+    "en": "Green-Haired Girl"
+  },
+  {
+    "id": "section/919002/line/24/msg_text",
+    "ja": "けど、ここにとどまるのは危険です。\nさあさ、ササーッと安全な場所まで\n移動しましょう！",
+    "en": "It’s dangerous to stay here, though. Come on, quick as a wink! Let’s get somewhere safe!"
+  },
+  {
+    "id": "section/919002/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/25/msg_text",
+    "ja": "え、あ、ちょ……！\nそんな引っ張らなくてもついてくから！",
+    "en": "Huh? Ah, hang on…! I’ll come with you! You don’t have to drag me!"
+  },
+  {
+    "id": "section/919002/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/26/msg_text",
+    "ja": "なんだ、この子……。\nいや、なんなんだ、ここは……！",
+    "en": "What’s with this girl…? Heck, what is this place…?!"
+  },
+  {
+    "id": "section/919002/line/27/msg_text",
+    "ja": "――追憶郷",
+    "en": "The Realm of Recollection"
+  },
+  {
+    "id": "section/919002/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/28/msg_text",
+    "ja": "……周りの雰囲気が変わった？\nなぁ、ここって……",
+    "en": "…Something feels different around here. Hey, where are we…?"
+  },
+  {
+    "id": "section/919002/line/29/msg_character",
+    "ja": "緑髪の少女",
+    "en": "Green-Haired Girl"
+  },
+  {
+    "id": "section/919002/line/29/msg_text",
+    "ja": "ここまでくれば、もう安心安全です。\nようやく本物のスバルさんに会えました！",
+    "en": "We’re safe and sound now that we’re here. I’ve finally met the real Subaru!"
+  },
+  {
+    "id": "section/919002/line/3/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/919002/line/3/msg_text",
+    "ja": "……う、ん？\nあ？　あ、あ、あー",
+    "en": "…Mm, huh? Ah? Ah, ah, aaah."
+  },
+  {
+    "id": "section/919002/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/30/msg_text",
+    "ja": "本物？　俺に会えた……？\n待て待て、混乱に混乱を重ねてくるな",
+    "en": "The real me? You’ve finally met me…? Whoa, whoa. I was confused enough already."
+  },
+  {
+    "id": "section/919002/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/31/msg_text",
+    "ja": "一個ずつ整理していこう。\nまず、一番気になってるのは――、",
+    "en": "Let’s take this one thing at a time. First, what I really want to know is—"
+  },
+  {
+    "id": "section/919002/line/32/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/32/msg_text",
+    "ja": "あ、私の名前はシオンと申します。\n不束者ですが、よろしくお願いしますね",
+    "en": "Oh! My name is Shion. I still have a lot to learn, but I hope we’ll get along."
+  },
+  {
+    "id": "section/919002/line/32674/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/919002/line/32674/msg_text",
+    "ja": "――――！",
+    "en": "—!"
+  },
+  {
+    "id": "section/919002/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/33/msg_text",
+    "ja": "そうじゃねぇよ！\nいや、それも気になってたけども！",
+    "en": "That wasn’t my question! I mean, yeah, I wanted to know that too!"
+  },
+  {
+    "id": "section/919002/line/34/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/34/msg_text",
+    "ja": "ガーン……！\nどうでもよい答えでしたか……？",
+    "en": "Ouch…! You didn’t care about the answer…?"
+  },
+  {
+    "id": "section/919002/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/35/msg_text",
+    "ja": "違う違う違う！　ごめんね！\nいい名前だね！　シオン！　覚えたから！",
+    "en": "No, no, no! I’m sorry! It’s a nice name! Shion! See? I’ll remember!"
+  },
+  {
+    "id": "section/919002/line/36/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/36/msg_text",
+    "ja": "――ありがとうございます。\n名前、褒めてもらって嬉しいです",
+    "en": "…Thank you. I’m glad you like my name."
+  },
+  {
+    "id": "section/919002/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/37/msg_text",
+    "ja": "――？　まぁ、誤解が解けたなら……。\nそれで、あー、話ぶった切ってごめん。\n続きを話してくれ",
+    "en": "…Huh? Well, as long as we’re good… Anyway, uh, sorry I cut you off. Go on."
+  },
+  {
+    "id": "section/919002/line/38/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/38/msg_text",
+    "ja": "はい、お任せあれ。\nそれで、ひとまず第一歩なんですが、\nスバルさんはご自分の名前を覚えてますか？",
+    "en": "Of course. Leave it to me. First things first, Subaru. Do you remember your name?"
+  },
+  {
+    "id": "section/919002/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/39/msg_text",
+    "ja": "おかしな質問……じゃないんだろうな。\n俺のさっきまでのもにょり感からすると",
+    "en": "Weird question… Actually, I guess it makes sense, considering how fuzzy my head was a minute ago."
+  },
+  {
+    "id": "section/919002/line/4/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/919002/line/4/msg_text",
+    "ja": "あー。……なんだ？\nここ、どこだ？\n俺はこんなとこで何を……。",
+    "en": "Ah… Huh? Where am I? What am I doing out here…?"
+  },
+  {
+    "id": "section/919002/line/40/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/40/msg_text",
+    "ja": "はい。それで、お答えは。\nもしや、名前までスッポーンと\n抜けちゃってるなんてことは……",
+    "en": "Yes. So, your answer? Please don’t tell me even your name went whoosh, right out of your head…"
+  },
+  {
+    "id": "section/919002/line/40/option/0/msg_quote",
+    "ja": "――ナツキ・スバルだ",
+    "en": "…Subaru Natsuki."
+  },
+  {
+    "id": "section/919002/line/40/option/0/msg_quote_subject",
+    "ja": "覚えてる",
+    "en": "I remember"
+  },
+  {
+    "id": "section/919002/line/40/option/1/msg_quote",
+    "ja": "――フランシスコ・ザビエルだ",
+    "en": "…Francis Xavier."
+  },
+  {
+    "id": "section/919002/line/40/option/1/msg_quote_subject",
+    "ja": "覚えてる？",
+    "en": "I remember?"
+  },
+  {
+    "id": "section/919002/line/41/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/41/msg_text",
+    "ja": "はーっ、よかったぁ。\nそれも忘れられちゃってたら、\nどこから説明するか悩みどころでした！",
+    "en": "Whew! What a relief. If you’d forgotten that too, I wouldn’t have known where to start!"
+  },
+  {
+    "id": "section/919002/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/42/msg_text",
+    "ja": "……けど、思い出せるのはそれだけだ。\nあとのことは、何にも出てこねぇ……",
+    "en": "…But that’s all I remember. Anything else, and I just draw a blank…"
+  },
+  {
+    "id": "section/919002/line/43/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/43/msg_text",
+    "ja": "――。仕方ない、と思います",
+    "en": "…I think that’s only to be expected."
+  },
+  {
+    "id": "section/919002/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/44/msg_text",
+    "ja": "仕方ない？　そんなことあるか？\nシオン、君は何を知ってる？\nここはどこなんだ？",
+    "en": "To be expected? How do you figure? Shion, what do you know? Where are we?"
+  },
+  {
+    "id": "section/919002/line/45/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/45/msg_text",
+    "ja": "はい、順番に説明しますね。\nでも、驚かないでください",
+    "en": "All right. I’ll explain everything in order. Just don’t be too shocked."
+  },
+  {
+    "id": "section/919002/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/46/msg_text",
+    "ja": "ごくり……\nごくり",
+    "en": "Gulp… gulp."
+  },
+  {
+    "id": "section/919002/line/47/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/47/msg_text",
+    "ja": "まず、この場所ですが……\nここはスバルさんの記憶の中の世界、です",
+    "en": "First, about this place… Subaru, this is the world inside your memories."
+  },
+  {
+    "id": "section/919002/line/48/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/48/msg_text",
+    "ja": "……あれ？　驚かない。\nもしかして、鋼の心の持ち主ですか？",
+    "en": "…Huh? No reaction. Do you have nerves of steel or something?"
+  },
+  {
+    "id": "section/919002/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/49/msg_text",
+    "ja": "驚いて声も出なかったんだよ！\nあと、見た目より余裕ないからね、俺！",
+    "en": "I was too shocked to speak! And if you think I’m handling this well, believe me, looks can be deceiving!"
+  },
+  {
+    "id": "section/919002/line/5/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/919002/line/5/msg_text",
+    "ja": "……思い出せねぇ",
+    "en": "…I can’t remember."
+  },
+  {
+    "id": "section/919002/line/50/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/50/msg_text",
+    "ja": "ごめんなさいごめんなさい！\nだったら、えーと、説明続けますね？",
+    "en": "Sorry, sorry! In that case, um, shall I go on?"
+  },
+  {
+    "id": "section/919002/line/51/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/51/msg_text",
+    "ja": "もう気付いてると思いますけど、\n周りを見てみてください。\nたくさんの鏡の欠片が浮かんでいます",
+    "en": "You’ve probably noticed them already, but take a look around. See all those shards of mirror floating there?"
+  },
+  {
+    "id": "section/919002/line/52/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/52/msg_text",
+    "ja": "あれは、スバルさんの記憶。\nそれをわかりやすく視覚化したものです",
+    "en": "Those are your memories, Subaru. They’ve taken a form you can see and make sense of."
+  },
+  {
+    "id": "section/919002/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/53/msg_text",
+    "ja": "イメージは湧くけど、\nずいぶんバキバキなんだな？",
+    "en": "I get the picture, but they’re kind of smashed to bits, huh?"
+  },
+  {
+    "id": "section/919002/line/54/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/54/msg_text",
+    "ja": "いえ、本来はバキバキじゃないんです。\n本当ならここは、バキバキしていない記憶や\n思い出でいっぱいのはずなんですよ",
+    "en": "Oh, they aren’t usually smashed to bits. This place should be full of memories, of moments from your life, and none of them should be smashed to bits."
+  },
+  {
+    "id": "section/919002/line/55/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/55/msg_text",
+    "ja": "でも、今はほんのわずかな思い出が、\nバキバキな状態で浮いているだけです……",
+    "en": "But now there are only a handful of memories floating around, and they’re all smashed to bits…"
+  },
+  {
+    "id": "section/919002/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/56/msg_text",
+    "ja": "ごめん、バキバキ言うのやめてもらえる？\n緊張感が削がれる……",
+    "en": "Sorry, could you stop saying “smashed to bits”? It’s kind of killing the mood…"
+  },
+  {
+    "id": "section/919002/line/57/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/57/msg_text",
+    "ja": "とにかく！\n鏡が、思い出が、記憶が割れてるんです！",
+    "en": "Anyway! The mirrors are broken! Those moments, your memories, they’re broken!"
+  },
+  {
+    "id": "section/919002/line/57600/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/919002/line/57600/msg_text",
+    "ja": "――――！",
+    "en": "—!"
+  },
+  {
+    "id": "section/919002/line/58/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/58/msg_text",
+    "ja": "それはつまり、この世界の主である\nスバルさんの記憶が失われていることを\n意味しています",
+    "en": "This is your world, Subaru. What you’re seeing means you’ve lost your memories."
+  },
+  {
+    "id": "section/919002/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/59/msg_text",
+    "ja": "このスカスカ状態が、俺の記憶……",
+    "en": "All this empty space… That’s my memory?"
+  },
+  {
+    "id": "section/919002/line/6/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/919002/line/6/msg_text",
+    "ja": "あれ？　ちょっと待て、なんでだ？\nここにくるまで何してた？\nいや、そもそも俺はどこのどちら様……",
+    "en": "Huh? Hang on. Why can’t I remember? What was I doing before I got here? Hell, who am I and where am I from…?"
+  },
+  {
+    "id": "section/919002/line/60/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/60/msg_text",
+    "ja": "はい。スバルさんは、とある人物の力で\n記憶を消されてしまったんです",
+    "en": "Yes. Someone used their power to erase your memories, Subaru."
+  },
+  {
+    "id": "section/919002/line/61/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/61/msg_text",
+    "ja": "それも、実は今もギュンギュンと\n失い続けている真っ最中なんです！",
+    "en": "And the thing is, you’re still losing them! Zip, zip, zip, even as we speak!"
+  },
+  {
+    "id": "section/919002/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/62/msg_text",
+    "ja": "今もギュンギュンと！？",
+    "en": "Even now?! Zip, zip, zip?!"
+  },
+  {
+    "id": "section/919002/line/62761/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/919002/line/62761/msg_text",
+    "ja": "――――。",
+    "en": "…"
+  },
+  {
+    "id": "section/919002/line/63/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/63/msg_text",
+    "ja": "はい！\nはい！　……驚きました？",
+    "en": "Yes! Yes! …Surprised?"
+  },
+  {
+    "id": "section/919002/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/64/msg_text",
+    "ja": "驚いてるよ！　渾身の驚愕だよ！\nそれ、大丈夫なのか！？",
+    "en": "Of course I’m surprised! I’m surprised with every fiber of my being! Am I gonna be okay?!"
+  },
+  {
+    "id": "section/919002/line/65/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/65/msg_text",
+    "ja": "いえ、全然ダメです！\nこのままだと命に関わります！",
+    "en": "No, you’re in real trouble! If this keeps up, your life is in danger!"
+  },
+  {
+    "id": "section/919002/line/65733/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/919002/line/65733/msg_text",
+    "ja": "――――！",
+    "en": "—!"
+  },
+  {
+    "id": "section/919002/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/66/msg_text",
+    "ja": "だよね！？",
+    "en": "Thought so?!"
+  },
+  {
+    "id": "section/919002/line/67/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/67/msg_text",
+    "ja": "ですから、一刻も早く、\n失った記憶を取り戻さなくちゃなんです！",
+    "en": "That’s why we have to get your lost memories back as quickly as we can!"
+  },
+  {
+    "id": "section/919002/line/68/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/68/msg_text",
+    "ja": "よし、わかった！　取り戻そう！\n……それって、どうしたらいいの？",
+    "en": "Okay, got it! Let’s get ’em back! …How exactly do we do that?"
+  },
+  {
+    "id": "section/919002/line/69/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/69/msg_text",
+    "ja": "そこで重要になるのが『追体験』……。\n私の力で、失った記憶にアクセスすることで\nその記憶を取り戻せるはずです！",
+    "en": "That’s where “reliving” comes in… With my power, we can reach the memories you’ve lost. Then you should be able to get them back!"
+  },
+  {
+    "id": "section/919002/line/7/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/919002/line/7/msg_text",
+    "ja": "……俺の名前はナツキ・スバル。\n天地不動の一文無し",
+    "en": "…My name is Subaru Natsuki. Come hell or high water, I’m flat broke."
+  },
+  {
+    "id": "section/919002/line/70/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/70/msg_text",
+    "ja": "安心してください。\nこう見えて私、夢幻術師としては\nちょっとしたものなんですよ？",
+    "en": "Don’t worry. I may not look it, but I’m quite the dream mage, you know?"
+  },
+  {
+    "id": "section/919002/line/70160/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/70160/msg_text",
+    "ja": "――――。",
+    "en": "…"
+  },
+  {
+    "id": "section/919002/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/71/msg_text",
+    "ja": "へ、へえ、そうなのか……",
+    "en": "O-oh. You are, huh…?"
+  },
+  {
+    "id": "section/919002/line/72/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/72/msg_text",
+    "ja": "ちょっとしたものなんですよ？",
+    "en": "I’m quite the dream mage, you know?"
+  },
+  {
+    "id": "section/919002/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/73/msg_text",
+    "ja": "ぐいぐいくるなよ！　悪かったよ！\n知らない職業だから反応しづらかったの！",
+    "en": "Okay, okay, quit leaning on me! Sorry! I’ve never heard of that job. I didn’t know what to say!"
+  },
+  {
+    "id": "section/919002/line/74/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/74/msg_text",
+    "ja": "あ〜、そうですよね。\n夢幻術師ってマイナーですから……",
+    "en": "Ahh, of course. Dream mages are pretty obscure, after all…"
+  },
+  {
+    "id": "section/919002/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/75/msg_text",
+    "ja": "と、とにかくあれだな\n俺のバキバキな記憶がギュンギュンと消され\nる前に、シオンの力でそれを取り戻すと",
+    "en": "A-anyway, let me get this straight. My memories are smashed to bits, and before they all go zip, zip, zip, you’re gonna use your power to get them back."
+  },
+  {
+    "id": "section/919002/line/76/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/76/msg_text",
+    "ja": "はい！　そうです！",
+    "en": "Yes! Exactly!"
+  },
+  {
+    "id": "section/919002/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/77/msg_text",
+    "ja": "正直、腑に落ちないことだらけだが……\n頼む、シオン。君しか頼れる相手がいない",
+    "en": "Honestly, there’s still a lot that doesn’t add up… But please, Shion. You’re the only one I can turn to."
+  },
+  {
+    "id": "section/919002/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/78/msg_text",
+    "ja": "その『追体験』とやらを試してくれ！",
+    "en": "Try that “reliving” thing on me!"
+  },
+  {
+    "id": "section/919002/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/8/msg_text",
+    "ja": "って、なんだよ、この口上！\n人のこと馬鹿にしてんのか！",
+    "en": "What the hell kind of introduction is that?! Am I making fun of myself?!"
+  },
+  {
+    "id": "section/919002/line/86299/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/919002/line/86299/msg_text",
+    "ja": "――。はいっ！",
+    "en": "…Yes!"
+  },
+  {
+    "id": "section/919002/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/919002/line/9/msg_text",
+    "ja": "いや、とにかく落ち着け……。\n名前は出てきたんだ。あとは生い立ちから\n辿っていけば、自然と状況の把握は可能",
+    "en": "Okay, just calm down… I remembered my name. All I have to do is start at birth and work my way forward. I’m bound to figure out what’s going on."
+  }
+]

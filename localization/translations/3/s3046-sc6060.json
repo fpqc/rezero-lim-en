@@ -1,0 +1,807 @@
+[
+  {
+    "id": "section/3046/line/150/msg_text",
+    "ja": "――仲間たちの協力を取り付けた、スバル。\n三日後の大虐殺を阻止すべく、脱獄の準備が\n始まる。",
+    "en": "With his friends on board, Subaru starts preparing the escape. The massacre is three days away."
+  },
+  {
+    "id": "section/3046/line/151/msg_text",
+    "ja": "――ギルモア監獄の運動場・昼",
+    "en": "—Gilmore Prison yard, daytime"
+  },
+  {
+    "id": "section/3046/line/152/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3046/line/152/msg_text",
+    "ja": "北……異常なし。南……異常なし\n西、東……ともに異常なし、と",
+    "en": "North, clear. South, clear. West and east, both clear."
+  },
+  {
+    "id": "section/3046/line/153/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3046/line/153/msg_text",
+    "ja": "今日もよく晴れてるなぁ……\nこう暖かいと眠気が……ふあ〜あ……\nって、いかんいかん",
+    "en": "Another sunny day… Warm weather like this makes me so sleepy… Yaaawn… No, no. Can’t have that."
+  },
+  {
+    "id": "section/3046/line/154/msg_character",
+    "ja": "痩せた看守",
+    "en": "Thin Guard"
+  },
+  {
+    "id": "section/3046/line/154/msg_text",
+    "ja": "お？　運動場で、囚人たちが……\nありゃあいったい、何やってるんだ……？",
+    "en": "Oh? The prisoners are gathering in the yard… What on earth are they doing?"
+  },
+  {
+    "id": "section/3046/line/155/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/155/msg_text",
+    "ja": "よし、次は両手を挙げて、\n背伸びの運動――！",
+    "en": "All right! Next, raise both hands and stretch up high!"
+  },
+  {
+    "id": "section/3046/line/156/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3046/line/156/msg_text",
+    "ja": "いち、に、さんし――！",
+    "en": "One, two, three, four!"
+  },
+  {
+    "id": "section/3046/line/157/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3046/line/157/msg_text",
+    "ja": "にーに、さんし――！",
+    "en": "Two, two, three, four!"
+  },
+  {
+    "id": "section/3046/line/158/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3046/line/158/msg_text",
+    "ja": "ごーろく――！",
+    "en": "Five, six!"
+  },
+  {
+    "id": "section/3046/line/159/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3046/line/159/msg_text",
+    "ja": "しちはち――！",
+    "en": "Seven, eight!"
+  },
+  {
+    "id": "section/3046/line/160/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3046/line/160/msg_text",
+    "ja": "あいつらは、いったい何を、\nやってるんだ？",
+    "en": "What on earth are they doing?"
+  },
+  {
+    "id": "section/3046/line/161/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3046/line/161/msg_text",
+    "ja": "さ、さあ、体操……のようですな？",
+    "en": "B-beats me, sir. Looks like… exercises?"
+  },
+  {
+    "id": "section/3046/line/162/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3046/line/162/msg_text",
+    "ja": "囚人の分際で、いっぱしに健康を\n気にしているんでしょうか？",
+    "en": "Do they think they’re fine gentlemen who can afford to worry about their health?"
+  },
+  {
+    "id": "section/3046/line/163/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3046/line/163/msg_text",
+    "ja": "生ぬるい動きだ……あの程度では、\n筋肉が悦ぶ声を聞くことはできまい",
+    "en": "Half-hearted movements… At that level, they’ll never hear their muscles cry out with pleasure."
+  },
+  {
+    "id": "section/3046/line/164/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3046/line/164/msg_text",
+    "ja": "……ところで、妙に砂ぼこりが\n舞っているな。\n今日は風が強いのか？",
+    "en": "…Come to think of it, there’s an awful lot of dust in the air. Is it windy today?"
+  },
+  {
+    "id": "section/3046/line/165/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/165/msg_text",
+    "ja": "よーし、いいぞ、みんなー！\nその調子で、体の隅々まで\nストレッチパワーを行き渡らせるんだー！",
+    "en": "All riiight, you’re looking good, everyone! Let that stretching power reach every last part of your body!"
+  },
+  {
+    "id": "section/3046/line/166/msg_character",
+    "ja": "オットー・リカード",
+    "en": "Otto and Ricardo"
+  },
+  {
+    "id": "section/3046/line/166/msg_text",
+    "ja": "おお――っ！",
+    "en": "Yeaaah!"
+  },
+  {
+    "id": "section/3046/line/167/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3046/line/167/msg_text",
+    "ja": "な、なんだって、\n俺たちがこんなことを……。\n兄貴！　なんで奴らの言いなりに！",
+    "en": "Wh-why are we doing this…? Boss! Why are we doing everything these guys say?!"
+  },
+  {
+    "id": "section/3046/line/168/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3046/line/168/msg_text",
+    "ja": "そうですよ！\nこんなダサい踊り、やってられねえですよ！",
+    "en": "Yeah! I can’t stand doing this stupid dance!"
+  },
+  {
+    "id": "section/3046/line/169/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3046/line/169/msg_text",
+    "ja": "馬鹿野郎共が。\nお前たちにはわからねえのか？",
+    "en": "You idiots. Do you really not get it?"
+  },
+  {
+    "id": "section/3046/line/170/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3046/line/170/msg_text",
+    "ja": "あ、兄貴……？",
+    "en": "B-boss…?"
+  },
+  {
+    "id": "section/3046/line/171/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3046/line/171/msg_text",
+    "ja": "こうして踊りを取り入れることで、\n派手さやケガなく、体を動かせるんだ。\n年寄りやケガ人も分け隔てなくな",
+    "en": "Put a little dance into it and you can move without making a spectacle of yourself or getting injured. Old men and injured men can join in just like everyone else."
+  },
+  {
+    "id": "section/3046/line/172/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3046/line/172/msg_text",
+    "ja": "見てみろ",
+    "en": "Take a look."
+  },
+  {
+    "id": "section/3046/line/173/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3046/line/173/msg_text",
+    "ja": "あ！　モベリの爺さんまで……！",
+    "en": "Oh! Even old man Mobeli’s doing it!"
+  },
+  {
+    "id": "section/3046/line/174/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3046/line/174/msg_text",
+    "ja": "この監獄の最長老が、\n運動場で動いてるなんて久々に見たぜ……",
+    "en": "It’s been ages since I saw the oldest man in here moving around in the yard…"
+  },
+  {
+    "id": "section/3046/line/175/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3046/line/175/msg_text",
+    "ja": "運動不足が祟れば、妙な病気にもかかる。\n気分も沈む。これは、それへの反逆だ。\nお前らも、反逆は好きだろうが",
+    "en": "Sit still long enough and you’ll end up sick with something strange. Your spirits sink too. So we’re rebelling against that. You like a good rebellion, don’t you?"
+  },
+  {
+    "id": "section/3046/line/176/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3046/line/176/msg_text",
+    "ja": "兄貴……！\nまさかそこまで……！",
+    "en": "Boss…! I didn’t know you’d thought that far ahead…!"
+  },
+  {
+    "id": "section/3046/line/177/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3046/line/177/msg_text",
+    "ja": "ふ。わかったら、お前らも声張れ！\n手抜きなんぞしたら、俺が許さんぞ！",
+    "en": "Hmph. If you understand, let’s hear you count! I won’t have you slacking off!"
+  },
+  {
+    "id": "section/3046/line/178/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3046/line/178/msg_text",
+    "ja": "お、おお――ッ！！\nいちにー、さんしー！！",
+    "en": "Y-yeah! One, two, three, four!"
+  },
+  {
+    "id": "section/3046/line/179/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3046/line/179/msg_text",
+    "ja": "ごーろく、しちはーち！！",
+    "en": "Five, six, seven, eight!"
+  },
+  {
+    "id": "section/3046/line/180/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3046/line/180/msg_text",
+    "ja": "ふん。",
+    "en": "Hmph."
+  },
+  {
+    "id": "section/3046/line/181/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/181/msg_text",
+    "ja": "へへっ、さすがだぜ！",
+    "en": "Heh heh. Knew I could count on him!"
+  },
+  {
+    "id": "section/3046/line/182/msg_text",
+    "ja": "――ギルモア監獄の食堂・夜",
+    "en": "—Gilmore Prison mess hall, night"
+  },
+  {
+    "id": "section/3046/line/183/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/183/msg_text",
+    "ja": "そんなわけで、牢名主のオッサンの\n協力でカモフラージュは大成功だ",
+    "en": "So thanks to the cell boss, our cover worked perfectly."
+  },
+  {
+    "id": "section/3046/line/184/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/184/msg_text",
+    "ja": "ヘータロー、ティビー。\nそっちの首尾はどうだ？",
+    "en": "Hetaro, Tivey, how did it go on your end?"
+  },
+  {
+    "id": "section/3046/line/185/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3046/line/185/msg_text",
+    "ja": "初日としては順調ですです",
+    "en": "A good first day. Yes, it was."
+  },
+  {
+    "id": "section/3046/line/186/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3046/line/186/msg_text",
+    "ja": "オットーさんに教えていただいた、\n西倉庫の裏手、いい感じに石畳が、\n敷かれていますので、",
+    "en": "There’s a nice stretch of paving stones behind the west storehouse, right where Mr. Otto said."
+  },
+  {
+    "id": "section/3046/line/187/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3046/line/187/msg_text",
+    "ja": "あれをかぶせておけば、\n穴を掘っていてもきっとバレません",
+    "en": "We can put one over the hole to keep anyone from noticing the digging."
+  },
+  {
+    "id": "section/3046/line/188/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3046/line/188/msg_text",
+    "ja": "モグラさんも手伝ってくれているおかげで、\n二日後までには下水管に届くと思いますです",
+    "en": "With the moles helping us, we should reach the sewer pipe within two days. Yes, we should."
+  },
+  {
+    "id": "section/3046/line/189/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/189/msg_text",
+    "ja": "いまんとこ全部狙いどおりか。\n『言霊の加護』様々だな",
+    "en": "Everything’s going according to plan so far. Thank goodness for Divine Protection of Soul Language."
+  },
+  {
+    "id": "section/3046/line/190/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3046/line/190/msg_text",
+    "ja": "いやぁ……それほどでも",
+    "en": "Oh… It was nothing, really."
+  },
+  {
+    "id": "section/3046/line/191/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3046/line/191/msg_text",
+    "ja": "兄ちゃんも、穴を掘って出てきた土を\nズボンの裾にしまうなんて、\nよう思いついたな",
+    "en": "And you, lad. Who’d think to stuff the dirt from the hole in their trouser cuffs?"
+  },
+  {
+    "id": "section/3046/line/192/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/192/msg_text",
+    "ja": "ま、入れ知恵があってな……\n一人一人だと大した量は捨てられないけど、\n協力者は多いからできる作戦だぜ",
+    "en": "Well, I got the idea from somewhere else… One person can’t get rid of much, but it works when you’ve got plenty of people helping."
+  },
+  {
+    "id": "section/3046/line/193/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3046/line/193/msg_text",
+    "ja": "みなさんが穴のところに来るのを\n見られないように注意する必要がありますが",
+    "en": "We have to make sure nobody sees you coming to the hole, though."
+  },
+  {
+    "id": "section/3046/line/194/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3046/line/194/msg_text",
+    "ja": "今日も、いつ看守がくるんじゃないかって\nビクビクでした……ふぅ",
+    "en": "I was jumpy all day, expecting a guard to walk up at any minute… Whew."
+  },
+  {
+    "id": "section/3046/line/195/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/195/msg_text",
+    "ja": "そのためのラジオ体操だ。\n看守たちの注意はこっちで引く",
+    "en": "That’s what the radio calisthenics are for. We’ll keep the guards looking our way."
+  },
+  {
+    "id": "section/3046/line/196/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3046/line/196/msg_text",
+    "ja": "そもそもあの動きに一体、\nどんな意味があるのかが気になるんですが",
+    "en": "I still want to know what those movements are actually meant to accomplish."
+  },
+  {
+    "id": "section/3046/line/196/option/0/msg_quote",
+    "ja": "体が鈍ってたら、\nいざってときに動けないだろうが！\nそのためにも適度な運動は必要だろ！",
+    "en": "If you let yourself get out of shape, you won’t be able to move when it counts! You need a little exercise!"
+  },
+  {
+    "id": "section/3046/line/196/option/0/msg_quote_subject",
+    "ja": "熱く答える",
+    "en": "Get fired up"
+  },
+  {
+    "id": "section/3046/line/196/option/1/msg_quote",
+    "ja": "いや、別に意味なんかねぇよ。\n思いついたのがこれだったってだけでさ",
+    "en": "There’s no particular reason. It’s just what came to mind."
+  },
+  {
+    "id": "section/3046/line/196/option/1/msg_quote_subject",
+    "ja": "素で答える",
+    "en": "Answer plainly"
+  },
+  {
+    "id": "section/3046/line/197/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3046/line/197/msg_text",
+    "ja": "なるほど！\n確かに兄ちゃんの言う通りやな！",
+    "en": "I see! You’re right about that, lad!"
+  },
+  {
+    "id": "section/3046/line/198/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3046/line/198/msg_text",
+    "ja": "ですが、注意を引くだけなら、\n他にも方法があったのでは？",
+    "en": "But if you just needed to get their attention, weren’t there other ways?"
+  },
+  {
+    "id": "section/3046/line/199/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/199/msg_text",
+    "ja": "あまりに露骨すぎると、疑われるだけだろ？",
+    "en": "If we’re too obvious about it, they’ll just get suspicious, right?"
+  },
+  {
+    "id": "section/3046/line/200/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/200/msg_text",
+    "ja": "注意を引きつつも、露骨すぎないってなると\nラジオ体操はうってつけだと思うんだ",
+    "en": "Radio calisthenics are perfect if you want them to take notice without making it obvious you’re trying to distract them."
+  },
+  {
+    "id": "section/3046/line/201/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/201/msg_text",
+    "ja": "運動不足解消っつー名目も立つわけだしな",
+    "en": "Plus we can say we’re trying to get some exercise."
+  },
+  {
+    "id": "section/3046/line/202/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3046/line/202/msg_text",
+    "ja": "そこまで考えとったんか？\nやるやないか、兄ちゃん",
+    "en": "You thought all that through? Not bad, lad."
+  },
+  {
+    "id": "section/3046/line/203/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/203/msg_text",
+    "ja": "いや、運動不足云々の話は、\nオッサンの入れ知恵だけどな",
+    "en": "Well, the story about needing exercise was the old guy’s idea."
+  },
+  {
+    "id": "section/3046/line/204/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3046/line/204/msg_text",
+    "ja": "いかにもそれっぽいです",
+    "en": "It certainly sounds convincing."
+  },
+  {
+    "id": "section/3046/line/205/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/205/msg_text",
+    "ja": "で、残る問題は、明後日の夜に、\nどうやって檻を出て穴まで行くかだな……",
+    "en": "So all that’s left is how we get out of our cells and reach the hole the night after tomorrow…"
+  },
+  {
+    "id": "section/3046/line/206/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/206/msg_text",
+    "ja": "なんとかして、鉄格子を開ける必要がある",
+    "en": "We have to get those bars open somehow."
+  },
+  {
+    "id": "section/3046/line/207/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3046/line/207/msg_text",
+    "ja": "肝心の牢の鍵、ですね",
+    "en": "The all-important cell keys, yes."
+  },
+  {
+    "id": "section/3046/line/208/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3046/line/208/msg_text",
+    "ja": "どうしましょうか？　看守を気絶させて、\n鍵を奪うのは難しくないと思いますが……",
+    "en": "What do we do? It shouldn’t be hard to knock out a guard and take his keys, but…"
+  },
+  {
+    "id": "section/3046/line/209/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3046/line/209/msg_text",
+    "ja": "アホ、それもこの首輪がなければの話や。\nいくらワイやお前たちでも、\n首輪が作動したら動かれんようにされてまう",
+    "en": "Idiot. Maybe if we didn’t have these collars. Even you or me wouldn’t be able to move once they set one off."
+  },
+  {
+    "id": "section/3046/line/210/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3046/line/210/msg_text",
+    "ja": "あぅ、そうだった……",
+    "en": "Ohh, right…"
+  },
+  {
+    "id": "section/3046/line/211/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3046/line/211/msg_text",
+    "ja": "看守が持ち歩いている以外にも鍵はあると\n思うですけど、それも盗み出したら\nさすがにバレると思うですです",
+    "en": "They probably have keys besides the ones they carry around. But if we stole those, they’d still notice. Yes, they would."
+  },
+  {
+    "id": "section/3046/line/212/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3046/line/212/msg_text",
+    "ja": "さて、どないしたもんやろな",
+    "en": "Well, what do we do about that?"
+  },
+  {
+    "id": "section/3046/line/213/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/213/msg_text",
+    "ja": "――。オットー、確かめたいんだが、\nネズミに鍵を盗ませるのはできそうか？",
+    "en": "—Otto, let me check something. Do you think the rat could steal a key?"
+  },
+  {
+    "id": "section/3046/line/214/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3046/line/214/msg_text",
+    "ja": "看守の待機部屋からですか？\n盗むだけなら、交渉次第で可能でしょう",
+    "en": "From the guards’ break room? If it’s just a matter of stealing it, I might be able to negotiate that."
+  },
+  {
+    "id": "section/3046/line/215/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3046/line/215/msg_text",
+    "ja": "ただ、ティビーさんの言う通り、\n長く持ち出したら相手にバレますよ。\nそこまでの間抜けを相手に期待できません",
+    "en": "But as Tivey said, they’d notice if it were gone long. We can’t count on them being that careless."
+  },
+  {
+    "id": "section/3046/line/216/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/216/msg_text",
+    "ja": "わかってる。ただ、一回だけでいい。\nその一回で、鍵の型を取る",
+    "en": "I know. We only need to take it once. Long enough to make an impression of the key."
+  },
+  {
+    "id": "section/3046/line/217/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3046/line/217/msg_text",
+    "ja": "鍵の型を……。\nまさか、鍵を複製するつもりですか！？",
+    "en": "An impression… Don’t tell me you’re planning on making a copy?!"
+  },
+  {
+    "id": "section/3046/line/218/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/218/msg_text",
+    "ja": "やってやれないことはない。\nこれも、映画知識頼りな作戦だけどな",
+    "en": "I don’t see why we couldn’t. I learned this one from a movie, too."
+  },
+  {
+    "id": "section/3046/line/219/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3046/line/219/msg_text",
+    "ja": "せやけど、どないして複製すんのや。\n鍵作りに使えるもんなんて……",
+    "en": "But how are you makin’ a copy? Where are you going to get anything you can make a key out of…?"
+  },
+  {
+    "id": "section/3046/line/220/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/220/msg_text",
+    "ja": "あるよ、お前らの部屋にも。\nあとで牢名主のオッサンにも話をして、\n囚人たちから集めてもらわなきゃだ",
+    "en": "You have some in your cells. I’ll talk to the cell boss later and have him collect it from the other prisoners."
+  },
+  {
+    "id": "section/3046/line/221/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3046/line/221/msg_text",
+    "ja": "何を使うんです？",
+    "en": "What do we need to use?"
+  },
+  {
+    "id": "section/3046/line/222/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/222/msg_text",
+    "ja": "これからしばらく、お前らには\n体は水洗いだけで済ませてもらうぜ",
+    "en": "For the next little while, I’m going to need you all to wash with just water."
+  },
+  {
+    "id": "section/3046/line/223/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3046/line/223/msg_text",
+    "ja": "それって、まさか……",
+    "en": "You don’t mean…"
+  },
+  {
+    "id": "section/3046/line/224/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/224/msg_text",
+    "ja": "ああ、そのまさか",
+    "en": "Yeah, that’s exactly what I mean."
+  },
+  {
+    "id": "section/3046/line/225/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/225/msg_text",
+    "ja": "――石鹸だよ",
+    "en": "—Soap."
+  },
+  {
+    "id": "section/3046/line/226/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3046/line/226/msg_text",
+    "ja": "それならもっと激しい運動でも\nええんやないか？",
+    "en": "Then wouldn’t more vigorous exercise do the trick too?"
+  },
+  {
+    "id": "section/3046/line/227/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3046/line/227/msg_text",
+    "ja": "たしかに、その方が目立って、\n注意を引けるかもしれませんね",
+    "en": "True. That might stand out and keep them looking our way."
+  },
+  {
+    "id": "section/3046/line/27800/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3046/line/27800/msg_text",
+    "ja": "――――。",
+    "en": "——."
+  },
+  {
+    "id": "section/3046/scene/6060/name",
+    "ja": "風の強い日",
+    "en": "A Windy Day"
+  },
+  {
+    "id": "section/3046/scene/6060/route",
+    "ja": "本編：オットーver.",
+    "en": "Main Story: Otto Version"
+  }
+]

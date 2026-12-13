@@ -1,0 +1,30 @@
+{
+  "data/index.json": {
+    "19": {
+      "name": [
+        "チュートリアル (Tutorial)",
+        "Tutorial"
+      ],
+      "title": [
+        "チュートリアル (Tutorial)",
+        "Tutorial"
+      ],
+      "sections": {
+        "0": {
+          "name": [
+            "チュートリアル 一部フルボイス アニメシーンなし",
+            "Tutorial (some scenes fully voiced, no animated scenes)"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "チュートリアル 一部フルボイス アニメシーンなし",
+            "Tutorial (some scenes fully voiced, no animated scenes)"
+          ]
+        }
+      }
+    }
+  }
+}

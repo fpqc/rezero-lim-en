@@ -1,0 +1,652 @@
+[
+  {
+    "id": "section/3048/line/1/msg_text",
+    "ja": "――脱獄の件を、リカードに持ちかけたスバ\nル。だが、このままでは冤罪を晴らせないた\nめ、アナスタシアの協力を得ることに……",
+    "en": "Subaru has asked Ricardo to help with the escape. With no way to clear his name yet, he turns to Anastasia…"
+  },
+  {
+    "id": "section/3048/line/10/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/10/msg_text",
+    "ja": "ナツキくんのためゆうよりも、\nウチ自身のためゆうたほうがええかな？",
+    "en": "I wouldn’t say it’s for Subaru so much as for me."
+  },
+  {
+    "id": "section/3048/line/11/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/11/msg_text",
+    "ja": "それに、誰もタダで手を貸すなんて\n言うてへんけど？",
+    "en": "And who said anything about helping for free?"
+  },
+  {
+    "id": "section/3048/line/12/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/12/msg_text",
+    "ja": "も、もしかして……情報料よこせ、\nとか言うつもりなのか？",
+    "en": "Y-you’re not going to ask me to pay for the information, are you?"
+  },
+  {
+    "id": "section/3048/line/13/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/13/msg_text",
+    "ja": "まさか。ウチかて、相手くらい選ぶわ。\nナツキくんが払える情報料なんて、\n微々たるもんやろ？",
+    "en": "Of course not. I know who’s worth asking. Whatever you could pay for this would be a pittance, wouldn’t it?"
+  },
+  {
+    "id": "section/3048/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/14/msg_text",
+    "ja": "（あ、これ、ロズっちから巻き上げる気だ。\n　そういう顔してる）",
+    "en": "(Oh, she’s planning to get it out of Roz. I can see it on her face.)"
+  },
+  {
+    "id": "section/3048/line/15/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/15/msg_text",
+    "ja": "ふふふふふ……",
+    "en": "Hee hee hee…"
+  },
+  {
+    "id": "section/3048/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/16/msg_text",
+    "ja": "（商人こえー！）",
+    "en": "(Merchants are scary!)"
+  },
+  {
+    "id": "section/3048/line/17/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/17/msg_text",
+    "ja": "冗談冗談。それはさておき、本題に入ろか。\nナツキくんは、ケオール伯殺しの\n真犯人について、知りたいんやろ",
+    "en": "I’m kidding, I’m kidding. Let’s get to it. You want to know who really killed Count Keor, right?"
+  },
+  {
+    "id": "section/3048/line/17485/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/17485/msg_text",
+    "ja": "――ッ！",
+    "en": "—!"
+  },
+  {
+    "id": "section/3048/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/18/msg_text",
+    "ja": "あ……ああ！　そうだ！\nわかるのか！？",
+    "en": "Oh… Yeah! Do you know?!"
+  },
+  {
+    "id": "section/3048/line/19/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/19/msg_text",
+    "ja": "……ケオール伯を殺害し、穏健派の足並みを\n乱して得する人物になら心当たりがあるわ",
+    "en": "…I can think of someone who would gain from killing him and throwing the moderates into disarray."
+  },
+  {
+    "id": "section/3048/line/2/msg_text",
+    "ja": "――ギルモア監獄の面会室・昼",
+    "en": "—Gilmore Prison visiting room, daytime"
+  },
+  {
+    "id": "section/3048/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/20/msg_text",
+    "ja": "――っ！　マジか！　誰なんだ？",
+    "en": "—! Seriously?! Who?"
+  },
+  {
+    "id": "section/3048/line/21/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/21/msg_text",
+    "ja": "まだ確証はあらへんよ？　ただ、\nここ数日の王都での動きに注目すると、\nイグレシア公の周りで不審な動きがあるんよ",
+    "en": "I don’t have proof yet, mind. But if you look at what’s been happening in the capital lately, there’s something suspicious around Duke Iglesia."
+  },
+  {
+    "id": "section/3048/line/22/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/22/msg_text",
+    "ja": "保守派に候補はそこそこおるんやけど\nここんとこ、一番忙しそうに動き回ってる\nイグレシア公が怪しいところやね",
+    "en": "There are a few possible suspects among the conservatives. The one who’s been rushing around the most lately is Duke Iglesia."
+  },
+  {
+    "id": "section/3048/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/23/msg_text",
+    "ja": "イグレシア公……？",
+    "en": "Duke Iglesia…?"
+  },
+  {
+    "id": "section/3048/line/24/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3048/line/24/msg_text",
+    "ja": "王選に反対する保守陣営の強硬派……\nそのうちの一人で、穏健派のケオール伯とは\n前々から対立していたそうです",
+    "en": "He’s one of the conservative hardliners who oppose the Royal Selection. I’m told he and Count Keor had been at odds for some time."
+  },
+  {
+    "id": "section/3048/line/25/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/25/msg_text",
+    "ja": "同じ派閥に属している貴族は他にもおるけど\nここ数日、一番慌ただしくしているのは\nイグレシア公やね",
+    "en": "Other nobles belong to the faction too, but none have been half as busy as Duke Iglesia these past few days."
+  },
+  {
+    "id": "section/3048/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/26/msg_text",
+    "ja": "けど、それじゃ決定的とは……",
+    "en": "But that doesn’t prove—"
+  },
+  {
+    "id": "section/3048/line/27/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/27/msg_text",
+    "ja": "そのイグレシア公が、保守派の定例会で\nギルモア監獄の所長と懇意にしとったら？",
+    "en": "Even if that Duke Iglesia is on friendly terms with the warden of Gilmore Prison at the conservatives’ regular meetings?"
+  },
+  {
+    "id": "section/3048/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/28/msg_text",
+    "ja": "なるほど……確かに、疑惑が濃くなった。\nそのイグレシア公って、どんな奴なんだ？",
+    "en": "I see… Yeah, that makes him look a lot more suspicious. What’s this Duke Iglesia like?"
+  },
+  {
+    "id": "section/3048/line/29/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/29/msg_text",
+    "ja": "王選参加者のウチとしては、その開催を\n反対しとる派閥の人やし、いけ好かんわ",
+    "en": "I don’t like him much. I’m in the Royal Selection, and he’s in the faction that wants to stop it."
+  },
+  {
+    "id": "section/3048/line/3/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/3/msg_text",
+    "ja": "ごきげんさん、ナツキくん。\n囚人服がすっかり板についとるやないの",
+    "en": "Hello there, Subaru. Those prison clothes are starting to look very natural on you."
+  },
+  {
+    "id": "section/3048/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/30/msg_text",
+    "ja": "いや、個人の感想じゃなくて……",
+    "en": "I wasn’t asking for your personal feelings…"
+  },
+  {
+    "id": "section/3048/line/31/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/31/msg_text",
+    "ja": "冗談やのに、本気にせんといて。\nまあ、ウチの個人的な感情を抜きにしたら、\nわりと普通やないかな？",
+    "en": "I’m teasing. Don’t take it so seriously. Setting my feelings aside, he seems fairly ordinary."
+  },
+  {
+    "id": "section/3048/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/32/msg_text",
+    "ja": "普通？",
+    "en": "Ordinary?"
+  },
+  {
+    "id": "section/3048/line/33/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3048/line/33/msg_text",
+    "ja": "聞くところによると、イグレシア公……。\nルダール・イグレシア様は、性急なところは\nあっても、手堅い善政を敷いているそうです",
+    "en": "From what I hear, Duke Iglesia, Lord Rudar Iglesia, can be a bit rash, but he governs competently and with a steady hand."
+  },
+  {
+    "id": "section/3048/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/34/msg_text",
+    "ja": "善政……真っ当な貴族ってことか？",
+    "en": "Governs competently… So he’s an upstanding noble?"
+  },
+  {
+    "id": "section/3048/line/35/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3048/line/35/msg_text",
+    "ja": "少なくとも、領民の評判は悪くありません。\nただ、その一方で別の側面もあるそうです",
+    "en": "At least the people on his lands speak well of him. But apparently there’s another side to him."
+  },
+  {
+    "id": "section/3048/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/36/msg_text",
+    "ja": "別の側面？",
+    "en": "Another side?"
+  },
+  {
+    "id": "section/3048/line/37/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/37/msg_text",
+    "ja": "敵対者には容赦せえへん、ちゅう話やわ。\nま、その辺はウチもわかるよ？\n舐められたらおしまいやしな",
+    "en": "I hear he has no mercy for his enemies. That much I understand. Once people think you’re weak, it’s over."
+  },
+  {
+    "id": "section/3048/line/38/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/38/msg_text",
+    "ja": "ただ、やり方までは賛同できんなあ。\n領内に出た盗賊の討伐を指揮した際、捕らえ\nられた賊の末路は悲惨だったらしいんよ",
+    "en": "I don’t agree with his methods, though. He led a campaign against bandits in his territory once. Apparently the ones he caught met a nasty end."
+  },
+  {
+    "id": "section/3048/line/39/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/39/msg_text",
+    "ja": "拷問と処刑、見せしめのためとはいえ、\nどっちもかなりえげつなかったそうやね",
+    "en": "Torture and execution, both downright vicious, even if he was making an example of them."
+  },
+  {
+    "id": "section/3048/line/4/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3048/line/4/msg_text",
+    "ja": "はい！　スバルくんは\n何を着ても似合うんです！",
+    "en": "Yes! Subaru looks good in anything!"
+  },
+  {
+    "id": "section/3048/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/40/msg_text",
+    "ja": "そう、か……。\nいや、領主として必要なことなんだろう\nけど、なんでそこまでやるんだ？",
+    "en": "Right… I can see why a lord might have to act, but why go that far?"
+  },
+  {
+    "id": "section/3048/line/41/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3048/line/41/msg_text",
+    "ja": "詳しいことまでは……。ただ、\nイグレシア領は短い時期に立て続けに領主が\n変わっていて、それが理由かもしれません",
+    "en": "I don’t have the details. The Iglesia domain changed rulers several times in quick succession. Perhaps that had something to do with it."
+  },
+  {
+    "id": "section/3048/line/42/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/42/msg_text",
+    "ja": "ごたついてた土地をまとめるための\nパフォーマンス、ってわけか。\n……王都の慌ただしい動きってのは？",
+    "en": "So it might’ve been a show of strength to get a troubled domain under control. …What’s all this activity in the capital, then?"
+  },
+  {
+    "id": "section/3048/line/43/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/43/msg_text",
+    "ja": "個々に見るぶんには、それほど\n不自然でもないけど、逆にそれが匂うんよ",
+    "en": "None of it looks so odd on its own. Funny enough, that’s what makes it smell fishy."
+  },
+  {
+    "id": "section/3048/line/44/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/44/msg_text",
+    "ja": "……だな。\n第一容疑者なのは間違いない",
+    "en": "…Yeah. He’s easily our best suspect."
+  },
+  {
+    "id": "section/3048/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/45/msg_text",
+    "ja": "仮に、そのイグレシア公が犯人だったとして\n身柄を押さえることはできるのか？",
+    "en": "Say Duke Iglesia really did it. Can you arrest him?"
+  },
+  {
+    "id": "section/3048/line/46/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/46/msg_text",
+    "ja": "現状、全てが憶測でしかあらへんし、\n難しいと思うなぁ",
+    "en": "For now it’s all speculation. I don’t see how we could."
+  },
+  {
+    "id": "section/3048/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/47/msg_text",
+    "ja": "やっぱ、そうか……。\nそんな簡単に解決するわけねぇよな",
+    "en": "Figured… It was never going to get solved that easily."
+  },
+  {
+    "id": "section/3048/line/48/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3048/line/48/msg_text",
+    "ja": "スバルくんを釈放するために、\nロズワール様もケオール伯の死について、\nもう一度調べるよう掛け合ってくれています",
+    "en": "Lord Roswaal is pressing for another investigation into Count Keor’s death so we can secure your release."
+  },
+  {
+    "id": "section/3048/line/49/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3048/line/49/msg_text",
+    "ja": "ただ、事件の担当者の動きが鈍くて、\nそこも違和感を覚えていらっしゃると……",
+    "en": "But the people handling the case have been slow to act. He thinks that’s odd as well…"
+  },
+  {
+    "id": "section/3048/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/5/msg_text",
+    "ja": "開口一番ご挨拶……っつーか、\nレム、話の流れ的にそれは、\n褒め言葉じゃないぞ……",
+    "en": "Well, that’s a nice thing to open with… And Rem, that wasn’t a compliment in this context…"
+  },
+  {
+    "id": "section/3048/line/50/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/50/msg_text",
+    "ja": "その事件の担当者ゆうのも、\n保守陣営の会合の常連やろうね",
+    "en": "I’d wager the people handling the case are regulars at those conservative meetings too."
+  },
+  {
+    "id": "section/3048/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/51/msg_text",
+    "ja": "ずぶずぶかよ……\nみんな、そのイグレシアのお友達なわけか",
+    "en": "They’re all in bed together, huh? A whole bunch of Duke Iglesia’s friends."
+  },
+  {
+    "id": "section/3048/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/52/msg_text",
+    "ja": "ある程度予想していたとはいえ、\nやべぇもんが出てきちまったな……",
+    "en": "I thought it might go like this, but we’ve stumbled into something seriously bad…"
+  },
+  {
+    "id": "section/3048/line/53/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3048/line/53/msg_text",
+    "ja": "スバルくん……\nレムが傍にいてあげられれば、\nこんな監獄から力ずくで……！",
+    "en": "Subaru… If I could be there with you, I’d get you out of this place by force…!"
+  },
+  {
+    "id": "section/3048/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/54/msg_text",
+    "ja": "女子刑務所に入れられるだけだから、\n変なこと考えないようにな！",
+    "en": "You’d just wind up in a women’s prison! Don’t get any funny ideas, okay?!"
+  },
+  {
+    "id": "section/3048/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/55/msg_text",
+    "ja": "とにかく、犯人の目星はついたんだ。\nそれだけでも、かなりの収穫だぜ",
+    "en": "Anyway, we’ve got a suspect. That alone is a big step."
+  },
+  {
+    "id": "section/3048/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/56/msg_text",
+    "ja": "なんとしてでも、\n生き延びてやる……！",
+    "en": "I’m going to survive this, whatever it takes…!"
+  },
+  {
+    "id": "section/3048/line/57/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/57/msg_text",
+    "ja": "ナツキくん、何か考えでもあるん？\nイグレシア公が口封じを考えてるなら、\nかなり笑えん状況やけど？",
+    "en": "Do you have something in mind, Subaru? If Duke Iglesia wants to silence you, it’s no laughing matter."
+  },
+  {
+    "id": "section/3048/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/58/msg_text",
+    "ja": "だからって、悲観的でいてもダメだろ？\n俺は俺で、刑務所の中でできることをする。\nだから、刑務所の外のことは――、",
+    "en": "Feeling sorry for myself won’t help, right? I’ll do what I can from inside the prison. So I’ll leave what’s outside—"
+  },
+  {
+    "id": "section/3048/line/59/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3048/line/59/msg_text",
+    "ja": "レムたちにお任せください！\nロズワール様とエミリア様も、\n一生懸命動いてくださっていますから！",
+    "en": "To us! Lord Roswaal and Lady Emilia are both working as hard as they can too!"
+  },
+  {
+    "id": "section/3048/line/6/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/6/msg_text",
+    "ja": "リカードから話聞いたわ。\nケオール伯殺しの犯人について\n調べとるんやって？",
+    "en": "Ricardo told me that you’re looking into who killed Count Keor, right?"
+  },
+  {
+    "id": "section/3048/line/60/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/60/msg_text",
+    "ja": "ウチも可能な限り、力になるわ。\nリカードたちも助けなあかんし",
+    "en": "I’ll do what I can. I need to get Ricardo and the boys out as well."
+  },
+  {
+    "id": "section/3048/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/61/msg_text",
+    "ja": "ああ、助かる！　恩に着る！\n本当に、みんなだけが頼りだ",
+    "en": "Yeah! Thanks. I owe you! You’re all I’ve got right now."
+  },
+  {
+    "id": "section/3048/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/62/msg_text",
+    "ja": "とにかく、何としてでも、\n生き延びてやる……！",
+    "en": "Either way, I’m going to survive this, whatever it takes…!"
+  },
+  {
+    "id": "section/3048/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/63/msg_text",
+    "ja": "だからレム、その手に持ってる差し入れ、\nもらっていいか？",
+    "en": "So, Rem, can I have what you brought me there?"
+  },
+  {
+    "id": "section/3048/line/64/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3048/line/64/msg_text",
+    "ja": "――。はいっ！　スバルくんのために\n焼いてきたんです、当然です！",
+    "en": "—Yes! Of course. I baked it for you, Subaru!"
+  },
+  {
+    "id": "section/3048/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3048/line/7/msg_text",
+    "ja": "ああ、そのとおりなんだけど……その前に\n一つ質問……なんで、二人が一緒なんだ？",
+    "en": "Yeah, that’s right, but first, can I ask why you’re here together?"
+  },
+  {
+    "id": "section/3048/line/8/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/3048/line/8/msg_text",
+    "ja": "今朝ここにくる途中でばったりおうてな。\nリカードがナツキくんの話聞いてあげて\nほしい言うから、一緒のがええかなって",
+    "en": "We ran into each other on the way here this morning. Ricardo asked me to hear you out, Subaru, so I thought we might as well come together."
+  },
+  {
+    "id": "section/3048/line/9/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3048/line/9/msg_text",
+    "ja": "スバルくんのために……\n重ね重ね、お礼を申し上げます",
+    "en": "For Subaru’s sake… Thank you again."
+  },
+  {
+    "id": "section/3048/scene/8040/name",
+    "ja": "イグレシア公[♪]",
+    "en": "Duke Iglesia[♪]"
+  },
+  {
+    "id": "section/3048/scene/8040/route",
+    "ja": "本編：リカードver.",
+    "en": "Main Story: Ricardo Version"
+  }
+]

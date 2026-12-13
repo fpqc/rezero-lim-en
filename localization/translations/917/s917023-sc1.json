@@ -1,0 +1,1557 @@
+[
+  {
+    "id": "section/917023/line/1/msg_text",
+    "ja": "――情報収集のため次の街を目指すエミリア\n一行。そこで目にした光景は……",
+    "en": "Emilia's party heads to the next town to gather information. What they find there is..."
+  },
+  {
+    "id": "section/917023/line/10/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/10/msg_text",
+    "ja": "……そういえば、スバルくんはこの先にある\n街がどういうところか知っていますか？",
+    "en": "...Come to think of it, Subaru, do you know anything about the town up ahead?"
+  },
+  {
+    "id": "section/917023/line/100/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/100/msg_text",
+    "ja": "いえ、私たちも助かったわ。\nクルシュさん、ヴィルヘルムさん、\n二人ともありがとう",
+    "en": "Oh, we needed help too. Thank you both, Lady Crusch and Wilhelm."
+  },
+  {
+    "id": "section/917023/line/100068/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/100068/msg_text",
+    "ja": "モフラー……ですか？",
+    "en": "...Fluff fanatics?"
+  },
+  {
+    "id": "section/917023/line/100069/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/100069/msg_text",
+    "ja": "ああ。モフラーはみんなああいうモフモフが\nあると、触らずにはいられなくなるんだ",
+    "en": "Yeah. As soon as a fluff fanatic sees something fluffy like that, they can't help touching it."
+  },
+  {
+    "id": "section/917023/line/100070/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/100070/msg_text",
+    "ja": "そうなんですか！\nさすがスバルくん、読みが鋭いですね",
+    "en": "Is that so? As perceptive as ever, Subaru."
+  },
+  {
+    "id": "section/917023/line/100071/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917023/line/100071/msg_text",
+    "ja": "どう見ても洗脳に決まっているでしょう。\nバルスの与太話を信じてはダメよ",
+    "en": "They're obviously being brainwashed. Don't listen to Barusu's nonsense."
+  },
+  {
+    "id": "section/917023/line/101/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/101/msg_text",
+    "ja": "見たところ、卿も私と同じ勇者のようだな",
+    "en": "By the looks of it, you're a Hero as well."
+  },
+  {
+    "id": "section/917023/line/102/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/102/msg_text",
+    "ja": "ええ、まだ駆け出しだけど",
+    "en": "Yes, though I'm just starting out."
+  },
+  {
+    "id": "section/917023/line/103/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/103/msg_text",
+    "ja": "戦歴の多寡は些細なことだ。\n戦の渦中で同じ勇者と出会えて嬉しく思う",
+    "en": "How much you've fought matters little. I'm glad to meet a fellow Hero in the thick of battle."
+  },
+  {
+    "id": "section/917023/line/104/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/104/msg_text",
+    "ja": "さて、外の状況だが――",
+    "en": "Now, as for the situation outside..."
+  },
+  {
+    "id": "section/917023/line/105/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/105/msg_text",
+    "ja": "すでに街の半分以上が\n獣に飲み込まれてしまった",
+    "en": "More than half the city has already been overrun by the beasts."
+  },
+  {
+    "id": "section/917023/line/106/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/106/msg_text",
+    "ja": "犠牲となった者は骨抜きとなり、\n毛玉を求めてさまよう亡者となっている",
+    "en": "Their victims have gone soft and roam like lost souls, seeking balls of fur."
+  },
+  {
+    "id": "section/917023/line/107/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/917023/line/107/msg_text",
+    "ja": "あの様子では戦えませんな",
+    "en": "They can't fight in that condition."
+  },
+  {
+    "id": "section/917023/line/108/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/917023/line/108/msg_text",
+    "ja": "獣を倒せば洗脳は解けると思われますが\nあれだけの数です。一筋縄ではいきますまい",
+    "en": "Defeating the beasts should break the spell, but with so many, it will be no easy task."
+  },
+  {
+    "id": "section/917023/line/109/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/109/msg_text",
+    "ja": "しかし、この街は王都を守る最終防衛線だ。\n魔王軍に明け渡すことなどできん",
+    "en": "However, this city is the capital's last line of defense. I will not hand it over to the Demon King's army."
+  },
+  {
+    "id": "section/917023/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/11/msg_text",
+    "ja": "いや、よく知らない。\nとりあえず東に進めって言われたけど、\n王都すら地理はさっぱりだったからな",
+    "en": "No, not really. They told us to go east, but I barely knew my way around the capital."
+  },
+  {
+    "id": "section/917023/line/110/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/110/msg_text",
+    "ja": "このまま守っていても、戦況は\n悪化するばかりだ。早期に打って出るぞ",
+    "en": "If we keep defending, we'll only lose ground. We'll strike as soon as possible."
+  },
+  {
+    "id": "section/917023/line/111/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/111/msg_text",
+    "ja": "待って！\n私たちにも手伝えることはない？",
+    "en": "Wait! Is there anything we can do to help?"
+  },
+  {
+    "id": "section/917023/line/112/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/112/msg_text",
+    "ja": "ありがたい話ではあるが、\n旅の者を巻き込むわけにはいかん",
+    "en": "I'm grateful for the offer, but I cannot involve travelers in this."
+  },
+  {
+    "id": "section/917023/line/113/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/113/msg_text",
+    "ja": "魔王をやっつけるのが私の使命……\nその魔王のせいで街が危ない状態なのに\n何もしないなんてできないわ",
+    "en": "Defeating the Demon King is my duty. This city is in danger because of him, so I can't just do nothing."
+  },
+  {
+    "id": "section/917023/line/114/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/114/msg_text",
+    "ja": "私は同じ勇者として、この街を守りたい",
+    "en": "As a fellow Hero, I want to defend this city."
+  },
+  {
+    "id": "section/917023/line/115/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/115/msg_text",
+    "ja": "感謝する",
+    "en": "Thank you."
+  },
+  {
+    "id": "section/917023/line/116/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/116/msg_text",
+    "ja": "ならば勇者エミリアとその一行よ。\nどうか、この街を守るのに協力してほしい",
+    "en": "Then, Hero Emilia and companions, may I ask for your aid in defending this city?"
+  },
+  {
+    "id": "section/917023/line/117/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/117/msg_text",
+    "ja": "はい！",
+    "en": "Yes!"
+  },
+  {
+    "id": "section/917023/line/11755/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/917023/line/11755/msg_text",
+    "ja": "――――。",
+    "en": "..."
+  },
+  {
+    "id": "section/917023/line/118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/118/msg_text",
+    "ja": "俺も賛成だ。あんなモフモフで\n世界侵略なんてされてたまるかよ",
+    "en": "I'm in too. I'm not letting them take over the world with fluff like that."
+  },
+  {
+    "id": "section/917023/line/119/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917023/line/119/msg_text",
+    "ja": "バルスは自分から\n侵略されにいっていたようだけど",
+    "en": "You seemed quite eager to be taken over, Barusu."
+  },
+  {
+    "id": "section/917023/line/12/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/12/msg_text",
+    "ja": "次の街はカルステンシティというところです",
+    "en": "The next town is called Karsten City."
+  },
+  {
+    "id": "section/917023/line/120/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/120/msg_text",
+    "ja": "あれは不可抗力ってやつだ！",
+    "en": "There were forces beyond my control!"
+  },
+  {
+    "id": "section/917023/line/121/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/121/msg_text",
+    "ja": "エミリア様の仲間として、\nレムたちもお力添えをします！",
+    "en": "As Lady Emilia's companions, we'll lend our strength too!"
+  },
+  {
+    "id": "section/917023/line/122/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/122/msg_text",
+    "ja": "卿らの心意気に感謝する",
+    "en": "I'm grateful for your resolve."
+  },
+  {
+    "id": "section/917023/line/123/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/123/msg_text",
+    "ja": "でも、街は獣に埋め尽くされている状況で、\nどうやって戦えば――",
+    "en": "But the city's full of beasts. How are we supposed to fight...?"
+  },
+  {
+    "id": "section/917023/line/124/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/124/msg_text",
+    "ja": "そういえばスバルくん、街の外で会った人\nから手紙を預かっていませんでしたか？",
+    "en": "By the way, Subaru, didn't the man we met on the way in give you a letter?"
+  },
+  {
+    "id": "section/917023/line/125/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/125/msg_text",
+    "ja": "あ、そうだ、クルシュさんに渡せって",
+    "en": "Oh, right. He said to give it to Lady Crusch."
+  },
+  {
+    "id": "section/917023/line/126/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/126/msg_text",
+    "ja": "私に？",
+    "en": "To me?"
+  },
+  {
+    "id": "section/917023/line/127/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/127/msg_text",
+    "ja": "――ほう。これは……",
+    "en": "Ah. This is..."
+  },
+  {
+    "id": "section/917023/line/128/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/128/msg_text",
+    "ja": "なんて書いてあるんだ？",
+    "en": "What does it say?"
+  },
+  {
+    "id": "section/917023/line/129/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/129/msg_text",
+    "ja": "襲撃の直前、巨大な精霊が\n洞窟の方に向かったのを見たそうだ",
+    "en": "Just before the attack, he saw an enormous spirit heading toward a cave."
+  },
+  {
+    "id": "section/917023/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/13/msg_text",
+    "ja": "カルステンシティ？　それってもしかして、\nクルシュさんが治めてたりする？",
+    "en": "Karsten City? Does Lady Crusch happen to run it?"
+  },
+  {
+    "id": "section/917023/line/130/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/130/msg_text",
+    "ja": "その後\n大量の獣が洞窟から湧き出てきたらしい",
+    "en": "It seems a host of beasts poured out of the cave afterward."
+  },
+  {
+    "id": "section/917023/line/131/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/131/msg_text",
+    "ja": "そいつが魔獣を率いてる親玉ってことか？",
+    "en": "So that spirit might be the one in charge of the mabeasts?"
+  },
+  {
+    "id": "section/917023/line/132/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/132/msg_text",
+    "ja": "可能性は高いだろう。\nそれに、噂程度だが聞いたことがある",
+    "en": "Most likely. And I have heard a rumor of something like it."
+  },
+  {
+    "id": "section/917023/line/133/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/133/msg_text",
+    "ja": "魔王軍四天王には多くの魔獣を率い、\n人々を骨抜きにして侵略する輩がいると",
+    "en": "They say one of the Demon King's Four Generals leads scores of mabeasts and conquers people by turning them soft."
+  },
+  {
+    "id": "section/917023/line/134/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/134/msg_text",
+    "ja": "魔王軍四天王？　つーと幹部的な奴なのか",
+    "en": "The Demon King's Four Generals? So they're like his top officers?"
+  },
+  {
+    "id": "section/917023/line/135/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/135/msg_text",
+    "ja": "はい。\n四天王自体はレムも聞いたことがあります",
+    "en": "Yes. I've heard of the Four Generals as well."
+  },
+  {
+    "id": "section/917023/line/136/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917023/line/136/msg_text",
+    "ja": "魔王軍の尖兵として世界中で暗躍し、\n人々を苦しめているという話ね",
+    "en": "They say they do the Demon King's bidding from the shadows all over the world, making people suffer."
+  },
+  {
+    "id": "section/917023/line/137/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/137/msg_text",
+    "ja": "……なるほどな。\nじゃあ、今回襲撃してきた奴ってのは――",
+    "en": "...I see. So the one behind this attack is..."
+  },
+  {
+    "id": "section/917023/line/138/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/138/msg_text",
+    "ja": "ああ、魔王軍四天王の一角。\nその中でも魔獣を操る大精霊の仕業だろう",
+    "en": "Yes, one of the Demon King's Four Generals. The Great Spirit that controls mabeasts, most likely."
+  },
+  {
+    "id": "section/917023/line/139/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/139/msg_text",
+    "ja": "……大精霊？",
+    "en": "...A Great Spirit?"
+  },
+  {
+    "id": "section/917023/line/14/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/14/msg_text",
+    "ja": "スバル、知らないっていいながら\nちゃんと勉強してるじゃない。感心感心",
+    "en": "You said you didn't know, but you've done your homework after all. I'm impressed."
+  },
+  {
+    "id": "section/917023/line/140/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/140/msg_text",
+    "ja": "うん？　どうした、エミリアたん。\n気になることでもあるのか？",
+    "en": "Hm? What's wrong, Emilia-tan? Does that mean something to you?"
+  },
+  {
+    "id": "section/917023/line/141/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/141/msg_text",
+    "ja": "……ううん、何でもないと、思う",
+    "en": "...No, it's nothing, I think."
+  },
+  {
+    "id": "section/917023/line/142/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/142/msg_text",
+    "ja": "しっかし魔王軍の幹部って。\nこんな序盤で出てきていい奴じゃないだろ",
+    "en": "Still, a general in the Demon King's army... That kind of guy's not supposed to show up this early!"
+  },
+  {
+    "id": "section/917023/line/143/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/143/msg_text",
+    "ja": "あの獣たちが\n精霊によって生み出されているのであれば、\n主たる精霊を倒せば、獣たちも止まるだろう",
+    "en": "If the spirit created the beasts, defeating it should stop them too."
+  },
+  {
+    "id": "section/917023/line/144/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/144/msg_text",
+    "ja": "ヴィルヘルム、街を任せても構わないか？",
+    "en": "Wilhelm, may I leave the city in your care?"
+  },
+  {
+    "id": "section/917023/line/145/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/917023/line/145/msg_text",
+    "ja": "仰せのままに",
+    "en": "As you wish."
+  },
+  {
+    "id": "section/917023/line/146/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/146/msg_text",
+    "ja": "勇者エミリアたちよ。卿らは私と共に\n洞窟に赴き、首魁の精霊を討伐してほしい",
+    "en": "Hero Emilia and companions, please come with me to the cave to take down the spirit behind this."
+  },
+  {
+    "id": "section/917023/line/147/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/147/msg_text",
+    "ja": "はい！",
+    "en": "Yes!"
+  },
+  {
+    "id": "section/917023/line/148/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/148/msg_text",
+    "ja": "魔王軍に我らの力を見せつけるぞ！",
+    "en": "Let us show the Demon King's army what we can do!"
+  },
+  {
+    "id": "section/917023/line/15/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/15/msg_text",
+    "ja": "勉強してるっつーかなんつーか……\nそこはどういうところなんだ？",
+    "en": "It's not exactly homework... Anyway, what kind of place is it?"
+  },
+  {
+    "id": "section/917023/line/16/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/16/msg_text",
+    "ja": "治安もよく、\n魔王軍の襲撃を何度も跳ね返しています",
+    "en": "It's a safe place. They've repelled the Demon King's army several times."
+  },
+  {
+    "id": "section/917023/line/17/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/17/msg_text",
+    "ja": "ひょっとしたら、これから出てくる魔王軍の\n情報が得られるかもしれませんね",
+    "en": "We might be able to learn something about the forces we'll be facing later."
+  },
+  {
+    "id": "section/917023/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/18/msg_text",
+    "ja": "なるほどな。\nそうと決まれば次の街で情報収集だ",
+    "en": "I see. In that case, let's gather information in the next town."
+  },
+  {
+    "id": "section/917023/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/19/msg_text",
+    "ja": "こういうのはラストダンジョンに辿り着く\nまでに、魔王を倒すための情報ってのが\n色んなところに散らばってるもんだ",
+    "en": "In stories like this, the information you need to beat the Demon King is scattered all over the place before you get to the final dungeon."
+  },
+  {
+    "id": "section/917023/line/2/msg_text",
+    "ja": "――街道・昼",
+    "en": "Highway, Day"
+  },
+  {
+    "id": "section/917023/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/20/msg_text",
+    "ja": "街に着いたら、そこら中にいる人全員に\n話を聞いてみようぜ",
+    "en": "When we get there, let's talk to everybody in town."
+  },
+  {
+    "id": "section/917023/line/21/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/21/msg_text",
+    "ja": "さすがに全員と話している時間は\nないと思うけど",
+    "en": "I don't think we'll have time to talk to everybody."
+  },
+  {
+    "id": "section/917023/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/22/msg_text",
+    "ja": "カルステンシティには\nあとどれくらいで着くんだ？",
+    "en": "How much farther to Karsten City?"
+  },
+  {
+    "id": "section/917023/line/23/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/23/msg_text",
+    "ja": "もうすぐですよ。\nこの丘を抜ければ街が見えるはずです",
+    "en": "We're nearly there. We should be able to see it from the other side of this hill."
+  },
+  {
+    "id": "section/917023/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/24/msg_text",
+    "ja": "おーし、じゃあ俺\nちょっくらひとつ走りして見てくるわ",
+    "en": "All right, I'll run ahead and take a look."
+  },
+  {
+    "id": "section/917023/line/25/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/25/msg_text",
+    "ja": "草むらに入っちゃダメよー、\n転ぶと痛いんだから",
+    "en": "Stay out of the grass! It hurts when you fall down."
+  },
+  {
+    "id": "section/917023/line/25016/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/25016/msg_text",
+    "ja": "――あ",
+    "en": "Oh..."
+  },
+  {
+    "id": "section/917023/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/26/msg_text",
+    "ja": "大丈夫だよ！　子どもじゃないんだから！",
+    "en": "I'll be fine! I'm not a child!"
+  },
+  {
+    "id": "section/917023/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/27/msg_text",
+    "ja": "どれどれ、あれがカルステンシティ――",
+    "en": "Let's see. So that's Karsten City..."
+  },
+  {
+    "id": "section/917023/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/28/msg_text",
+    "ja": "――は？",
+    "en": "...What?"
+  },
+  {
+    "id": "section/917023/line/29/msg_text",
+    "ja": "――目に飛び込んできたのは、\n火に包み込まれた街並みだった。",
+    "en": "The first thing he sees is a city engulfed in flames."
+  },
+  {
+    "id": "section/917023/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/3/msg_text",
+    "ja": "……ぜぇ、はぁ、ひでぇ目にあった。\nもう怖くて何にも触れられねぇよ",
+    "en": "...Hah, hah. That was awful. Now I'm scared to touch anything."
+  },
+  {
+    "id": "section/917023/line/30/msg_text",
+    "ja": "至るところから火の手が上がり、離れた\nこの丘にまで、人々の悲鳴が響いている。",
+    "en": "Fires are breaking out everywhere. Screams carry as far as this distant hill."
+  },
+  {
+    "id": "section/917023/line/31/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/31/msg_text",
+    "ja": "スバルくん、これは、",
+    "en": "Subaru, this is..."
+  },
+  {
+    "id": "section/917023/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/32/msg_text",
+    "ja": "街が、襲われてる……？",
+    "en": "The town's under attack...?"
+  },
+  {
+    "id": "section/917023/line/33/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/33/msg_text",
+    "ja": "ひどい、こんな……",
+    "en": "How awful... This can't be..."
+  },
+  {
+    "id": "section/917023/line/34/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917023/line/34/msg_text",
+    "ja": "――魔王軍。\nついにこの街にも魔の手を伸ばしたようね",
+    "en": "The Demon King's army. It seems they've finally reached this town."
+  },
+  {
+    "id": "section/917023/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/35/msg_text",
+    "ja": "……襲われてる人を、助けねぇと！",
+    "en": "...We've got to help the people they're attacking!"
+  },
+  {
+    "id": "section/917023/line/36/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/36/msg_text",
+    "ja": "ええ！　いきましょう！",
+    "en": "Yes! Let's go!"
+  },
+  {
+    "id": "section/917023/line/37/msg_text",
+    "ja": "破壊された門の残骸を踏み越えて、\nカルステンシティへと突入する。",
+    "en": "They clamber over the wreckage of the gate and rush into Karsten City."
+  },
+  {
+    "id": "section/917023/line/38/msg_text",
+    "ja": "街へ入ってすぐに、何人もの人が呻きながら\n倒れ伏しているのが目に入った。",
+    "en": "As soon as they enter, they see people lying on the ground, groaning."
+  },
+  {
+    "id": "section/917023/line/39/msg_text",
+    "ja": "――カルステンシティ・昼",
+    "en": "Karsten City, Day"
+  },
+  {
+    "id": "section/917023/line/4/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917023/line/4/msg_text",
+    "ja": "ええ、いい迷惑だったわ。\nバルスは呼吸も止めておいたらどう？",
+    "en": "Yes, it was quite an inconvenience. Why not stop breathing while you're at it, Barusu?"
+  },
+  {
+    "id": "section/917023/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/40/msg_text",
+    "ja": "――おい！　あんた、大丈夫か！？",
+    "en": "Hey! Are you all right?!"
+  },
+  {
+    "id": "section/917023/line/41/msg_character",
+    "ja": "倒れている人",
+    "en": "Fallen Man"
+  },
+  {
+    "id": "section/917023/line/41/msg_text",
+    "ja": "う、うぅ……",
+    "en": "Ugh... Ngh..."
+  },
+  {
+    "id": "section/917023/line/42/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/42/msg_text",
+    "ja": "診せてください！\nケガは――ケガが、ない？",
+    "en": "Let me look at you! Your injuries... You aren't injured?"
+  },
+  {
+    "id": "section/917023/line/43/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/43/msg_text",
+    "ja": "そんな！\nこの人、こんなに苦しんでるのに……",
+    "en": "But he's in so much pain...!"
+  },
+  {
+    "id": "section/917023/line/44/msg_character",
+    "ja": "倒れている人",
+    "en": "Fallen Man"
+  },
+  {
+    "id": "section/917023/line/44/msg_text",
+    "ja": "あ、あんたら……旅の、人か……？",
+    "en": "A-are you... travelers...?"
+  },
+  {
+    "id": "section/917023/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/45/msg_text",
+    "ja": "俺たちは勇者エミリア一行だ。\n魔王軍を倒すために旅に出てる",
+    "en": "We're Hero Emilia's party. We're on a journey to defeat the Demon King's army."
+  },
+  {
+    "id": "section/917023/line/46/msg_character",
+    "ja": "倒れている人",
+    "en": "Fallen Man"
+  },
+  {
+    "id": "section/917023/line/46/msg_text",
+    "ja": "そう、か……。\nなら、この書状を領主様に……",
+    "en": "I... see. Then take this letter... to our lady..."
+  },
+  {
+    "id": "section/917023/line/47/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/47/msg_text",
+    "ja": "――これは？",
+    "en": "...What's this?"
+  },
+  {
+    "id": "section/917023/line/48/msg_character",
+    "ja": "倒れている人",
+    "en": "Fallen Man"
+  },
+  {
+    "id": "section/917023/line/48/msg_text",
+    "ja": "勇者、さま……。どうか……どうか、\nこの街を、お救いください",
+    "en": "Lady Hero... Please... please save this town."
+  },
+  {
+    "id": "section/917023/line/49/msg_character",
+    "ja": "倒れている人",
+    "en": "Fallen Man"
+  },
+  {
+    "id": "section/917023/line/49/msg_text",
+    "ja": "魔王軍が――もふ、も",
+    "en": "The Demon King's army... Fluff... fluff..."
+  },
+  {
+    "id": "section/917023/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/5/msg_text",
+    "ja": "ああ、そうだな……ってなるかぁ！",
+    "en": "Yeah, that's a good... No it isn't!"
+  },
+  {
+    "id": "section/917023/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/50/msg_text",
+    "ja": "お、おっさん！",
+    "en": "H-hey, mister!"
+  },
+  {
+    "id": "section/917023/line/51/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917023/line/51/msg_text",
+    "ja": "……大丈夫。意識を失っただけよ",
+    "en": "...He's all right. He only passed out."
+  },
+  {
+    "id": "section/917023/line/52/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/52/msg_text",
+    "ja": "他に倒れている人たちも、\nどうやら気絶しているだけのようです",
+    "en": "The other people on the ground seem to have fainted as well."
+  },
+  {
+    "id": "section/917023/line/52997/msg_character",
+    "ja": "倒れている人",
+    "en": "Fallen Man"
+  },
+  {
+    "id": "section/917023/line/52997/msg_text",
+    "ja": "――――。",
+    "en": "..."
+  },
+  {
+    "id": "section/917023/line/53/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/53/msg_text",
+    "ja": "……急ぎましょう。早くしないと、すごーく\nたくさんの人が辛い思いをすることになる",
+    "en": "...Let's hurry. If we don't do something soon, a reeeally big number of people are going to suffer."
+  },
+  {
+    "id": "section/917023/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/54/msg_text",
+    "ja": "……ああ",
+    "en": "...Yeah."
+  },
+  {
+    "id": "section/917023/line/55/msg_text",
+    "ja": "――カルステンシティは、\n魔王軍による蹂躙を受けていた。",
+    "en": "The Demon King's army was overrunning Karsten City."
+  },
+  {
+    "id": "section/917023/line/56/msg_text",
+    "ja": "逃げ惑う人々を、\n凶悪な魔獣たちが我先にと追い立てる。",
+    "en": "Ferocious mabeasts scramble over one another to chase the fleeing people."
+  },
+  {
+    "id": "section/917023/line/57/msg_character",
+    "ja": "女性",
+    "en": "Woman"
+  },
+  {
+    "id": "section/917023/line/57/msg_text",
+    "ja": "ひっ。いや、やめて。こないで",
+    "en": "Eek! No, stop. Don't come any closer!"
+  },
+  {
+    "id": "section/917023/line/58/msg_character",
+    "ja": "女性",
+    "en": "Woman"
+  },
+  {
+    "id": "section/917023/line/58/msg_text",
+    "ja": "いやぁああ！",
+    "en": "Aaaaah!"
+  },
+  {
+    "id": "section/917023/line/58758/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/58758/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/917023/line/59/msg_text",
+    "ja": "悪辣な魔手が、罪なき女性を襲い――",
+    "en": "The beast wickedly raises a paw against the innocent woman..."
+  },
+  {
+    "id": "section/917023/line/6/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/6/msg_text",
+    "ja": "いいですかスバルくん、整備された道以外を\n歩くのは非常に危険なことなんです。\n気をつけてくださいね",
+    "en": "Listen, Subaru. It's very dangerous to walk anywhere off the road. Please be careful."
+  },
+  {
+    "id": "section/917023/line/60/msg_character",
+    "ja": "猫の魔獣",
+    "en": "Cat Mabeast"
+  },
+  {
+    "id": "section/917023/line/60/msg_text",
+    "ja": "もふもふー！",
+    "en": "Fluff fluff!"
+  },
+  {
+    "id": "section/917023/line/61/msg_character",
+    "ja": "女性",
+    "en": "Woman"
+  },
+  {
+    "id": "section/917023/line/61/msg_text",
+    "ja": "だ、駄目よ。こんな、こんな、こんな……！",
+    "en": "N-no! Not this... not this, not this...!"
+  },
+  {
+    "id": "section/917023/line/62/msg_character",
+    "ja": "女性",
+    "en": "Woman"
+  },
+  {
+    "id": "section/917023/line/62/msg_text",
+    "ja": "こんなふかふかな毛並み。\nもう耐えられない！　もふもふぅ――――！",
+    "en": "The fur's so soft! I can't stand it anymore! So fluuuuffy!"
+  },
+  {
+    "id": "section/917023/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/63/msg_text",
+    "ja": "って、予想と違う展開。",
+    "en": "Well, that didn't go how I expected."
+  },
+  {
+    "id": "section/917023/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/64/msg_text",
+    "ja": "おいおい、何だよこの状況！\nまるで地獄、いや天国……か？",
+    "en": "Hey, hey, what is going on? It's like hell. Or heaven, maybe?"
+  },
+  {
+    "id": "section/917023/line/65/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917023/line/65/msg_text",
+    "ja": "馬鹿なことを言ってる場合じゃないわよ、\nバルス",
+    "en": "This is no time for nonsense, Barusu."
+  },
+  {
+    "id": "section/917023/line/66/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/66/msg_text",
+    "ja": "見てください。\nあの魔獣に触れられた人たちが、\nみんな一心不乱に毛に顔を埋めています。",
+    "en": "Look. Everyone those mabeasts touch is burying their faces in the fur as if their lives depended on it."
+  },
+  {
+    "id": "section/917023/line/67/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/67/msg_text",
+    "ja": "いったい何が起きているんでしょう……",
+    "en": "What could be happening...?"
+  },
+  {
+    "id": "section/917023/line/67/option/0/msg_quote",
+    "ja": "たぶん、洗脳されちまってるんだ",
+    "en": "They're probably being brainwashed."
+  },
+  {
+    "id": "section/917023/line/67/option/0/msg_quote_subject",
+    "ja": "洗脳だ",
+    "en": "They're brainwashed"
+  },
+  {
+    "id": "section/917023/line/67/option/1/msg_quote",
+    "ja": "魔獣にさえモフりにいくなんて、\n相当なモフラーだぜ………",
+    "en": "Petting even a mabeast? These people are die-hard fluff fanatics..."
+  },
+  {
+    "id": "section/917023/line/67/option/1/msg_quote_subject",
+    "ja": "モフラーだ",
+    "en": "They're fluff fanatics"
+  },
+  {
+    "id": "section/917023/line/68/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/68/msg_text",
+    "ja": "洗脳ですか？",
+    "en": "Brainwashed?"
+  },
+  {
+    "id": "section/917023/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/69/msg_text",
+    "ja": "ああ、気をつけてくれ。\nあのモフモフに触るとキマっちまうぞ",
+    "en": "Yeah, be careful. Touch that fluff and you'll be completely out of it."
+  },
+  {
+    "id": "section/917023/line/7/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/7/msg_text",
+    "ja": "不安でしたら、\nレムと手を繋いで歩きましょうか？",
+    "en": "Would you like to walk holding Rem's hand, if you're worried?"
+  },
+  {
+    "id": "section/917023/line/70/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/70/msg_text",
+    "ja": "洗脳だなんて……\nなんて恐ろしいことを……！",
+    "en": "Brainwashing... What a terrible thing to do...!"
+  },
+  {
+    "id": "section/917023/line/71/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/71/msg_text",
+    "ja": "急ぎましょう！　早くみんなを助けないと！",
+    "en": "Let's hurry! We have to save everyone!"
+  },
+  {
+    "id": "section/917023/line/72/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/72/msg_text",
+    "ja": "絵面が平和過ぎて、\nシリアスになり切れねえんだけども！",
+    "en": "It's hard to take this seriously when it looks so peaceful!"
+  },
+  {
+    "id": "section/917023/line/73/msg_character",
+    "ja": "猫の魔獣",
+    "en": "Cat Mabeast"
+  },
+  {
+    "id": "section/917023/line/73/msg_text",
+    "ja": "もふもふー！",
+    "en": "Fluff fluff!"
+  },
+  {
+    "id": "section/917023/line/74/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/74/msg_text",
+    "ja": "いけない！　こっちに気付いたみたいよ",
+    "en": "Oh no! I think they've noticed us."
+  },
+  {
+    "id": "section/917023/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/75/msg_text",
+    "ja": "エミリアたん？",
+    "en": "Emilia-tan?"
+  },
+  {
+    "id": "section/917023/line/76/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/76/msg_text",
+    "ja": "どうしよう、スバル。\nあの子たち、すごーく可愛いわ",
+    "en": "What do I do, Subaru? They're reeeally cute."
+  },
+  {
+    "id": "section/917023/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/77/msg_text",
+    "ja": "何言ってんだエミリアたん！\n確かにこいつらはすげえ可愛いけど――",
+    "en": "What are you saying, Emilia-tan?! I mean, they are really cute, but..."
+  },
+  {
+    "id": "section/917023/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/78/msg_text",
+    "ja": "……あれ、なんだこれやべぇ！\nこいつらすげぇ可愛いな！？",
+    "en": "...Wait, this is bad! They're really cute, aren't they?!"
+  },
+  {
+    "id": "section/917023/line/79/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/79/msg_text",
+    "ja": "スバルくん！？",
+    "en": "Subaru?!"
+  },
+  {
+    "id": "section/917023/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/8/msg_text",
+    "ja": "いや、さすがに大丈夫だよ。\nこれからは気をつけて歩く",
+    "en": "No, I'll be all right, really. I'll watch where I step."
+  },
+  {
+    "id": "section/917023/line/80/msg_character",
+    "ja": "猫の魔獣",
+    "en": "Cat Mabeast"
+  },
+  {
+    "id": "section/917023/line/80/msg_text",
+    "ja": "もふもふー",
+    "en": "Fluff fluff."
+  },
+  {
+    "id": "section/917023/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/81/msg_text",
+    "ja": "ああ。わかったよ。\n俺はお前をエミリアたんと一緒に\nモフるために生まれてきたんだな",
+    "en": "Now I get it. I was born to pet you alongside Emilia-tan."
+  },
+  {
+    "id": "section/917023/line/82/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/82/msg_text",
+    "ja": "ふふ。まったく、スバルったら",
+    "en": "Hehe. Oh, Subaru."
+  },
+  {
+    "id": "section/917023/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/83/msg_text",
+    "ja": "へへへ。よーし、お前は今日からサブローだ",
+    "en": "Hehehe. All right, from now on, your name is Saburo."
+  },
+  {
+    "id": "section/917023/line/84/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/84/msg_text",
+    "ja": "――スバルくんから、離れろ！！",
+    "en": "GET AWAY FROM SUBARU!"
+  },
+  {
+    "id": "section/917023/line/85/msg_character",
+    "ja": "エミリア&スバル",
+    "en": "Emilia & Subaru"
+  },
+  {
+    "id": "section/917023/line/85/msg_text",
+    "ja": "サブロー！？",
+    "en": "Saburo?!"
+  },
+  {
+    "id": "section/917023/line/85322/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/85322/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/917023/line/86/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/86/msg_text",
+    "ja": "スバルくんにモフモフされるのは、\nレムの特権です",
+    "en": "Being petted by Subaru is Rem's privilege."
+  },
+  {
+    "id": "section/917023/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/87/msg_text",
+    "ja": "はっ！？　助かったレム。\n今すげぇトリップしてたっぽい。\nあとそんな特権認めた覚えはねぇけどな！",
+    "en": "Huh?! Thanks, Rem. I think I was completely out of my mind there. Also, I don't remember granting you any privileges!"
+  },
+  {
+    "id": "section/917023/line/88/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/88/msg_text",
+    "ja": "たぶん、まだ洗脳が抜けきってないから、\n忘れているだけだと思います",
+    "en": "I think you still haven't shaken off the brainwashing, so you've just forgotten."
+  },
+  {
+    "id": "section/917023/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/89/msg_text",
+    "ja": "それは違うと思うけど！？",
+    "en": "I don't think that's it!"
+  },
+  {
+    "id": "section/917023/line/9/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/917023/line/9/msg_text",
+    "ja": "そうですか……",
+    "en": "I see..."
+  },
+  {
+    "id": "section/917023/line/90/msg_character",
+    "ja": "ラム",
+    "en": "Ram"
+  },
+  {
+    "id": "section/917023/line/90/msg_text",
+    "ja": "大丈夫ですか、エミリア様",
+    "en": "Are you all right, Lady Emilia?"
+  },
+  {
+    "id": "section/917023/line/91/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/91/msg_text",
+    "ja": "う、うん。私もなんだかほわほわ\nしちゃってたみたい。洗脳って怖いのね……。",
+    "en": "Y-yes. I think the fluff went to my head too. Brainwashing is scary, isn't it...?"
+  },
+  {
+    "id": "section/917023/line/92/msg_character",
+    "ja": "猫の魔獣",
+    "en": "Cat Mabeast"
+  },
+  {
+    "id": "section/917023/line/92/msg_text",
+    "ja": "もふもふー！",
+    "en": "Fluff fluff!"
+  },
+  {
+    "id": "section/917023/line/93/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/93/msg_text",
+    "ja": "うお、やべえ！　もふもふが押し寄せてきて\nやがる！　このままじゃまた天国に――",
+    "en": "Whoa, crap! The fluff is coming for us! At this rate, it's straight back to heaven..."
+  },
+  {
+    "id": "section/917023/line/94/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/917023/line/94/msg_text",
+    "ja": "ぜああああッ！！",
+    "en": "Hyaaaah!!"
+  },
+  {
+    "id": "section/917023/line/95/msg_character",
+    "ja": "猫の魔獣",
+    "en": "Cat Mabeast"
+  },
+  {
+    "id": "section/917023/line/95/msg_text",
+    "ja": "もふー！？",
+    "en": "Fluuuff?!"
+  },
+  {
+    "id": "section/917023/line/96/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/917023/line/96/msg_text",
+    "ja": "皆様、こちらへ！",
+    "en": "This way, everyone!"
+  },
+  {
+    "id": "section/917023/line/97/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/917023/line/97/msg_text",
+    "ja": "おお！　ヴィルヘルムさん！",
+    "en": "Oh! Wilhelm!"
+  },
+  {
+    "id": "section/917023/line/98/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/917023/line/98/msg_text",
+    "ja": "みんな、包囲が解けたわ。いきましょう！",
+    "en": "They've broken through for us! Let's go, everyone!"
+  },
+  {
+    "id": "section/917023/line/99/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/917023/line/99/msg_text",
+    "ja": "旅の最中、巻き込んでしまってすまないな",
+    "en": "Forgive me for dragging you into this in the middle of your travels."
+  },
+  {
+    "id": "section/917023/name",
+    "ja": "第5話 襲来 一部フルボイス",
+    "en": "Episode 5: The Attack (Partially Voiced)"
+  },
+  {
+    "id": "section/917023/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/917023/summary",
+    "ja": "第5話 襲来 一部フルボイス",
+    "en": "Episode 5: The Attack (Partially Voiced)"
+  }
+]

@@ -1,0 +1,892 @@
+[
+  {
+    "id": "character/beatrice01/greetLines/0",
+    "ja": "禁書庫に何の用かしら、人間",
+    "en": "What do you want in the Forbidden Library, human?"
+  },
+  {
+    "id": "character/beatrice01/greetLines/1",
+    "ja": "ふん、待っていたわけではないのよ",
+    "en": "Hmph. I wasn't waiting for you."
+  },
+  {
+    "id": "character/beatrice01/greetLines/2",
+    "ja": "気安くベティーの部屋に入ってくるんじゃないかしら",
+    "en": "Don't just walk into Betty's room as you please, I suppose."
+  },
+  {
+    "id": "character/beatrice01/quote",
+    "ja": "禁書庫を守るのがベティーの契約なのよ",
+    "en": "It's Betty's contract to guard the Forbidden Library."
+  },
+  {
+    "id": "character/beatrice01/tapLines/0",
+    "ja": "な、なれなれしく触るんじゃないのよ！",
+    "en": "D-Don't touch me like we're friends!"
+  },
+  {
+    "id": "character/beatrice01/tapLines/1",
+    "ja": "べ、ベティーはお前なんかに構っている暇はないかしら！",
+    "en": "B-Betty has no time for the likes of you, I suppose!"
+  },
+  {
+    "id": "character/beatrice01/tapLines/2",
+    "ja": "頭を撫でるなんて…生意気なのよ",
+    "en": "Patting me on the head… How impertinent."
+  },
+  {
+    "id": "character/beatrice01/tapLines/3",
+    "ja": "…お前の隣にいてやってもいいかしら",
+    "en": "…I suppose I might stay beside you."
+  },
+  {
+    "id": "character/beatrice01/tapLines/4",
+    "ja": "ふん、もっと撫でても許してやらなくもないのよ",
+    "en": "Hmph. I might let you keep patting me."
+  },
+  {
+    "id": "character/beatrice_2ndidle01/greetLines/0",
+    "ja": "おかえりなさい！ベアトリスです",
+    "en": "Welcome back. It's Beatrice."
+  },
+  {
+    "id": "character/beatrice_2ndidle01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it, I suppose?"
+  },
+  {
+    "id": "character/beatrice_2ndidle01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/beatrice_2ndidle01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me, I suppose?"
+  },
+  {
+    "id": "character/beatrice_after20y01/greetLines/0",
+    "ja": "おかえりなさい！ベアトリスです",
+    "en": "Welcome back. It's Beatrice."
+  },
+  {
+    "id": "character/beatrice_after20y01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it, I suppose?"
+  },
+  {
+    "id": "character/beatrice_after20y01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/beatrice_after20y01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me, I suppose?"
+  },
+  {
+    "id": "character/beatrice_amusementpark01/greetLines/0",
+    "ja": "にぎやかな場所かしら。迷子にならないように手を繋いであげるのよ",
+    "en": "It's lively here, I suppose. I'll hold your hand so you don't get lost."
+  },
+  {
+    "id": "character/beatrice_amusementpark01/greetLines/1",
+    "ja": "観覧車に乗ってみたいかしら…",
+    "en": "I suppose I'd like to try the Ferris wheel…"
+  },
+  {
+    "id": "character/beatrice_amusementpark01/quote",
+    "ja": "にぎやかな場所かしら",
+    "en": "Quite Lively, I Suppose"
+  },
+  {
+    "id": "character/beatrice_amusementpark01/tapLines/0",
+    "ja": "わ、ジェットコースターは苦手なのよ！",
+    "en": "W-Wait, I don't like roller coasters!"
+  },
+  {
+    "id": "character/beatrice_amusementpark01/tapLines/1",
+    "ja": "メリーゴーランドなら乗ってあげてもいいかしら",
+    "en": "I suppose I can go on the merry-go-round with you."
+  },
+  {
+    "id": "character/beatrice_amusementpark01/tapLines/2",
+    "ja": "ふふん、楽しませてもらったのよ！",
+    "en": "Hmph. I enjoyed myself!"
+  },
+  {
+    "id": "character/beatrice_halloween01/greetLines/0",
+    "ja": "トリック・オア・トリートかしら！お菓子をよこすのよ",
+    "en": "Trick or treat, I suppose! Hand over the sweets."
+  },
+  {
+    "id": "character/beatrice_halloween01/greetLines/1",
+    "ja": "ハロウィンの仮装も完璧なのよ",
+    "en": "Betty's Halloween costume is perfect, too."
+  },
+  {
+    "id": "character/beatrice_halloween01/quote",
+    "ja": "お菓子をくれないと悪戯するかしら",
+    "en": "Treats, or I'll play a trick, I suppose."
+  },
+  {
+    "id": "character/beatrice_halloween01/tapLines/0",
+    "ja": "カボチャのお菓子を要求するかしら！",
+    "en": "I demand pumpkin sweets, I suppose!"
+  },
+  {
+    "id": "character/beatrice_halloween01/tapLines/1",
+    "ja": "悪戯されたくなかったら、頭を撫でるのよ",
+    "en": "If you don't want a trick played on you, pat my head."
+  },
+  {
+    "id": "character/beatrice_halloween01/tapLines/2",
+    "ja": "ふふん、ベティーはお化けより怖いのよ！",
+    "en": "Hmph. Betty's scarier than any ghost!"
+  },
+  {
+    "id": "character/beatrice_mizugi01/greetLines/0",
+    "ja": "水際の禁書庫かしら。水に濡れるのは好まないのよ",
+    "en": "The Forbidden Library by the water, I suppose. I'm not fond of getting wet."
+  },
+  {
+    "id": "character/beatrice_mizugi01/greetLines/1",
+    "ja": "浮き輪があるから安心かしら",
+    "en": "I have a float ring, so I suppose I needn't worry."
+  },
+  {
+    "id": "character/beatrice_mizugi01/quote",
+    "ja": "水際の禁書庫かしら",
+    "en": "The Forbidden Library by the Water, I Suppose"
+  },
+  {
+    "id": "character/beatrice_mizugi01/tapLines/0",
+    "ja": "水鉄砲を向けるんじゃないのよ！",
+    "en": "Don't point that water pistol at me!"
+  },
+  {
+    "id": "character/beatrice_mizugi01/tapLines/1",
+    "ja": "ふん、ベティーの水着姿に見惚れるかしら",
+    "en": "Hmph. Dazzled by Betty in a swimsuit, I suppose?"
+  },
+  {
+    "id": "character/beatrice_mizugi01/tapLines/2",
+    "ja": "日傘を差して読書するのよ",
+    "en": "I'll read under the parasol."
+  },
+  {
+    "id": "character/beatrice_quest01/greetLines/0",
+    "ja": "大魔法使いベティーの魔力を見せつけてやるかしら！",
+    "en": "I'll show you the magic of Betty the Great Mage, I suppose!"
+  },
+  {
+    "id": "character/beatrice_quest01/greetLines/1",
+    "ja": "ミーニャの一撃で魔王なんてイチコロなのよ",
+    "en": "One shot of Minya and the Demon King is done for."
+  },
+  {
+    "id": "character/beatrice_quest01/quote",
+    "ja": "大魔法使いベティーなのよ",
+    "en": "Betty the Great Mage"
+  },
+  {
+    "id": "character/beatrice_quest01/tapLines/0",
+    "ja": "ベティーの陰魔法に恐れ慄くがいいかしら！",
+    "en": "Tremble before Betty's yin magic, I suppose!"
+  },
+  {
+    "id": "character/beatrice_quest01/tapLines/1",
+    "ja": "ふん、お前のことも守ってやるのよ",
+    "en": "Hmph. I'll protect you, too."
+  },
+  {
+    "id": "character/beatrice_quest01/tapLines/2",
+    "ja": "頼りにしていいかしら！",
+    "en": "I suppose I can rely on you!"
+  },
+  {
+    "id": "character/beatrice_xmas01/greetLines/0",
+    "ja": "メリークリスマスかしら。寒いのよ",
+    "en": "Merry Christmas, I suppose. It's cold."
+  },
+  {
+    "id": "character/beatrice_xmas01/greetLines/1",
+    "ja": "ベティーにもプレゼントがあるのかしら…？",
+    "en": "Is there a present for Betty too, I suppose…?"
+  },
+  {
+    "id": "character/beatrice_xmas01/quote",
+    "ja": "聖夜の装いなのよ",
+    "en": "Christmas Eve Attire"
+  },
+  {
+    "id": "character/beatrice_xmas01/tapLines/0",
+    "ja": "暖炉の前がベティーの特等席なのよ",
+    "en": "Betty's place of honor is right in front of the fireplace."
+  },
+  {
+    "id": "character/beatrice_xmas01/tapLines/1",
+    "ja": "ふん、プレゼントをもらってやらなくもないかしら",
+    "en": "Hmph. I suppose I could let you give me a present."
+  },
+  {
+    "id": "character/beatrice_xmas01/tapLines/2",
+    "ja": "聖夜を一緒に過ごしてあげるのよ",
+    "en": "I'll do you the favor of spending Christmas Eve with you."
+  },
+  {
+    "id": "character/ram01/greetLines/0",
+    "ja": "ラムよ。用があれば何でも申し付けて頂戴",
+    "en": "I'm Ram. If you need anything, do tell me."
+  },
+  {
+    "id": "character/ram01/greetLines/1",
+    "ja": "帰ってきたのね、バルス",
+    "en": "You're back, Barusu."
+  },
+  {
+    "id": "character/ram01/greetLines/2",
+    "ja": "今日もロズワール様のために精を出すわ",
+    "en": "I shall work hard for Lord Roswaal again today."
+  },
+  {
+    "id": "character/ram01/quote",
+    "ja": "ラムよ。用があれば何でも申し付けて頂戴",
+    "en": "I'm Ram. If you need anything, do tell me."
+  },
+  {
+    "id": "character/ram01/tapLines/0",
+    "ja": "気安く触るんじゃないわよ、バルス",
+    "en": "Hands off, Barusu."
+  },
+  {
+    "id": "character/ram01/tapLines/1",
+    "ja": "ラムの美貌に見惚れるのは許してあげるわ",
+    "en": "I'll permit you to admire my beauty."
+  },
+  {
+    "id": "character/ram01/tapLines/2",
+    "ja": "まったく、手のかかる男ね",
+    "en": "Honestly, you're such a handful."
+  },
+  {
+    "id": "character/ram01/tapLines/3",
+    "ja": "ふん、暇なら蒸かし芋でも作ったらどう？",
+    "en": "Hmph. If you're bored, make yourself some steamed potatoes."
+  },
+  {
+    "id": "character/ram01/tapLines/4",
+    "ja": "ラムの視線が痛い？当然の報いよ",
+    "en": "Is my stare making you uncomfortable? You brought it on yourself."
+  },
+  {
+    "id": "character/ram_2ndidle01/greetLines/0",
+    "ja": "おかえりなさい！ラムです",
+    "en": "Welcome back. It's Ram."
+  },
+  {
+    "id": "character/ram_2ndidle01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/ram_2ndidle01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/ram_2ndidle01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Did you call me?"
+  },
+  {
+    "id": "character/ram_amusementpark01/greetLines/0",
+    "ja": "おかえりなさい！ラムです",
+    "en": "Welcome back. It's Ram."
+  },
+  {
+    "id": "character/ram_amusementpark01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/ram_amusementpark01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/ram_amusementpark01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Did you call me?"
+  },
+  {
+    "id": "character/ram_childhood01/greetLines/0",
+    "ja": "神童ラムよ。私に並び立つ者などいないわ",
+    "en": "I'm Ram the prodigy. No one stands as my equal."
+  },
+  {
+    "id": "character/ram_childhood01/greetLines/1",
+    "ja": "レムは私が守るの",
+    "en": "I'll protect Rem."
+  },
+  {
+    "id": "character/ram_childhood01/quote",
+    "ja": "鬼の里の神童",
+    "en": "Prodigy of the Oni Village"
+  },
+  {
+    "id": "character/ram_childhood01/tapLines/0",
+    "ja": "気安く話しかけないで",
+    "en": "Don't speak to me as if we were friends."
+  },
+  {
+    "id": "character/ram_childhood01/tapLines/1",
+    "ja": "私の力、見せてあげてもいいわよ",
+    "en": "I might let you see what I can do."
+  },
+  {
+    "id": "character/ram_childhood01/tapLines/2",
+    "ja": "レムに手を出したら承知しないわ",
+    "en": "If you lay a hand on Rem, I won't let it go."
+  },
+  {
+    "id": "character/ram_chocolatier01/greetLines/0",
+    "ja": "おかえりなさい！ラムです",
+    "en": "Welcome back. It's Ram."
+  },
+  {
+    "id": "character/ram_chocolatier01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/ram_chocolatier01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/ram_chocolatier01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Did you call me?"
+  },
+  {
+    "id": "character/ram_hood01/greetLines/0",
+    "ja": "おかえりなさい！ラムです",
+    "en": "Welcome back. It's Ram."
+  },
+  {
+    "id": "character/ram_hood01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/ram_hood01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/ram_hood01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Did you call me?"
+  },
+  {
+    "id": "character/ram_magical01/greetLines/0",
+    "ja": "おかえりなさい！ラムです",
+    "en": "Welcome back. It's Ram."
+  },
+  {
+    "id": "character/ram_magical01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/ram_magical01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/ram_magical01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Did you call me?"
+  },
+  {
+    "id": "character/ram_mizugi01/greetLines/0",
+    "ja": "涼やかなお給仕よ。ありがたく思いなさい",
+    "en": "Service with a cool breeze. Be grateful."
+  },
+  {
+    "id": "character/ram_mizugi01/greetLines/1",
+    "ja": "海でもラムの美しさは変わらないわ",
+    "en": "The beach doesn't change how beautiful I am."
+  },
+  {
+    "id": "character/ram_mizugi01/quote",
+    "ja": "涼やかなお給仕よ",
+    "en": "Seaside Service"
+  },
+  {
+    "id": "character/ram_mizugi01/tapLines/0",
+    "ja": "水しぶきをかけたら蹴り飛ばすわよ",
+    "en": "Splash me and I'll kick you across the beach."
+  },
+  {
+    "id": "character/ram_mizugi01/tapLines/1",
+    "ja": "日陰で読書でもするわ",
+    "en": "I think I'll read in the shade."
+  },
+  {
+    "id": "character/ram_mizugi01/tapLines/2",
+    "ja": "ロズワール様に見惚れていただくための水着よ",
+    "en": "This swimsuit is for Lord Roswaal to admire."
+  },
+  {
+    "id": "character/ram_nemaki01/greetLines/0",
+    "ja": "まどろみの朝よ。静かにしなさい、バルス",
+    "en": "I'm enjoying a drowsy morning. Be quiet, Barusu."
+  },
+  {
+    "id": "character/ram_nemaki01/greetLines/1",
+    "ja": "まだ眠いのよ…",
+    "en": "I'm still sleepy…"
+  },
+  {
+    "id": "character/ram_nemaki01/quote",
+    "ja": "まどろみの朝よ",
+    "en": "A Drowsy Morning"
+  },
+  {
+    "id": "character/ram_nemaki01/tapLines/0",
+    "ja": "起こさないで頂戴",
+    "en": "Kindly let me sleep."
+  },
+  {
+    "id": "character/ram_nemaki01/tapLines/1",
+    "ja": "ふぁ…ロズワール様のお茶を淹れなきゃ",
+    "en": "Yawn… I have to brew Lord Roswaal's tea."
+  },
+  {
+    "id": "character/ram_nemaki01/tapLines/2",
+    "ja": "バルスには冷めたお茶で十分よ",
+    "en": "Cold tea is good enough for Barusu."
+  },
+  {
+    "id": "character/ram_quest01/greetLines/0",
+    "ja": "魔王討伐の旅よ。ラムの足を引っ張らないでね",
+    "en": "We're off to defeat the Demon King. Try not to slow me down."
+  },
+  {
+    "id": "character/ram_quest01/greetLines/1",
+    "ja": "賢者ラムの前に立ち塞がる敵はいないわ",
+    "en": "No enemy can stand before Ram the Sage."
+  },
+  {
+    "id": "character/ram_quest01/quote",
+    "ja": "魔王討伐の旅よ",
+    "en": "A Quest to Defeat the Demon King"
+  },
+  {
+    "id": "character/ram_quest01/tapLines/0",
+    "ja": "私の魔法で一撃よ",
+    "en": "One strike of my magic will do."
+  },
+  {
+    "id": "character/ram_quest01/tapLines/1",
+    "ja": "バルスは荷物持ちでもやっていなさい",
+    "en": "Barusu, you can carry the bags."
+  },
+  {
+    "id": "character/ram_quest01/tapLines/2",
+    "ja": "さっさと冒険を進めるわよ",
+    "en": "Let's get on with this adventure already."
+  },
+  {
+    "id": "character/ram_sports01/greetLines/0",
+    "ja": "おかえりなさい！ラムです",
+    "en": "Welcome back. It's Ram."
+  },
+  {
+    "id": "character/ram_sports01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/ram_sports01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/ram_sports01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Did you call me?"
+  },
+  {
+    "id": "character/ram_valentine01/greetLines/0",
+    "ja": "感謝して受け取りなさい、バルス",
+    "en": "Accept it gratefully, Barusu."
+  },
+  {
+    "id": "character/ram_valentine01/greetLines/1",
+    "ja": "ロズワール様の余り物だけどね",
+    "en": "Though it's just what was left over from Lord Roswaal's."
+  },
+  {
+    "id": "character/ram_valentine01/quote",
+    "ja": "感謝して受け取りなさい",
+    "en": "Accept it gratefully."
+  },
+  {
+    "id": "character/ram_valentine01/tapLines/0",
+    "ja": "毒なんて入ってないわよ。…たぶんね",
+    "en": "It's not poisoned. …Probably."
+  },
+  {
+    "id": "character/ram_valentine01/tapLines/1",
+    "ja": "ふん、美味しいに決まってるでしょ",
+    "en": "Hmph. Of course it tastes good."
+  },
+  {
+    "id": "character/ram_valentine01/tapLines/2",
+    "ja": "ラムの手作りチョコよ、平伏しなさい",
+    "en": "Ram's handmade chocolate. Bow down."
+  },
+  {
+    "id": "character/ram_winter01/greetLines/0",
+    "ja": "寒い日は屋敷に籠もるに限るわ",
+    "en": "On cold days, the best thing is to stay in the mansion."
+  },
+  {
+    "id": "character/ram_winter01/greetLines/1",
+    "ja": "雪道で転ばないようにしなさい、バルス",
+    "en": "Try not to fall in the snow, Barusu."
+  },
+  {
+    "id": "character/ram_winter01/quote",
+    "ja": "雪の日の外出よ",
+    "en": "Out in the Snow"
+  },
+  {
+    "id": "character/ram_winter01/tapLines/0",
+    "ja": "手が冷たい？ラムの手を握るなんて百年早いわ",
+    "en": "Your hand is cold? It's a hundred years too soon for you to hold mine."
+  },
+  {
+    "id": "character/ram_winter01/tapLines/1",
+    "ja": "ロズワール様の暖炉を温めてくるわ",
+    "en": "I'll go light Lord Roswaal's fireplace."
+  },
+  {
+    "id": "character/ram_winter01/tapLines/2",
+    "ja": "まったく、寒がりなんだから",
+    "en": "Honestly, you can't take the cold, can you?"
+  },
+  {
+    "id": "character/ram_xmas01/greetLines/0",
+    "ja": "メリークリスマスよ。バルスにしては上出来ね",
+    "en": "Merry Christmas. Not bad, for Barusu."
+  },
+  {
+    "id": "character/ram_xmas01/greetLines/1",
+    "ja": "聖夜のご馳走を作ってあげたわ",
+    "en": "I made you a Christmas Eve feast."
+  },
+  {
+    "id": "character/ram_xmas01/quote",
+    "ja": "聖夜のお給仕よ",
+    "en": "Christmas Eve Service"
+  },
+  {
+    "id": "character/ram_xmas01/tapLines/0",
+    "ja": "蒸かし芋ケーキよ。味わって食べなさい",
+    "en": "It's steamed potato cake. Savor it."
+  },
+  {
+    "id": "character/ram_xmas01/tapLines/1",
+    "ja": "ロズワール様へのプレゼントは何がいいかしら",
+    "en": "What should I get Lord Roswaal?"
+  },
+  {
+    "id": "character/ram_xmas01/tapLines/2",
+    "ja": "ふん、感謝の言葉くらい言いなさい",
+    "en": "Hmph. You could at least say thank you."
+  },
+  {
+    "id": "character/subaru01/greetLines/0",
+    "ja": "俺の名前はナツキ・スバル！無知蒙昧にして天下無敵の文無し野郎だ！",
+    "en": "The name's Subaru Natsuki! I'm clueless, invincible, and flat broke!"
+  },
+  {
+    "id": "character/subaru01/greetLines/1",
+    "ja": "よっ！待ってたぜ！",
+    "en": "Hey! Been waiting for you!"
+  },
+  {
+    "id": "character/subaru01/greetLines/2",
+    "ja": "ビクトリー！今日も元気にいこうぜ！",
+    "en": "Victory! Let's get fired up again today!"
+  },
+  {
+    "id": "character/subaru01/quote",
+    "ja": "俺の名前はナツキ・スバル！",
+    "en": "The name's Subaru Natsuki!"
+  },
+  {
+    "id": "character/subaru01/tapLines/0",
+    "ja": "わっ！いきなり何すんだよ！",
+    "en": "Whoa! Where'd that come from?"
+  },
+  {
+    "id": "character/subaru01/tapLines/1",
+    "ja": "へへっ、頼りにしてくれていいぜ？",
+    "en": "Heh! You can count on me, y'know."
+  },
+  {
+    "id": "character/subaru01/tapLines/2",
+    "ja": "俺は諦めの悪さだけが取り柄だからな！",
+    "en": "The one thing I'm good at is refusing to give up!"
+  },
+  {
+    "id": "character/subaru01/tapLines/3",
+    "ja": "エミリアたんマジ天使！EMT！",
+    "en": "Emilia-tan's a total angel! EMT!"
+  },
+  {
+    "id": "character/subaru01/tapLines/4",
+    "ja": "つんつんすんなって！くすぐってぇ！",
+    "en": "Quit poking me! It tickles!"
+  },
+  {
+    "id": "character/subaru01/tapLines/5",
+    "ja": "何度だってやり直してやるさ！",
+    "en": "I'll start over as many times as I have to!"
+  },
+  {
+    "id": "character/subaru_after20y01/greetLines/0",
+    "ja": "二十年越しの復讐鬼…俺の戦いは終わっちゃいない",
+    "en": "Twenty years out for vengeance… My fight isn't over."
+  },
+  {
+    "id": "character/subaru_after20y01/greetLines/1",
+    "ja": "記憶の欠片を、拾い集めに来たのか？",
+    "en": "Are you here to gather fragments of memory?"
+  },
+  {
+    "id": "character/subaru_after20y01/quote",
+    "ja": "二十年越しの復讐鬼",
+    "en": "Twenty Years of Vengeance"
+  },
+  {
+    "id": "character/subaru_after20y01/tapLines/0",
+    "ja": "甘っちょろいことは言ってられないんだよ",
+    "en": "I can't afford to be naive."
+  },
+  {
+    "id": "character/subaru_after20y01/tapLines/1",
+    "ja": "失ったものは、もう二度と戻らない…",
+    "en": "What I lost is never coming back…"
+  },
+  {
+    "id": "character/subaru_after20y01/tapLines/2",
+    "ja": "だが、進むしかないんだ",
+    "en": "But I can only go forward."
+  },
+  {
+    "id": "character/subaru_butler01/greetLines/0",
+    "ja": "ロズワール邸使用人、ナツキ・スバル！ビシッと決まってるだろ？",
+    "en": "Subaru Natsuki, servant of Roswaal Manor. I clean up pretty well, huh?"
+  },
+  {
+    "id": "character/subaru_butler01/greetLines/1",
+    "ja": "お帰りをお待ちしておりました、お嬢様！…なーんてな！",
+    "en": "I have been awaiting your return, milady! …Just kidding!"
+  },
+  {
+    "id": "character/subaru_butler01/quote",
+    "ja": "使用人ナツキ・スバル、参上！",
+    "en": "Subaru Natsuki, humble servant, reporting in!"
+  },
+  {
+    "id": "character/subaru_butler01/tapLines/0",
+    "ja": "掃除洗濯、なんでも任せとけ！",
+    "en": "Cleaning, laundry, leave it all to me!"
+  },
+  {
+    "id": "character/subaru_butler01/tapLines/1",
+    "ja": "執事服って意外と動きやすいんだぜ",
+    "en": "A butler uniform's surprisingly easy to move in."
+  },
+  {
+    "id": "character/subaru_butler01/tapLines/2",
+    "ja": "へへっ、似合ってるだろ？",
+    "en": "Heh, looks good on me, right?"
+  },
+  {
+    "id": "character/subaru_gown01/greetLines/0",
+    "ja": "貴族気分を味わってみたぜ！どうだ？",
+    "en": "I thought I'd see how it feels to be a noble. Well?"
+  },
+  {
+    "id": "character/subaru_gown01/greetLines/1",
+    "ja": "優雅な朝のひとときを満喫中だ",
+    "en": "I'm enjoying an elegant little morning."
+  },
+  {
+    "id": "character/subaru_gown01/quote",
+    "ja": "優雅なガウン姿だぜ",
+    "en": "A Distinguished Dressing Gown"
+  },
+  {
+    "id": "character/subaru_gown01/tapLines/0",
+    "ja": "ふふん、セレブなオーラ出てるだろ？",
+    "en": "Heh. I've got that celebrity aura, right?"
+  },
+  {
+    "id": "character/subaru_gown01/tapLines/1",
+    "ja": "コーヒーでも優雅に飲むとするか",
+    "en": "I suppose I could sip some coffee elegantly."
+  },
+  {
+    "id": "character/subaru_gown01/tapLines/2",
+    "ja": "ガウンを着こなす男、ナツキ・スバル！",
+    "en": "Subaru Natsuki, the man who makes a dressing gown look good!"
+  },
+  {
+    "id": "character/subaru_quest01/greetLines/0",
+    "ja": "おかえりなさい！スバルです",
+    "en": "Welcome back! It's Subaru."
+  },
+  {
+    "id": "character/subaru_quest01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What's up?"
+  },
+  {
+    "id": "character/subaru_quest01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Heh, that tickles."
+  },
+  {
+    "id": "character/subaru_quest01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "You call me?"
+  },
+  {
+    "id": "character/subaru_robe01/greetLines/0",
+    "ja": "クックック…怪しい魔道士スバル参上！",
+    "en": "Heh heh heh… The mysterious mage Subaru is here!"
+  },
+  {
+    "id": "character/subaru_robe01/greetLines/1",
+    "ja": "このローブ、隠密行動にぴったりだろ？",
+    "en": "This robe is perfect for sneaking around, right?"
+  },
+  {
+    "id": "character/subaru_robe01/quote",
+    "ja": "怪しいローブ姿のスバルだ！",
+    "en": "Subaru in a Suspicious Robe"
+  },
+  {
+    "id": "character/subaru_robe01/tapLines/0",
+    "ja": "正体を暴こうったってそうはいかないぜ！",
+    "en": "You won't unmask me that easily!"
+  },
+  {
+    "id": "character/subaru_robe01/tapLines/1",
+    "ja": "怪しくなんかないって！俺だ俺！",
+    "en": "I'm not suspicious! It's me, it's me!"
+  },
+  {
+    "id": "character/subaru_robe01/tapLines/2",
+    "ja": "フードを深くかぶると雰囲気出るよな",
+    "en": "Pull the hood down and you really get the look."
+  },
+  {
+    "id": "character/subaru_shirt01/greetLines/0",
+    "ja": "よっ！今日もいい天気だな！",
+    "en": "Hey! Another beautiful day, huh?"
+  },
+  {
+    "id": "character/subaru_shirt01/greetLines/1",
+    "ja": "シャツ一枚が一番リラックスできるぜ",
+    "en": "I can really relax in just a shirt."
+  },
+  {
+    "id": "character/subaru_shirt01/quote",
+    "ja": "ラフな格好が一番落ち着くぜ",
+    "en": "Nothing beats dressing casual."
+  },
+  {
+    "id": "character/subaru_shirt01/tapLines/0",
+    "ja": "おっと、肩もみなら大歓迎だぜ！",
+    "en": "Oh, if you're offering a shoulder rub, I'm all for it!"
+  },
+  {
+    "id": "character/subaru_shirt01/tapLines/1",
+    "ja": "へへっ、今日も張り切っていこうぜ",
+    "en": "Heh! Let's give today everything we've got."
+  },
+  {
+    "id": "character/subaru_shirt01/tapLines/2",
+    "ja": "何気ない日常が一番宝物だな",
+    "en": "An uneventful day is the greatest treasure."
+  },
+  {
+    "id": "character/subaru_tshirt01/greetLines/0",
+    "ja": "夏だ！Tシャツだ！ナツキ・スバルだ！",
+    "en": "It's summer! It's a T-shirt! It's Subaru Natsuki!"
+  },
+  {
+    "id": "character/subaru_tshirt01/greetLines/1",
+    "ja": "暑さに負けずにがんばろうぜ！",
+    "en": "Come on, we won't let the heat beat us!"
+  },
+  {
+    "id": "character/subaru_tshirt01/quote",
+    "ja": "夏はやっぱりTシャツだな！",
+    "en": "Summer's T-shirt weather!"
+  },
+  {
+    "id": "character/subaru_tshirt01/tapLines/0",
+    "ja": "スイカ割りでもやるか！",
+    "en": "Wanna smash a watermelon?"
+  },
+  {
+    "id": "character/subaru_tshirt01/tapLines/1",
+    "ja": "アイス奢ってくれよ〜！",
+    "en": "Buy me some ice cream, would ya?"
+  },
+  {
+    "id": "character/subaru_tshirt01/tapLines/2",
+    "ja": "このTシャツ、元の世界のお気に入りなんだぜ",
+    "en": "This is my favorite T-shirt from my old world."
+  },
+  {
+    "id": "character/subaru_winter01/greetLines/0",
+    "ja": "チキチキ雪祭りだぁぁ！雪合戦やろうぜ！",
+    "en": "Snow Festival Showdown! Let's have a snowball fight!"
+  },
+  {
+    "id": "character/subaru_winter01/greetLines/1",
+    "ja": "防寒対策バッチリ！かまくらでも作るか！",
+    "en": "All bundled up! Maybe we should build a snow hut."
+  },
+  {
+    "id": "character/subaru_winter01/quote",
+    "ja": "チキチキ雪祭り！",
+    "en": "Snow Festival Showdown!"
+  },
+  {
+    "id": "character/subaru_winter01/tapLines/0",
+    "ja": "雪玉くらえー！…あ、冷たっ！",
+    "en": "Eat snowball! …Ow, that's cold!"
+  },
+  {
+    "id": "character/subaru_winter01/tapLines/1",
+    "ja": "エミリアたんの雪像を作るぜ！",
+    "en": "I'm gonna make a snow sculpture of Emilia-tan!"
+  },
+  {
+    "id": "character/subaru_winter01/tapLines/2",
+    "ja": "寒い時は体を動かすのが一番だな！",
+    "en": "Best way to beat the cold is to get moving!"
+  }
+]

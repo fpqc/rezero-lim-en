@@ -1,0 +1,272 @@
+[
+  {
+    "id": "section/1019/line/1/msg_text",
+    "ja": "――銀髪の少女と小猫がチンピラを撃退した\nあと、ホッとしたように気を失ったスバル。\nそして、ようやく意識が戻ってくると……",
+    "en": "Once the silver-haired girl and the kitten drove off the thugs, Subaru passed out, seemingly from relief. Now he finally comes to…"
+  },
+  {
+    "id": "section/1019/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/10/msg_text",
+    "ja": "なんか、悪かったな。結局、\n目が覚めるまで付き合ってくれた\nみたいで……",
+    "en": "Sorry about all that. Looks like you ended up staying with me till I woke up…"
+  },
+  {
+    "id": "section/1019/line/11/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/11/msg_text",
+    "ja": "勘違いしないの。\n聞きたいことがあっただけよ。あなたの傷を\n治してあげたのも、全部そのためだから",
+    "en": "Don’t get the wrong idea. I just had something to ask you. That’s the whole reason I healed your wounds, too."
+  },
+  {
+    "id": "section/1019/line/12/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/12/msg_text",
+    "ja": "だから、あなたには\nその分に応えてもらうんだから",
+    "en": "So I expect you to do your part in return."
+  },
+  {
+    "id": "section/1019/line/12/option/0/msg_quote",
+    "ja": "それって……恩着せがましい感じを\n演出しつつ、普通のお願いじゃない？",
+    "en": "…Aren’t you just asking me for a favor and trying to make it sound like I owe you?"
+  },
+  {
+    "id": "section/1019/line/12/option/0/msg_quote_subject",
+    "ja": "考える",
+    "en": "Think it over"
+  },
+  {
+    "id": "section/1019/line/12/option/1/msg_quote",
+    "ja": "そう、か……まぁ、そうだよな。\n気を失う前だけど、\n「絶対助けない」って聞こえてたし……",
+    "en": "Oh… Yeah, I guess that tracks. Just before I passed out, I did hear you say you “absolutely refuse to help him”…"
+  },
+  {
+    "id": "section/1019/line/12/option/1/msg_quote_subject",
+    "ja": "落ち込む",
+    "en": "Feel dejected"
+  },
+  {
+    "id": "section/1019/line/13/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/13/msg_text",
+    "ja": "そんなことない。一方的な命令だもの",
+    "en": "I’m doing no such thing. I’m giving you an order. You have no say in it."
+  },
+  {
+    "id": "section/1019/line/14/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/14/msg_text",
+    "ja": "って言ってますが、\n実際のところどうなんでしょうか？\n相方のパックさん",
+    "en": "That’s her account of things. Care to give us the inside story, Puck, as her partner?"
+  },
+  {
+    "id": "section/1019/line/15/msg_character",
+    "ja": "喋る小猫",
+    "en": "Talking Kitten"
+  },
+  {
+    "id": "section/1019/line/15/msg_text",
+    "ja": "ふふっ。君、いいところに気が付いたね",
+    "en": "Hehe. You’ve picked up on something there."
+  },
+  {
+    "id": "section/1019/line/166/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/166/msg_text",
+    "ja": "……あ、それは……",
+    "en": "…Oh. Well, that was…"
+  },
+  {
+    "id": "section/1019/line/167/msg_character",
+    "ja": "喋る小猫",
+    "en": "Talking Kitten"
+  },
+  {
+    "id": "section/1019/line/167/msg_text",
+    "ja": "ふーん、聞こえてたんだ。\nでも、君の傷、治ってるでしょ？\nちなみに、ボクは何にも言ってないからね",
+    "en": "Huh, so you heard her. But your wounds are all healed, aren’t they? And just for the record, I never said a word."
+  },
+  {
+    "id": "section/1019/line/168/msg_character",
+    "ja": "喋る小猫",
+    "en": "Talking Kitten"
+  },
+  {
+    "id": "section/1019/line/168/msg_text",
+    "ja": "にゃーん、つれない反応だなぁ",
+    "en": "Meow. That’s a chilly reception."
+  },
+  {
+    "id": "section/1019/line/169/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/169/msg_text",
+    "ja": "パック、もういい？",
+    "en": "Puck, are you done?"
+  },
+  {
+    "id": "section/1019/line/17/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/17/msg_text",
+    "ja": "パック！\nとにかく、私たちは急いでるの！\n質問に答えて",
+    "en": "Puck! Anyway, we’re in a hurry! Answer my question."
+  },
+  {
+    "id": "section/1019/line/18/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/18/msg_text",
+    "ja": "あなた、盗まれた徽章に心当たりはない？\n真ん中に宝石が入ってて、\n手に収まるくらいの大きさなんだけど……",
+    "en": "Do you know anything about the stolen insignia? It has a jewel in the middle, and it’s about the size of my palm…"
+  },
+  {
+    "id": "section/1019/line/19/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/19/msg_text",
+    "ja": "え、デジャビュ？\nごめんなさいだけど、\nちょっと心当たりはないかなぁって",
+    "en": "Huh, déjà vu? Sorry, but no, it doesn’t ring any bells."
+  },
+  {
+    "id": "section/1019/line/2/msg_text",
+    "ja": "――王都の裏通り・昼",
+    "en": "Royal Capital, Back Alley — Day"
+  },
+  {
+    "id": "section/1019/line/20/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/20/msg_text",
+    "ja": "そう。それじゃ仕方ないわね",
+    "en": "I see. Well, it can’t be helped, then."
+  },
+  {
+    "id": "section/1019/line/3/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/1019/line/3/msg_text",
+    "ja": "あ、目が覚めた？",
+    "en": "Oh, are you awake?"
+  },
+  {
+    "id": "section/1019/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/4/msg_text",
+    "ja": "……これは……膝枕……？　なんか、\n美少女って思ったより毛深いんだね……\nって、そんなわけあるかぁ！",
+    "en": "…Is this… her lap? Huh. Pretty girls are furrier than I thought… Like hell they are!"
+  },
+  {
+    "id": "section/1019/line/5/msg_character",
+    "ja": "喋る小猫",
+    "en": "Talking Kitten"
+  },
+  {
+    "id": "section/1019/line/5/msg_text",
+    "ja": "せめて目が覚めるまで、\n幸せに過ごさせてあげようという\n粋な計らいだよ",
+    "en": "Just a thoughtful little gesture. I wanted you to be happy at least until you woke up."
+  },
+  {
+    "id": "section/1019/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/6/msg_text",
+    "ja": "さっきの小猫……じゃなく、大猫……？",
+    "en": "The kitten from before… Wait, big cat now…?"
+  },
+  {
+    "id": "section/1019/line/6/option/0/msg_quote",
+    "ja": "……とりあえず、その不快な裏声やめて。\n猫とヒロイン間違えるとかありえないから",
+    "en": "…First off, quit doing that awful falsetto. No way am I mistaking a cat for the heroine."
+  },
+  {
+    "id": "section/1019/line/6/option/0/msg_quote_subject",
+    "ja": "猫でがっかり",
+    "en": "Disappointed it’s a cat"
+  },
+  {
+    "id": "section/1019/line/6/option/1/msg_quote",
+    "ja": "……おお、これはこれで……。\nヤバい、至福すぎる。何この快楽。\n猫がハゲるまで愛したくなる気持ちがわかる",
+    "en": "…Oh. This has its charms… Whoa, pure bliss. What IS this feeling? I get wanting to love on a cat till you pet it bald."
+  },
+  {
+    "id": "section/1019/line/6/option/1/msg_quote_subject",
+    "ja": "猫でいいかも",
+    "en": "A cat’s good, too"
+  },
+  {
+    "id": "section/1019/line/7/msg_character",
+    "ja": "喋る小猫",
+    "en": "Talking Kitten"
+  },
+  {
+    "id": "section/1019/line/7/msg_text",
+    "ja": "いやぁ、こんなに喜ばれると、\nボクもわざわざ巨大化した甲斐があるよ",
+    "en": "Well, if you like it that much, going to all the trouble of making myself gigantic was worth it."
+  },
+  {
+    "id": "section/1019/line/8/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1019/line/8/msg_text",
+    "ja": "パック、もういい？",
+    "en": "Puck, are you done?"
+  },
+  {
+    "id": "section/1019/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1019/line/9/msg_text",
+    "ja": "えっと、君は……\nそうか、俺、君に助けてもらって",
+    "en": "Um, you’re… Oh, right. You saved me."
+  },
+  {
+    "id": "section/1019/scene/4/name",
+    "ja": "治癒魔法のその後で",
+    "en": "After the Healing Spell"
+  },
+  {
+    "id": "section/1019/scene/4/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

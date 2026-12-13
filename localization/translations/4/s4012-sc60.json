@@ -1,0 +1,687 @@
+[
+  {
+    "id": "section/4012/line/206/msg_text",
+    "ja": "――明日は城に王候補が集まり、重要な話を\nするという。空回りを繰り返すスバルに、エ\nミリアは釘を刺す……",
+    "en": "—Tomorrow, the royal candidates will gather at the castle for an important meeting. Subaru keeps getting ahead of himself, and Emilia lays down the law..."
+  },
+  {
+    "id": "section/4012/line/207/msg_text",
+    "ja": "――王都の迎賓館・夜",
+    "en": "—The capital's guesthouse, night"
+  },
+  {
+    "id": "section/4012/line/208/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/208/msg_text",
+    "ja": "ええ！？　明日は留守番！？",
+    "en": "What?! I have to stay here tomorrow?!"
+  },
+  {
+    "id": "section/4012/line/209/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/209/msg_text",
+    "ja": "当たり前じゃない。\n王都にはゲートの治療とお礼参り、\n元々その約束だったでしょ",
+    "en": "Of course. You agreed you were coming to the capital to get your Gate treated and thank the people who helped you."
+  },
+  {
+    "id": "section/4012/line/210/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/210/msg_text",
+    "ja": "けど、ラインハルトには結局\n連絡つかなかったんだろ？",
+    "en": "But you didn't get in touch with Reinhard in the end, did you?"
+  },
+  {
+    "id": "section/4012/line/211/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/211/msg_text",
+    "ja": "だったら、明日、王城に行けば\n会えるかもだし――",
+    "en": "If I went to the castle tomorrow, I might get to see him—"
+  },
+  {
+    "id": "section/4012/line/212/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/212/msg_text",
+    "ja": "あの子……フェルトちゃんのことは\n私が必ず聞いておくから",
+    "en": "I'll be sure to ask about her... about Felt."
+  },
+  {
+    "id": "section/4012/line/213/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/213/msg_text",
+    "ja": "いやでもそこは俺が直接――",
+    "en": "Yeah, but I need to ask him myself—"
+  },
+  {
+    "id": "section/4012/line/214/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/214/msg_text",
+    "ja": "そんなだから\n連れていけないって言ってるの",
+    "en": "This is exactly why I can't take you."
+  },
+  {
+    "id": "section/4012/line/215/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/215/msg_text",
+    "ja": "スバルを連れていったら\nまた無理するに決まってるもの",
+    "en": "If you come along, I know you'll push yourself too hard again."
+  },
+  {
+    "id": "section/4012/line/216/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/216/msg_text",
+    "ja": "そんなことさせたくないの。\nわかって？",
+    "en": "I don't want to put you through that. Do you understand?"
+  },
+  {
+    "id": "section/4012/line/216/option/0/msg_quote",
+    "ja": "エミリアたんこそわかってねぇよ",
+    "en": "You're the one who doesn't understand, Emilia-tan."
+  },
+  {
+    "id": "section/4012/line/216/option/0/msg_quote_subject",
+    "ja": "わからねぇよ",
+    "en": "Say you don't understand"
+  },
+  {
+    "id": "section/4012/line/216/option/1/msg_quote",
+    "ja": "……わかったよ",
+    "en": "...I understand."
+  },
+  {
+    "id": "section/4012/line/216/option/1/msg_quote_subject",
+    "ja": "わかったよ",
+    "en": "Say you understand"
+  },
+  {
+    "id": "section/4012/line/217/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/217/msg_text",
+    "ja": "俺が無理して、それで\nエミリアたんの助けになるならいいんだよ。\n俺は、無理がしてぇんだ",
+    "en": "If pushing myself means I can help you, Emilia-tan, I'm fine with it. I want to go that far for you."
+  },
+  {
+    "id": "section/4012/line/218/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/218/msg_text",
+    "ja": "絶対ダメ",
+    "en": "Absolutely not."
+  },
+  {
+    "id": "section/4012/line/219/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/219/msg_text",
+    "ja": "体がきちんと治るまで\n魔法はもちろん無理も禁止",
+    "en": "Until you've recovered properly, no magic, and no pushing yourself either."
+  },
+  {
+    "id": "section/4012/line/220/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/220/msg_text",
+    "ja": "約束して、スバル",
+    "en": "Promise me, Subaru."
+  },
+  {
+    "id": "section/4012/line/221/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/221/msg_text",
+    "ja": "……わかった",
+    "en": "...All right."
+  },
+  {
+    "id": "section/4012/line/222/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/222/msg_text",
+    "ja": "約束するよ。魔法も使わねぇ。\nてか、元々そんなに使えねぇし",
+    "en": "I promise. I won't use magic. It's not like I can do much anyway."
+  },
+  {
+    "id": "section/4012/line/223/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/223/msg_text",
+    "ja": "だから、な、俺も一緒に――",
+    "en": "So come on, let me come with you—"
+  },
+  {
+    "id": "section/4012/line/224/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/224/msg_text",
+    "ja": "部外者は入れられないの",
+    "en": "People who aren't involved aren't allowed inside."
+  },
+  {
+    "id": "section/4012/line/225/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/225/msg_text",
+    "ja": "だからお願い。\nレムと一緒に大人しく待っていて。ね？",
+    "en": "So please, stay with Rem and wait for me. All right?"
+  },
+  {
+    "id": "section/4012/line/226/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/226/msg_text",
+    "ja": "けど……",
+    "en": "But..."
+  },
+  {
+    "id": "section/4012/line/227/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/227/msg_text",
+    "ja": "……お願いだから、スバル",
+    "en": "...Please, Subaru."
+  },
+  {
+    "id": "section/4012/line/228/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/228/msg_text",
+    "ja": "私を信じさせて……",
+    "en": "Let me trust you..."
+  },
+  {
+    "id": "section/4012/line/229/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/229/msg_text",
+    "ja": "お、おう……",
+    "en": "O-okay..."
+  },
+  {
+    "id": "section/4012/line/230/msg_text",
+    "ja": "――翌朝。",
+    "en": "—The next morning."
+  },
+  {
+    "id": "section/4012/line/231/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/4012/line/231/msg_text",
+    "ja": "では、準備はよろしいですねーぇ？\nいきますよ、エミリア様",
+    "en": "Well then, are you quite ready? We should be going, Lady Emilia."
+  },
+  {
+    "id": "section/4012/line/232/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/232/msg_text",
+    "ja": "ええ……。\nいってきます、スバル、レム",
+    "en": "Yes... See you later, Subaru, Rem."
+  },
+  {
+    "id": "section/4012/line/233/msg_text",
+    "ja": "二人を乗せた竜車は、王城へと向かう――",
+    "en": "The dragon carriage carrying the two of them set off for the castle."
+  },
+  {
+    "id": "section/4012/line/234/msg_text",
+    "ja": "――王都の迎賓館・昼",
+    "en": "—The capital's guesthouse, daytime"
+  },
+  {
+    "id": "section/4012/line/235/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/235/msg_text",
+    "ja": "……エミリア、いっちまったか",
+    "en": "...So Emilia's gone."
+  },
+  {
+    "id": "section/4012/line/236/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/236/msg_text",
+    "ja": "（昨日は、ああ約束したが――）",
+    "en": "(I did make her that promise yesterday, but...)"
+  },
+  {
+    "id": "section/4012/line/237/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/237/msg_text",
+    "ja": "（本当に俺、待ってていいのか……？）",
+    "en": "(Is it really okay for me to sit here and wait...?)"
+  },
+  {
+    "id": "section/4012/line/237/option/0/msg_quote",
+    "ja": "王都には、エミリアに\n敵意を持つ奴が絶対にいやがる",
+    "en": "There are bound to be people in the capital who have it in for Emilia."
+  },
+  {
+    "id": "section/4012/line/237/option/0/msg_quote_subject",
+    "ja": "エミリアを守る",
+    "en": "Protect Emilia"
+  },
+  {
+    "id": "section/4012/line/237/option/1/msg_quote",
+    "ja": "……不安なのは隠しようがねぇが\n約束したし、エミリアを裏切れねぇ)",
+    "en": "(...I'm worried sick, but I made a promise. I can't let Emilia down.)"
+  },
+  {
+    "id": "section/4012/line/237/option/1/msg_quote_subject",
+    "ja": "約束を守る",
+    "en": "Keep your promise"
+  },
+  {
+    "id": "section/4012/line/238/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/238/msg_text",
+    "ja": "（だから俺がそばについててやらねぇと）",
+    "en": "(That's why I have to be there beside her.)"
+  },
+  {
+    "id": "section/4012/line/239/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4012/line/239/msg_text",
+    "ja": "どうしたんですか、スバルくん",
+    "en": "Is something the matter, Subaru?"
+  },
+  {
+    "id": "section/4012/line/240/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/240/msg_text",
+    "ja": "……エミリアを助ける",
+    "en": "...I'm going to help Emilia."
+  },
+  {
+    "id": "section/4012/line/241/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4012/line/241/msg_text",
+    "ja": "え？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/4012/line/242/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/242/msg_text",
+    "ja": "そのためにも――",
+    "en": "And to do that..."
+  },
+  {
+    "id": "section/4012/line/243/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4012/line/243/msg_text",
+    "ja": "――？\nな、なんですかスバルくん",
+    "en": "—? Wh-what is it, Subaru?"
+  },
+  {
+    "id": "section/4012/line/244/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4012/line/244/msg_text",
+    "ja": "そ、そんな凛々しい目で見つめられると\n困ってしまいます……",
+    "en": "I-I don't know what to do when you look at me with such a determined gaze..."
+  },
+  {
+    "id": "section/4012/line/245/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4012/line/245/msg_text",
+    "ja": "……ふう",
+    "en": "...Phew."
+  },
+  {
+    "id": "section/4012/line/246/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4012/line/246/msg_text",
+    "ja": "そんなにエミリア様がご心配ですか？\n場所は王城。警備は万全と思いますけど",
+    "en": "Are you that worried about Lady Emilia? The castle must be well guarded."
+  },
+  {
+    "id": "section/4012/line/247/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/247/msg_text",
+    "ja": "警備の問題じゃねぇんだよ",
+    "en": "It's not about the guards."
+  },
+  {
+    "id": "section/4012/line/248/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/248/msg_text",
+    "ja": "エミリアの大事に関われないのが嫌なんだ",
+    "en": "I hate being left out when something so important is happening to Emilia."
+  },
+  {
+    "id": "section/4012/line/249/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4012/line/249/msg_text",
+    "ja": "スバルくん……",
+    "en": "Subaru..."
+  },
+  {
+    "id": "section/4012/line/250/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/250/msg_text",
+    "ja": "俺は『何か』が\n起きたときにしか役に立たない",
+    "en": "I'm only any use when something happens."
+  },
+  {
+    "id": "section/4012/line/251/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/251/msg_text",
+    "ja": "だから、俺は大事なときに\nエミリアの傍にいたい",
+    "en": "So I want to be by Emilia's side when it matters."
+  },
+  {
+    "id": "section/4012/line/252/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4012/line/252/msg_text",
+    "ja": "……まったくもう",
+    "en": "...Honestly."
+  },
+  {
+    "id": "section/4012/line/253/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4012/line/253/msg_text",
+    "ja": "スバルくんはしょうがない人なんですから",
+    "en": "Whatever am I going to do with you, Subaru?"
+  },
+  {
+    "id": "section/4012/line/254/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/254/msg_text",
+    "ja": "レム……",
+    "en": "Rem..."
+  },
+  {
+    "id": "section/4012/line/255/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4012/line/255/msg_text",
+    "ja": "――今からレムは急な思いつきで、\nリンガを使った新しい料理の開発に入ります",
+    "en": "—Rem has just had a sudden idea for a new dish using appas, and will be trying it out now."
+  },
+  {
+    "id": "section/4012/line/256/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4012/line/256/msg_text",
+    "ja": "ものすごい集中力を必要とするので、\nきっと誰かが部屋を抜け出したりしても\n気付けない可能性が高いです",
+    "en": "It will take a great deal of concentration. I very much doubt I would notice if someone slipped out of the room."
+  },
+  {
+    "id": "section/4012/line/257/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/257/msg_text",
+    "ja": "……ありがとう、レム！",
+    "en": "...Thank you, Rem!"
+  },
+  {
+    "id": "section/4012/line/258/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4012/line/258/msg_text",
+    "ja": "さあ？\nどうして感謝されたのかわかりません",
+    "en": "Hmm? Whatever are you thanking me for?"
+  },
+  {
+    "id": "section/4012/line/259/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/259/msg_text",
+    "ja": "（約束、破るわけにはいかねぇよな……）",
+    "en": "(I can't break my promise, can I...?)"
+  },
+  {
+    "id": "section/4012/line/260/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/260/msg_text",
+    "ja": "（大人しく留守番してるか）",
+    "en": "(Guess I'll stay here like I said I would.)"
+  },
+  {
+    "id": "section/4012/line/471/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/471/msg_text",
+    "ja": "エミリアたんがそこまで気遣って\nくれるんならしょうがねぇ",
+    "en": "If you're that worried about me, Emilia-tan, I guess I can't argue."
+  },
+  {
+    "id": "section/4012/line/472/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/472/msg_text",
+    "ja": "明日は大人しくしてるよ",
+    "en": "I'll stay out of trouble tomorrow."
+  },
+  {
+    "id": "section/4012/line/473/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/473/msg_text",
+    "ja": "――嘘、よね",
+    "en": "—You're lying, aren't you?"
+  },
+  {
+    "id": "section/4012/line/474/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/474/msg_text",
+    "ja": "え？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/4012/line/475/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/475/msg_text",
+    "ja": "スバルがそんなに\n聞き分けがいいはずないもの。\n絶対こっそりついてくる気でしょ？",
+    "en": "You'd never give in that easily, Subaru. You're planning to sneak after me, aren't you?"
+  },
+  {
+    "id": "section/4012/line/476/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/476/msg_text",
+    "ja": "……信用ねぇなぁ、俺",
+    "en": "...You really don't trust me, huh?"
+  },
+  {
+    "id": "section/4012/line/477/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/477/msg_text",
+    "ja": "日頃の行いの賜物です",
+    "en": "You have your past behavior to thank for that."
+  },
+  {
+    "id": "section/4012/line/70229/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/4012/line/70229/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4012/line/71451/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/71451/msg_text",
+    "ja": "じー",
+    "en": "Staaare."
+  },
+  {
+    "id": "section/4012/line/79289/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/79289/msg_text",
+    "ja": "――っ？",
+    "en": "—Huh?"
+  },
+  {
+    "id": "section/4012/line/85627/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4012/line/85627/msg_text",
+    "ja": "じー……",
+    "en": "Staaare..."
+  },
+  {
+    "id": "section/4012/scene/60/name",
+    "ja": "いよいよ明日は[♪]",
+    "en": "Tomorrow at Last[♪]"
+  },
+  {
+    "id": "section/4012/scene/60/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

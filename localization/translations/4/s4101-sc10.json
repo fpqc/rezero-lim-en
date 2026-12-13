@@ -1,0 +1,902 @@
+[
+  {
+    "id": "section/4101/line/1/msg_text",
+    "ja": "――白鯨は三体いた。しかもヴィルヘルムは\n飲み込まれ、リカードも重傷。討伐隊の士気\nは打ち砕かれる……",
+    "en": "—There are three White Whales. With Wilhelm swallowed and Ricardo badly wounded, the expedition's morale is shattered."
+  },
+  {
+    "id": "section/4101/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/10/msg_text",
+    "ja": "――飲み込ませるな！",
+    "en": "—Don't let it swallow him!"
+  },
+  {
+    "id": "section/4101/line/100/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/4101/line/100/msg_text",
+    "ja": "無事ですか！？",
+    "en": "Is he all right?!"
+  },
+  {
+    "id": "section/4101/line/101/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/101/msg_text",
+    "ja": "ああ！　気ぃ失ってるだけだ。\n……悪ぃが、フェリスんとこまで頼めるか",
+    "en": "Yeah! He's just passed out. ...Sorry, but could you take him to Ferris?"
+  },
+  {
+    "id": "section/4101/line/102/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/4101/line/102/msg_text",
+    "ja": "はい！　ナツキさんは……？",
+    "en": "Yes! And you, Mr. Natsuki...?"
+  },
+  {
+    "id": "section/4101/line/103/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/103/msg_text",
+    "ja": "気づいたことがあんだよ",
+    "en": "I figured something out."
+  },
+  {
+    "id": "section/4101/line/104/msg_text",
+    "ja": "空を悠々と泳ぐ魚影。\n頭上のそれを忌々しげに睨み付け、\nスバルは再び駆け出した。",
+    "en": "One shape still swam lazily through the sky. Subaru glared up at it and took off again."
+  },
+  {
+    "id": "section/4101/line/105/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/4101/line/105/msg_text",
+    "ja": "うん、チョー似てない！\nすごー才能ないぞ！　ダメだこりゃー！",
+    "en": "Yep, sounds nothing like him! No talent for it at all! Zero!"
+  },
+  {
+    "id": "section/4101/line/106/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/4101/line/106/msg_text",
+    "ja": "そんなこと言ってる場合じゃないよぉ！",
+    "en": "This isn't the time, Big Sis!"
+  },
+  {
+    "id": "section/4101/line/107/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/107/msg_text",
+    "ja": "だけど確かに不思議だ。\nリカードは死んでてもおかしくなかった。\n軽い、ってのは",
+    "en": "Still, it is strange. Ricardo could easily have been killed. What he meant by lighter was..."
+  },
+  {
+    "id": "section/4101/line/11/msg_text",
+    "ja": "己の心を奮い立たせるように、顔を上げて、\n歯を剥き出し、目を見開いて、白鯨を\n睨みつけて叫ぶ。",
+    "en": "Head up, teeth bared, eyes wide, Subaru glared at the White Whale and shouted, as if to kindle his own courage."
+  },
+  {
+    "id": "section/4101/line/12/msg_text",
+    "ja": "戦いに参戦することのできない己の無力さを\n歯痒く思う気持ちで顔をしかめ、それでも\nスバルは足を踏み出す。",
+    "en": "He grimaced at how powerless it felt to be unable to fight. He stepped forward all the same."
+  },
+  {
+    "id": "section/4101/line/13/msg_text",
+    "ja": "討伐隊の兵士たちは見た。\n白鯨が、空でのたうち回っている姿を。\n今、あの巨獣が苦しんでいるのは――",
+    "en": "The expedition watched the White Whale thrash in the sky. The giant beast was in pain..."
+  },
+  {
+    "id": "section/4101/line/14/msg_text",
+    "ja": "まだ戦っている者がいるからだ。",
+    "en": "...because someone was still fighting it."
+  },
+  {
+    "id": "section/4101/line/15/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4101/line/15/msg_text",
+    "ja": "――るぁぁぁぁ！",
+    "en": "—RAAAAAH!"
+  },
+  {
+    "id": "section/4101/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/16/msg_text",
+    "ja": "腹に呑み込まれる前なら、\nまだ助け出せるはずだ！",
+    "en": "We can still get him out before he's all the way down!"
+  },
+  {
+    "id": "section/4101/line/17/msg_text",
+    "ja": "痛みに耐えかねたのか、\n白鯨はレムを振り落とす――",
+    "en": "Unable to bear the pain, the White Whale shook Rem off."
+  },
+  {
+    "id": "section/4101/line/18/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4101/line/18/msg_text",
+    "ja": "っ！",
+    "en": "Ngh!"
+  },
+  {
+    "id": "section/4101/line/19/msg_text",
+    "ja": "絶望の足音が近付いてくる。\n運命はいったいどれだけ、理不尽に\nこちらを翻弄すれば気が済むというのか。",
+    "en": "Despair was closing in. How much longer would fate keep toying with them like this?"
+  },
+  {
+    "id": "section/4101/line/2/msg_text",
+    "ja": "――リーファウス平原・夜",
+    "en": "—Lifaus Plains, night"
+  },
+  {
+    "id": "section/4101/line/20/msg_text",
+    "ja": "『――そろそろ今回も諦める頃合いだろ？』\n顔も見えない薄暗い影が、聞き慣れた誰かの\n声で薄笑いしながら促してくる。",
+    "en": "“Isn't it time to give up again?” A dark, faceless shadow snickered in a voice he knew well, urging him to do it."
+  },
+  {
+    "id": "section/4101/line/21/msg_text",
+    "ja": "周囲も同じだ。騎士と呼ばれた男たちが、\n膝を屈し、瞳からは光を失っていた。\nだが――",
+    "en": "It was the same all around him. Men called knights sank to their knees, the light gone from their eyes. But..."
+  },
+  {
+    "id": "section/4101/line/21898/msg_character",
+    "ja": "ミミ・ヘータロー",
+    "en": "Mimi and Hetaro"
+  },
+  {
+    "id": "section/4101/line/21898/msg_text",
+    "ja": "？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/4101/line/22/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4101/line/22/msg_text",
+    "ja": "スバルくん……！",
+    "en": "Subaru...!"
+  },
+  {
+    "id": "section/4101/line/23/msg_text",
+    "ja": "自分の腕の中には、レムがいる。\n強張る頬に青ざめた唇、震える瞼。\nこの子は、意外と睫毛が長い。そして、",
+    "en": "He had Rem in his arms. Her cheeks were tense, her lips pale, her eyelids shaking. Her eyelashes were longer than he'd expected."
+  },
+  {
+    "id": "section/4101/line/23580/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4101/line/23580/msg_text",
+    "ja": "――っ",
+    "en": "—!"
+  },
+  {
+    "id": "section/4101/line/24/msg_text",
+    "ja": "笑っている方がずっと似合うと、\nそうも思った。",
+    "en": "He thought she looked much better smiling."
+  },
+  {
+    "id": "section/4101/line/25/msg_text",
+    "ja": "――立て。手足は動く。顔も上がる。\nそれに、レムがいる。レムが生きている。\nまだ、諦める場面じゃない。",
+    "en": "—Get up. Your hands and feet still work. You can still lift your head. Rem is here. Rem is alive. It isn't time to give up."
+  },
+  {
+    "id": "section/4101/line/26/msg_text",
+    "ja": "幾度も繰り返し、心をへし折られ、絶望し、\n逃げることすら許されず、自分の心に\n向き合わされた。それもこれも――",
+    "en": "He'd lived through it again and again, had his heart broken, given in to despair, found he couldn't even run, and been forced to face himself. All of that..."
+  },
+  {
+    "id": "section/4101/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/27/msg_text",
+    "ja": "このときの、ためだろうがぁ！！",
+    "en": "...was for THIS moment!"
+  },
+  {
+    "id": "section/4101/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/28/msg_text",
+    "ja": "このぐらいの絶望で、\n俺が止まると思うなよ……！",
+    "en": "Don't think a little despair like this will stop me!"
+  },
+  {
+    "id": "section/4101/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/29/msg_text",
+    "ja": "諦めるのは似合わねぇ。\n俺も、お前も――誰にでも！",
+    "en": "Giving up doesn't suit me. It doesn't suit you. It doesn't suit any of us!"
+  },
+  {
+    "id": "section/4101/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/3/msg_text",
+    "ja": "――嘘、だろ……",
+    "en": "—No... No way."
+  },
+  {
+    "id": "section/4101/line/30/msg_text",
+    "ja": "諦めと遊んでいる暇があるなら希望を探して\n血反吐を吐いている方がいい。",
+    "en": "Any time he could spend entertaining defeat, he'd rather spend bleeding and searching for a way forward."
+  },
+  {
+    "id": "section/4101/line/31/msg_text",
+    "ja": "諦めるより抗う方が、ずっとずっと、ずっと\n楽なのだから。",
+    "en": "Fighting back was easier than giving up. A whole lot easier."
+  },
+  {
+    "id": "section/4101/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/32/msg_text",
+    "ja": "いくぜ、パトラッシュ！\n鯨の鼻先でくるくる回れ！",
+    "en": "Let's go, Patrasche! Run circles right under its nose!"
+  },
+  {
+    "id": "section/4101/line/33/msg_text",
+    "ja": "それまでレムを振り落とそうと\n身をよじっていた白鯨は、臭いに気づいたか\n思惑通りスバルに迫る――",
+    "en": "The White Whale had been twisting to dislodge Rem. It must have caught Subaru's scent, because it came after him just as he'd planned."
+  },
+  {
+    "id": "section/4101/line/34/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4101/line/34/msg_text",
+    "ja": "スバルくんの匂いを嗅ぐのは",
+    "en": "The privilege of smelling Subaru..."
+  },
+  {
+    "id": "section/4101/line/35/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4101/line/35/msg_text",
+    "ja": "レムの特権です――！",
+    "en": "...belongs to me!"
+  },
+  {
+    "id": "section/4101/line/36/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4101/line/36/msg_text",
+    "ja": "口を閉じろ――！",
+    "en": "Shut your mouth!"
+  },
+  {
+    "id": "section/4101/line/37/msg_text",
+    "ja": "クルシュの不可視の刃が、開いた白鯨の顎を\n縦に斬る。そのまま彼女は走るスバルに\n地竜を並べると白鯨を忌々しげに睨みつけ、",
+    "en": "Crusch's invisible blade cut straight down through the White Whale's open jaws. She brought her ground dragon alongside Subaru's and glared at the beast."
+  },
+  {
+    "id": "section/4101/line/38/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4101/line/38/msg_text",
+    "ja": "一見して、事態は最悪にあるな。\n……ヴィルヘルムは",
+    "en": "At first glance, things could scarcely be worse. ...Wilhelm?"
+  },
+  {
+    "id": "section/4101/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/39/msg_text",
+    "ja": "あんたが覚えてるってことは、\n少なくとも霧に掻き消されちゃいねぇ。\nレムの奮戦次第ってとこだ",
+    "en": "You still remember him, so at least he wasn't erased by the fog. It depends on how much damage Rem managed to do."
+  },
+  {
+    "id": "section/4101/line/4/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/4101/line/4/msg_text",
+    "ja": "ダン、チョー……？",
+    "en": "Cap... tain...?"
+  },
+  {
+    "id": "section/4101/line/40/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4101/line/40/msg_text",
+    "ja": "どう見る、ナツキ・スバル。\nおかしいとは思わないか",
+    "en": "What do you make of it, Subaru Natsuki? Does it not strike you as strange?"
+  },
+  {
+    "id": "section/4101/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/41/msg_text",
+    "ja": "おかしい？",
+    "en": "Strange?"
+  },
+  {
+    "id": "section/4101/line/42/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4101/line/42/msg_text",
+    "ja": "そうだ。白鯨が三体に増えた。\n仮に群れを成す魔獣だとしたら、\nそれが伝わっていないことなどあるものか？",
+    "en": "Yes. The White Whale has become three. If it were a mabeast that traveled in groups, how could no one have passed that knowledge down?"
+  },
+  {
+    "id": "section/4101/line/43/msg_text",
+    "ja": "まして、彼女の下には十四年間も\n妻の仇として白鯨を追ってきた男が――\n剣鬼ヴィルヘルムがいる。",
+    "en": "After all, she had the Sword Demon Wilhelm with her, a man who had pursued it for fourteen years to avenge his wife."
+  },
+  {
+    "id": "section/4101/line/44/msg_text",
+    "ja": "あの男が『白鯨が複数』などという\n重要情報、見落とすはずない。\nこの現象は未知のものだ。",
+    "en": "He would never overlook something as important as there being more than one White Whale. This was something new."
+  },
+  {
+    "id": "section/4101/line/45/msg_text",
+    "ja": "どうして知られていない？\n――いや、知られずに済んできた？",
+    "en": "Why did nobody know? Or rather, how had it stayed hidden?"
+  },
+  {
+    "id": "section/4101/line/46/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4101/line/46/msg_text",
+    "ja": "なにかカラクリがあるはずだ",
+    "en": "There has to be a trick to it."
+  },
+  {
+    "id": "section/4101/line/47/msg_text",
+    "ja": "自然、クルシュの強い眼差しに射抜かれて\nスバルは背筋を伸ばした。",
+    "en": "Subaru instinctively straightened up under Crusch's intense gaze."
+  },
+  {
+    "id": "section/4101/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/48/msg_text",
+    "ja": "それを、見つけろってことか",
+    "en": "You want me to figure it out, huh?"
+  },
+  {
+    "id": "section/4101/line/49/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4101/line/49/msg_text",
+    "ja": "でなければ、長くはもたない。\n何とかするぞ",
+    "en": "Otherwise we won't last much longer. We must find a way."
+  },
+  {
+    "id": "section/4101/line/5/msg_character",
+    "ja": "負傷兵",
+    "en": "Wounded Soldier"
+  },
+  {
+    "id": "section/4101/line/5/msg_text",
+    "ja": "なんで……！",
+    "en": "How...?"
+  },
+  {
+    "id": "section/4101/line/50/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4101/line/50/msg_text",
+    "ja": "――撤退など、もはや選択肢にないのだから",
+    "en": "—Retreat is no longer an option."
+  },
+  {
+    "id": "section/4101/line/51/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4101/line/51/msg_text",
+    "ja": "放て！",
+    "en": "Fire!"
+  },
+  {
+    "id": "section/4101/line/52/msg_text",
+    "ja": "迫りくる白鯨の一個体に、\n攻撃をしかけるようクルシュは\n号令を下すが――",
+    "en": "Crusch gave the order as one of the White Whales came at them, but..."
+  },
+  {
+    "id": "section/4101/line/53/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4101/line/53/msg_text",
+    "ja": "放つんだ！",
+    "en": "Fire, damn it!"
+  },
+  {
+    "id": "section/4101/line/54/msg_text",
+    "ja": "彼らの心は、折れていた。\nクルシュは自ら剣を振るうと――",
+    "en": "They had lost the will to fight. Crusch swung her own sword..."
+  },
+  {
+    "id": "section/4101/line/55/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4101/line/55/msg_text",
+    "ja": "――しっ！",
+    "en": "—Hah!"
+  },
+  {
+    "id": "section/4101/line/56/msg_text",
+    "ja": "自ら白鯨のうち一体を引き付け、\nスバルから離れていく。",
+    "en": "...and rode away from Subaru, drawing one of the whales after her."
+  },
+  {
+    "id": "section/4101/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/57/msg_text",
+    "ja": "クルシュさん！",
+    "en": "Miss Crusch!"
+  },
+  {
+    "id": "section/4101/line/58/msg_text",
+    "ja": "だが、それも三体のうち一体のみのこと。",
+    "en": "It was still just one out of three."
+  },
+  {
+    "id": "section/4101/line/59/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/59/msg_text",
+    "ja": "！？",
+    "en": "?!"
+  },
+  {
+    "id": "section/4101/line/6/msg_character",
+    "ja": "地竜を失った騎士",
+    "en": "Unmounted Knight"
+  },
+  {
+    "id": "section/4101/line/6/msg_text",
+    "ja": "お終いだ……",
+    "en": "It's over..."
+  },
+  {
+    "id": "section/4101/line/60/msg_text",
+    "ja": "走る順路は地竜に任せ、その背でスバルの\n肉体が回避運動を取る。途中、バランスを\n崩して転落しかけるが――",
+    "en": "Subaru let the ground dragon choose the path and twisted in the saddle to dodge. He lost his balance and nearly fell."
+  },
+  {
+    "id": "section/4101/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/61/msg_text",
+    "ja": "こん、じょぉぉおお！",
+    "en": "Hold... OOOON!"
+  },
+  {
+    "id": "section/4101/line/62/msg_text",
+    "ja": "かろうじて堪える。\n元の世界で意味もなく木刀を振って\n鍛えた握力のおかげだ。",
+    "en": "He just managed to keep his seat. His grip was stronger from all the pointless time he'd spent swinging a wooden sword in his old world."
+  },
+  {
+    "id": "section/4101/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/63/msg_text",
+    "ja": "……はぁっ、クソ\n命張ってるばっかじゃねえぞ、頭も回せ、\nなんで、いきなり三体にそ",
+    "en": "...Hah, damn it. Don't just put your neck on the line, use your head. Why'd it suddenly turn into three—"
+  },
+  {
+    "id": "section/4101/line/64/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/4101/line/64/msg_text",
+    "ja": "避けろ――！",
+    "en": "Look out!"
+  },
+  {
+    "id": "section/4101/line/65/msg_text",
+    "ja": "恐怖に、目を瞑るスバルであったが――",
+    "en": "Subaru squeezed his eyes shut in fear, but..."
+  },
+  {
+    "id": "section/4101/line/66/msg_text",
+    "ja": "わー！",
+    "en": "Wah!"
+  },
+  {
+    "id": "section/4101/line/67/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/4101/line/67/msg_text",
+    "ja": "はー！",
+    "en": "Hah!"
+  },
+  {
+    "id": "section/4101/line/68/msg_text",
+    "ja": "割り込んできた双子の猫人による咆哮。\n莫大な振動波が迫る霧すら正面から\n吹き散らした。",
+    "en": "The two catfolk siblings cried out as they cut in, sending a massive shock wave right through the oncoming fog."
+  },
+  {
+    "id": "section/4101/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/69/msg_text",
+    "ja": "うおおお！　すっげええぇ！",
+    "en": "Whoa! That was incredible!"
+  },
+  {
+    "id": "section/4101/line/7/msg_text",
+    "ja": "人数を揃えて万全の装備を持ち込み、機先を\n制して火力を叩き込み、これでもかと攻勢を\nかけた上での――この理不尽な状況だ。",
+    "en": "They'd mustered their people, brought everything they could need, seized the initiative, and turned all their firepower on the beast. And still they faced this."
+  },
+  {
+    "id": "section/4101/line/70/msg_text",
+    "ja": "技の威力への感嘆、というだけではない。",
+    "en": "It wasn't just the power of the attack that impressed him."
+  },
+  {
+    "id": "section/4101/line/71/msg_text",
+    "ja": "遠目に『鉄の牙』の一団が、\n白鯨の一体に攻撃を加え\n地に引きずり下ろしているのが見えた。",
+    "en": "In the distance, members of the Iron Fang were attacking one of the whales and dragging it down to the ground."
+  },
+  {
+    "id": "section/4101/line/72/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/4101/line/72/msg_text",
+    "ja": "みんなで、\nスバルさんとクルシュさんを援護します。\n団長の回復が済んで、体制を立て直すまで",
+    "en": "We'll all cover you and Miss Crusch until the captain's treated and we can regroup."
+  },
+  {
+    "id": "section/4101/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/73/msg_text",
+    "ja": "リカードの奴、生きてるのか！？",
+    "en": "Ricardo's alive?!"
+  },
+  {
+    "id": "section/4101/line/74/msg_text",
+    "ja": "思わぬ朗報にスバルの内心に安堵が広がる。\n大量の鮮血を見て、下手すれば跡形も残らず\n消し飛んだものかと。",
+    "en": "Relief spread through Subaru at the unexpected good news. He'd seen so much blood he'd thought there might be nothing left of him."
+  },
+  {
+    "id": "section/4101/line/75/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/4101/line/75/msg_text",
+    "ja": "はい。先ほど、お姉ちゃんが\nフェリスさんの元へ連れていきました",
+    "en": "Yes. Big Sis took him to Mr. Ferris a little while ago."
+  },
+  {
+    "id": "section/4101/line/76/msg_character",
+    "ja": "ミミ",
+    "en": "Mimi"
+  },
+  {
+    "id": "section/4101/line/76/msg_text",
+    "ja": "暴れて大変だったー！",
+    "en": "He was making such a fuss!"
+  },
+  {
+    "id": "section/4101/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/77/msg_text",
+    "ja": "そっか……良かった……",
+    "en": "Oh... Thank goodness."
+  },
+  {
+    "id": "section/4101/line/77867/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/4101/line/77867/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4101/line/78/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/4101/line/78/msg_text",
+    "ja": "瀕死の団長から、伝言があります",
+    "en": "The captain was close to death, but he gave us a message."
+  },
+  {
+    "id": "section/4101/line/79/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/4101/line/79/msg_text",
+    "ja": "「なんや、軽うなっとるで。\nワイが死なんかったんがその証拠や」",
+    "en": "“Thing's got a lighter touch now. Me still bein' alive proves it.”"
+  },
+  {
+    "id": "section/4101/line/79988/msg_character",
+    "ja": "魔法隊",
+    "en": "Mages"
+  },
+  {
+    "id": "section/4101/line/79988/msg_text",
+    "ja": "――――",
+    "en": "—"
+  },
+  {
+    "id": "section/4101/line/8/msg_text",
+    "ja": "積み上げてきたものが崩れ落ち、支え続けて\nきた心が折られたとき、膝を屈することを\n誰が責めることができるだろうか。",
+    "en": "After all that work collapsed around them and the resolve that held them up had broken, who could blame them for buckling?"
+  },
+  {
+    "id": "section/4101/line/80/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/4101/line/80/msg_text",
+    "ja": "だそうです",
+    "en": "That's what he said."
+  },
+  {
+    "id": "section/4101/line/80/option/0/msg_quote",
+    "ja": "軽く……？",
+    "en": "Lighter...?"
+  },
+  {
+    "id": "section/4101/line/80/option/0/msg_quote_subject",
+    "ja": "軽く……？",
+    "en": "A lighter touch?"
+  },
+  {
+    "id": "section/4101/line/80/option/1/msg_quote",
+    "ja": "モノマネ全然似てねぇな",
+    "en": "You sound nothing like him."
+  },
+  {
+    "id": "section/4101/line/80/option/1/msg_quote_subject",
+    "ja": "似てねぇな",
+    "en": "Critique the impression"
+  },
+  {
+    "id": "section/4101/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/81/msg_text",
+    "ja": "このヘビーでベリーハードな状況で、\n何が軽いって――",
+    "en": "What's supposed to be lighter about this heavyweight nightmare?"
+  },
+  {
+    "id": "section/4101/line/82/msg_text",
+    "ja": "「軽い」。\n文字通り、リカードが命懸けで\nスバルへ届けたメッセージだ。",
+    "en": "“Lighter.” Ricardo had risked his life to get him that message. He'd meant it literally."
+  },
+  {
+    "id": "section/4101/line/83/msg_text",
+    "ja": "そこにどんな意味があるのか。\n軽いとは何が軽かったのか。",
+    "en": "What could he have meant? What was lighter?"
+  },
+  {
+    "id": "section/4101/line/84/msg_text",
+    "ja": "ふと目をやれば、空でレムと戦う白鯨に、",
+    "en": "Subaru looked up. One whale was fighting Rem in the air."
+  },
+  {
+    "id": "section/4101/line/84604/msg_character",
+    "ja": "パトラッシュ",
+    "en": "Patrasche"
+  },
+  {
+    "id": "section/4101/line/84604/msg_text",
+    "ja": "――――！",
+    "en": "—!"
+  },
+  {
+    "id": "section/4101/line/85/msg_text",
+    "ja": "地面で、討伐隊と戦う白鯨、そして――",
+    "en": "Another was fighting the expedition on the ground. And..."
+  },
+  {
+    "id": "section/4101/line/86/msg_text",
+    "ja": "もう一体。上空に浮かび、\n悠然とこちらを見下ろす白鯨――",
+    "en": "...the third hung high overhead, calmly looking down at them."
+  },
+  {
+    "id": "section/4101/line/87/msg_text",
+    "ja": "あの最後の一体の態度は不自然だ。\nそうスバルには感じられた。\nなぜ仲間の加勢に入らない？",
+    "en": "There was something unnatural about the way the last one acted. Why wasn't it helping the others?"
+  },
+  {
+    "id": "section/4101/line/88/msg_text",
+    "ja": "それだけで討伐隊を殲滅できるであろうに。\n――いや、そもそもなぜ今、\n討伐隊は殲滅されていない？",
+    "en": "It could wipe out the expedition just by joining in. Why hadn't the expedition already been wiped out?"
+  },
+  {
+    "id": "section/4101/line/89/msg_text",
+    "ja": "一体だけのときはヴィルヘルムやリカードが\nいてすら、やっとであったというのに。",
+    "en": "They'd barely managed against one, even with Wilhelm and Ricardo."
+  },
+  {
+    "id": "section/4101/line/9/msg_text",
+    "ja": "だが――\nだが",
+    "en": "But... But..."
+  },
+  {
+    "id": "section/4101/line/90/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/90/msg_text",
+    "ja": "……軽い。そうか。そういうことかよ……！",
+    "en": "...Lighter. Right. Of course. That's it...!"
+  },
+  {
+    "id": "section/4101/line/91/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/91/msg_text",
+    "ja": "なんだ……！？",
+    "en": "What the...?!"
+  },
+  {
+    "id": "section/4101/line/92/msg_text",
+    "ja": "一つの結論を得たスバルの前で、こちらを\n追おうとしていた白鯨の動きが変化する。",
+    "en": "No sooner had Subaru come to a conclusion than the pursuing whale changed course."
+  },
+  {
+    "id": "section/4101/line/93/msg_text",
+    "ja": "宙に浮かぶ体を地面に擦りつけ、体内の\n異物感に身悶えするような仕草、そこに、",
+    "en": "It dragged its floating body along the ground as if something inside it were making it writhe. Then..."
+  },
+  {
+    "id": "section/4101/line/94/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/4101/line/94/msg_text",
+    "ja": "――はぁぁああああっ！",
+    "en": "—HYAAAAAAH!"
+  },
+  {
+    "id": "section/4101/line/95/msg_text",
+    "ja": "レムの渾身の一撃により、白鯨の硬い肌に\n亀裂が入ると――",
+    "en": "Rem struck with all her might, cracking the whale's tough hide."
+  },
+  {
+    "id": "section/4101/line/96/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/4101/line/96/msg_text",
+    "ja": "――ずぁぁああ！",
+    "en": "—RAAAAAAH!"
+  },
+  {
+    "id": "section/4101/line/97/msg_text",
+    "ja": "傷口から血肉をぶち破るように、\n丸呑みにされていた剣鬼が這い出し、\nそのまま地上に落下した。",
+    "en": "The Sword Demon tore through blood and flesh and crawled out of the wound. He had been swallowed whole, and now he fell to the ground."
+  },
+  {
+    "id": "section/4101/line/98/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/4101/line/98/msg_text",
+    "ja": "ヴィルヘルムさん！？",
+    "en": "Mr. Wilhelm?!"
+  },
+  {
+    "id": "section/4101/line/99/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/4101/line/99/msg_text",
+    "ja": "み、じゅく……油断を……",
+    "en": "Care...less... How careless..."
+  },
+  {
+    "id": "section/4101/scene/10/name",
+    "ja": "絶望[♪]",
+    "en": "Despair[♪]"
+  },
+  {
+    "id": "section/4101/scene/10/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

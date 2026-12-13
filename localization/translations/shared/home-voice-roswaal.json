@@ -1,0 +1,527 @@
+[
+  {
+    "id": "data/home_voices.json/models/roswaal01/aprilfool/0/t",
+    "ja": "嘘なんて、つかなくて済むなら、つかないに越したことはないと思う。",
+    "en": "If you can get by without lying, I think you're better off doing so."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/birthday/0/t",
+    "ja": "おーやおや？まさか私の誕生日を覚えてくれているとはねー",
+    "en": "Weeell, now. I didn't expect you to remember my birthday."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/christmas/0/t",
+    "ja": "救世主にも生まれた日はあり、同じように死ぬ日もある。そう考えると、竜にも同じことが言えると思えるね。",
+    "en": "Even a savior is born one day and dies on another. From that perspective, I suppose the same can be said of a dragon."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/halloween/0/t",
+    "ja": "ホローを倒すのではなく、お菓子で撃退とは愉快な行事だ。何事も平和が一番。争わなくていい時ならね。",
+    "en": "Driving off Hollows with sweets instead of defeating them? What an entertaining custom. Peace is always preferable. When there is no need to fight, that is."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/idle/0/t",
+    "ja": "何か気になることがあるなら、聞いてくれて構わないと思う。私の広く深い見識で答えられる内容なら。",
+    "en": "If something is on your mind, feel free to ask. That is, if my broad and profound knowledge can provide an answer."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/idle/1/t",
+    "ja": "君が何を考え、何を悩んでいるのか、純粋に興味があるね。",
+    "en": "I'm genuinely curious about what you think and what troubles you."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/idle/2/t",
+    "ja": "何を悩んでいるのかはわからないが、君の悩みは君の世界を良くするための鍵だ。存分に悩みたまえ。",
+    "en": "I don't know what's troubling you, but your worries are a key to making your world better. Feel free to worry as much as you like."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/morning/0/t",
+    "ja": "おや、おはよう。早起きなことだ。なかなか感心なことだよ。",
+    "en": "Oh, good morning. Up bright and early. Quite admirable."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/morning/1/t",
+    "ja": "随分と早起きじゃないのエミリア様なら屋敷の庭だよ頑張りたまえ。",
+    "en": "You're up awfully early. Lady Emilia is in the mansion garden. Do your best."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/newyear/0/t",
+    "ja": "屋敷のみんなで新年をお祝いしようじゃないか。",
+    "en": "Why don't we celebrate the new year with everyone in the mansion?"
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/newyeareve/0/t",
+    "ja": "今年も間もなく終わる。これまでの集大成が試される時期も近い。",
+    "en": "This year is nearly over. Soon enough, all the work I've done will be put to the test."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/night/0/t",
+    "ja": "だいぶ夜も更けた。私はこの辺で失礼させてもらうとーも。",
+    "en": "It's grown quite late. I think I'll take my leeeave."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/night/1/t",
+    "ja": "おーや、こんな夜更けまで熱心なことだーね。努力は大事だ。思う相手がいるのならなおさらね。",
+    "en": "Oh my, how diligent at this late hour. Effort matters, especially when you have someone in mind."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/noon/0/t",
+    "ja": "レムの用意する昼食はちょっとしたものだよ。楽しみにしてるといい。",
+    "en": "A lunch prepared by Rem is quite something. You have something to look forward to."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/noon/1/t",
+    "ja": "いろいろと張り切っているようだけど、頑張りすぎないことだ。何事もほどほどにね。",
+    "en": "You seem eager to do all sorts of things, but try not to push too hard. Everything in moderation."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/present/0/t",
+    "ja": "プレゼントが届いているようだよ使い方あってる？",
+    "en": "It looks as though a present arrived. Did I use that word correctly?"
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/setsubun/0/t",
+    "ja": "鬼を追い払うのは気が進まないね。",
+    "en": "I don't much feel like driving any oni away."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/tanabata/0/t",
+    "ja": "私の願いも気軽に紙にかけたら、どんなにかよかったろうと思うね。",
+    "en": "How wonderful it would have been to write my wish down as casually as that."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/touch/0/t",
+    "ja": "願わくば、君とは仲良くやっていきたいものだーね。",
+    "en": "I do hope we can get alooong."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/touch/1/t",
+    "ja": "何か困ったことがあれば何でも言ってきたまーえ私で不安ならベアトリスでも構わないよあの子は世話好きだからね。",
+    "en": "If anything troubles you, dooo tell me. If I'm not who you'd choose, Beatrice will do. She likes to look after people, you know."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/touch/2/t",
+    "ja": "君は欲のない子だーね。エミリア様に同意見だ。本心までは、うかがい知れないけれどね。",
+    "en": "You don't ask for much, do you? Lady Emilia agrees. Of course, I cannot pretend to see what's truly in your heart."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/touch/3/t",
+    "ja": "いや、頑張ってるらしいじゃないの。ラムから聞いているよ。いろいろと目端が利くと評判だ。",
+    "en": "Well, I hear you've been working hard. Ram told me. They say you're quick to pick up on all sorts of things."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/touch/4/t",
+    "ja": "君の冒険心には時々本当に驚かされるね。これが若さか。",
+    "en": "Your appetite for adventure honestly takes me by surprise sometimes. So this is youth."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/touch/5/t",
+    "ja": "君は不思議な子だね。事情を何も知らないかと思えば、時折こちらを驚かせる一言を言いもする。興味深いよ。",
+    "en": "You're a curious boy. You seem to know nothing about what's happening, then you say something that takes us entirely by surprise. Fascinating."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/touch/6/t",
+    "ja": "レムとずいぶん仲良くなったようじゃないか。あの子はラムべったりだったからね。外を向けるようになったのは、素直に歓迎すべきことだとも。",
+    "en": "You and Rem seem to have become quite close. She used to cling to Ram. I'm honestly glad to see her turn her attention outward."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/touch/7/t",
+    "ja": "この大事な時期、君が我々にとってどんな存在であるのか、友好的でありたいものだね。",
+    "en": "At such an important time, I do hope that whatever you become to us, we can be on friendly terms."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/valentine/0/t",
+    "ja": "女の子が男の子に菓子を贈る日、なるほど、ラムがたくさんお菓子をくれたのはそういうことか、日頃の感謝だね。",
+    "en": "A day for girls to give sweets to boys? I see. So that's why Ram gave me so many sweets. A gesture of everyday gratitude."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal01/whiteday/0/t",
+    "ja": "ホワイトデー。男子が女子に贈り物をする日か。そうなると、ラムとレムに日頃の感謝を贈らないといけないね。",
+    "en": "White Day. Boys give presents to girls? In that case, I'll have to show Ram and Rem my appreciation for everything they do."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/aprilfool/0/t",
+    "ja": "嘘をついても良い日？ハハハハ、私は嘘などつかないとーも。",
+    "en": "A day when you can tell lies? Hahaha. I would neeever tell a lie."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/birthday/0/t",
+    "ja": "生まれた日というのは、どこをもって言うのかな？ははっ、冗談だよ、冗談。",
+    "en": "What exactly counts as the day you were born? Ha ha. Only a joke, of course."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/christmas/0/t",
+    "ja": "そのサンタなる客人を迎えるにあたっては、私も正装して迎えるとしようじゃないか。",
+    "en": "When we receive this Santa fellow, I suppose I'll dress formally to greet him."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/halloween/0/t",
+    "ja": "ハロウィーン？領民が喜びそうな行事なら領主として大歓迎だよ。",
+    "en": "Halloween? If it's something my people would enjoy, as their lord I am all for it."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/idle/0/t",
+    "ja": "この格好が気になるのかな。私もあんまり好きではないんだけどね。",
+    "en": "Is something about these clothes troubling you? I'm not terribly fond of them either."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/idle/1/t",
+    "ja": "礼服姿の私は緊張すると？まさか、いつもの私をそんなに愛してくれているとは嬉しいじゃないの。",
+    "en": "Seeing me in formal clothes makes you nervous? I never knew you loved my usual self so dearly. How gratifying."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/idle/2/t",
+    "ja": "しばらく言葉がないのは深刻な悩みでもあるのかーな。",
+    "en": "You haven't spoken in a while. Could something be weighing heeeavily on you?"
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/morning/0/t",
+    "ja": "朝から熱心なことだね。何か目標でも決まったのかーな。",
+    "en": "So diligent first thing in the morning. Have you fiiixed upon a goal for yourself?"
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/morning/1/t",
+    "ja": "アハー、朝から元気なもんじゃないの、いいことだよ、いいこと。",
+    "en": "Ah, so lively this morning! That's a fine thing. A fine thing indeed."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/newyear/0/t",
+    "ja": "新年だーね。領主らしく領民を招いて年始の交換会でも開こうじゃないの。",
+    "en": "A new yeeear. Why don't I act like a proper lord and invite my people to a gathering to exchange New Year's greetings?"
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/newyeareve/0/t",
+    "ja": "この一年でエミリア様の勉強もだいぶ進んだことだし、王選が楽しみだよ。",
+    "en": "Lady Emilia has come a long way in her studies this year. I look forward to the Royal Selection."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/night/0/t",
+    "ja": "すまないが、夜は大事な用があってね。くれぐれも私の部屋は覗かないでくれたまえ。",
+    "en": "Forgive me, but I have something important to do this evening. Please do not peek into my room under any circumstances."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/night/1/t",
+    "ja": "そろそろ入浴の時間だが、またご一緒してかまわないかーな。",
+    "en": "It's nearly time for a bath. I hope you won't miiind if I join you again."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/noon/0/t",
+    "ja": "出かける前に片付けたい要件があるから、私に昼食は不要だよ。",
+    "en": "There's something I need to finish before I leave, so no need to prepare lunch for me."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/noon/1/t",
+    "ja": "ちょっと出かけてくるよ。遅くはならないつもりだけどね。",
+    "en": "I'm going out for a bit. I do not expect to be late."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/present/0/t",
+    "ja": "君に贈り物とは、誰からなのか気になるじゃないか。",
+    "en": "A gift for you? I can't help wondering who sent it."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/setsubun/0/t",
+    "ja": "鬼を外に追い出した日には、屋敷が立ち行かなくなるね。",
+    "en": "The day we drive out the oni is the day this mansion stops running."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/tanabata/0/t",
+    "ja": "どんなに時が流れても、大河に隔てられても、再会する二人、心惹かれる物語だね。",
+    "en": "However much time passes and however broad the river that divides them, those two meet again. It's quite a captivating story."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/touch/0/t",
+    "ja": "こう見えて、私は辺境伯にして宮廷筆頭魔道士。いろいろと忙しいのだよ。",
+    "en": "Strange as it may seem, I am a margrave and the foremost court mage. I have rather a lot to do."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/touch/1/t",
+    "ja": "普段の装いだとどうしても面倒な相手がいるものだから仕方なーくこうした礼服も着るわけだよ。",
+    "en": "Some people are a bother when I wear my usual clothes. Sooo I'm obliged to wear formal attire like this."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/touch/2/t",
+    "ja": "君が騎士よ。それもいずれは王になられるかもしれない方の騎士を名乗るのであれば、相応のものを示してもらうよ。",
+    "en": "If you call yourself a knight, and a knight to someone who may yet become king at that, I shall expect you to prove yourself worthy."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/touch/3/t",
+    "ja": "たまに王城で物々しい会合に出たりすると、私の場違い感がすごくて困りものだよね。",
+    "en": "At the occasional somber meeting in the royal castle, I feel so out of place that it poses quite a problem."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/touch/4/t",
+    "ja": "またずいぶんとレムを手懐けたもんだねやけちゃうじゃないか。",
+    "en": "You really have won Rem over, haven't you? I can't help feeling jealous."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/touch/5/t",
+    "ja": "いーやーたまに正装すると疲れるものだーね。",
+    "en": "Ooh, wearing formal clothes for a change is tiring."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/touch/6/t",
+    "ja": "また少し屋敷を空けるかもしれない。その時はよろしく頼むよ。",
+    "en": "I may be away from the mansion again for a while. I'll be counting on you then."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/touch/7/t",
+    "ja": "王選絡みだとこうした格好の外出が増えそうで気がかりだーね。",
+    "en": "I am a liiittle concerned the Royal Selection will mean going out in this outfit more often."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/valentine/0/t",
+    "ja": "まだチョコレートをもらえていないのかい？最後まで諦めないことだまあ、私はもうラムからもらったけどね。",
+    "en": "You haven't received chocolate yet? Don't give up until it's over. Though I already got mine from Ram."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_formal01/whiteday/0/t",
+    "ja": "日頃の感謝を込めて、屋敷のみんなにお菓子を配るのも一興。君も一つどうかーな。",
+    "en": "It might be fun to hand out sweets at the mansion to show my appreciation. Would you caaare for one?"
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/aprilfool/0/t",
+    "ja": "嘘なんて、つかなくて済むなら、つかないに越したことはないと思う。",
+    "en": "If you can get by without lying, I think you're better off doing so."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/birthday/0/t",
+    "ja": "おーやおや？まさか私の誕生日を覚えてくれているとはねー",
+    "en": "Weeell, now. I didn't expect you to remember my birthday."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/christmas/0/t",
+    "ja": "救世主にも生まれた日はあり、同じように死ぬ日もある。そう考えると、竜にも同じことが言えると思えるね。",
+    "en": "Even a savior is born one day and dies on another. From that perspective, I suppose the same can be said of a dragon."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/halloween/0/t",
+    "ja": "ホローを倒すのではなく、お菓子で撃退とは愉快な行事だ。何事も平和が一番。争わなくていい時ならね。",
+    "en": "Driving off Hollows with sweets instead of defeating them? What an entertaining custom. Peace is always preferable. When there is no need to fight, that is."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/idle/0/t",
+    "ja": "何か気になることがあるなら、聞いてくれて構わないと思う。私の広く深い見識で答えられる内容なら。",
+    "en": "If something is on your mind, feel free to ask. That is, if my broad and profound knowledge can provide an answer."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/idle/1/t",
+    "ja": "君が何を考え、何を悩んでいるのか、純粋に興味があるね。",
+    "en": "I'm genuinely curious about what you think and what troubles you."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/idle/2/t",
+    "ja": "何を悩んでいるのかはわからないが、君の悩みは君の世界を良くするための鍵だ。存分に悩みたまえ。",
+    "en": "I don't know what's troubling you, but your worries are a key to making your world better. Feel free to worry as much as you like."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/morning/0/t",
+    "ja": "おや、おはよう。早起きなことだ。なかなか感心なことだよ。",
+    "en": "Oh, good morning. Up bright and early. Quite admirable."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/morning/1/t",
+    "ja": "随分と早起きじゃないのエミリア様なら屋敷の庭だよ頑張りたまえ。",
+    "en": "You're up awfully early. Lady Emilia is in the mansion garden. Do your best."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/newyear/0/t",
+    "ja": "屋敷のみんなで新年をお祝いしようじゃないか。",
+    "en": "Why don't we celebrate the new year with everyone in the mansion?"
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/newyeareve/0/t",
+    "ja": "今年も間もなく終わる。これまでの集大成が試される時期も近い。",
+    "en": "This year is nearly over. Soon enough, all the work I've done will be put to the test."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/night/0/t",
+    "ja": "だいぶ夜も更けた。私はこの辺で失礼させてもらうとーも。",
+    "en": "It's grown quite late. I think I'll take my leeeave."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/night/1/t",
+    "ja": "おーや、こんな夜更けまで熱心なことだーね。努力は大事だ。思う相手がいるのならなおさらね。",
+    "en": "Oh my, how diligent at this late hour. Effort matters, especially when you have someone in mind."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/noon/0/t",
+    "ja": "レムの用意する昼食はちょっとしたものだよ。楽しみにしてるといい。",
+    "en": "A lunch prepared by Rem is quite something. You have something to look forward to."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/noon/1/t",
+    "ja": "いろいろと張り切っているようだけど、頑張りすぎないことだ。何事もほどほどにね。",
+    "en": "You seem eager to do all sorts of things, but try not to push too hard. Everything in moderation."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/present/0/t",
+    "ja": "プレゼントが届いているようだよ使い方あってる？",
+    "en": "It looks as though a present arrived. Did I use that word correctly?"
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/setsubun/0/t",
+    "ja": "鬼を追い払うのは気が進まないね。",
+    "en": "I don't much feel like driving any oni away."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/tanabata/0/t",
+    "ja": "私の願いも気軽に紙にかけたら、どんなにかよかったろうと思うね。",
+    "en": "How wonderful it would have been to write my wish down as casually as that."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/touch/0/t",
+    "ja": "ハロウィンとやらの衣装は私の普段の姿にぴったりだーね。",
+    "en": "These Halloween costumes are a perfect fit for how I usually look, aren't they?"
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/touch/1/t",
+    "ja": "祭りの趣旨もなかなか興味深いけれど、みんなで火葬とは楽しいものだね。",
+    "en": "The reason for the festival is rather interesting, but everyone dressing up together is quite fun in itself."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/touch/2/t",
+    "ja": "普段の私とどこが違うのか？おやおや、それはいくらなんでも心外じゃないかね。",
+    "en": "How is this different from how I usually look? Oh dear. That's a little hurtful, don't you think?"
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/touch/3/t",
+    "ja": "いや、頑張ってるらしいじゃないの。ラムから聞いているよ。いろいろと目端が利くと評判だ。",
+    "en": "Well, I hear you've been working hard. Ram told me. They say you're quick to pick up on all sorts of things."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/touch/4/t",
+    "ja": "君の冒険心には時々本当に驚かされるね。これが若さか。",
+    "en": "Your appetite for adventure honestly takes me by surprise sometimes. So this is youth."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/touch/5/t",
+    "ja": "君は不思議な子だね。事情を何も知らないかと思えば、時折こちらを驚かせる一言を言いもする。興味深いよ。",
+    "en": "You're a curious boy. You seem to know nothing about what's happening, then you say something that takes us entirely by surprise. Fascinating."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/touch/6/t",
+    "ja": "レムとずいぶん仲良くなったようじゃないか。あの子はラムべったりだったからね。外を向けるようになったのは、素直に歓迎すべきことだとも。",
+    "en": "You and Rem seem to have become quite close. She used to cling to Ram. I'm honestly glad to see her turn her attention outward."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/touch/7/t",
+    "ja": "この大事な時期、君が我々にとってどんな存在であるのか、友好的でありたいものだね。",
+    "en": "At such an important time, I do hope that whatever you become to us, we can be on friendly terms."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/valentine/0/t",
+    "ja": "女の子が男の子に菓子を贈る日、なるほど、ラムがたくさんお菓子をくれたのはそういうことか、日頃の感謝だね。",
+    "en": "A day for girls to give sweets to boys? I see. So that's why Ram gave me so many sweets. A gesture of everyday gratitude."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_halloween01/whiteday/0/t",
+    "ja": "ホワイトデー。男子が女子に贈り物をする日か。そうなると、ラムとレムに日頃の感謝を贈らないといけないね。",
+    "en": "White Day. Boys give presents to girls? In that case, I'll have to show Ram and Rem my appreciation for everything they do."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/birthday/0/t",
+    "ja": "この魔王に誕生日の祝いとは、首相な心がけだーね。では喜んで、君を生贄として。なんて、冗談だーよ。",
+    "en": "Birthday wishes for the Demon King? How ad-mirable. Then I shall gladly accept you as a sacrifice… Only jooooking."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/christmas/0/t",
+    "ja": "この大きな袋で悪い子をさらって、配下に育てるというのも、悪くないんじゃないかーな？",
+    "en": "Wouldn't it be fun to carry off naughty children in this big sack and raise them to be my servants?"
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/idle/0/t",
+    "ja": "そんなに固まらなくてもいいとも少なくとも今すぐ誰かに危害を加えるつもりはないからね。",
+    "en": "You needn't freeze like that. At least for now, I don't mean to harm anyone."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/idle/1/t",
+    "ja": "命乞いの言葉くらいなら聞いてあげると思う。ほら、黙っていないで何か言ってみるといい。",
+    "en": "If you want to beg for your life, I suppose I can hear you out. Go on. Don't stand there quietly. Say something."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/idle/2/t",
+    "ja": "死んだふりならば意味はないと言いたいところだけれどけなげな姿勢は評価してあげようじゃないか。",
+    "en": "I should tell you that playing dead won't help. But I suppose I can give you credit for trying so hard."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/morning/0/t",
+    "ja": "こんな時間から魔王が動いているというのも何か違和感があるものだね。",
+    "en": "Something feels out of place about a Demon King being up and about at this hour."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/morning/1/t",
+    "ja": "こんなに早いうちから何かに勤しんでいるとはね王としてここは褒めるべきところなのかな。",
+    "en": "Working so hard this early? I suppose as king I'm expected to praise you for that."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/newyear/0/t",
+    "ja": "年の初めの今日くらいは盛り上がる猶予を与えてあげようじゃないかこの余裕も支配者の条件だとも。",
+    "en": "On the first day of the year, I'll give you leave to celebrate. A ruler must have that kind of indulgence."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/night/0/t",
+    "ja": "我々にふさわしい時間がやってきた。さあ、行動を開始しようじゃないか。",
+    "en": "The hour that suits us has come. Now then, shall we get to work?"
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/night/1/t",
+    "ja": "これからが我々の時間だ、友。さあ、世界を恐怖に陥れるべく、出撃してくれたまーえ。",
+    "en": "Our time begins now, my friend. Go forth and plunge the world into teeeerror."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/noon/0/t",
+    "ja": "太陽の光というものはなぜこうもいまいましいものなのかーな。",
+    "en": "Why must sunlight be so dreadful, I wooonder?"
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/noon/1/t",
+    "ja": "この煩わしい光を消し去り、世界を闇で覆うのも、また魔王らしい所業だと思わないかーな？",
+    "en": "I could blot out this tiresome light and cover the world in darkness. It seems rather fitting for a Demon King, wouldn't you saaay?"
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/touch/0/t",
+    "ja": "魔王たるこの私とともに、野望の道を歩もうではなーいか。",
+    "en": "Won't you join me, the Demon King, on my graaand path of ambition?"
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/touch/1/t",
+    "ja": "普通の冒険者がどれだけ束になろうとも私にかなうはずがない文字通り天と地ほどの差があるだろうからね。",
+    "en": "However many ordinary adventurers they gather, they cannot match me. There is a difference as vast as heaven and earth, quite literally."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/touch/2/t",
+    "ja": "魔獣に白鯨、四天王、これらを用意し出迎えるのも魔王としての大切な演出。そうは思わないかーな？",
+    "en": "Preparing mabeasts, the White Whale, and the Four Generals to welcome them is an important part of putting on a show as Demon King. Wouldn't you saaay?"
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/touch/3/t",
+    "ja": "私の配下として働いてみる気はないかーな。今なら四天王の座を用意してあげようじゃないの。",
+    "en": "Would you caaare to serve under me? I could offer you a seat among my Four Generals."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/touch/4/t",
+    "ja": "私が悪事を働く理由、それはただ一つ。私が魔王だから、ただその在り方に従っている。それだけだよ。",
+    "en": "There is one reason I do evil. I'm the Demon King, and I simply act the way a Demon King ought to act. That's all."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/touch/5/t",
+    "ja": "望むならば、この国をあげようじゃないか。即答しなくてもいい、考えておいてくれたまーえ。",
+    "en": "If you like, I could give you this kingdom. You needn't answer right away. Dooo give it some thought."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/touch/6/t",
+    "ja": "この姿を気軽に見せてはいけないことくらい承知しているとも変身もまた魔王としてのお約束の一つだからね。",
+    "en": "Of course I know better than to reveal this form casually. Transforming is one of the rules of being a Demon King."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/touch/7/t",
+    "ja": "この魔王を討てるとすれば、それは真の勇者ただ一人。現れるかどうかも怪しいものだけどねえ。",
+    "en": "If anyone can defeat me, it's the one true Hero. Whether they'll ever appear is another matter."
+  },
+  {
+    "id": "data/home_voices.json/models/roswaal_quest01/valentine/0/t",
+    "ja": "贈り物など不要だーとも。なぜなら私は魔王。欲しいと思ったなら全て奪ってしまえば済むのだからねー。",
+    "en": "I have nooo need of gifts. I'm the Demon King. If I want something, I only have to take it."
+  }
+]

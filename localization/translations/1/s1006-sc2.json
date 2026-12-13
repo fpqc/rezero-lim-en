@@ -1,0 +1,472 @@
+[
+  {
+    "id": "section/1006/line/100/msg_character",
+    "ja": "番人",
+    "en": "Checkpoint Guard"
+  },
+  {
+    "id": "section/1006/line/100/msg_text",
+    "ja": "……なんだ、お前。\nそのままでは確認ができんぞ、\nきちんと顔を見せろ",
+    "en": "…What’s this? I can’t check you like that. Let me see your face properly."
+  },
+  {
+    "id": "section/1006/line/101/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/101/msg_text",
+    "ja": "――ッ！",
+    "en": "—!"
+  },
+  {
+    "id": "section/1006/line/102/msg_character",
+    "ja": "番人",
+    "en": "Checkpoint Guard"
+  },
+  {
+    "id": "section/1006/line/102/msg_text",
+    "ja": "早くしろ！\n我々だって暇ではないんだ。\nまさか、お前、手配書の、",
+    "en": "Hurry it up! We don’t have all day. Don’t tell me you’re the one on the poster—"
+  },
+  {
+    "id": "section/1006/line/103/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/103/msg_text",
+    "ja": "わかった、わかったよ。\nほら――、",
+    "en": "All right, all right. Here—"
+  },
+  {
+    "id": "section/1006/line/104/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/104/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/1006/line/105/msg_character",
+    "ja": "番人",
+    "en": "Checkpoint Guard"
+  },
+  {
+    "id": "section/1006/line/105/msg_text",
+    "ja": "……なんだ、亜人か。\n余計な手間を取らせおって",
+    "en": "…Oh, a demi-human. What a waste of time."
+  },
+  {
+    "id": "section/1006/line/106/msg_character",
+    "ja": "番人",
+    "en": "Checkpoint Guard"
+  },
+  {
+    "id": "section/1006/line/106/msg_text",
+    "ja": "よし、全員問題ないな。\n協力感謝する。竜車を出して構わんぞ",
+    "en": "All right, everyone checks out. Thank you for cooperating. The carriage may proceed."
+  },
+  {
+    "id": "section/1006/line/108/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/108/msg_text",
+    "ja": "――どーも",
+    "en": "…Thanks."
+  },
+  {
+    "id": "section/1006/line/109/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1006/line/109/msg_text",
+    "ja": "――しのいだ、か。\n何が問題ないだ。肝が冷えたぜ……",
+    "en": "…We made it. “Everyone checks out,” my ass. My heart damn near stopped…"
+  },
+  {
+    "id": "section/1006/line/110/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/110/msg_text",
+    "ja": "悪かったよ！\nけど、アタシのせいじゃねーだろ",
+    "en": "Sorry! But it wasn’t my fault, was it?"
+  },
+  {
+    "id": "section/1006/line/111/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1006/line/111/msg_text",
+    "ja": "生きた心地がしなかったけどな……",
+    "en": "I thought I was a dead man there for a minute…"
+  },
+  {
+    "id": "section/1006/line/112/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/112/msg_text",
+    "ja": "ま、なんにせよ、\n無事に突破できてよかったじゃねーか",
+    "en": "Well, we got through in one piece. That’s what matters, right?"
+  },
+  {
+    "id": "section/1006/line/112/option/0/msg_quote",
+    "ja": "どうよ、猫耳大作戦。\n付けといて正解だったろ？",
+    "en": "So, how about Operation Cat Ears? Good thing you wore them, huh?"
+  },
+  {
+    "id": "section/1006/line/112/option/0/msg_quote_subject",
+    "ja": "満足する",
+    "en": "Take some satisfaction"
+  },
+  {
+    "id": "section/1006/line/112/option/1/msg_quote",
+    "ja": "何が御者に話をつける程度だよ。\nがっつり検問かけてんじゃねぇか",
+    "en": "What happened to “they’ll just talk to the driver”? That was a full-blown inspection!"
+  },
+  {
+    "id": "section/1006/line/112/option/1/msg_quote_subject",
+    "ja": "不満がある",
+    "en": "Complain about the check"
+  },
+  {
+    "id": "section/1006/line/113/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/113/msg_text",
+    "ja": "言っとくけど、\nこんなもんが役立ってる時点で\nとんでもなく追い詰められてっからな",
+    "en": "I’ll tell you this much. If we have to rely on a thing like that, we’re really backed into a corner."
+  },
+  {
+    "id": "section/1006/line/114/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1006/line/114/msg_text",
+    "ja": "まぁ、こっから先も\n気は抜けねぇってのは間違いなさそうだ",
+    "en": "Yeah, looks like we won’t be able to let our guard down from here on out."
+  },
+  {
+    "id": "section/1006/line/115/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/115/msg_text",
+    "ja": "そうぽんぽんやべーこともねーだろ。\nとりあえず、\nもう関所がないことを祈ろーぜ",
+    "en": "It’s not like we’ll hit trouble every other minute. Let’s just hope there aren’t any more checkpoints."
+  },
+  {
+    "id": "section/1006/line/116/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1006/line/116/msg_text",
+    "ja": "はは……そりゃ同感だ",
+    "en": "Ha ha… You and me both."
+  },
+  {
+    "id": "section/1006/line/226/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/226/msg_text",
+    "ja": "アタシが知るかよ……。\nとにかく、油断できねーってこった",
+    "en": "How was I supposed to know…? Anyway, we can’t let our guard down."
+  },
+  {
+    "id": "section/1006/line/72/msg_text",
+    "ja": "――捜索の手から逃れるべく、王都を離れた\nスバルとフェルト。二人の乗った竜車は、関\n所に差しかかる。",
+    "en": "Subaru and Felt leave the royal capital to escape the search. Their dragon carriage approaches a checkpoint."
+  },
+  {
+    "id": "section/1006/line/73/msg_text",
+    "ja": "――竜車の中・昼",
+    "en": "Inside the Dragon Carriage — Day"
+  },
+  {
+    "id": "section/1006/line/74/msg_character",
+    "ja": "旅人",
+    "en": "Traveler"
+  },
+  {
+    "id": "section/1006/line/74/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/1006/line/75/msg_character",
+    "ja": "獣人の旅人",
+    "en": "Beastman Traveler"
+  },
+  {
+    "id": "section/1006/line/75/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/1006/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1006/line/76/msg_text",
+    "ja": "（何とか竜車には潜り込めたか……。\n　これが落ち着いた旅行とかなら、\n　初めての竜車に盛り上がるとこだが……）",
+    "en": "(We managed to get onto a dragon carriage… If this were a nice, quiet trip, I’d be thrilled about my first ride, but…)"
+  },
+  {
+    "id": "section/1006/line/77/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/77/msg_text",
+    "ja": "――――",
+    "en": "……"
+  },
+  {
+    "id": "section/1006/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1006/line/78/msg_text",
+    "ja": "（連れと一緒の逃亡劇の最中じゃ、\n　そんな心の余裕は全くねぇからな……。\n　なんにせよ、このまま――）",
+    "en": "(Hard to get excited when you’re on the run with somebody… Anyway, we just need to keep going—)"
+  },
+  {
+    "id": "section/1006/line/79/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/79/msg_text",
+    "ja": "……なぁ、兄ちゃん。\nこれ、いつまで被ってねーとダメなんだ？\n黴臭くてしょうがねーんだけど",
+    "en": "…Hey, big bro. How long do I have to keep this on? It smells like mildew."
+  },
+  {
+    "id": "section/1006/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1006/line/80/msg_text",
+    "ja": "黴臭いって、お前なぁ……。\nそれぐらい我慢しろよ。\n手配されてるって自覚あんのか？",
+    "en": "Mildew? Come on… You can put up with that much. You do realize you’re wanted, right?"
+  },
+  {
+    "id": "section/1006/line/81/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1006/line/81/msg_text",
+    "ja": "どこの大犯罪者なんだって勢いだったぜ。\nあんなんがある以上、王都の外……\nいや、もっと離れるまでは被っとけ",
+    "en": "They made you look like some notorious criminal. With posters like that up, keep it on till we’re out of the capital. No, farther than that."
+  },
+  {
+    "id": "section/1006/line/82/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/82/msg_text",
+    "ja": "ちっ、先のなげー話だな。\nなんでアタシがこんな目に……",
+    "en": "Tch. This is gonna take forever. Why’s this happening to me…?"
+  },
+  {
+    "id": "section/1006/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1006/line/83/msg_text",
+    "ja": "そりゃ俺の疑問でもあるけどな。\n結局、ロム爺は全部教えちゃ\nくれなかったけど……",
+    "en": "I’d like to know too. Old Man Rom never gave us the whole story…"
+  },
+  {
+    "id": "section/1006/line/84/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/84/msg_text",
+    "ja": "……ロム爺、平気なのかな",
+    "en": "…Think Old Man Rom’s okay?"
+  },
+  {
+    "id": "section/1006/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1006/line/85/msg_text",
+    "ja": "盗品蔵をくまなく探しても、\nお前が出てくるわけじゃねぇんだ。\nロム爺が危ないってことはねぇだろうよ",
+    "en": "They can search the whole loot house and they still won’t find you. Old Man Rom oughta be fine."
+  },
+  {
+    "id": "section/1006/line/86/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/86/msg_text",
+    "ja": "だったらいいんだけどよ……",
+    "en": "I hope you’re right…"
+  },
+  {
+    "id": "section/1006/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1006/line/87/msg_text",
+    "ja": "――？\nなんだ？　竜車がゆっくりと……\nどっかに止まるつもりなのか？",
+    "en": "…? What’s this? The carriage is slowing down… Are we stopping somewhere?"
+  },
+  {
+    "id": "section/1006/line/88/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/88/msg_text",
+    "ja": "どっかって……。\nあー、関所に着いたみてーだな",
+    "en": "Somewhere? Oh, looks like we’re at the checkpoint."
+  },
+  {
+    "id": "section/1006/line/89/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1006/line/89/msg_text",
+    "ja": "関所って、そんなもんがあるのかよ。\nそれって大丈夫なのか？",
+    "en": "A checkpoint? They have those? Are we gonna be okay?"
+  },
+  {
+    "id": "section/1006/line/90/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/90/msg_text",
+    "ja": "ビビんなよ、兄ちゃん。\nこの竜車の目的地だって王国の中なんだ。\nそんな大げさなことにゃなんねーよ",
+    "en": "Don’t panic, big bro. This carriage is headed somewhere inside the kingdom. They’re not gonna make a big thing of it."
+  },
+  {
+    "id": "section/1006/line/91/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/91/msg_text",
+    "ja": "御者に話つけるぐれーで、\n乗っけてる客の素性まで調べたりは……",
+    "en": "They’ll talk to the driver, that’s all. They won’t go checking who all the passengers are…"
+  },
+  {
+    "id": "section/1006/line/92/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1006/line/92/msg_text",
+    "ja": "……いや、本当にそうか？\nなんだか外が騒がしくなって……",
+    "en": "…You sure about that? It’s getting noisy outside…"
+  },
+  {
+    "id": "section/1006/line/93/msg_character",
+    "ja": "番人",
+    "en": "Checkpoint Guard"
+  },
+  {
+    "id": "section/1006/line/93/msg_text",
+    "ja": "――全員、竜車から降りろ！\n一列に並べ！",
+    "en": "Everyone out of the carriage! Form a line!"
+  },
+  {
+    "id": "section/1006/line/94/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1006/line/94/msg_text",
+    "ja": "おいおいおい……！？",
+    "en": "Oh, come on…?!"
+  },
+  {
+    "id": "section/1006/line/95/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1006/line/95/msg_text",
+    "ja": "なんだこりゃ……",
+    "en": "What the hell…?"
+  },
+  {
+    "id": "section/1006/line/96/msg_character",
+    "ja": "番人",
+    "en": "Checkpoint Guard"
+  },
+  {
+    "id": "section/1006/line/96/msg_text",
+    "ja": "――よし、これで全員だな",
+    "en": "All right, that’s everyone."
+  },
+  {
+    "id": "section/1006/line/97/msg_character",
+    "ja": "番人",
+    "en": "Checkpoint Guard"
+  },
+  {
+    "id": "section/1006/line/97/msg_text",
+    "ja": "今朝方、王都から達しがあった。\n手配書が出回っているから、\n全員、並んで顔を見せてもらおう！",
+    "en": "We received orders from the capital this morning. There’s a wanted poster in circulation. Line up and let us see your faces!"
+  },
+  {
+    "id": "section/1006/line/98/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1006/line/98/msg_text",
+    "ja": "――げ！？",
+    "en": "Crap?!"
+  },
+  {
+    "id": "section/1006/line/99/msg_character",
+    "ja": "番人",
+    "en": "Checkpoint Guard"
+  },
+  {
+    "id": "section/1006/line/99/msg_text",
+    "ja": "よし、よし。\nよし、次。\nよし、次……うん？",
+    "en": "Fine. Fine. Fine, next. Fine, next… Hm?"
+  },
+  {
+    "id": "section/1006/scene/2/name",
+    "ja": "竜車の旅",
+    "en": "A Dragon Carriage Journey"
+  },
+  {
+    "id": "section/1006/scene/2/route",
+    "ja": "IFルート：フェルト",
+    "en": "IF Route: Felt"
+  }
+]

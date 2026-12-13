@@ -1,0 +1,757 @@
+[
+  {
+    "id": "section/914024/line/1/msg_text",
+    "ja": "――世界の果てを夢見た男を見送った一行。\n大瀑布での楽しいひとときが始まる……",
+    "en": "After seeing off the man who dreamed of the world's edge, the group finally gets to enjoy their time at the Great Waterfall."
+  },
+  {
+    "id": "section/914024/line/10/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914024/line/10/msg_text",
+    "ja": "そこらへん、全部話すのか？",
+    "en": "Are we gonna tell them all that?"
+  },
+  {
+    "id": "section/914024/line/11/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914024/line/11/msg_text",
+    "ja": "それは、うーん……",
+    "en": "That's... Hmm."
+  },
+  {
+    "id": "section/914024/line/12/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914024/line/12/msg_text",
+    "ja": "確かに……我らも漁業組合に\nなんと説明するか迷うな",
+    "en": "Indeed. I'm not sure what to tell the fishing guild either."
+  },
+  {
+    "id": "section/914024/line/13/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914024/line/13/msg_text",
+    "ja": "それなのですが、今朝\nラインハルトと共に調査をいたしまして、",
+    "en": "On that subject, I investigated the site with Reinhard this morning."
+  },
+  {
+    "id": "section/914024/line/14/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914024/line/14/msg_text",
+    "ja": "トルガプリオスを倒した大瀑布の水底に、\n満月の夜に励起する\n特殊な魔鉱石が落ちているのを発見しました",
+    "en": "On the bed of the Great Waterfall where we defeated Torgaprios, we found a kind of magic ore that activates on nights with a full moon."
+  },
+  {
+    "id": "section/914024/line/15/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914024/line/15/msg_text",
+    "ja": "表面に付着していた粘液から、\nおそらくトルガプリオスの体内に\nあったものと思われます",
+    "en": "Judging by the mucus on its surface, it was probably inside Torgaprios's body."
+  },
+  {
+    "id": "section/914024/line/16/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914024/line/16/msg_text",
+    "ja": "魔獣の体内に魔鉱石が？\nそんにゃ話、初めて聞くけど……",
+    "en": "Magic ore in a mabeast's body? That's a first for me, meow."
+  },
+  {
+    "id": "section/914024/line/17/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914024/line/17/msg_text",
+    "ja": "何かの拍子に呑み込んだのか、\nあるいは、それ以外の何かか",
+    "en": "It may have swallowed it by chance, or something else might explain it."
+  },
+  {
+    "id": "section/914024/line/18/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914024/line/18/msg_text",
+    "ja": "詳しいことは、もっと調べてみないことには\nなんとも言えません",
+    "en": "We can't say more for certain without examining it closely."
+  },
+  {
+    "id": "section/914024/line/19/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914024/line/19/msg_text",
+    "ja": "ですが、ホロゥ船が出現し始めた時期と\nトルガプリオンとトルガプリオスの\n言い伝えを勘案すると",
+    "en": "But considering when the ship started to appear and the legends about Torgaprion and Torgaprios..."
+  },
+  {
+    "id": "section/914024/line/2/msg_text",
+    "ja": "――ホーシン商会の瀑布の家・昼",
+    "en": "The Hoshin Company's waterfall hut, daytime"
+  },
+  {
+    "id": "section/914024/line/20/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914024/line/20/msg_text",
+    "ja": "あの魔鉱石に秘められているマナか、\nそれに引き寄せられたなんらかの精霊が、",
+    "en": "...perhaps the mana in the ore, or some sort of spirit drawn to it..."
+  },
+  {
+    "id": "section/914024/line/21/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914024/line/21/msg_text",
+    "ja": "錨に込められたエドワウ殿の\n想念と結び付いて、あのホロゥやホロゥ船を\n生んだということでは――",
+    "en": "...joined with the feelings Sir Edwow left in the anchor, giving rise to the Hollows and the Hollow ship."
+  },
+  {
+    "id": "section/914024/line/22/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914024/line/22/msg_text",
+    "ja": "――ユリウス、たぶん、\nそれはちょっと野暮やと思うわ",
+    "en": "Julius, I think that's missing the point a bit."
+  },
+  {
+    "id": "section/914024/line/23/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914024/line/23/msg_text",
+    "ja": "これ、どさくさでウチが持ったままに\nなってたんやけど、消えへんかったんよ",
+    "en": "I still had this on me in all the fuss, and it didn't vanish."
+  },
+  {
+    "id": "section/914024/line/24/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914024/line/24/msg_text",
+    "ja": "それは――",
+    "en": "Is that...?"
+  },
+  {
+    "id": "section/914024/line/25/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914024/line/25/msg_text",
+    "ja": "マナか精霊が見せた幻だったら、\nこの日誌も消えてるはずやろ？",
+    "en": "If it were just an illusion shown to us by mana or a spirit, wouldn't this logbook have vanished too?"
+  },
+  {
+    "id": "section/914024/line/26/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914024/line/26/msg_text",
+    "ja": "ウチらは間違いなく、\nあそこでエドワウさんと会ったんや",
+    "en": "We met Edwow there, plain as day."
+  },
+  {
+    "id": "section/914024/line/27/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914024/line/27/msg_text",
+    "ja": "あのあと、本当に大瀑布の向こうに\nいけたかどうかはわからんけどね",
+    "en": "Mind, I've no idea if he really made it beyond the Great Waterfall afterward."
+  },
+  {
+    "id": "section/914024/line/28/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914024/line/28/msg_text",
+    "ja": "アナスタシア・ホーシンの言う通りだな。\n我らは確かに世界の果てを夢見た男の\n苦悩に触れ、その旅立ちを見送った",
+    "en": "Anastasia Hoshin is right. We saw the anguish of a man who dreamed of reaching the edge of the world, and we saw him off."
+  },
+  {
+    "id": "section/914024/line/29/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914024/line/29/msg_text",
+    "ja": "――フェルト、我らは見たこと、\nあったことを、ありのままに話そう",
+    "en": "Felt, let us tell people what we saw and what happened, just as it was."
+  },
+  {
+    "id": "section/914024/line/3/msg_text",
+    "ja": "ホロゥ船騒ぎの収束から、一日。",
+    "en": "A day had passed since the Hollow ship affair ended."
+  },
+  {
+    "id": "section/914024/line/30/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914024/line/30/msg_text",
+    "ja": "すぐには信じてもらえないかもしれないが、\n時間をかけてでも\nわかってもらう価値はあるはずだ",
+    "en": "They may not believe us at once, but I think it's worth taking the time to help them understand."
+  },
+  {
+    "id": "section/914024/line/31/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914024/line/31/msg_text",
+    "ja": "その方が、\nエドワウへの餞（はなむけ）にもなるはずだ",
+    "en": "It would also be a fitting farewell to Edwow."
+  },
+  {
+    "id": "section/914024/line/32/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914024/line/32/msg_text",
+    "ja": "わかった。\n公爵さんも話を合わせてくれるってんなら、\nアタシもそっちのがいいと思う",
+    "en": "Okay. If the Duchess is gonna tell the same story, I'd rather do it that way too."
+  },
+  {
+    "id": "section/914024/line/33/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914024/line/33/msg_text",
+    "ja": "ただ、これって、\nどこの陣営が解決したことになるんだ？",
+    "en": "But, uh, which camp gets credit for solving it, then?"
+  },
+  {
+    "id": "section/914024/line/34/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914024/line/34/msg_text",
+    "ja": "すっかり忘れていたな",
+    "en": "I'd forgotten all about that."
+  },
+  {
+    "id": "section/914024/line/35/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914024/line/35/msg_text",
+    "ja": "我らはどこの陣営がこの事件を解決するか、\n競っていたのだった",
+    "en": "We were competing to see whose camp would resolve the affair."
+  },
+  {
+    "id": "section/914024/line/36/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914024/line/36/msg_text",
+    "ja": "そういえば、\nそんな話もしてましたネ",
+    "en": "Oh, that's right. We did talk about that."
+  },
+  {
+    "id": "section/914024/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914024/line/37/msg_text",
+    "ja": "最後とか、この上ないくらいみんなで\n協力してトルガプリオスを倒してたもんな",
+    "en": "By the end we couldn't have worked together more closely to beat Torgaprios."
+  },
+  {
+    "id": "section/914024/line/37949/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/914024/line/37949/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/914024/line/38/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914024/line/38/msg_text",
+    "ja": "エドワウさん本気で悩んでて\nあんなおっきい魔獣も出たいうのに、\n抜け駆けなんて感じ悪いやないの",
+    "en": "Who'd try to steal the credit while Edwow was suffering and a mabeast that big had turned up? It'd be in poor taste."
+  },
+  {
+    "id": "section/914024/line/39/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914024/line/39/msg_text",
+    "ja": "まぁでも、最後の一発をぶちかましたんは\nうちのユリウスやけどな！",
+    "en": "Mind you, it was our Julius who struck the final blow!"
+  },
+  {
+    "id": "section/914024/line/4/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914024/line/4/msg_text",
+    "ja": "そういや――",
+    "en": "Come to think of it..."
+  },
+  {
+    "id": "section/914024/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914024/line/40/msg_text",
+    "ja": "アナスタシアさん、絶対にこの話題が出たら\n言うつもりで、最後に撃たせただろ！",
+    "en": "Anastasia, you totally had him fire last so you could say that if this came up!"
+  },
+  {
+    "id": "section/914024/line/41/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914024/line/41/msg_text",
+    "ja": "待てよ。最後の戦いの間、\nラインハルトはあのいけ好かねー貴族を\n助けにいってたんだぜ",
+    "en": "Hold on. During the last fight, Reinhard was off rescuing that annoying nobleman."
+  },
+  {
+    "id": "section/914024/line/42/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914024/line/42/msg_text",
+    "ja": "それ無視しちゃ筋が通らねーだろ",
+    "en": "It wouldn't be fair to ignore that!"
+  },
+  {
+    "id": "section/914024/line/43/msg_character",
+    "ja": "アナスタシア",
+    "en": "Anastasia"
+  },
+  {
+    "id": "section/914024/line/43/msg_text",
+    "ja": "誰かさんはラインハルトに\n全部やらせるんは気に食わんとか\n言うとったけどねえ",
+    "en": "I seem to recall someone saying they didn't like leaving everything to Reinhard."
+  },
+  {
+    "id": "section/914024/line/44/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914024/line/44/msg_text",
+    "ja": "それとこれとは話が別だっての！",
+    "en": "That's a whole different thing!"
+  },
+  {
+    "id": "section/914024/line/45/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914024/line/45/msg_text",
+    "ja": "――どの陣営がどれだけ貢献したか、\n得点制で考えるべきか？",
+    "en": "Should we assign points according to what each camp contributed?"
+  },
+  {
+    "id": "section/914024/line/46/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914024/line/46/msg_text",
+    "ja": "それなら、エドワウ様の未練を見抜いて、\n錨を引き上げることを思いついたのは\nスバルくんです！",
+    "en": "In that case, Subaru figured out what was keeping Sir Edwow here and thought of raising the anchor!"
+  },
+  {
+    "id": "section/914024/line/47/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/914024/line/47/msg_text",
+    "ja": "スバルくんに百点！！",
+    "en": "A hundred points to Subaru!"
+  },
+  {
+    "id": "section/914024/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914024/line/48/msg_text",
+    "ja": "身内贔屓がすごいな！？\nあと俺じゃなくてエミリア陣営な！",
+    "en": "You're playing favorites that blatantly?! And they're for Emilia's camp, not me!"
+  },
+  {
+    "id": "section/914024/line/49/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914024/line/49/msg_text",
+    "ja": "この協調性のない一団を、要所要所で\nまとめ上げて事件解決に導いたクルシュ様の\n手腕も、しっかり評価してもらわないとネ",
+    "en": "Let's give due credit to Lady Crusch. She kept this disagreeable bunch together when it mattered and led everyone to a solution."
+  },
+  {
+    "id": "section/914024/line/5/msg_text",
+    "ja": "五つの王選候補陣営が集まった\nホーシン商会の瀑布の家で、\nフェルトが不意に口を開いた。",
+    "en": "The five Royal Selection camps had gathered at the Hoshin Company's waterfall hut when Felt suddenly spoke up."
+  },
+  {
+    "id": "section/914024/line/50/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914024/line/50/msg_text",
+    "ja": "というわけで、クルシュ様に百五十点！",
+    "en": "So a hundred and fifty points to Lady Crusch!"
+  },
+  {
+    "id": "section/914024/line/51/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914024/line/51/msg_text",
+    "ja": "妾がいる――それだけで億点よ。\n功績を数字化して計算するなどくだらぬな",
+    "en": "My presence alone is worth a hundred million points. Putting numbers on our achievements is absurd."
+  },
+  {
+    "id": "section/914024/line/52/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914024/line/52/msg_text",
+    "ja": "けど姫さん、得点制をやめて、\nどうやって勝ち負け決めんだ？",
+    "en": "Well, Princess, if we're dumping the points, how do we decide who won?"
+  },
+  {
+    "id": "section/914024/line/53/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914024/line/53/msg_text",
+    "ja": "妾がここにいたから\n貴様らもここに集まった。\n故に、勝者は妾以外には考えられまい",
+    "en": "You're all here because I was here. Who else could possibly be the victor?"
+  },
+  {
+    "id": "section/914024/line/54/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914024/line/54/msg_text",
+    "ja": "うわー、最初に勝負を持ちかけた人から\nとんでもねぇちゃぶ台返しが\n出てきやがった……！",
+    "en": "Wow. The person who suggested the contest in the first place just overturned the whole damn thing!"
+  },
+  {
+    "id": "section/914024/line/54333/msg_character",
+    "ja": "一同",
+    "en": "Everyone"
+  },
+  {
+    "id": "section/914024/line/54333/msg_text",
+    "ja": "――――。",
+    "en": "..."
+  },
+  {
+    "id": "section/914024/line/55/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914024/line/55/msg_text",
+    "ja": "ここはもう、みんな頑張ったから\n全員一等賞ってわけには……",
+    "en": "We could say everybody did their best and award first place to everyone..."
+  },
+  {
+    "id": "section/914024/line/56/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914024/line/56/msg_text",
+    "ja": "凡愚の分際で、妾に馴れ合えと申すか？",
+    "en": "You, a witless fool, expect me to play nice with this lot?"
+  },
+  {
+    "id": "section/914024/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914024/line/57/msg_text",
+    "ja": "ひぃっ！？\nホロゥよりもよっぽど怖い……！",
+    "en": "Eek?! You're way scarier than a Hollow...!"
+  },
+  {
+    "id": "section/914024/line/58/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914024/line/58/msg_text",
+    "ja": "――あ、あのっ",
+    "en": "Um, excuse me..."
+  },
+  {
+    "id": "section/914024/line/59/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914024/line/59/msg_text",
+    "ja": "それなら、みんなで『びーちばれー』\nで決めるのはどうかしら？",
+    "en": "Why don't we all play beach volleyball to decide?"
+  },
+  {
+    "id": "section/914024/line/6/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914024/line/6/msg_text",
+    "ja": "アタシらは確かこの辺りの観光協会の依頼で\nホロゥ船について、調べてたんだよな？",
+    "en": "The local tourism association asked us to look into the Hollow ship, right?"
+  },
+  {
+    "id": "section/914024/line/60/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/914024/line/60/msg_text",
+    "ja": "びーちばれー……ってにゃに？",
+    "en": "What in the world is beach volleyball, meow?"
+  },
+  {
+    "id": "section/914024/line/61/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914024/line/61/msg_text",
+    "ja": "えっと、こんな陣地を作って、\n真ん中に網を張って、球をこうやって――",
+    "en": "Well, you make a space like this, put a net up in the middle, and hit the ball like so..."
+  },
+  {
+    "id": "section/914024/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914024/line/62/msg_text",
+    "ja": "ああ、俺から説明しよう――",
+    "en": "Right, I'll explain it."
+  },
+  {
+    "id": "section/914024/line/63/msg_text",
+    "ja": "スバルはビーチバレーについて\nクルシュたちに説明した。",
+    "en": "Subaru explained beach volleyball to Crusch and the others."
+  },
+  {
+    "id": "section/914024/line/64/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914024/line/64/msg_text",
+    "ja": "――なるほど、球には一度に一回しか触れず\n三回のうちに相手陣地に返すのか",
+    "en": "I see. One touch per player in a row, and the ball must go back over the net within three touches."
+  },
+  {
+    "id": "section/914024/line/65/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914024/line/65/msg_text",
+    "ja": "へえ、面白そーじゃねーか",
+    "en": "Huh. Sounds like fun."
+  },
+  {
+    "id": "section/914024/line/66/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914024/line/66/msg_text",
+    "ja": "ええ、すごーく楽しいわよ。それに、\nとっても熱くなっちゃうんだから！",
+    "en": "Yes! It's reeally fun. And it can get quite heated!"
+  },
+  {
+    "id": "section/914024/line/67/msg_character",
+    "ja": "アル",
+    "en": "Al"
+  },
+  {
+    "id": "section/914024/line/67/msg_text",
+    "ja": "オレにゃちょいきつそうだなぁ",
+    "en": "Sounds a little rough for me."
+  },
+  {
+    "id": "section/914024/line/68/msg_character",
+    "ja": "プリシラ",
+    "en": "Priscilla"
+  },
+  {
+    "id": "section/914024/line/68/msg_text",
+    "ja": "妾が凡夫共の程度に合わせるのには\nちょうどよい",
+    "en": "It should suit me well enough if I'm to play down to the level of you commoners."
+  },
+  {
+    "id": "section/914024/line/69/msg_character",
+    "ja": "クルシュ",
+    "en": "Crusch"
+  },
+  {
+    "id": "section/914024/line/69/msg_text",
+    "ja": "勝負事ならば後腐れなく決められそうだな。\nエミリアの提案に異論のある者はいるか？",
+    "en": "A match should settle the matter cleanly. Does anyone object to Emilia's proposal?"
+  },
+  {
+    "id": "section/914024/line/7/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/914024/line/7/msg_text",
+    "ja": "――はい",
+    "en": "Yes."
+  },
+  {
+    "id": "section/914024/line/70/msg_text",
+    "ja": "異論の声は上がらなかった。\nその場にいる全員が、陽光に溢れる\n砂浜に出て、ビーチバレーの準備を始める。",
+    "en": "No one did. Everyone there went out onto the sunlit beach and began setting up for volleyball."
+  },
+  {
+    "id": "section/914024/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914024/line/71/msg_text",
+    "ja": "――よかったね、エミリアたん",
+    "en": "I'm glad, Emilia-tan."
+  },
+  {
+    "id": "section/914024/line/72/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914024/line/72/msg_text",
+    "ja": "スバル――――",
+    "en": "Subaru..."
+  },
+  {
+    "id": "section/914024/line/73/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914024/line/73/msg_text",
+    "ja": "だって、『ばかんす』でしょ。\nみんなで競争するなら、楽しまなきゃ",
+    "en": "Well, we're on vacation, aren't we? If we're all going to compete, we might as well have fun."
+  },
+  {
+    "id": "section/914024/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/914024/line/74/msg_text",
+    "ja": "おう、夏はまだまだこれから！\n精一杯、楽しんじゃおうぜ！",
+    "en": "Yeah! Summer's just getting started! Let's enjoy it while we can!"
+  },
+  {
+    "id": "section/914024/line/75/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/914024/line/75/msg_text",
+    "ja": "――うん！",
+    "en": "Yes!"
+  },
+  {
+    "id": "section/914024/line/8/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914024/line/8/msg_text",
+    "ja": "今回の件、結局なんて説明すりゃいいんだ？",
+    "en": "So how the hell do we explain all this in the end?"
+  },
+  {
+    "id": "section/914024/line/9/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/914024/line/9/msg_text",
+    "ja": "《鷲獅子の智慧派》とか、\nあのオッサンが昔何した誰だったのか、\nそのへんは何となくわかったけどよ",
+    "en": "We more or less figured out who that old guy was, what he'd done, and how it tied in with the Order of the Griffin's Wisdom."
+  },
+  {
+    "id": "section/914024/name",
+    "ja": "第19話　ばかんす",
+    "en": "Episode 19 · Vacation"
+  },
+  {
+    "id": "section/914024/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/914024/summary",
+    "ja": "第19話　ばかんす",
+    "en": "Episode 19 · Vacation"
+  }
+]

@@ -1,0 +1,932 @@
+[
+  {
+    "id": "section/1029/line/147/msg_text",
+    "ja": "――無事に徽章を手に入れることができたス\nバル。ようやくサテラに渡すことができる\nと、胸を弾ませながらその姿を探していた。",
+    "en": "Subaru has the insignia at last. Eager to give it to Satella, he sets out to find her."
+  },
+  {
+    "id": "section/1029/line/148/msg_text",
+    "ja": "――貧民街の入り口・夕刻",
+    "en": "Entrance to the Slums — Dusk"
+  },
+  {
+    "id": "section/1029/line/149/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/149/msg_text",
+    "ja": "――！　そこゆく君は！\nやっと見つけた！",
+    "en": "—! You there! I finally found you!"
+  },
+  {
+    "id": "section/1029/line/150/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/150/msg_text",
+    "ja": "え――？",
+    "en": "Huh…?"
+  },
+  {
+    "id": "section/1029/line/151/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/151/msg_text",
+    "ja": "やっぱり、ここだよな！\n待ってたら辿り着くと思ってたんだ！",
+    "en": "I knew it’d be here! I figured if I waited, you’d turn up!"
+  },
+  {
+    "id": "section/1029/line/152/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/152/msg_text",
+    "ja": "つまり、君と俺とは\nそういう運命ってこと！",
+    "en": "In other words, you and I are destined to meet!"
+  },
+  {
+    "id": "section/1029/line/153/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/153/msg_text",
+    "ja": "ええと……それって、\n私に言ってるのよね？",
+    "en": "Um… You are talking to me, right?"
+  },
+  {
+    "id": "section/1029/line/154/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/154/msg_text",
+    "ja": "もちろんさ！　今の俺に、\n他の奴らなんか見えやしねぇ。\nずっと君のことを探してたんだぜ？",
+    "en": "Of course! Right now I don’t even see anyone else. I’ve been looking for you this whole time!"
+  },
+  {
+    "id": "section/1029/line/155/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/155/msg_text",
+    "ja": "――あなた、誰なの？",
+    "en": "…Who are you?"
+  },
+  {
+    "id": "section/1029/line/155/option/0/msg_quote",
+    "ja": "またまた、ご冗談を。\nその設定には無理があるだろ。\n俺はバッチリ覚えてんだから！",
+    "en": "Oh, very funny. I’m not buying that setup. I remember you perfectly!"
+  },
+  {
+    "id": "section/1029/line/155/option/0/msg_quote_subject",
+    "ja": "冗談だと思う",
+    "en": "Take it as a joke"
+  },
+  {
+    "id": "section/1029/line/155/option/1/msg_quote",
+    "ja": "え、覚えてない？　嘘だろ？\nあれだよ、路地裏で君に助けられた……",
+    "en": "Huh? You don’t remember? You’re kidding, right? You know, you saved me in the alley…"
+  },
+  {
+    "id": "section/1029/line/155/option/1/msg_quote_subject",
+    "ja": "素で驚く",
+    "en": "Let your surprise show"
+  },
+  {
+    "id": "section/1029/line/156/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/156/msg_text",
+    "ja": "私があなたを助けた……？\nそんな覚えはないけど……",
+    "en": "I saved you…? I don’t remember doing that…"
+  },
+  {
+    "id": "section/1029/line/157/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/157/msg_text",
+    "ja": "俺と会ったことを忘れてる？\nい、いや、そんなことあるはずねぇ……！",
+    "en": "You forgot meeting me? N-no, that can’t be…!"
+  },
+  {
+    "id": "section/1029/line/158/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/158/msg_text",
+    "ja": "は、はは。\n冗談はよしてくれよ",
+    "en": "H-ha ha. Come on, quit kidding around."
+  },
+  {
+    "id": "section/1029/line/159/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/159/msg_text",
+    "ja": "……そうだ、パックだ！\nパックは俺を忘れてやしないよな？",
+    "en": "…I know! Puck! He hasn’t forgotten me, has he?"
+  },
+  {
+    "id": "section/1029/line/160/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/160/msg_text",
+    "ja": "パック？\nあなた、どうしてパックのことを……？",
+    "en": "Puck? How do you know about Puck…?"
+  },
+  {
+    "id": "section/1029/line/160/option/0/msg_quote",
+    "ja": "それはもちろん、\n君がパックを呼び出してたから……",
+    "en": "Well, obviously, because you called him out…"
+  },
+  {
+    "id": "section/1029/line/160/option/0/msg_quote_subject",
+    "ja": "現状に合わせる",
+    "en": "Go by what you can see"
+  },
+  {
+    "id": "section/1029/line/160/option/1/msg_quote",
+    "ja": "どうしてもこうしても、\n俺はパックに膝枕までしてもらった仲だぜ？",
+    "en": "How? He let me rest my head in his lap! That’s how well we know each other!"
+  },
+  {
+    "id": "section/1029/line/160/option/1/msg_quote_subject",
+    "ja": "過去を語る",
+    "en": "Tell her what happened"
+  },
+  {
+    "id": "section/1029/line/161/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/161/msg_text",
+    "ja": "……あなたの言ってること、\nますます意味がわからないわ",
+    "en": "…You’re making even less sense now."
+  },
+  {
+    "id": "section/1029/line/162/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/162/msg_text",
+    "ja": "それにさっきの話だと、\nここで私を待ってたみたいだったし……",
+    "en": "And from what you said earlier, it sounded like you were waiting for me here…"
+  },
+  {
+    "id": "section/1029/line/163/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/163/msg_text",
+    "ja": "ちょ、ちょっと待ってくれ！\n怪しく思うかもだけど、誤解なんだ！",
+    "en": "H-hang on! I know how suspicious it sounds, but you’ve got the wrong idea!"
+  },
+  {
+    "id": "section/1029/line/164/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/164/msg_text",
+    "ja": "俺は、君が困ってるのを助けたくて……\nそれで探してただけなんだよ！",
+    "en": "I wanted to help you because you were in trouble… That’s the only reason I was looking for you!"
+  },
+  {
+    "id": "section/1029/line/165/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/165/msg_text",
+    "ja": "だから、わからないって言ってるの！\nどうしてあなたが私を助けるの？",
+    "en": "That’s what I don’t understand! Why would you want to help me?"
+  },
+  {
+    "id": "section/1029/line/165/option/0/msg_quote",
+    "ja": "わかった、仕切り直そう。\n最初から、やり直すんだ",
+    "en": "Okay, let’s take it from the top. Start the whole thing over."
+  },
+  {
+    "id": "section/1029/line/165/option/0/msg_quote_subject",
+    "ja": "いったんナシで",
+    "en": "Start over"
+  },
+  {
+    "id": "section/1029/line/165/option/1/msg_quote",
+    "ja": "君は覚えてないかもしれない！\nでも、俺は君のおかげで助かった！\nだから……",
+    "en": "You might not remember, but you saved me! And that’s why…"
+  },
+  {
+    "id": "section/1029/line/165/option/1/msg_quote_subject",
+    "ja": "覚えてなくても",
+    "en": "Even if she’s forgotten"
+  },
+  {
+    "id": "section/1029/line/166/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/166/msg_text",
+    "ja": "だから、なんなの？",
+    "en": "That’s why what?"
+  },
+  {
+    "id": "section/1029/line/167/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/167/msg_text",
+    "ja": "ズバリ！\n俺は君に渡したいものがあるんだ！",
+    "en": "I’ll come straight out with it! I’ve got something to give you!"
+  },
+  {
+    "id": "section/1029/line/168/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/168/msg_text",
+    "ja": "――？",
+    "en": "…?"
+  },
+  {
+    "id": "section/1029/line/169/msg_text",
+    "ja": "――盗品蔵・夕刻",
+    "en": "The Loot House — Dusk"
+  },
+  {
+    "id": "section/1029/line/170/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/170/msg_text",
+    "ja": "ううむ……",
+    "en": "Hmmm…"
+  },
+  {
+    "id": "section/1029/line/171/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/171/msg_text",
+    "ja": "さっきから難しい顔してどーしたんだよ。\n薄めたミルクばっか客に出すから、\nバチが当たって腹でもこわしたのか？",
+    "en": "What’s with the long face? You’ve been watering down the milk you serve. Did it finally catch up with you and give you a stomachache?"
+  },
+  {
+    "id": "section/1029/line/172/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/172/msg_text",
+    "ja": "そんなんじゃないわい！",
+    "en": "It’s nothing like that!"
+  },
+  {
+    "id": "section/1029/line/173/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/173/msg_text",
+    "ja": "……さっきの兄ちゃんのことか？",
+    "en": "…It’s about that guy from earlier, huh?"
+  },
+  {
+    "id": "section/1029/line/174/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/174/msg_text",
+    "ja": "うむ。あの徽章じゃが、\nお前さんの依頼主が聖金貨二十枚で取引き\nすることを見込んでおった一品じゃ",
+    "en": "Aye. That insignia of yours was worth twenty holy gold coins to the woman who hired you."
+  },
+  {
+    "id": "section/1029/line/175/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/175/msg_text",
+    "ja": "そんな大層な代物を\n見つけましたと届けたところで、\n警戒されるのがオチじゃろう",
+    "en": "Turn up out of the blue saying you found something that valuable, and the owner’s bound to get suspicious."
+  },
+  {
+    "id": "section/1029/line/176/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/176/msg_text",
+    "ja": "そりゃそうだよなー。\n親しい関係ってわけじゃなさそうだし、\nそんなん意味わかんねーもんな",
+    "en": "Makes sense. Didn’t sound like they knew each other that well. Why would he do that for her?"
+  },
+  {
+    "id": "section/1029/line/177/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/177/msg_text",
+    "ja": "首尾よく徽章の持ち主が見つかっても、\nそう簡単に首は縦に振られまい。\n今頃、押し問答の真っ最中かもしれんな",
+    "en": "Even if he finds the owner, she won’t take it at face value. They could be going round and round as we speak."
+  },
+  {
+    "id": "section/1029/line/178/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/178/msg_text",
+    "ja": "場合によっては、あらぬ疑いを掛けられて\n危険な目に遭っておるかも……",
+    "en": "If he’s unlucky, somebody could get the wrong idea and land him in real trouble…"
+  },
+  {
+    "id": "section/1029/line/179/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/179/msg_text",
+    "ja": "ふーん……でもよ、\nもし実際にそうだったとしても、\nアタシらには関係ねーことだろ",
+    "en": "Huh… But even if that’s happening, what’s it got to do with us?"
+  },
+  {
+    "id": "section/1029/line/180/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/180/msg_text",
+    "ja": "それに、話は変わるが、\nあのエルザとかいう女……",
+    "en": "And while we’re on the subject, that woman who called herself Elsa…"
+  },
+  {
+    "id": "section/1029/line/181/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/181/msg_text",
+    "ja": "こうして店を出ていったあとも、\n妙な胸騒ぎが収まらん……",
+    "en": "I’ve had a bad feeling about her ever since she left the shop…"
+  },
+  {
+    "id": "section/1029/line/182/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/182/msg_text",
+    "ja": "な、なんだよ急に……！\nもしかして、あーいうのが趣味なのか！？",
+    "en": "H-hey, where’d that come from…? Don’t tell me she’s your type?!"
+  },
+  {
+    "id": "section/1029/line/183/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/183/msg_text",
+    "ja": "そういう話じゃないわい！\nまともな客ではなかったという話じゃ",
+    "en": "Not that sort of feeling! I’m saying she was no ordinary customer."
+  },
+  {
+    "id": "section/1029/line/184/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/184/msg_text",
+    "ja": "案外、あの小僧がおらんかったら、\n儂らも無事では済まんかったかもしれんぞ",
+    "en": "If that boy hadn’t been there, we might not have come out of it in one piece."
+  },
+  {
+    "id": "section/1029/line/185/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/185/msg_text",
+    "ja": "おいおい、そういうときのために、\nロム爺に立ち会ってもらったんじゃねーか",
+    "en": "Hey, that’s why I had you sit in, Old Man Rom."
+  },
+  {
+    "id": "section/1029/line/18509/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/18509/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1029/line/186/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/186/msg_text",
+    "ja": "確かに考えすぎかもしれんがな。\nそれでも、経験上、只事では済まなかった\n予感をひしひしと感じるんじゃよ",
+    "en": "Maybe I’m overthinking it. But experience tells me that could have gone terribly wrong. I can feel it in my bones."
+  },
+  {
+    "id": "section/1029/line/187/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/187/msg_text",
+    "ja": "兄ちゃんのおかげ、ねぇ……",
+    "en": "So we owe big bro for that, huh…"
+  },
+  {
+    "id": "section/1029/line/188/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/188/msg_text",
+    "ja": "ったく、しょうがねーな。\nなんか借り作ったみてーで気持ちわりーし、\nちょっと様子でも見てきてやるか",
+    "en": "Sheesh, guess I’d better do something. It bugs me feeling like I owe the guy. I’ll go see how he’s doing."
+  },
+  {
+    "id": "section/1029/line/189/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1029/line/189/msg_text",
+    "ja": "おお、すまん。\nちと頼むぞい",
+    "en": "Ah, thank you. I’ll leave it with you."
+  },
+  {
+    "id": "section/1029/line/190/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/190/msg_text",
+    "ja": "ああ、任せときな。\nじゃ、ちょっといってくるわ",
+    "en": "Yeah, you can count on me. I’ll be back."
+  },
+  {
+    "id": "section/1029/line/191/msg_text",
+    "ja": "――貧民街の入り口・夕刻",
+    "en": "Entrance to the Slums — Dusk"
+  },
+  {
+    "id": "section/1029/line/192/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/192/msg_text",
+    "ja": "私に、渡したいもの……？",
+    "en": "Something you want to give me…?"
+  },
+  {
+    "id": "section/1029/line/193/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/193/msg_text",
+    "ja": "ああ。\nこいつをな！",
+    "en": "Yep. This!"
+  },
+  {
+    "id": "section/1029/line/194/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/194/msg_text",
+    "ja": "……！？",
+    "en": "…?!"
+  },
+  {
+    "id": "section/1029/line/195/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/195/msg_text",
+    "ja": "君、これをなくして困ってただろ？",
+    "en": "You were in trouble after you lost it, right?"
+  },
+  {
+    "id": "section/1029/line/196/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/196/msg_text",
+    "ja": "これ、どうしてあなたが？",
+    "en": "How did you get this?"
+  },
+  {
+    "id": "section/1029/line/196/option/0/msg_quote",
+    "ja": "いや……話すと長いんだけどさ。\nとにかくゲットすんのに苦労したぜ！",
+    "en": "Well… it’s a long story. Anyway, it sure was a pain to snag!"
+  },
+  {
+    "id": "section/1029/line/196/option/0/msg_quote_subject",
+    "ja": "過程をアピール",
+    "en": "Explain the effort"
+  },
+  {
+    "id": "section/1029/line/196/option/1/msg_quote",
+    "ja": "俺の勝手な気持ちなんだけど、\nとにかく君の手に戻してやりたかったんだ",
+    "en": "It’s something I wanted to do for my own reasons. I just wanted to get it back to you."
+  },
+  {
+    "id": "section/1029/line/196/option/1/msg_quote_subject",
+    "ja": "動機をアピール",
+    "en": "Explain your motive"
+  },
+  {
+    "id": "section/1029/line/197/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/197/msg_text",
+    "ja": "『げっと』？\nどうにかして、手に入れたってこと？\nでも、どうやって手に入れたの？",
+    "en": "“Snag”? You mean you got hold of it somehow? But how did you get it?"
+  },
+  {
+    "id": "section/1029/line/198/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/198/msg_text",
+    "ja": "ううん、そういうことじゃない。\nあなたの目的は？\n何が欲しくて、私に近付いたの？",
+    "en": "No, that’s beside the point. What are you after? What did you want from me when you approached me?"
+  },
+  {
+    "id": "section/1029/line/199/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/199/msg_text",
+    "ja": "いやいや、そんな警戒しないで！\n俺はただ、約束を果たしたいだけなんだよ",
+    "en": "No, no, there’s no need to be suspicious! All I want is to keep a promise."
+  },
+  {
+    "id": "section/1029/line/200/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/200/msg_text",
+    "ja": "君は知らないと思うけど、\n俺は自分に約束したんだ！\n……君を助けるって！",
+    "en": "You probably don’t know anything about it, but I made myself a promise! …I promised I’d help you!"
+  },
+  {
+    "id": "section/1029/line/201/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/201/msg_text",
+    "ja": "それだけのことなんだ！\n信じてくれ、サテラ！",
+    "en": "That’s all there is to it! Believe me, Satella!"
+  },
+  {
+    "id": "section/1029/line/202/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/202/msg_text",
+    "ja": "――サテラ",
+    "en": "…Satella."
+  },
+  {
+    "id": "section/1029/line/203/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/203/msg_text",
+    "ja": "どうして、私をその名前で呼ぶの？",
+    "en": "Why are you calling me that?"
+  },
+  {
+    "id": "section/1029/line/203/option/0/msg_quote",
+    "ja": "え？　だって、君の名前だろ？\n当たり前じゃないか",
+    "en": "Huh? Because that’s your name, right? Why wouldn’t I?"
+  },
+  {
+    "id": "section/1029/line/203/option/0/msg_quote_subject",
+    "ja": "驚く",
+    "en": "Be surprised"
+  },
+  {
+    "id": "section/1029/line/203/option/1/msg_quote",
+    "ja": "君が、そう名乗ってたんじゃないか",
+    "en": "That’s the name you gave me yourself."
+  },
+  {
+    "id": "section/1029/line/203/option/1/msg_quote_subject",
+    "ja": "確認する",
+    "en": "Remind her"
+  },
+  {
+    "id": "section/1029/line/204/msg_character",
+    "ja": "サテラ？",
+    "en": "Satella?"
+  },
+  {
+    "id": "section/1029/line/204/msg_text",
+    "ja": "私が……銀髪で、ハーフエルフだから？\nそんなの、いくらなんでも酷すぎる！",
+    "en": "Because I’m… a silver-haired half-elf? That’s cruel, even coming from you!"
+  },
+  {
+    "id": "section/1029/line/205/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1029/line/205/msg_text",
+    "ja": "ちゃんと話してくれたらいいのに……\nそれなのに、あなたは悪ふざけばっかり！",
+    "en": "You could just tell me what’s going on… But all you do is play these nasty jokes!"
+  },
+  {
+    "id": "section/1029/line/206/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1029/line/206/msg_text",
+    "ja": "あなたが何を考えてるのかわからない。\nでも、その徽章は大切なものなの、\n返して！",
+    "en": "I don’t know what you’re thinking. But that insignia is important to me. Give it back!"
+  },
+  {
+    "id": "section/1029/line/207/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/207/msg_text",
+    "ja": "か、返す、返すよ。\n返すけど……クソ、なんだってんだ！？",
+    "en": "I-I’ll give it back! Of course I will, but… Damn it, what’s going on?!"
+  },
+  {
+    "id": "section/1029/line/208/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/208/msg_text",
+    "ja": "俺が何を間違った？\n怒らせたってんなら謝るから……",
+    "en": "What did I do wrong? If I made you mad, I’ll apologize…"
+  },
+  {
+    "id": "section/1029/line/209/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1029/line/209/msg_text",
+    "ja": "謝るとかじゃなく、\n私はちゃんとした話を――",
+    "en": "I’m not asking you to apologize. I’m asking you to tell me—"
+  },
+  {
+    "id": "section/1029/line/210/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/1029/line/210/msg_text",
+    "ja": "――ちっ、馬鹿が！",
+    "en": "Tch. Idiot!"
+  },
+  {
+    "id": "section/1029/line/211/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/211/msg_text",
+    "ja": "兄ちゃん！　こっちだ！",
+    "en": "Big bro! This way!"
+  },
+  {
+    "id": "section/1029/line/212/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/212/msg_text",
+    "ja": "フェルト！？\nお前、なんでここに……うわっ！",
+    "en": "Felt?! What’re you doing here…? Whoa!"
+  },
+  {
+    "id": "section/1029/line/213/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/213/msg_text",
+    "ja": "まったく、ロム爺の言った通りに\nなってんじゃねーよ！",
+    "en": "Geez, it’s going exactly the way Old Man Rom said it would!"
+  },
+  {
+    "id": "section/1029/line/214/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1029/line/214/msg_text",
+    "ja": "あの子は……！",
+    "en": "That girl…!"
+  },
+  {
+    "id": "section/1029/line/215/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1029/line/215/msg_text",
+    "ja": "やっぱり泥棒の一味だったのね！\n絶対、逃がさないんだから！",
+    "en": "So you’re with the thief, after all! I’m not letting either of you get away!"
+  },
+  {
+    "id": "section/1029/line/216/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/216/msg_text",
+    "ja": "話の通じねー奴に付き合ってられっかよ！\nほら、逃げるぞ、兄ちゃん！",
+    "en": "No point talking to someone who won’t listen! Come on, big bro, run!"
+  },
+  {
+    "id": "section/1029/line/216/option/0/msg_quote",
+    "ja": "ま、待ってくれ！\n俺は泥棒なんかじゃねぇ！",
+    "en": "W-wait! I’m not a thief!"
+  },
+  {
+    "id": "section/1029/line/216/option/0/msg_quote_subject",
+    "ja": "サテラ？に言う",
+    "en": "Speak to Satella?"
+  },
+  {
+    "id": "section/1029/line/216/option/1/msg_quote",
+    "ja": "なんでお前が、\n俺を助けてくれるんだよ！？",
+    "en": "Why are you helping me?!"
+  },
+  {
+    "id": "section/1029/line/216/option/1/msg_quote_subject",
+    "ja": "フェルトに聞く",
+    "en": "Ask Felt"
+  },
+  {
+    "id": "section/1029/line/217/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/217/msg_text",
+    "ja": "諦めがわりーな。\n向こうは聞く耳持たねーよ、いくぞ！",
+    "en": "You never know when to give up, huh? She’s not listening. Let’s go!"
+  },
+  {
+    "id": "section/1029/line/218/msg_character",
+    "ja": "銀髪の少女",
+    "en": "Silver-Haired Girl"
+  },
+  {
+    "id": "section/1029/line/218/msg_text",
+    "ja": "止まりなさい。\n今度はホントに当てるわよ！",
+    "en": "Stop right there. I’ll hit you for real this time!"
+  },
+  {
+    "id": "section/1029/line/219/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/219/msg_text",
+    "ja": "うおわぁっ！？",
+    "en": "Whoa?!"
+  },
+  {
+    "id": "section/1029/line/220/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/220/msg_text",
+    "ja": "おら、さっさと逃げねーと\nボコボコにされんぞ！",
+    "en": "Come on! Run, unless you want her to beat you to a pulp!"
+  },
+  {
+    "id": "section/1029/line/221/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1029/line/221/msg_text",
+    "ja": "ち、チクショウ！\nなんでこんなことになったんだよ――っ！",
+    "en": "D-damn it! How did it come to this?!"
+  },
+  {
+    "id": "section/1029/line/270/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1029/line/270/msg_text",
+    "ja": "借りを返しにきただけだっつの！",
+    "en": "I’m just paying you back, that’s all!"
+  },
+  {
+    "id": "section/1029/line/271/msg_character",
+    "ja": "サテラ？",
+    "en": "Satella?"
+  },
+  {
+    "id": "section/1029/line/271/msg_text",
+    "ja": "変な言いがかり、つけないで！",
+    "en": "Don’t make up things about me!"
+  },
+  {
+    "id": "section/1029/line/272/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/272/msg_text",
+    "ja": "それは、すごーく助かるけど……\nでも、私、そんな風にしてもらう\n理由なんて……、",
+    "en": "That’s a huge help, but… I haven’t done anything to deserve it…"
+  },
+  {
+    "id": "section/1029/line/273/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/273/msg_text",
+    "ja": "最初から……？",
+    "en": "From the beginning…?"
+  },
+  {
+    "id": "section/1029/line/274/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/274/msg_text",
+    "ja": "私がパックを？\nあなた、どこで私を見たの？",
+    "en": "I called Puck? Where did you see me?"
+  },
+  {
+    "id": "section/1029/line/275/msg_character",
+    "ja": "サテラ",
+    "en": "Satella"
+  },
+  {
+    "id": "section/1029/line/275/msg_text",
+    "ja": "冗談？　無理な設定？\n本当に、何の話かわからないの！",
+    "en": "A joke? A setup? I really don’t know what you’re talking about!"
+  },
+  {
+    "id": "section/1029/scene/58/name",
+    "ja": "すれ違い[♪]",
+    "en": "A Misunderstanding[♪]"
+  },
+  {
+    "id": "section/1029/scene/58/route",
+    "ja": "IFルート：フェルト",
+    "en": "IF Route: Felt"
+  }
+]

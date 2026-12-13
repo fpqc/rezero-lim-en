@@ -1,0 +1,562 @@
+[
+  {
+    "id": "section/3021/line/168/msg_text",
+    "ja": "――リカードを頼るため、スバルは南側の壁\nへとやってくる。",
+    "en": "Subaru goes to the south wall to ask Ricardo for help."
+  },
+  {
+    "id": "section/3021/line/169/msg_text",
+    "ja": "――ギルモア監獄の運動場・昼",
+    "en": "—Gilmore Prison yard, daytime"
+  },
+  {
+    "id": "section/3021/line/170/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/170/msg_text",
+    "ja": "うーん、参ったな……",
+    "en": "Hmm. This is a problem…"
+  },
+  {
+    "id": "section/3021/line/171/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/171/msg_text",
+    "ja": "今日はこの辺りで作業してるって聞いたん\nだけど、いざ探すと見つからないもんだな",
+    "en": "I heard he was working around here. Funny how you can never find a guy when you’re looking for him."
+  },
+  {
+    "id": "section/3021/line/172/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3021/line/172/msg_text",
+    "ja": "オイ、そこのお前、\n何をキョロキョロしてやがる",
+    "en": "Hey, you. What are you looking around for?"
+  },
+  {
+    "id": "section/3021/line/173/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3021/line/173/msg_text",
+    "ja": "お前の担当はここじゃねえだろうが",
+    "en": "You’re not assigned here, are you?"
+  },
+  {
+    "id": "section/3021/line/174/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/174/msg_text",
+    "ja": "いや、そうなんだけどさ。\nちょっと探してる相手がいるんだよ",
+    "en": "No, but I’m looking for somebody."
+  },
+  {
+    "id": "section/3021/line/175/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/175/msg_text",
+    "ja": "リカードの奴を知らねぇか？\nたぶん、担当はここだと思うんだ",
+    "en": "Have you seen Ricardo? I think he’s assigned here."
+  },
+  {
+    "id": "section/3021/line/176/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3021/line/176/msg_text",
+    "ja": "あん？　知るか、誰だそりゃ",
+    "en": "Huh? How should I know? Who is that?"
+  },
+  {
+    "id": "section/3021/line/177/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3021/line/177/msg_text",
+    "ja": "アイツじゃねえか？\nこの前入った獣人の……",
+    "en": "Isn’t he that beastman who came in the other day…?"
+  },
+  {
+    "id": "section/3021/line/178/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/178/msg_text",
+    "ja": "そうそう、やたら声の大きいさ！",
+    "en": "Yeah, that’s him! The one with the really loud voice!"
+  },
+  {
+    "id": "section/3021/line/179/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3021/line/179/msg_text",
+    "ja": "ああ。\nあいつだったら、確か……",
+    "en": "Ah, him. I think he’s…"
+  },
+  {
+    "id": "section/3021/line/180/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3021/line/180/msg_text",
+    "ja": "なーんてな、教えるわけねえだろ",
+    "en": "Just kidding. We’re not gonna tell you a damn thing."
+  },
+  {
+    "id": "section/3021/line/181/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/181/msg_text",
+    "ja": "はぁ？\nいや、そりゃねぇだろ、意地悪するなよ",
+    "en": "Huh? Come on, don’t be a jerk about it."
+  },
+  {
+    "id": "section/3021/line/182/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3021/line/182/msg_text",
+    "ja": "意地悪だぁ？　笑わせんな！\nそもそも、なんで俺たちがお前のお手伝いを\nしてやらなきゃならねえんだ？",
+    "en": "A jerk? Don’t make me laugh! Why the hell should we help you in the first place?"
+  },
+  {
+    "id": "section/3021/line/183/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3021/line/183/msg_text",
+    "ja": "なんだこいつ、俺たちの言うことに\n文句があるみたいだぜ？",
+    "en": "What’s this? Sounds like this guy’s got a problem with what we say."
+  },
+  {
+    "id": "section/3021/line/184/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3021/line/184/msg_text",
+    "ja": "どうやら、そうみたいだな",
+    "en": "Sure sounds like he does."
+  },
+  {
+    "id": "section/3021/line/185/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/185/msg_text",
+    "ja": "待て待て、落ち着け！\nなんでそんなケンカ腰なんだよ！？",
+    "en": "Wait, wait. Calm down! Why are you so desperate to start a fight?!"
+  },
+  {
+    "id": "section/3021/line/186/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3021/line/186/msg_text",
+    "ja": "お前は、自分の置かれた立場が\nまるで理解できてねえ",
+    "en": "You don’t understand where you stand around here."
+  },
+  {
+    "id": "section/3021/line/187/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3021/line/187/msg_text",
+    "ja": "こういうのは最初が肝心だ。\n俺たちが教育してやるぜ",
+    "en": "Better learn that right from the start. We’ll teach you ourselves."
+  },
+  {
+    "id": "section/3021/line/188/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/188/msg_text",
+    "ja": "ふざけんな、\n変な言いがかりつけてんじゃねぇ！",
+    "en": "Knock it off! You’re just looking for an excuse!"
+  },
+  {
+    "id": "section/3021/line/189/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3021/line/189/msg_text",
+    "ja": "悪いな新入り。\nここじゃ、力こそが全てなんだよ",
+    "en": "Sorry, new guy. In here, strength is everything."
+  },
+  {
+    "id": "section/3021/line/190/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3021/line/190/msg_text",
+    "ja": "そういうことだ。\n自分の非力さを恨むんだな",
+    "en": "That’s right. Blame yourself for being weak."
+  },
+  {
+    "id": "section/3021/line/191/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/3021/line/191/msg_text",
+    "ja": "ほうほう、力が全てかい。\nそら、ワイもええこと聞いたなぁ",
+    "en": "Oh, aye? Strength is everything, is it? Glad to hear it."
+  },
+  {
+    "id": "section/3021/line/192/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3021/line/192/msg_text",
+    "ja": "そしたら、ワイが力ずくでどうにかしたって\n構わんっちゅうことやろ？",
+    "en": "Then you won’t mind if I sort this out by force, eh?"
+  },
+  {
+    "id": "section/3021/line/193/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3021/line/193/msg_text",
+    "ja": "げげっ、お、お前は！",
+    "en": "C-crap! It’s you!"
+  },
+  {
+    "id": "section/3021/line/194/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/194/msg_text",
+    "ja": "リカード！　きてくれたのか！\nお前、すげぇ探したんだぞ！",
+    "en": "Ricardo! You came! I’ve been looking everywhere for you!"
+  },
+  {
+    "id": "section/3021/line/195/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3021/line/195/msg_text",
+    "ja": "おう、なんや兄ちゃん\n面倒なことに巻き込まれとるようやけど",
+    "en": "Aye, lad. Looks like you’ve gotten yourself into a bit of trouble."
+  },
+  {
+    "id": "section/3021/line/196/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3021/line/196/msg_text",
+    "ja": "――手ぇ、貸したろか？",
+    "en": "Need a hand?"
+  },
+  {
+    "id": "section/3021/line/197/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3021/line/197/msg_text",
+    "ja": "クソ、気に入らねえ野郎だ。\n覚えてろ、犬っころが！",
+    "en": "Damn, I don’t like this guy. We’ll remember you, mutt!"
+  },
+  {
+    "id": "section/3021/line/198/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3021/line/198/msg_text",
+    "ja": "チッ！",
+    "en": "Tch!"
+  },
+  {
+    "id": "section/3021/line/199/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/199/msg_text",
+    "ja": "た、助かったぜ、リカード……。\nやっぱ、でかい奴は頼りになるな",
+    "en": "Y-you saved me, Ricardo… Really, it’s good to have a big guy like you around."
+  },
+  {
+    "id": "section/3021/line/200/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3021/line/200/msg_text",
+    "ja": "がははははは！\nあんくらいで頼りになる言われても\nそれほど嬉しゅうないで！",
+    "en": "Gahahahaha! If that’s all it takes for you to call me dependable, I’m not sure I should be flattered!"
+  },
+  {
+    "id": "section/3021/line/201/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3021/line/201/msg_text",
+    "ja": "にしても兄ちゃん、\nなんでこないなとこにおるんや？",
+    "en": "Anyway, lad, what are you doin’ over here?"
+  },
+  {
+    "id": "section/3021/line/202/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/202/msg_text",
+    "ja": "おっと、そうだった！\nお前を探してたんだよ",
+    "en": "Oh, right! I was looking for you."
+  },
+  {
+    "id": "section/3021/line/203/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/203/msg_text",
+    "ja": "実は、ちょっと話したいことがあってさ。\nできれば……",
+    "en": "There’s something I want to talk to you about. If you don’t mind…"
+  },
+  {
+    "id": "section/3021/line/204/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3021/line/204/msg_text",
+    "ja": "ちょい待ち、兄ちゃん",
+    "en": "Hold up, lad."
+  },
+  {
+    "id": "section/3021/line/205/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3021/line/205/msg_text",
+    "ja": "何の話かは気になるとこやけど、\nまたの機会にしといた方がよさそうや",
+    "en": "I’d like to hear it, but we’d better save it for another time."
+  },
+  {
+    "id": "section/3021/line/206/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/206/msg_text",
+    "ja": "へ？　そりゃまた、なんで……",
+    "en": "Huh? Why’s that…?"
+  },
+  {
+    "id": "section/3021/line/207/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3021/line/207/msg_text",
+    "ja": "ほれ、あれ見い。\nさっきの騒ぎで、看守が目え光らせとる",
+    "en": "Take a look. That commotion put the guards on alert."
+  },
+  {
+    "id": "section/3021/line/208/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3021/line/208/msg_text",
+    "ja": "これ以上ここにおったら、\n何言われるかわからんで？",
+    "en": "Stand here any longer and who knows what they’ll accuse us of."
+  },
+  {
+    "id": "section/3021/line/209/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/209/msg_text",
+    "ja": "うっ、それもそうか――",
+    "en": "Ugh. Fair point…"
+  },
+  {
+    "id": "section/3021/line/210/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/210/msg_text",
+    "ja": "じゃあまたにするわ。\nリカード、助けてくれてありがとな",
+    "en": "I’ll ask next time, then. Thanks for your help, Ricardo."
+  },
+  {
+    "id": "section/3021/line/211/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3021/line/211/msg_text",
+    "ja": "別にええて。\n感謝されるほどのことしてへんし",
+    "en": "Don’t worry about it. I didn’t do anythin’ worth thanking me for."
+  },
+  {
+    "id": "section/3021/line/212/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3021/line/212/msg_text",
+    "ja": "そしたら、またやな！",
+    "en": "See you around, then!"
+  },
+  {
+    "id": "section/3021/line/213/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/213/msg_text",
+    "ja": "クソ、せっかくの休憩時間だったのに\n無駄足だったか？",
+    "en": "Damn it. I finally got a break, and did I just waste it?"
+  },
+  {
+    "id": "section/3021/line/214/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/214/msg_text",
+    "ja": "――仕方ねぇ、頭を切り替えよう",
+    "en": "—Nothing I can do about it. Time to switch gears."
+  },
+  {
+    "id": "section/3021/line/215/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/215/msg_text",
+    "ja": "エミリアたちには再調査を頼んだけど、\n前回とそう状況は変わらねぇからな",
+    "en": "I asked Emilia and the others to reopen the investigation, but things haven’t changed much since last time."
+  },
+  {
+    "id": "section/3021/line/216/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/216/msg_text",
+    "ja": "俺が殺された場所……\n懲罰房送りの切っ掛けは、たぶん\n牢名主のオッサンと喧嘩したからだ",
+    "en": "I got killed in solitary… I probably got sent there because I fought with the cell boss."
+  },
+  {
+    "id": "section/3021/line/217/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/217/msg_text",
+    "ja": "まさか、あのオッサンが絡んでるのか……？",
+    "en": "Could that guy have had something to do with it…?"
+  },
+  {
+    "id": "section/3021/line/218/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/218/msg_text",
+    "ja": "いや、さすがにこの推理は早計すぎるか",
+    "en": "No, I’m getting ahead of myself again."
+  },
+  {
+    "id": "section/3021/line/219/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/219/msg_text",
+    "ja": "でも、懲罰房が俺を殺しやすい\n場所なのは間違いない……",
+    "en": "Still, there’s no doubt solitary made me an easy target…"
+  },
+  {
+    "id": "section/3021/line/220/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/220/msg_text",
+    "ja": "あのオッサンとはトラブルを起こさないに、\n越したことはねぇな……",
+    "en": "Best to stay out of trouble with that guy…"
+  },
+  {
+    "id": "section/3021/line/61304/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3021/line/61304/msg_text",
+    "ja": "――――。",
+    "en": "——."
+  },
+  {
+    "id": "section/3021/line/72214/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3021/line/72214/msg_text",
+    "ja": "――――。",
+    "en": "——."
+  },
+  {
+    "id": "section/3021/line/89552/msg_character",
+    "ja": "太った看守",
+    "en": "Heavyset Guard"
+  },
+  {
+    "id": "section/3021/line/89552/msg_text",
+    "ja": "――――",
+    "en": "——"
+  },
+  {
+    "id": "section/3021/scene/8030/name",
+    "ja": "頼れる兄貴",
+    "en": "A Reliable Big Brother"
+  },
+  {
+    "id": "section/3021/scene/8030/route",
+    "ja": "本編：リカードver.",
+    "en": "Main Story: Ricardo Version"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "ui/text.json/boss_event_arrival_ex",
+    "ja": "レアクリスタルを討伐し\n大量の勲章を手に入れよう",
+    "en": "Defeat the Rare Crystal to earn lots of medals."
+  },
+  {
+    "id": "ui/text.json/boss_event_arrival_title",
+    "ja": "レアクリスタル出現",
+    "en": "Rare Crystal Appeared"
+  },
+  {
+    "id": "ui/text.json/boss_event_bonus_card_empty",
+    "ja": "発動中のイベント特効はありません",
+    "en": "No event bonuses active."
+  },
+  {
+    "id": "ui/text.json/boss_event_boost_chara_cell_bc",
+    "ja": "特効キャラクター（獲得勲章増加）",
+    "en": "Bonus Characters (More Medals)"
+  },
+  {
+    "id": "ui/text.json/boss_event_boost_chara_cell_ex",
+    "ja": "挑戦券の入手量がアップ",
+    "en": "Earn more challenge tickets."
+  },
+  {
+    "id": "ui/text.json/boss_event_boost_chara_cell_sc",
+    "ja": "特効記憶結晶（獲得勲章増加）",
+    "en": "Bonus Memory Crystals (More Medals)"
+  },
+  {
+    "id": "ui/text.json/boss_event_boost_ex",
+    "ja": "このイベント限定の特別な効果を持つ\nキャラクターと記憶結晶です",
+    "en": "These characters and Memory Crystals have special effects exclusive to this event."
+  },
+  {
+    "id": "ui/text.json/boss_event_boost_title",
+    "ja": "イベント特効一覧",
+    "en": "Event Bonuses"
+  },
+  {
+    "id": "ui/text.json/boss_event_deck_rank",
+    "ja": "位",
+    "en": "Rank"
+  },
+  {
+    "id": "ui/text.json/boss_event_deck_title",
+    "ja": "編成確認",
+    "en": "Confirm Formation"
+  },
+  {
+    "id": "ui/text.json/boss_event_difficulty_caution",
+    "ja": "レアクリスタル出現中",
+    "en": "Rare Crystal Active"
+  },
+  {
+    "id": "ui/text.json/boss_event_difficulty_cost_title",
+    "ja": "消費",
+    "en": "Cost"
+  },
+  {
+    "id": "ui/text.json/boss_event_difficulty_info_strength",
+    "ja": "詳細",
+    "en": "Details"
+  },
+  {
+    "id": "ui/text.json/boss_event_difficulty_strength_title",
+    "ja": "敵戦力",
+    "en": "Enemy Power"
+  },
+  {
+    "id": "ui/text.json/boss_event_difficulty_titile",
+    "ja": "【上位】初級",
+    "en": "[Advanced] Beginner"
+  },
+  {
+    "id": "ui/text.json/boss_event_raning_list_cell_tab_myrank",
+    "ja": "自分の順位",
+    "en": "My Rank"
+  },
+  {
+    "id": "ui/text.json/boss_event_raning_list_cell_tab_reward",
+    "ja": "報酬一覧",
+    "en": "Rewards"
+  },
+  {
+    "id": "ui/text.json/boss_event_raning_list_cell_tab_top100",
+    "ja": "TOP100",
+    "en": "TOP 100"
+  },
+  {
+    "id": "ui/text.json/boss_event_raning_list_cell_title",
+    "ja": "編成を見る",
+    "en": "View Formation"
+  },
+  {
+    "id": "ui/text.json/boss_event_ranking_cell_player",
+    "ja": "あなたの順位",
+    "en": "Your Rank"
+  },
+  {
+    "id": "ui/text.json/boss_event_ranking_cell_title_rankout",
+    "ja": "圏外",
+    "en": "Unranked"
+  },
+  {
+    "id": "ui/text.json/boss_event_ranking_title",
+    "ja": "勲章獲得数ランキング",
+    "en": "Medal Rankings"
+  },
+  {
+    "id": "ui/text.json/boss_event_root__caution",
+    "ja": "レアクリスタル出現中",
+    "en": "Rare Crystal Active"
+  },
+  {
+    "id": "ui/text.json/boss_event_root_boost_list_size_title",
+    "ja": "イベント特効一覧",
+    "en": "Event Bonuses"
+  },
+  {
+    "id": "ui/text.json/boss_event_root_bottom_title",
+    "ja": "イベントボス挑戦券",
+    "en": "Event Boss Tickets"
+  },
+  {
+    "id": "ui/text.json/boss_event_root_close",
+    "ja": "ミッション開催期間が終了しました",
+    "en": "The mission period has ended."
+  },
+  {
+    "id": "ui/text.json/boss_event_root_event_close_title",
+    "ja": "開催期間終了",
+    "en": "Event Ended"
+  },
+  {
+    "id": "ui/text.json/boss_event_root_go_size_title",
+    "ja": "イベントへ",
+    "en": "Go to Event"
+  },
+  {
+    "id": "ui/text.json/boss_event_root_howto_size_title",
+    "ja": "遊び方",
+    "en": "How to Play"
+  },
+  {
+    "id": "ui/text.json/boss_event_root_mission_list_size_title",
+    "ja": "ミッション一覧へ",
+    "en": "View Missions"
+  },
+  {
+    "id": "ui/text.json/boss_event_root_period_title",
+    "ja": "開催期間",
+    "en": "Event Period"
+  },
+  {
+    "id": "ui/text.json/boss_event_root_ranking_num",
+    "ja": "位",
+    "en": "Rank"
+  },
+  {
+    "id": "ui/text.json/boss_event_root_ranking_size_title",
+    "ja": "獲得数ランキング",
+    "en": "Medal Rankings"
+  },
+  {
+    "id": "ui/text.json/boss_event_root_ranking_title",
+    "ja": "現在の順位",
+    "en": "Current Rank"
+  },
+  {
+    "id": "ui/text.json/boss_event_root_safe_area_title_title",
+    "ja": "イベント",
+    "en": "Event"
+  },
+  {
+    "id": "ui/text.json/boss_event_root_size_title",
+    "ja": "交換所へ",
+    "en": "Go to Exchange"
+  },
+  {
+    "id": "ui/text.json/boss_event_root_title",
+    "ja": "勲章（所持数）",
+    "en": "Medals Owned"
+  },
+  {
+    "id": "ui/text.json/boss_event_root_title_exchange",
+    "ja": "交換可能期間",
+    "en": "Exchange Period"
+  },
+  {
+    "id": "ui/text.json/boss_event_root_title_title",
+    "ja": "イベントミッション",
+    "en": "Event Missions"
+  },
+  {
+    "id": "ui/text.json/boss_event_sample",
+    "ja": "サンプル",
+    "en": "Sample"
+  },
+  {
+    "id": "ui/text.json/boss_event_today_ended",
+    "ja": "本日のレアクリスタルは討伐しました",
+    "en": "Today's Rare Crystal has been defeated."
+  },
+  {
+    "id": "ui/text.json/boss_event_total_kill_title",
+    "ja": "全ユーザーの累計討伐数",
+    "en": "Total Defeated by All Players"
+  }
+]

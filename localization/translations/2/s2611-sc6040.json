@@ -1,0 +1,602 @@
+[
+  {
+    "id": "section/2611/line/100/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2611/line/100/msg_text",
+    "ja": "は、はい。\nご案内します……",
+    "en": "Y-yes. I’ll show you the way…"
+  },
+  {
+    "id": "section/2611/line/101/msg_text",
+    "ja": "かくして、ロズワール邸襲撃事件は幕を\n閉じたのであった。",
+    "en": "And so the attack on Roswaal Manor came to an end."
+  },
+  {
+    "id": "section/2611/line/41091/msg_character",
+    "ja": "おさげの女の子",
+    "en": "Girl with Braids"
+  },
+  {
+    "id": "section/2611/line/41091/msg_text",
+    "ja": "…………",
+    "en": "…………"
+  },
+  {
+    "id": "section/2611/line/44/msg_text",
+    "ja": "――アーラム村に到着したスバルとラインハ\nルト。ラインハルトは抱えていたスバルを下\nろし、村に隣接する森に到着し……",
+    "en": "At Arlam Village, Reinhard sets Subaru down. They reach the forest just outside…"
+  },
+  {
+    "id": "section/2611/line/45/msg_text",
+    "ja": "――森の中・昼",
+    "en": "—In the forest, daytime"
+  },
+  {
+    "id": "section/2611/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/46/msg_text",
+    "ja": "あ、あの子は……村の……！\nおい、こんなところでなにやってんだ？",
+    "en": "Th-that girl’s from the village…! Hey, what are you doing out here?"
+  },
+  {
+    "id": "section/2611/line/47/msg_character",
+    "ja": "おさげの女の子",
+    "en": "Girl with Braids"
+  },
+  {
+    "id": "section/2611/line/47/msg_text",
+    "ja": "え？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/2611/line/48/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/48/msg_text",
+    "ja": "それは魔獣除けの結界だ。\nイタズラしてはいけないよ",
+    "en": "That barrier keeps the mabeasts out. You mustn’t tamper with it."
+  },
+  {
+    "id": "section/2611/line/49/msg_character",
+    "ja": "おさげの女の子",
+    "en": "Girl with Braids"
+  },
+  {
+    "id": "section/2611/line/49/msg_text",
+    "ja": "――！？　ひぃいっ！",
+    "en": "—?! Eeek!"
+  },
+  {
+    "id": "section/2611/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/50/msg_text",
+    "ja": "無茶苦茶怯えながら、逃げていったな……",
+    "en": "She ran off absolutely terrified…"
+  },
+  {
+    "id": "section/2611/line/51/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/51/msg_text",
+    "ja": "…………。\n怖がらせてしまったみたいだね……",
+    "en": "………… I seem to have frightened her…"
+  },
+  {
+    "id": "section/2611/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/52/msg_text",
+    "ja": "ま、イタズラしようとしてるところに、\n大の男二人から声かけられりゃ、\nびびるのは当たり前か",
+    "en": "Well, if two grown men catch you getting into mischief and call out to you, of course you’re going to be scared."
+  },
+  {
+    "id": "section/2611/line/53/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/53/msg_text",
+    "ja": "そうかもしれないね……ときにスバル、\n僕の後ろに下がっていてもらえるかい？",
+    "en": "Perhaps you’re right… By the way, Subaru, could you get behind me?"
+  },
+  {
+    "id": "section/2611/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/54/msg_text",
+    "ja": "え、なんで……？",
+    "en": "Huh? Why…?"
+  },
+  {
+    "id": "section/2611/line/55/msg_character",
+    "ja": "犬の魔獣",
+    "en": "Dog Mabeast"
+  },
+  {
+    "id": "section/2611/line/55/msg_text",
+    "ja": "グルルルル……",
+    "en": "Grrrrrr…"
+  },
+  {
+    "id": "section/2611/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/56/msg_text",
+    "ja": "うげ……見るからにまともじゃなさそうな\n敵意むき出しの犬っころ……！",
+    "en": "Ugh… Those dogs look seriously wrong, and they’re not even trying to hide how much they want a piece of us!"
+  },
+  {
+    "id": "section/2611/line/57/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/57/msg_text",
+    "ja": "犬の魔獣……ウルガルムだ",
+    "en": "Dog mabeasts… Wolgarms."
+  },
+  {
+    "id": "section/2611/line/58/msg_character",
+    "ja": "ウルガルム",
+    "en": "Wolgarm"
+  },
+  {
+    "id": "section/2611/line/58/msg_text",
+    "ja": "ウウウウ……",
+    "en": "Rrrrrrr…"
+  },
+  {
+    "id": "section/2611/line/59/msg_character",
+    "ja": "ウルガルム",
+    "en": "Wolgarm"
+  },
+  {
+    "id": "section/2611/line/59/msg_text",
+    "ja": "ルルルルウ……！",
+    "en": "Grrrrrr…!"
+  },
+  {
+    "id": "section/2611/line/60/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/60/msg_text",
+    "ja": "ずいぶんたくさんいたんだね。\nスバル、君のおかげで気づけてよかった",
+    "en": "There are quite a few of them. I’m glad you brought this to my attention, Subaru."
+  },
+  {
+    "id": "section/2611/line/60/option/0/msg_quote",
+    "ja": "感謝してる場合か！\n完全に囲まれてるぞ！？",
+    "en": "Is this the time to thank me? We’re completely surrounded!"
+  },
+  {
+    "id": "section/2611/line/60/option/0/msg_quote_subject",
+    "ja": "焦る",
+    "en": "Panic"
+  },
+  {
+    "id": "section/2611/line/60/option/1/msg_quote",
+    "ja": "つーわけで、俺の役目はここまでだ！\nラインハルト、頼むぜ",
+    "en": "And that’s where my part ends! It’s all yours, Reinhard."
+  },
+  {
+    "id": "section/2611/line/60/option/1/msg_quote_subject",
+    "ja": "頼る",
+    "en": "Trust Reinhard"
+  },
+  {
+    "id": "section/2611/line/61/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/61/msg_text",
+    "ja": "心配はいらないよ。\n害獣駆除も僕の職分の一つだ",
+    "en": "Don’t worry. Dealing with dangerous beasts is part of my job."
+  },
+  {
+    "id": "section/2611/line/62/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/62/msg_text",
+    "ja": "これで、お相手しよう",
+    "en": "I’ll face them with this."
+  },
+  {
+    "id": "section/2611/line/63/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/63/msg_text",
+    "ja": "もちろんだ。\nこのために僕はここにきたんだからね",
+    "en": "Of course. It’s what I came here for."
+  },
+  {
+    "id": "section/2611/line/64/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/64/msg_text",
+    "ja": "これで、お相手しよう",
+    "en": "I’ll face them with this."
+  },
+  {
+    "id": "section/2611/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/65/msg_text",
+    "ja": "――！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/2611/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/66/msg_text",
+    "ja": "そ、そうか……！\nその木の枝をぶん投げて、犬の本能に\n訴えかけて注意を引く作戦だな！",
+    "en": "I-I get it! You’re going to throw that stick and distract them by playing to their instincts!"
+  },
+  {
+    "id": "section/2611/line/67/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/67/msg_text",
+    "ja": "スバルは面白いことを\n考えつくんだね",
+    "en": "You certainly come up with some interesting ideas, Subaru."
+  },
+  {
+    "id": "section/2611/line/68/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/68/msg_text",
+    "ja": "これは、こう使おうと思ったんだ――",
+    "en": "I was planning to use it like this—"
+  },
+  {
+    "id": "section/2611/line/69/msg_character",
+    "ja": "ウルガルムたち",
+    "en": "Wolgarms"
+  },
+  {
+    "id": "section/2611/line/69/msg_text",
+    "ja": "アオーーーーンッ！",
+    "en": "Awooooo!"
+  },
+  {
+    "id": "section/2611/line/70/msg_text",
+    "ja": "剣聖の生み出す一閃は光の渦を生み出し、\nスバルたちを取り囲んでいた魔獣たちを\n跡形もなく一掃した。",
+    "en": "The Sword Saint’s single stroke raised a vortex of light and swept away every mabeast surrounding them without a trace."
+  },
+  {
+    "id": "section/2611/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/71/msg_text",
+    "ja": "いや、お前ほどじゃねぇよ……",
+    "en": "My ideas have nothing on yours…"
+  },
+  {
+    "id": "section/2611/line/72/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/72/msg_text",
+    "ja": "本来とは違う使い方をさせてしまったね。\nごめんよ……",
+    "en": "I made you do something you were never meant to do. I’m sorry…"
+  },
+  {
+    "id": "section/2611/line/73/msg_text",
+    "ja": "ラインハルトが武器として使った木の枝が\n粉々に砕けて土に帰っていく。",
+    "en": "The branch Reinhard had used as a weapon shattered to dust and fell back to the earth."
+  },
+  {
+    "id": "section/2611/line/74/msg_text",
+    "ja": "申し訳なさそうに佇む剣聖を慰めるように、\n木々に宿る微精霊たちが明滅した……ような\n錯覚を、スバルは覚えた。",
+    "en": "The lesser spirits in the trees seemed to flicker as if to console the apologetic Sword Saint. Or perhaps Subaru only imagined it."
+  },
+  {
+    "id": "section/2611/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/75/msg_text",
+    "ja": "やべぇ、どっから突っこめばいいんだか、\nちょっと俺にもわかんねぇや……",
+    "en": "Wow. I don’t even know where to begin with all of that…"
+  },
+  {
+    "id": "section/2611/line/76/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/76/msg_text",
+    "ja": "スバル、ひとまず、\nこれで大丈夫だと思うけど",
+    "en": "I think we’re safe for now, Subaru."
+  },
+  {
+    "id": "section/2611/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/77/msg_text",
+    "ja": "ラインハルトが言うからには、\nそうなんだろうな……",
+    "en": "If you say so, Reinhard, I’m sure we are…"
+  },
+  {
+    "id": "section/2611/line/78/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2611/line/78/msg_text",
+    "ja": "はぁ、はぁ、はぁ……",
+    "en": "Hah, hah, hah…"
+  },
+  {
+    "id": "section/2611/line/79/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2611/line/79/msg_text",
+    "ja": "こ、これは……？\n一体、ここで何があったんですか？",
+    "en": "Wh-what…? What in the world happened here?"
+  },
+  {
+    "id": "section/2611/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/80/msg_text",
+    "ja": "ああ、えっと……\nなんて説明したもんかな……",
+    "en": "Ah, well… How do I explain this…"
+  },
+  {
+    "id": "section/2611/line/81/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2611/line/81/msg_text",
+    "ja": "魔獣の気配が大量に現れたと\n思ったら、消えました……これは、\nお客様たちが？",
+    "en": "A great many mabeasts appeared, and then I couldn’t sense them anymore… Was that your doing, sir?"
+  },
+  {
+    "id": "section/2611/line/82/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/82/msg_text",
+    "ja": "スバルが村の危険を知らせてくれて、\n僕がそのためにここにきたんだ",
+    "en": "Subaru told me the village was in danger. That’s what brought me here."
+  },
+  {
+    "id": "section/2611/line/83/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2611/line/83/msg_text",
+    "ja": "あ……燃える赤い髪に、空色の瞳……。\n加えて鞘に龍爪の刻まれた騎士剣……！",
+    "en": "Oh… Fiery red hair, sky-blue eyes… And a knight’s sword with dragon claws carved into the scabbard…!"
+  },
+  {
+    "id": "section/2611/line/84/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2611/line/84/msg_text",
+    "ja": "もしかして……剣聖ラインハルト様？",
+    "en": "Could you be… Lord Reinhard, the Sword Saint?"
+  },
+  {
+    "id": "section/2611/line/84271/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/84271/msg_text",
+    "ja": "…………。",
+    "en": "…………."
+  },
+  {
+    "id": "section/2611/line/85/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2611/line/85/msg_text",
+    "ja": "さ、先ほどは突然のこととはいえ、\n大変失礼いたしました",
+    "en": "I-I’m terribly sorry for my earlier behavior, sudden as it all was."
+  },
+  {
+    "id": "section/2611/line/86/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/86/msg_text",
+    "ja": "いいえ、僕のほうこそ、\n婦女子を投げ飛ばすなんて\n無作法を働いてしまった",
+    "en": "Please don’t be. I was the one who acted improperly by throwing a young lady aside."
+  },
+  {
+    "id": "section/2611/line/87/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/87/msg_text",
+    "ja": "それに僕はこの通り、\nどこもケガをしてないし、\n村を守れて満足もしている",
+    "en": "As you can see, I’m unhurt, and I’m happy to have been able to protect the village."
+  },
+  {
+    "id": "section/2611/line/88/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2611/line/88/msg_text",
+    "ja": "ま、魔獣を駆除していただいたことには\n感謝しております",
+    "en": "W-we’re grateful that you dealt with the mabeasts."
+  },
+  {
+    "id": "section/2611/line/89/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2611/line/89/msg_text",
+    "ja": "ですが……いったい当家に\nどのようなご用件でしょうか？",
+    "en": "But… what business could have brought you to our household?"
+  },
+  {
+    "id": "section/2611/line/90/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/90/msg_text",
+    "ja": "そんなに構えずとも、戦うつもりはないよ",
+    "en": "No need to be on your guard. I’m not here to fight."
+  },
+  {
+    "id": "section/2611/line/91/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/91/msg_text",
+    "ja": "ああ、強いて望みを口にするなら――\n僕の親友であるスバルの話を\n聞いてあげてくれないかな",
+    "en": "If I were to ask for one thing, it would be for you to hear out my dear friend Subaru."
+  },
+  {
+    "id": "section/2611/line/92/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/92/msg_text",
+    "ja": "スバルが僕に知らせてくれなかったら、\nきっと村は危険にさらされていた",
+    "en": "If he hadn’t told me what was going on, the village would surely have been in danger."
+  },
+  {
+    "id": "section/2611/line/93/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2611/line/93/msg_text",
+    "ja": "そ、そうなんですか？",
+    "en": "I-is that so?"
+  },
+  {
+    "id": "section/2611/line/94/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/94/msg_text",
+    "ja": "ん……た、たぶん……",
+    "en": "Uh… p-probably…"
+  },
+  {
+    "id": "section/2611/line/95/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/95/msg_text",
+    "ja": "僕の用事は済んだようだね",
+    "en": "It looks like my work here is done."
+  },
+  {
+    "id": "section/2611/line/96/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/96/msg_text",
+    "ja": "それじゃあ、スバル。僕は王都に戻るよ。\nエミリア様にもよろしく",
+    "en": "Well then, Subaru, I’ll head back to the Royal Capital. Give Lady Emilia my regards."
+  },
+  {
+    "id": "section/2611/line/97/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/97/msg_text",
+    "ja": "立ち去るときまで超絶爽やかだな……",
+    "en": "Even his exit is impossibly cool…"
+  },
+  {
+    "id": "section/2611/line/98/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2611/line/98/msg_text",
+    "ja": "あの、詳しいお話を聞かせてもらっても\nよろしいですか？",
+    "en": "Um, would you mind telling me the whole story?"
+  },
+  {
+    "id": "section/2611/line/99/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/99/msg_text",
+    "ja": "あ、ああ、そうだよな。\nじ、じゃあ、屋敷へいってもいいかな？",
+    "en": "Ah, right, of course. W-would it be all right if I went to the manor, then?"
+  },
+  {
+    "id": "section/2611/scene/6040/name",
+    "ja": "解決[♪]",
+    "en": "Case Closed[♪]"
+  },
+  {
+    "id": "section/2611/scene/6040/route",
+    "ja": "IFルート：ラインハルト",
+    "en": "IF Route: Reinhard"
+  }
+]

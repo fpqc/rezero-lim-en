@@ -1,0 +1,912 @@
+[
+  {
+    "id": "section/8311/line/1/msg_text",
+    "ja": "――ロボス高地の英雄タルコ。これは、彼が\n『犬鬼』と呼ばれるようになるまでの物語。",
+    "en": "Tarco was the hero of the Lobos Highlands. This is the story of how he came to be known as the Dog Devil."
+  },
+  {
+    "id": "section/8311/line/10/msg_text",
+    "ja": "ただひたすらに刃を振るい、奮闘するうちに\n傷付き、いつの間にか仲間とはぐれていた。\n敵に囲まれ、退路はない。",
+    "en": "He kept swinging until he was wounded and lost sight of his comrades. The enemy had him surrounded, with no way out."
+  },
+  {
+    "id": "section/8311/line/11/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/11/msg_text",
+    "ja": "――やぁッ！",
+    "en": "Hyaah!"
+  },
+  {
+    "id": "section/8311/line/12/msg_character",
+    "ja": "獣人の兵士",
+    "en": "Beastman Soldier"
+  },
+  {
+    "id": "section/8311/line/12/msg_text",
+    "ja": "――こいつ、まだやるか！",
+    "en": "He's still fighting?!"
+  },
+  {
+    "id": "section/8311/line/13/msg_character",
+    "ja": "別の獣人兵士",
+    "en": "Another Beastman Soldier"
+  },
+  {
+    "id": "section/8311/line/13/msg_text",
+    "ja": "構うな！　こっちは数で勝ってるんだ！\n距離をとって、相手を消耗させろ！",
+    "en": "So what? We've got the numbers! Keep your distance and wear him down!"
+  },
+  {
+    "id": "section/8311/line/14/msg_text",
+    "ja": "元来、喧嘩は好きではなかった。\n大概の人がそうであるように、誰かを殴る\nより、歌をうたっている方が気分がいい。",
+    "en": "He'd never cared for fighting. Like most people, he felt better singing a song than punching someone."
+  },
+  {
+    "id": "section/8311/line/15/msg_text",
+    "ja": "それでも強くなろうと思ったのは、亜人の\n父が母と妹のエシルに暴力を振るうからだ。\n二人を守るために体を鍛えた。",
+    "en": "But his demi-human father beat his mother and his little sister, Eshir. He trained so he could be strong enough to protect them."
+  },
+  {
+    "id": "section/8311/line/16/msg_character",
+    "ja": "獣人の兵士",
+    "en": "Beastman Soldier"
+  },
+  {
+    "id": "section/8311/line/16/msg_text",
+    "ja": "おらぁっ！",
+    "en": "Take that!"
+  },
+  {
+    "id": "section/8311/line/17/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/17/msg_text",
+    "ja": "――くっ！？",
+    "en": "Ghh?!"
+  },
+  {
+    "id": "section/8311/line/18/msg_character",
+    "ja": "別の獣人兵士",
+    "en": "Another Beastman Soldier"
+  },
+  {
+    "id": "section/8311/line/18/msg_text",
+    "ja": "どうした、足がふらついてるぞ！\nそうやって人間に尻尾振ったのか！？",
+    "en": "What's wrong? Your legs are shaking! Is that how you wagged your tail for the humans?!"
+  },
+  {
+    "id": "section/8311/line/19/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/19/msg_text",
+    "ja": "――がぁぅっ！",
+    "en": "Agh!"
+  },
+  {
+    "id": "section/8311/line/2/msg_text",
+    "ja": "――シャベル平原・昼",
+    "en": "Shabel Plains, daytime."
+  },
+  {
+    "id": "section/8311/line/20/msg_text",
+    "ja": "いよいよ体力の限界が訪れ、\nその場に膝をつく。腕は痺れ、もはや\n剣を持っていることもできなくなった。",
+    "en": "His strength finally gave out and he dropped to his knees. His arms had gone numb. He couldn't even hold his sword."
+  },
+  {
+    "id": "section/8311/line/21/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/21/msg_text",
+    "ja": "ここ、までか――",
+    "en": "So this is it…"
+  },
+  {
+    "id": "section/8311/line/22/msg_text",
+    "ja": "『死』の一文字を明確に意識し、覚悟する。\nもはやこの状況を覆す手立ては――。",
+    "en": "Death came into sharp focus, and he braced himself for it. There was no way out of this now…"
+  },
+  {
+    "id": "section/8311/line/23/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/8311/line/23/msg_text",
+    "ja": "――戦場に出たなら、剣を手放すな！",
+    "en": "Never let go of your sword on a battlefield!"
+  },
+  {
+    "id": "section/8311/line/24/msg_character",
+    "ja": "獣人の兵士",
+    "en": "Beastman Soldier"
+  },
+  {
+    "id": "section/8311/line/24/msg_text",
+    "ja": "――え？",
+    "en": "Huh?"
+  },
+  {
+    "id": "section/8311/line/25/msg_text",
+    "ja": "風が吹き抜けた。",
+    "en": "A gust swept past."
+  },
+  {
+    "id": "section/8311/line/26/msg_text",
+    "ja": "今まさに、タルコに斬りかからんとしていた\n二人の獣人兵士が目の前で真っ二つになる。",
+    "en": "The two beastman soldiers about to cut Tarco down were split in two before his eyes."
+  },
+  {
+    "id": "section/8311/line/27/msg_character",
+    "ja": "王国軍騎士",
+    "en": "Royal Army Knight"
+  },
+  {
+    "id": "section/8311/line/27/msg_text",
+    "ja": "――後ろから悪いな",
+    "en": "Sorry for coming at you from behind."
+  },
+  {
+    "id": "section/8311/line/28/msg_character",
+    "ja": "王国軍騎士",
+    "en": "Royal Army Knight"
+  },
+  {
+    "id": "section/8311/line/28/msg_text",
+    "ja": "まあ、五人がかりで一人をいたぶるような\n下衆どもには関係ないだろう――",
+    "en": "Though I doubt scum who gang up five to one care much about that."
+  },
+  {
+    "id": "section/8311/line/29/msg_character",
+    "ja": "別の獣人兵士",
+    "en": "Another Beastman Soldier"
+  },
+  {
+    "id": "section/8311/line/29/msg_text",
+    "ja": "なっ！？　お、お前は、\n『剣鬼』ヴィルヘ――",
+    "en": "Wha—?! You're the Sword Devil! Wilhe—"
+  },
+  {
+    "id": "section/8311/line/3/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/3/msg_text",
+    "ja": "はぁ、はぁ、はぁ……",
+    "en": "Hah, hah, hah…"
+  },
+  {
+    "id": "section/8311/line/30/msg_character",
+    "ja": "王国軍騎士",
+    "en": "Royal Army Knight"
+  },
+  {
+    "id": "section/8311/line/30/msg_text",
+    "ja": "――しぃっ！！",
+    "en": "Hss!"
+  },
+  {
+    "id": "section/8311/line/31/msg_text",
+    "ja": "残った三人の敵を一刀のうちに\n両断する業前にタルコは瞠目する。",
+    "en": "Tarco stared as the knight cut the remaining three in half with a single stroke."
+  },
+  {
+    "id": "section/8311/line/32/msg_text",
+    "ja": "なんと、美しく、苛烈で、雄々しい――。",
+    "en": "What beauty. What ferocity. What valor."
+  },
+  {
+    "id": "section/8311/line/33/msg_character",
+    "ja": "王国軍騎士",
+    "en": "Royal Army Knight"
+  },
+  {
+    "id": "section/8311/line/33/msg_text",
+    "ja": "―― ！！",
+    "en": "Hngh!"
+  },
+  {
+    "id": "section/8311/line/34/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/34/msg_text",
+    "ja": "―――",
+    "en": "…"
+  },
+  {
+    "id": "section/8311/line/35/msg_character",
+    "ja": "王国軍騎士",
+    "en": "Royal Army Knight"
+  },
+  {
+    "id": "section/8311/line/35/msg_text",
+    "ja": "―――",
+    "en": "…"
+  },
+  {
+    "id": "section/8311/line/36/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/36/msg_text",
+    "ja": "――待ってくれ！",
+    "en": "Wait!"
+  },
+  {
+    "id": "section/8311/line/37/msg_text",
+    "ja": "何も言わず立ち去ろうとする王国軍兵士を\nタルコは呼び止めた。",
+    "en": "The Royal Army soldier was leaving without a word. Tarco called after him."
+  },
+  {
+    "id": "section/8311/line/38/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/38/msg_text",
+    "ja": "助かった。名前を――",
+    "en": "You saved me. What's your name?"
+  },
+  {
+    "id": "section/8311/line/39/msg_character",
+    "ja": "王国軍騎士",
+    "en": "Royal Army Knight"
+  },
+  {
+    "id": "section/8311/line/39/msg_text",
+    "ja": "―――",
+    "en": "…"
+  },
+  {
+    "id": "section/8311/line/4/msg_character",
+    "ja": "獣人の兵士",
+    "en": "Beastman Soldier"
+  },
+  {
+    "id": "section/8311/line/4/msg_text",
+    "ja": "へへへ、手負いか。ここまでだな",
+    "en": "Heh heh. You're hurt. This is the end of the road."
+  },
+  {
+    "id": "section/8311/line/40/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/40/msg_text",
+    "ja": "ヴィルヘ――で、いいのか",
+    "en": "Is Wilhe… enough to go on?"
+  },
+  {
+    "id": "section/8311/line/41/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/41/msg_text",
+    "ja": "――――ヴィルヘルムだ。\nヴィルヘルム・トリアス",
+    "en": "…Wilhelm. Wilhelm Trias."
+  },
+  {
+    "id": "section/8311/line/41348/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/41348/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/8311/line/41827/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/41827/msg_text",
+    "ja": "――？",
+    "en": "…?"
+  },
+  {
+    "id": "section/8311/line/42/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/42/msg_text",
+    "ja": "ヴィルヘルムか……とにかく、感謝する。\n仲間とはぐれてしまった。\n王国軍の本隊は――",
+    "en": "Wilhelm… well, thank you. I got separated from my company. Where's the main force?"
+  },
+  {
+    "id": "section/8311/line/43/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/43/msg_text",
+    "ja": "王国軍の本隊はかなり後ろだ。\n今ここから合流するのはかえって危険だぞ",
+    "en": "Well behind us. Trying to get back to them from here will only put you in more danger."
+  },
+  {
+    "id": "section/8311/line/44/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/44/msg_text",
+    "ja": "なんで、そんな場所にあんたは――",
+    "en": "Then why are you all the way out here?"
+  },
+  {
+    "id": "section/8311/line/45/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/45/msg_text",
+    "ja": "――生きるためだ",
+    "en": "To live."
+  },
+  {
+    "id": "section/8311/line/46/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/46/msg_text",
+    "ja": "斬り合いの中でしか、\n命の奪い合いの中でしか、生きられない",
+    "en": "I'm only alive when blades are crossed. When it's my life or theirs."
+  },
+  {
+    "id": "section/8311/line/47/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/47/msg_text",
+    "ja": "お前こそ、逃げ腰の奴が、\nどうしてこんな敵陣深くまで斬り込んでる",
+    "en": "What about you? You've got one foot out the door. How did you cut this deep into enemy lines?"
+  },
+  {
+    "id": "section/8311/line/48/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/48/msg_text",
+    "ja": "それは、とにかく、\nがむしゃらに生き延びようとして――",
+    "en": "I was just trying to stay alive as best I could…"
+  },
+  {
+    "id": "section/8311/line/49/msg_character",
+    "ja": "獣人の兵士",
+    "en": "Beastman Soldier"
+  },
+  {
+    "id": "section/8311/line/49/msg_text",
+    "ja": "おおおおっ！",
+    "en": "Raaagh!"
+  },
+  {
+    "id": "section/8311/line/5/msg_character",
+    "ja": "獣人の兵士",
+    "en": "Beastman Soldier"
+  },
+  {
+    "id": "section/8311/line/5/msg_text",
+    "ja": "亜人の血を引きながら\n人間に与する裏切り者が、\nいったいいくらもらったんだ！？",
+    "en": "You've got demi-human blood, yet you sold us out to the humans. How much did they pay you, traitor?!"
+  },
+  {
+    "id": "section/8311/line/50/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/50/msg_text",
+    "ja": "――ッ！？\nはぁぁっ！",
+    "en": "—?! Hyaaah!"
+  },
+  {
+    "id": "section/8311/line/51/msg_text",
+    "ja": "突如、タルコを背後から槍で貫かんとした\n亜人連合の兵士。タルコは一撃目で槍の\n穂先を断ち、返す刀で両腕を斬り飛ばす。",
+    "en": "A Demi-Human Alliance soldier lunged at him from behind. Tarco cut the spearhead off, then took both his arms on the backswing."
+  },
+  {
+    "id": "section/8311/line/52/msg_character",
+    "ja": "獣人の兵士",
+    "en": "Beastman Soldier"
+  },
+  {
+    "id": "section/8311/line/52/msg_text",
+    "ja": "――あがぁっ！？",
+    "en": "Aaagh?!"
+  },
+  {
+    "id": "section/8311/line/53/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/53/msg_text",
+    "ja": "一人でここまでくるだけの腕はあるようだな。",
+    "en": "I see you've got the skill to make it this far alone."
+  },
+  {
+    "id": "section/8311/line/54/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/54/msg_text",
+    "ja": "あんたほどじゃないさ……",
+    "en": "I'm nowhere near as good as you…"
+  },
+  {
+    "id": "section/8311/line/55/msg_text",
+    "ja": "両腕を斬られた敵兵のとどめは、タルコが\n躊躇っているうちにヴィルヘルムが刺した。",
+    "en": "Tarco hesitated. Wilhelm finished off the soldier whose arms he'd severed."
+  },
+  {
+    "id": "section/8311/line/56/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/56/msg_text",
+    "ja": "――当然だ",
+    "en": "Of course you aren't."
+  },
+  {
+    "id": "section/8311/line/57/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/57/msg_text",
+    "ja": "お前の中には、迷いがある。\n俺の中には、それがない",
+    "en": "You have doubts. I don't."
+  },
+  {
+    "id": "section/8311/line/58/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/58/msg_text",
+    "ja": "――ッ！？\n迷わないでいられるのは、\nあんたがただの人間だからだ",
+    "en": "—! It's easy for you to be sure of yourself. You're just a human."
+  },
+  {
+    "id": "section/8311/line/59/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/59/msg_text",
+    "ja": "そうかもな",
+    "en": "Maybe so."
+  },
+  {
+    "id": "section/8311/line/6/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/6/msg_text",
+    "ja": "ッ！！",
+    "en": "Ngh!"
+  },
+  {
+    "id": "section/8311/line/60/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/60/msg_text",
+    "ja": "お前の事情は知らない。確かに、\n一瞬仲間割れをしているのかと思って、\n助けに入るのが遅れた",
+    "en": "I don't know your circumstances. For a moment I thought you were fighting your own men. That's why I took so long to step in."
+  },
+  {
+    "id": "section/8311/line/61/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/61/msg_text",
+    "ja": "だが、その図体の大きさも\n俺にはないものだ。\n純粋な筋力ならば、お前の方が上だろう",
+    "en": "But I don't have your build, either. In terms of raw strength, you probably have the upper hand."
+  },
+  {
+    "id": "section/8311/line/62/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/62/msg_text",
+    "ja": "俺の体では一本の剣を扱うのが\n精一杯だが、お前なら\n両手に剣を持っても扱いきれるはずだ",
+    "en": "With my build, one sword is all I can manage. You could probably handle a sword in each hand."
+  },
+  {
+    "id": "section/8311/line/63/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/63/msg_text",
+    "ja": "強くなればいい。ごちゃごちゃぬかす奴は\n全員黙らせられるくらいに――",
+    "en": "Get stronger. Strong enough to shut up anyone who has something to say about you."
+  },
+  {
+    "id": "section/8311/line/64/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/64/msg_text",
+    "ja": "――もしかして、励まそうとしているのか？",
+    "en": "Are you… trying to encourage me?"
+  },
+  {
+    "id": "section/8311/line/65/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/65/msg_text",
+    "ja": "――俺には、剣の振り方しかわからない。\nそれだけだ",
+    "en": "All I know is how to swing a sword. That's it."
+  },
+  {
+    "id": "section/8311/line/66/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/66/msg_text",
+    "ja": "血とか種族とか、\n毛だの牙だのなど、くだらない",
+    "en": "Blood, race, fur, fangs… it's all nonsense."
+  },
+  {
+    "id": "section/8311/line/67/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/67/msg_text",
+    "ja": "――俺は、ただ一本の剣でありたい",
+    "en": "All I want is to be a single sword."
+  },
+  {
+    "id": "section/8311/line/68/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/68/msg_text",
+    "ja": "ああ――",
+    "en": "Ah…"
+  },
+  {
+    "id": "section/8311/line/69/msg_text",
+    "ja": "タルコは、わかった気がした。\n先のヴィルヘルムの一刀が、\nどうしてあんなにも鮮烈に映ったのか。",
+    "en": "Tarco thought he understood now why the sword stroke he'd seen earlier had struck him so vividly."
+  },
+  {
+    "id": "section/8311/line/7/msg_text",
+    "ja": "それは、彼にとっての初陣の日だった。",
+    "en": "It was his first day on a battlefield."
+  },
+  {
+    "id": "section/8311/line/70/msg_character",
+    "ja": "獣人の兵士たち",
+    "en": "Beastman Soldiers"
+  },
+  {
+    "id": "section/8311/line/70/msg_text",
+    "ja": "いたぞ！　敵だ！",
+    "en": "There they are! The enemy!"
+  },
+  {
+    "id": "section/8311/line/71/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/71/msg_text",
+    "ja": "――無駄話をしすぎたな",
+    "en": "We've wasted enough time talking."
+  },
+  {
+    "id": "section/8311/line/72/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/72/msg_text",
+    "ja": "――背中は、任せてくれ",
+    "en": "Leave your back to me."
+  },
+  {
+    "id": "section/8311/line/73/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/73/msg_text",
+    "ja": "ついてこれるか？",
+    "en": "Can you keep up?"
+  },
+  {
+    "id": "section/8311/line/73488/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/73488/msg_text",
+    "ja": "――ッ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/8311/line/74/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/74/msg_text",
+    "ja": "ついていくさ",
+    "en": "I can."
+  },
+  {
+    "id": "section/8311/line/75/msg_character",
+    "ja": "ヴィルヘルム",
+    "en": "Wilhelm"
+  },
+  {
+    "id": "section/8311/line/75/msg_text",
+    "ja": "名前を、聞いてなかったな",
+    "en": "I never asked your name."
+  },
+  {
+    "id": "section/8311/line/76/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/76/msg_text",
+    "ja": "――タルコだ。タルコ・ウルラート",
+    "en": "Tarco. Tarco Urlaat."
+  },
+  {
+    "id": "section/8311/line/77/msg_text",
+    "ja": "シャベル平原の戦いは、\n王国軍の快勝に終わる。",
+    "en": "The Battle of Shabel Plains ended in a decisive victory for the Royal Army."
+  },
+  {
+    "id": "section/8311/line/77364/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/77364/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/8311/line/78/msg_text",
+    "ja": "この日の戦いに関しては、王国軍本隊から\n突出して敵陣を切り崩した二人の剣士に\nついて語る、亜人連合兵士の証言が多い。",
+    "en": "Many Demi-Human Alliance soldiers told of two swordsmen who struck out ahead of the main Royal Army force and tore through their lines."
+  },
+  {
+    "id": "section/8311/line/79/msg_text",
+    "ja": "しかし、公式には認められていない。\nマダラ中隊のタルコの名が\n王国軍の文書に記載されることはなかった。",
+    "en": "Their accounts received no official recognition. Tarco of Madara Company never appeared in the Royal Army's records."
+  },
+  {
+    "id": "section/8311/line/8/msg_text",
+    "ja": "ライプ・バーリエルによって組織された\n非公式の部隊――マダラ中隊。",
+    "en": "Madara Company was an unofficial unit formed by Leip Barielle."
+  },
+  {
+    "id": "section/8311/line/80/msg_text",
+    "ja": "ただ、わずかなやり取りを交わした\n二人の剣士の心に、\n強烈な印象を残すのみである――。",
+    "en": "The two swordsmen had shared only a few words. But each had left a lasting impression on the other."
+  },
+  {
+    "id": "section/8311/line/81/msg_text",
+    "ja": "この日を境に、\nタルコは剣に打ち込むようになる。",
+    "en": "From that day on, Tarco devoted himself to the sword."
+  },
+  {
+    "id": "section/8311/line/82/msg_text",
+    "ja": "恵まれた体格を利用して両手に長剣を持ち、\n適性のあった風魔法をも習得して、\n剣技の素早さをさらに磨き上げた。",
+    "en": "He put his imposing stature to use wielding two longswords. He learned wind magic, which came naturally to him, and sharpened the speed of his swordplay."
+  },
+  {
+    "id": "section/8311/line/83/msg_text",
+    "ja": "――ただ、一本の剣のように。",
+    "en": "Just like a single sword."
+  },
+  {
+    "id": "section/8311/line/84/msg_text",
+    "ja": "あの日ヴィルヘルムと名乗った騎士の言葉の\n潔さ、単純さ、明瞭さに焦がれた。",
+    "en": "He longed for the clarity, simplicity and resolve of the knight who had called himself Wilhelm."
+  },
+  {
+    "id": "section/8311/line/84809/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/84809/msg_text",
+    "ja": "――ッ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/8311/line/85/msg_text",
+    "ja": "きっと彼の刃ならば、複雑にこじれて\nしまった血の因業も断ち切れよう。",
+    "en": "Surely a blade like his could sever even the tangled curse of blood."
+  },
+  {
+    "id": "section/8311/line/86/msg_text",
+    "ja": "タルコは、あの日見たヴィルヘルムの強さに\n追いつくために鍛錬を積み、\n戦果を挙げていき、そして――。",
+    "en": "Tarco trained to match the strength he'd seen in Wilhelm that day. He distinguished himself in battle, and then…"
+  },
+  {
+    "id": "section/8311/line/86004/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/86004/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/8311/line/87/msg_text",
+    "ja": "――ロボス高地の頂上砦・昼",
+    "en": "The summit fort in the Lobos Highlands, daytime."
+  },
+  {
+    "id": "section/8311/line/87911/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/87911/msg_text",
+    "ja": "――――",
+    "en": "…"
+  },
+  {
+    "id": "section/8311/line/88/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/88/msg_text",
+    "ja": "知ってるか？　兵の一部がタルコのことを\nロボス高地の『犬鬼』って呼んでるの",
+    "en": "Have you heard? Some of the soldiers are calling Tarco the Dog Devil of the Lobos Highlands."
+  },
+  {
+    "id": "section/8311/line/88356/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/88356/msg_text",
+    "ja": "――ッ！？",
+    "en": "—?!"
+  },
+  {
+    "id": "section/8311/line/9/msg_text",
+    "ja": "寄せ集めの人員で構成され、正規部隊の\n露払いとして戦闘に投入されたタルコは\n瞬く間に戦場の混沌に呑み込まれた。",
+    "en": "A motley company sent in ahead of the regular troops to clear a path. Tarco was swept up in the chaos within moments."
+  },
+  {
+    "id": "section/8311/line/90/msg_character",
+    "ja": "ポーア",
+    "en": "Poa"
+  },
+  {
+    "id": "section/8311/line/90/msg_text",
+    "ja": "けんき……？　『剣鬼』って確か、\nカスツールのときに\n八十八人斬りしたとかっていう……",
+    "en": "Devil…? You mean the Sword Devil? The one who cut down eighty-eight men at Castool?"
+  },
+  {
+    "id": "section/8311/line/91/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/91/msg_text",
+    "ja": "そうだ。その『剣鬼』だ。\nヴィルヘルム・トリアスになぞらえて、\nタルコを犬の鬼で『犬鬼』ってな",
+    "en": "That's the one. It's after Wilhelm Trias. For Tarco, they went with Dog Devil."
+  },
+  {
+    "id": "section/8311/line/92/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/92/msg_text",
+    "ja": "ヴィル、ヘルム――？",
+    "en": "Wil… helm?"
+  },
+  {
+    "id": "section/8311/line/93/msg_character",
+    "ja": "マダラ",
+    "en": "Madara"
+  },
+  {
+    "id": "section/8311/line/93/msg_text",
+    "ja": "一回、俺たちも一緒に戦ってるんだぜ。\n参戦したての頃に。確か場所は――",
+    "en": "We fought in the same battle once, when we'd just joined the war. Where was it again?"
+  },
+  {
+    "id": "section/8311/line/94/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/94/msg_text",
+    "ja": "シャベル平原だ。俺の、初陣――",
+    "en": "Shabel Plains. My first battle…"
+  },
+  {
+    "id": "section/8311/line/95/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/95/msg_text",
+    "ja": "そうか……あの男が、『剣鬼』",
+    "en": "So that man… was the Sword Devil."
+  },
+  {
+    "id": "section/8311/line/96/msg_character",
+    "ja": "メリオ",
+    "en": "Melio"
+  },
+  {
+    "id": "section/8311/line/96/msg_text",
+    "ja": "なんだタルコ、もしかして、\n面識があるのか？",
+    "en": "What's this, Tarco? Have you met him?"
+  },
+  {
+    "id": "section/8311/line/97/msg_character",
+    "ja": "タルコ",
+    "en": "Tarco"
+  },
+  {
+    "id": "section/8311/line/97/msg_text",
+    "ja": "ああ、まぁ――ちょっとな",
+    "en": "Yeah, well… briefly."
+  },
+  {
+    "id": "section/8311/line/98/msg_text",
+    "ja": "生まれてから、こんなにも誇らしいと\n思ったことは、初めてだった――。",
+    "en": "Never in his life had he felt so proud."
+  },
+  {
+    "id": "section/8311/scene/3020/name",
+    "ja": "タルコ・ウルラート[♪]",
+    "en": "Tarco Urlaat[♪]"
+  },
+  {
+    "id": "section/8311/scene/3020/route",
+    "ja": "本編：True",
+    "en": "Main Story: True"
+  }
+]

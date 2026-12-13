@@ -1,0 +1,782 @@
+[
+  {
+    "id": "section/912037/line/1/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/1/msg_text",
+    "ja": "やぁっ！",
+    "en": "Hah!"
+  },
+  {
+    "id": "section/912037/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/10/msg_text",
+    "ja": "クソ、次だ次！\nもっと他の場所にも\n忘霊は隠れてるかもしれねぇ！",
+    "en": "Damn it, on to the next one! There might be more Oblivion Spirits hiding elsewhere!"
+  },
+  {
+    "id": "section/912037/line/11/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/11/msg_text",
+    "ja": "あ、待ってくださいよー！",
+    "en": "Oh, wait for meee!"
+  },
+  {
+    "id": "section/912037/line/12/msg_text",
+    "ja": "――ロズワール邸の庭（追憶郷）・？",
+    "en": "The garden at Roswaal's mansion (Realm of Recollection), time unknown."
+  },
+  {
+    "id": "section/912037/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/13/msg_text",
+    "ja": "……ここにも、いねぇか……\n次は――",
+    "en": "...Nothing here, either... Next..."
+  },
+  {
+    "id": "section/912037/line/14/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/14/msg_text",
+    "ja": "スバルさん、少し落ち着いてください！",
+    "en": "Subaru, please calm down for a moment!"
+  },
+  {
+    "id": "section/912037/line/15/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/15/msg_text",
+    "ja": "焦って忘霊や『改竄者』にやられては、\n元も子もありませんよ",
+    "en": "If you rush and an Oblivion Spirit or one of the Altered gets you, this will all be for nothing."
+  },
+  {
+    "id": "section/912037/line/16/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/16/msg_text",
+    "ja": "それに記憶に抜けが出来てもいけませんし、\n記憶の追体験というのは、\n丁寧にやらなければいけないんです！",
+    "en": "And you can't leave gaps in your memory. You have to take care when you relive things!"
+  },
+  {
+    "id": "section/912037/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/17/msg_text",
+    "ja": "でもよ……",
+    "en": "But..."
+  },
+  {
+    "id": "section/912037/line/18/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/18/msg_text",
+    "ja": "でももだってもありません！",
+    "en": "No buts!"
+  },
+  {
+    "id": "section/912037/line/19/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/19/msg_text",
+    "ja": "追憶郷についてはスバルさんよりも\n私の方が一日――いえ、百年くらいの長が\nあるんですから！",
+    "en": "I have a day's head start on you when it comes to the Realm of Recollection. Make that a hundred years!"
+  },
+  {
+    "id": "section/912037/line/2/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/2/msg_text",
+    "ja": "頼むぜ、みんな！",
+    "en": "I'm counting on you, everyone!"
+  },
+  {
+    "id": "section/912037/line/20/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/20/msg_text",
+    "ja": "ちょっと休憩して、\nスバルさんは頭を冷やすべきです",
+    "en": "Let's take a break so you can cool your head."
+  },
+  {
+    "id": "section/912037/line/21/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/21/msg_text",
+    "ja": "これでも飲んで、\n少しリラックスしてください……",
+    "en": "Here, drink this and try to relax a little..."
+  },
+  {
+    "id": "section/912037/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/22/msg_text",
+    "ja": "え、お茶？\nどこから出したんだ？",
+    "en": "Huh, tea? Where'd you get it?"
+  },
+  {
+    "id": "section/912037/line/23/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/23/msg_text",
+    "ja": "私は夢幻術師ですよ？　再現者と\n同じように、スバルさんの記憶から\n色んなものを作れるんです！",
+    "en": "I'm a dream mage, remember? I can make all sorts of things from your memories, just as I make re-creations."
+  },
+  {
+    "id": "section/912037/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/24/msg_text",
+    "ja": "そういや、前に盗品蔵で休もうってときも\nベッドを出すって言ってたな",
+    "en": "Oh, right. You did say you'd conjure up beds when we were going to rest in the loot house."
+  },
+  {
+    "id": "section/912037/line/25/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/25/msg_text",
+    "ja": "結局、邪魔が入ったから、\n王都の宿にお邪魔したわけだけど……",
+    "en": "Then we got interrupted and ended up staying at an inn in the capital..."
+  },
+  {
+    "id": "section/912037/line/26/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/26/msg_text",
+    "ja": "ひとまず考え事は後回しにして、\n冷めないうちにズズーッと一服\nキメちゃってください",
+    "en": "Set all that thinking aside for a moment and go “sluuurp” and knock back some tea before it gets cold."
+  },
+  {
+    "id": "section/912037/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/27/msg_text",
+    "ja": "キメるって表現はともかく、\nシオンの言うとおりかもな……。\nわかった、ありがたくいただくよ",
+    "en": "“Knock back” isn't how I'd put it, but you might be right, Shion. All right, thanks."
+  },
+  {
+    "id": "section/912037/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/28/msg_text",
+    "ja": "……ずずっ……うーん……\nあんまり美味くねぇな",
+    "en": "...Slurp... Hmm. It's not that good."
+  },
+  {
+    "id": "section/912037/line/29/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/29/msg_text",
+    "ja": "なっ！？\n最高級の茶葉ですよ！",
+    "en": "What?! I used the finest tea leaves!"
+  },
+  {
+    "id": "section/912037/line/3/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/3/msg_text",
+    "ja": "楽勝でしたね！\nシュワーッて、藻屑と化してやりましたよ！",
+    "en": "That was easy! We sent it to sleep with the fishes, whooosh!"
+  },
+  {
+    "id": "section/912037/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/30/msg_text",
+    "ja": "なら、シオンの淹れ方が\n悪かったんじゃねぇの？",
+    "en": "Must've been how you brewed it, then."
+  },
+  {
+    "id": "section/912037/line/31/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/31/msg_text",
+    "ja": "失敬な！　そうおっしゃるんでしたら、\nお茶汲みセットを出しますので、\n今度はスバルさんが入れてくださいよー！",
+    "en": "How rude! If that's what you think, I'll make a tea set and you can brew the next pot, Subaru!"
+  },
+  {
+    "id": "section/912037/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/32/msg_text",
+    "ja": "いいぜ……俺のお茶汲みスキルを\n甘く見るんじゃねぇぞ",
+    "en": "Fine by me. Don't underestimate my tea-making skills."
+  },
+  {
+    "id": "section/912037/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/33/msg_text",
+    "ja": "粗茶ですが",
+    "en": "It's nothing fancy, but please enjoy it."
+  },
+  {
+    "id": "section/912037/line/34/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/34/msg_text",
+    "ja": "いただきます……ズズーッ……",
+    "en": "Thank you... Sluuurp..."
+  },
+  {
+    "id": "section/912037/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/35/msg_text",
+    "ja": "俺ももう一杯もらおうかな\n……ずずずっ……",
+    "en": "I think I'll have another cup, too. Slurrrp..."
+  },
+  {
+    "id": "section/912037/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/36/msg_text",
+    "ja": "……シオンが入れてくれたヤツと、\nあんま変わんねぇな……",
+    "en": "...Tastes pretty much the same as the one you made, Shion."
+  },
+  {
+    "id": "section/912037/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/37/msg_text",
+    "ja": "どうやらお茶汲みスキルも\n忘れちまったみたいだな……\nいや、たぶんそんなの元々ないけど……",
+    "en": "Looks like I've forgotten my tea-making skills as well... Though I probably never had those skills in the first place."
+  },
+  {
+    "id": "section/912037/line/37041/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/37041/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/912037/line/38/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/38/msg_text",
+    "ja": "――おいしい……",
+    "en": "...It's delicious."
+  },
+  {
+    "id": "section/912037/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/39/msg_text",
+    "ja": "おいおい、「粗茶ですが」で出したんだから\nボケを引き継ぐときは\n「結構なお点前で」がお約束だぜ？",
+    "en": "Come on, I gave you the whole “it's nothing fancy” line. You're supposed to say “Your tea is excellent” and play along."
+  },
+  {
+    "id": "section/912037/line/4/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/4/msg_text",
+    "ja": "藻屑と化すのは基本的に海中だからな……。\n屋内でその表現はおかしいだろ",
+    "en": "You usually say that when someone goes down to the bottom of the sea... Sounds weird when we're indoors."
+  },
+  {
+    "id": "section/912037/line/40/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/40/msg_text",
+    "ja": "お茶って、\nこんなに美味しかったんですねー……",
+    "en": "I never knew tea could taste so good..."
+  },
+  {
+    "id": "section/912037/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/41/msg_text",
+    "ja": "ん？　シオンさん……？",
+    "en": "Hmm? Shion...?"
+  },
+  {
+    "id": "section/912037/line/42/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/42/msg_text",
+    "ja": "なんだか、心がポカポカします。\nおかわり、いただけますか？",
+    "en": "I feel warm inside. Could I have some more?"
+  },
+  {
+    "id": "section/912037/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/43/msg_text",
+    "ja": "……そんな体を張る場面じゃないぜ？\nいや、そこまで言うほど\n不味いわけでもねぇけど……",
+    "en": "...You don't have to commit that hard to the bit. I mean, it's not even all that bad to begin with..."
+  },
+  {
+    "id": "section/912037/line/44/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/44/msg_text",
+    "ja": "そういうんじゃなくて、\n本当に、欲しいなって、思ってるんです",
+    "en": "That's not it. I really do want more."
+  },
+  {
+    "id": "section/912037/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/45/msg_text",
+    "ja": "褒め殺しされてるみたいで、\nちょっとむずがゆいな……ほら",
+    "en": "I feel like I'm being smothered in compliments here. It's making me squirm a little... Here you go."
+  },
+  {
+    "id": "section/912037/line/45097/msg_character",
+    "ja": "忘霊",
+    "en": "Oblivion Spirit"
+  },
+  {
+    "id": "section/912037/line/45097/msg_text",
+    "ja": "……！",
+    "en": "...!"
+  },
+  {
+    "id": "section/912037/line/46/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/46/msg_text",
+    "ja": "――ありがとうございます",
+    "en": "...Thank you."
+  },
+  {
+    "id": "section/912037/line/47/msg_text",
+    "ja": "再びスバルが差し出したお茶に\nシオンは口を付けた。",
+    "en": "Shion took a sip of the tea Subaru offered her again."
+  },
+  {
+    "id": "section/912037/line/48/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/48/msg_text",
+    "ja": "ふふっ……やっぱり、美味しいですよ……\nあ、じゃなくて、結構なお点前で――",
+    "en": "Hehe... It really is good. Oh, sorry. “Your tea is excellent”..."
+  },
+  {
+    "id": "section/912037/line/49/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/49/msg_text",
+    "ja": "あ、あれ……？",
+    "en": "H-huh...?"
+  },
+  {
+    "id": "section/912037/line/5/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/5/msg_text",
+    "ja": "そうなんですか……。\n海という概念がない私には\n目新しい言葉でしたのでつい",
+    "en": "Is that so...? I don't have any idea what a sea is, so it was a new phrase for me. I couldn't help trying it."
+  },
+  {
+    "id": "section/912037/line/50/msg_text",
+    "ja": "お茶を飲むシオンの瞳に\n突然涙が浮かび、スバルは慌てる。",
+    "en": "Tears suddenly welled up in Shion's eyes as she drank. Subaru panicked."
+  },
+  {
+    "id": "section/912037/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/51/msg_text",
+    "ja": "お、おいシオン……\nどうしたんだよ……！？",
+    "en": "H-hey, Shion... What's wrong...?!"
+  },
+  {
+    "id": "section/912037/line/52/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/52/msg_text",
+    "ja": "す、すみません……。\nなんか、急に込み上げてきちゃって……",
+    "en": "I-I'm sorry... It just came over me all of a sudden..."
+  },
+  {
+    "id": "section/912037/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/53/msg_text",
+    "ja": "俺のお茶がマズくて泣いてるわけじゃ、\nないんだな",
+    "en": "You're not crying because my tea's that bad, are you?"
+  },
+  {
+    "id": "section/912037/line/54/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/54/msg_text",
+    "ja": "そこまでしてスバルさんの顔を立てる\n理由は私にはありません",
+    "en": "I have no reason to go that far to spare your feelings, Subaru."
+  },
+  {
+    "id": "section/912037/line/55/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/55/msg_text",
+    "ja": "本当に、美味しいって思ったから、\n美味しいって言ったんです",
+    "en": "I said it was delicious because I really thought it was."
+  },
+  {
+    "id": "section/912037/line/56/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/56/msg_text",
+    "ja": "こんな風に誰かと、お茶を飲むことなんて、\nずっとなかったから……",
+    "en": "It's been such a long time since I sat and had tea with someone like this..."
+  },
+  {
+    "id": "section/912037/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/57/msg_text",
+    "ja": "そう、だったのか……\nシオンくらい人懐っこい性格なら\n友達が多くてもよさそうだけどな",
+    "en": "Is that so...? You're so friendly, Shion, I'd have thought you'd have plenty of friends."
+  },
+  {
+    "id": "section/912037/line/58/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/58/msg_text",
+    "ja": "エルフは、忌み嫌われる存在ですから……",
+    "en": "Elves are despised, you see..."
+  },
+  {
+    "id": "section/912037/line/59/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/59/msg_text",
+    "ja": "用があって人里に降りるときは\n人目につかないように、\nできるだけ夕暮れの時間帯を選びます",
+    "en": "When I have business in a human settlement, I try to go at dusk. That way fewer people see me."
+  },
+  {
+    "id": "section/912037/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/6/msg_text",
+    "ja": "へえ……って、海ないのか！？\nさすが異世界、カルチャーギャップ……",
+    "en": "Huh... Wait, there's no sea?! Another world, another culture shock..."
+  },
+  {
+    "id": "section/912037/line/60/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/60/msg_text",
+    "ja": "そうすると、灯りの漏れる窓の向こう側には\nお父さんやお母さんと一緒に夕ご飯を囲む\n子どもがいて……",
+    "en": "And when I do, I pass lit windows. Inside, there are children eating with their mothers and fathers..."
+  },
+  {
+    "id": "section/912037/line/61/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/61/msg_text",
+    "ja": "とても幸せそうな笑い声が、\n聞こえてくるんです……",
+    "en": "And I can hear them laughing. They sound so happy..."
+  },
+  {
+    "id": "section/912037/line/62/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/62/msg_text",
+    "ja": "それを聞く度に、いいなぁ……って、\n思ってて……",
+    "en": "Every time I hear it, I think how nice it must be..."
+  },
+  {
+    "id": "section/912037/line/63/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/63/msg_text",
+    "ja": "だから、その、誰かとお茶を飲むのとか、\nそういうのに、飢えてたんだと思います",
+    "en": "So, um... I think I was starved for something like this. A cup of tea with another person."
+  },
+  {
+    "id": "section/912037/line/64/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/64/msg_text",
+    "ja": "思いますって……他人事みたいに言うなよ。\nまぁ、誰だって一人ぼっちは辛いもんな",
+    "en": "You “think” you were? You're talking like it's somebody else. Well, being alone is hard on anybody."
+  },
+  {
+    "id": "section/912037/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/65/msg_text",
+    "ja": "……そういうことなら、\n俺にもちょっとだけわかる",
+    "en": "...If that's what you mean, I know a little about how it feels."
+  },
+  {
+    "id": "section/912037/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/66/msg_text",
+    "ja": "ぼっち仲間同士、せっかくだから、\nお菓子とかも出して盛大にお茶会やるか？",
+    "en": "Since we're a couple of loners, how about we break out some sweets and have a proper tea party?"
+  },
+  {
+    "id": "section/912037/line/67/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/67/msg_text",
+    "ja": "それは妙案ですねー！",
+    "en": "What a wonderful idea!"
+  },
+  {
+    "id": "section/912037/line/68/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/68/msg_text",
+    "ja": "ではいきますよ――えいっ！",
+    "en": "Here we go, then... Hah!"
+  },
+  {
+    "id": "section/912037/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/69/msg_text",
+    "ja": "うお、ちょっと出し過ぎだろ。\nこんなに食い切れねぇよ",
+    "en": "Whoa, that's a bit much. We'll never get through all that."
+  },
+  {
+    "id": "section/912037/line/7/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/7/msg_text",
+    "ja": "ですです。だから手加減してください！\n大器たらんとすれば、もっとドドーンって\nどっしり構えてませんと！",
+    "en": "Exactly. So go easy on me! If you want to be a great man, you have to be big and solid and go “boom!” like one."
+  },
+  {
+    "id": "section/912037/line/70/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/70/msg_text",
+    "ja": "ここは夢の中だというのをお忘れですか？\n望めば望むだけガツガツ食べられますよ！",
+    "en": "Did you forget we're in a dream? You can stuff yourself with as much as you like!"
+  },
+  {
+    "id": "section/912037/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/71/msg_text",
+    "ja": "ちょっと夢の世界魅力的すぎじゃ\nありません！？",
+    "en": "Is this dream world a little too good to be true?!"
+  },
+  {
+    "id": "section/912037/line/72/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/72/msg_text",
+    "ja": "むぐむぐ……",
+    "en": "Munch munch..."
+  },
+  {
+    "id": "section/912037/line/73/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/73/msg_text",
+    "ja": "むぐむぐ……なぁ、シオン",
+    "en": "Munch munch... Hey, Shion."
+  },
+  {
+    "id": "section/912037/line/74/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/74/msg_text",
+    "ja": "はい……",
+    "en": "Yes...?"
+  },
+  {
+    "id": "section/912037/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/75/msg_text",
+    "ja": "飯って、腹が膨れないと、\nやっぱちょっと物足りないもんなんだな",
+    "en": "Food's kinda disappointing when it doesn't fill you up after all, huh?"
+  },
+  {
+    "id": "section/912037/line/76/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/76/msg_text",
+    "ja": "こればっかりはしょうがないですねー……",
+    "en": "There's no helping that part, I'm afraid..."
+  },
+  {
+    "id": "section/912037/line/8/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912037/line/8/msg_text",
+    "ja": "って、そんなことよりも……\n記憶の方はどうです？",
+    "en": "Anyway... How about your memories?"
+  },
+  {
+    "id": "section/912037/line/9/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912037/line/9/msg_text",
+    "ja": "うーん……ダメっぽいな。\nピンとくるものがねぇ……",
+    "en": "Hmm... No good, I think. Nothing's coming to me."
+  },
+  {
+    "id": "section/912037/name",
+    "ja": "第二節　2-11",
+    "en": "Section 2 · 2-11"
+  },
+  {
+    "id": "section/912037/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/912037/summary",
+    "ja": "第二節　2-11",
+    "en": "Section 2 · 2-11"
+  }
+]

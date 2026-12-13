@@ -1,0 +1,297 @@
+[
+  {
+    "id": "section/1002/line/263/msg_text",
+    "ja": "――自分が無傷なことに違和感を抱きつつ\nも、サテラの安否のほうが気になるスバル。\n盗品蔵へ戻ろうと、裏通りを急ぐが……",
+    "en": "Subaru can’t explain why he’s unhurt, but he’s more worried about Satella. He hurries through the back streets toward the loot house…"
+  },
+  {
+    "id": "section/1002/line/264/msg_text",
+    "ja": "――王都の裏通り・昼",
+    "en": "Royal Capital, Back Alley — Day"
+  },
+  {
+    "id": "section/1002/line/265/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/265/msg_text",
+    "ja": "はぁ、はぁ……っ！\n間に合え！　間に合ってくれ！",
+    "en": "Hah, hah…! Let me be in time! Please let me be in time!"
+  },
+  {
+    "id": "section/1002/line/266/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1002/line/266/msg_text",
+    "ja": "てめえ、なにブツブツ言ってんだぁ？",
+    "en": "The hell are you mumbling about?"
+  },
+  {
+    "id": "section/1002/line/267/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1002/line/267/msg_text",
+    "ja": "痛え思いしたくなきゃ、出すもん出しな",
+    "en": "Hand it over unless you wanna get hurt."
+  },
+  {
+    "id": "section/1002/line/267/option/0/msg_quote",
+    "ja": "な……！？　またお前らか！？\nこっちは急いでるってのに！",
+    "en": "Wha…?! You guys again?! I’m in a hurry here!"
+  },
+  {
+    "id": "section/1002/line/267/option/0/msg_quote_subject",
+    "ja": "うんざりする",
+    "en": "Get fed up"
+  },
+  {
+    "id": "section/1002/line/267/option/1/msg_quote",
+    "ja": "お前ら、俺が一人と見て\nさっきの仕返しか!?",
+    "en": "You see me alone and figure you can get even for earlier, is that it?!"
+  },
+  {
+    "id": "section/1002/line/267/option/1/msg_quote_subject",
+    "ja": "言い返す",
+    "en": "Talk back"
+  },
+  {
+    "id": "section/1002/line/268/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1002/line/268/msg_text",
+    "ja": "はぁ？\nわけわかんねえこと言ってんじゃねえよ\nバカにしてんのか？",
+    "en": "Huh? Quit talking nonsense. You making fun of us?"
+  },
+  {
+    "id": "section/1002/line/269/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1002/line/269/msg_text",
+    "ja": "御託はいいから出すもん出しな！\nそれとも痛え目にあわなきゃわからねえか？",
+    "en": "Enough outta you. Hand it over! Or do you need us to hurt you before you get the idea?"
+  },
+  {
+    "id": "section/1002/line/269/option/0/msg_quote",
+    "ja": "さっきと違って今は急いでんだよ！\n頼むから通してくれ！",
+    "en": "Unlike last time, I’m in a hurry! Please, just let me through!"
+  },
+  {
+    "id": "section/1002/line/269/option/0/msg_quote_subject",
+    "ja": "焦りながら",
+    "en": "Plead urgently"
+  },
+  {
+    "id": "section/1002/line/269/option/1/msg_quote",
+    "ja": "勝手なこと言ってんじゃねぇ！\nてめぇらに構ってる暇なんかねぇんだよ！",
+    "en": "Quit ordering me around! I don’t have time to deal with you assholes!"
+  },
+  {
+    "id": "section/1002/line/269/option/1/msg_quote_subject",
+    "ja": "苛立ちながら",
+    "en": "Snap at them"
+  },
+  {
+    "id": "section/1002/line/270/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1002/line/270/msg_text",
+    "ja": "……なんだぁ、こいつ？\n状況が見えていやがらねえのかよ",
+    "en": "…What’s with this guy? Doesn’t he get what’s going on here?"
+  },
+  {
+    "id": "section/1002/line/271/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1002/line/271/msg_text",
+    "ja": "とりあえず、持ち物全部置いてけ。\nそれで勘弁してやっから",
+    "en": "Just leave everything you’ve got. Do that and we’ll let you off."
+  },
+  {
+    "id": "section/1002/line/271/option/0/msg_quote",
+    "ja": "あーもうっ！　それでいいよ！\n全部置いてきゃいいんだな？",
+    "en": "Ah, screw it! Fine! I just have to leave everything here, right?"
+  },
+  {
+    "id": "section/1002/line/271/option/0/msg_quote_subject",
+    "ja": "面倒を避ける",
+    "en": "Avoid a hassle"
+  },
+  {
+    "id": "section/1002/line/271/option/1/msg_quote",
+    "ja": "それでいいなら助かる！\n服以外、でいいよな？",
+    "en": "If that’ll do it, great! Everything except my clothes, right?"
+  },
+  {
+    "id": "section/1002/line/271/option/1/msg_quote_subject",
+    "ja": "下手に出る",
+    "en": "Be agreeable"
+  },
+  {
+    "id": "section/1002/line/272/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1002/line/272/msg_text",
+    "ja": "物わかりが良くて話が早いぜ。\nいいか、着てるもんも全部だ",
+    "en": "Glad you see sense. Saves us time. Now, that includes everything you’re wearing."
+  },
+  {
+    "id": "section/1002/line/273/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/273/msg_text",
+    "ja": "いい加減にしろ！\nこっちは急いでるつってんだろうが！！",
+    "en": "Enough already! I told you I’m in a hurry!!"
+  },
+  {
+    "id": "section/1002/line/274/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/274/msg_text",
+    "ja": "どらあああっ！",
+    "en": "Hyaaaah!"
+  },
+  {
+    "id": "section/1002/line/275/msg_character",
+    "ja": "チンピラ3人",
+    "en": "Three Thugs"
+  },
+  {
+    "id": "section/1002/line/275/msg_text",
+    "ja": "ぐあっ！！",
+    "en": "Gah!!"
+  },
+  {
+    "id": "section/1002/line/276/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/276/msg_text",
+    "ja": "こんなことしてる暇はないんだ！\n二度と邪魔すんじゃねぇ！",
+    "en": "I don’t have time for this! Don’t ever get in my way again!"
+  },
+  {
+    "id": "section/1002/line/277/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/277/msg_text",
+    "ja": "クソ、余計な時間食った……！\n衛兵、はサテラが嫌がってたな……",
+    "en": "Damn it, that cost me time… The guards… No, Satella didn’t want them involved…"
+  },
+  {
+    "id": "section/1002/line/278/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/278/msg_text",
+    "ja": "これ以上、余計なことに巻き込まれる前に\n急いでここから離れねぇと",
+    "en": "Better get out of here before I get dragged into any more trouble."
+  },
+  {
+    "id": "section/1002/line/278/option/0/msg_quote",
+    "ja": "貧民街はこの路地の先だったな",
+    "en": "The slums were just down this alley."
+  },
+  {
+    "id": "section/1002/line/278/option/0/msg_quote_subject",
+    "ja": "記憶通り",
+    "en": "Remember the way"
+  },
+  {
+    "id": "section/1002/line/278/option/1/msg_quote",
+    "ja": "貧民街は……あれ？　どっちだ？\n変なのに絡まれたせいで、\nわかんなくなっちまった！",
+    "en": "The slums are… Huh? Which way? Those creeps got me all turned around!"
+  },
+  {
+    "id": "section/1002/line/278/option/1/msg_quote_subject",
+    "ja": "記憶が怪しい",
+    "en": "Doubt your memory"
+  },
+  {
+    "id": "section/1002/line/279/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/279/msg_text",
+    "ja": "よし！　遅れを取り戻すぞ！",
+    "en": "Okay! Time to make up lost ground!"
+  },
+  {
+    "id": "section/1002/line/280/msg_text",
+    "ja": "再び果物屋？",
+    "en": "Back at the Fruit Stall?"
+  },
+  {
+    "id": "section/1002/line/337/msg_character",
+    "ja": "大柄なチンピラ",
+    "en": "Big Thug"
+  },
+  {
+    "id": "section/1002/line/337/msg_text",
+    "ja": "甘ったれてんじゃねえよ！\n着てるもんも全部に決まってんだろ！",
+    "en": "Don’t kid yourself! Of course we mean everything you’re wearing, too!"
+  },
+  {
+    "id": "section/1002/line/338/msg_character",
+    "ja": "痩せぎすなチンピラ",
+    "en": "Skinny Thug"
+  },
+  {
+    "id": "section/1002/line/338/msg_text",
+    "ja": "テメエの都合なんか知るかっつーの。\nそんなに痛え目見てえのか",
+    "en": "Like I give a damn about your plans. You want a beating that bad?"
+  },
+  {
+    "id": "section/1002/line/339/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1002/line/339/msg_text",
+    "ja": "仕返し？　何言ってんだ、お前。\n頭おかしいんじゃねえか？",
+    "en": "Get even? What are you on about? You outta your mind?"
+  },
+  {
+    "id": "section/1002/line/444/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/444/msg_text",
+    "ja": "ダメだ、これじゃマズい！\n誰かに盗品蔵までの道を聞かねぇと……！",
+    "en": "Crap, this won’t do! I’ve gotta ask someone how to get to the loot house…!"
+  },
+  {
+    "id": "section/1002/scene/2/name",
+    "ja": "小さな勝利",
+    "en": "A Small Victory"
+  },
+  {
+    "id": "section/1002/scene/2/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

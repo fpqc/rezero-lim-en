@@ -1,0 +1,437 @@
+[
+  {
+    "id": "section/2051/line/124/msg_text",
+    "ja": "――一日目を終えたスバルは、呪術師を撃退\nすべく情報収集をする。",
+    "en": "After his first day, Subaru set out to learn what he could about stopping the shaman."
+  },
+  {
+    "id": "section/2051/line/125/msg_text",
+    "ja": "――スバルの部屋・夜",
+    "en": "Subaru’s Room — Night"
+  },
+  {
+    "id": "section/2051/line/126/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/126/msg_text",
+    "ja": "初日はまずまずってところか。\nレムとラムの信頼はかなり勝ち取れた！\n……筈だ",
+    "en": "First day went pretty well. I made a lot of headway with Ram and Rem! …I think."
+  },
+  {
+    "id": "section/2051/line/127/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/127/msg_text",
+    "ja": "……けど、問題は呪術師の襲撃か。\nどうやって、戦えばいい…？",
+    "en": "…The problem is the shaman’s attack. How am I supposed to fight back…?"
+  },
+  {
+    "id": "section/2051/line/128/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/128/msg_text",
+    "ja": "そもそも、呪術ってものを\n理解しないことには始まらないよな？",
+    "en": "I can’t get anywhere until I know how curses work, right?"
+  },
+  {
+    "id": "section/2051/line/128/option/0/msg_quote",
+    "ja": "自力で調べるか？\n確か、禁書庫に色んな本があったはずだ",
+    "en": "Should I look it up myself? I remember the Forbidden Library having all kinds of books."
+  },
+  {
+    "id": "section/2051/line/128/option/0/msg_quote_subject",
+    "ja": "自分で調べる",
+    "en": "Look it up"
+  },
+  {
+    "id": "section/2051/line/128/option/1/msg_quote",
+    "ja": "やっぱ、誰かに聞くしかないか？\n問題は誰に聞くか、だよな？",
+    "en": "I guess I’ll have to ask someone. Question is, who?"
+  },
+  {
+    "id": "section/2051/line/128/option/1/msg_quote_subject",
+    "ja": "誰かに聞く",
+    "en": "Ask someone"
+  },
+  {
+    "id": "section/2051/line/129/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/129/msg_text",
+    "ja": "いや、ダメだ。\nまだ簡単な文字しか読めねぇんだった",
+    "en": "No, that won’t work. I can still only read the easiest letters."
+  },
+  {
+    "id": "section/2051/line/130/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/130/msg_text",
+    "ja": "うーん、ここはやはり――",
+    "en": "Hmm, in that case, I guess—"
+  },
+  {
+    "id": "section/2051/line/131/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/131/msg_text",
+    "ja": "とはいえ、エミリアに聞くと、\nなんでそんなことを知りたいのかって、\n心配かけちまうだろうしな",
+    "en": "Then again, if I ask Emilia, she’ll wonder why I want to know and start worrying about me."
+  },
+  {
+    "id": "section/2051/line/132/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/132/msg_text",
+    "ja": "うーん、ここはやはり――",
+    "en": "Hmm, in that case, I guess—"
+  },
+  {
+    "id": "section/2051/line/133/msg_text",
+    "ja": "――ロズワール邸の禁書庫・夜",
+    "en": "Roswaal Manor, Forbidden Library — Night"
+  },
+  {
+    "id": "section/2051/line/134/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2051/line/134/msg_text",
+    "ja": "――呪術師について詳しく知りたい？",
+    "en": "You want to learn about shamans?"
+  },
+  {
+    "id": "section/2051/line/135/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/135/msg_text",
+    "ja": "そう、呪いって、どうやったら防げるんだ？",
+    "en": "Yeah. How do you protect yourself against a curse?"
+  },
+  {
+    "id": "section/2051/line/136/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2051/line/136/msg_text",
+    "ja": "そんな方法は、ないのよ",
+    "en": "There’s no way to do that, in fact."
+  },
+  {
+    "id": "section/2051/line/137/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2051/line/137/msg_text",
+    "ja": "一度、発動した呪術を防ぐ方法は\n存在しないかしら。発動したが最後。\nそれが呪術なのよ",
+    "en": "Once a curse takes effect, there’s no stopping it, I suppose. Once it’s active, that’s it. That’s how curses work, in fact."
+  },
+  {
+    "id": "section/2051/line/138/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/138/msg_text",
+    "ja": "即死耐性無効化とか、ありかよ……",
+    "en": "An instant-kill move that ignores resistance? Come on…"
+  },
+  {
+    "id": "section/2051/line/139/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2051/line/139/msg_text",
+    "ja": "ただし、発動前の呪術はただの術式だから、\nベティーなら解除は簡単なのよ",
+    "en": "Before it takes effect, though, it’s only a spell formula. Betty can undo it easily, in fact."
+  },
+  {
+    "id": "section/2051/line/140/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2051/line/140/msg_text",
+    "ja": "ん……すんすん、\n……魔女の残り香……",
+    "en": "Hm… Sniff, sniff… The Witch’s scent…"
+  },
+  {
+    "id": "section/2051/line/141/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/141/msg_text",
+    "ja": "そういや、レムもそんなこと言ってたな",
+    "en": "Come to think of it, Rem said something about that too."
+  },
+  {
+    "id": "section/2051/line/142/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/142/msg_text",
+    "ja": "魔女って、なんなんだ？\nひょっとして、\n呪術師の仲間だったりするのか？",
+    "en": "What’s the Witch, anyway? Is she working with the shaman or something?"
+  },
+  {
+    "id": "section/2051/line/143/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2051/line/143/msg_text",
+    "ja": "この世界で、魔女という言葉が示すのは\nたった一人の存在だけかしら",
+    "en": "In this world, the word “Witch” refers to one person alone, I suppose."
+  },
+  {
+    "id": "section/2051/line/144/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/144/msg_text",
+    "ja": "しっとのまじょ、か……",
+    "en": "The Witch of Jealousy, huh…"
+  },
+  {
+    "id": "section/2051/line/145/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2051/line/145/msg_text",
+    "ja": "そう、それなのよ。嫉妬の魔女『サテラ』",
+    "en": "That’s right, in fact. Satella, the Witch of Jealousy."
+  },
+  {
+    "id": "section/2051/line/146/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2051/line/146/msg_text",
+    "ja": "かつて存在した大罪の名を冠する\n六人の魔女を全て喰らい、世界の半分を\n飲み干した、最悪の災厄なのかしら",
+    "en": "She devoured the six witches who bore the names of the deadly sins and swallowed half the world. No calamity has ever been worse, I suppose."
+  },
+  {
+    "id": "section/2051/line/147/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2051/line/147/msg_text",
+    "ja": "いわく、彼女は愛を欲していた。\nいわく、彼女には人の言葉が通じない",
+    "en": "They say she hungered for love. They say no human words could reach her."
+  },
+  {
+    "id": "section/2051/line/148/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2051/line/148/msg_text",
+    "ja": "いわく、その身は永遠に朽ちず、衰えず、\n果てることがない",
+    "en": "They say her body will never rot or wither, and her life will never end."
+  },
+  {
+    "id": "section/2051/line/149/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2051/line/149/msg_text",
+    "ja": "いわく、龍と英雄と賢者の力を持って\n封印させられしも、\nその身を滅ぼすこと叶わず……",
+    "en": "They say the Dragon, the Hero, and the Sage joined forces to seal her away, but even they could not destroy her…"
+  },
+  {
+    "id": "section/2051/line/150/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2051/line/150/msg_text",
+    "ja": "――いわく、その身は、\n銀髪のハーフエルフであった",
+    "en": "And they say she was a silver-haired half-elf."
+  },
+  {
+    "id": "section/2051/line/151/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2051/line/151/msg_text",
+    "ja": "私は――",
+    "en": "I’m…"
+  },
+  {
+    "id": "section/2051/line/152/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/2051/line/152/msg_text",
+    "ja": "――サテラ",
+    "en": "…Satella."
+  },
+  {
+    "id": "section/2051/line/153/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/153/msg_text",
+    "ja": "……なあ、嫉妬の魔女の名前を騙るのって、\nどんなときだろうな",
+    "en": "…Hey, when would someone pass themselves off as the Witch of Jealousy?"
+  },
+  {
+    "id": "section/2051/line/154/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/154/msg_text",
+    "ja": "いや、騙るっつーと人聞き悪いな。\n嫉妬の魔女の名前を借りるとき、\nの方がいいか",
+    "en": "No, “pass themselves off” makes it sound shady. Let’s say they borrowed her name."
+  },
+  {
+    "id": "section/2051/line/155/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2051/line/155/msg_text",
+    "ja": "何にせよ、命知らずなことかしら。\n魔女の名前を騙るなんて、\n頭がおかしいとしか言いようがないのよ",
+    "en": "Either way, they’d have to have a death wish, I suppose. Anyone who goes around using the Witch’s name is out of their mind, in fact."
+  },
+  {
+    "id": "section/2051/line/156/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/156/msg_text",
+    "ja": "あ……",
+    "en": "Oh…"
+  },
+  {
+    "id": "section/2051/line/157/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/2051/line/157/msg_text",
+    "ja": "趣味が悪いよ……",
+    "en": "That’s in poor taste…"
+  },
+  {
+    "id": "section/2051/line/158/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/158/msg_text",
+    "ja": "そうか。それで……",
+    "en": "I get it. So that’s why…"
+  },
+  {
+    "id": "section/2051/line/159/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2051/line/159/msg_text",
+    "ja": "ん？",
+    "en": "Hm?"
+  },
+  {
+    "id": "section/2051/line/160/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/160/msg_text",
+    "ja": "おかしな奴だって不気味がらせれば、\n王選絡みのいざこざに巻き込まずに\n済むもんな……",
+    "en": "If she creeped me out enough to scare me off, I wouldn’t get tangled up in her problems with the Royal Selection…"
+  },
+  {
+    "id": "section/2051/line/161/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/2051/line/161/msg_text",
+    "ja": "なんの話かしら？",
+    "en": "What are you talking about, I suppose?"
+  },
+  {
+    "id": "section/2051/line/162/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/162/msg_text",
+    "ja": "……なんでもねえ",
+    "en": "…Nothing."
+  },
+  {
+    "id": "section/2051/line/34959/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/34959/msg_text",
+    "ja": "――",
+    "en": "…"
+  },
+  {
+    "id": "section/2051/line/65392/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/65392/msg_text",
+    "ja": "……",
+    "en": "…"
+  },
+  {
+    "id": "section/2051/line/69692/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2051/line/69692/msg_text",
+    "ja": "――ん？",
+    "en": "…Huh?"
+  },
+  {
+    "id": "section/2051/scene/40/name",
+    "ja": "魔女の残り香",
+    "en": "The Witch’s Lingering Scent"
+  },
+  {
+    "id": "section/2051/scene/40/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

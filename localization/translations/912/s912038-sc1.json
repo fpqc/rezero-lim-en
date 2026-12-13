@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "section/912038/line/1/msg_text",
+    "ja": "――ティセラの思いつきにより勃発した第一\n次追憶郷大戦……人類は、いつになったら愚\nかな争いをやめることができるのか……",
+    "en": "On a whim, Tisera starts the First Great Realm of Recollection War. Will humanity ever learn...?"
+  },
+  {
+    "id": "section/912038/line/10/msg_character",
+    "ja": "獣人の兵士",
+    "en": "Beastman Soldier"
+  },
+  {
+    "id": "section/912038/line/10/msg_text",
+    "ja": "どうやら、俺はもうダメだ……\nこっから先は、お前たちだけでいけ……！",
+    "en": "I don't think I'm gonna make it... You two go on without me...!"
+  },
+  {
+    "id": "section/912038/line/100/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/100/msg_text",
+    "ja": "ぐぬぬ……文明のレベルが\n戦力の決定的な差にならないとは……",
+    "en": "Grrr... So technological superiority doesn't translate into an overwhelming advantage..."
+  },
+  {
+    "id": "section/912038/line/101/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/101/msg_text",
+    "ja": "どちらかというと、文明のレベルが\n高すぎたのが問題だったかもな……",
+    "en": "If anything, being too advanced might've been the problem."
+  },
+  {
+    "id": "section/912038/line/102/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/102/msg_text",
+    "ja": "俺、ラインハルトが戦ってるところは\n生で見てるけど、戦闘機とか戦車が戦ってる\nところは映画とかでしか見てないし",
+    "en": "I've seen Reinhard fight in person. I've only seen tanks and fighter jets in action in movies and stuff."
+  },
+  {
+    "id": "section/912038/line/103/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/103/msg_text",
+    "ja": "しかも、その映画とかでもあっけなく\nやられちゃう役だったりするしなー",
+    "en": "And even in movies they sometimes get taken out like it's nothing."
+  },
+  {
+    "id": "section/912038/line/104/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/104/msg_text",
+    "ja": "あー……追憶郷はスバルさんのイメージ\nによって影響が出る場所ですからね",
+    "en": "Ah... The Realm of Recollection is influenced by the way you picture things, Subaru."
+  },
+  {
+    "id": "section/912038/line/105/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/105/msg_text",
+    "ja": "ということで\n今度はこっちのターンだぜ、ティセラ！",
+    "en": "Which means now it's my turn, Tisera!"
+  },
+  {
+    "id": "section/912038/line/106/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/106/msg_text",
+    "ja": "シオン、例のブツを出してくれ！",
+    "en": "Shion, get out the thing!"
+  },
+  {
+    "id": "section/912038/line/107/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/107/msg_text",
+    "ja": "例のブツ？　ってなんですか？",
+    "en": "What is “the thing”?"
+  },
+  {
+    "id": "section/912038/line/108/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/108/msg_text",
+    "ja": "いや、だからあれだよ！\n四角くってこんくらいの大きさで……",
+    "en": "C'mon, you know! It's square and about this big..."
+  },
+  {
+    "id": "section/912038/line/109/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/109/msg_text",
+    "ja": "その無防備な背中を撃っちゃっていい？",
+    "en": "Can I shoot you in that wide-open back now?"
+  },
+  {
+    "id": "section/912038/line/11/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/11/msg_text",
+    "ja": "そんな……！\nメディーック！　メディーック！",
+    "en": "Oh, no...! MEDIC! MEDIC!"
+  },
+  {
+    "id": "section/912038/line/110/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/110/msg_text",
+    "ja": "あああ、ちょい待って！\nもうすぐシオンが出してくれるから！",
+    "en": "Aaaah, hold on a second! Shion's just about to make it!"
+  },
+  {
+    "id": "section/912038/line/111/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/111/msg_text",
+    "ja": "もう、スバルさんってば\n私への頼り方が雑すぎませんか！？",
+    "en": "Honestly, Subaru. Aren't you a little too casual about dumping things in my lap?!"
+  },
+  {
+    "id": "section/912038/line/112/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/112/msg_text",
+    "ja": "気の置けないお前だからこそだって！\nあ、それそれ、あともうちょっと！",
+    "en": "Only because I can talk to you about anything! Oh, that's it! A little more!"
+  },
+  {
+    "id": "section/912038/line/113/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/113/msg_text",
+    "ja": "ん〜〜〜……や――――っ！",
+    "en": "Mmmm... Haaaaaah!"
+  },
+  {
+    "id": "section/912038/line/114/msg_text",
+    "ja": "シオンの足元に浮かび上がった魔法陣が\nひときわ強い光を放ち、それは現れた。",
+    "en": "The magic circle at Shion's feet shone brighter, and there it was."
+  },
+  {
+    "id": "section/912038/line/115/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/115/msg_text",
+    "ja": "ふふふ……きたぜやったぜ出てきたぜ。\nティセラ、これが俺の対お前決戦兵器――",
+    "en": "Hehehe... Yes, there it is. I got it! Tisera, behold the weapon that is going to take you down..."
+  },
+  {
+    "id": "section/912038/line/116/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/116/msg_text",
+    "ja": "――ゲーム機だ",
+    "en": "...A game console."
+  },
+  {
+    "id": "section/912038/line/117/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/117/msg_text",
+    "ja": "げーむ……？",
+    "en": "A game...?"
+  },
+  {
+    "id": "section/912038/line/118/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/118/msg_text",
+    "ja": "ほうらごらん……このカラフルな\nぷよんぷよんしてるやつが四つ並ぶと……",
+    "en": "Take a look. When four of these colorful, jiggly blobs line up..."
+  },
+  {
+    "id": "section/912038/line/119/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/119/msg_text",
+    "ja": "弾けて、消えた……！",
+    "en": "They burst and disappear...!"
+  },
+  {
+    "id": "section/912038/line/12/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/12/msg_text",
+    "ja": "あ、メディーック！　って、\nこういう使い方で合ってますよね！？",
+    "en": "Oh, am I using “MEDIC!” right?!"
+  },
+  {
+    "id": "section/912038/line/120/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/120/msg_text",
+    "ja": "こっちのは携帯ゲーム機……\n電池がもつ限りどこでも遊べるぞ",
+    "en": "And here's a handheld console. You can play it anywhere until the batteries run out."
+  },
+  {
+    "id": "section/912038/line/121/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/121/msg_text",
+    "ja": "お、おおぅ……",
+    "en": "O-ohhh..."
+  },
+  {
+    "id": "section/912038/line/122/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/122/msg_text",
+    "ja": "ふふふ……果たしてお前は、この可能性の\n塊を前に我を保っていられるかな……？",
+    "en": "Hehehe... Think you can hold out in the face of all these possibilities?"
+  },
+  {
+    "id": "section/912038/line/123/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/123/msg_text",
+    "ja": "うう……うずうず……うずうず……",
+    "en": "Ugh... I wanna try it... I wanna..."
+  },
+  {
+    "id": "section/912038/line/124/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/124/msg_text",
+    "ja": "ほら、二連鎖、三連鎖、四連鎖……！",
+    "en": "And look, a two-chain, a three-chain, a four-chain...!"
+  },
+  {
+    "id": "section/912038/line/125/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/125/msg_text",
+    "ja": "――わかった。\n大人しく投降する……",
+    "en": "...Okay. I surrender."
+  },
+  {
+    "id": "section/912038/line/126/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/126/msg_text",
+    "ja": "はっはっはっはー！\n我が手に落ちたなこの幼女精霊め！",
+    "en": "Ha ha ha ha! I've got you now, you little girl of a spirit!"
+  },
+  {
+    "id": "section/912038/line/127/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/127/msg_text",
+    "ja": "どうだ、シオン！\nこの俺の華麗な手腕を見たか！",
+    "en": "What do you think, Shion?! How's that for smooth?"
+  },
+  {
+    "id": "section/912038/line/128/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/128/msg_text",
+    "ja": "もしもし、ポリスメンさんですか？\nええ、はい……今目の前で、目つきの悪い\n男が小さい女の子をゲーム機でたぶらかして",
+    "en": "Hello, officer? Yes, a shifty-looking man right in front of me is luring a little girl away with a game console..."
+  },
+  {
+    "id": "section/912038/line/129/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/129/msg_text",
+    "ja": "絶賛通報中！？",
+    "en": "You're reporting me right now?!"
+  },
+  {
+    "id": "section/912038/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/13/msg_text",
+    "ja": "むちゃくちゃ楽しんでるよな！？",
+    "en": "You're having way too much fun with this, aren't you?!"
+  },
+  {
+    "id": "section/912038/line/130/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/130/msg_text",
+    "ja": "あまりにも怪しかったものでつい……\nあ、ポリスメンの使い方って、\nこれで合ってますよね？",
+    "en": "You looked so suspicious I couldn't help myself... Oh, did I use “officer” in the right way?"
+  },
+  {
+    "id": "section/912038/line/131/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/131/msg_text",
+    "ja": "流れ的に合ってても肯定しづらいな！",
+    "en": "It was right for the situation, but I don't especially want to say it was right!"
+  },
+  {
+    "id": "section/912038/line/132/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/132/msg_text",
+    "ja": "まぁ、とりあえずティセラは\n大人しくなったからそれでよしとするか……。",
+    "en": "Well, Tisera's settled down, so I guess that's good enough."
+  },
+  {
+    "id": "section/912038/line/133/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/133/msg_text",
+    "ja": "捕虜の扱いは、じゅねーぶ条約に則ってくれ",
+    "en": "I expect you to abide by the Geneva Conventions on prisoners."
+  },
+  {
+    "id": "section/912038/line/134/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/134/msg_text",
+    "ja": "わかってる。\n三食昼寝付きでゲームやりたい放題だ",
+    "en": "I know. Three meals, naps, and all the gaming you can handle."
+  },
+  {
+    "id": "section/912038/line/14/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/14/msg_text",
+    "ja": "こうなったら、とことんまでこの可能性を\n満喫しないと損かなと思いまして！",
+    "en": "If we're doing this, I thought it'd be a shame not to enjoy this possibility to the fullest!"
+  },
+  {
+    "id": "section/912038/line/15/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/15/msg_text",
+    "ja": "ティセラさんの言ってたフィクションって、\nそういうことですよね？",
+    "en": "That's what Tisera meant when she said it was fiction, right?"
+  },
+  {
+    "id": "section/912038/line/16/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/16/msg_text",
+    "ja": "まぁ、そういうことだとは思うんだが！",
+    "en": "Well, I suppose so!"
+  },
+  {
+    "id": "section/912038/line/17/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/17/msg_text",
+    "ja": "あああ、よく見たらスバルさんの顔も\nボロボロのメタメタです！　メディーック！",
+    "en": "Aaaaah, I just looked properly and your face is a battered mess, Subaru! MEDIC!"
+  },
+  {
+    "id": "section/912038/line/18/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/18/msg_text",
+    "ja": "順応性には自信があるつもりだったけど、\nシオンには勝てないかもしれない……！",
+    "en": "I thought I was good at rolling with things, but I don't think I can compete with you, Shion...!"
+  },
+  {
+    "id": "section/912038/line/19/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/19/msg_text",
+    "ja": "もう、スバルさんってば、\n深刻になるのはやめましょう",
+    "en": "Oh, Subaru. Stop taking things so seriously."
+  },
+  {
+    "id": "section/912038/line/2/msg_text",
+    "ja": "――ロボス高地の戦場（追憶郷）・？",
+    "en": "The battlefield in the Lobos Highlands (Realm of Recollection), time unknown."
+  },
+  {
+    "id": "section/912038/line/20/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/20/msg_text",
+    "ja": "ティセラさんが満足できるよう、\nごっこ遊びも本気で付き合って\nあげるのが大人ってもんですよ！",
+    "en": "It takes a real adult to put their heart into a game of make-believe so Tisera can enjoy it!"
+  },
+  {
+    "id": "section/912038/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/21/msg_text",
+    "ja": "お前、ティセラがこれを言い出したとき\n意味深な感じで黙ってたけど、\n密かに楽しみにしてたな？",
+    "en": "You got all quiet like you were thinking something deep when Tisera suggested this. You were secretly looking forward to it, weren't you?"
+  },
+  {
+    "id": "section/912038/line/22/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/22/msg_text",
+    "ja": "さて、何のことでしょうか――",
+    "en": "Hmm, I wonder what you mean..."
+  },
+  {
+    "id": "section/912038/line/23/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/23/msg_text",
+    "ja": "あ、砲弾が止みましたよ！\n頂上の砦を目指すチャンスです！",
+    "en": "Oh, the shelling has stopped! Now's our chance to get to the fortress at the summit!"
+  },
+  {
+    "id": "section/912038/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/24/msg_text",
+    "ja": "あ、おい――",
+    "en": "Ah, hey..."
+  },
+  {
+    "id": "section/912038/line/25/msg_text",
+    "ja": "シオンが塹壕を飛び出していき、\nスバルも慌ててそのあとを追う。",
+    "en": "Shion sprang from the trench. Subaru hurried after her."
+  },
+  {
+    "id": "section/912038/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/26/msg_text",
+    "ja": "なんか、ふんわりと俺たちが麓側で、\nティセラたちが頂上側って言われて\nそうなったけど、",
+    "en": "They just sort of said we'd start at the foot and Tisera's team would take the top, and that was that..."
+  },
+  {
+    "id": "section/912038/line/27/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/27/msg_text",
+    "ja": "俺たちの勝利条件は、\n頂上の砦を落とすってことでいいんだよな？",
+    "en": "So we win if we take the fortress on the summit, right?"
+  },
+  {
+    "id": "section/912038/line/28/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/28/msg_text",
+    "ja": "おそらく、そうだと思います",
+    "en": "Yes, I would imagine so."
+  },
+  {
+    "id": "section/912038/line/29/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/29/msg_text",
+    "ja": "よし、だったら再現者を出して、\n一気にバーッていっちまおうぜっ",
+    "en": "All right. Let's call out the re-creations and rush up there in one go!"
+  },
+  {
+    "id": "section/912038/line/3/msg_text",
+    "ja": "どこまでも澄み渡る青空。轟く爆音、\n爆ぜる大地、荒れ狂う爆風。",
+    "en": "A clear blue sky stretched overhead. Blasts thundered, the ground split, and shock waves tore through the air."
+  },
+  {
+    "id": "section/912038/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/30/msg_text",
+    "ja": "元々こっちの方が人数少ないのは、\n再現者の力も込みでってことだろ",
+    "en": "There are fewer people on our side to begin with, so they must've counted our re-creations in the balance."
+  },
+  {
+    "id": "section/912038/line/31/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/31/msg_text",
+    "ja": "そこまで考えてるかどうかは\nわかりませんが、使わない手はないですね",
+    "en": "I doubt they gave it that much thought, but there's no reason not to use them."
+  },
+  {
+    "id": "section/912038/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/32/msg_text",
+    "ja": "――シオン",
+    "en": "...Shion."
+  },
+  {
+    "id": "section/912038/line/33/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/33/msg_text",
+    "ja": "なんですか、急にあらたまって",
+    "en": "What's with the sudden serious tone?"
+  },
+  {
+    "id": "section/912038/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/34/msg_text",
+    "ja": "いや、これを機にライラに\n言いたいことをぶつけちまえよ",
+    "en": "Well, this is your chance to tell Lyra what you want to tell her, straight out."
+  },
+  {
+    "id": "section/912038/line/35/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/35/msg_text",
+    "ja": "――なるほど。スバルさんがティセラさんの\n誘いに乗ったのは、そのためだったんですね。",
+    "en": "...I see. So that's why you agreed to Tisera's game."
+  },
+  {
+    "id": "section/912038/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/36/msg_text",
+    "ja": "アルコルとは一応の踏ん切りが\nついたみたいだけど、まだ俺たちに対しては\n明らかにぎこちないからな",
+    "en": "She seems to have figured out where things stand with Alcor, but she's still obviously awkward around us."
+  },
+  {
+    "id": "section/912038/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/37/msg_text",
+    "ja": "時間がかかるのはしょうがねえけど、\nいつまでもバチバチしてたら\nいざというとき背中を任せられなくなる",
+    "en": "It'll take time, sure. But if you two keep going at each other, you won't be able to watch each other's backs when it counts."
+  },
+  {
+    "id": "section/912038/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/38/msg_text",
+    "ja": "少し余裕がある今のうちに、\n打てる手をちゃんと打っておきたい",
+    "en": "We've got a little breathing room now, so I want to do what we can while we have it."
+  },
+  {
+    "id": "section/912038/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/39/msg_text",
+    "ja": "それに、そういう打算を抜きにしても――",
+    "en": "And even putting all that aside..."
+  },
+  {
+    "id": "section/912038/line/4/msg_text",
+    "ja": "巻き上げられる土砂を頭からかぶりながら、\nスバルは戦場を駆け抜ける――。",
+    "en": "As dust and debris rained on his head, Subaru ran across the battlefield."
+  },
+  {
+    "id": "section/912038/line/40/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/40/msg_text",
+    "ja": "今の二人は間合いを計りかねてるだけで、\nいがみ合わなきゃいられないほど\n相性最悪って感じには見えないんだよな",
+    "en": "It looks like you two can't figure out how close to let each other get. I don't think you're so incompatible you need to fight every moment."
+  },
+  {
+    "id": "section/912038/line/41/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/41/msg_text",
+    "ja": "最後のは、私には何とも言えませんが\nこれを切っ掛けに\nライラと話してみようとは思います",
+    "en": "I can't say whether that last part's true. But I do intend to use this chance to talk to Lyra."
+  },
+  {
+    "id": "section/912038/line/42/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/42/msg_text",
+    "ja": "それに、私は何があっても\nスバルさんを助けるって決めてますから――",
+    "en": "And I've already decided I'll help you, Subaru, no matter what happens..."
+  },
+  {
+    "id": "section/912038/line/43/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/43/msg_text",
+    "ja": "そのためなら、ライラとだって、\nちゃんと向き合わないと――",
+    "en": "To do that, I have to face Lyra properly too."
+  },
+  {
+    "id": "section/912038/line/44/msg_text",
+    "ja": "スバルとシオンは急斜面の戦場を\n駆け上がりながら、\nお互いに視線を交わして頷き合う。",
+    "en": "Running up the steep slope, Subaru and Shion exchanged a look and nodded."
+  },
+  {
+    "id": "section/912038/line/45/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/45/msg_text",
+    "ja": "それはさておいて、\nさっきから妙に静かですね",
+    "en": "That aside, it's been strangely quiet for a little while."
+  },
+  {
+    "id": "section/912038/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/46/msg_text",
+    "ja": "――言われてみると確かに。\n魔石砲を撃ってくる気配がねぇな",
+    "en": "...Now that you mention it, you're right. No sign of the magic stone cannon firing again."
+  },
+  {
+    "id": "section/912038/line/47/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/47/msg_text",
+    "ja": "ここは追憶郷ですから……\nティセラさんやライラがいれば\n弾切れの心配はないはずなんですが……",
+    "en": "We're in the Realm of Recollection. With Tisera or Lyra there, they shouldn't have to worry about running out of shells..."
+  },
+  {
+    "id": "section/912038/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/48/msg_text",
+    "ja": "だとすれば、この先に待ち受けるのは――",
+    "en": "Then what could be waiting for us up ahead...?"
+  },
+  {
+    "id": "section/912038/line/49/msg_text",
+    "ja": "スバルは視線を上げた先に、\n小さい人影が立っているのを見付ける。",
+    "en": "Subaru looked up to find a small figure standing above him."
+  },
+  {
+    "id": "section/912038/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/5/msg_text",
+    "ja": "ティセラの奴――もうちょっと、イージー\nモードにしてくれてもいいんじゃねぇか！？",
+    "en": "Damn it, Tisera! Couldn't you turn it down to easy mode just a little?!"
+  },
+  {
+    "id": "section/912038/line/50/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/912038/line/50/msg_text",
+    "ja": "ロボス高地の頂上砦が\n攻めるに易く守るに難い陣地であることは\nすでに予習済み――",
+    "en": "I've done my homework. The summit fortress in the Lobos Highlands is easy to attack and hard to defend."
+  },
+  {
+    "id": "section/912038/line/51/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/51/msg_text",
+    "ja": "だったら、こっちから\n積極的に打って出ればいい",
+    "en": "So all I have to do is bring the fight to you."
+  },
+  {
+    "id": "section/912038/line/52/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/52/msg_text",
+    "ja": "――ティセラさん！",
+    "en": "...Tisera!"
+  },
+  {
+    "id": "section/912038/line/52573/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/52573/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/912038/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/53/msg_text",
+    "ja": "頂上砦を維持する\n元々の作戦目的はどうしたんだよ！？",
+    "en": "What happened to your original mission of holding the fortress?!"
+  },
+  {
+    "id": "section/912038/line/54/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/54/msg_text",
+    "ja": "勝てばよかろうなのだ",
+    "en": "Victory is all that matters."
+  },
+  {
+    "id": "section/912038/line/55/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/55/msg_text",
+    "ja": "アルコルさんの教育の賜物ですかね？",
+    "en": "Is this the fruit of Alcor's upbringing?"
+  },
+  {
+    "id": "section/912038/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/56/msg_text",
+    "ja": "やっぱちょっと甘やかしすぎだよな",
+    "en": "He spoils her a little too much, yeah."
+  },
+  {
+    "id": "section/912038/line/57/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/57/msg_text",
+    "ja": "あたしはわりと元からこんな感じ。\n今が楽しければよかろうなのだ",
+    "en": "I've always been a bit like this. As long as it's fun now, that's all that matters."
+  },
+  {
+    "id": "section/912038/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/58/msg_text",
+    "ja": "刹那主義は将来苦労すんぞ！\n日頃の運動と食生活には気を遣っとけ！",
+    "en": "Living for the moment will catch up with you someday! Don't forget to exercise and eat right!"
+  },
+  {
+    "id": "section/912038/line/59/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/59/msg_text",
+    "ja": "あたしにとっては、どんな可能性も等価。\nなので、好きに生きる",
+    "en": "All possibilities are equally valuable to me. So I'll live as I please."
+  },
+  {
+    "id": "section/912038/line/6/msg_character",
+    "ja": "獣人の兵士",
+    "en": "Beastman Soldier"
+  },
+  {
+    "id": "section/912038/line/6/msg_text",
+    "ja": "敵に狙われているぞ！\nあの塹壕まで走れーっ！",
+    "en": "The enemy's got you in their sights! Run for the trench!"
+  },
+  {
+    "id": "section/912038/line/60/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/60/msg_text",
+    "ja": "ちょっと羨ましいですね……！",
+    "en": "I'm a little envious, actually...!"
+  },
+  {
+    "id": "section/912038/line/60938/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/60938/msg_text",
+    "ja": "――っ！？",
+    "en": "...?!"
+  },
+  {
+    "id": "section/912038/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/61/msg_text",
+    "ja": "シオンも結構そんなところありそうだけどな",
+    "en": "I think you've already got a bit of that in you yourself, Shion."
+  },
+  {
+    "id": "section/912038/line/62/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/62/msg_text",
+    "ja": "なっ――！？\n失礼じゃないですか、スバルさん！",
+    "en": "Wha...?! That's rude, Subaru!"
+  },
+  {
+    "id": "section/912038/line/63/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/63/msg_text",
+    "ja": "仲間割れしたところを的確に狙う。\nやれえ、者ども！",
+    "en": "We'll strike right when they start fighting among themselves. Get them, my troops!"
+  },
+  {
+    "id": "section/912038/line/64/msg_character",
+    "ja": "王国軍兵士たち",
+    "en": "Royal Army Soldiers"
+  },
+  {
+    "id": "section/912038/line/64/msg_text",
+    "ja": "おおおーっ！",
+    "en": "OOOOH!"
+  },
+  {
+    "id": "section/912038/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/65/msg_text",
+    "ja": "きた！\nつか、もうこれ戦争ごっこじゃねぇな！？",
+    "en": "Here they come! Isn't this past the point where it's make-believe war?!"
+  },
+  {
+    "id": "section/912038/line/66/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/66/msg_text",
+    "ja": "将自らが前線に出ることで\n兵の士気が上がっている――あ、いたっ！",
+    "en": "When the general takes the field herself, it raises the soldiers' morale... Ow!"
+  },
+  {
+    "id": "section/912038/line/67/msg_text",
+    "ja": "兵の一人が腰に提げている剣の鞘が、\nティセラのおでこをしたたかに打った。",
+    "en": "The scabbard at one soldier's hip gave Tisera a good whack on the forehead."
+  },
+  {
+    "id": "section/912038/line/68/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/68/msg_text",
+    "ja": "どうやら、ティセラさんの指示で動いている\nわけではなさそうですね……再現者や改竄者\nの類ではなく、単なるロボス高地の背景です",
+    "en": "They aren't following her orders. No re-creations or Altered. They're just background from the Lobos Highlands."
+  },
+  {
+    "id": "section/912038/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/69/msg_text",
+    "ja": "背景でも、立ち塞がるなら\nぶっ飛ばすしかねぇよな。いくぜ！",
+    "en": "Background or not, if they're in the way, we've gotta blast through. Here we go!"
+  },
+  {
+    "id": "section/912038/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/7/msg_text",
+    "ja": "おわわあぁっ！",
+    "en": "Whoa-aaaah!"
+  },
+  {
+    "id": "section/912038/line/70/msg_text",
+    "ja": "スバルが呼び出した再現者たちが、\n坂を駆け下りてくる王国軍の兵士たちを\n蹴散らしていく。",
+    "en": "Subaru's re-creations scattered the Royal Army soldiers rushing down the slope."
+  },
+  {
+    "id": "section/912038/line/71/msg_character",
+    "ja": "王国軍兵士たち",
+    "en": "Royal Army Soldiers"
+  },
+  {
+    "id": "section/912038/line/71/msg_text",
+    "ja": "おわあああっ！？",
+    "en": "WHOA-AAAAH?!"
+  },
+  {
+    "id": "section/912038/line/72/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/72/msg_text",
+    "ja": "やはり王国軍兵士では無理……\nかくなる上は、切り札を出す",
+    "en": "The Royal Army wasn't enough after all... Time to bring out my trump card."
+  },
+  {
+    "id": "section/912038/line/73/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/73/msg_text",
+    "ja": "気を付けてください、スバルさん！\nティセラさんは何かを呼ぼうとしてます！",
+    "en": "Watch out, Subaru! Tisera's about to summon something!"
+  },
+  {
+    "id": "section/912038/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/74/msg_text",
+    "ja": "何かって――",
+    "en": "What kind of something...?"
+  },
+  {
+    "id": "section/912038/line/75/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/75/msg_text",
+    "ja": "ナツキ・スバルの記憶より\nきたれ鉄の怪鳥――",
+    "en": "From the memories of Subaru Natsuki, come forth, iron bird of terror..."
+  },
+  {
+    "id": "section/912038/line/76/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/76/msg_text",
+    "ja": "ばびゅーん",
+    "en": "Zwoooosh."
+  },
+  {
+    "id": "section/912038/line/77/msg_text",
+    "ja": "ティセラが頭上に展開した巨大な魔法陣から\nごごごと姿を現し、大空へと飛び立った\n巨大な影。",
+    "en": "A great shadow rumbled out of the magic circle over Tisera's head and took flight."
+  },
+  {
+    "id": "section/912038/line/78/msg_text",
+    "ja": "それは、スバルが元の世界で\n戦闘機と呼んでいたものだった。",
+    "en": "It was what Subaru knew as a fighter jet in his old world."
+  },
+  {
+    "id": "section/912038/line/79/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/79/msg_text",
+    "ja": "あ、あれは――なんなんですか！？\nあんなでかいのがあんな速さで飛ぶなんて",
+    "en": "Wh-what is that?! Something that huge moving that fast through the sky?"
+  },
+  {
+    "id": "section/912038/line/8/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/8/msg_text",
+    "ja": "スバルさん、急いでください！",
+    "en": "Hurry, Subaru!"
+  },
+  {
+    "id": "section/912038/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/80/msg_text",
+    "ja": "お、俺が元いた世界の兵器だと！？",
+    "en": "A weapon from my world?!"
+  },
+  {
+    "id": "section/912038/line/81/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/81/msg_text",
+    "ja": "これで驚くのはまだ早い",
+    "en": "It's a little early to be shocked."
+  },
+  {
+    "id": "section/912038/line/82/msg_text",
+    "ja": "今度は地面に巨大な魔法陣を展開し、\nティセラが新たな兵器を呼び出す。",
+    "en": "Tisera drew a vast magic circle on the ground this time and summoned another weapon."
+  },
+  {
+    "id": "section/912038/line/83/msg_text",
+    "ja": "巨大な砲身を備えた、\n迷彩柄の鉄塊の如き巨大車両……！",
+    "en": "An enormous metal vehicle in camouflage, with a massive cannon barrel...!"
+  },
+  {
+    "id": "section/912038/line/84/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/84/msg_text",
+    "ja": "せ、戦車……！？\nそんなのってありかよ！",
+    "en": "A-a tank?! How's that even fair?!"
+  },
+  {
+    "id": "section/912038/line/85/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/85/msg_text",
+    "ja": "ぱんつぁー・ふぉー",
+    "en": "Panzer vor."
+  },
+  {
+    "id": "section/912038/line/86/msg_text",
+    "ja": "戦車の砲塔がゆっくりと回り、\n耳を聾する爆音とともに砲撃が放たれた。",
+    "en": "The turret turned slowly. The tank fired with a deafening roar."
+  },
+  {
+    "id": "section/912038/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/87/msg_text",
+    "ja": "み、みんな、頼む！",
+    "en": "E-everyone, help me out!"
+  },
+  {
+    "id": "section/912038/line/88/msg_text",
+    "ja": "スバルは呼び出していた再現者たちを集めて\nティセラが呼び出した\nスバルの世界の軍事兵器と対峙させる。",
+    "en": "Subaru gathered his re-creations to face the weapons Tisera had summoned from his world."
+  },
+  {
+    "id": "section/912038/line/89/msg_character",
+    "ja": "ティセラ",
+    "en": "Tisera"
+  },
+  {
+    "id": "section/912038/line/89/msg_text",
+    "ja": "魔法ばーさす科学、夢の戦い……！",
+    "en": "Magic versus science. A battle straight out of a dream...!"
+  },
+  {
+    "id": "section/912038/line/9/msg_character",
+    "ja": "獣人の兵士",
+    "en": "Beastman Soldier"
+  },
+  {
+    "id": "section/912038/line/9/msg_text",
+    "ja": "ぐ、ううう……",
+    "en": "Ngh... Urgh..."
+  },
+  {
+    "id": "section/912038/line/90/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/90/msg_text",
+    "ja": "もはや戦争でも何でもねぇ！",
+    "en": "This isn't even a war anymore!"
+  },
+  {
+    "id": "section/912038/line/91/msg_text",
+    "ja": "戦闘機の翼から離れたミサイルが、戦車の\n耳を聾する爆音とともに放たれる砲撃が、\n周囲の亜人連合の兵士たちを吹き飛ばす。",
+    "en": "Missiles flew from the jet's wings. The tank fired again. The Alliance soldiers went flying."
+  },
+  {
+    "id": "section/912038/line/92/msg_character",
+    "ja": "獣人の兵士たち",
+    "en": "Beastman Soldiers"
+  },
+  {
+    "id": "section/912038/line/92/msg_text",
+    "ja": "うわあああっ！",
+    "en": "AAAAAAH!"
+  },
+  {
+    "id": "section/912038/line/93/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/93/msg_text",
+    "ja": "こ、これがスバルさんの世界の\n兵器なんですか……",
+    "en": "Are th-those the weapons people use in your world, Subaru...?"
+  },
+  {
+    "id": "section/912038/line/94/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/94/msg_text",
+    "ja": "ティセラの奴、完全に新しい\nおもちゃを手に入れた子どもだな……！",
+    "en": "Tisera's a kid who just got her hands on a brand-new toy...!"
+  },
+  {
+    "id": "section/912038/line/95/msg_character",
+    "ja": "シオン",
+    "en": "Shion"
+  },
+  {
+    "id": "section/912038/line/95/msg_text",
+    "ja": "それより的確な表現が見当たらない\nレベルでそれですね……！",
+    "en": "I couldn't find a more accurate way to put it myself...!"
+  },
+  {
+    "id": "section/912038/line/96/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/96/msg_text",
+    "ja": "けど――",
+    "en": "But..."
+  },
+  {
+    "id": "section/912038/line/97/msg_text",
+    "ja": "戦車の主砲がぶっ放した榴弾を\n剣士の再現者が両断し、",
+    "en": "A re-created swordsman sliced through the tank's shell..."
+  },
+  {
+    "id": "section/912038/line/98/msg_text",
+    "ja": "飛来する戦闘機の機関砲の掃射を\n魔法使いの再現者が\n土魔法で作り出した壁で受け止める。",
+    "en": "...and a re-created mage raised an earthen wall to stop the fighter's cannon fire."
+  },
+  {
+    "id": "section/912038/line/99/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/912038/line/99/msg_text",
+    "ja": "なんか、普通に戦えてるな……！\nむしろこっちが優勢！？",
+    "en": "We're holding our own like this is no big deal...! Are we actually winning?!"
+  },
+  {
+    "id": "section/912038/name",
+    "ja": "第八節　8-15　第一次追憶郷大戦",
+    "en": "Section 8 · 8-15 · The First Great Realm of Recollection War"
+  },
+  {
+    "id": "section/912038/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/912038/summary",
+    "ja": "第八節　8-15　第一次追憶郷大戦",
+    "en": "Section 8 · 8-15 · The First Great Realm of Recollection War"
+  }
+]

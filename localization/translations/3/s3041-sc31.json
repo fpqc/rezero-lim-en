@@ -1,0 +1,72 @@
+[
+  {
+    "id": "section/3041/line/50/msg_text",
+    "ja": "――脱獄についてまず相談をするのはオッ\nトーか、リカードたちか。",
+    "en": "Should Subaru talk about the escape with Otto first, or with Ricardo and the boys?"
+  },
+  {
+    "id": "section/3041/line/51/msg_text",
+    "ja": "――ギルモア監獄の廊下・昼",
+    "en": "—Gilmore Prison corridor, daytime"
+  },
+  {
+    "id": "section/3041/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/52/msg_text",
+    "ja": "さて、脱獄の話をまず持ちかけるとしたら、\nどっちがいいかな……",
+    "en": "All right. Which of them should I bring up the jailbreak with first…?"
+  },
+  {
+    "id": "section/3041/line/52/option/0/msg_quote",
+    "ja": "こういうとき悪知恵が働きそうなのは、\nやっぱオットーの方かもな",
+    "en": "Otto’s probably the one who can come up with something sneaky at a time like this."
+  },
+  {
+    "id": "section/3041/line/52/option/0/msg_quote_subject",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/52/option/1/msg_quote",
+    "ja": "こういうときに頼りになるのは、\nやっぱりリカードたちか",
+    "en": "Ricardo and the boys are probably the ones I can count on at a time like this."
+  },
+  {
+    "id": "section/3041/line/52/option/1/msg_quote_subject",
+    "ja": "リカードたち",
+    "en": "Ricardo and the boys"
+  },
+  {
+    "id": "section/3041/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/53/msg_text",
+    "ja": "よし、まずはオットーに相談してみよう",
+    "en": "All right. I’ll start by talking to Otto."
+  },
+  {
+    "id": "section/3041/line/98/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/98/msg_text",
+    "ja": "よし、まずはリカードたちのところに\nいってみよう",
+    "en": "All right. I’ll go find Ricardo and the boys first."
+  },
+  {
+    "id": "section/3041/scene/31/name",
+    "ja": "脱獄の相談相手は……",
+    "en": "Who to Ask About Breaking Out"
+  },
+  {
+    "id": "section/3041/scene/31/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

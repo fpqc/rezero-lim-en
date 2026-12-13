@@ -1,0 +1,874 @@
+{
+  "data/index.json": {
+    "9": {
+      "name": [
+        "新章4 名探偵スバル",
+        "New Chapter 4: Subaru the Great Detective"
+      ],
+      "title": [
+        "新章4",
+        "New Chapter 4"
+      ],
+      "sections": {
+        "0": {
+          "name": [
+            "第1話",
+            "Episode 1"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "謎解きは朝食の前に",
+                "A Mystery Before Breakfast"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "使用人は躊躇わない",
+                "The Servant Doesn't Hesitate"
+              ],
+              "route": [
+                "IFルート：Coming soon...",
+                "IF Route: Coming soon…"
+              ]
+            }
+          },
+          "summary": [
+            "ロズワール不在の屋敷で、朝から\nちょっとした事件が持ち上がり……",
+            "While Roswaal is away, a small mystery crops up at the mansion first thing in the morning…"
+          ]
+        },
+        "1": {
+          "name": [
+            "第2話",
+            "Episode 2"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ある閉ざされた森の洋館で",
+                "In a Manor Secluded in the Forest"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "宴に参加することになったスバルたちは\n森の奥にある洋館へ出向く。",
+            "Subaru and the others are to attend a banquet, so they head to a manor deep in the forest."
+          ]
+        },
+        "2": {
+          "name": [
+            "第3話",
+            "Episode 3"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "招かれた客たちの宴",
+                "A Banquet for the Invited Guests"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "集まった客たちを前に、\nレジナルドが宴の開幕を告げる。",
+            "With the guests assembled before him, Reginald announces the start of the banquet."
+          ]
+        },
+        "3": {
+          "name": [
+            "第4話",
+            "Episode 4"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "お会いできて光栄です",
+                "It's an Honor to Meet You"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "宴の最中、スバルたちにユリウスによく\n似た男、マーロックが声をかけてくる。",
+            "During the banquet, a man named Marlock who looks remarkably like Julius approaches Subaru and the others."
+          ]
+        },
+        "4": {
+          "name": [
+            "第5話",
+            "Episode 5"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "転がる宝玉を抱きしめて",
+                "Catching the Rolling Jewel"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "レジナルドの提案により、スバルたちは\n『試練の宝玉』を見にいくことになる。",
+            "At Reginald's suggestion, Subaru and the others go to see the Jewel of Trials."
+          ]
+        },
+        "5": {
+          "name": [
+            "第6話",
+            "Episode 6"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ターナー家の怪事件",
+                "The Strange Case of the Turner Family"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "布と商人の謎入りロッカー",
+                "A Locker with Cloth, a Merchant, and a Mystery"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "早朝、館に悲鳴が響き渡る。\nそれはいわば、事件の開幕を\n告げる第一声だった。",
+            "A scream echoes through the manor early in the morning. It is, you might say, the first sound of the case unfolding."
+          ]
+        },
+        "6": {
+          "name": [
+            "第7話",
+            "Episode 7"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "『剣聖』は推理しない",
+                "The Sword Saint Doesn't Deduce"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "『剣聖』と人形商",
+                "The Sword Saint and the Doll Merchant"
+              ],
+              "route": [
+                "IFルート：Coming soon...",
+                "IF Route: Coming soon…"
+              ]
+            }
+          },
+          "summary": [
+            "館に到着したラインハルトは状況を聞くと、\nある人物が犯人だと口にする。",
+            "Reinhard arrives at the manor, hears what's happened, and names someone as the culprit."
+          ]
+        },
+        "7": {
+          "name": [
+            "第8話",
+            "Episode 8"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "犯人Mの慢心",
+                "Culprit M's Hubris"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "事件の解決に乗り出したスバルたちは、\n現場検証を行うが……",
+            "Subaru and the others set out to solve the case and examine the scene, but…"
+          ]
+        },
+        "8": {
+          "name": [
+            "第9話",
+            "Episode 9"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "走る大捜査線",
+                "The Investigation Hits the Ground Running"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "オットー入りロッカー事件",
+                "The Case of Otto in the Locker"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "謎が深まる中、エミリアのふとした\n呟きによって、スバルは別の懸念を抱く……",
+            "As the mystery deepens, an offhand remark from Emilia gives Subaru something else to worry about…"
+          ]
+        },
+        "9": {
+          "name": [
+            "第10話",
+            "Episode 10"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "使用人のあやまち",
+                "A Servant's Mistake"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "動く人形",
+                "The Doll That Moves"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "エミリアの追及に、言葉を詰まらせる\nコーデリア。唇を震わせ、\n彼女が口を開こうとしたときだった……",
+            "Cordelia is at a loss for words under Emilia's questioning. Her lips tremble, and just as she opens her mouth to speak…"
+          ]
+        },
+        "10": {
+          "name": [
+            "第11話",
+            "Episode 11"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "カンタンロンパ",
+                "Elementary Ronpa"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "一同を大広間に集め、スバルは今回の\n事件についての推理を述べ始める。",
+            "Subaru gathers everyone in the great hall and begins to lay out his deductions about the case."
+          ]
+        },
+        "11": {
+          "name": [
+            "第12話",
+            "Episode 12"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "順当裁判",
+                "A Straightforward Turnabout"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "ついにスバルは、モースが犯人であると\n宣言した。しかし、モースは犯行を否定し、\n悪足掻きを始める。",
+            "At last Subaru declares that Morse is the culprit. But Morse denies the crime and starts making desperate excuses."
+          ]
+        },
+        "12": {
+          "name": [
+            "第13話",
+            "Episode 13"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "ターナー邸の窃盗",
+                "The Theft at Turner Manor"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "自身の犯行を認めたモース。\nしかし、追い詰められたはずのモースは\n不敵な笑みを浮かべ……",
+            "Morse admits to the crime. But just when he seems to be cornered, a brazen smile crosses his face…"
+          ]
+        },
+        "13": {
+          "name": [
+            "第14話",
+            "Episode 14"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "怪盗『九十九面相』",
+                "Ninety-Nine Faces, the Phantom Thief"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "姿を現した怪盗『九十九面相』。\nスバルたちは宝玉を取り戻そうと動くが……",
+            "The phantom thief Ninety-Nine Faces appears. Subaru and the others make a move to get the jewel back, but…"
+          ]
+        },
+        "14": {
+          "name": [
+            "第15話",
+            "Episode 15"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "レジナルド・ターナー",
+                "Reginald Turner"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "レジナルドの頼みで、押し寄せる魔獣たちを\n足止めしようとするスバルたち。\n果たして手立てはあるのか？　",
+            "At Reginald's request, Subaru and the others try to hold off a horde of mabeasts. Do they have any way of stopping them?"
+          ]
+        },
+        "15": {
+          "name": [
+            "第16話",
+            "Episode 16"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "魍魎の宝玉",
+                "The Jewel of Phantoms"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "レジナルドの奮闘により、試練は終わった。\nしかし、スバルたちは宝玉の中から\n出ることができず……",
+            "Thanks to Reginald's efforts, the trial ends. But Subaru and the others are unable to leave the jewel…"
+          ]
+        },
+        "16": {
+          "name": [
+            "第17話",
+            "Episode 17"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "最古ロジカル",
+                "The Oldest Logic"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "邪精霊の圧倒的な力に、スバルたちは\n追い詰められていく。打開策はあるのか？",
+            "The evil spirit's overwhelming power backs Subaru and the others into a corner. Is there a way out?"
+          ]
+        },
+        "17": {
+          "name": [
+            "第18話",
+            "Episode 18"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "赤の炎",
+                "Crimson Flame"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "貴方に未来と幸福を",
+                "A Future and Happiness for You"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "スバルの機転によって、\n邪精霊は倒された。しかし……",
+            "Thanks to Subaru's quick thinking, the evil spirit is defeated. However…"
+          ]
+        },
+        "18": {
+          "name": [
+            "第19話",
+            "Episode 19"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "そしてみんな帰っていった",
+                "And Then They All Went Home"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            },
+            "1": {
+              "name": [
+                "名探偵スバル",
+                "Subaru the Great Detective"
+              ],
+              "route": [
+                "本編",
+                "Main Story"
+              ]
+            }
+          },
+          "summary": [
+            "宝玉をめぐる事件は幕を閉じた。\n館を訪れた者たちは\nそれぞれの日常に帰っていく。",
+            "The case of the jewel comes to an end. The manor's guests each return to their everyday lives."
+          ]
+        },
+        "19": {
+          "name": [
+            "第2話",
+            "Episode 2"
+          ],
+          "route": [
+            "IFルート：ラム",
+            "Ram IF Route"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "使用人は見逃さない",
+                "The Servant Misses Nothing"
+              ],
+              "route": [
+                "本編ラム",
+                "Main Story: Ram"
+              ]
+            },
+            "1": {
+              "name": [
+                "使用人は騙されない",
+                "The Servant Won't Be Fooled"
+              ],
+              "route": [
+                "本編ラム",
+                "Main Story: Ram"
+              ]
+            }
+          },
+          "summary": [
+            "集まった客たちを前に、\nレジナルドが宴の開幕を告げる。",
+            "With the guests assembled before him, Reginald announces the start of the banquet."
+          ]
+        },
+        "20": {
+          "name": [
+            "第3話",
+            "Episode 3"
+          ],
+          "route": [
+            "IFルート：ラム",
+            "Ram IF Route"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "使用人は見捨てない",
+                "The Servant Won't Leave Anyone Behind"
+              ],
+              "route": [
+                "本編ラム",
+                "Main Story: Ram"
+              ]
+            },
+            "1": {
+              "name": [
+                "使用人は容赦しない",
+                "The Servant Shows No Mercy"
+              ],
+              "route": [
+                "本編ラム",
+                "Main Story: Ram"
+              ]
+            }
+          },
+          "summary": [
+            "『試練の宝玉』の廃棄を提案するラム。\n動揺するスバルたちにラムは言葉を続ける。",
+            "Ram suggests disposing of the Jewel of Trials. Subaru and the others are shaken, but Ram keeps talking."
+          ]
+        },
+        "21": {
+          "name": [
+            "第4話",
+            "Episode 4"
+          ],
+          "route": [
+            "IFルート：ラム",
+            "Ram IF Route"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "使用人は触れさせない",
+                "The Servant Keeps Their Hands Off"
+              ],
+              "route": [
+                "本編ラム",
+                "Main Story: Ram"
+              ]
+            },
+            "1": {
+              "name": [
+                "使用人は推理しない",
+                "The Servant Doesn't Deduce"
+              ],
+              "route": [
+                "本編ラム",
+                "Main Story: Ram"
+              ]
+            }
+          },
+          "summary": [
+            "スバルたちが見守る中、\nレジナルドが宝玉の破壊を試みるが……",
+            "Reginald tries to destroy the jewel as Subaru and the others look on, but…"
+          ]
+        },
+        "22": {
+          "name": [
+            "第8話",
+            "Episode 8"
+          ],
+          "route": [
+            "本編：ラインハルト",
+            "Main Story: Reinhard"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "『剣聖』と破天荒な使用人",
+                "The Sword Saint and the Unruly Servant"
+              ],
+              "route": [
+                "本編：ラインハルト",
+                "Main Story: Reinhard"
+              ]
+            },
+            "1": {
+              "name": [
+                "『剣聖』と使用人頭",
+                "The Sword Saint and the Head Servant"
+              ],
+              "route": [
+                "本編：ラインハルト",
+                "Main Story: Reinhard"
+              ]
+            }
+          },
+          "summary": [
+            "現場検証を行うスバルたち。\n捜査の中、ラインハルトが\n新たな情報を入手する。",
+            "Subaru and the others examine the scene. In the course of the investigation, Reinhard comes across new information."
+          ]
+        },
+        "23": {
+          "name": [
+            "第9話",
+            "Episode 9"
+          ],
+          "route": [
+            "本編：ラインハルト",
+            "Main Story: Reinhard"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "『剣聖』と『――』",
+                "The Sword Saint and “——”"
+              ],
+              "route": [
+                "本編：ラインハルト",
+                "Main Story: Reinhard"
+              ]
+            },
+            "1": {
+              "name": [
+                "『剣聖』と証拠品",
+                "The Sword Saint and the Evidence"
+              ],
+              "route": [
+                "本編：ラインハルト",
+                "Main Story: Reinhard"
+              ]
+            }
+          },
+          "summary": [
+            "コーデリアから、彼女の犯行について\n聞き終えたスバルたちに、\nある人物が話しかけてくる……",
+            "Subaru and the others have just heard Cordelia's account of her crime when someone approaches them…"
+          ]
+        },
+        "24": {
+          "name": [
+            "第10話",
+            "Episode 10"
+          ],
+          "route": [
+            "本編：ラインハルト",
+            "Main Story: Reinhard"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "『剣聖』と冴えた推理",
+                "The Sword Saint and a Sharp Deduction"
+              ],
+              "route": [
+                "本編：ラインハルト",
+                "Main Story: Reinhard"
+              ]
+            }
+          },
+          "summary": [
+            "一同を大広間に集め、スバルは\n今回の事件についての推理を述べ始める。",
+            "Subaru gathers everyone in the great hall and begins to lay out his deductions about the case."
+          ]
+        },
+        "25": {
+          "name": [
+            "第11話",
+            "Episode 11"
+          ],
+          "route": [
+            "本編：ラインハルト",
+            "Main Story: Reinhard"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "『剣聖』と犯人",
+                "The Sword Saint and the Culprit"
+              ],
+              "route": [
+                "本編：ラインハルト",
+                "Main Story: Reinhard"
+              ]
+            }
+          },
+          "summary": [
+            "ついにラインハルトは、\nモースが犯人であると宣言した。しかし、\nモースの余裕の態度が崩れることはなく……",
+            "At last Reinhard declares that Morse is the culprit. But Morse remains as unruffled as ever…"
+          ]
+        },
+        "26": {
+          "name": [
+            "第12話",
+            "Episode 12"
+          ],
+          "route": [
+            "本編：ラインハルト",
+            "Main Story: Reinhard"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "『剣聖』と『試練の宝玉』",
+                "The Sword Saint and the Jewel of Trials"
+              ],
+              "route": [
+                "本編：ラインハルト",
+                "Main Story: Reinhard"
+              ]
+            },
+            "1": {
+              "name": [
+                "『剣聖』と決着",
+                "The Sword Saint and the Reckoning"
+              ],
+              "route": [
+                "本編：ラインハルト",
+                "Main Story: Reinhard"
+              ]
+            }
+          },
+          "summary": [
+            "本性を現したモースの口から、\n『試練の宝玉』の真実が語られる。",
+            "Morse shows his true colors and reveals the truth about the Jewel of Trials."
+          ]
+        },
+        "27": {
+          "name": [
+            "第13話",
+            "Episode 13"
+          ],
+          "route": [
+            "本編：ラインハルト",
+            "Main Story: Reinhard"
+          ],
+          "scenes": {
+            "0": {
+              "name": [
+                "『剣聖』と友人",
+                "The Sword Saint and a Friend"
+              ],
+              "route": [
+                "本編：ラインハルト",
+                "Main Story: Reinhard"
+              ]
+            }
+          },
+          "summary": [
+            "宝玉をめぐる事件は幕を閉じた。\n館を訪れた者たちは\nそれぞれの日常に帰っていく。",
+            "The case of the jewel comes to an end. The manor's guests each return to their everyday lives."
+          ]
+        }
+      }
+    }
+  }
+}

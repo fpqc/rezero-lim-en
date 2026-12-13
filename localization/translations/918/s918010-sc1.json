@@ -1,0 +1,872 @@
+[
+  {
+    "id": "section/918010/line/1/msg_text",
+    "ja": "――失点を防ぐため、次なる策を練るスバル\nとジャイアントキリングスだったが……",
+    "en": "Subaru and the Giant Killers look for another way to keep Reinhard from scoring..."
+  },
+  {
+    "id": "section/918010/line/10/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/10/msg_text",
+    "ja": "大体、ベティーを見ている暇があったら、\n守備に集中するかしら",
+    "en": "Anyway, if you have time to watch Betty, you should pay attention to your own fielding, I suppose."
+  },
+  {
+    "id": "section/918010/line/11/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/918010/line/11/msg_text",
+    "ja": "残念ながら、こっちにくるのは\n飛んでも届かない大飛球ばかりでねーぇ",
+    "en": "I'm afraid everything that comes my way is hit so far I can't reach it, even flying."
+  },
+  {
+    "id": "section/918010/line/12/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/918010/line/12/msg_text",
+    "ja": "やることがなくて、\n少々退屈していたところだぁーよ",
+    "en": "I have nothing to do and I'm getting a little booored."
+  },
+  {
+    "id": "section/918010/line/13/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/13/msg_text",
+    "ja": "それは羨ましい話なのよ",
+    "en": "Betty envies you, in fact."
+  },
+  {
+    "id": "section/918010/line/14/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/918010/line/14/msg_text",
+    "ja": "もし君が疲れているのなら、\n代わって私が投げてもいいけーぇれど",
+    "en": "If you're tired, I could take over and pitch for yooou."
+  },
+  {
+    "id": "section/918010/line/15/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/918010/line/15/msg_text",
+    "ja": "ベアトリス、頑張ってー！",
+    "en": "Beatrice, you've got this!"
+  },
+  {
+    "id": "section/918010/line/15980/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/15980/msg_text",
+    "ja": "――あ",
+    "en": "Ah...!"
+  },
+  {
+    "id": "section/918010/line/16/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/918010/line/16/msg_text",
+    "ja": "先ほどはナイスピッチでした。\nベアトリス様。\nこの回も是非お願いします！",
+    "en": "That was some fine pitching, Lady Beatrice. We're counting on you this inning too!"
+  },
+  {
+    "id": "section/918010/line/17/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/918010/line/17/msg_text",
+    "ja": "ふふん、ベティーならやり遂げてくれるよ",
+    "en": "Heh. I know Betty can do it."
+  },
+  {
+    "id": "section/918010/line/18/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/18/msg_text",
+    "ja": "――。ロズワール、\n余計な気遣いは不要かしら",
+    "en": "...Roswaal, there's no need to fuss, I suppose."
+  },
+  {
+    "id": "section/918010/line/19/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/19/msg_text",
+    "ja": "今この場は、\nベティーがチームに任されているのよ",
+    "en": "The team has put Betty in charge here, in fact."
+  },
+  {
+    "id": "section/918010/line/2/msg_text",
+    "ja": "――野球場・昼",
+    "en": "Ballpark, Day"
+  },
+  {
+    "id": "section/918010/line/20/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/918010/line/20/msg_text",
+    "ja": "そうかい？　それは少し残念だ",
+    "en": "Is that so? Well, that's a bit disappointing."
+  },
+  {
+    "id": "section/918010/line/20139/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/20139/msg_text",
+    "ja": "――――",
+    "en": "..."
+  },
+  {
+    "id": "section/918010/line/21/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/21/msg_text",
+    "ja": "どうしてもやりたいなら、\nあの男に頼むかしら",
+    "en": "If you want to pitch that badly, I suppose you could ask that man."
+  },
+  {
+    "id": "section/918010/line/22/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/918010/line/22/msg_text",
+    "ja": "それには及ばないとーぉも",
+    "en": "There'll be no need for thaaat."
+  },
+  {
+    "id": "section/918010/line/23/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/918010/line/23/msg_text",
+    "ja": "どうやら『やきゅう』には、\n活躍する方法が色々あるみたいだからねーぇ",
+    "en": "There seem to be plenty of ways to make yourself useful in baseball."
+  },
+  {
+    "id": "section/918010/line/24/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/24/msg_text",
+    "ja": "よし、消える空間魔球だ。\n頼んだぜベア子",
+    "en": "All right, cover the batter with mist again. I'm counting on you, Beako."
+  },
+  {
+    "id": "section/918010/line/25/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/25/msg_text",
+    "ja": "言われなくても、わかってるのよ！",
+    "en": "I don't need you to tell me, in fact!"
+  },
+  {
+    "id": "section/918010/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/26/msg_text",
+    "ja": "パック！　いったぞ！",
+    "en": "Puck! Your way!"
+  },
+  {
+    "id": "section/918010/line/27/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/918010/line/27/msg_text",
+    "ja": "うん、わかってる。\nけど、これはちょっと――",
+    "en": "I know, I know. But this is a little..."
+  },
+  {
+    "id": "section/918010/line/28/msg_text",
+    "ja": "パックが球を追いかけるが、\n弾丸のような球が頭上を通り抜け――",
+    "en": "Puck gives chase, but the ball whistles over his head like a bullet..."
+  },
+  {
+    "id": "section/918010/line/29/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/29/msg_text",
+    "ja": "――まだかしら！",
+    "en": "It's not over, I suppose!"
+  },
+  {
+    "id": "section/918010/line/3/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/3/msg_text",
+    "ja": "はあ……ラインハルトを抑えるためとは\nいえ、こんなに魔法を使わせるなんて、\nべ、ベティー使いが荒すぎるのよ",
+    "en": "Sigh... Whatever it takes to stop Reinhard, making me use this much magic... Y-you're working Betty too hard, in fact."
+  },
+  {
+    "id": "section/918010/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/30/msg_text",
+    "ja": "そうだ、魔法で転移させりゃいい！\n今度こそ――",
+    "en": "That's right! Use magic to bring it back! This time..."
+  },
+  {
+    "id": "section/918010/line/31/msg_text",
+    "ja": "しかし、打球は勢いを止めることなく、\n再度フェンスを超えていった。",
+    "en": "But the ball keeps its momentum and clears the fence a second time."
+  },
+  {
+    "id": "section/918010/line/32/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/918010/line/32/msg_text",
+    "ja": "――今のは、いい当たりだった",
+    "en": "I hit that one well."
+  },
+  {
+    "id": "section/918010/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/33/msg_text",
+    "ja": "ほ、ホームラン……",
+    "en": "A-a home run..."
+  },
+  {
+    "id": "section/918010/line/34/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/34/msg_text",
+    "ja": "ぐ……もう、無理なのよ",
+    "en": "Ngh... Betty can't do any more."
+  },
+  {
+    "id": "section/918010/line/35/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/35/msg_text",
+    "ja": "ベア子……",
+    "en": "Beako..."
+  },
+  {
+    "id": "section/918010/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/36/msg_text",
+    "ja": "――。元気出せよ、お前らしくもない。\nそれにちゃんと前半は通用してたんだ。\nまだまだお前はこれからだぜ",
+    "en": "...Hey, cheer up. This isn't like you. And it did work early on. You've still got more to show us."
+  },
+  {
+    "id": "section/918010/line/37/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/37/msg_text",
+    "ja": "転移で球を戻しても、\n視界を遮っても無駄だったかしら。\nもう打つ手がないのよ",
+    "en": "I moved the ball back and took away his sight, and neither worked, I suppose. Betty has no moves left."
+  },
+  {
+    "id": "section/918010/line/38/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/38/msg_text",
+    "ja": "それは……",
+    "en": "That's..."
+  },
+  {
+    "id": "section/918010/line/38654/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/918010/line/38654/msg_text",
+    "ja": "――ふつ",
+    "en": "Hah!"
+  },
+  {
+    "id": "section/918010/line/39/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/39/msg_text",
+    "ja": "ベティーはその辺で土をいじっておくかしら",
+    "en": "Betty will go play with the dirt over there, I suppose."
+  },
+  {
+    "id": "section/918010/line/4/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/4/msg_text",
+    "ja": "――。\nでも、あの男を止めるには、\nもうひと踏ん張りしなきゃならないかしら",
+    "en": "...But we'll have to dig a little deeper if we're going to stop that man, I suppose."
+  },
+  {
+    "id": "section/918010/line/40/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/918010/line/40/msg_text",
+    "ja": "ベアトリス！\nさっきの魔法、すごーくよかったわ",
+    "en": "Beatrice! That magic was reeeally good!"
+  },
+  {
+    "id": "section/918010/line/41/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/918010/line/41/msg_text",
+    "ja": "連続で投げたから打たれちゃったけど、\nきっとまた必要になると思うの。\nだから、またお願い！",
+    "en": "He managed to hit it because we used it in a row, but I'm sure we'll need it again. So please help us again!"
+  },
+  {
+    "id": "section/918010/line/42/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/42/msg_text",
+    "ja": "お前……",
+    "en": "You..."
+  },
+  {
+    "id": "section/918010/line/43/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/43/msg_text",
+    "ja": "……ふん、当然なのよ。\nベティーがいないと、\nお前たちはまともに守備もできないかしら",
+    "en": "...Hmph. Naturally, in fact. You can't do a proper job in the field without Betty, I suppose."
+  },
+  {
+    "id": "section/918010/line/44/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/918010/line/44/msg_text",
+    "ja": "スバル、代わりに私が投げてもいい？",
+    "en": "Subaru, can I pitch in her place?"
+  },
+  {
+    "id": "section/918010/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/45/msg_text",
+    "ja": "ああ、今しかねぇタイミングだ。\n頼んだぜ、エミリアたん",
+    "en": "Yeah, there's no better time. We're counting on you, Emilia-tan."
+  },
+  {
+    "id": "section/918010/line/46/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/918010/line/46/msg_text",
+    "ja": "ええ。任せて！",
+    "en": "Yes! Leave it to me!"
+  },
+  {
+    "id": "section/918010/line/47/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/918010/line/47/msg_text",
+    "ja": "まさかエミリア様まで\nピッチャーとして投げられるとは",
+    "en": "I didn't expect you to pitch as well, Lady Emilia."
+  },
+  {
+    "id": "section/918010/line/48/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/48/msg_text",
+    "ja": "教えといてやるぜ、ラインハルト。\nうちの投手陣は三枚看板だ",
+    "en": "Let me tell you something, Reinhard. We have three aces on this team."
+  },
+  {
+    "id": "section/918010/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/49/msg_text",
+    "ja": "技のフェルトに知恵のベアトリス。\nそして力のエミリアたん",
+    "en": "Felt's got technique, Beatrice has brains, and Emilia-tan has power."
+  },
+  {
+    "id": "section/918010/line/5/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/918010/line/5/msg_text",
+    "ja": "ずいぶん張り切っているじゃーぁないか、\nベアトリス",
+    "en": "My, you're certainly giving it your aaall, Beatrice."
+  },
+  {
+    "id": "section/918010/line/50/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/50/msg_text",
+    "ja": "一人や二人打てたからって、\n攻略したとは言えねぇ！",
+    "en": "Just because you hit a couple of pitchers doesn't mean you've figured us out!"
+  },
+  {
+    "id": "section/918010/line/51/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/918010/line/51/msg_text",
+    "ja": "そのようだね。\n僕としても、色んな球を見れて嬉しいよ",
+    "en": "So it seems. I'm glad to get to see such a variety of pitches."
+  },
+  {
+    "id": "section/918010/line/52/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/918010/line/52/msg_text",
+    "ja": "――次はどんな球が見られるのかな",
+    "en": "I wonder what we'll see next."
+  },
+  {
+    "id": "section/918010/line/53/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/918010/line/53/msg_text",
+    "ja": "スバルー！\n練習通り、七色の変化球？を\n投げればいいのよね！",
+    "en": "Subaru! I'm supposed to throw the seven-colored breaking pitches, just like in practice, right?"
+  },
+  {
+    "id": "section/918010/line/54/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/54/msg_text",
+    "ja": "ああ、そうだ！\nラインハルトを翻弄してやろうぜ",
+    "en": "Right! Keep Reinhard guessing!"
+  },
+  {
+    "id": "section/918010/line/55/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/918010/line/55/msg_text",
+    "ja": "……七色の変化球、か。\nいったい、どんな球なのか楽しみだ",
+    "en": "Seven-colored breaking pitches... I look forward to seeing what they're like."
+  },
+  {
+    "id": "section/918010/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/56/msg_text",
+    "ja": "……なんてな。\nエミリアたんの投げる球は速いけど、\n変化球は投げれねぇ",
+    "en": "...As if. Emilia-tan throws hard, but she can't throw a breaking ball."
+  },
+  {
+    "id": "section/918010/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/57/msg_text",
+    "ja": "……だが、直球にも戦略ってのがある。\n投げる場所は、打ちにくい内角高めだ――！",
+    "en": "...But there's strategy in a fastball too. We'll go high and tight, where it's hard to hit!"
+  },
+  {
+    "id": "section/918010/line/58/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/918010/line/58/msg_text",
+    "ja": "えいっ",
+    "en": "Hyah!"
+  },
+  {
+    "id": "section/918010/line/59/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/918010/line/59/msg_text",
+    "ja": "――ど真ん中？",
+    "en": "Right down the middle?"
+  },
+  {
+    "id": "section/918010/line/6/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/6/msg_text",
+    "ja": "うげ、なのよ",
+    "en": "Ugh, in fact."
+  },
+  {
+    "id": "section/918010/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/60/msg_text",
+    "ja": "エミリアたん！？",
+    "en": "Emilia-tan?!"
+  },
+  {
+    "id": "section/918010/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/61/msg_text",
+    "ja": "詰まった！　フェルト！",
+    "en": "It jammed him! Felt!"
+  },
+  {
+    "id": "section/918010/line/62/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/918010/line/62/msg_text",
+    "ja": "おうよ、任せとけ！\n――よっと！",
+    "en": "Yeah, leave it to me! Hup!"
+  },
+  {
+    "id": "section/918010/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/63/msg_text",
+    "ja": "アウトだ！",
+    "en": "Out!"
+  },
+  {
+    "id": "section/918010/line/64/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/918010/line/64/msg_text",
+    "ja": "七色の変化球なんて言って、\n直球勝負か……大胆な作戦だね",
+    "en": "You talked about seven-colored breaking pitches, then challenged me with a fastball. That's a bold strategy."
+  },
+  {
+    "id": "section/918010/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/65/msg_text",
+    "ja": "……あ、ああ！\nこれが敵を惑わす囁き戦術ってやつだ",
+    "en": "Uh, yeah! It's the old trick of putting things in your opponent's ear."
+  },
+  {
+    "id": "section/918010/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/66/msg_text",
+    "ja": "ともあれ、投手陣の手札はこれで全部だ。\nあとは守備でどうにかするしかねぇな",
+    "en": "Anyway, that's everything our pitchers have. Now our fielders have to make it work."
+  },
+  {
+    "id": "section/918010/line/67/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/67/msg_text",
+    "ja": "――いったぞ、パック！",
+    "en": "Puck, your way!"
+  },
+  {
+    "id": "section/918010/line/68/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/918010/line/68/msg_text",
+    "ja": "リアの球に押されて、勢いは弱い。\nこれなら――",
+    "en": "Lia's pitch beat him, so it hasn't got as much behind it. I can get this one..."
+  },
+  {
+    "id": "section/918010/line/69/msg_text",
+    "ja": "パックが球を捕るが、球の回転力に\nグローブが弾き飛ばされる。",
+    "en": "Puck catches the ball, but the spin knocks the glove away."
+  },
+  {
+    "id": "section/918010/line/7/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/918010/line/7/msg_text",
+    "ja": "うげ、とはずいぶんなご挨拶だね",
+    "en": "What a way to greet someone."
+  },
+  {
+    "id": "section/918010/line/70/msg_character",
+    "ja": "パック",
+    "en": "Puck"
+  },
+  {
+    "id": "section/918010/line/70/msg_text",
+    "ja": "わ〜！？",
+    "en": "Whoa?!"
+  },
+  {
+    "id": "section/918010/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/71/msg_text",
+    "ja": "くっ、ダメか……！",
+    "en": "Ngh. No good...!"
+  },
+  {
+    "id": "section/918010/line/72/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/918010/line/72/msg_text",
+    "ja": "――いいや",
+    "en": "Oh, but it is."
+  },
+  {
+    "id": "section/918010/line/73/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/918010/line/73/msg_text",
+    "ja": "あと一歩、惜しかったーぁね",
+    "en": "So very clooose."
+  },
+  {
+    "id": "section/918010/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/74/msg_text",
+    "ja": "ロズワール！\nよし、これで2アウトだ！",
+    "en": "Roswaal! All right, that's two outs!"
+  },
+  {
+    "id": "section/918010/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/75/msg_text",
+    "ja": "また上がったぞ！\n内野……って、俺かよ！",
+    "en": "It's up again! Infield... Wait, that's me!"
+  },
+  {
+    "id": "section/918010/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/76/msg_text",
+    "ja": "うぉぉぉおおおお！",
+    "en": "Raaaaah!"
+  },
+  {
+    "id": "section/918010/line/77/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/918010/line/77/msg_text",
+    "ja": "スバル！　前を見て！　その先、網が――",
+    "en": "Subaru! Look ahead! The net's right in front of you..."
+  },
+  {
+    "id": "section/918010/line/78/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/78/msg_text",
+    "ja": "ちぇんじあっぷ！？",
+    "en": "Changeup?!"
+  },
+  {
+    "id": "section/918010/line/79/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/918010/line/79/msg_text",
+    "ja": "大丈夫かい、スバル。すごい音がしたけど",
+    "en": "Are you all right, Subaru? That was quite a crash."
+  },
+  {
+    "id": "section/918010/line/8/msg_character",
+    "ja": "ロズワール",
+    "en": "Roswaal"
+  },
+  {
+    "id": "section/918010/line/8/msg_text",
+    "ja": "体を動かすのも、久しぶりのようだけど、\nあまり無茶はしないようにねーぇ",
+    "en": "It seems it's been a while since you exercised. Try not to overdo it, will yooou?"
+  },
+  {
+    "id": "section/918010/line/80/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/80/msg_text",
+    "ja": "――へへ、捕ったぜ。3アウトだ",
+    "en": "...Hehe. I caught it. Three outs."
+  },
+  {
+    "id": "section/918010/line/81/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/918010/line/81/msg_text",
+    "ja": "スバルくん！\nいけません。右の鼻から血が……\nレムが処置します",
+    "en": "Subaru! Oh no, your nose is bleeding on the right... I'll take care of it."
+  },
+  {
+    "id": "section/918010/line/82/msg_character",
+    "ja": "フェリス",
+    "en": "Ferris"
+  },
+  {
+    "id": "section/918010/line/82/msg_text",
+    "ja": "フェリちゃんも手伝うネ",
+    "en": "Ferri will help, okay?"
+  },
+  {
+    "id": "section/918010/line/83/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/83/msg_text",
+    "ja": "あ、ああ。ありがとなレム、フェリス。\nどうだ、見てたかみんな！\nこれが全員で野球をするってことだ！",
+    "en": "Y-yeah. Thanks, Rem, Ferris. Did you all see that? That's what it means for everyone to play baseball together!"
+  },
+  {
+    "id": "section/918010/line/84/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/918010/line/84/msg_text",
+    "ja": "スバルくん、興奮すると血が！\n左の鼻からも……ふきふき",
+    "en": "Subaru, if you get worked up it'll bleed more! The left side, too... Here, let me wipe it."
+  },
+  {
+    "id": "section/918010/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/918010/line/85/msg_text",
+    "ja": "珍しい見せ場だったのに、\nカッコつかねぇな！？",
+    "en": "The one time I get to look cool and this is what happens?!"
+  },
+  {
+    "id": "section/918010/line/9/msg_character",
+    "ja": "ベアトリス",
+    "en": "Beatrice"
+  },
+  {
+    "id": "section/918010/line/9/msg_text",
+    "ja": "ふん、別に無茶をするつもりはないかしら。\nベティーはにーちゃにお願いされたから、\n仕方なく付き合っているだけなのよ",
+    "en": "Hmph. Betty has no intention of overdoing it, I suppose. Big Brother asked me, so I had no choice but to play."
+  },
+  {
+    "id": "section/918010/name",
+    "ja": "第11話　一色の直球",
+    "en": "Episode 11: The Straight Pitch"
+  },
+  {
+    "id": "section/918010/route",
+    "ja": "本編",
+    "en": "Main Story"
+  },
+  {
+    "id": "section/918010/summary",
+    "ja": "第11話　一色の直球",
+    "en": "Episode 11: The Straight Pitch"
+  }
+]

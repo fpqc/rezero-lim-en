@@ -1,0 +1,222 @@
+[
+  {
+    "id": "section/2611/line/102/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2611/line/102/msg_text",
+    "ja": "たとえ援軍を呼ぼうとも、\nここから先へは一歩も",
+    "en": "Even if you brought reinforcements, I won’t let you take another step—"
+  },
+  {
+    "id": "section/2611/line/25/msg_text",
+    "ja": "――ラインハルトの小脇に抱えられ、メイザ\nース領へと向かうスバル。そこで待っていた\nのは……",
+    "en": "Tucked under Reinhard’s arm, Subaru heads back to the Mathers domain. There, waiting for him…"
+  },
+  {
+    "id": "section/2611/line/26/msg_text",
+    "ja": "――森の中・昼",
+    "en": "—In the forest, daytime"
+  },
+  {
+    "id": "section/2611/line/27/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/27/msg_text",
+    "ja": "スバル、そろそろメイザース領に入るよ",
+    "en": "We’re about to enter the Mathers domain, Subaru."
+  },
+  {
+    "id": "section/2611/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/28/msg_text",
+    "ja": "そ、そうなのか？",
+    "en": "W-we are?"
+  },
+  {
+    "id": "section/2611/line/29/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/29/msg_text",
+    "ja": "どうしたんだいスバル？\nそんな困惑した顔をして",
+    "en": "What’s the matter, Subaru? You look confused."
+  },
+  {
+    "id": "section/2611/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/30/msg_text",
+    "ja": "困惑もするわ！",
+    "en": "Of course I’m confused!"
+  },
+  {
+    "id": "section/2611/line/31/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/31/msg_text",
+    "ja": "なんで走って、竜車より早く着くんだよ！",
+    "en": "How did you get here faster than a dragon carriage on foot?!"
+  },
+  {
+    "id": "section/2611/line/32/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/32/msg_text",
+    "ja": "これでも、病み上がりのスバルが\n酔わないように、\nかなり抑えて走ったんだけどね",
+    "en": "I was holding back quite a bit so you wouldn’t get sick. You’ve only just recovered, after all."
+  },
+  {
+    "id": "section/2611/line/33/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/33/msg_text",
+    "ja": "これで本気じゃないって、\n本気を出したらワープでも\nし始める勢いだぞ……！？",
+    "en": "That was holding back?! At full speed, you’d practically be teleporting…!"
+  },
+  {
+    "id": "section/2611/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/34/msg_text",
+    "ja": "お、この辺は見覚えがあるな。\nたしか、アーラム村の近くの……",
+    "en": "Hey, I recognize this place. It’s near Arlam Village, in the…"
+  },
+  {
+    "id": "section/2611/line/35/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/2611/line/35/msg_text",
+    "ja": "これはどういうことですか、お客様",
+    "en": "What is the meaning of this, sir?"
+  },
+  {
+    "id": "section/2611/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/36/msg_text",
+    "ja": "その声は――！？",
+    "en": "That voice—?!"
+  },
+  {
+    "id": "section/2611/line/37/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2611/line/37/msg_text",
+    "ja": "一度、出ていったにもかかわらず、\nすぐに引き返してくるなんて……\nやはり、あなたは――！",
+    "en": "You left and then turned right around… I knew you were—"
+  },
+  {
+    "id": "section/2611/line/37/option/0/msg_quote",
+    "ja": "ち、違うんだレム！\n何か勘違いして――",
+    "en": "Y-you’ve got it wrong, Rem! There’s been a misunderstanding—"
+  },
+  {
+    "id": "section/2611/line/37/option/0/msg_quote_subject",
+    "ja": "誤解だ！",
+    "en": "Clear up the misunderstanding"
+  },
+  {
+    "id": "section/2611/line/37/option/1/msg_quote",
+    "ja": "待て！　俺もこんなに早く戻ろうとは\n思ってなくて、それもこれも\nラインハルトの足が速いから――",
+    "en": "Wait! I wasn’t planning on coming back this soon. It’s just that Reinhard runs so fast—"
+  },
+  {
+    "id": "section/2611/line/37/option/1/msg_quote_subject",
+    "ja": "ラインハルトが",
+    "en": "Explain about Reinhard"
+  },
+  {
+    "id": "section/2611/line/38/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2611/line/38/msg_text",
+    "ja": "問答無用です！\nここを通すわけには――",
+    "en": "Enough talk! I can’t let you through—"
+  },
+  {
+    "id": "section/2611/line/39/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/39/msg_text",
+    "ja": "ごめんよ。\n少し急いでるんだ",
+    "en": "Sorry. We’re in a bit of a hurry."
+  },
+  {
+    "id": "section/2611/line/40/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/2611/line/40/msg_text",
+    "ja": "？？？",
+    "en": "???"
+  },
+  {
+    "id": "section/2611/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/2611/line/41/msg_text",
+    "ja": "おおい、大丈夫なのかよ！？\nだいぶ勢いよく投げ飛ばされてたぞ",
+    "en": "Hey, is she gonna be okay?! You threw her pretty hard!"
+  },
+  {
+    "id": "section/2611/line/42/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/42/msg_text",
+    "ja": "スバルが心配しなければならないほど、\n彼女はやわじゃないよ",
+    "en": "She’s tougher than you think, Subaru. You needn’t worry."
+  },
+  {
+    "id": "section/2611/line/43/msg_character",
+    "ja": "ラインハルト",
+    "en": "Reinhard"
+  },
+  {
+    "id": "section/2611/line/43/msg_text",
+    "ja": "ただ、あとで事情を説明する必要は\nあるだろうけどね",
+    "en": "Though I imagine we’ll have some explaining to do later."
+  },
+  {
+    "id": "section/2611/scene/6030/name",
+    "ja": "もいちどメイザース領へ [♪]",
+    "en": "Back to the Mathers Domain[♪]"
+  },
+  {
+    "id": "section/2611/scene/6030/route",
+    "ja": "IFルート：ラインハルト",
+    "en": "IF Route: Reinhard"
+  }
+]

@@ -1,0 +1,387 @@
+[
+  {
+    "id": "data/home_voices.json/models/otto01/aprilfool/0/t",
+    "ja": "デマが流れるのはともかく、嘘は禁じてたと思うんですけど、本当にいいんですか？",
+    "en": "Rumors getting around are one thing, but I thought lying was forbidden. Are you sure this is all right?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/aprilfool/1/t",
+    "ja": "デマが流れるのはともかく、嘘は禁じてたと思うんですけど、本当にいいんですか？",
+    "en": "Rumors getting around are one thing, but I thought lying was forbidden. Are you sure this is all right?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/birthday/0/t",
+    "ja": "今日は誕生日でしたか。もう何年実家に帰っていないことになるんですかね。",
+    "en": "Today's my birthday? How many years has it been since I went home?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/birthday/1/t",
+    "ja": "今日は誕生日でしたか。もう何年実家に帰っていないことになるんですかね。",
+    "en": "Today's my birthday? How many years has it been since I went home?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/birthday/2/t",
+    "ja": "今日は誕生日でしたか。もう何年実家に帰っていないことになるんですかね。",
+    "en": "Today's my birthday? How many years has it been since I went home?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/christmas/0/t",
+    "ja": "世界中の子供に贈り物をする老人ですか、儲けとか利益とか考えたら負けですかね。",
+    "en": "An old man who gives gifts to every child in the world? I suppose if you start thinking about profit, you've already missed the point."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/christmas/1/t",
+    "ja": "世界中の子供に贈り物をする老人ですか、儲けとか利益とか考えたら負けですかね。",
+    "en": "An old man who gives gifts to every child in the world? I suppose if you start thinking about profit, you've already missed the point."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/christmas/2/t",
+    "ja": "世界中の子供に贈り物をする老人ですか。儲けとか利益とか、考えたら負けですかね。",
+    "en": "An old man who gives gifts to every child in the world? I suppose if you start thinking about profit, you've already missed the point."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/halloween/0/t",
+    "ja": "こういう時に限ってお菓子の在庫がないんですよね。",
+    "en": "Of course it's at a time like this that I'm out of sweets."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/halloween/1/t",
+    "ja": "こういう時に限ってお菓子の在庫がないんですよね。",
+    "en": "Of course it's at a time like this that I'm out of sweets."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/idle/0/t",
+    "ja": "自分で呼んどいて要件忘れてるとかあんた商談を舐めてないですかね。",
+    "en": "You called me over and forgot what you wanted? Are you taking these negotiations seriously at all?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/idle/1/t",
+    "ja": "どうしたんですか、ぼーっとして。また何か、いきなり無茶なことを言い出すんじゃないでしょうね。",
+    "en": "What's wrong? You're staring into space. You're not about to come out with some crazy demand again, are you?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/idle/2/t",
+    "ja": "何か話があるんでしょう？僕も大概のことでは驚かなくなりましたから、言ってみてくださいよ。",
+    "en": "You have something to talk about, don't you? It takes quite a bit to surprise me now, so go ahead."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/idle/3/t",
+    "ja": "自分で呼んどいて要件忘れてるとかあんた商談を舐めてないですかね。",
+    "en": "You called me over and forgot what you wanted? Are you taking these negotiations seriously at all?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/idle/4/t",
+    "ja": "なんか反応薄いですけど、無理してないですよね。いや、大丈夫なのかなと思いまして。",
+    "en": "You're barely reacting. You aren't overdoing it, are you? I just wanted to make sure you're all right."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/idle/5/t",
+    "ja": "そう黙っていられると余計気になりますね。話があるならそろそろ切り出してくださいよ。",
+    "en": "Staying that quiet only makes me more curious. If you have something to say, would you just come out with it?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/idle/6/t",
+    "ja": "自分で呼んどいて要件忘れてるとかあんた商談を舐めてないですかね。",
+    "en": "You called me over and forgot what you wanted? Are you taking these negotiations seriously at all?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/idle/7/t",
+    "ja": "どうしたんですか、ぼーっとして。また何か、いきなり無茶なことを言い出すんじゃないでしょうね。",
+    "en": "What's wrong? You're staring into space. You're not about to come out with some crazy demand again, are you?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/idle/8/t",
+    "ja": "何か話があるんでしょう？僕も大概のことでは驚かなくなりましたから、言ってみてくださいよ。",
+    "en": "You have something to talk about, don't you? It takes quite a bit to surprise me now, so go ahead."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/morning/0/t",
+    "ja": "おはようございます。勤勉さは成功に至る第一歩ですからね。",
+    "en": "Good morning. Diligence is the first step to success, you know."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/morning/1/t",
+    "ja": "ずいぶん早起きですね。僕はまだ昨日のお酒が……",
+    "en": "You're up early. I'm still feeling last night's drinks…"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/morning/2/t",
+    "ja": "おはようございます。勤勉さは成功に至る第一歩ですからね。",
+    "en": "Good morning. Diligence is the first step to success, you know."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/morning/3/t",
+    "ja": "ずいぶん早起きですね。僕はまだ昨日のお酒が……",
+    "en": "You're up early. I'm still feeling last night's drinks…"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/morning/4/t",
+    "ja": "おはようございます。勤勉さは成功に至る第一歩ですからね。",
+    "en": "Good morning. Diligence is the first step to success, you know."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/morning/5/t",
+    "ja": "ずいぶん早起きですね。僕はまだ昨日のお酒が……",
+    "en": "You're up early. I'm still feeling last night's drinks…"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/newyear/0/t",
+    "ja": "初荷からパーッと景気よくいきたいもんですよね商売人としては。",
+    "en": "A merchant wants to start the year strong with his first shipment, naturally."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/newyear/1/t",
+    "ja": "初荷からパーッと景気よくいきたいもんですよね商売人としては。",
+    "en": "A merchant wants to start the year strong with his first shipment, naturally."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/newyear/2/t",
+    "ja": "初荷からパーッと景気よくいきたいもんですよね商売人としては。",
+    "en": "A merchant wants to start the year strong with his first shipment, naturally."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/newyeareve/0/t",
+    "ja": "今年の稼ぎは、聞かないでください。来年こそ大儲けしてみせますからね！",
+    "en": "Please don't ask what I earned this year. Next year I'll make a fortune, just you wait!"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/newyeareve/1/t",
+    "ja": "今年の稼ぎは、聞かないでください。来年こそ大儲けしてみせますからね！",
+    "en": "Please don't ask what I earned this year. Next year I'll make a fortune, just you wait!"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/night/0/t",
+    "ja": "ああ、もうこんな時間ですか。ちょっと無理しちゃいましたかね。治療も休ませないと。",
+    "en": "Oh, is it this late already? Perhaps I pushed a little too hard. I need to let the ground dragon rest, too."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/night/1/t",
+    "ja": "ずいぶん遅くまで頑張ってますね。でも、無理をするのはここ一番って時だけにした方がいいですよ。",
+    "en": "You're working quite late. I'd save pushing yourself that hard for when it really counts."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/night/2/t",
+    "ja": "ああ、もうこんな時間ですか。ちょっと無理しちゃいましたかね。治療も休ませないと。",
+    "en": "Oh, is it this late already? Perhaps I pushed a little too hard. I need to let the ground dragon rest, too."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/night/3/t",
+    "ja": "ずいぶん遅くまで頑張ってますね。でも、無理をするのはここ一番って時だけにした方がいいですよ。",
+    "en": "You're working quite late. I'd save pushing yourself that hard for when it really counts."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/night/4/t",
+    "ja": "ああ、もうこんな時間ですか。ちょっと無理しちゃいましたかね。治療も休ませないと。",
+    "en": "Oh, is it this late already? Perhaps I pushed a little too hard. I need to let the ground dragon rest, too."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/night/5/t",
+    "ja": "ずいぶん遅くまで頑張ってますね。でも、無理をするのはここ一番って時だけにした方がいいですよ。",
+    "en": "You're working quite late. I'd save pushing yourself that hard for when it really counts."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/noon/0/t",
+    "ja": "ちょうどいい頃合いですし、お昼を済ませちゃいましょうか。",
+    "en": "The timing's about right. Shall we have lunch now?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/noon/1/t",
+    "ja": "体が資本なのは僕ら商売人だって同じです。しっかり食べて休みましょう。",
+    "en": "For us merchants, our health is our capital, too. Let's eat properly and get some rest."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/noon/2/t",
+    "ja": "ちょうどいい頃合いですし、お昼を済ませちゃいましょうか。",
+    "en": "The timing's about right. Shall we have lunch now?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/noon/3/t",
+    "ja": "体が資本なのは僕ら商売人だって同じです。しっかり食べて休みましょう。",
+    "en": "For us merchants, our health is our capital, too. Let's eat properly and get some rest."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/noon/4/t",
+    "ja": "ちょうどいい頃合いですし、お昼を済ませちゃいましょうか。",
+    "en": "The timing's about right. Shall we have lunch now?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/noon/5/t",
+    "ja": "体が資本なのは僕ら商売人だって同じです。しっかり食べて休みましょう。",
+    "en": "For us merchants, our health is our capital, too. Let's eat properly and get some rest."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/present/0/t",
+    "ja": "何か届いているみたいですよ。僕が運んできたわけじゃないですけど。",
+    "en": "It looks like something's been delivered. I wasn't the one who brought it, though."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/present/1/t",
+    "ja": "何か届いているみたいですよ。僕が運んできたわけじゃないですけど。",
+    "en": "It looks like something's been delivered. I wasn't the one who brought it, though."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/setsubun/0/t",
+    "ja": "豆ですか？難しい商材ですよ。相場の変動が大きくて。",
+    "en": "Beans? They're a difficult commodity. Prices fluctuate so much."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/setsubun/1/t",
+    "ja": "豆ですか？難しい商材ですよ。相場の変動が大きくて。",
+    "en": "Beans? They're a difficult commodity. Prices fluctuate so much."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/tanabata/0/t",
+    "ja": "願い事を30個書いたって、あんた、七夕を舐めてるんですかね！",
+    "en": "You wrote down thirty wishes? Are you taking Tanabata seriously at all?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/tanabata/1/t",
+    "ja": "願い事を30個書いたって、あんた、七夕を舐めてるんですかね！",
+    "en": "You wrote down thirty wishes? Are you taking Tanabata seriously at all?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/0/t",
+    "ja": "行商人は一人旅が多いので、そんな時話し相手になってくれるのは地竜のフルフーくらいのものですよ。",
+    "en": "Traveling merchants often go alone. At times like that, about the only one I have to talk to is my ground dragon, Frufoo."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/1/t",
+    "ja": "今はこんな身の上ですけど、いつか自分の店を構えるのが夢なんです。そのための準備期間ってところですかね。",
+    "en": "This is where I am right now, but I dream of opening my own shop someday. I suppose you could call this the preparation stage."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/10/t",
+    "ja": "ハーフエルフの王選候補。なんか妙に肩入れしちゃいますね。いろいろ大変だったはずですから。",
+    "en": "A half-elf in the Royal Selection. I find myself pulling for her. She must have gone through a great deal."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/11/t",
+    "ja": "交わした約束は守ります。僕にも商人としての誇りがありますからね。",
+    "en": "I keep my promises. A merchant has his pride, after all."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/12/t",
+    "ja": "どうにも巡り合わせというか、間の悪さについては自分でも認めるしかないんですよね。",
+    "en": "When it comes to bad luck, or maybe just bad timing, I have to admit I'm particularly gifted."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/13/t",
+    "ja": "何も悪くない人の不幸を見ないふりするのは、夢見が悪いなって思うんですけど、やっぱり甘いですかね。",
+    "en": "I don't think I could sleep well after turning a blind eye to an innocent person's misfortune. Is that naive of me after all?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/14/t",
+    "ja": "実は僕、故郷だと殺し屋に命を狙われてまして、実家に帰るのが厳しいんですよ。いや、無関係の色恋沙汰なんですが。",
+    "en": "There's actually an assassin after my life back home, so returning to my family is awkward. No, it's a romantic dispute I had nothing to do with."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/15/t",
+    "ja": "子供の頃はゾッタ虫なんかとよく話してましてね。それはそれは周りの子たちに気味悪がられたもんです。",
+    "en": "As a child I used to talk to zotta bugs and the like. You should have seen how much that creeped the other children out."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/16/t",
+    "ja": "行商人にとって、地竜は移動手段であり、商売道具です。でも、僕にとってのフルフーは、友達であり、相棒であり、家族なんですよ。",
+    "en": "For a merchant, a ground dragon is transportation and a tool of the trade. Frufoo's my friend, my partner, and my family."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/17/t",
+    "ja": "多少の危険は承知の上です。それを理由に吹いてる風を見過ごすなんて、行商人にあるまじき考え方ってもんですよ。",
+    "en": "I know there's some danger. But letting a favorable wind go by because of that is no way for a traveling merchant to think."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/18/t",
+    "ja": "大損した時はそりゃ落ち込みますよ、そういう時はですねお酒に癒してもらうんです、今日は飲むぞー",
+    "en": "Of course it's depressing when I take a big loss. At times like that, I let a drink make me feel better. I'm drinking tonight!"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/19/t",
+    "ja": "交わした約束は守ります。僕にも商人としての誇りがありますからね。",
+    "en": "I keep my promises. A merchant has his pride, after all."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/2/t",
+    "ja": "ハーフエルフの王選候補。なんか妙に肩入れしちゃいますね。いろいろ大変だったはずですから。",
+    "en": "A half-elf in the Royal Selection. I find myself pulling for her. She must have gone through a great deal."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/20/t",
+    "ja": "どうにも巡り合わせというか、間の悪さについては自分でも認めるしかないんですよね。",
+    "en": "When it comes to bad luck, or maybe just bad timing, I have to admit I'm particularly gifted."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/21/t",
+    "ja": "何も悪くない人の不幸を見ないふりするのは、夢見が悪いなって思うんですけど、やっぱり甘いですかね。",
+    "en": "I don't think I could sleep well after turning a blind eye to an innocent person's misfortune. Is that naive of me after all?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/22/t",
+    "ja": "僕、三兄弟の次男坊なんですが、昔から兄にも弟にも迷惑かけ通しで、連絡取りづらいんですよね。",
+    "en": "I'm the middle of three brothers. I've been a bother to both of them for so long that it's hard to get in touch."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/23/t",
+    "ja": "僕のやる気を削ぐ天才だなナツキさんは、僕もなんで一緒に行動してるやら。",
+    "en": "You're a genius at killing my motivation, Mr. Natsuki. Why do I even go anywhere with you?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/3/t",
+    "ja": "交わした約束は守ります。僕にも商人としての誇りがありますからね。",
+    "en": "I keep my promises. A merchant has his pride, after all."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/4/t",
+    "ja": "どうにも巡り合わせというか、間の悪さについては自分でも認めるしかないんですよね。",
+    "en": "When it comes to bad luck, or maybe just bad timing, I have to admit I'm particularly gifted."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/5/t",
+    "ja": "何も悪くない人の不幸を見ないふりするのは、夢見が悪いなって思うんですけど、やっぱり甘いですかね。",
+    "en": "I don't think I could sleep well after turning a blind eye to an innocent person's misfortune. Is that naive of me after all?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/6/t",
+    "ja": "僕、三兄弟の次男坊なんですが、昔から兄にも弟にも迷惑かけ通しで、連絡取りづらいんですよね。",
+    "en": "I'm the middle of three brothers. I've been a bother to both of them for so long that it's hard to get in touch."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/7/t",
+    "ja": "僕のやる気を削ぐ天才だな、ナツキさんは！僕も、なんで一緒に行動してるやら。",
+    "en": "You're a genius at killing my motivation, Mr. Natsuki. Why do I even go anywhere with you?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/8/t",
+    "ja": "行商人は一人旅が多いので、そんな時話し相手になってくれるのは地竜のフルフーくらいのものですよ。",
+    "en": "Traveling merchants often go alone. At times like that, about the only one I have to talk to is my ground dragon, Frufoo."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/touch/9/t",
+    "ja": "今はこんな身の上ですけど、いつか自分の店を構えるのが夢なんです。そのための準備期間ってところですかね。",
+    "en": "This is where I am right now, but I dream of opening my own shop someday. I suppose you could call this the preparation stage."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/valentine/0/t",
+    "ja": "ギリ？義理を欠いたら商売人としておしまいですよね。え？あ、そういう話じゃないんですか？",
+    "en": "A token of obligation? If you don't honor your obligations, you're finished as a merchant. Huh? That's not what we're talking about?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/valentine/1/t",
+    "ja": "ギリ？義理を欠いたら商売人としておしまいですよね。え？あ、そういう話じゃないんですか？",
+    "en": "A token of obligation? If you don't honor your obligations, you're finished as a merchant. Huh? That's not what we're talking about?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/valentine/2/t",
+    "ja": "ギリ？義理を欠いたら商売人としておしまいですよね。え？あ、そういう話じゃないんですか？",
+    "en": "A token of obligation? If you don't honor your obligations, you're finished as a merchant. Huh? That's not what we're talking about?"
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/whiteday/0/t",
+    "ja": "もらった女性が喜びそうな品ですか、任せておいてくださいお安くしておきますよ。",
+    "en": "Something the lady receiving it would like? Leave it to me. I'll give you a good price."
+  },
+  {
+    "id": "data/home_voices.json/models/otto01/whiteday/1/t",
+    "ja": "もらった女性が喜びそうな品ですか、任せておいてくださいお安くしておきますよ。",
+    "en": "Something the lady receiving it would like? Leave it to me. I'll give you a good price."
+  }
+]

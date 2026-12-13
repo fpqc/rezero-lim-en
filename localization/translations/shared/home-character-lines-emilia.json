@@ -1,0 +1,472 @@
+[
+  {
+    "id": "character/emilia01/greetLines/0",
+    "ja": "待たせてごめんね、私はエミリア",
+    "en": "Sorry to keep you waiting. I'm Emilia."
+  },
+  {
+    "id": "character/emilia01/greetLines/1",
+    "ja": "おかえりなさい！無事でよかった",
+    "en": "Welcome back! I'm glad you're safe."
+  },
+  {
+    "id": "character/emilia01/greetLines/2",
+    "ja": "今日も一日、がんばろうね！",
+    "en": "Let's do our best again today!"
+  },
+  {
+    "id": "character/emilia01/greetLines/3",
+    "ja": "私の名前はエミリア。ただのエミリアよ",
+    "en": "My name is Emilia. Just Emilia."
+  },
+  {
+    "id": "character/emilia01/quote",
+    "ja": "待たせてごめんね、私はエミリア",
+    "en": "Sorry to keep you waiting. I'm Emilia."
+  },
+  {
+    "id": "character/emilia01/tapLines/0",
+    "ja": "ふふっ、くすぐったいよ",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/emilia01/tapLines/1",
+    "ja": "な、なに？急につんつんして…",
+    "en": "Wh-What? Poking me out of the blue like that…"
+  },
+  {
+    "id": "character/emilia01/tapLines/2",
+    "ja": "もう、スバルったら…って、あれ？",
+    "en": "Oh, honestly, Subaru… Wait, what?"
+  },
+  {
+    "id": "character/emilia01/tapLines/3",
+    "ja": "すごーくびっくりした！",
+    "en": "That reeeally startled me!"
+  },
+  {
+    "id": "character/emilia01/tapLines/4",
+    "ja": "私のこと、呼んでくれたの？",
+    "en": "Were you calling for me?"
+  },
+  {
+    "id": "character/emilia01/tapLines/5",
+    "ja": "えへへ、なんだか照れちゃうな",
+    "en": "Ehehe, I'm getting a little shy."
+  },
+  {
+    "id": "character/emilia01/tapLines/6",
+    "ja": "パックなら、今はお昼寝中だよ",
+    "en": "Puck's taking a nap right now."
+  },
+  {
+    "id": "character/emilia_2022swimsuit01/greetLines/0",
+    "ja": "弾ける笑顔と水しぶき！",
+    "en": "All smiles and splashes!"
+  },
+  {
+    "id": "character/emilia_2022swimsuit01/greetLines/1",
+    "ja": "海辺の風が心地いいね",
+    "en": "The breeze by the sea feels lovely."
+  },
+  {
+    "id": "character/emilia_2022swimsuit01/quote",
+    "ja": "弾ける笑顔と水しぶき！",
+    "en": "All smiles and splashes!"
+  },
+  {
+    "id": "character/emilia_2022swimsuit01/tapLines/0",
+    "ja": "波打ち際で貝殻拾いしよ！",
+    "en": "Let's find seashells along the shore!"
+  },
+  {
+    "id": "character/emilia_2022swimsuit01/tapLines/1",
+    "ja": "えへへ、太陽がまぶしいな",
+    "en": "Hehe, the sun's so bright."
+  },
+  {
+    "id": "character/emilia_2022swimsuit01/tapLines/2",
+    "ja": "夏はまだまだこれからだよ！",
+    "en": "Summer's only just begun!"
+  },
+  {
+    "id": "character/emilia_2ndidle01/greetLines/0",
+    "ja": "おかえりなさい！エミリアです",
+    "en": "Welcome back! It's Emilia."
+  },
+  {
+    "id": "character/emilia_2ndidle01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/emilia_2ndidle01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/emilia_2ndidle01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/emilia_bunny01/greetLines/0",
+    "ja": "ウェルカムバニーへようこそ！",
+    "en": "Welcome to Welcome Bunny!"
+  },
+  {
+    "id": "character/emilia_bunny01/greetLines/1",
+    "ja": "こ、この耳…なんだか恥ずかしいな",
+    "en": "Th-These ears are a little embarrassing."
+  },
+  {
+    "id": "character/emilia_bunny01/quote",
+    "ja": "ウェルカムバニーへようこそ！",
+    "en": "Welcome to Welcome Bunny!"
+  },
+  {
+    "id": "character/emilia_bunny01/tapLines/0",
+    "ja": "ぴょんぴょん…って、これで合ってる？",
+    "en": "Hop, hop… Am I doing it right?"
+  },
+  {
+    "id": "character/emilia_bunny01/tapLines/1",
+    "ja": "もう、あんまり見つめないで〜",
+    "en": "Oh, don't stare at me so much."
+  },
+  {
+    "id": "character/emilia_bunny01/tapLines/2",
+    "ja": "ふふっ、似合ってるならよかった！",
+    "en": "Hehe, I'm glad you think it suits me."
+  },
+  {
+    "id": "character/emilia_dress01/greetLines/0",
+    "ja": "今日は特別な日なんだから",
+    "en": "Today's a special day, after all."
+  },
+  {
+    "id": "character/emilia_dress01/greetLines/1",
+    "ja": "このドレス、似合ってるかな…？",
+    "en": "Does this dress suit me…?"
+  },
+  {
+    "id": "character/emilia_dress01/quote",
+    "ja": "今日は特別な日なんだから",
+    "en": "Today's a special day, after all."
+  },
+  {
+    "id": "character/emilia_dress01/tapLines/0",
+    "ja": "ふふっ、上手に踊れるかしら",
+    "en": "Hehe, I wonder if I can dance well enough."
+  },
+  {
+    "id": "character/emilia_dress01/tapLines/1",
+    "ja": "転ばないようにエスコートしてね",
+    "en": "You'd better lead me so I don't trip."
+  },
+  {
+    "id": "character/emilia_dress01/tapLines/2",
+    "ja": "特別な思い出になりそう！",
+    "en": "I think this will be a special memory!"
+  },
+  {
+    "id": "character/emilia_hood01/greetLines/0",
+    "ja": "私の名前はエミリア。家名はないの。ただのエミリアと呼んで",
+    "en": "My name's Emilia. I don't have a family name. Just call me Emilia."
+  },
+  {
+    "id": "character/emilia_hood01/greetLines/1",
+    "ja": "おかえりなさい！怪我はない？",
+    "en": "Welcome back! Are you hurt?"
+  },
+  {
+    "id": "character/emilia_hood01/quote",
+    "ja": "ただのエミリアと呼んで",
+    "en": "Just call me Emilia."
+  },
+  {
+    "id": "character/emilia_hood01/tapLines/0",
+    "ja": "フードをかぶってると、少し落ち着くの",
+    "en": "Having my hood up helps me feel a little calmer."
+  },
+  {
+    "id": "character/emilia_hood01/tapLines/1",
+    "ja": "ふふっ、つんつんしないで",
+    "en": "Hehe, stop poking me."
+  },
+  {
+    "id": "character/emilia_hood01/tapLines/2",
+    "ja": "すごーく嬉しいな",
+    "en": "I'm sooo happy."
+  },
+  {
+    "id": "character/emilia_kenkibanka01/greetLines/0",
+    "ja": "この服、亜人戦争のときのものみたい。すごーく強そう",
+    "en": "This looks like something from the Demi-Human War. It looks sooo fierce!"
+  },
+  {
+    "id": "character/emilia_kenkibanka01/greetLines/1",
+    "ja": "過去の記憶をたどってみましょ",
+    "en": "Let's follow the memories of the past."
+  },
+  {
+    "id": "character/emilia_kenkibanka01/quote",
+    "ja": "向き合うべき過去",
+    "en": "A Past to Face"
+  },
+  {
+    "id": "character/emilia_kenkibanka01/tapLines/0",
+    "ja": "背筋がピンと伸びるわね",
+    "en": "It makes you want to stand up straight."
+  },
+  {
+    "id": "character/emilia_kenkibanka01/tapLines/1",
+    "ja": "どんな過去も受け止めてみせるよ",
+    "en": "Whatever the past holds, I'll face it."
+  },
+  {
+    "id": "character/emilia_kenkibanka01/tapLines/2",
+    "ja": "ふふっ、頼もしいでしょ？",
+    "en": "Hehe, I look dependable, don't I?"
+  },
+  {
+    "id": "character/emilia_magical01/greetLines/0",
+    "ja": "おかえりなさい！エミリアです",
+    "en": "Welcome back! It's Emilia."
+  },
+  {
+    "id": "character/emilia_magical01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/emilia_magical01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/emilia_magical01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/emilia_mizugi01/greetLines/0",
+    "ja": "空も水面も青くて、すごーく綺麗！",
+    "en": "The sea and sky are so blue. It's sooo beautiful!"
+  },
+  {
+    "id": "character/emilia_mizugi01/greetLines/1",
+    "ja": "水遊び、一緒にしよ？",
+    "en": "Want to come play in the water with me?"
+  },
+  {
+    "id": "character/emilia_mizugi01/quote",
+    "ja": "空も水面も青くて、すごーく綺麗！",
+    "en": "The sea and sky are so blue. It's sooo beautiful!"
+  },
+  {
+    "id": "character/emilia_mizugi01/tapLines/0",
+    "ja": "きゃっ、水しぶきが飛んできた！",
+    "en": "Eek! You splashed me!"
+  },
+  {
+    "id": "character/emilia_mizugi01/tapLines/1",
+    "ja": "ふふっ、水が冷たくて気持ちいい〜",
+    "en": "Hehe, the water's cool. It feels wonderful."
+  },
+  {
+    "id": "character/emilia_mizugi01/tapLines/2",
+    "ja": "泳ぎ比べ、負けないんだから！",
+    "en": "I won't lose if we race!"
+  },
+  {
+    "id": "character/emilia_nemaki03/greetLines/0",
+    "ja": "今夜は月がすごーく綺麗ね",
+    "en": "The moon's sooo pretty tonight."
+  },
+  {
+    "id": "character/emilia_nemaki03/greetLines/1",
+    "ja": "ふぁ…少し眠くなってきちゃった",
+    "en": "Yawn… I'm getting a little sleepy."
+  },
+  {
+    "id": "character/emilia_nemaki03/quote",
+    "ja": "今夜は月がすごーく綺麗ね",
+    "en": "The moon's sooo pretty tonight."
+  },
+  {
+    "id": "character/emilia_nemaki03/tapLines/0",
+    "ja": "もう、いたずらしないで",
+    "en": "Oh, no more tricks."
+  },
+  {
+    "id": "character/emilia_nemaki03/tapLines/1",
+    "ja": "えへへ、おやすみの準備はできた？",
+    "en": "Hehe, are you ready for bed?"
+  },
+  {
+    "id": "character/emilia_nemaki03/tapLines/2",
+    "ja": "明日の朝も、一緒に起きようね",
+    "en": "Let's get up together tomorrow morning, okay?"
+  },
+  {
+    "id": "character/emilia_pink01/greetLines/0",
+    "ja": "『でーと』って、こんなに楽しいものなのね",
+    "en": "So this is what a \"date\" is like. It's so much fun!"
+  },
+  {
+    "id": "character/emilia_pink01/greetLines/1",
+    "ja": "お待たせ！どこに行こうか？",
+    "en": "Sorry to keep you waiting! Where shall we go?"
+  },
+  {
+    "id": "character/emilia_pink01/quote",
+    "ja": "『でーと』って、こんなに楽しいのね",
+    "en": "I didn't know a \"date\" could be so much fun."
+  },
+  {
+    "id": "character/emilia_pink01/tapLines/0",
+    "ja": "手、繋いでもいいかな？",
+    "en": "Can I hold your hand?"
+  },
+  {
+    "id": "character/emilia_pink01/tapLines/1",
+    "ja": "ふふっ、すごーくワクワクする！",
+    "en": "Hehe, I'm sooo excited!"
+  },
+  {
+    "id": "character/emilia_pink01/tapLines/2",
+    "ja": "今日はたくさんお話ししようね",
+    "en": "Let's talk about all sorts of things today."
+  },
+  {
+    "id": "character/emilia_queen01/greetLines/0",
+    "ja": "おかえりなさい！エミリアです",
+    "en": "Welcome back! It's Emilia."
+  },
+  {
+    "id": "character/emilia_queen01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/emilia_queen01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/emilia_queen01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/emilia_quest01/greetLines/0",
+    "ja": "私の名前はエミリア。駆け出しだけど勇者として旅をしているの",
+    "en": "My name's Emilia. I'm new at it, but I'm traveling as a Hero."
+  },
+  {
+    "id": "character/emilia_quest01/greetLines/1",
+    "ja": "世界を救うために、出発しよ！",
+    "en": "Let's set off to save the world!"
+  },
+  {
+    "id": "character/emilia_quest01/quote",
+    "ja": "勇者として旅をしているの",
+    "en": "I'm traveling as a Hero."
+  },
+  {
+    "id": "character/emilia_quest01/tapLines/0",
+    "ja": "どんな困難だって、乗り越えてみせるわ！",
+    "en": "I'll overcome anything that stands in our way!"
+  },
+  {
+    "id": "character/emilia_quest01/tapLines/1",
+    "ja": "私の魔法、頼りにしてね！",
+    "en": "You can count on my magic!"
+  },
+  {
+    "id": "character/emilia_quest01/tapLines/2",
+    "ja": "仲間と一緒なら、怖くないよ",
+    "en": "I'm not afraid with my friends beside me."
+  },
+  {
+    "id": "character/emilia_spa01/greetLines/0",
+    "ja": "おかえりなさい！エミリアです",
+    "en": "Welcome back! It's Emilia."
+  },
+  {
+    "id": "character/emilia_spa01/tapLines/0",
+    "ja": "なになに？",
+    "en": "What is it?"
+  },
+  {
+    "id": "character/emilia_spa01/tapLines/1",
+    "ja": "ふふっ、くすぐったいな",
+    "en": "Hehe, that tickles."
+  },
+  {
+    "id": "character/emilia_spa01/tapLines/2",
+    "ja": "呼んでくれたの？",
+    "en": "Were you calling me?"
+  },
+  {
+    "id": "character/emilia_wedding01/greetLines/0",
+    "ja": "お嫁さんになるのは女の子の夢なんだって",
+    "en": "They say becoming a bride is every girl's dream."
+  },
+  {
+    "id": "character/emilia_wedding01/greetLines/1",
+    "ja": "生涯の誓い、大切にするね",
+    "en": "I'll treasure the vows we made for life."
+  },
+  {
+    "id": "character/emilia_wedding01/quote",
+    "ja": "お嫁さんになるのは女の子の夢なんだって",
+    "en": "They say becoming a bride is every girl's dream."
+  },
+  {
+    "id": "character/emilia_wedding01/tapLines/0",
+    "ja": "ずっと、隣にいてくれる…？",
+    "en": "Will you stay by my side forever…?"
+  },
+  {
+    "id": "character/emilia_wedding01/tapLines/1",
+    "ja": "ふふっ、幸せすぎて夢みたい",
+    "en": "Hehe, I'm so happy it feels like a dream."
+  },
+  {
+    "id": "character/emilia_wedding01/tapLines/2",
+    "ja": "これからもよろしくね",
+    "en": "Here's to all the days we'll share."
+  },
+  {
+    "id": "character/emilia_xmas01/greetLines/0",
+    "ja": "めりーくりすます！",
+    "en": "Merry Christmas!"
+  },
+  {
+    "id": "character/emilia_xmas01/greetLines/1",
+    "ja": "聖夜のお祝いをしましょ！",
+    "en": "Let's celebrate this holy night!"
+  },
+  {
+    "id": "character/emilia_xmas01/quote",
+    "ja": "めりーくりすます！",
+    "en": "Merry Christmas!"
+  },
+  {
+    "id": "character/emilia_xmas01/tapLines/0",
+    "ja": "プレゼント、喜んでくれるかな？",
+    "en": "I wonder if they'll like their presents."
+  },
+  {
+    "id": "character/emilia_xmas01/tapLines/1",
+    "ja": "雪が降ってきたね、綺麗…",
+    "en": "It's starting to snow. So pretty…"
+  },
+  {
+    "id": "character/emilia_xmas01/tapLines/2",
+    "ja": "あったかいスープ、作ってきたよ",
+    "en": "I brought some warm soup."
+  }
+]

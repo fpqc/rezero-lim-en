@@ -1,0 +1,506 @@
+{
+  "data/index.json": {
+    "13": {
+      "name": [
+        "ドキドキ遊園地デート!! (Event)",
+        "Heart-Pounding Amusement Park Date!! (Event)"
+      ],
+      "title": [
+        "ドキドキ遊園地デート!! (Event)",
+        "Heart-Pounding Amusement Park Date!! (Event)"
+      ],
+      "sections": {
+        "21": {
+          "name": [
+            "第17話A　クラーラ・マロンタール",
+            "Episode 17A · Clara Marontale"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第17話A　クラーラ・マロンタール",
+            "Episode 17A · Clara Marontale"
+          ]
+        },
+        "11": {
+          "name": [
+            "第12話　クルシュ様がみてる・1",
+            "Episode 12 · Lady Crusch Is Watching, Part 1"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第12話　クルシュ様がみてる・1",
+            "Episode 12 · Lady Crusch Is Watching, Part 1"
+          ]
+        },
+        "17": {
+          "name": [
+            "第15話C　巨大迷路でつかまえて",
+            "Episode 15C · Catch Me in the Great Labyrinth"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第15話C　巨大迷路でつかまえて",
+            "Episode 15C · Catch Me in the Great Labyrinth"
+          ]
+        },
+        "5": {
+          "name": [
+            "第6話　気になるアイツは史上最強☆",
+            "Episode 6 · My Crush Is the Strongest Ever☆"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第6話　気になるアイツは史上最強☆",
+            "Episode 6 · My Crush Is the Strongest Ever☆"
+          ]
+        },
+        "31": {
+          "name": [
+            "第20話B　身の丈に合わない靴で",
+            "Episode 20B · In Shoes Too Big for Me"
+          ],
+          "route": [
+            "ラムルート",
+            "Ram Route"
+          ],
+          "summary": [
+            "第20話B　身の丈に合わない靴で",
+            "Episode 20B · In Shoes Too Big for Me"
+          ]
+        },
+        "24": {
+          "name": [
+            "第18話A　観覧車はまだ回る",
+            "Episode 18A · The Ferris Wheel Keeps Turning"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第18話A　観覧車はまだ回る",
+            "Episode 18A · The Ferris Wheel Keeps Turning"
+          ]
+        },
+        "25": {
+          "name": [
+            "第18話B　クラーラ・マロンタール",
+            "Episode 18B · Clara Marontale"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第18話B　クラーラ・マロンタール",
+            "Episode 18B · Clara Marontale"
+          ]
+        },
+        "10": {
+          "name": [
+            "第11話　君が強く望むなら",
+            "Episode 11 · If You Wish Hard Enough"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第11話　君が強く望むなら",
+            "Episode 11 · If You Wish Hard Enough"
+          ]
+        },
+        "4": {
+          "name": [
+            "第5話　クラーラ嬢の恋愛相談・2",
+            "Episode 5 · Clara's Love Troubles, Part 2"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第5話　クラーラ嬢の恋愛相談・2",
+            "Episode 5 · Clara's Love Troubles, Part 2"
+          ]
+        },
+        "20": {
+          "name": [
+            "第16話C　恋愛強者の方法",
+            "Episode 16C · How to Get the Upper Hand at Love"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第16話C　恋愛強者の方法",
+            "Episode 16C · How to Get the Upper Hand at Love"
+          ]
+        },
+        "18": {
+          "name": [
+            "第16話A　乙女顔負けの淑女のためらい",
+            "Episode 16A · A True Lady's Doubts"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第16話A　乙女顔負けの淑女のためらい",
+            "Episode 16A · A True Lady's Doubts"
+          ]
+        },
+        "15": {
+          "name": [
+            "第15話A　乙女顔負けの淑女の方法",
+            "Episode 15A · How a True Lady Does It"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第15話A　乙女顔負けの淑女の方法",
+            "Episode 15A · How a True Lady Does It"
+          ]
+        },
+        "22": {
+          "name": [
+            "第17話B　鬼がかった恋の手ほどき",
+            "Episode 17B · A Demonic Lesson in Love"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第17話B　鬼がかった恋の手ほどき",
+            "Episode 17B · A Demonic Lesson in Love"
+          ]
+        },
+        "16": {
+          "name": [
+            "第15話B　ミラーハウスでつかまえて",
+            "Episode 15B · Catch Me in the Mirror House"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第15話B　ミラーハウスでつかまえて",
+            "Episode 15B · Catch Me in the Mirror House"
+          ]
+        },
+        "12": {
+          "name": [
+            "第13話 クルシュ様がみてる・2",
+            "Episode 13 · Lady Crusch Is Watching, Part 2"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第13話 クルシュ様がみてる・2",
+            "Episode 13 · Lady Crusch Is Watching, Part 2"
+          ]
+        },
+        "2": {
+          "name": [
+            "第3話　LDM",
+            "Episode 3 · LDM"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第3話　LDM",
+            "Episode 3 · LDM"
+          ]
+        },
+        "0": {
+          "name": [
+            "第1話　love&kill",
+            "Episode 1 · love&kill"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第1話　love&kill",
+            "Episode 1 · love&kill"
+          ]
+        },
+        "3": {
+          "name": [
+            "第4話　クラーラ嬢の恋愛相談・1",
+            "Episode 4 · Clara's Love Troubles, Part 1"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第4話　クラーラ嬢の恋愛相談・1",
+            "Episode 4 · Clara's Love Troubles, Part 1"
+          ]
+        },
+        "9": {
+          "name": [
+            "第10話　待ち合わせ三十分前",
+            "Episode 10 · Thirty Minutes Before the Date"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第10話　待ち合わせ三十分前",
+            "Episode 10 · Thirty Minutes Before the Date"
+          ]
+        },
+        "7": {
+          "name": [
+            "第8話　『剣聖』と恋は難しい・2",
+            "Episode 8 · Love Is Hard with the Sword Saint, Part 2"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第8話　『剣聖』と恋は難しい・2",
+            "Episode 8 · Love Is Hard with the Sword Saint, Part 2"
+          ]
+        },
+        "14": {
+          "name": [
+            "第14話B ホラーでなければ",
+            "Episode 14B · Something That Isn't Scary"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第14話B ホラーでなければ",
+            "Episode 14B · Something That Isn't Scary"
+          ]
+        },
+        "30": {
+          "name": [
+            "第20話A　身の丈に合わない靴で",
+            "Episode 20A · In Shoes Too Big for Me"
+          ],
+          "route": [
+            "レムルート",
+            "Rem Route"
+          ],
+          "summary": [
+            "第20話A　身の丈に合わない靴で",
+            "Episode 20A · In Shoes Too Big for Me"
+          ]
+        },
+        "23": {
+          "name": [
+            "第17話C　お姉様の手ほどき",
+            "Episode 17C · A Lesson from Big Sister"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第17話C　お姉様の手ほどき",
+            "Episode 17C · A Lesson from Big Sister"
+          ]
+        },
+        "33": {
+          "name": [
+            "幕間:ラム　念願の空中散歩",
+            "Ram Interlude · A Long-Awaited Flight"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間:ラム　念願の空中散歩",
+            "Ram Interlude · A Long-Awaited Flight"
+          ]
+        },
+        "29": {
+          "name": [
+            "第19話C　観覧車はまだ回る",
+            "Episode 19C · The Ferris Wheel Keeps Turning"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第19話C　観覧車はまだ回る",
+            "Episode 19C · The Ferris Wheel Keeps Turning"
+          ]
+        },
+        "1": {
+          "name": [
+            "第2話　恋と愛の王国",
+            "Episode 2 · The Kingdom of Love and Romance"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第2話　恋と愛の王国",
+            "Episode 2 · The Kingdom of Love and Romance"
+          ]
+        },
+        "19": {
+          "name": [
+            "第16話B　恋の請負人助手の方法",
+            "Episode 16B · How a Matchmaker's Assistant Does It"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第16話B　恋の請負人助手の方法",
+            "Episode 16B · How a Matchmaker's Assistant Does It"
+          ]
+        },
+        "26": {
+          "name": [
+            "第18話C　クラーラ・マロンタール",
+            "Episode 18C · Clara Marontale"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第18話C　クラーラ・マロンタール",
+            "Episode 18C · Clara Marontale"
+          ]
+        },
+        "27": {
+          "name": [
+            "第19話A　身の丈に合わない靴で",
+            "Episode 19A · In Shoes Too Big for Me"
+          ],
+          "route": [
+            "ベアトリスルート",
+            "Beatrice Route"
+          ],
+          "summary": [
+            "第19話A　身の丈に合わない靴で",
+            "Episode 19A · In Shoes Too Big for Me"
+          ]
+        },
+        "28": {
+          "name": [
+            "第19話B　観覧車はまだ回る",
+            "Episode 19B · The Ferris Wheel Keeps Turning"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第19話B　観覧車はまだ回る",
+            "Episode 19B · The Ferris Wheel Keeps Turning"
+          ]
+        },
+        "8": {
+          "name": [
+            "第9話　恋愛相談VOL.2",
+            "Episode 9 · Love Troubles, Round Two"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第9話　恋愛相談VOL.2",
+            "Episode 9 · Love Troubles, Round Two"
+          ]
+        },
+        "13": {
+          "name": [
+            "第14話A　ホロゥ屋敷でつかまえて",
+            "Episode 14A · Catch Me in the Hollow Mansion"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第14話A　ホロゥ屋敷でつかまえて",
+            "Episode 14A · Catch Me in the Hollow Mansion"
+          ]
+        },
+        "32": {
+          "name": [
+            "幕間:ベアトリス　パックーニャンコの中の人",
+            "Beatrice Interlude · Who's Inside Puckoo Kitty?"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間:ベアトリス　パックーニャンコの中の人",
+            "Beatrice Interlude · Who's Inside Puckoo Kitty?"
+          ]
+        },
+        "6": {
+          "name": [
+            "第7話　『剣聖』と恋は難しい・1",
+            "Episode 7 · Love Is Hard with the Sword Saint, Part 1"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第7話　『剣聖』と恋は難しい・1",
+            "Episode 7 · Love Is Hard with the Sword Saint, Part 1"
+          ]
+        },
+        "34": {
+          "name": [
+            "幕間:レム　走るあなたの横顔が───",
+            "Rem Interlude · Watching You Run..."
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間:レム　走るあなたの横顔が───",
+            "Rem Interlude · Watching You Run..."
+          ]
+        }
+      }
+    }
+  }
+}

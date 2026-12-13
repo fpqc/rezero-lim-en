@@ -1,0 +1,457 @@
+[
+  {
+    "id": "section/1021/line/1/msg_text",
+    "ja": "――盗品蔵の蔵主と打ち解けたスバルは、蔵\nの外でフェルトを待つことに。",
+    "en": "Having smoothed things over with the loot house owner, Subaru waits outside for Felt."
+  },
+  {
+    "id": "section/1021/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1021/line/10/msg_text",
+    "ja": "衝撃的っちゃあ衝撃的だったが……\nまぁそれはいい。お前の持ってる\n徽章のことで交渉がしたい",
+    "en": "It made an impression, all right… Anyway, never mind. I want to make a deal for that insignia you’ve got."
+  },
+  {
+    "id": "section/1021/line/11/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/11/msg_text",
+    "ja": "なんだ、そういうことか。\nだったら話は聞くぜ。\nと、ちょっと待ってろ……",
+    "en": "Oh, is that what this is about? I’ll hear you out, then. Ah, hang on a second…"
+  },
+  {
+    "id": "section/1021/line/12/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1021/line/12/msg_text",
+    "ja": "大ネズミに",
+    "en": "To a giant rat."
+  },
+  {
+    "id": "section/1021/line/13/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1021/line/13/msg_text",
+    "ja": "白鯨に",
+    "en": "To the White Whale."
+  },
+  {
+    "id": "section/1021/line/14/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/14/msg_text",
+    "ja": "釣り針",
+    "en": "A fishhook."
+  },
+  {
+    "id": "section/1021/line/15/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1021/line/15/msg_text",
+    "ja": "我らが青きドラゴン様に",
+    "en": "To our noble blue dragon."
+  },
+  {
+    "id": "section/1021/line/16/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/16/msg_text",
+    "ja": "クソったれ",
+    "en": "Damn it."
+  },
+  {
+    "id": "section/1021/line/17/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1021/line/17/msg_text",
+    "ja": "よし、入れ",
+    "en": "All right, come in."
+  },
+  {
+    "id": "section/1021/line/18/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/18/msg_text",
+    "ja": "待たせちまったな、ロム爺。\n意外としつこい相手でさ。\n撒くの手間取っちまったぜ",
+    "en": "Sorry to keep you waiting, Old Man Rom. She was more persistent than I thought. Took a while to shake her."
+  },
+  {
+    "id": "section/1021/line/19/msg_text",
+    "ja": "――盗品蔵・夕刻",
+    "en": "The Loot House — Dusk"
+  },
+  {
+    "id": "section/1021/line/2/msg_text",
+    "ja": "――盗品蔵の前・夕刻",
+    "en": "Outside the Loot House — Dusk"
+  },
+  {
+    "id": "section/1021/line/20/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/20/msg_text",
+    "ja": "で、この徽章が欲しいんだろ？\n兄ちゃん、いくら出すんだ？",
+    "en": "So you want this insignia, huh? How much are you offering, big bro?"
+  },
+  {
+    "id": "section/1021/line/20/option/0/msg_quote",
+    "ja": "正直、金はねぇ。\nだが、金に換えられるものがあるんだ！",
+    "en": "Truth is, I don’t have any money. But I’ve got something I can turn into money!"
+  },
+  {
+    "id": "section/1021/line/20/option/0/msg_quote_subject",
+    "ja": "カネはない",
+    "en": "You have no cash"
+  },
+  {
+    "id": "section/1021/line/20/option/1/msg_quote",
+    "ja": "悪いが俺は、栄枯盛衰の一文無しだ。\nここは物々交換といこうぜ！\n絶対に損はさせねぇからさ！",
+    "en": "Sorry, but through thick and thin, I’m penniless. Let’s barter! I promise you won’t lose out!"
+  },
+  {
+    "id": "section/1021/line/20/option/1/msg_quote_subject",
+    "ja": "モノはある",
+    "en": "You have something to trade"
+  },
+  {
+    "id": "section/1021/line/21/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/21/msg_text",
+    "ja": "ああ？\nそりゃ、どーいうことだよ？",
+    "en": "Huh? What’s that supposed to mean?"
+  },
+  {
+    "id": "section/1021/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1021/line/22/msg_text",
+    "ja": "まぁ、待てって",
+    "en": "Just wait a second."
+  },
+  {
+    "id": "section/1021/line/23/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1021/line/23/msg_text",
+    "ja": "ここに取り出しましたるは、\n万物の時間を凍結させる魔器、\n『ケータイ』だ！",
+    "en": "Allow me to present a magical device that can freeze time for absolutely anything. Behold… the cell phone!"
+  },
+  {
+    "id": "section/1021/line/24/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/24/msg_text",
+    "ja": "なんだそりゃ……？",
+    "en": "What the hell’s that…?"
+  },
+  {
+    "id": "section/1021/line/25/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1021/line/25/msg_text",
+    "ja": "万物の時間……。\nまた妙なことを言い出しおったの",
+    "en": "Time for absolutely anything, eh? There you go talking nonsense again."
+  },
+  {
+    "id": "section/1021/line/25/option/0/msg_quote",
+    "ja": "食らえ!秒間9発連続撮影!",
+    "en": "Take this! Nine photos a second in burst mode!"
+  },
+  {
+    "id": "section/1021/line/25/option/0/msg_quote_subject",
+    "ja": "意表を突く",
+    "en": "Catch them off guard"
+  },
+  {
+    "id": "section/1021/line/25/option/1/msg_quote",
+    "ja": "あんたらの時間を切り取って\n見せてやるから、見てろ",
+    "en": "Watch this. I’ll take a slice out of your time and show it to you."
+  },
+  {
+    "id": "section/1021/line/25/option/1/msg_quote_subject",
+    "ja": "予告する",
+    "en": "Tell them what you’ll do"
+  },
+  {
+    "id": "section/1021/line/26/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/26/msg_text",
+    "ja": "な、なんだよ今の！\n怪しい真似しやがって！",
+    "en": "Wh-what was that?! Quit doing creepy stuff!"
+  },
+  {
+    "id": "section/1021/line/27/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1021/line/27/msg_text",
+    "ja": "貴様、儂を殺す気か！\nジジイを舐めるでないぞ！",
+    "en": "Are you trying to kill me, you brat?! Don’t underestimate an old man!"
+  },
+  {
+    "id": "section/1021/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1021/line/28/msg_text",
+    "ja": "悪い悪い、驚かせすぎた。\n害はねぇから、落ち着いて深呼吸して\n軽く踊ってからこれ見てみろって",
+    "en": "Sorry, sorry. That was a bit much. It’s harmless, so calm down, take a deep breath, do a little dance, and look at this."
+  },
+  {
+    "id": "section/1021/line/29/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1021/line/29/msg_text",
+    "ja": "これは……儂とフェルトの顔、じゃな。\nどういう手品じゃ？",
+    "en": "Those are… my face and Felt’s. What kind of trick is this?"
+  },
+  {
+    "id": "section/1021/line/3/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/1021/line/3/msg_text",
+    "ja": "兄ちゃん、\nこんなとこで何やってんだ？",
+    "en": "Hey, mister. What’re you doing out here?"
+  },
+  {
+    "id": "section/1021/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1021/line/30/msg_text",
+    "ja": "言ったろ？\nこの道具であんたらの時間を切り取って、\nこの中に閉じ込めたってわけさ",
+    "en": "Like I said, I used this thing to cut out a piece of your time and trap it inside here."
+  },
+  {
+    "id": "section/1021/line/31/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1021/line/31/msg_text",
+    "ja": "初めて見るが……これが噂に聞く、\n『ミーティア』というやつかの",
+    "en": "Never seen one before… but is this what they call a metia?"
+  },
+  {
+    "id": "section/1021/line/31/option/0/msg_quote",
+    "ja": "……『ミーティア』？\nこれ、そう呼ばれてんのか？",
+    "en": "…A metia? Is that what people call this thing?"
+  },
+  {
+    "id": "section/1021/line/31/option/0/msg_quote_subject",
+    "ja": "確認する",
+    "en": "Confirm the name"
+  },
+  {
+    "id": "section/1021/line/31/option/1/msg_quote",
+    "ja": "噂に！　そう、それ！\nどうだ、いい値が付くんじゃねぇか？",
+    "en": "You’ve heard of it! Yeah, exactly! So, think it’ll fetch a good price?"
+  },
+  {
+    "id": "section/1021/line/31/option/1/msg_quote_subject",
+    "ja": "流れに乗る",
+    "en": "Play along"
+  },
+  {
+    "id": "section/1021/line/32/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1021/line/32/msg_text",
+    "ja": "ふむ、確かにこいつは珍しい\n高値で売れるのは間違いないじゃろう",
+    "en": "Hmm. This certainly is rare. No question it’d sell for a high price."
+  },
+  {
+    "id": "section/1021/line/33/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/33/msg_text",
+    "ja": "ロム爺、『ミーティア』って、あの？",
+    "en": "Old Man Rom, you mean one of THOSE metia?"
+  },
+  {
+    "id": "section/1021/line/34/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1021/line/34/msg_text",
+    "ja": "うむ、魔法使いではない――\nゲートが開いていない者でも、\n魔法を使えるようにできる道具じゃ",
+    "en": "Aye. It’s a device that lets people use magic even if they aren’t mages, even if their Gate isn’t open."
+  },
+  {
+    "id": "section/1021/line/4/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/4/msg_text",
+    "ja": "そんなとこ座られてっと、\n邪魔なんだけど",
+    "en": "You’re in the way, sitting there like that."
+  },
+  {
+    "id": "section/1021/line/5/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1021/line/5/msg_text",
+    "ja": "フェルト！",
+    "en": "Felt!"
+  },
+  {
+    "id": "section/1021/line/6/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/6/msg_text",
+    "ja": "ああ？\nアタシのこと、知ってんのか？",
+    "en": "Huh? You know me?"
+  },
+  {
+    "id": "section/1021/line/7/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1021/line/7/msg_text",
+    "ja": "知ってるも何も、お前を待ってたんだ！",
+    "en": "Know you? I’ve been waiting for you!"
+  },
+  {
+    "id": "section/1021/line/72149/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/72149/msg_text",
+    "ja": "毒",
+    "en": "Poison."
+  },
+  {
+    "id": "section/1021/line/79/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1021/line/79/msg_text",
+    "ja": "儂も詳しくは知らんが\nおいそれとは拝めぬ貴重な品じゃ",
+    "en": "I don’t know much about them myself, but they’re precious. You don’t come across one every day."
+  },
+  {
+    "id": "section/1021/line/8/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1021/line/8/msg_text",
+    "ja": "って言うか、お前ってばひょっとして、\n俺のこと覚えてないか？",
+    "en": "Come to think of it, you don’t happen to remember me, do you?"
+  },
+  {
+    "id": "section/1021/line/80/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/80/msg_text",
+    "ja": "ロム爺、『ミーティア』って、あの？",
+    "en": "Old Man Rom, you mean one of THOSE metia?"
+  },
+  {
+    "id": "section/1021/line/81/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1021/line/81/msg_text",
+    "ja": "お、おおう！？",
+    "en": "W-whoa?!"
+  },
+  {
+    "id": "section/1021/line/82/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/82/msg_text",
+    "ja": "うわああっ！\n何の音だよ、眩しいっつの！",
+    "en": "Aaah! What’s that noise?! That’s bright!"
+  },
+  {
+    "id": "section/1021/line/83/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/83/msg_text",
+    "ja": "物々交換？\nアタシは金じゃなきゃ受け取らねーよ",
+    "en": "Barter? If it isn’t money, I’m not taking it."
+  },
+  {
+    "id": "section/1021/line/9/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1021/line/9/msg_text",
+    "ja": "――？　どっかで会った？　っても、\nかなり衝撃的な出会い方してねーと\nアタシも暇じゃねーから覚えてねーよ",
+    "en": "…? Have we met? Unless you made a hell of a first impression, I wouldn’t remember. I’ve got things to do."
+  },
+  {
+    "id": "section/1021/scene/5/name",
+    "ja": "異世界deプレゼン",
+    "en": "A Sales Pitch in Another World"
+  },
+  {
+    "id": "section/1021/scene/5/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

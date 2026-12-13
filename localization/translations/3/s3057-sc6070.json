@@ -1,0 +1,1472 @@
+[
+  {
+    "id": "section/3057/line/149/msg_text",
+    "ja": "――子竜を助けるべく奮闘するスバルたち。\n迫りくる水竜を止め、脱獄できるか……",
+    "en": "Subaru and the others fight to free the young dragon. Can they stop the water dragon bearing down on them and make their escape?"
+  },
+  {
+    "id": "section/3057/line/150/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3057/line/150/msg_text",
+    "ja": "あーもう、面倒くさいわ！\n兄ちゃん、代われや！",
+    "en": "Oh, this is takin’ forever! Give it here, lad!"
+  },
+  {
+    "id": "section/3057/line/151/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/151/msg_text",
+    "ja": "代われって、何する気だよ？",
+    "en": "What do you mean, give it here? What are you going to do?"
+  },
+  {
+    "id": "section/3057/line/152/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3057/line/152/msg_text",
+    "ja": "こないなもんはな！\nぶっ壊すに限るんや！！",
+    "en": "With a thing like this, you’re better off smashing it!"
+  },
+  {
+    "id": "section/3057/line/153/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3057/line/153/msg_text",
+    "ja": "どらあああ！！",
+    "en": "Hraaaaah!!"
+  },
+  {
+    "id": "section/3057/line/154/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3057/line/154/msg_text",
+    "ja": "ちっ――いっちょ前に、\n頑丈な檻つことるやないか！\nけど、もう何十発かぶち込めば――！",
+    "en": "Tch. They’ve gone and used a sturdy cage! Still, give me another couple dozen hits—"
+  },
+  {
+    "id": "section/3057/line/155/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3057/line/155/msg_text",
+    "ja": "グオアアアアアッッ！！",
+    "en": "GROOOOAAAR!!"
+  },
+  {
+    "id": "section/3057/line/156/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/156/msg_text",
+    "ja": "ああ、やめてくださいリカードさん！\n親竜がうちの子を殺す気かって、\n余計に怒りだしました！",
+    "en": "Stop, please, Mr. Ricardo! The parent thinks you’re trying to kill its young. You’ve only made it angrier!"
+  },
+  {
+    "id": "section/3057/line/157/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3057/line/157/msg_text",
+    "ja": "な！？\n助けようとしてんのやぞ！",
+    "en": "What?! I’m tryin’ to help it!"
+  },
+  {
+    "id": "section/3057/line/158/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3057/line/158/msg_text",
+    "ja": "いやぁ、あれは……",
+    "en": "Well, looking at that…"
+  },
+  {
+    "id": "section/3057/line/159/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3057/line/159/msg_text",
+    "ja": "親が心配するのも無理ない……",
+    "en": "You can’t blame the parent for worrying."
+  },
+  {
+    "id": "section/3057/line/160/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/160/msg_text",
+    "ja": "くそっ、ここまでか……！？",
+    "en": "Damn it. Is this the end…?!"
+  },
+  {
+    "id": "section/3057/line/161/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/161/msg_text",
+    "ja": "諦めないでください、ナツキさん！",
+    "en": "Don’t give up, Mr. Natsuki!"
+  },
+  {
+    "id": "section/3057/line/162/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/162/msg_text",
+    "ja": "僕がなんとか時間を稼ぎますから、\n檻を開けましょう！　鍵はあるんです！",
+    "en": "I’ll buy us some time. Get that cage open! We have the keys!"
+  },
+  {
+    "id": "section/3057/line/163/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/163/msg_text",
+    "ja": "……そうだな！\nもうこれ以外に、道はねぇ！",
+    "en": "…Right! This is our only way out!"
+  },
+  {
+    "id": "section/3057/line/164/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/164/msg_text",
+    "ja": "お願いです！　話を聞いてください！\n僕たちはあなたの敵じゃない！",
+    "en": "Please! Listen to me! We’re not your enemies!"
+  },
+  {
+    "id": "section/3057/line/165/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/165/msg_text",
+    "ja": "ただ、あなたの子供を\n助けようとしているだけなんです！",
+    "en": "We’re just trying to save your young!"
+  },
+  {
+    "id": "section/3057/line/166/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3057/line/166/msg_text",
+    "ja": "グオオオオオオオオオ\nオッッ！！",
+    "en": "GROOOOOOOAR!!"
+  },
+  {
+    "id": "section/3057/line/167/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/167/msg_text",
+    "ja": "うわあ！",
+    "en": "Aaah!"
+  },
+  {
+    "id": "section/3057/line/168/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3057/line/168/msg_text",
+    "ja": "あぶな！",
+    "en": "Look out!"
+  },
+  {
+    "id": "section/3057/line/169/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/169/msg_text",
+    "ja": "リカードさん！？\nた、助かりました",
+    "en": "Mr. Ricardo?! Y-you saved me."
+  },
+  {
+    "id": "section/3057/line/170/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3057/line/170/msg_text",
+    "ja": "無茶すんで、ほんまに！",
+    "en": "That was a damn fool thing to do!"
+  },
+  {
+    "id": "section/3057/line/171/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/171/msg_text",
+    "ja": "あはは、でもこれくらいしないと、\nこっちの必死さも伝わらないでしょうから",
+    "en": "Ha ha. I had to do at least that much, or it wouldn’t know how desperate we are."
+  },
+  {
+    "id": "section/3057/line/172/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/172/msg_text",
+    "ja": "ナツキさん、今のうちに！",
+    "en": "Mr. Natsuki, now!"
+  },
+  {
+    "id": "section/3057/line/173/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/173/msg_text",
+    "ja": "ああ、オットーが作ってくれた時間、\n無駄にはできねぇ！！",
+    "en": "Yeah! I can’t waste the time you bought me, Otto!"
+  },
+  {
+    "id": "section/3057/line/174/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/174/msg_text",
+    "ja": "こいつで――どうだぁ！",
+    "en": "Try this one—come on!"
+  },
+  {
+    "id": "section/3057/line/175/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/175/msg_text",
+    "ja": "くっ……！　じゃあこれでぇっ！",
+    "en": "Ngh…! This one, then!"
+  },
+  {
+    "id": "section/3057/line/176/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/176/msg_text",
+    "ja": "――開いた！？",
+    "en": "—It opened?!"
+  },
+  {
+    "id": "section/3057/line/177/msg_character",
+    "ja": "子竜",
+    "en": "Young Water Dragon"
+  },
+  {
+    "id": "section/3057/line/177/msg_text",
+    "ja": "キュー？",
+    "en": "Kyuu?"
+  },
+  {
+    "id": "section/3057/line/178/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/178/msg_text",
+    "ja": "よしよし、ほらもう自由だぞ？",
+    "en": "That’s it, easy. See? You’re free now."
+  },
+  {
+    "id": "section/3057/line/179/msg_character",
+    "ja": "子竜",
+    "en": "Young Water Dragon"
+  },
+  {
+    "id": "section/3057/line/179/msg_text",
+    "ja": "キュー！",
+    "en": "Kyuu!"
+  },
+  {
+    "id": "section/3057/line/180/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/180/msg_text",
+    "ja": "オットー！　子竜は解放した！\n親竜の説得を頼む！！",
+    "en": "Otto! The young one’s free! Talk to the parent!"
+  },
+  {
+    "id": "section/3057/line/181/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/181/msg_text",
+    "ja": "はい！",
+    "en": "Right!"
+  },
+  {
+    "id": "section/3057/line/182/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/182/msg_text",
+    "ja": "見てのとおりです。\nあなたの子供は解放しました。\nこれであなた方は自由ですよ！",
+    "en": "You see? We freed your child. Both of you are free now!"
+  },
+  {
+    "id": "section/3057/line/183/msg_character",
+    "ja": "子竜",
+    "en": "Young Water Dragon"
+  },
+  {
+    "id": "section/3057/line/183/msg_text",
+    "ja": "キュー！",
+    "en": "Kyuu!"
+  },
+  {
+    "id": "section/3057/line/184/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3057/line/184/msg_text",
+    "ja": "グルルルルル……",
+    "en": "Grrrrrr…"
+  },
+  {
+    "id": "section/3057/line/185/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3057/line/185/msg_text",
+    "ja": "子竜が、親竜のところに、\n帰っていく……",
+    "en": "The little one’s going back to its parent…"
+  },
+  {
+    "id": "section/3057/line/186/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3057/line/186/msg_text",
+    "ja": "これで、一件落着ですね……",
+    "en": "That takes care of everything, then…"
+  },
+  {
+    "id": "section/3057/line/187/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/187/msg_text",
+    "ja": "いや、一件落着じゃねぇよ！\n俺たちの問題が何ひとつ解決してねぇ！",
+    "en": "No, it doesn’t! It doesn’t fix a single one of our problems!"
+  },
+  {
+    "id": "section/3057/line/188/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/188/msg_text",
+    "ja": "い、いかがでしょう……？\n今度は僕たちが自由になるために\n協力していただけませんか？",
+    "en": "W-well, what do you say…? Could you help us get free now?"
+  },
+  {
+    "id": "section/3057/line/189/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3057/line/189/msg_text",
+    "ja": "グオオオオオ……",
+    "en": "Grooooaaar…"
+  },
+  {
+    "id": "section/3057/line/190/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/190/msg_text",
+    "ja": "本当ですか！　やった！",
+    "en": "Really?! Yes!"
+  },
+  {
+    "id": "section/3057/line/191/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/191/msg_text",
+    "ja": "オットー、\nこっちにもわかるように言ってくれよ",
+    "en": "Otto, can you say it so we can understand too?"
+  },
+  {
+    "id": "section/3057/line/192/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/192/msg_text",
+    "ja": "あ、はい！　水竜が\n「私の背中に乗れ」って言ってます！",
+    "en": "Oh, right! The water dragon says, “Climb on my back.”"
+  },
+  {
+    "id": "section/3057/line/193/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/193/msg_text",
+    "ja": "よっしゃ！　みんな乗り込め！",
+    "en": "All right! Everybody aboard!"
+  },
+  {
+    "id": "section/3057/line/194/msg_character",
+    "ja": "囚人たち",
+    "en": "Prisoners"
+  },
+  {
+    "id": "section/3057/line/194/msg_text",
+    "ja": "おおぉっ！",
+    "en": "Yeah!"
+  },
+  {
+    "id": "section/3057/line/195/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3057/line/195/msg_text",
+    "ja": "ウオオオオオン！！",
+    "en": "Woooooaar!!"
+  },
+  {
+    "id": "section/3057/line/196/msg_text",
+    "ja": "――ギルモア監獄への橋・朝",
+    "en": "—Bridge to Gilmore Prison, morning"
+  },
+  {
+    "id": "section/3057/line/197/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3057/line/197/msg_text",
+    "ja": "おのれ、脱獄囚め、いったいどこに……\nん？　あれは……！？",
+    "en": "Damn those escaped convicts. Where could they be…? Hm? What’s that…?!"
+  },
+  {
+    "id": "section/3057/line/198/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3057/line/198/msg_text",
+    "ja": "グオオオオオオオオオオ",
+    "en": "Grooooooar!"
+  },
+  {
+    "id": "section/3057/line/199/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3057/line/199/msg_text",
+    "ja": "フランソワーズ、何をしている！\n囚人どもが泳いで逃げたらどうするのだ！\nおまえはその監視を――！？",
+    "en": "Françoise, what are you doing?! What if the prisoners swim away? You’re supposed to watch the—?!"
+  },
+  {
+    "id": "section/3057/line/200/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3057/line/200/msg_text",
+    "ja": "世話んなったなぁ、所長さんよぉ！",
+    "en": "Thanks for everything, Warden!"
+  },
+  {
+    "id": "section/3057/line/201/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3057/line/201/msg_text",
+    "ja": "悔しかったらここまできて捕まえてみな！",
+    "en": "If you’re so upset about it, why don’t you come out here and catch us?!"
+  },
+  {
+    "id": "section/3057/line/202/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3057/line/202/msg_text",
+    "ja": "な、なぜ囚人どもを、\n背中に乗せているのだ！？\nい、いったい、どういうことだ？",
+    "en": "Wh-why are you carrying prisoners on your back?! Wh-what in the world is going on?!"
+  },
+  {
+    "id": "section/3057/line/203/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/203/msg_text",
+    "ja": "どうもこうも、こういうことですよ",
+    "en": "What’s going on? This is."
+  },
+  {
+    "id": "section/3057/line/204/msg_character",
+    "ja": "子竜",
+    "en": "Young Water Dragon"
+  },
+  {
+    "id": "section/3057/line/204/msg_text",
+    "ja": "キュー！",
+    "en": "Kyuu!"
+  },
+  {
+    "id": "section/3057/line/205/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3057/line/205/msg_text",
+    "ja": "な……！\n子フランソワーズ！",
+    "en": "Wh—! Little Françoise!"
+  },
+  {
+    "id": "section/3057/line/206/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/206/msg_text",
+    "ja": "あなたが捕らえていた子竜は、\n解放させてもらいました",
+    "en": "We freed the young dragon you were holding captive."
+  },
+  {
+    "id": "section/3057/line/207/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/207/msg_text",
+    "ja": "なのでこの水竜も、あなたに従う\n理由がなくなったということです",
+    "en": "Which means this water dragon no longer has any reason to obey you."
+  },
+  {
+    "id": "section/3057/line/208/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3057/line/208/msg_text",
+    "ja": "そ、そんな……嘘だ！\nフランソワーズは\n私に恩義を感じているはず！",
+    "en": "N-no… That’s a lie! Françoise should feel indebted to me!"
+  },
+  {
+    "id": "section/3057/line/209/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3057/line/209/msg_text",
+    "ja": "グルルルル……",
+    "en": "Grrrrrr…"
+  },
+  {
+    "id": "section/3057/line/210/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3057/line/210/msg_text",
+    "ja": "ガアアアアアア！！",
+    "en": "GRAAAAAAH!!"
+  },
+  {
+    "id": "section/3057/line/211/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3057/line/211/msg_text",
+    "ja": "ぎゃああああああああ！！",
+    "en": "Aaaaaaaagh!!"
+  },
+  {
+    "id": "section/3057/line/212/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/212/msg_text",
+    "ja": "今までのお礼、だそうですよ",
+    "en": "Apparently that was a thank-you for everything you’ve done."
+  },
+  {
+    "id": "section/3057/line/213/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/213/msg_text",
+    "ja": "おいおい、オットー、\nちゃんと殺さない程度にって\n言い含めてあるんだろうな？",
+    "en": "Hey, Otto, you did tell it not to kill him, right?"
+  },
+  {
+    "id": "section/3057/line/214/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/214/msg_text",
+    "ja": "もちろん。本気だったら一瞬ですよ",
+    "en": "Of course. If she were serious, it would be over in an instant."
+  },
+  {
+    "id": "section/3057/line/215/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3057/line/215/msg_text",
+    "ja": "うう、あぁ……ば、ばかな……",
+    "en": "Ugh, ah… I-impossible…"
+  },
+  {
+    "id": "section/3057/line/216/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/216/msg_text",
+    "ja": "そうだ、オットー。\nちょっと耳を貸せ",
+    "en": "Oh, right. Otto, lend me your ear."
+  },
+  {
+    "id": "section/3057/line/217/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/217/msg_text",
+    "ja": "え？　なんですか？",
+    "en": "Huh? What is it?"
+  },
+  {
+    "id": "section/3057/line/218/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/218/msg_text",
+    "ja": "うわー、えげつないこと考えますね。\n僕には到底思いつきませんよ",
+    "en": "Wow. That’s nasty. I never would’ve come up with that."
+  },
+  {
+    "id": "section/3057/line/219/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/219/msg_text",
+    "ja": "いいから。やってくれよ",
+    "en": "Never mind. Do it for me."
+  },
+  {
+    "id": "section/3057/line/220/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/220/msg_text",
+    "ja": "はいはい。\n水竜さん、頼めますか？",
+    "en": "Yes, yes. Miss Water Dragon, would you mind?"
+  },
+  {
+    "id": "section/3057/line/221/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3057/line/221/msg_text",
+    "ja": "グオオオオオオオ！",
+    "en": "GROOOOOAR!"
+  },
+  {
+    "id": "section/3057/line/222/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3057/line/222/msg_text",
+    "ja": "ん？　な、なんだ？",
+    "en": "Hm? Wh-what?"
+  },
+  {
+    "id": "section/3057/line/223/msg_text",
+    "ja": "水竜は大きく口を開け、\nゴドロフの目の前へと迫る。",
+    "en": "The water dragon opened her jaws wide and leaned in close to Godorov’s face."
+  },
+  {
+    "id": "section/3057/line/224/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3057/line/224/msg_text",
+    "ja": "ま、待て、早まるな。何をさせる気だ？\n待ってくれ。や、やめ……うわああ！！",
+    "en": "W-wait! Don’t do anything rash. What are you making her do? Wait. S-stop… Aaaaah!!"
+  },
+  {
+    "id": "section/3057/line/225/msg_character",
+    "ja": "水竜",
+    "en": "Water Dragon"
+  },
+  {
+    "id": "section/3057/line/225/msg_text",
+    "ja": "グワアアアアアアアアア\nアッッ！！",
+    "en": "GROOOOOAAAR!!"
+  },
+  {
+    "id": "section/3057/line/226/msg_text",
+    "ja": "――ギルモア監獄周辺の森・昼",
+    "en": "—Forest near Gilmore Prison, daytime"
+  },
+  {
+    "id": "section/3057/line/227/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/227/msg_text",
+    "ja": "よし、対岸だ。\nここまでくりゃ俺たちは自由だぜ",
+    "en": "All right. Other side of the lake. From here, we’re free."
+  },
+  {
+    "id": "section/3057/line/228/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3057/line/228/msg_text",
+    "ja": "やったぜ！　脱獄成功だ！",
+    "en": "We did it! We broke out!"
+  },
+  {
+    "id": "section/3057/line/229/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3057/line/229/msg_text",
+    "ja": "いやっほーーー！",
+    "en": "Woo-hooo!"
+  },
+  {
+    "id": "section/3057/line/230/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3057/line/230/msg_text",
+    "ja": "スバル！",
+    "en": "Subaru!"
+  },
+  {
+    "id": "section/3057/line/231/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/231/msg_text",
+    "ja": "エミリア！",
+    "en": "Emilia!"
+  },
+  {
+    "id": "section/3057/line/232/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/232/msg_text",
+    "ja": "氷の橋、ありがとな！\nきてくれてホントに助かったぜ！",
+    "en": "Thanks for the ice bridge! You really saved us by coming!"
+  },
+  {
+    "id": "section/3057/line/233/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3057/line/233/msg_text",
+    "ja": "ううん、力になるっていったでしょ\n役に立てて、よかったわ",
+    "en": "Well, I said I’d help, didn’t I? I’m glad I could."
+  },
+  {
+    "id": "section/3057/line/234/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/234/msg_text",
+    "ja": "エミリア……！",
+    "en": "Emilia…!"
+  },
+  {
+    "id": "section/3057/line/235/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/235/msg_text",
+    "ja": "やっぱエミリアたんは自由の女神！\nリバティーゴッテス！\nマイフェイバリットヒロイン！",
+    "en": "Emilia-tan, you are the Statue of Liberty! My goddess of liberty! My favorite heroine!"
+  },
+  {
+    "id": "section/3057/line/236/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3057/line/236/msg_text",
+    "ja": "ごめん、ちょっと何言ってるのか\nわかんない",
+    "en": "Sorry, I don’t quite understand what you’re saying."
+  },
+  {
+    "id": "section/3057/line/237/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3057/line/237/msg_text",
+    "ja": "スバルくん……！\n本当によかったです……！",
+    "en": "Subaru…! I’m so glad you’re safe…!"
+  },
+  {
+    "id": "section/3057/line/238/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/238/msg_text",
+    "ja": "心配かけて悪かったな。\nレムの励ましも、すっげー助かった",
+    "en": "Sorry I worried you, Rem. Having you there to cheer me on helped so much."
+  },
+  {
+    "id": "section/3057/line/239/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3057/line/239/msg_text",
+    "ja": "ところで、スバル\nその人はいったい……",
+    "en": "By the way, Subaru, who is that man?"
+  },
+  {
+    "id": "section/3057/line/240/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/240/msg_text",
+    "ja": "へ？　ああ、こいつのこと？",
+    "en": "Huh? Oh, you mean this guy?"
+  },
+  {
+    "id": "section/3057/line/241/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3057/line/241/msg_text",
+    "ja": "ううう、やめ、やめてくれ、ああ……",
+    "en": "Ugh, stop. Please stop… Aaah…"
+  },
+  {
+    "id": "section/3057/line/242/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/242/msg_text",
+    "ja": "俺たちが入れられてたギルモア監獄の\n偉いえらーい所長さん",
+    "en": "The veeery important warden of Gilmore Prison, the place we were locked up in."
+  },
+  {
+    "id": "section/3057/line/243/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/243/msg_text",
+    "ja": "この人を連れてこないと、\nイグレシア公の悪事や僕たちの冤罪を\n晴らすこともできないですからね",
+    "en": "We need him if we’re going to expose Duke Iglesia’s crimes and clear our own names."
+  },
+  {
+    "id": "section/3057/line/244/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/244/msg_text",
+    "ja": "わざわざ水竜が口にくわえて\n運ぶ必要があったかは疑問ですが",
+    "en": "Though I’m not convinced it was necessary to have the water dragon carry him in her mouth."
+  },
+  {
+    "id": "section/3057/line/245/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3057/line/245/msg_text",
+    "ja": "いやぁ、あれくらいやらんと腹の虫が\n治まらんわ！　なぁ、所長！",
+    "en": "Ah, anything less and I’d still be mad. What do you say, Warden?"
+  },
+  {
+    "id": "section/3057/line/246/msg_character",
+    "ja": "ゴドロフ",
+    "en": "Godorov"
+  },
+  {
+    "id": "section/3057/line/246/msg_text",
+    "ja": "ひ、ひいいっ！",
+    "en": "E-eeeek!"
+  },
+  {
+    "id": "section/3057/line/247/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3057/line/247/msg_text",
+    "ja": "みんな元気そうでよかった……",
+    "en": "I’m glad everyone seems to be doing well…"
+  },
+  {
+    "id": "section/3057/line/248/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3057/line/248/msg_text",
+    "ja": "ここを早く離れましょうです",
+    "en": "We should leave here quickly. Yes, we should."
+  },
+  {
+    "id": "section/3057/line/249/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3057/line/249/msg_text",
+    "ja": "だ、脱獄しちゃったんだから、\n王都の騎士に出動要請が入ってるかも……",
+    "en": "W-we did break out. The knights in the capital may have been called in already…"
+  },
+  {
+    "id": "section/3057/line/250/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/250/msg_text",
+    "ja": "そいつは面倒だな……。\nこいつに洗いざらい吐いてもらって\n一刻も早く身の潔白を証明しねぇと",
+    "en": "That’d be a nuisance. We have to make him tell us everything and prove we’re innocent as soon as we can."
+  },
+  {
+    "id": "section/3057/line/251/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/251/msg_text",
+    "ja": "こういうときって、どうすりゃいいんだ？",
+    "en": "What are we supposed to do at a time like this?"
+  },
+  {
+    "id": "section/3057/line/252/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3057/line/252/msg_text",
+    "ja": "でしたら、一度屋敷に戻りましょう。\nロズワール様がケオール伯殺しの再捜査を\n依頼した騎士の方がいらしています",
+    "en": "Then let’s return to the manor first. The knight Lord Roswaal asked to reopen the Count Keor investigation is there."
+  },
+  {
+    "id": "section/3057/line/253/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3057/line/253/msg_text",
+    "ja": "今度はイグレシア公の息がかかってない、\n信頼の置ける方ですよ",
+    "en": "This time it’s someone we can trust who doesn’t answer to Duke Iglesia."
+  },
+  {
+    "id": "section/3057/line/254/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/254/msg_text",
+    "ja": "そいつは助かるぜ！\nよし、じゃあ、そこへ連れて行こう！",
+    "en": "Now that’s a help! All right, let’s take him there!"
+  },
+  {
+    "id": "section/3057/line/255/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3057/line/255/msg_text",
+    "ja": "俺たちはここでずらかるぜ？",
+    "en": "We’re slipping away here, all right?"
+  },
+  {
+    "id": "section/3057/line/256/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/256/msg_text",
+    "ja": "え、いいのか？\n世話になったから、茶ぐらいは――",
+    "en": "Huh, you sure? You’ve done so much for us. We could at least give you some tea—"
+  },
+  {
+    "id": "section/3057/line/257/msg_character",
+    "ja": "痩せた囚人",
+    "en": "Thin Prisoner"
+  },
+  {
+    "id": "section/3057/line/257/msg_text",
+    "ja": "俺たちは無実の罪で捕まったわけじゃ\nねえからな。騎士のいるところにいったら、\nまた監獄に逆戻りさ",
+    "en": "We weren’t in there for crimes we didn’t commit. If we go where there are knights, they’ll send us straight back to prison."
+  },
+  {
+    "id": "section/3057/line/258/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/258/msg_text",
+    "ja": "はは、ちげぇねぇ……わかった。\nもう捕まるんじゃねぇぞ？",
+    "en": "Ha ha, fair enough… All right. Don’t get caught again, okay?"
+  },
+  {
+    "id": "section/3057/line/259/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3057/line/259/msg_text",
+    "ja": "しばらくは身を潜めるさ",
+    "en": "We’ll lie low for a while."
+  },
+  {
+    "id": "section/3057/line/260/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3057/line/260/msg_text",
+    "ja": "そうすると、ワイらも\nここらで失礼した方がよさそうやな",
+    "en": "In that case, we’d better say goodbye here too."
+  },
+  {
+    "id": "section/3057/line/261/msg_character",
+    "ja": "エミリア",
+    "en": "Emilia"
+  },
+  {
+    "id": "section/3057/line/261/msg_text",
+    "ja": "でも、スバルがお世話になったんだから、\nそのお礼くらい……",
+    "en": "But you did so much for Subaru. We could at least thank you…"
+  },
+  {
+    "id": "section/3057/line/262/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3057/line/262/msg_text",
+    "ja": "世話んなったんはお互いさまや！\nワイら三人はここから。\nお嬢のところに帰らしてもらうで！",
+    "en": "We helped each other! We three will take off from here. We’re headin’ back to the young miss!"
+  },
+  {
+    "id": "section/3057/line/263/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/263/msg_text",
+    "ja": "助かったぜ、リカード……\nヘータローとティビーも",
+    "en": "You saved me, Ricardo… And you too, Hetaro, Tivey."
+  },
+  {
+    "id": "section/3057/line/264/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3057/line/264/msg_text",
+    "ja": "こちらこそ、ナツキさんのおかげで、\n助かりましたです",
+    "en": "We’re the ones who should thank you, Mr. Natsuki. You saved us too. Yes, you did."
+  },
+  {
+    "id": "section/3057/line/265/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3057/line/265/msg_text",
+    "ja": "このお礼は、また改めてさせていただきます",
+    "en": "We’ll thank you properly another time."
+  },
+  {
+    "id": "section/3057/line/266/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3057/line/266/msg_text",
+    "ja": "ほなな！",
+    "en": "See you, then!"
+  },
+  {
+    "id": "section/3057/line/267/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/267/msg_text",
+    "ja": "よし……じゃあ俺たちは、\n屋敷に戻るか",
+    "en": "All right… I guess we’re headed back to the manor."
+  },
+  {
+    "id": "section/3057/line/268/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/268/msg_text",
+    "ja": "はい！",
+    "en": "Yes!"
+  },
+  {
+    "id": "section/3057/line/269/msg_text",
+    "ja": "数日後…………。",
+    "en": "Several days later…"
+  },
+  {
+    "id": "section/3057/line/270/msg_text",
+    "ja": "――ロズワール邸の庭・昼",
+    "en": "—Roswaal Manor garden, daytime"
+  },
+  {
+    "id": "section/3057/line/271/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/271/msg_text",
+    "ja": "あー……平和だ……",
+    "en": "Ahh… It’s peaceful…"
+  },
+  {
+    "id": "section/3057/line/272/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/272/msg_text",
+    "ja": "平和ですねぇ……",
+    "en": "It really is…"
+  },
+  {
+    "id": "section/3057/line/273/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/273/msg_text",
+    "ja": "こうやって青空の下、そよぐ風を感じながら\n昼下がりの茶を飲んでると……",
+    "en": "Sipping afternoon tea under a blue sky with a breeze blowing over you…"
+  },
+  {
+    "id": "section/3057/line/274/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/274/msg_text",
+    "ja": "ギルモアでの日々がまるで夢のようですね",
+    "en": "It makes our days at Gilmore feel like a dream, doesn’t it?"
+  },
+  {
+    "id": "section/3057/line/275/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/275/msg_text",
+    "ja": "案外、こっちの方が夢だったりしてな……\n目が覚めたらまた檻の中で……！",
+    "en": "Maybe this is the dream. We’ll wake up and be back behind bars…!"
+  },
+  {
+    "id": "section/3057/line/276/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/276/msg_text",
+    "ja": "勘弁してくださいよ。\nかなりひどい部類の悪夢ですよそれ",
+    "en": "Don’t even say that. That would be a particularly awful nightmare."
+  },
+  {
+    "id": "section/3057/line/277/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/277/msg_text",
+    "ja": "まぁ、全部が全部解決したって\nわけではありませんけど、\nこれは紛れもなく現実です",
+    "en": "Well, we haven’t settled absolutely everything, but this much is definitely real."
+  },
+  {
+    "id": "section/3057/line/278/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/278/msg_text",
+    "ja": "イグレシア公のヤツ、\nまさかゴドロフを切り捨てて、\n逃げ出すとはな……",
+    "en": "I can’t believe Duke Iglesia just cut Godorov loose and ran…"
+  },
+  {
+    "id": "section/3057/line/279/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/279/msg_text",
+    "ja": "完全に雲隠れして、\n足取りは掴めてないそうですよ？",
+    "en": "I hear he’s vanished completely. They don’t know where he’s gone."
+  },
+  {
+    "id": "section/3057/line/280/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/280/msg_text",
+    "ja": "まぁ、国政進出の野望は打ち砕かれて\nここから先は隠居するしかないと\n思いますが",
+    "en": "But his ambition to take power in the kingdom is in ruins. I doubt he’ll have any choice but to stay in hiding now."
+  },
+  {
+    "id": "section/3057/line/281/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/281/msg_text",
+    "ja": "とりあえず僕たちの冤罪が\n証明されただけよしとしましょう",
+    "en": "We should be glad our names have been cleared, at least."
+  },
+  {
+    "id": "section/3057/line/282/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/282/msg_text",
+    "ja": "相変わらず前向きだな、オットーは",
+    "en": "You’re as positive as ever, Otto."
+  },
+  {
+    "id": "section/3057/line/283/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/283/msg_text",
+    "ja": "仕入れた品物とか、取引の予定とか\nイグレシア公の罪が明らかにならないと\n補填されないって戦々恐々としてたのにな",
+    "en": "You were fretting about your stock and trading deals. No compensation for any of it until they proved Duke Iglesia’s guilt, remember?"
+  },
+  {
+    "id": "section/3057/line/284/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/284/msg_text",
+    "ja": "それについては頭が痛いですが、\nメイザース辺境伯の口添えで\n新しい仕事をもぎ取りましたよ",
+    "en": "That’s still a headache, but with a good word from Margrave Mathers, I managed to land a new job."
+  },
+  {
+    "id": "section/3057/line/285/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/285/msg_text",
+    "ja": "ホントか！\nどんな仕事なんだ？",
+    "en": "Really?! What sort of job?"
+  },
+  {
+    "id": "section/3057/line/286/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/286/msg_text",
+    "ja": "例の水竜の親子を\n静かな場所まで移送するお仕事です。\n僕の本業からはちょっとずれるんですが",
+    "en": "Moving that water dragon and her young somewhere peaceful. It’s a little outside my normal line of work."
+  },
+  {
+    "id": "section/3057/line/287/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/287/msg_text",
+    "ja": "王国からの正式な依頼ということで\n移送費はもちろん、それなりに褒賞も\nもらえることになりました",
+    "en": "Since the kingdom asked me to do it officially, they’re covering transport costs and paying me a fair reward besides."
+  },
+  {
+    "id": "section/3057/line/288/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/288/msg_text",
+    "ja": "ったく、転んでも\nただじゃ起きねぇヤツだよな",
+    "en": "Man, you really do find a way to come out ahead, no matter how hard you fall."
+  },
+  {
+    "id": "section/3057/line/289/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/289/msg_text",
+    "ja": "商人は一に胆力、二に胆力ですから！\nこんなことでは挫けませんよ！",
+    "en": "For a merchant, the first rule is nerve and the second rule is more nerve! This isn’t going to break me!"
+  },
+  {
+    "id": "section/3057/line/290/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3057/line/290/msg_text",
+    "ja": "スバルくん、オットー様、\n大変です！",
+    "en": "Subaru, Mr. Otto, there’s a problem!"
+  },
+  {
+    "id": "section/3057/line/291/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/291/msg_text",
+    "ja": "お、どうしたレム？",
+    "en": "Oh? What’s the matter, Rem?"
+  },
+  {
+    "id": "section/3057/line/292/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3057/line/292/msg_text",
+    "ja": "水竜を移送するために頼んでいた\n巨大水槽が、ここに運ぶ途中に倒れて\n壊れてしまったそうで……！",
+    "en": "The huge tank we ordered to transport the water dragons fell over and broke on the way here…!"
+  },
+  {
+    "id": "section/3057/line/293/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/293/msg_text",
+    "ja": "ええ、そんな！？",
+    "en": "What?! It can’t have!"
+  },
+  {
+    "id": "section/3057/line/294/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/294/msg_text",
+    "ja": "このために街道筋とかにもいろいろ事情を\n説明して無理してもらってるんですから、\n新しく作り直してる時間なんてないですよ！",
+    "en": "I’ve already explained the situation and called in favors from everyone along the route! We don’t have time to build a new one!"
+  },
+  {
+    "id": "section/3057/line/295/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3057/line/295/msg_text",
+    "ja": "うわあああ！\nまた赤字だぁーっ！？",
+    "en": "Aaaaaah! I’m in the red again?!"
+  },
+  {
+    "id": "section/3057/line/296/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3057/line/296/msg_text",
+    "ja": "はぁ……水竜の移送には、\n俺もついていった方がよさそうだな",
+    "en": "Sigh… Maybe I’d better go along and help with the water dragons."
+  },
+  {
+    "id": "section/3057/line/297/msg_character",
+    "ja": "レム",
+    "en": "Rem"
+  },
+  {
+    "id": "section/3057/line/297/msg_text",
+    "ja": "ふふ、そうかもしれませんね……",
+    "en": "Hee hee. That might be a good idea…"
+  },
+  {
+    "id": "section/3057/scene/6070/name",
+    "ja": "水竜とともに[♪]",
+    "en": "With the Water Dragon[♪]"
+  },
+  {
+    "id": "section/3057/scene/6070/route",
+    "ja": "本編：オットーver.",
+    "en": "Main Story: Otto Version"
+  }
+]

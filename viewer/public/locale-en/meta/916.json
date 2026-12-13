@@ -1,0 +1,408 @@
+{
+  "data/index.json": {
+    "16": {
+      "name": [
+        "勇者エミリア 空と夢と希望の大地 (Event)",
+        "Hero Emilia: Land of Sky, Dreams, and Hope (Event)"
+      ],
+      "title": [
+        "勇者エミリア 空と夢と希望の大地 (Event)",
+        "Hero Emilia: Land of Sky, Dreams, and Hope (Event)"
+      ],
+      "sections": {
+        "0": {
+          "name": [
+            "第12話 カジノの街",
+            "Episode 12: Casino Town"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第12話 カジノの街",
+            "Episode 12: Casino Town"
+          ]
+        },
+        "4": {
+          "name": [
+            "第15話-1　旅路と行商人・1　一部フルボイス",
+            "Episode 15-1: A Merchant on the Road, Part 1 (Partially Voiced)"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第15話-1　旅路と行商人・1　一部フルボイス",
+            "Episode 15-1: A Merchant on the Road, Part 1 (Partially Voiced)"
+          ]
+        },
+        "19": {
+          "name": [
+            "第25話　魔王討伐戦",
+            "Episode 25: Battle with the Demon King"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第25話　魔王討伐戦",
+            "Episode 25: Battle with the Demon King"
+          ]
+        },
+        "5": {
+          "name": [
+            "第15話-2　旅路と行商人・2　フルボイス",
+            "Episode 15-2: A Merchant on the Road, Part 2 (Fully Voiced)"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第15話-2　旅路と行商人・2　フルボイス",
+            "Episode 15-2: A Merchant on the Road, Part 2 (Fully Voiced)"
+          ]
+        },
+        "22": {
+          "name": [
+            "第27話　戦う理由",
+            "Episode 27: A Reason to Fight"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第27話　戦う理由",
+            "Episode 27: A Reason to Fight"
+          ]
+        },
+        "26": {
+          "name": [
+            "幕間:レム　適職診断",
+            "Interlude: Rem's Aptitude Test"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間:レム　適職診断",
+            "Interlude: Rem's Aptitude Test"
+          ]
+        },
+        "14": {
+          "name": [
+            "第22話 魔王城を護る者",
+            "Episode 22: Guardian of the Demon King's Castle"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第22話 魔王城を護る者",
+            "Episode 22: Guardian of the Demon King's Castle"
+          ]
+        },
+        "7": {
+          "name": [
+            "第17話　会見",
+            "Episode 17: An Audience"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第17話　会見",
+            "Episode 17: An Audience"
+          ]
+        },
+        "3": {
+          "name": [
+            "第14話 運否天賦 一部フルボイス",
+            "Episode 14: A Roll of the Dice (Partially Voiced)"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第14話 運否天賦 一部フルボイス",
+            "Episode 14: A Roll of the Dice (Partially Voiced)"
+          ]
+        },
+        "15": {
+          "name": [
+            "第23話-1　敵また敵・1",
+            "Episode 23-1: Enemies Everywhere, Part 1"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第23話-1　敵また敵・1",
+            "Episode 23-1: Enemies Everywhere, Part 1"
+          ]
+        },
+        "17": {
+          "name": [
+            "第24話-1　集うものたち・1",
+            "Episode 24-1: Allies Assemble, Part 1"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第24話-1　集うものたち・1",
+            "Episode 24-1: Allies Assemble, Part 1"
+          ]
+        },
+        "21": {
+          "name": [
+            "第26話-2　魔王の猛威・2",
+            "Episode 26-2: The Demon King's Might, Part 2"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第26話-2　魔王の猛威・2",
+            "Episode 26-2: The Demon King's Might, Part 2"
+          ]
+        },
+        "12": {
+          "name": [
+            "第21話-1　たとえ風が吹こうとも・1　フルボイス",
+            "Episode 21-1: Even If the Wind Blows, Part 1 (Fully Voiced)"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第21話-1　たとえ風が吹こうとも・1　フルボイス",
+            "Episode 21-1: Even If the Wind Blows, Part 1 (Fully Voiced)"
+          ]
+        },
+        "10": {
+          "name": [
+            "第20話-1 黒幕探し・1",
+            "Episode 20-1: Hunting the Mastermind, Part 1"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第20話-1 黒幕探し・1",
+            "Episode 20-1: Hunting the Mastermind, Part 1"
+          ]
+        },
+        "2": {
+          "name": [
+            "第13話-2　ひと稼ぎ・2　一部フルボイス",
+            "Episode 13-2: Making a Killing, Part 2 (Partially Voiced)"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第13話-2　ひと稼ぎ・2　一部フルボイス",
+            "Episode 13-2: Making a Killing, Part 2 (Partially Voiced)"
+          ]
+        },
+        "16": {
+          "name": [
+            "第23話-2　敵また敵・2",
+            "Episode 23-2: Enemies Everywhere, Part 2"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第23話-2　敵また敵・2",
+            "Episode 23-2: Enemies Everywhere, Part 2"
+          ]
+        },
+        "8": {
+          "name": [
+            "第18話 潜入",
+            "Episode 18: Infiltration"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第18話 潜入",
+            "Episode 18: Infiltration"
+          ]
+        },
+        "13": {
+          "name": [
+            "第21話-2　たとえ風が吹こうとも・2　一部フルボイス",
+            "Episode 21-2: Even If the Wind Blows, Part 2 (Partially Voiced)"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第21話-2　たとえ風が吹こうとも・2　一部フルボイス",
+            "Episode 21-2: Even If the Wind Blows, Part 2 (Partially Voiced)"
+          ]
+        },
+        "24": {
+          "name": [
+            "幕間:ベアトリス　箱の中身は",
+            "Interlude: Beatrice and What's in the Box"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間:ベアトリス　箱の中身は",
+            "Interlude: Beatrice and What's in the Box"
+          ]
+        },
+        "23": {
+          "name": [
+            "第28話　帰還、そして───　一部フルボイス",
+            "Episode 28: The Return, and Then... (Partially Voiced)"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第28話　帰還、そして───　一部フルボイス",
+            "Episode 28: The Return, and Then... (Partially Voiced)"
+          ]
+        },
+        "6": {
+          "name": [
+            "第16話 潜入",
+            "Episode 16: Infiltration"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第16話 潜入",
+            "Episode 16: Infiltration"
+          ]
+        },
+        "11": {
+          "name": [
+            "第20話-2　黒幕探し・2",
+            "Episode 20-2: Hunting the Mastermind, Part 2"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第20話-2　黒幕探し・2",
+            "Episode 20-2: Hunting the Mastermind, Part 2"
+          ]
+        },
+        "18": {
+          "name": [
+            "第24話-2　集うものたち・2",
+            "Episode 24-2: Allies Assemble, Part 2"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第24話-2　集うものたち・2",
+            "Episode 24-2: Allies Assemble, Part 2"
+          ]
+        },
+        "1": {
+          "name": [
+            "第13話-1　ひと稼ぎ・1　一部フルボイス",
+            "Episode 13-1: Making a Killing, Part 1 (Partially Voiced)"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第13話-1　ひと稼ぎ・1　一部フルボイス",
+            "Episode 13-1: Making a Killing, Part 1 (Partially Voiced)"
+          ]
+        },
+        "20": {
+          "name": [
+            "第26話-1　魔王の猛威・1",
+            "Episode 26-1: The Demon King's Might, Part 1"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第26話-1　魔王の猛威・1",
+            "Episode 26-1: The Demon King's Might, Part 1"
+          ]
+        },
+        "25": {
+          "name": [
+            "幕間:ラム　ツキの女神",
+            "Interlude: Ram, Lady Luck"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間:ラム　ツキの女神",
+            "Interlude: Ram, Lady Luck"
+          ]
+        },
+        "27": {
+          "name": [
+            "幕間:ロズワール　王たちの望み",
+            "Interlude: Roswaal and the Kings' Wishes"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "幕間:ロズワール　王たちの望み",
+            "Interlude: Roswaal and the Kings' Wishes"
+          ]
+        },
+        "9": {
+          "name": [
+            "第19話　手がかり",
+            "Episode 19: A Clue"
+          ],
+          "route": [
+            "本編",
+            "Main Story"
+          ],
+          "summary": [
+            "第19話　手がかり",
+            "Episode 19: A Clue"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,357 @@
+[
+  {
+    "id": "section/1002/line/281/msg_text",
+    "ja": "――前に襲われたのと同じチンピラに遭遇す\nるも、前回の記憶を頼りに自力で撃退したス\nバル。そのあとは盗品蔵に急ぐが……",
+    "en": "Subaru runs into the same thugs, but thanks to his memories of last time, he fights them off himself. Then he hurries to the loot house…"
+  },
+  {
+    "id": "section/1002/line/282/msg_text",
+    "ja": "――盗品蔵の前・昼",
+    "en": "Outside the Loot House — Day"
+  },
+  {
+    "id": "section/1002/line/283/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/283/msg_text",
+    "ja": "や、やっと辿り着いた……。\n思ったより時間を食っちまった、クソ……",
+    "en": "F-finally made it… Damn it, that took longer than I thought…"
+  },
+  {
+    "id": "section/1002/line/284/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/284/msg_text",
+    "ja": "――この中に、サテラが",
+    "en": "Satella’s in there—"
+  },
+  {
+    "id": "section/1002/line/285/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/285/msg_text",
+    "ja": "ビビんな！　ビビんなよ俺！\nこうして迷ってる間にもサテラは！",
+    "en": "Don’t chicken out! Come on, Subaru! While you’re standing here dithering, Satella could be—!"
+  },
+  {
+    "id": "section/1002/line/286/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/286/msg_text",
+    "ja": "誰か、いますか？",
+    "en": "Is anyone there?"
+  },
+  {
+    "id": "section/1002/line/288/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/288/msg_text",
+    "ja": "誰か！\n誰かいるんだろ？",
+    "en": "Hello?! There’s someone in there, right?"
+  },
+  {
+    "id": "section/1002/line/289/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/289/msg_text",
+    "ja": "頼むよ！　返事してくれ！\n頼む！！",
+    "en": "Please! Say something! Please!!"
+  },
+  {
+    "id": "section/1002/line/290/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/290/msg_text",
+    "ja": "――じゃっかましいわぁ！\n合図と合言葉も知らんで、\n扉をぶっ壊す気か！！",
+    "en": "Quit that infernal racket! Don’t you know the signal or the password? Are you trying to break down my door?!"
+  },
+  {
+    "id": "section/1002/line/291/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/291/msg_text",
+    "ja": "――！　あんたは……",
+    "en": "—! You’re…"
+  },
+  {
+    "id": "section/1002/line/292/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/292/msg_text",
+    "ja": "なんじゃお前！　見覚えのない面ぶら下げて\n何しにきた！　どうやってここを知った！\n誰の紹介じゃ！",
+    "en": "Who the blazes are you?! Never seen that face before! What do you want? How’d you hear about this place? Who sent you?!"
+  },
+  {
+    "id": "section/1002/line/293/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/293/msg_text",
+    "ja": "……俺の名前はナツキ・スバル。\n応接不暇の風来坊……とりあえず、\n顔、近すぎ……",
+    "en": "…The name’s Subaru Natsuki. A wanderer with more on his plate than he can handle… And for starters, your face is way too close…"
+  },
+  {
+    "id": "section/1002/line/294/msg_text",
+    "ja": "――盗品蔵・昼",
+    "en": "The Loot House — Day"
+  },
+  {
+    "id": "section/1002/line/295/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/295/msg_text",
+    "ja": "……ったく、人の晩酌を邪魔しおって。\nこれでつまらん用事なら、ひどいぞい",
+    "en": "…Interrupting an old man’s evening drink, of all things. This had better be good, boy."
+  },
+  {
+    "id": "section/1002/line/295/option/0/msg_quote",
+    "ja": "日のあるうちから飲んでちゃ早死にするぞ。\nつか、馬鹿げた話なんだが、爺さん……\n最近、死んだことないか？",
+    "en": "Drinking while it’s still light out’ll send you to an early grave. Speaking of which, this is gonna sound crazy, but… have you died recently, old man?"
+  },
+  {
+    "id": "section/1002/line/295/option/0/msg_quote_subject",
+    "ja": "相手の話",
+    "en": "Ask about him"
+  },
+  {
+    "id": "section/1002/line/295/option/1/msg_quote",
+    "ja": "ええと……爺さん、\n最近、つか、ぶっちゃけ今日、ここで\n銀髪の女の子を見なかったか？",
+    "en": "Um… Old man, have you seen a silver-haired girl around here lately? And by lately, I mean today."
+  },
+  {
+    "id": "section/1002/line/295/option/1/msg_quote_subject",
+    "ja": "女の子の話",
+    "en": "Ask about the girl"
+  },
+  {
+    "id": "section/1002/line/296/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/296/msg_text",
+    "ja": "がははは！　何を言い出すかと思えば。\n確かに死にかけのジジイなのは認めるが、\n生憎と死んだ経験はまだないぞ？",
+    "en": "Gahahaha! And here I wondered what you’d ask! I’ll grant you I’m an old man with one foot in the grave, but I’m afraid I’ve never actually died."
+  },
+  {
+    "id": "section/1002/line/297/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/297/msg_text",
+    "ja": "じゃあ、全部夢だったってのか？\nだったら、どっからどこまでが夢で、\n俺はどうしてこんな世界にいるんだよ……",
+    "en": "Then was it all a dream? Where did the dream start, where did it end, and what the hell am I doing in this world…?"
+  },
+  {
+    "id": "section/1002/line/298/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/298/msg_text",
+    "ja": "で……お前さんはいったい、\n何の用でここにきた？",
+    "en": "So… what exactly did you come here for, lad?"
+  },
+  {
+    "id": "section/1002/line/298/option/0/msg_quote",
+    "ja": "俺がここにきた理由……\n何があったのか知りたくて、かな？",
+    "en": "Why did I come…? I guess I want to know what happened."
+  },
+  {
+    "id": "section/1002/line/298/option/0/msg_quote_subject",
+    "ja": "心情的な理由",
+    "en": "Give the personal reason"
+  },
+  {
+    "id": "section/1002/line/298/option/1/msg_quote",
+    "ja": "用事は……そうだ、探し物だよ！\nここにあるはずなんだ！",
+    "en": "What did I… Right, I’m looking for something! It should be here!"
+  },
+  {
+    "id": "section/1002/line/298/option/1/msg_quote_subject",
+    "ja": "即物的な理由",
+    "en": "Give the practical reason"
+  },
+  {
+    "id": "section/1002/line/299/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/299/msg_text",
+    "ja": "はて……何を探しとるんじゃ？",
+    "en": "Oh? What might you be looking for?"
+  },
+  {
+    "id": "section/1002/line/300/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/300/msg_text",
+    "ja": "……俺は、とある徽章を探してる。\n俺を助けてくれた銀髪美少女の持ち物だ。\n理由は知らねぇが、大切なものらしい",
+    "en": "…A certain insignia. It belongs to a beautiful silver-haired girl who helped me. Dunno why, but apparently it’s important to her."
+  },
+  {
+    "id": "section/1002/line/301/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/301/msg_text",
+    "ja": "確か……真ん中に宝石が\n埋め込まれてるって言ってた。\n――それを譲ってもらいたい",
+    "en": "She said… there’s a jewel set in the middle, I think. I’d like you to let me have it."
+  },
+  {
+    "id": "section/1002/line/302/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/302/msg_text",
+    "ja": "……宝石が入った徽章？\n悪いが、そんな品物は\n持ち込まれておらんぞ？　じゃが……",
+    "en": "…An insignia with a jewel in it? Sorry, nobody’s brought in anything like that. However…"
+  },
+  {
+    "id": "section/1002/line/303/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/303/msg_text",
+    "ja": "このあと、持ち込みの約束があってな。\n前もって上物と聞かされとる。お前さんの\n探し物の可能性は、十分あるじゃろうな",
+    "en": "I am expecting a delivery later. I’m told it’s something good. There’s every chance it’s what you’re looking for."
+  },
+  {
+    "id": "section/1002/line/303/option/0/msg_quote",
+    "ja": "マジかよ爺さん！\nやったぜ……やっと見つかった！",
+    "en": "You mean it, old man?! Yes… I finally found it!"
+  },
+  {
+    "id": "section/1002/line/303/option/0/msg_quote_subject",
+    "ja": "展開に喜ぶ",
+    "en": "Celebrate the news"
+  },
+  {
+    "id": "section/1002/line/303/option/1/msg_quote",
+    "ja": "ってことは、徽章は存在するんだ。\nなら、あれは夢じゃねぇってことだよな。\nいや、だったらこの爺さんは……",
+    "en": "That means the insignia exists. So it wasn’t a dream, right? No, wait, in that case, how’s this old man…?"
+  },
+  {
+    "id": "section/1002/line/303/option/1/msg_quote_subject",
+    "ja": "展開を考える",
+    "en": "Think it through"
+  },
+  {
+    "id": "section/1002/line/304/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/304/msg_text",
+    "ja": "待て待て。気が逸るのはわかるが、\n実物を見てみるまで、\n確実にそうとは言えんぞ",
+    "en": "Easy, easy. I understand you’re eager, but we won’t know for sure until we’ve seen the thing."
+  },
+  {
+    "id": "section/1002/line/305/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/305/msg_text",
+    "ja": "あ、ああ。そうだな",
+    "en": "Y-yeah. You’re right."
+  },
+  {
+    "id": "section/1002/line/306/msg_text",
+    "ja": "小さな勝利",
+    "en": "A Small Victory"
+  },
+  {
+    "id": "section/1002/line/331/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/331/msg_text",
+    "ja": "何をブツブツ言っておるんじゃ？\nおかしな小僧じゃのう",
+    "en": "What are you muttering about? Strange lad, you are."
+  },
+  {
+    "id": "section/1002/line/332/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/332/msg_text",
+    "ja": "え？　あ、こっちの話だから、\n気にしないでくれ",
+    "en": "Huh? Oh, just talking to myself. Don’t mind me."
+  },
+  {
+    "id": "section/1002/line/333/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/333/msg_text",
+    "ja": "何があったのか、じゃと？\nそれはいったい、どこで何の話じゃ？",
+    "en": "What happened, you say? Where? What in blazes are you talking about?"
+  },
+  {
+    "id": "section/1002/line/334/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/334/msg_text",
+    "ja": "それは、俺も知りたいことなんだよな……\nとにかく、話を聞いてくれ",
+    "en": "That’s what I’d like to know… Anyway, hear me out."
+  },
+  {
+    "id": "section/1002/line/335/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/335/msg_text",
+    "ja": "銀髪……？\nいや、そんな悪目立ちするもんは\n見とらん",
+    "en": "Silver hair…? No, I haven’t. Someone like that would stick out like a sore thumb."
+  },
+  {
+    "id": "section/1002/line/336/msg_text",
+    "ja": "――盗品蔵・昼",
+    "en": "The Loot House — Day"
+  },
+  {
+    "id": "section/1002/scene/3/name",
+    "ja": "盗品蔵の主[♪]",
+    "en": "The Master of the Loot House[♪]"
+  },
+  {
+    "id": "section/1002/scene/3/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

@@ -1,0 +1,842 @@
+[
+  {
+    "id": "data/home_voices.json/models/reinhard01/aprilfool/0/t",
+    "ja": "僕は嘘が苦手でね。顔に出るらしいんだ。自分でも自覚しているよ。",
+    "en": "I'm a poor liar. Apparently it shows on my face. I know it myself."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/aprilfool/1/t",
+    "ja": "僕は嘘が苦手でね。顔に出るらしいんだ。自分でも自覚しているよ。",
+    "en": "I'm a poor liar. Apparently it shows on my face. I know it myself."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/birthday/0/t",
+    "ja": "新しい年の始まりにして、僕の誕生日でもある。自然と気持ちが引き締まるね。",
+    "en": "The start of a new year, and my birthday as well. I can't help feeling a fresh sense of resolve."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/birthday/1/t",
+    "ja": "新しい年の始まりにして、僕の誕生日でもある。自然と気持ちが引き締まるね。",
+    "en": "The start of a new year, and my birthday as well. I can't help feeling a fresh sense of resolve."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/christmas/0/t",
+    "ja": "騎士として、フェルト様の喜ぶものをご用意したいんだけど。難しいな。こんなに難しい問題は初めてかもしれない。",
+    "en": "As her knight, I'd like to prepare something Lady Felt will enjoy. It's difficult. I don't know if I've ever faced a challenge this hard."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/christmas/1/t",
+    "ja": "騎士として、フェルト様の喜ぶものをご用意したいんだけど。難しいな。こんなに難しい問題は初めてかもしれない。",
+    "en": "As her knight, I'd like to prepare something Lady Felt will enjoy. It's difficult. I don't know if I've ever faced a challenge this hard."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/halloween/0/t",
+    "ja": "お菓子を渡せば退散してくれるなら、僕の出る幕はないね。よかった。",
+    "en": "If giving them candy will make them go away, there's no need for me to step in. I'm glad."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/halloween/1/t",
+    "ja": "お菓子を渡せば退散してくれるなら、僕の出る幕はないね。よかった。",
+    "en": "If giving them candy will make them go away, there's no need for me to step in. I'm glad."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/idle/0/t",
+    "ja": "僕に何か言いたいことがあるなら、遠慮なく言ってくれ。喜んで聞くとも。",
+    "en": "If there's something on your mind, don't hesitate to tell me. I'd be glad to listen."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/idle/1/t",
+    "ja": "どうしたんだい？先ほどから黙っているけど、友人として少し気になるな。",
+    "en": "What's wrong? You've been quiet for a while. As your friend, I'm a little concerned."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/idle/2/t",
+    "ja": "何か心配事があるようだけど、僕では力になれないだろうか。",
+    "en": "Something seems to be worrying you. Is there any way I can help?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/idle/3/t",
+    "ja": "僕に何か言いたいことがあるなら、遠慮なく言ってくれ。喜んで聞くとも。",
+    "en": "If there's something on your mind, don't hesitate to tell me. I'd be glad to listen."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/idle/4/t",
+    "ja": "何か考えていることがあるなら、打ち明けてくれると嬉しい。友人として力になりたいんだ。",
+    "en": "If something's on your mind, I'd be glad if you confided in me. I'd like to help as a friend."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/idle/5/t",
+    "ja": "今日は静かだね。いつも賑やかにしている人が静かだと、少し寂しい気がするけど。",
+    "en": "You're quiet today. It feels a little lonely when someone who's usually so lively goes quiet."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/morning/0/t",
+    "ja": "おはよう。朝のすがすがしい空気に触れると、身も心も引き締まる感じがするね。",
+    "en": "Good morning. The crisp morning air makes me feel more alert in mind and body."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/morning/1/t",
+    "ja": "おはよう。ずいぶん早起きだね。張り切ってこなしたい予定でもあるのかい？",
+    "en": "Good morning. You're up quite early. Do you have plans you're eager to get started on?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/morning/2/t",
+    "ja": "おはよう。朝のすがすがしい空気に触れると、身も心も引き締まる感じがするね。",
+    "en": "Good morning. The crisp morning air makes me feel more alert in mind and body."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/morning/3/t",
+    "ja": "おはよう。ずいぶん早起きだね。張り切ってこなしたい予定でもあるのかい？",
+    "en": "Good morning. You're up quite early. Do you have plans you're eager to get started on?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/newyear/0/t",
+    "ja": "やあ、明けましておめでとう。今日は僕の誕生日でもあるんだ。共に祝ってくれると嬉しいな。",
+    "en": "Hello, and Happy New Year. It happens to be my birthday as well. I'd be glad to celebrate with you."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/newyear/1/t",
+    "ja": "やあ、明けましておめでとう。今日は僕の誕生日でもあるんだ。共に祝ってくれると嬉しいな。",
+    "en": "Hello, and Happy New Year. It happens to be my birthday as well. I'd be glad to celebrate with you."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/newyeareve/0/t",
+    "ja": "いろいろ騒がしい年になってしまったが、来年はもっと力になれるよう精進するよ。今後ともよろしく。",
+    "en": "It's been a turbulent year. I'll work to be of more help next year. I look forward to seeing you then."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/newyeareve/1/t",
+    "ja": "いろいろ騒がしい年になってしまったが、来年はもっと力になれるよう精進するよ。今後ともよろしく。",
+    "en": "It's been a turbulent year. I'll work to be of more help next year. I look forward to seeing you then."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/night/0/t",
+    "ja": "夜も更けてきたね。遅くなりすぎないうちに休もうと思う。",
+    "en": "It's getting late. I think I'll rest before it gets any later."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/night/1/t",
+    "ja": "遅くまで頑張っているね。でも、無理をしてはいけないよ。明日で構わないことは明日に回すのが賢明な場合もある。",
+    "en": "You're working late. Don't push yourself. Sometimes it's wiser to leave what can wait until tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/night/2/t",
+    "ja": "夜も更けてきたね。遅くなりすぎないうちに休もうと思う。",
+    "en": "It's getting late. I think I'll rest before it gets any later."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/night/3/t",
+    "ja": "遅くまで頑張っているね。でも、無理をしてはいけないよ。明日で構わないことは明日に回すのが賢明な場合もある。",
+    "en": "You're working late. Don't push yourself. Sometimes it's wiser to leave what can wait until tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/noon/0/t",
+    "ja": "お昼の時間だ。僕も一息入れるとしようか。",
+    "en": "It's lunchtime. Perhaps I'll take a break, too."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/noon/1/t",
+    "ja": "もうお昼の時間だ。食事と休憩は適度にとらないといけないよ。",
+    "en": "It's lunchtime already. It's important to make time to eat and rest."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/noon/2/t",
+    "ja": "お昼の時間だ。僕も一息入れるとしようか。",
+    "en": "It's lunchtime. Perhaps I'll take a break, too."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/noon/3/t",
+    "ja": "もうお昼の時間だ。食事と休憩は適度にとらないといけないよ。",
+    "en": "It's lunchtime already. It's important to make time to eat and rest."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/present/0/t",
+    "ja": "届け物があるみたいだね。早めに確認した方がいいと思う。",
+    "en": "It seems a delivery came for you. I'd check it sooner rather than later."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/present/1/t",
+    "ja": "届け物があるみたいだね。早めに確認した方がいいと思う。",
+    "en": "It seems a delivery came for you. I'd check it sooner rather than later."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/setsubun/0/t",
+    "ja": "相手が凶暴な鬼なら、豆まきよりそれは僕の領分だろうね。",
+    "en": "If the oni is truly dangerous, I think this is more a matter for me than for throwing beans."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/setsubun/1/t",
+    "ja": "相手が凶暴な鬼なら、豆まきよりそれは僕の領分だろうね。",
+    "en": "If the oni is truly dangerous, I think this is more a matter for me than for throwing beans."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/tanabata/0/t",
+    "ja": "フェルト様を王座へつかせるのは僕の悲願だ。それは、星にかける願いではないものだと思うね。",
+    "en": "Seeing Lady Felt ascend the throne is my dearest wish. I don't think it's a wish to leave to the stars."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/tanabata/1/t",
+    "ja": "フェルト様を王座へつかせるのは僕の悲願だ。それは、星にかける願いではないものだと思うね。",
+    "en": "Seeing Lady Felt ascend the throne is my dearest wish. I don't think it's a wish to leave to the stars."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/touch/0/t",
+    "ja": "呼んだかい？僕の魅力がどれほどの助けになるかわからないけど、協力させてもらうよ。",
+    "en": "Did you call? I'm not sure how much help my charms will be, but I'd be glad to lend a hand."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/touch/1/t",
+    "ja": "聞きたいことがあるなら、何でも聞いてくれ。世上には疎い方だから、答えられるかどうかはわからないけど。",
+    "en": "If there's something you'd like to know, ask away. I'm a little out of touch with the world, so I might not have an answer."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/touch/10/t",
+    "ja": "騎士として、見た目にいかつさが足りないことは自覚しているよ。",
+    "en": "I know I don't look imposing enough for a knight."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/touch/11/t",
+    "ja": "僕の家は少しだけ特殊でね。かけられた期待の重さに、潰れそうな日々だとも。",
+    "en": "My family is a little unusual. Some days I feel as though the weight of their expectations might crush me."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/touch/12/t",
+    "ja": "君ならいつでもどんな要件でも歓迎だよ。またゆっくり話そう。",
+    "en": "You're welcome anytime, whatever brings you here. Let's talk at our leisure again."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/touch/13/t",
+    "ja": "僕を剣聖だと知っても、友人としての距離感が変わらない相手は貴重だ。得難い友人だと、そう思っている。",
+    "en": "Few people still treat me the same as a friend once they know I'm the Sword Saint. I consider you a very rare friend indeed."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/touch/14/t",
+    "ja": "面白いこととは、どのように探せばいいと思う？僕の騎士としての務めに関わることなんだ。",
+    "en": "How do you think one goes about finding something fun? It concerns my duties as a knight."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/touch/15/t",
+    "ja": "僕にないものを持っていて、それが尊敬するに値するなら、その相手を友人と認めるのは特別なことではないと思う。",
+    "en": "If someone has a quality I lack and it's something I respect, I see nothing extraordinary about calling that person a friend."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/touch/2/t",
+    "ja": "騎士として、見た目にいかつさが足りないことは自覚しているよ。",
+    "en": "I know I don't look imposing enough for a knight."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/touch/3/t",
+    "ja": "僕の家は少しだけ特殊でね。かけられた期待の重さに、潰れそうな日々だとも。",
+    "en": "My family is a little unusual. Some days I feel as though the weight of their expectations might crush me."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/touch/4/t",
+    "ja": "君ならいつでもどんな要件でも歓迎だよ。またゆっくり話そう。",
+    "en": "You're welcome anytime, whatever brings you here. Let's talk at our leisure again."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/touch/5/t",
+    "ja": "僕を剣聖だと知っても、友人としての距離感が変わらない相手は貴重だ。得難い友人だと、そう思っている。",
+    "en": "Few people still treat me the same as a friend once they know I'm the Sword Saint. I consider you a very rare friend indeed."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/touch/6/t",
+    "ja": "剣聖の家系といっても、僕自身は大した人間じゃない。肩書に見合った活躍をしたいと、いつも思っている小心者さ。",
+    "en": "I come from the Sword Saint's family, but I'm nobody special. I'm just an anxious man who always hopes to live up to his title."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/touch/7/t",
+    "ja": "ある人からポンコツと言われてね、何が相手の癇に障ったのか考えているんだけど、君から見て分かったりするかい？",
+    "en": "Someone called me useless. I've been wondering what I did to get on their nerves. Can you tell from where you stand?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/touch/8/t",
+    "ja": "呼んだかい？僕の魅力がどれほどの助けになるかわからないけど、協力させてもらうよ。",
+    "en": "Did you call? I'm not sure how much help my charms will be, but I'd be glad to lend a hand."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/touch/9/t",
+    "ja": "聞きたいことがあるなら、何でも聞いてくれ。世上には疎い方だから、答えられるかどうかはわからないけど。",
+    "en": "If there's something you'd like to know, ask away. I'm a little out of touch with the world, so I might not have an answer."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/valentine/0/t",
+    "ja": "女性が男性にお菓子を？ふむ。フェルト様は、逆の方が喜ばれる気がするな。",
+    "en": "Women give sweets to men? Hmm. I think Lady Felt would prefer it the other way around."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/valentine/1/t",
+    "ja": "女性が男性にお菓子を？ふむ。フェルト様は、逆の方が喜ばれる気がするな。",
+    "en": "Women give sweets to men? Hmm. I think Lady Felt would prefer it the other way around."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/whiteday/0/t",
+    "ja": "フェルト様へのお返しに腕を振るおうと思うんだけど、良ければ手伝ってもらって構わないかな。",
+    "en": "I'd like to put my skills to use on a gift for Lady Felt in return. Would you mind helping?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard01/whiteday/1/t",
+    "ja": "フェルト様へのお返しに腕を振るおうと思うんだけど、良ければ手伝ってもらって構わないかな。",
+    "en": "I'd like to put my skills to use on a gift for Lady Felt in return. Would you mind helping?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/birthday/0/t",
+    "ja": "あ、驚いたな。今日が僕の誕生日なのを知っていたのかい？あ、嬉しいよ。ありがとう。",
+    "en": "Oh, what a surprise. You knew it was my birthday? I'm touched. Thank you."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/christmas/0/t",
+    "ja": "贈り物を配るには赤い服という鉄則があるそうだね。あいにく正装は脱げなくて、髪の毛で許してくれないかな。",
+    "en": "I hear handing out presents absolutely requires red clothes. I'm afraid I can't take off my dress uniform. Would you accept red hair instead?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/idle/0/t",
+    "ja": "さっきから考え事かい、君のことだ大事なことを考えているんだろうね。",
+    "en": "You've been deep in thought. Knowing you, it must be something important."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/idle/1/t",
+    "ja": "もし必要があれば、いつでも相談してほしい。一人よりも二人で考える方が、いい策が浮かぶかもしれないしね。",
+    "en": "Please consult me anytime you need to. Two minds might come up with a better plan than one."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/idle/2/t",
+    "ja": "いつもは賑やかだから、君が静かにしていると新鮮な気持ちになるね。",
+    "en": "You're usually so lively that it feels rather refreshing when you're quiet."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/morning/0/t",
+    "ja": "朝から鍛錬会？精が出るね。僕も負けていられないな。",
+    "en": "Training first thing in the morning? You're diligent. I'd better keep up."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/morning/1/t",
+    "ja": "まだ少し眠そうだね。夜はちゃんと眠れているかい？",
+    "en": "You still look a little sleepy. Are you sleeping well at night?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/newyear/0/t",
+    "ja": "新しい年を正装で迎えるのもいいものだね。騎士団の一員としての思いを新たにするよ。",
+    "en": "There's something nice about welcoming the new year in uniform. It renews my sense of duty as a knight."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/night/0/t",
+    "ja": "すっかり日が暮れたね。このまま一日が平和に終わってくれたら助かるよ。",
+    "en": "The sun's set. I'd be glad if the rest of the day ended peacefully."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/night/1/t",
+    "ja": "夜間の戦闘時に白い服は目立たないかって？君らしい疑問だねあえてだよ。",
+    "en": "Wouldn't white clothes make me stand out in a night fight? That's the sort of question you'd ask. I wear them for that very reason."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/noon/0/t",
+    "ja": "根を詰めすぎていざという時に動けないのもいけない。少しお昼の休憩をとるとしようか。",
+    "en": "If you work so hard that you can't act when it matters, that won't do. Shall we take a little break for lunch?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/noon/1/t",
+    "ja": "王都は昼間でも治安が悪いところもあるが、この服で巡回すれば、それだけで防げる事件もあるんだ。",
+    "en": "Some parts of the capital are dangerous even at midday. Sometimes merely patrolling in this uniform is enough to prevent a crime."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/touch/0/t",
+    "ja": "騎士団の正装はやはり特別だね。身が引き締まる思いがするよ。",
+    "en": "The knights' dress uniform always feels special. Wearing it reminds me to carry myself properly."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/touch/1/t",
+    "ja": "王国騎士は言葉ではなく、行動で示す。団長のお言葉だ。肝に銘じたいものだね。",
+    "en": "A knight of the kingdom proves his worth through actions, not words. Those are our captain's words. I'd like to take them to heart."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/touch/2/t",
+    "ja": "僕は王国騎士団の一員であると同時に、フェルト様の騎士でもある。フェルト様をお支えするのが僕の本分なんだ。",
+    "en": "I'm a knight of the kingdom, and I'm Lady Felt's knight as well. Supporting her is my first duty."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/touch/3/t",
+    "ja": "謙虚なのは美徳だとは思うけれど、君は少々自分への過小評価が過ぎるんじゃないかな。",
+    "en": "Humility is a virtue, but don't you think you underestimate yourself a little too much?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/touch/4/t",
+    "ja": "危険な状況に陥ったら、その時は呼んでほしい。幸いなことに、怪物退治は僕の専売特許でもあるんだ。",
+    "en": "If you find yourself in danger, please call for me. Fortunately, hunting monsters is something of a specialty of mine."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/touch/5/t",
+    "ja": "僕には剣を振るくらいしか能がない。だから、必要とあらば、僕が君のために剣を振るおう。",
+    "en": "Swordsmanship is the one thing I have to offer. So if you need it, I'll wield my sword for you."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/touch/6/t",
+    "ja": "僕が何でもできるように言われているけど、とんでもない。魔法だって使えないし、できないことだらけだよ。",
+    "en": "People make it sound as though I can do anything, but that's hardly true. I can't even use magic. There are plenty of things I can't do."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/touch/7/t",
+    "ja": "この龍剣レイドは、抜くべき時以外は抜けないようになっている。僕としてはそれで困ることもあるのだけどね。",
+    "en": "This is the Dragon Sword Reid. It won't leave its sheath except when it's meant to. That does pose a problem for me sometimes."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_formal01/valentine/0/t",
+    "ja": "バレンタインデーだからと、フェルト様にお菓子をせがまれてね、早速作ってみたんだけど、味見をするかい？",
+    "en": "Lady Felt asked me for sweets for Valentine's Day. I made some right away. Would you like a taste?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/birthday/0/t",
+    "ja": "新しい年の始まりにして、僕の誕生日でもある。自然と気持ちが引き締まるね。",
+    "en": "The start of a new year, and my birthday as well. I can't help feeling a fresh sense of resolve."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/christmas/0/t",
+    "ja": "騎士として、フェルト様の喜ぶものをご用意したいんだけど。難しいな。こんなに難しい問題は初めてかもしれない。",
+    "en": "As her knight, I'd like to prepare something Lady Felt will enjoy. It's difficult. I don't know if I've ever faced a challenge this hard."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/idle/0/t",
+    "ja": "僕に何か言いたいことがあるなら、遠慮なく言ってくれ。喜んで聞くとも。",
+    "en": "If there's something on your mind, don't hesitate to tell me. I'd be glad to listen."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/idle/1/t",
+    "ja": "どうしたんだい？先ほどから黙っているけど、友人として少し気になるな。",
+    "en": "What's wrong? You've been quiet for a while. As your friend, I'm a little concerned."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/idle/2/t",
+    "ja": "何か心配事があるようだけど、僕では力になれないだろうか。",
+    "en": "Something seems to be worrying you. Is there any way I can help?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/morning/0/t",
+    "ja": "おはよう。朝のすがすがしい空気に触れると、身も心も引き締まる感じがするね。",
+    "en": "Good morning. The crisp morning air makes me feel more alert in mind and body."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/morning/1/t",
+    "ja": "おはよう。ずいぶん早起きだね。張り切ってこなしたい予定でもあるのかい？",
+    "en": "Good morning. You're up quite early. Do you have plans you're eager to get started on?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/newyear/0/t",
+    "ja": "やあ、明けましておめでとう。今日は僕の誕生日でもあるんだ。共に祝ってくれると嬉しいな。",
+    "en": "Hello, and Happy New Year. It happens to be my birthday as well. I'd be glad to celebrate with you."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/night/0/t",
+    "ja": "夜も更けてきたね。遅くなりすぎないうちに休もうと思う。",
+    "en": "It's getting late. I think I'll rest before it gets any later."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/night/1/t",
+    "ja": "遅くまで頑張っているね。でも、無理をしてはいけないよ。明日で構わないことは明日に回すのが賢明な場合もある。",
+    "en": "You're working late. Don't push yourself. Sometimes it's wiser to leave what can wait until tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/noon/0/t",
+    "ja": "お昼の時間だ。僕も一息入れるとしようか。",
+    "en": "It's lunchtime. Perhaps I'll take a break, too."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/noon/1/t",
+    "ja": "もうお昼の時間だ。食事と休憩は適度にとらないといけないよ。",
+    "en": "It's lunchtime already. It's important to make time to eat and rest."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/touch/0/t",
+    "ja": "観客のみんなが、僕にして欲しいファンサービスを書いた内輪を振ってくれるんだけど、数が多くてね。でも、なんとか感想が終わるまでに、全員に答えられたよ。",
+    "en": "The audience waved fans with requests for me on them. There were quite a few, but I managed to answer all of them by the end of the performance."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/touch/1/t",
+    "ja": "歌いながら踊るっていうのはなかなか難しいね。少し練習が必要だったよ。今は割と様になっていると思うんだけど、どうかな？",
+    "en": "Singing and dancing at the same time is quite difficult. I needed a little practice. I think I look reasonably convincing now. What do you think?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/touch/2/t",
+    "ja": "衣装も歌もスバルにプロデュースしてもらったんだスバルはみんなを楽しませる事柄をたくさん思いついてすごいね僕も見習いたいところだよ。",
+    "en": "Subaru put together both my outfit and my songs. It's remarkable how many ways he thinks of to entertain people. I'd like to learn from him."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/touch/3/t",
+    "ja": "僕の家は少しだけ特殊でね。かけられた期待の重さに、潰れそうな日々だとも。",
+    "en": "My family is a little unusual. Some days I feel as though the weight of their expectations might crush me."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/touch/4/t",
+    "ja": "君ならいつでもどんな要件でも歓迎だよ。またゆっくり話そう。",
+    "en": "You're welcome anytime, whatever brings you here. Let's talk at our leisure again."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/touch/5/t",
+    "ja": "僕を剣聖だと知っても、友人としての距離感が変わらない相手は貴重だ。得難い友人だと、そう思っている。",
+    "en": "Few people still treat me the same as a friend once they know I'm the Sword Saint. I consider you a very rare friend indeed."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/touch/6/t",
+    "ja": "剣聖の家系といっても、僕自身は大した人間じゃない。肩書に見合った活躍をしたいと、いつも思っている小心者さ。",
+    "en": "I come from the Sword Saint's family, but I'm nobody special. I'm just an anxious man who always hopes to live up to his title."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/touch/7/t",
+    "ja": "ある人からポンコツと言われてね、何が相手の癇に障ったのか考えているんだけど、君から見て分かったりするかい？",
+    "en": "Someone called me useless. I've been wondering what I did to get on their nerves. Can you tell from where you stand?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_idle01/valentine/0/t",
+    "ja": "女性が男性にお菓子を？ふむ。フェルト様は逆の方が喜ばれる気がするな。",
+    "en": "Women give sweets to men? Hmm. I think Lady Felt would prefer it the other way around."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/aprilfool/0/t",
+    "ja": "僕は嘘が苦手でね。顔に出るらしいんだ。自分でも自覚しているよ。",
+    "en": "I'm a poor liar. Apparently it shows on my face. I know it myself."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/birthday/0/t",
+    "ja": "新しい年の始まりにして、僕の誕生日でもある。自然と気持ちが引き締まるね。",
+    "en": "The start of a new year, and my birthday as well. I can't help feeling a fresh sense of resolve."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/christmas/0/t",
+    "ja": "騎士として、フェルト様の喜ぶものをご用意したいんだけど。難しいな。こんなに難しい問題は初めてかもしれない。",
+    "en": "As her knight, I'd like to prepare something Lady Felt will enjoy. It's difficult. I don't know if I've ever faced a challenge this hard."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/halloween/0/t",
+    "ja": "お菓子を渡せば退散してくれるなら、僕の出る幕はないね。よかった。",
+    "en": "If giving them candy will make them go away, there's no need for me to step in. I'm glad."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/idle/0/t",
+    "ja": "僕に何か言いたいことがあるなら、遠慮なく言ってくれ。喜んで聞くとも。",
+    "en": "If there's something on your mind, don't hesitate to tell me. I'd be glad to listen."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/idle/1/t",
+    "ja": "どうしたんだい？先ほどから黙っているけど、友人として少し気になるな。",
+    "en": "What's wrong? You've been quiet for a while. As your friend, I'm a little concerned."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/idle/2/t",
+    "ja": "何か心配事があるようだけど、僕では力になれないだろうか。",
+    "en": "Something seems to be worrying you. Is there any way I can help?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/morning/0/t",
+    "ja": "おはよう。朝のすがすがしい空気に触れると、身も心も引き締まる感じがするね。",
+    "en": "Good morning. The crisp morning air makes me feel more alert in mind and body."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/morning/1/t",
+    "ja": "おはよう。ずいぶん早起きだね。張り切ってこなしたい予定でもあるのかい？",
+    "en": "Good morning. You're up quite early. Do you have plans you're eager to get started on?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/newyear/0/t",
+    "ja": "やあ、明けましておめでとう。今日は僕の誕生日でもあるんだ。共に祝ってくれると嬉しいな。",
+    "en": "Hello, and Happy New Year. It happens to be my birthday as well. I'd be glad to celebrate with you."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/newyeareve/0/t",
+    "ja": "いろいろ騒がしい年になってしまったが、来年はもっと力になれるよう精進するよ。今後ともよろしく。",
+    "en": "It's been a turbulent year. I'll work to be of more help next year. I look forward to seeing you then."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/night/0/t",
+    "ja": "夜も更けてきたね。遅くなりすぎないうちに休もうと思う。",
+    "en": "It's getting late. I think I'll rest before it gets any later."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/night/1/t",
+    "ja": "遅くまで頑張っているね。でも、無理をしてはいけないよ。明日で構わないことは明日に回すのが賢明な場合もある。",
+    "en": "You're working late. Don't push yourself. Sometimes it's wiser to leave what can wait until tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/noon/0/t",
+    "ja": "お昼の時間だ。僕も一息入れるとしようか。",
+    "en": "It's lunchtime. Perhaps I'll take a break, too."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/noon/1/t",
+    "ja": "もうお昼の時間だ。食事と休憩は適度にとらないといけないよ。",
+    "en": "It's lunchtime already. It's important to make time to eat and rest."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/present/0/t",
+    "ja": "届け物があるみたいだね。早めに確認した方がいいと思う。",
+    "en": "It seems a delivery came for you. I'd check it sooner rather than later."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/setsubun/0/t",
+    "ja": "相手が凶暴な鬼なら、豆まきよりそれは僕の領分だろうね。",
+    "en": "If the oni is truly dangerous, I think this is more a matter for me than for throwing beans."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/tanabata/0/t",
+    "ja": "フェルト様を王座へつかせるのは僕の悲願だ。それは、星にかける願いではないものだと思うね。",
+    "en": "Seeing Lady Felt ascend the throne is my dearest wish. I don't think it's a wish to leave to the stars."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/touch/0/t",
+    "ja": "優美な装束だけに、相変わらず、いかつさが足りないと言われるかもしれないね。",
+    "en": "This is an elegant outfit, so I suppose people might still say I look a little less imposing than I ought to."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/touch/1/t",
+    "ja": "生と動、それを反映した装い。フェルト様には、もっと素直に表現しろと怒られてしまったよ。",
+    "en": "I called it an outfit that reflects life and movement. Lady Felt told me off for not saying what I meant more simply."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/touch/2/t",
+    "ja": "刀の在り方は、強くしなやかで、鍛え方次第で切れ味は大きく変わる。どんな刀に仕上がるか、この目で見届けたいね。",
+    "en": "A blade is strong and supple, and how you forge it changes how keenly it cuts. I'd like to see what kind of sword it becomes."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/touch/3/t",
+    "ja": "僕の家は少しだけ特殊でね。かけられた期待の重さに、潰れそうな日々だとも。",
+    "en": "My family is a little unusual. Some days I feel as though the weight of their expectations might crush me."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/touch/4/t",
+    "ja": "君ならいつでもどんな要件でも歓迎だよ。またゆっくり話そう。",
+    "en": "You're welcome anytime, whatever brings you here. Let's talk at our leisure again."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/touch/5/t",
+    "ja": "僕を剣聖だと知っても、友人としての距離感が変わらない相手は貴重だ。得難い友人だと、そう思っている。",
+    "en": "Few people still treat me the same as a friend once they know I'm the Sword Saint. I consider you a very rare friend indeed."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/touch/6/t",
+    "ja": "剣聖の家系といっても、僕自身は大した人間じゃない。肩書に見合った活躍をしたいと、いつも思っている小心者さ。",
+    "en": "I come from the Sword Saint's family, but I'm nobody special. I'm just an anxious man who always hopes to live up to his title."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/touch/7/t",
+    "ja": "ある人からポンコツと言われてね、何が相手の癇に障ったのか考えているんだけど、君から見て分かったりするかい？",
+    "en": "Someone called me useless. I've been wondering what I did to get on their nerves. Can you tell from where you stand?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/valentine/0/t",
+    "ja": "女性が男性にお菓子を？ふむ。フェルト様は逆の方が喜ばれる気がするな。",
+    "en": "Women give sweets to men? Hmm. I think Lady Felt would prefer it the other way around."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_newyear01/whiteday/0/t",
+    "ja": "フェルト様へのお返しに腕を振るおうと思うんだけど、良ければ手伝ってもらって構わないかな。",
+    "en": "I'd like to put my skills to use on a gift for Lady Felt in return. Would you mind helping?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/birthday/0/t",
+    "ja": "新しい年の始まりにして、僕の誕生日でもある。自然と気持ちが引き締まるね。",
+    "en": "The start of a new year, and my birthday as well. I can't help feeling a fresh sense of resolve."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/christmas/0/t",
+    "ja": "騎士として、フェルト様の喜ぶものをご用意したいんだけど。難しいな。こんなに難しい問題は初めてかもしれない。",
+    "en": "As her knight, I'd like to prepare something Lady Felt will enjoy. It's difficult. I don't know if I've ever faced a challenge this hard."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/idle/0/t",
+    "ja": "僕に何か言いたいことがあるなら、遠慮なく言ってくれ。喜んで聞くとも。",
+    "en": "If there's something on your mind, don't hesitate to tell me. I'd be glad to listen."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/idle/1/t",
+    "ja": "どうしたんだい？先ほどから黙っているけど、友人として少し気になるな。",
+    "en": "What's wrong? You've been quiet for a while. As your friend, I'm a little concerned."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/idle/2/t",
+    "ja": "何か心配事があるようだけど、僕では力になれないだろうか。",
+    "en": "Something seems to be worrying you. Is there any way I can help?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/morning/0/t",
+    "ja": "おはよう。朝のすがすがしい空気に触れると、身も心も引き締まる感じがするね。",
+    "en": "Good morning. The crisp morning air makes me feel more alert in mind and body."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/morning/1/t",
+    "ja": "おはよう。ずいぶん早起きだね。張り切ってこなしたい予定でもあるのかい？",
+    "en": "Good morning. You're up quite early. Do you have plans you're eager to get started on?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/newyear/0/t",
+    "ja": "やあ、明けましておめでとう。今日は僕の誕生日でもあるんだ。共に祝ってくれると嬉しいな。",
+    "en": "Hello, and Happy New Year. It happens to be my birthday as well. I'd be glad to celebrate with you."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/night/0/t",
+    "ja": "夜も更けてきたね。遅くなりすぎないうちに休もうと思う。",
+    "en": "It's getting late. I think I'll rest before it gets any later."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/night/1/t",
+    "ja": "遅くまで頑張っているね。でも、無理をしてはいけないよ。明日で構わないことは明日に回すのが賢明な場合もある。",
+    "en": "You're working late. Don't push yourself. Sometimes it's wiser to leave what can wait until tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/noon/0/t",
+    "ja": "お昼の時間だ。僕も一息入れるとしようか。",
+    "en": "It's lunchtime. Perhaps I'll take a break, too."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/noon/1/t",
+    "ja": "もうお昼の時間だ。食事と休憩は適度にとらないといけないよ。",
+    "en": "It's lunchtime already. It's important to make time to eat and rest."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/touch/0/t",
+    "ja": "練習を積んでいけば、もっといい球が投げられそうだ。自分の力の向上を実感できる。こんな経験は久しぶりだから、胸が躍るよ！",
+    "en": "With more practice, I think I can throw a better pitch. It's been a while since I could feel myself improving like this. It's exciting!"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/touch/1/t",
+    "ja": "ちゃんと試合をするなら必要だろうから、野球場を作ってみたんだ。細部は僕の想像で補ったんだけど、変なところはないかい？",
+    "en": "I thought we'd need a ballpark for a proper game, so I built one. I imagined some of the details. Is anything out of place?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/touch/2/t",
+    "ja": "今回の試合では、打者も投手も野手も、9人分の役割を僕が全て兼任するんだ。言うなれば、急投流というところかな。",
+    "en": "In this game, I'll bat, pitch, and field. I'll cover all nine positions myself. You could call me a nine-way player."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/touch/3/t",
+    "ja": "僕の家は少しだけ特殊でね。かけられた期待の重さに、潰れそうな日々だとも。",
+    "en": "My family is a little unusual. Some days I feel as though the weight of their expectations might crush me."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/touch/4/t",
+    "ja": "君ならいつでもどんな要件でも歓迎だよ。またゆっくり話そう。",
+    "en": "You're welcome anytime, whatever brings you here. Let's talk at our leisure again."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/touch/5/t",
+    "ja": "僕を剣聖だと知っても、友人としての距離感が変わらない相手は貴重だ。得難い友人だと、そう思っている。",
+    "en": "Few people still treat me the same as a friend once they know I'm the Sword Saint. I consider you a very rare friend indeed."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/touch/6/t",
+    "ja": "剣聖の家系といっても、僕自身は大した人間じゃない。肩書に見合った活躍をしたいと、いつも思っている小心者さ。",
+    "en": "I come from the Sword Saint's family, but I'm nobody special. I'm just an anxious man who always hopes to live up to his title."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/touch/7/t",
+    "ja": "ある人からポンコツと言われてね、何が相手の癇に障ったのか考えているんだけど、君から見て分かったりするかい？",
+    "en": "Someone called me useless. I've been wondering what I did to get on their nerves. Can you tell from where you stand?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_sports01/valentine/0/t",
+    "ja": "女性が男性にお菓子を？ふむ。フェルト様は逆の方が喜ばれる気がするな。",
+    "en": "Women give sweets to men? Hmm. I think Lady Felt would prefer it the other way around."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/birthday/0/t",
+    "ja": "新しい年の始まりにして、僕の誕生日でもある。自然と気持ちが引き締まるね。",
+    "en": "The start of a new year, and my birthday as well. I can't help feeling a fresh sense of resolve."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/christmas/0/t",
+    "ja": "騎士として、フェルト様の喜ぶものをご用意したいんだけど。難しいな。こんなに難しい問題は初めてかもしれない。",
+    "en": "As her knight, I'd like to prepare something Lady Felt will enjoy. It's difficult. I don't know if I've ever faced a challenge this hard."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/idle/0/t",
+    "ja": "僕に何か言いたいことがあるなら、遠慮なく言ってくれ。喜んで聞くとも。",
+    "en": "If there's something on your mind, don't hesitate to tell me. I'd be glad to listen."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/idle/1/t",
+    "ja": "どうしたんだい？先ほどから黙っているけど、友人として少し気になるな。",
+    "en": "What's wrong? You've been quiet for a while. As your friend, I'm a little concerned."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/idle/2/t",
+    "ja": "何か心配事があるようだけど、僕では力になれないだろうか。",
+    "en": "Something seems to be worrying you. Is there any way I can help?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/morning/0/t",
+    "ja": "おはよう。朝のすがすがしい空気に触れると、身も心も引き締まる感じがするね。",
+    "en": "Good morning. The crisp morning air makes me feel more alert in mind and body."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/morning/1/t",
+    "ja": "おはよう。ずいぶん早起きだね。張り切ってこなしたい予定でもあるのかい？",
+    "en": "Good morning. You're up quite early. Do you have plans you're eager to get started on?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/newyear/0/t",
+    "ja": "やあ、明けましておめでとう。今日は僕の誕生日でもあるんだ。共に祝ってくれると嬉しいな。",
+    "en": "Hello, and Happy New Year. It happens to be my birthday as well. I'd be glad to celebrate with you."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/night/0/t",
+    "ja": "夜も更けてきたね。遅くなりすぎないうちに休もうと思う。",
+    "en": "It's getting late. I think I'll rest before it gets any later."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/night/1/t",
+    "ja": "遅くまで頑張っているね。でも、無理をしてはいけないよ。明日で構わないことは明日に回すのが賢明な場合もある。",
+    "en": "You're working late. Don't push yourself. Sometimes it's wiser to leave what can wait until tomorrow."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/noon/0/t",
+    "ja": "お昼の時間だ。僕も一息入れるとしようか。",
+    "en": "It's lunchtime. Perhaps I'll take a break, too."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/noon/1/t",
+    "ja": "もうお昼の時間だ。食事と休憩は適度にとらないといけないよ。",
+    "en": "It's lunchtime already. It's important to make time to eat and rest."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/touch/0/t",
+    "ja": "衣装が似合ってる？ありがとう。でも、僕よりもフェルト様を褒めてもらいたいな。僕の言葉では信じてもらえなくてね。",
+    "en": "You think this outfit suits me? Thank you. Though I'd prefer you complimented Lady Felt. She doesn't believe me when I say it."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/touch/1/t",
+    "ja": "こういう店をカフェと呼ぶそうだね。華やかな響きに負けないぐらい、僕たちも真摯に働かなくちゃいけないな。",
+    "en": "I hear this sort of shop is called a café. With a name as lovely as that, we'd better put just as much care into our work."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/touch/2/t",
+    "ja": "あまり騎士らしくない自覚はあるけど、さすがに執事に転職を勧められるのは困るな。いくらフェルト様の提案でもね。",
+    "en": "I know I don't seem particularly knightly, but I'd be at a loss if asked to become a butler. Even if Lady Felt suggested it."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/touch/3/t",
+    "ja": "僕の家は少しだけ特殊でね。かけられた期待の重さに、潰れそうな日々だとも。",
+    "en": "My family is a little unusual. Some days I feel as though the weight of their expectations might crush me."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/touch/4/t",
+    "ja": "君ならいつでもどんな要件でも歓迎だよ。またゆっくり話そう。",
+    "en": "You're welcome anytime, whatever brings you here. Let's talk at our leisure again."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/touch/5/t",
+    "ja": "僕を剣聖だと知っても、友人としての距離感が変わらない相手は貴重だ。得難い友人だと、そう思っている。",
+    "en": "Few people still treat me the same as a friend once they know I'm the Sword Saint. I consider you a very rare friend indeed."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/touch/6/t",
+    "ja": "剣聖の家系といっても、僕自身は大した人間じゃない。肩書に見合った活躍をしたいと、いつも思っている小心者さ。",
+    "en": "I come from the Sword Saint's family, but I'm nobody special. I'm just an anxious man who always hopes to live up to his title."
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/touch/7/t",
+    "ja": "ある人からポンコツと言われてね、何が相手の癇に障ったのか考えているんだけど、君から見て分かったりするかい？",
+    "en": "Someone called me useless. I've been wondering what I did to get on their nerves. Can you tell from where you stand?"
+  },
+  {
+    "id": "data/home_voices.json/models/reinhard_tigeryear01/valentine/0/t",
+    "ja": "女性が男性にお菓子を？ふむ。フェルト様は逆の方が喜ばれる気がするな。",
+    "en": "Women give sweets to men? Hmm. I think Lady Felt would prefer it the other way around."
+  }
+]

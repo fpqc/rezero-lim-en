@@ -1,0 +1,929 @@
+{
+  "sources": {
+    "mansion": "https://yenpress.com/titles/9780316471886-re-starting-life-in-another-world-chapter-2-a-week-at-the-mansion-vol-1-manga",
+    "bond": "https://yenpress.com/series/re-starting-life-in-another-world-the-frozen-bond",
+    "royal": "https://yenpress.com/titles/9780316559478-re-starting-life-in-another-world-chapter-3-truth-of-zero-vol-1-manga",
+    "cult": "https://yenpress.com/titles/9780316398473-re-starting-life-in-another-world-vol-6-light-novel",
+    "whale": "https://yenpress.com/titles/9781975300715-re-starting-life-in-another-world-chapter-3-truth-of-zero-vol-5-manga",
+    "vol3": "Yen Press, Re:ZERO light novel, vol. 3",
+    "vol8": "Yen Press, Re:ZERO light novel, vol. 8",
+    "red-ogre": "https://www.crunchyroll.com/news/features/2016/6/9/feature-rezero-and-the-red-ogre-who-cried"
+  },
+  "terms": {
+    "シオン": {
+      "en": "Shion",
+      "category": "name",
+      "source": "prologue 1:42"
+    },
+    "追憶郷": {
+      "en": "Realm of Recollection",
+      "category": "place",
+      "source": "project convention, prologue 1:37"
+    },
+    "追体験": {
+      "en": "reliving",
+      "category": "ability",
+      "source": "project convention, prologue 1:84"
+    },
+    "夢幻術師": {
+      "en": "dream mage",
+      "category": "occupation",
+      "source": "project convention, prologue 1:85"
+    },
+    "ナツキ・スバル": {
+      "en": "Subaru Natsuki",
+      "category": "name",
+      "source": "mansion"
+    },
+    "スバル": {
+      "en": "Subaru",
+      "category": "name",
+      "source": "mansion"
+    },
+    "エミリア": {
+      "en": "Emilia",
+      "category": "name",
+      "source": "bond"
+    },
+    "パック": {
+      "en": "Puck",
+      "category": "name",
+      "source": "bond"
+    },
+    "ラム": {
+      "en": "Ram",
+      "category": "name",
+      "source": "mansion"
+    },
+    "レム": {
+      "en": "Rem",
+      "category": "name",
+      "source": "mansion"
+    },
+    "死に戻り": {
+      "en": "Return by Death",
+      "category": "ability",
+      "source": "mansion"
+    },
+    "白鯨": {
+      "en": "White Whale",
+      "category": "creature",
+      "source": "whale"
+    },
+    "ロズワール邸": {
+      "en": "Roswaal Manor",
+      "category": "location",
+      "source": "whale"
+    },
+    "ルグニカ": {
+      "en": "Lugunica",
+      "category": "place",
+      "source": "royal"
+    },
+    "王選": {
+      "en": "Royal Selection",
+      "category": "event",
+      "source": "royal"
+    },
+    "魔女教": {
+      "en": "Witch’s Cult",
+      "category": "organization",
+      "source": "cult"
+    },
+    "怠惰": {
+      "en": "Sloth",
+      "category": "title element",
+      "source": "cult"
+    },
+    "嫉妬の魔女": {
+      "en": "Witch of Jealousy",
+      "category": "title",
+      "source": "bond"
+    },
+    "本編": {
+      "en": "Main Story",
+      "category": "route label",
+      "source": "project convention"
+    },
+    "IFルート": {
+      "en": "IF Route",
+      "category": "route label",
+      "source": "project convention"
+    },
+    "リンガ": {
+      "en": "appa",
+      "category": "fruit",
+      "source": "Tutorial 919002:92, 400093; Subaru compares it to an apple"
+    },
+    "改竄": {
+      "en": "alteration",
+      "category": "technique",
+      "source": "Chapter 1, 1001:80–97; a dream mage rewrites a re-creation"
+    },
+    "再現者": {
+      "en": "re-creation",
+      "category": "entity",
+      "source": "Chapter 1, 1001:87–96; people reproduced from memories"
+    },
+    "閉じる": {
+      "en": "Close",
+      "category": "UI action",
+      "source": "project convention"
+    },
+    "ベアトリス": {
+      "en": "Beatrice",
+      "category": "name",
+      "source": "mansion"
+    },
+    "ロズワール": {
+      "en": "Roswaal",
+      "category": "name",
+      "source": "Chapter 2, 2012"
+    },
+    "禁書庫": {
+      "en": "Forbidden Library",
+      "category": "place",
+      "source": "Chapter 2, 2012:95"
+    },
+    "扉渡り": {
+      "en": "Door Crossing",
+      "category": "ability",
+      "source": "Chapter 2, 2012:105–107"
+    },
+    "アーラム村": {
+      "en": "Arlam Village",
+      "category": "place",
+      "source": "Chapter 2, 2023:2"
+    },
+    "ミルド": {
+      "en": "Mildo",
+      "category": "name",
+      "source": "vol3"
+    },
+    "リュカ": {
+      "en": "Luca",
+      "category": "name",
+      "source": "vol3"
+    },
+    "ラグマイト鉱石": {
+      "en": "lagmite ore",
+      "category": "item",
+      "source": "vol8"
+    },
+    "泣いた赤鬼": {
+      "en": "The Red Ogre Who Cried",
+      "category": "tale",
+      "source": "red-ogre"
+    },
+    "呪術師": {
+      "en": "shaman",
+      "category": "occupation",
+      "source": "vol3"
+    },
+    "グステコ": {
+      "en": "Gusteko",
+      "category": "place",
+      "source": "Chapter 2, 2032:39"
+    },
+    "剣聖": {
+      "en": "Sword Saint",
+      "category": "title",
+      "source": "Chapter 1, 1004; Chapter 2, 2611:84"
+    },
+    "オットー・スーウェン": {
+      "en": "Otto Suwen",
+      "category": "name",
+      "source": "Chapter 2, 2812:130"
+    },
+    "千里眼": {
+      "en": "Clairvoyance",
+      "category": "ability",
+      "source": "Chapter 2, 2061:120–123"
+    },
+    "ルシルク布": {
+      "en": "lusilk fabric",
+      "category": "item",
+      "source": "Chapter 2, 2812:54, provisional"
+    },
+    "ミルデ・アーラム": {
+      "en": "Milde Arlam",
+      "category": "name",
+      "source": "Chapter 2, 2511:287"
+    },
+    "ギルモア監獄": {
+      "en": "Gilmore Prison",
+      "category": "place",
+      "source": "Chapter 3, 3011"
+    },
+    "ケオール伯": {
+      "en": "Count Keor",
+      "category": "name",
+      "source": "Chapter 3, provisional"
+    },
+    "ルダール・イグレシア": {
+      "en": "Rudar Iglesia",
+      "category": "name",
+      "source": "Chapter 3, provisional"
+    },
+    "ゼルガ・イグレシア": {
+      "en": "Zelga Iglesia",
+      "category": "name",
+      "source": "Chapter 3, 3051:292, provisional"
+    },
+    "ゴドロフ": {
+      "en": "Godorov",
+      "category": "name",
+      "source": "Chapter 3, 3011:241, provisional"
+    },
+    "スパルカ": {
+      "en": "sparka",
+      "category": "contest",
+      "source": "Chapter 3, 3011:247"
+    },
+    "大瀑布": {
+      "en": "Great Waterfall",
+      "category": "place",
+      "source": "Chapter 3"
+    },
+    "言霊の加護": {
+      "en": "Divine Protection of Soul Language",
+      "category": "ability",
+      "source": "Chapter 3, 3051:209"
+    },
+    "鉄の牙": {
+      "en": "Iron Fang",
+      "category": "organization",
+      "source": "Chapter 3, 3051:184"
+    },
+    "フランソワーズ": {
+      "en": "Françoise",
+      "category": "name",
+      "source": "Chapter 3, 3212:119"
+    },
+    "ガストン": {
+      "en": "Gaston",
+      "category": "name",
+      "source": "Chapter 3, 3011:279"
+    },
+    "ラチンス": {
+      "en": "Rachins",
+      "category": "name",
+      "source": "Chapter 3, 3211:42"
+    },
+    "カンバリー": {
+      "en": "Camberley",
+      "category": "name",
+      "source": "Chapter 3, 3212:28"
+    },
+    "プリシラ・バーリエル": {
+      "en": "Priscilla Barielle",
+      "category": "name",
+      "source": "Chapter 4, 4022"
+    },
+    "クルシュ・カルステン": {
+      "en": "Crusch Karsten",
+      "category": "name",
+      "source": "Chapter 4, 4022"
+    },
+    "アナスタシア・ホーシン": {
+      "en": "Anastasia Hoshin",
+      "category": "name",
+      "source": "Chapter 4, 4022"
+    },
+    "ユリウス・ユークリウス": {
+      "en": "Julius Juukulius",
+      "category": "name",
+      "source": "Chapter 4, 4023"
+    },
+    "アルデバラン": {
+      "en": "Aldebaran",
+      "category": "name",
+      "source": "Chapter 4, 4013:35"
+    },
+    "ペテルギウス・ロマネコンティ": {
+      "en": "Petelgeuse Romanee-Conti",
+      "category": "name",
+      "source": "Chapter 4, 4412:41"
+    },
+    "大罪司教": {
+      "en": "Sin Archbishop",
+      "category": "title",
+      "source": "Chapter 4, 4412:40"
+    },
+    "見えざる手": {
+      "en": "Unseen Hand",
+      "category": "ability",
+      "source": "Chapter 4, 4412:90"
+    },
+    "権能": {
+      "en": "Authority",
+      "category": "ability",
+      "source": "Chapter 4, 4412:105"
+    },
+    "夜払い": {
+      "en": "Night Banisher",
+      "category": "item",
+      "source": "Chapter 4, 4413:31"
+    },
+    "リーファウス平原": {
+      "en": "Lifaus Plains",
+      "category": "place",
+      "source": "Chapter 4, 4413:35"
+    },
+    "リーファウス街道": {
+      "en": "Lifaus Highway",
+      "category": "place",
+      "source": "Chapter 4 main route"
+    },
+    "フリューゲルの大樹": {
+      "en": "Great Tree of Flugel",
+      "category": "place",
+      "source": "Chapter 4 main route"
+    },
+    "霧の魔獣": {
+      "en": "Mabeast of the Mist",
+      "category": "title",
+      "source": "Chapter 4, 4413:92"
+    },
+    "パトラッシュ": {
+      "en": "Patrasche",
+      "category": "name",
+      "source": "Chapter 4, 4101:32"
+    },
+    "メイザース領": {
+      "en": "Mathers domain",
+      "category": "place",
+      "source": "Chapter 4, 4412:4"
+    },
+    "対話鏡": {
+      "en": "conversation mirror",
+      "category": "item",
+      "source": "Chapter 4, 4012"
+    },
+    "レーン子爵": {
+      "en": "Viscount Lane",
+      "category": "name",
+      "source": "Chapter 4, 4112:16, provisional"
+    },
+    "ボッシュ": {
+      "en": "Bosch",
+      "category": "name",
+      "source": "Chapter 4, 4311:33, provisional"
+    },
+    "シラー": {
+      "en": "Schiller",
+      "category": "name",
+      "source": "Chapter 4, 4112:218, provisional"
+    },
+    "オラージュ": {
+      "en": "orage",
+      "category": "food",
+      "source": "Chapter 3, 3043"
+    },
+    "魔女因子": {
+      "en": "Witch Factor",
+      "category": "ability",
+      "source": "5012"
+    },
+    "指先": {
+      "en": "Fingers",
+      "category": "group",
+      "source": "5013, 5033"
+    },
+    "聖域": {
+      "en": "Sanctuary",
+      "category": "place",
+      "source": "5021, 5031"
+    },
+    "ネクト": {
+      "en": "Nect",
+      "category": "spell",
+      "source": "5033"
+    },
+    "イア": {
+      "en": "Ia",
+      "category": "name",
+      "source": "5022:31–37"
+    },
+    "ケティ・ムッタート": {
+      "en": "Kety Muttart",
+      "category": "name",
+      "source": "provisional, 5213"
+    },
+    "フルフー": {
+      "en": "Frufoo",
+      "category": "name",
+      "source": "provisional, 5042"
+    },
+    "ムラオサ": {
+      "en": "Muraosa",
+      "category": "name",
+      "source": "2511, 5032"
+    },
+    "精霊殺し": {
+      "en": "Spirit Slayer",
+      "category": "weapon epithet",
+      "source": "6051:27, 6053:108"
+    },
+    "命剣ゼアム": {
+      "en": "Life Sword Zeam",
+      "category": "weapon",
+      "source": "provisional spelling, 6053:33–34"
+    },
+    "魂の転写術": {
+      "en": "soul transcription",
+      "category": "ability",
+      "source": "6031:54"
+    },
+    "呼子笛": {
+      "en": "Lure Whistle",
+      "category": "item",
+      "source": "6052:143"
+    },
+    "デギルタ": {
+      "en": "Degilta",
+      "category": "place",
+      "source": "provisional, 6022:129"
+    },
+    "ビシトー": {
+      "en": "Bichito",
+      "category": "place",
+      "source": "provisional, 6041:117"
+    },
+    "リバーク": {
+      "en": "Ribark",
+      "category": "name",
+      "source": "provisional, 6051:29"
+    },
+    "マジーラ": {
+      "en": "Majira",
+      "category": "mabeast",
+      "source": "provisional, 6051:105"
+    },
+    "モルガー": {
+      "en": "Molgar",
+      "category": "name",
+      "source": "provisional, 6042:431"
+    },
+    "腸狩り": {
+      "en": "Bowel Hunter",
+      "category": "title",
+      "source": "6051:126"
+    },
+    "ミーニャ": {
+      "en": "Minya",
+      "category": "spell",
+      "source": "6262:182"
+    },
+    "エル・ドーナ": {
+      "en": "El Dona",
+      "category": "spell",
+      "source": "6262:205"
+    },
+    "夢幻写本": {
+      "en": "Dream Codex",
+      "category": "item",
+      "source": "8012:13–21"
+    },
+    "犬鬼": {
+      "en": "Dog Devil",
+      "category": "title",
+      "source": "8015"
+    },
+    "マダラ中隊": {
+      "en": "Madara Company",
+      "category": "organization",
+      "source": "8014:105–121"
+    },
+    "ロボス高地": {
+      "en": "Lobos Highlands",
+      "category": "place",
+      "source": "provisional, 8014"
+    },
+    "ベスパル": {
+      "en": "Vespal",
+      "category": "mabeast",
+      "source": "8031"
+    },
+    "ガンド": {
+      "en": "gand",
+      "category": "slur for humans",
+      "source": "8013; used in teasing farewells at 8062:91 and 8314:89"
+    },
+    "タルコ・ウルラート": {
+      "en": "Tarco Urlaat",
+      "category": "name",
+      "source": "provisional, 8311:76"
+    },
+    "メリオ・アガマ": {
+      "en": "Melio Agama",
+      "category": "name",
+      "source": "provisional, 8311:197"
+    },
+    "エシル": {
+      "en": "Eshir",
+      "category": "name",
+      "source": "provisional, 8311:15"
+    },
+    "ポーア": {
+      "en": "Poa",
+      "category": "name",
+      "source": "provisional, 8311:90"
+    },
+    "ロット": {
+      "en": "Lott",
+      "category": "name",
+      "source": "provisional, 8311:138"
+    },
+    "シャベル平原": {
+      "en": "Shabel Plains",
+      "category": "place",
+      "source": "provisional, 8311:2"
+    },
+    "カスツール": {
+      "en": "Castool",
+      "category": "place",
+      "source": "provisional, 8311:90"
+    },
+    "剣鬼恋歌": {
+      "en": "The Sword Devil’s Love Song",
+      "category": "song",
+      "source": "8311:165"
+    },
+    "犬鬼戦歌": {
+      "en": "The Dog Devil’s Battle Song",
+      "category": "song",
+      "source": "8313 scene 3060 and 8314:78"
+    },
+    "スイゴ": {
+      "en": "suigo",
+      "category": "fruit",
+      "source": "910003:11–14; the local counterpart to a watermelon"
+    },
+    "瀑布の家": {
+      "en": "waterfall hut",
+      "category": "place",
+      "source": "910012:22–26; equivalent to a beach hut"
+    },
+    "オクタゴン": {
+      "en": "Octagon",
+      "category": "mabeast",
+      "source": "910012:9–12"
+    },
+    "オクタヤキ": {
+      "en": "octayaki",
+      "category": "food",
+      "source": "910012:49–51; 910015:25–27"
+    },
+    "ダイスキヤキ": {
+      "en": "daisukiyaki",
+      "category": "food",
+      "source": "provisional, 910012:25"
+    },
+    "ブッシャの実": {
+      "en": "busha fruit",
+      "category": "fruit",
+      "source": "provisional, 910027:90–93"
+    },
+    "瀑布賊": {
+      "en": "Waterfall Pirates",
+      "category": "organization",
+      "source": "910013:7–17"
+    },
+    "トルガロドン": {
+      "en": "Torgalodon",
+      "category": "mabeast",
+      "source": "provisional, 910004:6–8"
+    },
+    "トルガプリオン": {
+      "en": "Torgaprion",
+      "category": "mabeast",
+      "source": "provisional, 910004:24"
+    },
+    "火季": {
+      "en": "fire season",
+      "category": "season",
+      "source": "910028:27"
+    },
+    "改竄者": {
+      "en": "the Altered",
+      "category": "entity",
+      "source": "912033:5–8, 912027:20–25, and 912025:8 distinguish altered re-creations from the one controlling them"
+    },
+    "忘霊": {
+      "en": "Oblivion Spirit",
+      "category": "entity",
+      "source": "provisional, 911188:9–12"
+    },
+    "グリファレット": {
+      "en": "Griffaret",
+      "category": "creature",
+      "source": "provisional, 911071:9"
+    },
+    "ショコラータ": {
+      "en": "Chocolata",
+      "category": "entity",
+      "source": "provisional, 911148:7–8"
+    },
+    "ライラ": {
+      "en": "Lyra",
+      "category": "character",
+      "source": "provisional, 911099; shared birthday with Shion at 911162:20"
+    },
+    "ティセラ": {
+      "en": "Tisera",
+      "category": "character",
+      "source": "provisional, 911099 and 911195:7"
+    },
+    "アルコル": {
+      "en": "Alcor",
+      "category": "character",
+      "source": "911099 and 911195:5"
+    },
+    "可能性の領域": {
+      "en": "Domain of Possibility",
+      "category": "realm",
+      "source": "provisional, 911195:7"
+    },
+    "ホロゥ": {
+      "en": "Hollow",
+      "category": "entity",
+      "source": "provisional, 911160:9; a ghost"
+    },
+    "ホロゥ船": {
+      "en": "Hollow ship",
+      "category": "vessel",
+      "source": "911150:5–8; a ghost ship"
+    },
+    "パックーランド": {
+      "en": "Puckoo Land",
+      "category": "place",
+      "source": "provisional, 911067:2"
+    },
+    "パックーニャンコ": {
+      "en": "Puckoo Kitty",
+      "category": "mascot",
+      "source": "provisional, 911067:14–17"
+    },
+    "ギルモアの大迷宮": {
+      "en": "Great Gilmore Labyrinth",
+      "category": "attraction",
+      "source": "911067:9 and 911202:3"
+    },
+    "チリューゴーラウンド": {
+      "en": "Dragon-Go-Round",
+      "category": "attraction",
+      "source": "911067:9 and 911202:2"
+    },
+    "ホロゥ屋敷": {
+      "en": "Hollow Mansion",
+      "category": "attraction",
+      "source": "911067:10–12"
+    },
+    "ラブデラックスマウンテン": {
+      "en": "Love Deluxe Mountain",
+      "category": "attraction",
+      "source": "911202:2"
+    },
+    "クラーラ・マロンタール": {
+      "en": "Clara Marontale",
+      "category": "character",
+      "source": "provisional, 911218:1–3"
+    },
+    "ラヴンキル": {
+      "en": "Love 'n' Kill",
+      "category": "character",
+      "source": "provisional, 911218:28"
+    },
+    "夢主": {
+      "en": "dreamer",
+      "category": "role",
+      "source": "912005:4–6; the subject of a Realm of Recollection"
+    },
+    "オド": {
+      "en": "Od",
+      "category": "magic",
+      "source": "912005:13–15; the power of the soul"
+    },
+    "エル・ムーサ": {
+      "en": "El Musa",
+      "category": "spell",
+      "source": "provisional, 912005:74; preserve spacing"
+    },
+    "夢喰らい": {
+      "en": "Dream Eater",
+      "category": "entity",
+      "source": "912043:56–59; a mass of Oblivion Spirits"
+    },
+    "アル・ムーサ": {
+      "en": "Al Musa",
+      "category": "spell",
+      "source": "provisional, 912001:203; distinct from El Musa"
+    },
+    "コーフ": {
+      "en": "kof",
+      "category": "drink",
+      "source": "provisional, 912022:13; compared to coffee"
+    },
+    "スリブの実": {
+      "en": "sliv berry",
+      "category": "plant",
+      "source": "provisional, 912028:101–108; a fictional soporific"
+    },
+    "タルート": {
+      "en": "talute",
+      "category": "food",
+      "source": "provisional, 912028:46; a snack served with coffee"
+    },
+    "サウェンジ侯爵": {
+      "en": "Marquess Sawenge",
+      "category": "character",
+      "source": "provisional spelling, 913004:37–40"
+    },
+    "プレッタ・ポルテ": {
+      "en": "Prette Porte",
+      "category": "character",
+      "source": "provisional spelling, 913033:53–55; tailor"
+    },
+    "フリューゲルフォール": {
+      "en": "Flügel Fall",
+      "category": "attraction",
+      "source": "913021:48 and 913025:31"
+    },
+    "大瀑布スライダー": {
+      "en": "Great Waterfall Slide",
+      "category": "attraction",
+      "source": "913021:48"
+    },
+    "カップルジュース": {
+      "en": "Couples' Juice",
+      "category": "food",
+      "source": "913035:46–52; shared drink served with heart-shaped straws"
+    },
+    "恋愛番長": {
+      "en": "Matchmaking King",
+      "category": "title",
+      "source": "913017:19 and 913019:19; Subaru’s self-appointed title"
+    },
+    "トルガプリオス": {
+      "en": "Torgaprios",
+      "category": "mabeast",
+      "source": "provisional spelling, 914034:9–13; the Storm Queen, counterpart to Torgaprion"
+    },
+    "エドワウ": {
+      "en": "Edwow",
+      "category": "character",
+      "source": "provisional spelling, 914020:58–59"
+    },
+    "バルバロス": {
+      "en": "Barbaros",
+      "category": "character",
+      "source": "provisional spelling, 914027:45–46"
+    },
+    "チョスマク": {
+      "en": "Chosmak",
+      "category": "custom",
+      "source": "914032:28–38; preserves the sound derived from Edwow’s apology in 914011:51–58"
+    },
+    "鷲獅子の智慧派": {
+      "en": "Order of the Griffin's Wisdom",
+      "category": "organization",
+      "source": "provisional, 914011:18 and 914024:9"
+    },
+    "臆病の加護": {
+      "en": "Divine Protection of Cowardice",
+      "category": "divine protection",
+      "source": "914005:29–34"
+    },
+    "公瀑布": {
+      "en": "Public Waterfall",
+      "category": "place",
+      "source": "914027:36–37; the part of the Great Waterfall outside any country"
+    },
+    "チュロ": {
+      "en": "Churo",
+      "category": "character",
+      "source": "Chapter 915, provisional spelling for confectioner"
+    },
+    "ナモン": {
+      "en": "Namon",
+      "category": "character",
+      "source": "Chapter 915, provisional spelling for Churo’s father, revealed in 915016"
+    },
+    "ビター": {
+      "en": "Bitter",
+      "category": "character",
+      "source": "Chapter 915, provisional spelling for head of the Bitter Company"
+    },
+    "サワーズ": {
+      "en": "Sours",
+      "category": "character",
+      "source": "Chapter 915, provisional spelling for Bitter’s aide"
+    },
+    "クレアム": {
+      "en": "Cream",
+      "category": "character",
+      "source": "Chapter 915, provisional spelling for judge"
+    },
+    "甘味の祭典": {
+      "en": "Sweets Festival",
+      "category": "event",
+      "source": "Chapter 915"
+    },
+    "純白の甘味": {
+      "en": "Pure White Sweet",
+      "category": "food",
+      "source": "Chapter 915, Namon’s stiroberry shortcake"
+    },
+    "ブロン伯爵": {
+      "en": "Count Bron",
+      "category": "character",
+      "source": "provisional spelling, 916010:20"
+    },
+    "プロン伯爵": {
+      "en": "Count Bron",
+      "category": "character",
+      "source": "alternate source nameplate for the same speaker, 916010:86–97"
+    },
+    "パフーパ結晶": {
+      "en": "Pahupa Crystal",
+      "category": "item",
+      "source": "provisional spelling, 916010:82 and 97–100"
+    },
+    "バーリエルタウン": {
+      "en": "Barielle Town",
+      "category": "place",
+      "source": "Hero Emilia events, 911048 and 916001:4–5"
+    },
+    "ルグニカシティ": {
+      "en": "Lugunica City",
+      "category": "place",
+      "source": "Hero Emilia events, 916002:37–40"
+    },
+    "遊び人": {
+      "en": "Gadabout",
+      "category": "class",
+      "source": "Hero Emilia events, 911184 and 916001:55"
+    },
+    "踊り子": {
+      "en": "Dancer",
+      "category": "class",
+      "source": "Hero Emilia events, 911196 and 916026:29"
+    },
+    "僧侶": {
+      "en": "Priest",
+      "category": "class",
+      "source": "Hero Emilia events, 911111 and 916008:18–25"
+    },
+    "カルステンシティ": {
+      "en": "Karsten City",
+      "category": "place",
+      "source": "Hero Emilia events, 917023:12–13"
+    },
+    "迷いの森": {
+      "en": "Lost Woods",
+      "category": "place",
+      "source": "Hero Emilia events, 911196 and 917016:49"
+    },
+    "箱庭の番人": {
+      "en": "Guardian of the Miniature Garden",
+      "category": "title",
+      "source": "Hero Emilia events, 917013:12"
+    },
+    "モフモフ大精霊": {
+      "en": "Great Fluffy Spirit",
+      "category": "title",
+      "source": "Hero Emilia events, 917021:85"
+    },
+    "百人一太刀": {
+      "en": "One Blow, One Hundred Felled",
+      "category": "ability",
+      "source": "4091:17 and 917021:21"
+    },
+    "ジャイアントキリングス": {
+      "en": "Giant Killers",
+      "category": "team",
+      "source": "918005:102"
+    },
+    "僕とやきゅう": {
+      "en": "Me and Baseball",
+      "category": "team",
+      "source": "918021:118"
+    },
+    "僕たちとやきゅう": {
+      "en": "Us and Baseball",
+      "category": "team",
+      "source": "918013:100"
+    },
+    "みんなとやきゅう": {
+      "en": "Baseball with Everyone",
+      "category": "memory",
+      "source": "918016:174"
+    },
+    "命名の加護": {
+      "en": "Divine Protection of Naming",
+      "category": "divine protection",
+      "source": "918021:121 and 918016:171–172"
+    }
+  }
+}

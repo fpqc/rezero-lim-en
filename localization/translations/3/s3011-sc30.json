@@ -1,0 +1,782 @@
+[
+  {
+    "id": "section/3011/line/137/msg_text",
+    "ja": "――ギルモア監獄に収監されてしまったスバ\nルとオットー。きつい刑務作業を終えて、一\n日目の夜を迎える……",
+    "en": "Subaru and Otto are locked up in Gilmore Prison. With a grueling day of prison labor behind them, they face their first night…"
+  },
+  {
+    "id": "section/3011/line/138/msg_text",
+    "ja": "――ギルモア監獄の食堂・夜",
+    "en": "—Gilmore Prison mess hall, night"
+  },
+  {
+    "id": "section/3011/line/139/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/139/msg_text",
+    "ja": "ああ、疲れたぁ……\nドラマとか映画で見たことあったけど、\nタール塗りがこんなにキツいとは……",
+    "en": "Ahh, I’m beat… I’ve seen it on TV and in movies, but I never knew spreading tar was this hard…"
+  },
+  {
+    "id": "section/3011/line/140/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/140/msg_text",
+    "ja": "あー、腕と腰が痛ぇ……\nオットーはどうだった？",
+    "en": "Ugh, my arms and back are killing me. How’d you do, Otto?"
+  },
+  {
+    "id": "section/3011/line/141/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/141/msg_text",
+    "ja": "ええ、もう最悪です……。\n本当に、どうしてこんなことに\nなったんでしょう……",
+    "en": "Oh, it was a complete nightmare… How on earth did we end up here?"
+  },
+  {
+    "id": "section/3011/line/142/msg_character",
+    "ja": "ネズミ",
+    "en": "Rat"
+  },
+  {
+    "id": "section/3011/line/142/msg_text",
+    "ja": "チュチュー",
+    "en": "Squeak, squeak."
+  },
+  {
+    "id": "section/3011/line/143/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/143/msg_text",
+    "ja": "オットー……\nヤバい奴にしか見えないから、\nネズミと会話すんのはやめとけ……",
+    "en": "Otto… Don’t talk to the rat. It makes you look like you’ve lost it."
+  },
+  {
+    "id": "section/3011/line/144/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/144/msg_text",
+    "ja": "え？　何か言いましたか、ナツキさん？",
+    "en": "Huh? Did you say something, Mr. Natsuki?"
+  },
+  {
+    "id": "section/3011/line/145/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/145/msg_text",
+    "ja": "いや、何でもねぇ……\n現実逃避の手段も必要だよな……",
+    "en": "No, nothing… I guess we all need a way to escape reality…"
+  },
+  {
+    "id": "section/3011/line/146/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/146/msg_text",
+    "ja": "あー……こんだけヘトヘトだと、\n食欲もわかねぇな",
+    "en": "Ugh… I’m so worn out I’m not even hungry."
+  },
+  {
+    "id": "section/3011/line/147/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/147/msg_text",
+    "ja": "けど、食っとかねぇと\nあとがキツそうな予感もする……",
+    "en": "Though I’ve got a feeling I’ll regret it later if I don’t eat…"
+  },
+  {
+    "id": "section/3011/line/148/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3011/line/148/msg_text",
+    "ja": "なんだ？　腹減ってねえんなら、\n俺が食ってやろうか？",
+    "en": "What’s that? You’re not hungry? Want me to eat it for you?"
+  },
+  {
+    "id": "section/3011/line/149/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3011/line/149/msg_text",
+    "ja": "あむ、ん……んぐ",
+    "en": "Nom. Mmm… Gulp."
+  },
+  {
+    "id": "section/3011/line/150/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/150/msg_text",
+    "ja": "あ、てめぇ！",
+    "en": "Hey, you bastard!"
+  },
+  {
+    "id": "section/3011/line/151/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/151/msg_text",
+    "ja": "食欲なくても、それだけは最後に\n食おうと思ってたんだぞ！　返せよ！",
+    "en": "I was saving that for last even if I wasn’t hungry! Give it back!"
+  },
+  {
+    "id": "section/3011/line/152/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3011/line/152/msg_text",
+    "ja": "へへへ……もう食っちまったよ。\n晩飯の肉を差し出すのは、\n新入りの通過儀礼みたいなもんだ",
+    "en": "Heh heh heh… Already ate it. Giving up the meat on your dinner tray is a rite of passage for the new guys."
+  },
+  {
+    "id": "section/3011/line/152/option/0/msg_quote",
+    "ja": "ふざけんな！　何が通過儀礼だ！\nんな馬鹿げた話で「はいそーですか」\nって納得するかよ！",
+    "en": "Screw you and your rite of passage! What, did you think I’d just say “sure, okay” to something that stupid?!"
+  },
+  {
+    "id": "section/3011/line/152/option/0/msg_quote_subject",
+    "ja": "怒る",
+    "en": "Get angry"
+  },
+  {
+    "id": "section/3011/line/152/option/1/msg_quote",
+    "ja": "ざけんな！\n食い物の恨みは怖ぇぞ！",
+    "en": "Screw you! You don’t want to see me mad about stolen food!"
+  },
+  {
+    "id": "section/3011/line/152/option/1/msg_quote_subject",
+    "ja": "殴る",
+    "en": "Punch him"
+  },
+  {
+    "id": "section/3011/line/153/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3011/line/153/msg_text",
+    "ja": "なんだ、逆らうのか？\nなら、ここでの生き方ってヤツを、\n教えてやるよ",
+    "en": "Oh, you’re gonna fight me on it? Guess I’ll have to teach you how things work in here."
+  },
+  {
+    "id": "section/3011/line/154/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/154/msg_text",
+    "ja": "この野郎……！",
+    "en": "Why, you…!"
+  },
+  {
+    "id": "section/3011/line/155/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/3011/line/155/msg_text",
+    "ja": "――いい加減にしろ",
+    "en": "—That’s enough."
+  },
+  {
+    "id": "section/3011/line/156/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3011/line/156/msg_text",
+    "ja": "食事中だぞ。騒ぐんじゃない",
+    "en": "People are eating. Keep it down."
+  },
+  {
+    "id": "section/3011/line/157/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3011/line/157/msg_text",
+    "ja": "あ、兄貴！？\nこ、こいつが聞き分けがねぇから……",
+    "en": "B-boss?! Th-this guy just wouldn’t listen…"
+  },
+  {
+    "id": "section/3011/line/158/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/158/msg_text",
+    "ja": "兄貴だぁ……？　俺は一方的に\n肉を食われた被害者だぜ",
+    "en": "“Boss”…? Hey, I’m the victim here. He ate my meat!"
+  },
+  {
+    "id": "section/3011/line/159/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3011/line/159/msg_text",
+    "ja": "そうか……",
+    "en": "I see…"
+  },
+  {
+    "id": "section/3011/line/160/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/160/msg_text",
+    "ja": "うげぇっ！",
+    "en": "Guh!"
+  },
+  {
+    "id": "section/3011/line/161/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/161/msg_text",
+    "ja": "な、ナツキさん！",
+    "en": "M-Mr. Natsuki!"
+  },
+  {
+    "id": "section/3011/line/162/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/162/msg_text",
+    "ja": "な、なんで俺だけ、\n殴られなきゃなんねぇんだよ……",
+    "en": "Wh-why am I the only one getting hit…?"
+  },
+  {
+    "id": "section/3011/line/163/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3011/line/163/msg_text",
+    "ja": "ここにいる以上は、\nここの決まりに従うのが筋だ",
+    "en": "As long as you’re in here, you follow the rules in here."
+  },
+  {
+    "id": "section/3011/line/164/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/164/msg_text",
+    "ja": "なんだよそれ……ちょっと理不尽が、\n過ぎるんじゃねぇのか……！？",
+    "en": "What kind of rule is that…? You don’t think that’s a little unfair…?!"
+  },
+  {
+    "id": "section/3011/line/165/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3011/line/165/msg_text",
+    "ja": "もう一発、殴っておいた方がよさそうだな",
+    "en": "Sounds like I ought to hit you again."
+  },
+  {
+    "id": "section/3011/line/166/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/3011/line/166/msg_text",
+    "ja": "――おっと、悪いが\nそこまでにしといてもらおうやないか",
+    "en": "—Whoa there. Sorry, but how about we leave it at that?"
+  },
+  {
+    "id": "section/3011/line/167/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/167/msg_text",
+    "ja": "あ、あなたは……！",
+    "en": "Y-you’re…!"
+  },
+  {
+    "id": "section/3011/line/168/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/168/msg_text",
+    "ja": "り、リカード……！？",
+    "en": "R-Ricardo…?!"
+  },
+  {
+    "id": "section/3011/line/169/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3011/line/169/msg_text",
+    "ja": "よぉ、奇遇やなぁ兄ちゃんたち！\nこないなとこで何しとるんや",
+    "en": "Well, fancy meetin’ you lads here! What are you doin’ in a place like this?"
+  },
+  {
+    "id": "section/3011/line/170/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/170/msg_text",
+    "ja": "何してるのかは、\n俺にもよくわかんねぇや……",
+    "en": "I’m not even sure what I’m doing here myself…"
+  },
+  {
+    "id": "section/3011/line/171/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3011/line/171/msg_text",
+    "ja": "――お前は、昨日からの新入りだったな",
+    "en": "—You’re the one who came in yesterday."
+  },
+  {
+    "id": "section/3011/line/172/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3011/line/172/msg_text",
+    "ja": "せやな、挨拶遅れて悪かったわ。\nこの兄ちゃんらが迷惑かけたんも\nワイが謝るから、許したってくれへんか？",
+    "en": "Aye. Sorry I didn’t introduce myself sooner. I’ll apologize for the trouble these lads caused, too. Can you let it go?"
+  },
+  {
+    "id": "section/3011/line/173/msg_character",
+    "ja": "牢名主",
+    "en": "Cell Boss"
+  },
+  {
+    "id": "section/3011/line/173/msg_text",
+    "ja": "……静かに飯を食え。騒ぎは起こすな。\n俺からはそれだけだ",
+    "en": "…Eat your dinner in peace. Don’t start anything. That’s all I have to say."
+  },
+  {
+    "id": "section/3011/line/174/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3011/line/174/msg_text",
+    "ja": "あ、兄貴……！",
+    "en": "B-boss…!"
+  },
+  {
+    "id": "section/3011/line/175/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/175/msg_text",
+    "ja": "クソ……とんでもねぇ奴と、\n相部屋になっちまったぜ……",
+    "en": "Damn… I got stuck sharing a cell with one hell of a guy…"
+  },
+  {
+    "id": "section/3011/line/176/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3011/line/176/msg_text",
+    "ja": "ナツキさん、大丈夫です？",
+    "en": "Are you all right, Mr. Natsuki?"
+  },
+  {
+    "id": "section/3011/line/177/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3011/line/177/msg_text",
+    "ja": "医務室まで案内しましょうか……",
+    "en": "Should we take you to the infirmary…?"
+  },
+  {
+    "id": "section/3011/line/178/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/178/msg_text",
+    "ja": "ヘータローにティビーまで！\nリカードはともかく、お前らまで\nこんなところで何やってんだよ",
+    "en": "Hetaro and Tivey too?! Ricardo I can understand, but what are you two doing in here?"
+  },
+  {
+    "id": "section/3011/line/179/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3011/line/179/msg_text",
+    "ja": "ワイはともかくってどういう意味やねん！",
+    "en": "What d’you mean, “Ricardo I can understand”?!"
+  },
+  {
+    "id": "section/3011/line/180/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/180/msg_text",
+    "ja": "せっかく、知り合いに会えたんです。\nここは情報交換といきましょう。\n僕とナツキさんがここにいるのは……",
+    "en": "Since we’ve found some people we know, why don’t we compare notes? Mr. Natsuki and I are here because…"
+  },
+  {
+    "id": "section/3011/line/181/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/181/msg_text",
+    "ja": "……ってことがあってな。\nったく、ひどい目に遭ったぜ",
+    "en": "…And that’s what happened. Man, what a nightmare."
+  },
+  {
+    "id": "section/3011/line/182/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/182/msg_text",
+    "ja": "取り調べでも、\n僕たちの話は全部無視されてしまって……",
+    "en": "They ignored everything we said when they questioned us, too…"
+  },
+  {
+    "id": "section/3011/line/183/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3011/line/183/msg_text",
+    "ja": "なるほどなぁ。\nそら、間違いなく面倒事やないか",
+    "en": "I see. You’re in a right mess, then."
+  },
+  {
+    "id": "section/3011/line/184/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3011/line/184/msg_text",
+    "ja": "さ、災難でしたね。\n心中お察しします……",
+    "en": "Th-that’s terrible. I can only imagine how you feel…"
+  },
+  {
+    "id": "section/3011/line/185/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3011/line/185/msg_text",
+    "ja": "ナツキさんを連れ出した衛兵は、\n犯人の一味で間違いなさそうですです",
+    "en": "The guard who led you out must’ve been in on it, Mr. Natsuki. Yes, yes."
+  },
+  {
+    "id": "section/3011/line/186/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/186/msg_text",
+    "ja": "今思うと、そうなんだよ。\n絶対怪しかったんだ。だけど……",
+    "en": "Looking back, yeah. He was suspicious as hell. But…"
+  },
+  {
+    "id": "section/3011/line/187/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/187/msg_text",
+    "ja": "だけど？",
+    "en": "But?"
+  },
+  {
+    "id": "section/3011/line/188/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/188/msg_text",
+    "ja": "エミリアたんに貢献する\nヒーロー願望に負けちまった……！",
+    "en": "I couldn’t resist playing the hero for Emilia-tan…!"
+  },
+  {
+    "id": "section/3011/line/189/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3011/line/189/msg_text",
+    "ja": "男の甲斐性やさかい、\nそらしゃーないわ！　がはははは！",
+    "en": "A man can’t help himself! Gahahahaha!"
+  },
+  {
+    "id": "section/3011/line/190/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/190/msg_text",
+    "ja": "だよな……まぁどうなるかと思ったけど、\n知ってる顔が増えてちょっと安心したぜ",
+    "en": "Right… I didn’t know what we’d do, but seeing a few more familiar faces makes me feel better."
+  },
+  {
+    "id": "section/3011/line/191/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/191/msg_text",
+    "ja": "それはそうですね。\nさっきみたいなことになっても、\nリカードさんがいてくれたら安心です",
+    "en": "It does, doesn’t it? If anything else happens like before, we have Mr. Ricardo here with us."
+  },
+  {
+    "id": "section/3011/line/192/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/192/msg_text",
+    "ja": "で、リカードたちは\nどうしてここにいるんだ？",
+    "en": "Anyway, why are you guys in here, Ricardo?"
+  },
+  {
+    "id": "section/3011/line/193/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3011/line/193/msg_text",
+    "ja": "それが……",
+    "en": "Well…"
+  },
+  {
+    "id": "section/3011/line/194/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3011/line/194/msg_text",
+    "ja": "それがやなぁ！\nワイもよう覚えてへんねや！",
+    "en": "Well, you see! I don’t really remember, either!"
+  },
+  {
+    "id": "section/3011/line/194/option/0/msg_quote",
+    "ja": "身に覚えのない罪？\nまさか、俺たちと一緒か！？",
+    "en": "You were blamed for something you didn’t do? Same as us?!"
+  },
+  {
+    "id": "section/3011/line/194/option/0/msg_quote_subject",
+    "ja": "驚く",
+    "en": "Be surprised"
+  },
+  {
+    "id": "section/3011/line/194/option/1/msg_quote",
+    "ja": "覚えてねぇって、どういうこったよ……",
+    "en": "What do you mean, you don’t remember…?"
+  },
+  {
+    "id": "section/3011/line/194/option/1/msg_quote_subject",
+    "ja": "呆れる",
+    "en": "Be baffled"
+  },
+  {
+    "id": "section/3011/line/195/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3011/line/195/msg_text",
+    "ja": "と、思うやろ？\nそれが全然ちゃうんやな",
+    "en": "That’s what you’d think, eh? Nope, nothin’ like that."
+  },
+  {
+    "id": "section/3011/line/196/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3011/line/196/msg_text",
+    "ja": "どうもワイ、\n酒場で大ゲンカしたらしいんやが、\n酒の飲みすぎで覚えてないんや",
+    "en": "Seems I got in a big tavern brawl, but I had so much to drink I don’t remember a thing."
+  },
+  {
+    "id": "section/3011/line/197/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/197/msg_text",
+    "ja": "……はい？",
+    "en": "…Excuse me?"
+  },
+  {
+    "id": "section/3011/line/198/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3011/line/198/msg_text",
+    "ja": "一緒にいたお姉ちゃんも、\n団長とはしゃいでお店を\nめちゃめちゃにしてしまったらしくて……",
+    "en": "Our big sister was with him. Apparently she got carried away with the captain and they wrecked the place…"
+  },
+  {
+    "id": "section/3011/line/199/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3011/line/199/msg_text",
+    "ja": "それで、僕たちはお姉ちゃんの代わりに\nここにいるですよ",
+    "en": "So we’re here in our big sister’s place. Yes, we are."
+  },
+  {
+    "id": "section/3011/line/200/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/200/msg_text",
+    "ja": "身代わり出頭！？\n肝心のミミはお咎めなしなのか！？",
+    "en": "You turned yourselves in for her?! And Mimi got off without any punishment?!"
+  },
+  {
+    "id": "section/3011/line/201/msg_character",
+    "ja": "ティビー",
+    "en": "Tivey"
+  },
+  {
+    "id": "section/3011/line/201/msg_text",
+    "ja": "お姉ちゃんが入るとなると、\n余計に面倒なことになるです",
+    "en": "If our big sister went to prison, that would only make things more complicated."
+  },
+  {
+    "id": "section/3011/line/202/msg_character",
+    "ja": "ヘータロー",
+    "en": "Hetaro"
+  },
+  {
+    "id": "section/3011/line/202/msg_text",
+    "ja": "それに、その場にいなかったとはいえ、\nボクたちにも止められなかった\n責任があると思います",
+    "en": "And even if we weren’t there at the time, I think we bear some responsibility for not stopping her."
+  },
+  {
+    "id": "section/3011/line/203/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/203/msg_text",
+    "ja": "麗しい姉弟愛……なんですかね？",
+    "en": "What beautiful sibling devotion… I think?"
+  },
+  {
+    "id": "section/3011/line/204/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/204/msg_text",
+    "ja": "違うと思うぞ……",
+    "en": "I don’t think that’s what this is…"
+  },
+  {
+    "id": "section/3011/line/205/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3011/line/205/msg_text",
+    "ja": "まぁ、お嬢が根回しして、\nすぐに釈放してもらえる予定やから、\nそれまで何日かの辛抱やな！",
+    "en": "Well, the young miss is pullin’ some strings to get us out soon. We only have to stick it out a few days!"
+  },
+  {
+    "id": "section/3011/line/206/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/206/msg_text",
+    "ja": "そうだな……俺たちだって、\nきっとロズワールが上手くやって、\nすぐに釈放されるはずだ……",
+    "en": "Yeah… I’m sure Roswaal will sort things out for us and we’ll be released soon, too…"
+  },
+  {
+    "id": "section/3011/line/207/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3011/line/207/msg_text",
+    "ja": "そうですね……。\n今はとにかく、正義が勝つことを信じて、\nみんなで生き延びましょう！",
+    "en": "Right… For now, let’s trust that justice will prevail and make it out of here together!"
+  },
+  {
+    "id": "section/3011/line/208/msg_character",
+    "ja": "リカード",
+    "en": "Ricardo"
+  },
+  {
+    "id": "section/3011/line/208/msg_text",
+    "ja": "がははは！　いや、それがなぁ！",
+    "en": "Gahahaha! Well, see, here’s the thing!"
+  },
+  {
+    "id": "section/3011/line/387/msg_character",
+    "ja": "禿頭の囚人",
+    "en": "Bald Prisoner"
+  },
+  {
+    "id": "section/3011/line/387/msg_text",
+    "ja": "テメエ、殴りやがったな……！",
+    "en": "You bastard! You hit me…!"
+  },
+  {
+    "id": "section/3011/line/388/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3011/line/388/msg_text",
+    "ja": "ああ、殴ってやったぜ！\n人の飯に手ぇ出す奴殴って何が悪い！",
+    "en": "Yeah, I hit you! What’s wrong with hitting a guy who steals your dinner?!"
+  },
+  {
+    "id": "section/3011/scene/30/name",
+    "ja": "意外な出会い[♪]",
+    "en": "An Unexpected Encounter[♪]"
+  },
+  {
+    "id": "section/3011/scene/30/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

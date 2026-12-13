@@ -1,0 +1,252 @@
+[
+  {
+    "id": "section/1004/line/465/msg_text",
+    "ja": "――チンピラに殺されたスバルは、『死に戻\nり』を自覚。ユリウスの協力を得た上でエル\nザを倒すべく、行動を開始した……",
+    "en": "After the thugs kill him, Subaru realizes he can Return by Death. He sets out to get Julius’s help and defeat Elsa…"
+  },
+  {
+    "id": "section/1004/line/466/msg_text",
+    "ja": "――衛兵詰所前・昼",
+    "en": "Outside the Guard Station — Day"
+  },
+  {
+    "id": "section/1004/line/467/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/1004/line/467/msg_text",
+    "ja": "危険人物だと……？\nもう少し、詳しく聞かせてくれるか？",
+    "en": "A dangerous person, you say…? Can you tell me a little more?"
+  },
+  {
+    "id": "section/1004/line/467/option/0/msg_quote",
+    "ja": "俺自身が見たんですよ。\n絶対ヤバい奴ですって",
+    "en": "I saw her myself. Believe me, she’s definitely dangerous."
+  },
+  {
+    "id": "section/1004/line/467/option/0/msg_quote_subject",
+    "ja": "言い張る",
+    "en": "Insist"
+  },
+  {
+    "id": "section/1004/line/467/option/1/msg_quote",
+    "ja": "貧民街で聞いたんですよ。\nそのせいで昼も迂闊に歩けなくて\n困ってるって話で",
+    "en": "I heard about it in the slums. They say it’s gotten so bad they can’t even walk around in broad daylight without watching their backs."
+  },
+  {
+    "id": "section/1004/line/467/option/1/msg_quote_subject",
+    "ja": "もっともらしく",
+    "en": "Make it sound credible"
+  },
+  {
+    "id": "section/1004/line/468/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/1004/line/468/msg_text",
+    "ja": "しかし、君一人の\n目撃証言だけではな……",
+    "en": "But we have only your word as a witness…"
+  },
+  {
+    "id": "section/1004/line/469/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/469/msg_text",
+    "ja": "ならばこそ、真実かどうか\n確かめねばならないのではないかな？",
+    "en": "Is that not all the more reason to find out whether what he says is true?"
+  },
+  {
+    "id": "section/1004/line/470/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/470/msg_text",
+    "ja": "その声は……きてくれたか、ユリウス！",
+    "en": "That voice… You came, Julius!"
+  },
+  {
+    "id": "section/1004/line/471/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/471/msg_text",
+    "ja": "君は何故、私の名前を？\nどこかで会ったことがあっただろうか？",
+    "en": "How do you know my name? Have we met somewhere?"
+  },
+  {
+    "id": "section/1004/line/472/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/472/msg_text",
+    "ja": "『最優の騎士』なんて呼ばれてるんだ。\nみんな、あんたの名前はよく知ってるだろ",
+    "en": "They call you the Finest of Knights. Everyone knows your name, right?"
+  },
+  {
+    "id": "section/1004/line/473/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/473/msg_text",
+    "ja": "有名になるのも考え物だな。\nそれで、君は我々に何を望む？",
+    "en": "Fame has its drawbacks, it seems. Now, what would you have us do?"
+  },
+  {
+    "id": "section/1004/line/473/option/0/msg_quote",
+    "ja": "その『最優』を見込んで、\n力を貸してくれ。\n貧民街で襲われる知り合いを助けたい",
+    "en": "I need the help of the Finest. Someone I know is going to be attacked in the slums. I want to save them."
+  },
+  {
+    "id": "section/1004/line/473/option/0/msg_quote_subject",
+    "ja": "見込む",
+    "en": "Put your faith in him"
+  },
+  {
+    "id": "section/1004/line/473/option/1/msg_quote",
+    "ja": "俺には力がない。\nだから誰かに頼るしかねぇんだ……\n頼むよ、力を貸してくれ！",
+    "en": "I’m not strong enough. I have to count on somebody else… Please, help me!"
+  },
+  {
+    "id": "section/1004/line/473/option/1/msg_quote_subject",
+    "ja": "すかる",
+    "en": "Ask for his support"
+  },
+  {
+    "id": "section/1004/line/474/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/474/msg_text",
+    "ja": "なるほど、よほどの事情があるらしい。\n私を頼ってのことならなおさらだ。\nいいだろう、引き受けよう",
+    "en": "I see. It does sound quite serious. All the more so if you’ve sought me out specifically. Very well, I’ll go."
+  },
+  {
+    "id": "section/1004/line/475/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/1004/line/475/msg_text",
+    "ja": "ユリウス殿が行かれるほどのことでは……。\nここは我々が！",
+    "en": "Sir Julius, surely this isn’t something you need to attend to in person… Leave it to us!"
+  },
+  {
+    "id": "section/1004/line/476/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/476/msg_text",
+    "ja": "彼は私を頼ってきている。\n君たちは君たちの職務を果たしてくれ。\n必要があれば、必ず声をかける",
+    "en": "He came to me for help. See to your own duties. Should I need assistance, I will be sure to call on you."
+  },
+  {
+    "id": "section/1004/line/477/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/1004/line/477/msg_text",
+    "ja": "はっ！",
+    "en": "Yes, sir!"
+  },
+  {
+    "id": "section/1004/line/478/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/478/msg_text",
+    "ja": "さっすが騎士様だな、頼りになるぜ。\n早速だけど、ついてきてもらえるか？\n……っとその前に",
+    "en": "That’s a knight for you. I knew I could count on you. Can you come with me right now? …Oh, wait."
+  },
+  {
+    "id": "section/1004/line/479/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/479/msg_text",
+    "ja": "その身なりじゃ、騎士だってバレバレだ。\nそれで貧民街の連中に警戒されちゃ困る。\n俺の上着で誤魔化してくれ",
+    "en": "You look like a knight from a mile off. We don’t want people in the slums getting wary. Put my jacket on over that."
+  },
+  {
+    "id": "section/1004/line/480/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/480/msg_text",
+    "ja": "ふむ。珍しい服だ。興味深い。\nしばらく借り受けることにしよう",
+    "en": "Hmm. An unusual garment. How interesting. I’ll borrow it for a while, then."
+  },
+  {
+    "id": "section/1004/line/481/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/481/msg_text",
+    "ja": "あと、『最優の騎士』が本名じゃ\n目立ちすぎちまう。だから、ユーリって\n呼ばせてもらうぜ。それでいいよな？",
+    "en": "Also, the Finest of Knights’ real name would draw too much attention. I’ll call you Juli. That okay?"
+  },
+  {
+    "id": "section/1004/line/482/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/482/msg_text",
+    "ja": "そこまで考えているとは恐れ入るな。\nわかった。\nこれから、私はただのユーリだ",
+    "en": "I’m impressed you’ve thought that far ahead. Very well. From now on, I’m simply Juli."
+  },
+  {
+    "id": "section/1004/line/483/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/483/msg_text",
+    "ja": "それじゃついてきてくれ、ユーリ。\n詳しいことは歩きながら話そう",
+    "en": "Then follow me, Juli. I’ll fill you in as we walk."
+  },
+  {
+    "id": "section/1004/line/585/msg_character",
+    "ja": "ユリウス",
+    "en": "Julius"
+  },
+  {
+    "id": "section/1004/line/585/msg_text",
+    "ja": "その真摯な訴え、信じよう。\n騎士の名誉にかけて\n君の力になると約束する",
+    "en": "I believe your appeal is sincere. On my honor as a knight, I promise to help you."
+  },
+  {
+    "id": "section/1004/line/586/msg_character",
+    "ja": "衛兵",
+    "en": "Guard"
+  },
+  {
+    "id": "section/1004/line/586/msg_text",
+    "ja": "人伝に聞いた、という話だけでは、\nなんともな……",
+    "en": "If it’s just something you heard from someone else, I can hardly act on that…"
+  },
+  {
+    "id": "section/1004/scene/51/name",
+    "ja": "頼れる騎士",
+    "en": "A Knight You Can Count On"
+  },
+  {
+    "id": "section/1004/scene/51/route",
+    "ja": "本編：ユリウスVer.",
+    "en": "Main Story: Julius Version"
+  }
+]

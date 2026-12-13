@@ -1,0 +1,312 @@
+[
+  {
+    "id": "section/1042/line/127/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/127/msg_text",
+    "ja": "なんで兄ちゃんがそれ知ってんだよ？\n兄ちゃんが関係者なら、ますます徽章の\n本当の値打ちは怪しくなるな",
+    "en": "How would you know that? If you’re in on this, I’ve got even more reason to wonder what the insignia’s really worth."
+  },
+  {
+    "id": "section/1042/line/128/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/128/msg_text",
+    "ja": "は？　持ち主に返す？\nつくならもっとマシな嘘をつけよ。",
+    "en": "Huh? Give it back to its owner? If you’re gonna lie, come up with a better one."
+  },
+  {
+    "id": "section/1042/line/129/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/129/msg_text",
+    "ja": "はぁ？　危険って何がだよ？\n……なんか、最初っから引っかかんだよ。\nロム爺、この兄ちゃん、怪しくねーか？",
+    "en": "Huh? What’s dangerous about it? …Something’s been off from the start. Old Man Rom, doesn’t this guy seem suspicious?"
+  },
+  {
+    "id": "section/1042/line/46/msg_text",
+    "ja": "――フェルトの主張で、結局盗品蔵に足を運\nぶことになったスバルたち。迫る刻限に、焦\nるスバルだが……",
+    "en": "Felt gets her way, and they head to the loot house after all. With time running out, Subaru grows impatient…"
+  },
+  {
+    "id": "section/1042/line/47/msg_text",
+    "ja": "――盗品蔵・夕刻",
+    "en": "The Loot House — Dusk"
+  },
+  {
+    "id": "section/1042/line/48/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1042/line/48/msg_text",
+    "ja": "うーむ……。\nこれが、『ミーティア』",
+    "en": "Hmm… So this is a metia."
+  },
+  {
+    "id": "section/1042/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/49/msg_text",
+    "ja": "わりとデリケートな機械だから\n扱いには注意してくれよ？",
+    "en": "It’s a pretty delicate machine, so be careful with it, okay?"
+  },
+  {
+    "id": "section/1042/line/50/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1042/line/50/msg_text",
+    "ja": "これは確かに恐れ入ったわい",
+    "en": "Well, I’ll be. This is certainly something."
+  },
+  {
+    "id": "section/1042/line/51/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1042/line/51/msg_text",
+    "ja": "もしも、儂が取り扱うなら、\n聖金貨二十枚は下らずに捌いてみせる。\nそれだけの価値はあるじゃろう",
+    "en": "If I were selling it, I wouldn’t take a coin less than twenty holy gold coins. It’s worth at least that much."
+  },
+  {
+    "id": "section/1042/line/52/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/52/msg_text",
+    "ja": "よっしゃあ！\nてなわけで、交渉成立！",
+    "en": "Hell yeah! And with that, we have a deal!"
+  },
+  {
+    "id": "section/1042/line/53/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/53/msg_text",
+    "ja": "じゃ、話は終わりとして、\nこれからみんなで商談成立の祝いに、\n一杯やりに行こうぜ！",
+    "en": "So now that that’s settled, let’s all go get a drink to celebrate!"
+  },
+  {
+    "id": "section/1042/line/54/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/54/msg_text",
+    "ja": "ちょっと待て。\nなんでそんなに急いでんだ？",
+    "en": "Hold on. What’s got you in such a hurry?"
+  },
+  {
+    "id": "section/1042/line/54/option/0/msg_quote",
+    "ja": "は?早く確実に欲しいからに\n決まってんだろ",
+    "en": "Huh? Because I want to make sure I get it as fast as possible, obviously."
+  },
+  {
+    "id": "section/1042/line/54/option/0/msg_quote_subject",
+    "ja": "早く手に入れる",
+    "en": "Get the insignia quickly"
+  },
+  {
+    "id": "section/1042/line/54/option/1/msg_quote",
+    "ja": "ここは危険なんだ。\n早く話をまとめて、移動した方がいい",
+    "en": "It’s dangerous here. We need to wrap this up and move somewhere else."
+  },
+  {
+    "id": "section/1042/line/54/option/1/msg_quote_subject",
+    "ja": "早く逃げ出す",
+    "en": "Get out quickly"
+  },
+  {
+    "id": "section/1042/line/55/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/55/msg_text",
+    "ja": "それも嘘じゃねーだろーよ。\nけど、兄ちゃんはそれだけに見えねーな",
+    "en": "I don’t think that’s a lie. But I don’t think that’s the whole story either."
+  },
+  {
+    "id": "section/1042/line/56/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1042/line/56/msg_text",
+    "ja": "確かに、何から何まで怪しい若僧じゃが\n誰でも後ろ暗いものの一つや二つ\n持ってて当然ではあるからの",
+    "en": "The lad certainly is suspicious through and through. But everyone has a secret or two they’d rather keep."
+  },
+  {
+    "id": "section/1042/line/57/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/57/msg_text",
+    "ja": "ナイス解説だぜ、ロム爺！",
+    "en": "Well put, Old Man Rom!"
+  },
+  {
+    "id": "section/1042/line/58/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/58/msg_text",
+    "ja": "つーかさ、\nそもそもなんで兄ちゃんが\nこの徽章を欲しがんだよ？",
+    "en": "Actually, why do you want this insignia in the first place, big bro?"
+  },
+  {
+    "id": "section/1042/line/59/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/59/msg_text",
+    "ja": "この徽章はなんだ？\n実はこいつには、この見た目以上の\n価値があるんだろ？",
+    "en": "What is it? It’s worth more than it looks, isn’t it?"
+  },
+  {
+    "id": "section/1042/line/59/option/0/msg_quote",
+    "ja": "この徽章の価値は、俺も知らない。\nでも、絶対に欲しいだけなんだ！",
+    "en": "I don’t know what it’s worth either. I just know I’ve gotta have it!"
+  },
+  {
+    "id": "section/1042/line/59/option/0/msg_quote_subject",
+    "ja": "ごまかす",
+    "en": "Evade the question"
+  },
+  {
+    "id": "section/1042/line/59/option/1/msg_quote",
+    "ja": "俺は……それを持ち主に返したい。\nそれだけだ！",
+    "en": "I… want to give it back to its owner. That’s all!"
+  },
+  {
+    "id": "section/1042/line/59/option/1/msg_quote_subject",
+    "ja": "正直に言う",
+    "en": "Tell her the truth"
+  },
+  {
+    "id": "section/1042/line/60/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/60/msg_text",
+    "ja": "そんな理屈で納得いくかよ\n価値は知らない、でも欲しいって？",
+    "en": "How’s that supposed to convince me? You don’t know what it’s worth, but you want it?"
+  },
+  {
+    "id": "section/1042/line/61/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/61/msg_text",
+    "ja": "この徽章のホントの価値がわかんねーと、\nここで即決はしてやれねーな",
+    "en": "Until I know what this insignia’s really worth, I’m not closing a deal here and now."
+  },
+  {
+    "id": "section/1042/line/62/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/62/msg_text",
+    "ja": "くっ……！\n時間がないんだ！　頼む、フェルト！",
+    "en": "Damn…! We don’t have time! Please, Felt!"
+  },
+  {
+    "id": "section/1042/line/63/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/63/msg_text",
+    "ja": "さっきっから、時間ってなんだよ\nこっちにゃ依頼人だっているんだ\nあっちとも話さねーと筋が通らねーだろ",
+    "en": "You keep going on about time. I’ve got a client, you know. I gotta hear her out too, or it wouldn’t be right."
+  },
+  {
+    "id": "section/1042/line/63/option/0/msg_quote",
+    "ja": "そ、それだけはやめとけ！\nここで即決しろ！",
+    "en": "Th-that’s the one thing you can’t do! You gotta decide right here!"
+  },
+  {
+    "id": "section/1042/line/63/option/0/msg_quote_subject",
+    "ja": "強く警告する",
+    "en": "Give her a strong warning"
+  },
+  {
+    "id": "section/1042/line/63/option/1/msg_quote",
+    "ja": "どう粘っても、\n向こうは聖金貨二十枚が限界だ！\nここで手を打っとけ！",
+    "en": "No matter how hard you push, twenty holy gold coins is her limit! Take my deal!"
+  },
+  {
+    "id": "section/1042/line/63/option/1/msg_quote_subject",
+    "ja": "情報で反論する",
+    "en": "Tell her what you know"
+  },
+  {
+    "id": "section/1042/line/64/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/64/msg_text",
+    "ja": "何にビビッてんのか知らねーけど、\nそれを決めるのは兄ちゃんじゃねーよ。\nこれ以上、嘘には付き合いきれねーな",
+    "en": "I don’t know what you’re scared of, but that’s not for you to decide. I’ve had enough of your lies."
+  },
+  {
+    "id": "section/1042/line/65/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/65/msg_text",
+    "ja": "とにかく、嘘じゃないんだ！\n頼む……信じてくれ！",
+    "en": "Look, I’m telling the truth! Please… believe me!"
+  },
+  {
+    "id": "section/1042/line/66/msg_character",
+    "ja": "ロム爺",
+    "en": "Old Man Rom"
+  },
+  {
+    "id": "section/1042/line/66/msg_text",
+    "ja": "……フェルト。\nどうもこの小僧、嘘をついてるようには\n見えんが",
+    "en": "…Felt. The lad doesn’t look like he’s lying to me."
+  },
+  {
+    "id": "section/1042/line/67/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/67/msg_text",
+    "ja": "ロム爺までほだされんなよ。\nアタシは騙されねーよ",
+    "en": "Don’t let him get to you too, Old Man Rom. I’m not falling for it."
+  },
+  {
+    "id": "section/1042/scene/9/name",
+    "ja": "盗品蔵での交渉",
+    "en": "Negotiations at the Loot House"
+  },
+  {
+    "id": "section/1042/scene/9/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

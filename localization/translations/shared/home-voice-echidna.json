@@ -1,0 +1,527 @@
+[
+  {
+    "id": "data/home_voices.json/models/echidna01/birthday/0/t",
+    "ja": "死後に祝われる誕生日、というのは、いささか皮肉なものだが、嬉しいよ。生前は生まれたことを呪われさえしたから。フフ、冗談だよ、冗談。",
+    "en": "Celebrating my birthday after my death is a little ironic, but I'm glad. In life, people even cursed me for being born. Hehe, I'm joking. Only joking."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/christmas/0/t",
+    "ja": "おや？僕に贈り物かい？君の故郷の風習は知っていたが、少しばかり照れるな。",
+    "en": "Oh? A present for me? I knew the customs of your homeland, but I still find this a little embarrassing."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/idle/0/t",
+    "ja": "僕を放置…いや、観察してるのかな？僕の見てくれも悪くはないだろ？望むまま見つめ続けるといいよ。",
+    "en": "Leaving me here all alone… No, are you observing me? I'm not unpleasant to look at, am I? Gaze all you like."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/idle/1/t",
+    "ja": "見つめ続けていいとは言ったけど、実際にそうされるとなんだね。照れるどころの話じゃないな。新たな知見を得たよ。",
+    "en": "I said you could keep looking at me. Now that you're actually doing it, though… Embarrassment doesn't begin to describe it. I've learned something new."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/idle/2/t",
+    "ja": "え？放置？嘘でしょ？そんなはずがないよ。だって僕、強欲の魔女なんだよ。",
+    "en": "Huh? Ignoring me? You can't be serious. That can't be. I'm the Witch of Greed."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/morning/0/t",
+    "ja": "今日は君がどんな一日を僕に見せてくれるのかと思うと、胸がときめくよ。",
+    "en": "My heart flutters at the thought of what sort of day you'll show me today."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/morning/1/t",
+    "ja": "今日も退屈させないでくれるんだろ？今や僕は君にくびったけでね。少々恥ずかしいな。",
+    "en": "You won't let me get bored today, will you? I'm quite taken with you by now. It's a little embarrassing."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/newyear/0/t",
+    "ja": "今年も君と共に過ごせることを望んでいるよ。少し恥ずかしいな。",
+    "en": "I hope I can spend this year with you as well. I feel a little shy saying it."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/night/0/t",
+    "ja": "遅くまで殊勝な心がけだね。その飽くなき情熱、それこそが強欲というものだよ。",
+    "en": "So conscientious, staying up so late. That insatiable passion of yours is precisely what I call greed."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/night/1/t",
+    "ja": "魔女のお茶会から帰るなら、最後に対価をいただこうか。ふふ、何をもらうか悩みがいがあるよ。",
+    "en": "If you're leaving the Witch's tea party, shall I collect my price before you go? Hehe, it's worth giving some thought to what I should ask for."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/noon/0/t",
+    "ja": "僕かい？ああ、食事は不要な体なんだ。ただ、君は食事を抜くべきではないね。活力の源は必要だよ。",
+    "en": "Me? Ah, this body doesn't need meals. You shouldn't skip them, though. You need a source of energy."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/noon/1/t",
+    "ja": "昼食に誘ってくれるのかいや嬉しいと思う、死者になって久しいが食事に支障はないエスコートしてくれるんだろ。",
+    "en": "You're asking me to lunch? Why, I'm delighted. I've been dead quite some time, but I can still eat. You'll escort me, won't you?"
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/touch/0/t",
+    "ja": "そんなに警戒されると傷つくな。見てくれの通り、僕はか弱い女の子なんだよ。",
+    "en": "It hurts to have you be so wary of me. As you can see, I'm a frail little girl."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/touch/1/t",
+    "ja": "先ほど君に出したお茶は、僕の城で生成したものだよ。言ってしまえば、僕の体液だ。",
+    "en": "The tea I served you earlier was something formed within my castle. To put it plainly, it's my bodily fluid."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/touch/2/t",
+    "ja": "言葉だけあればいい。君の知りたい欲を、好奇心を、強欲を、僕は肯定しよう。",
+    "en": "Words are all I need. Your need to know, your curiosity, your greed. I approve of them all."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/touch/3/t",
+    "ja": "僕は君の存在を好ましく思っている。少し恥ずかしいな。",
+    "en": "I find your existence rather pleasing. How embarrassing to say that aloud."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/touch/4/t",
+    "ja": "やはり君は不思議な人物だ。こうして普通に僕の前に立てているのがその証拠だよ。",
+    "en": "You really are a curious person. The proof is that you're standing before me so casually."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/touch/5/t",
+    "ja": "さあ、何でも聞こうじゃないか。君が何を思い、何を考え、何を話してくれるのか。僕はとてもそれに興味があるな。",
+    "en": "Go on, I'll hear anything you have to say. What you feel, what you think, what you'll tell me. I'm very interested in all of it."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/touch/6/t",
+    "ja": "セクメトのことかい？そうだね。たぶん僕を含めた他の魔女5人が結託しても、彼女には勝てないんじゃないかな。",
+    "en": "Sekhmet, is it? Hmm. I doubt even the five other witches, myself included, could win against her if we joined forces."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/touch/7/t",
+    "ja": "僕は神竜ボルカニカの力で墓所へ封じられた。理由はそう。君も知っている嫉妬の魔女への抑止力だ。",
+    "en": "The Divine Dragon Volcanica used his power to seal me in my tomb. The reason, yes. I was to be a deterrent against the Witch of Envy you know so well."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna01/valentine/0/t",
+    "ja": "このチョコは僕のほんの気持ちだよ。どういう意味かって？それを乙女に言わせるのはちょっと酷じゃないかな。",
+    "en": "This chocolate is a small token of my feelings. What kind of feelings? Isn't it a little cruel to ask a maiden to say?"
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/birthday/0/t",
+    "ja": "死後に祝われる誕生日、というのは、いささか皮肉なものだが、嬉しいよ。生前は生まれたことを呪われさえしたから。フフ、冗談だよ、冗談。",
+    "en": "Celebrating my birthday after my death is a little ironic, but I'm glad. In life, people even cursed me for being born. Hehe, I'm joking. Only joking."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/christmas/0/t",
+    "ja": "おや？僕に贈り物かい？君の故郷の風習は知っていたが、少しばかり照れるな。",
+    "en": "Oh? A present for me? I knew the customs of your homeland, but I still find this a little embarrassing."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/idle/0/t",
+    "ja": "僕を放置…いや、観察してるのかな？僕の見てくれも悪くはないだろ？望むまま見つめ続けるといいよ。",
+    "en": "Leaving me here all alone… No, are you observing me? I'm not unpleasant to look at, am I? Gaze all you like."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/idle/1/t",
+    "ja": "見つめ続けていいとは言ったけど、実際にそうされるとなんだね。照れるどころの話じゃないな。新たな知見を得たよ。",
+    "en": "I said you could keep looking at me. Now that you're actually doing it, though… Embarrassment doesn't begin to describe it. I've learned something new."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/idle/2/t",
+    "ja": "え？放置？嘘でしょ？そんなはずがないよ。だって僕、強欲の魔女なんだよ。",
+    "en": "Huh? Ignoring me? You can't be serious. That can't be. I'm the Witch of Greed."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/morning/0/t",
+    "ja": "今日は君がどんな一日を僕に見せてくれるのかと思うと、胸がときめくよ。",
+    "en": "My heart flutters at the thought of what sort of day you'll show me today."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/morning/1/t",
+    "ja": "今日も退屈させないでくれるんだろ？今や僕は君にくびったけでね。少々恥ずかしいな。",
+    "en": "You won't let me get bored today, will you? I'm quite taken with you by now. It's a little embarrassing."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/newyear/0/t",
+    "ja": "今年も君と共に過ごせることを望んでいるよ。少し恥ずかしいな。",
+    "en": "I hope I can spend this year with you as well. I feel a little shy saying it."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/night/0/t",
+    "ja": "遅くまで殊勝な心がけだね。その飽くなき情熱、それこそが強欲というものだよ。",
+    "en": "So conscientious, staying up so late. That insatiable passion of yours is precisely what I call greed."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/night/1/t",
+    "ja": "魔女のお茶会から帰るなら、最後に対価をいただこうか。ふふ、何をもらうか悩みがいがあるよ。",
+    "en": "If you're leaving the Witch's tea party, shall I collect my price before you go? Hehe, it's worth giving some thought to what I should ask for."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/noon/0/t",
+    "ja": "僕かい？ああ、食事は不要な体なんだ。ただ、君は食事を抜くべきではないね。活力の源は必要だよ。",
+    "en": "Me? Ah, this body doesn't need meals. You shouldn't skip them, though. You need a source of energy."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/noon/1/t",
+    "ja": "昼食に誘ってくれるのかいや嬉しいと思う、死者になって久しいが食事に支障はないエスコートしてくれるんだろ。",
+    "en": "You're asking me to lunch? Why, I'm delighted. I've been dead quite some time, but I can still eat. You'll escort me, won't you?"
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/touch/0/t",
+    "ja": "乙女の勝負の日、なんだろ？今日はオシャレにも気を使ってみたんだ。いつもより少しは華やかな装いになっているはずさ。",
+    "en": "This is a maiden's day to give it her all, isn't it? I gave some thought to how I dressed today. It should be a little more striking than usual."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/touch/1/t",
+    "ja": "ギリチョコでも3倍返しが相場なら、本命ではどれほどのものを期待できるんだろうね。胸の高鳴りを抑えるのに苦労するよ。",
+    "en": "If threefold is usual for a token chocolate, what can I expect when the chocolate's from the heart? I'm having trouble keeping my heart from racing."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/touch/2/t",
+    "ja": "お茶が体液なら、チョコは何かって？それを僕の口から聞きたいなんて、君の勇敢さには驚かされるよ。",
+    "en": "If the tea was my bodily fluid, what's the chocolate made of? I'm astonished you're brave enough to ask me to say it out loud."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/touch/3/t",
+    "ja": "僕は君の存在を好ましく思っている。少し恥ずかしいな。",
+    "en": "I find your existence rather pleasing. How embarrassing to say that aloud."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/touch/4/t",
+    "ja": "やはり君は不思議な人物だ。こうして普通に僕の前に立てているのがその証拠だよ。",
+    "en": "You really are a curious person. The proof is that you're standing before me so casually."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/touch/5/t",
+    "ja": "さあ、何でも聞こうじゃないか。君が何を思い、何を考え、何を話してくれるのか。僕はとてもそれに興味があるな。",
+    "en": "Go on, I'll hear anything you have to say. What you feel, what you think, what you'll tell me. I'm very interested in all of it."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/touch/6/t",
+    "ja": "セクメトのことかい？そうだね。たぶん僕を含めた他の魔女5人が結託しても、彼女には勝てないんじゃないかな。",
+    "en": "Sekhmet, is it? Hmm. I doubt even the five other witches, myself included, could win against her if we joined forces."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/touch/7/t",
+    "ja": "僕は神竜ボルカニカの力で墓所へ封じられた。理由はそう。君も知っている嫉妬の魔女への抑止力だ。",
+    "en": "The Divine Dragon Volcanica used his power to seal me in my tomb. The reason, yes. I was to be a deterrent against the Witch of Envy you know so well."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_magical01/valentine/0/t",
+    "ja": "このチョコは僕のほんの気持ちだよ。どういう意味かって？それを乙女に言わせるのはちょっと酷じゃないかな。",
+    "en": "This chocolate is a small token of my feelings. What kind of feelings? Isn't it a little cruel to ask a maiden to say?"
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/birthday/0/t",
+    "ja": "死後に祝われる誕生日、というのは、いささか皮肉なものだが、嬉しいよ。生前は生まれたことを呪われさえしたから。フフ、冗談だよ、冗談。",
+    "en": "Celebrating my birthday after my death is a little ironic, but I'm glad. In life, people even cursed me for being born. Hehe, I'm joking. Only joking."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/christmas/0/t",
+    "ja": "おや？僕に贈り物かい？君の故郷の風習は知っていたが、少しばかり照れるな。",
+    "en": "Oh? A present for me? I knew the customs of your homeland, but I still find this a little embarrassing."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/idle/0/t",
+    "ja": "僕を放置…いや、観察してるのかな？僕の見てくれも悪くはないだろ？望むまま見つめ続けるといいよ。",
+    "en": "Leaving me here all alone… No, are you observing me? I'm not unpleasant to look at, am I? Gaze all you like."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/idle/1/t",
+    "ja": "見つめ続けていいとは言ったけど、実際にそうされるとなんだね。照れるどころの話じゃないな。新たな知見を得たよ。",
+    "en": "I said you could keep looking at me. Now that you're actually doing it, though… Embarrassment doesn't begin to describe it. I've learned something new."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/idle/2/t",
+    "ja": "え？放置？嘘でしょ？そんなはずがないよ。だって僕、強欲の魔女なんだよ。",
+    "en": "Huh? Ignoring me? You can't be serious. That can't be. I'm the Witch of Greed."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/morning/0/t",
+    "ja": "今日は君がどんな一日を僕に見せてくれるのかと思うと、胸がときめくよ。",
+    "en": "My heart flutters at the thought of what sort of day you'll show me today."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/morning/1/t",
+    "ja": "今日も退屈させないでくれるんだろ？今や僕は君にくびったけでね。少々恥ずかしいな。",
+    "en": "You won't let me get bored today, will you? I'm quite taken with you by now. It's a little embarrassing."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/newyear/0/t",
+    "ja": "今年も君と共に過ごせることを望んでいるよ。少し恥ずかしいな。",
+    "en": "I hope I can spend this year with you as well. I feel a little shy saying it."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/night/0/t",
+    "ja": "遅くまで殊勝な心がけだね。その飽くなき情熱、それこそが強欲というものだよ。",
+    "en": "So conscientious, staying up so late. That insatiable passion of yours is precisely what I call greed."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/night/1/t",
+    "ja": "魔女のお茶会から帰るなら、最後に対価をいただこうか。ふふ、何をもらうか悩みがいがあるよ。",
+    "en": "If you're leaving the Witch's tea party, shall I collect my price before you go? Hehe, it's worth giving some thought to what I should ask for."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/noon/0/t",
+    "ja": "僕かい？ああ、食事は不要な体なんだ。ただ、君は食事を抜くべきではないね。活力の源は必要だよ。",
+    "en": "Me? Ah, this body doesn't need meals. You shouldn't skip them, though. You need a source of energy."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/noon/1/t",
+    "ja": "昼食に誘ってくれるのかいや嬉しいと思う、死者になって久しいが食事に支障はないエスコートしてくれるんだろ。",
+    "en": "You're asking me to lunch? Why, I'm delighted. I've been dead quite some time, but I can still eat. You'll escort me, won't you?"
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/touch/0/t",
+    "ja": "僕は知識欲の権下だからね。オシャレについても研鑽を惜しまないのさ。どうだいこのドレスは。僕に似合っているかな。",
+    "en": "I'm the very embodiment of a thirst for knowledge, so I spare no effort studying fashion, either. Well? Do you think this dress suits me?"
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/touch/1/t",
+    "ja": "いつもの服装に比べて少し大胆なデザインにしてみたんだけど。君が見とれてくれるなら、これに勝る喜びはないさ。",
+    "en": "I went for a bolder design than my usual clothes. Nothing would please me more than to leave you staring."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/touch/2/t",
+    "ja": "真っ白な装いでも、腹黒さは隠しようがないな、とか、失礼なことを考えているんじゃないだろうね。さすがに傷ついてしまうよ。",
+    "en": "You're not thinking anything rude like, \"Even dressed all in white, she can't hide that black heart of hers,\" are you? That really would hurt my feelings."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/touch/3/t",
+    "ja": "僕は君の存在を好ましく思っている。少し恥ずかしいな。",
+    "en": "I find your existence rather pleasing. How embarrassing to say that aloud."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/touch/4/t",
+    "ja": "やはり君は不思議な人物だ。こうして普通に僕の前に立てているのがその証拠だよ。",
+    "en": "You really are a curious person. The proof is that you're standing before me so casually."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/touch/5/t",
+    "ja": "さあ、何でも聞こうじゃないか。君が何を思い、何を考え、何を話してくれるのか。僕はとてもそれに興味があるな。",
+    "en": "Go on, I'll hear anything you have to say. What you feel, what you think, what you'll tell me. I'm very interested in all of it."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/touch/6/t",
+    "ja": "セクメトのことかい？そうだね。たぶん僕を含めた他の魔女5人が結託しても、彼女には勝てないんじゃないかな。",
+    "en": "Sekhmet, is it? Hmm. I doubt even the five other witches, myself included, could win against her if we joined forces."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/touch/7/t",
+    "ja": "僕は神竜ボルカニカの力で墓所へ封じられた。理由はそう。君も知っている嫉妬の魔女への抑止力だ。",
+    "en": "The Divine Dragon Volcanica used his power to seal me in my tomb. The reason, yes. I was to be a deterrent against the Witch of Envy you know so well."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_summer01/valentine/0/t",
+    "ja": "このチョコは僕のほんの気持ちだよ。どういう意味かって？それを乙女に言わせるのはちょっと酷じゃないかな。",
+    "en": "This chocolate is a small token of my feelings. What kind of feelings? Isn't it a little cruel to ask a maiden to say?"
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/birthday/0/t",
+    "ja": "死後に祝われる誕生日、というのは、いささか皮肉なものだが、嬉しいよ。生前は生まれたことを呪われさえしたから。フフ、冗談だよ、冗談。",
+    "en": "Celebrating my birthday after my death is a little ironic, but I'm glad. In life, people even cursed me for being born. Hehe, I'm joking. Only joking."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/christmas/0/t",
+    "ja": "おや？僕に贈り物かい？君の故郷の風習は知っていたが、少しばかり照れるな。",
+    "en": "Oh? A present for me? I knew the customs of your homeland, but I still find this a little embarrassing."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/idle/0/t",
+    "ja": "僕を放置…いや、観察してるのかな？僕の見てくれも悪くはないだろ？望むまま見つめ続けるといいよ。",
+    "en": "Leaving me here all alone… No, are you observing me? I'm not unpleasant to look at, am I? Gaze all you like."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/idle/1/t",
+    "ja": "見つめ続けていいとは言ったけど、実際にそうされるとなんだね。照れるどころの話じゃないな。新たな知見を得たよ。",
+    "en": "I said you could keep looking at me. Now that you're actually doing it, though… Embarrassment doesn't begin to describe it. I've learned something new."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/idle/2/t",
+    "ja": "え？放置？嘘でしょ？そんなはずがないよ。だって僕、強欲の魔女なんだよ。",
+    "en": "Huh? Ignoring me? You can't be serious. That can't be. I'm the Witch of Greed."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/morning/0/t",
+    "ja": "今日は君がどんな一日を僕に見せてくれるのかと思うと、胸がときめくよ。",
+    "en": "My heart flutters at the thought of what sort of day you'll show me today."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/morning/1/t",
+    "ja": "今日も退屈させないでくれるんだろ？今や僕は君にくびったけでね。少々恥ずかしいな。",
+    "en": "You won't let me get bored today, will you? I'm quite taken with you by now. It's a little embarrassing."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/newyear/0/t",
+    "ja": "今年も君と共に過ごせることを望んでいるよ。少し恥ずかしいな。",
+    "en": "I hope I can spend this year with you as well. I feel a little shy saying it."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/night/0/t",
+    "ja": "遅くまで殊勝な心がけだね。その飽くなき情熱、それこそが強欲というものだよ。",
+    "en": "So conscientious, staying up so late. That insatiable passion of yours is precisely what I call greed."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/night/1/t",
+    "ja": "魔女のお茶会から帰るなら、最後に対価をいただこうか。ふふ、何をもらうか悩みがいがあるよ。",
+    "en": "If you're leaving the Witch's tea party, shall I collect my price before you go? Hehe, it's worth giving some thought to what I should ask for."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/noon/0/t",
+    "ja": "僕かい？ああ、食事は不要な体なんだ。ただ、君は食事を抜くべきではないね。活力の源は必要だよ。",
+    "en": "Me? Ah, this body doesn't need meals. You shouldn't skip them, though. You need a source of energy."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/noon/1/t",
+    "ja": "昼食に誘ってくれるのかいや嬉しいと思う、死者になって久しいが食事に支障はないエスコートしてくれるんだろ。",
+    "en": "You're asking me to lunch? Why, I'm delighted. I've been dead quite some time, but I can still eat. You'll escort me, won't you?"
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/touch/0/t",
+    "ja": "乙女の勝負の日、なんだろ？今日はオシャレにも気を使ってみたんだ。いつもより少しは華やかな装いになっているはずさ。",
+    "en": "This is a maiden's day to give it her all, isn't it? I gave some thought to how I dressed today. It should be a little more striking than usual."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/touch/1/t",
+    "ja": "ギリチョコでも3倍返しが相場なら、本命ではどれほどのものを期待できるんだろうね。胸の高鳴りを抑えるのに苦労するよ。",
+    "en": "If threefold is usual for a token chocolate, what can I expect when the chocolate's from the heart? I'm having trouble keeping my heart from racing."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/touch/2/t",
+    "ja": "お茶が体液なら、チョコは何かって？それを僕の口から聞きたいなんて、君の勇敢さには驚かされるよ。",
+    "en": "If the tea was my bodily fluid, what's the chocolate made of? I'm astonished you're brave enough to ask me to say it out loud."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/touch/3/t",
+    "ja": "僕は君の存在を好ましく思っている。少し恥ずかしいな。",
+    "en": "I find your existence rather pleasing. How embarrassing to say that aloud."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/touch/4/t",
+    "ja": "やはり君は不思議な人物だ。こうして普通に僕の前に立てているのがその証拠だよ。",
+    "en": "You really are a curious person. The proof is that you're standing before me so casually."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/touch/5/t",
+    "ja": "さあ、何でも聞こうじゃないか。君が何を思い、何を考え、何を話してくれるのか。僕はとてもそれに興味があるな。",
+    "en": "Go on, I'll hear anything you have to say. What you feel, what you think, what you'll tell me. I'm very interested in all of it."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/touch/6/t",
+    "ja": "セクメトのことかい？そうだね。たぶん僕を含めた他の魔女5人が結託しても、彼女には勝てないんじゃないかな。",
+    "en": "Sekhmet, is it? Hmm. I doubt even the five other witches, myself included, could win against her if we joined forces."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/touch/7/t",
+    "ja": "僕は神竜ボルカニカの力で墓所へ封じられた。理由はそう。君も知っている嫉妬の魔女への抑止力だ。",
+    "en": "The Divine Dragon Volcanica used his power to seal me in my tomb. The reason, yes. I was to be a deterrent against the Witch of Envy you know so well."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_valentine01/valentine/0/t",
+    "ja": "このチョコは僕のほんの気持ちだよ。どういう意味かって？それを乙女に言わせるのはちょっと酷じゃないかな。",
+    "en": "This chocolate is a small token of my feelings. What kind of feelings? Isn't it a little cruel to ask a maiden to say?"
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/birthday/0/t",
+    "ja": "死後に祝われる誕生日、というのは、いささか皮肉なものだが、嬉しいよ。生前は生まれたことを呪われさえしたから。フフ、冗談だよ、冗談。",
+    "en": "Celebrating my birthday after my death is a little ironic, but I'm glad. In life, people even cursed me for being born. Hehe, I'm joking. Only joking."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/christmas/0/t",
+    "ja": "おや？僕に贈り物かい？君の故郷の風習は知っていたが、少しばかり照れるな。",
+    "en": "Oh? A present for me? I knew the customs of your homeland, but I still find this a little embarrassing."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/idle/0/t",
+    "ja": "僕を放置…いや、観察してるのかな？僕の見てくれも悪くはないだろ？望むまま見つめ続けるといいよ。",
+    "en": "Leaving me here all alone… No, are you observing me? I'm not unpleasant to look at, am I? Gaze all you like."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/idle/1/t",
+    "ja": "見つめ続けていいとは言ったけど、実際にそうされるとなんだね。照れるどころの話じゃないな。新たな知見を得たよ。",
+    "en": "I said you could keep looking at me. Now that you're actually doing it, though… Embarrassment doesn't begin to describe it. I've learned something new."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/idle/2/t",
+    "ja": "え？放置？嘘でしょ？そんなはずがないよ。だって僕、強欲の魔女なんだよ。",
+    "en": "Huh? Ignoring me? You can't be serious. That can't be. I'm the Witch of Greed."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/morning/0/t",
+    "ja": "今日は君がどんな一日を僕に見せてくれるのかと思うと、胸がときめくよ。",
+    "en": "My heart flutters at the thought of what sort of day you'll show me today."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/morning/1/t",
+    "ja": "今日も退屈させないでくれるんだろ？今や僕は君にくびったけでね。少々恥ずかしいな。",
+    "en": "You won't let me get bored today, will you? I'm quite taken with you by now. It's a little embarrassing."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/newyear/0/t",
+    "ja": "今年も君と共に過ごせることを望んでいるよ。少し恥ずかしいな。",
+    "en": "I hope I can spend this year with you as well. I feel a little shy saying it."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/night/0/t",
+    "ja": "遅くまで殊勝な心がけだね。その飽くなき情熱、それこそが強欲というものだよ。",
+    "en": "So conscientious, staying up so late. That insatiable passion of yours is precisely what I call greed."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/night/1/t",
+    "ja": "魔女のお茶会から帰るなら、最後に対価をいただこうか。ふふ、何をもらうか悩みがいがあるよ。",
+    "en": "If you're leaving the Witch's tea party, shall I collect my price before you go? Hehe, it's worth giving some thought to what I should ask for."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/noon/0/t",
+    "ja": "僕かい？ああ、食事は不要な体なんだ。ただ、君は食事を抜くべきではないね。活力の源は必要だよ。",
+    "en": "Me? Ah, this body doesn't need meals. You shouldn't skip them, though. You need a source of energy."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/noon/1/t",
+    "ja": "昼食に誘ってくれるのかいや嬉しいと思う、死者になって久しいが食事に支障はないエスコートしてくれるんだろ。",
+    "en": "You're asking me to lunch? Why, I'm delighted. I've been dead quite some time, but I can still eat. You'll escort me, won't you?"
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/touch/0/t",
+    "ja": "君の記憶から再現した聖夜の服装だけど、これは正装なのかな？それとも君の美的こだわりなのかい？",
+    "en": "I recreated this Christmas Eve outfit from your memories. Is it formal attire, or merely an example of your particular taste?"
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/touch/1/t",
+    "ja": "昨日の自分は、今日の自分より絶対に無知だ。このような祭事があると知って、今日も僕は一つ満たされたよ。",
+    "en": "The person I was yesterday was certainly more ignorant than the one I am today. Learning people hold a celebration like this has satisfied one more curiosity."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/touch/2/t",
+    "ja": "せっかくの宴だ。僕も飲み物ぐらいは用意しようじゃないか。また僕の体液なんじゃないかって？それはどうかな？",
+    "en": "Since we're having a feast, I can at least prepare the drinks. Are they made of my bodily fluid again? I wonder."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/touch/3/t",
+    "ja": "僕は君の存在を好ましく思っている。少し恥ずかしいな。",
+    "en": "I find your existence rather pleasing. How embarrassing to say that aloud."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/touch/4/t",
+    "ja": "やはり君は不思議な人物だ。こうして普通に僕の前に立てているのがその証拠だよ。",
+    "en": "You really are a curious person. The proof is that you're standing before me so casually."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/touch/5/t",
+    "ja": "さあ、何でも聞こうじゃないか。君が何を思い、何を考え、何を話してくれるのか。僕はとてもそれに興味があるな。",
+    "en": "Go on, I'll hear anything you have to say. What you feel, what you think, what you'll tell me. I'm very interested in all of it."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/touch/6/t",
+    "ja": "セクメトのことかい？そうだね。たぶん僕を含めた他の魔女5人が結託しても、彼女には勝てないんじゃないかな。",
+    "en": "Sekhmet, is it? Hmm. I doubt even the five other witches, myself included, could win against her if we joined forces."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/touch/7/t",
+    "ja": "僕は神竜ボルカニカの力で墓所へ封じられた。理由はそう。君も知っている嫉妬の魔女への抑止力だ。",
+    "en": "The Divine Dragon Volcanica used his power to seal me in my tomb. The reason, yes. I was to be a deterrent against the Witch of Envy you know so well."
+  },
+  {
+    "id": "data/home_voices.json/models/echidna_xmas01/valentine/0/t",
+    "ja": "このチョコは僕のほんの気持ちだよ。どういう意味かって？それを乙女に言わせるのはちょっと酷じゃないかな。",
+    "en": "This chocolate is a small token of my feelings. What kind of feelings? Isn't it a little cruel to ask a maiden to say?"
+  }
+]

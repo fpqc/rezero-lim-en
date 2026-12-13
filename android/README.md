@@ -1,0 +1,81 @@
+# Re:ZERO LIM Archive for Android
+
+This build uses the existing PixiJS player inside Android System WebView. The
+APK includes the engine, English text and supplemental captions. Japanese
+runtime data and optional HD media stay outside the APK. No PC server, ADB
+connection, sign-in or shared storage permission is needed to play.
+
+## First launch
+
+Extract only `ReZERO-LIM-Archive.apk` from the full ZIP or use the standalone APK.
+Open **Re:ZERO Archive** on the launcher and choose one source.
+
+Use **Settings → General → Text language → 日本語** to switch to the original text.
+Choose **設定 → 基本 → テキスト言語 → English** to switch back. During a story,
+the game saves your place and returns home. Movie subtitles have their own setting.
+
+- **Download original assets** retrieves the two pinned Japanese v1.2 volumes
+  from the upstream GitHub release. Use Wi-Fi. The transfer is 3.05 GB. Allow
+  7.1 GB free during setup and about 3.9 GB after extraction. Retry resumes a
+  partial transfer if the host supports it. Both SHA-256 checks must pass.
+- **Choose local archive** opens Android's file picker. Select the intact
+  `Rezelos-v1.2-Full.zip` (5.13 GB). It includes the Japanese runtime and all
+  153 HD movie clips with their cue index. Allow at least 5.7 GB free beyond
+  the archive. For a copy stored on the phone, plan for 11 GB free before
+  transferring it. Use a filesystem capable of files larger than 4 GB.
+
+Leave the app open during setup. The installer checks each asset against the
+APK's inventory, then publishes complete packs in private storage. After a
+successful offline install, choose **Keep archive** for troubleshooting or
+**Delete archive** to remove the selected file from its original location.
+Back and dismissal keep it. A read-only provider can refuse deletion.
+Never send the signing directory.
+
+If HD is absent, open **Settings → Additional Options → HD movie pack**.
+The full ZIP can add HD later. The separate internet download is disabled
+until there is a host. Original movies continue to work. The main game uses
+the portrait story frame, with native landscape rotation for Automatic movies.
+Settings and saves are local. Install an update over the existing app to keep
+them. Uninstalling or clearing app data removes the installation and saves.
+
+## Build from the repository root on Windows
+
+Requires a restored checkout, both cached Japanese v1.2 volumes, generated
+HD movies and English packs, Node, Python 3.10+, 7-Zip, and JDK 24. Set
+`JAVA_HOME` to the JDK directory if it is outside the default location.
+Keep Android System WebView current. The minimum SDK is 28 and the target is
+36. Android SDK tools and dependencies are staged locally.
+
+```powershell
+python -X utf8 android/setup.py
+python -X utf8 android/pack.py
+python -X utf8 android/build.py
+python -X utf8 android/share.py
+```
+
+For ongoing text and layout work after initial setup, run this from the root.
+
+```powershell
+python -X utf8 android/build.py --preview --reuse-dex
+```
+
+This refreshes the English packs and viewer using the desktop build command.
+It recompiles Android classes when native sources or dependencies change.
+Use the preview APK with an existing installation or the existing offline ZIP.
+To test the whole distribution, follow with `python -X utf8 android/share.py --preview`.
+Both preview commands write to `.release/android/preview/`. Omit `--preview`
+on both commands when preparing the final files in `.release/mobile/`.
+
+The packer uses the original
+7-Zip inventory, checks file CRCs and writes SHA-256 inventories for the APK.
+Run it again if the runtime media changes. The optional `--base-only` switch on pack.py
+also makes a ZIP without HD. The release key and its password are stored
+under `.release/android/signing/`. Back up that directory privately before
+cleaning the build cache. Updates need this same key and a higher versionCode.
+
+The remote HD endpoint is `HD_URL` in `android/src/MainActivity.java`.
+Keep it empty until a compatible HTTPS ZIP is available. That ZIP must have
+`movie-hd/` at the root and match the bundled HD inventory. With an existing
+base install the importer accepts the HD-only archive or the full ZIP.
+The APK opens only local viewer resources. Android's native installer handles
+all network transfers. Development and desktop browser modes are unchanged.

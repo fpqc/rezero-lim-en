@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ui/text.json/bp_recovery_arena_stamina",
+    "ja": "アリーナ対戦権",
+    "en": "Arena Entry"
+  },
+  {
+    "id": "ui/text.json/bp_recovery_bp_shortage_desc",
+    "ja": "魔法石を{1}個消費して\n{0}を追加しますか？",
+    "en": "Spend {1} Magic Stones to add {0}?"
+  },
+  {
+    "id": "ui/text.json/bp_recovery_bp_shortage_title",
+    "ja": "{0}購入",
+    "en": "Buy {0}"
+  },
+  {
+    "id": "ui/text.json/bp_recovery_buy_count",
+    "ja": "購入回数",
+    "en": "Purchases"
+  },
+  {
+    "id": "ui/text.json/bp_recovery_cp_shortage",
+    "ja": "魔法石が不足しています",
+    "en": "Not enough Magic Stones."
+  },
+  {
+    "id": "ui/text.json/bp_recovery_get_bp_title",
+    "ja": "{0}獲得数",
+    "en": "{0} Gained"
+  },
+  {
+    "id": "ui/text.json/bp_recovery_grand_arena_stamina",
+    "ja": "グランドアリーナ対戦権",
+    "en": "Grand Arena Entry"
+  },
+  {
+    "id": "ui/text.json/bp_recovery_induction",
+    "ja": "{0}時のその他の事項については\nMENU内の「特商法補足事項」をご確認ください",
+    "en": "For other terms applicable to {0}, see Supplementary Commerce Terms in the menu."
+  },
+  {
+    "id": "ui/text.json/bp_recovery_purchase_btn",
+    "ja": "購入する",
+    "en": "Buy"
+  },
+  {
+    "id": "ui/text.json/bp_recovery_recover_btn",
+    "ja": "購入する",
+    "en": "Buy"
+  },
+  {
+    "id": "ui/text.json/bp_recovery_recovered_title",
+    "ja": "{0}を回復しました",
+    "en": "{0} restored"
+  },
+  {
+    "id": "ui/text.json/bp_recovery_stamina",
+    "ja": "スタミナ",
+    "en": "Stamina"
+  },
+  {
+    "id": "ui/text.json/bp_recovery_use_cp_title",
+    "ja": "消費数",
+    "en": "Cost"
+  },
+  {
+    "id": "ui/text.json/bp_recovery_users_cp_title",
+    "ja": "所持数",
+    "en": "Owned"
+  }
+]

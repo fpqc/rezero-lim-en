@@ -1,0 +1,567 @@
+[
+  {
+    "id": "section/1042/line/1/msg_text",
+    "ja": "――エルザがすでに貧民街にいることに恐怖\nしつつも、どうにかフェルトの住処へとたど\nり着くスバル。",
+    "en": "Knowing Elsa is already in the slums terrifies Subaru, but he manages to reach Felt’s place."
+  },
+  {
+    "id": "section/1042/line/10/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/10/msg_text",
+    "ja": "聞いてくれ、損はさせない。\nお前が持ってる徽章を譲ってくれ。\nこの場で、買い取り交渉といこう",
+    "en": "Just hear me out. It’ll be worth your while. I want the insignia you’re holding. Let’s work out a price right here."
+  },
+  {
+    "id": "section/1042/line/11/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/11/msg_text",
+    "ja": "依頼人の姉さんとアンタは別口だよな。\n商売敵か何かか？",
+    "en": "You and the lady who hired me are two separate deals, right? You rivals or something?"
+  },
+  {
+    "id": "section/1042/line/11/option/0/msg_quote",
+    "ja": "商売敵っていうか、親の仇のような相手\nというかむしろ俺の仇みたいな感じ？",
+    "en": "Rival’s not quite it. More like someone who killed my folks. Or, uh, someone who killed ME, I guess?"
+  },
+  {
+    "id": "section/1042/line/11/option/0/msg_quote_subject",
+    "ja": "全員の敵",
+    "en": "Call her an enemy"
+  },
+  {
+    "id": "section/1042/line/11/option/1/msg_quote",
+    "ja": "どっちかっていうと、二度と会わずに\n済ませたいんだ。むしろ関わりたくない",
+    "en": "Put it this way, I’d be happy never to see her again. Or have anything to do with her, period."
+  },
+  {
+    "id": "section/1042/line/11/option/1/msg_quote_subject",
+    "ja": "一種の災害",
+    "en": "Call her a walking disaster"
+  },
+  {
+    "id": "section/1042/line/12/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/12/msg_text",
+    "ja": "よくわかんねーけど、私怨か？\n面倒事は御免だぜ？",
+    "en": "I don’t get it, but is this some grudge of yours? I don’t want any trouble."
+  },
+  {
+    "id": "section/1042/line/13/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/13/msg_text",
+    "ja": "俺だって御免だ。\nとにかく、日が暮れる前に\n取引を済ませたい",
+    "en": "Neither do I. I just want to make the deal before the sun goes down."
+  },
+  {
+    "id": "section/1042/line/130/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/130/msg_text",
+    "ja": "あんな奴らと一緒にすんな",
+    "en": "Don’t lump me in with those people."
+  },
+  {
+    "id": "section/1042/line/131/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/131/msg_text",
+    "ja": "聖金貨二十枚以上？　これが？\n正直、その話だけじゃ信じらんねーよ",
+    "en": "At least twenty holy gold coins? For this? Honestly, I can’t take your word for it."
+  },
+  {
+    "id": "section/1042/line/132/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/132/msg_text",
+    "ja": "なんだか、兄ちゃんがアタシの依頼人から\nなんかされたみてーな言い草だな。\nアタシも面倒事は御免だぜ？",
+    "en": "You make it sound like my client did something to you. I don’t want any trouble either, big bro."
+  },
+  {
+    "id": "section/1042/line/133/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/133/msg_text",
+    "ja": "おい、\nなんで兄ちゃんが徽章のこと知ってんだよ",
+    "en": "Hey, how do you know about the insignia, anyway?"
+  },
+  {
+    "id": "section/1042/line/14/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/14/msg_text",
+    "ja": "ずいぶん焦ってんな……。\nまぁ、いいさ。\nで？　兄ちゃんはいくら出すんだ？",
+    "en": "You sure are in a hurry… Fine. So, how much are you offering, big bro?"
+  },
+  {
+    "id": "section/1042/line/14/option/0/msg_quote",
+    "ja": "俺が出すのは金じゃねぇ。\n聞いて驚け、見てはしゃげ、\nこれが巷で大流行の『ミーティア』だ！",
+    "en": "I’m not offering cash. Prepare to be amazed! Behold the metia that’s all the rage in town!"
+  },
+  {
+    "id": "section/1042/line/14/option/0/msg_quote_subject",
+    "ja": "インパクトで",
+    "en": "Make a show of it"
+  },
+  {
+    "id": "section/1042/line/14/option/1/msg_quote",
+    "ja": "俺は、こいつだ！\nなんと聖金貨二十枚以上の値打ちものだぜ！",
+    "en": "I’m offering this! It’s worth at least twenty holy gold coins, would you believe it?!"
+  },
+  {
+    "id": "section/1042/line/14/option/1/msg_quote_subject",
+    "ja": "評価額で",
+    "en": "Quote its value"
+  },
+  {
+    "id": "section/1042/line/15/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/15/msg_text",
+    "ja": "『ミーティア』ぁ？\n初めて見るけど、これすげーのかよ？",
+    "en": "A metia? Never seen one before. Is it really that amazing?"
+  },
+  {
+    "id": "section/1042/line/16/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/16/msg_text",
+    "ja": "貧民街の奥にある盗品蔵。\nそこにいるロム爺って偏屈爺さんに\n鑑定してもらうのが公平だぜ",
+    "en": "There’s a loot house deep in the slums. A cranky old guy called Old Man Rom runs it. It’s only fair to have him appraise it."
+  },
+  {
+    "id": "section/1042/line/17/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/17/msg_text",
+    "ja": "い、いや、盗品蔵はちょっと……",
+    "en": "N-no, the loot house is kind of a problem…"
+  },
+  {
+    "id": "section/1042/line/18/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/18/msg_text",
+    "ja": "なんだ？\n盗品蔵にいけない理由でもあんのかよ？",
+    "en": "What, you got a reason you can’t go there?"
+  },
+  {
+    "id": "section/1042/line/19/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/19/msg_text",
+    "ja": "まさか、\nそいつを鑑定させたくねーとかか？",
+    "en": "Don’t tell me you don’t want it appraised."
+  },
+  {
+    "id": "section/1042/line/2/msg_text",
+    "ja": "――フェルトの住処・夕刻",
+    "en": "Felt’s Place — Dusk"
+  },
+  {
+    "id": "section/1042/line/20/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/20/msg_text",
+    "ja": "ばっ！　そうじゃねぇよ！\n……しょうがねぇな",
+    "en": "Idiot! That’s not it. …Guess there’s no getting around it."
+  },
+  {
+    "id": "section/1042/line/21/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/21/msg_text",
+    "ja": "よーし、わかった。いこう。\nすぐいこう。パッといこう。\nちゃちゃっといこう！",
+    "en": "All right, fine. Let’s go. Right away. Quick as we can. Chop-chop!"
+  },
+  {
+    "id": "section/1042/line/22/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/22/msg_text",
+    "ja": "ただし、ちょっと見てもらって、\nスパッと終わらせてバシッと出るからな！",
+    "en": "But we’re gonna get it looked at, wrap this up lickety-split, and get right out of there!"
+  },
+  {
+    "id": "section/1042/line/23/msg_text",
+    "ja": "――貧民街・夕刻",
+    "en": "The Slums — Dusk"
+  },
+  {
+    "id": "section/1042/line/24/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/24/msg_text",
+    "ja": "兄ちゃん、なんでそんな焦ってんだよ。\n汗ダラダラだぜ、強く生きろよ",
+    "en": "What’s got you so worked up, big bro? You’re dripping sweat. Stay strong."
+  },
+  {
+    "id": "section/1042/line/24/option/0/msg_quote",
+    "ja": "ほっとけ。ロム爺のところまで、\nとにかく寄り道とか遠回りとかすんなよ？",
+    "en": "Leave me alone. Just don’t take any detours or go the long way to Old Man Rom’s, okay?"
+  },
+  {
+    "id": "section/1042/line/24/option/0/msg_quote_subject",
+    "ja": "前半に答える",
+    "en": "Answer her question"
+  },
+  {
+    "id": "section/1042/line/24/option/1/msg_quote",
+    "ja": "貧民街だとみんなそれ言うんだけど\nなんかスローガンなの！？",
+    "en": "Everyone in the slums says that. Is it the local motto or something?!"
+  },
+  {
+    "id": "section/1042/line/24/option/1/msg_quote_subject",
+    "ja": "後半を気にする",
+    "en": "Ask about the saying"
+  },
+  {
+    "id": "section/1042/line/25/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/25/msg_text",
+    "ja": "わーったわーった。\n――何かあったらロム爺に丸投げだな",
+    "en": "Yeah, yeah, I got it. If anything comes up, I’m dumping it all on Old Man Rom."
+  },
+  {
+    "id": "section/1042/line/26/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/26/msg_text",
+    "ja": "潔い他力本願だな……。\nしかし、結局、盗品蔵か……",
+    "en": "You don’t even try to hide that you’re leaving it to him… Still, the loot house after all, huh…"
+  },
+  {
+    "id": "section/1042/line/27/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/27/msg_text",
+    "ja": "兄ちゃんも下ばっか向いて\n歩いてんじゃねーよ。\nしみったれた性根が伝染るぜ？",
+    "en": "Keep your eyes off the ground when you walk, big bro. The miserable attitude around here’s contagious."
+  },
+  {
+    "id": "section/1042/line/28/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/28/msg_text",
+    "ja": "しみったれた、って",
+    "en": "Miserable attitude…?"
+  },
+  {
+    "id": "section/1042/line/29/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/29/msg_text",
+    "ja": "決まってんだろ、ここに住んでやがる、\n人生の負け犬共のことだよ",
+    "en": "What else? The losers who live around here and have already given up on life."
+  },
+  {
+    "id": "section/1042/line/3/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/3/msg_text",
+    "ja": "これ……人の住処か？\nこんなとこに住んでたら、\n盗みで生計を立てたくもなるか……可哀想に",
+    "en": "Someone… lives in this? Live somewhere like this and of course you’d think about stealing to get by… Poor kid."
+  },
+  {
+    "id": "section/1042/line/30/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/30/msg_text",
+    "ja": "いくら何でも言いすぎだろ",
+    "en": "Come on, that’s a little harsh."
+  },
+  {
+    "id": "section/1042/line/31/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/31/msg_text",
+    "ja": "アタシはここにいるヤツらとは違う。\nこんな路地裏で一生を終わらせる気なんて\nさらさらねーんだ",
+    "en": "I’m different from the rest of them. No way I’m spending my whole life in these back alleys."
+  },
+  {
+    "id": "section/1042/line/32/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/32/msg_text",
+    "ja": "……それで？\n徽章を売って手に入る金で、\nお前のその夢は叶いそうなのかよ",
+    "en": "…And? Will the money you get for the insignia make that dream happen?"
+  },
+  {
+    "id": "section/1042/line/33/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/33/msg_text",
+    "ja": "……目標に近付くのは間違いねーよ。\nアタシ一人なら、無理すりゃ\nやってけねーこともねーだろーけど",
+    "en": "…It’ll get me closer, that’s for sure. If it was just me, I could probably scrape by if I pushed it…"
+  },
+  {
+    "id": "section/1042/line/34/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/34/msg_text",
+    "ja": "一人、なら？",
+    "en": "If it was just… you?"
+  },
+  {
+    "id": "section/1042/line/35/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/35/msg_text",
+    "ja": "……ちっ。\n何でもねーよ",
+    "en": "…Tch. Forget it."
+  },
+  {
+    "id": "section/1042/line/36/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/36/msg_text",
+    "ja": "（ひょっとして、ロム爺の……）",
+    "en": "(Could she be thinking about Old Man Rom…?)"
+  },
+  {
+    "id": "section/1042/line/37/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/37/msg_text",
+    "ja": "――――。",
+    "en": "……"
+  },
+  {
+    "id": "section/1042/line/38/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/38/msg_text",
+    "ja": "んだよ、そのにやけ面！\n腹立つな、オイ！",
+    "en": "What’s with that stupid grin?! You’re getting on my nerves!"
+  },
+  {
+    "id": "section/1042/line/39/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/39/msg_text",
+    "ja": "気にすんな。先を急ごうぜ",
+    "en": "Don’t mind me. Let’s get moving."
+  },
+  {
+    "id": "section/1042/line/4/msg_character",
+    "ja": "???",
+    "en": "???"
+  },
+  {
+    "id": "section/1042/line/4/msg_text",
+    "ja": "オイ、テメー\n人ん家覗き込んだ挙句\n勝手に哀れんでんじゃねーよ",
+    "en": "Oi, you. Don’t go peeking into somebody’s house and feeling sorry for them without asking."
+  },
+  {
+    "id": "section/1042/line/40/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/40/msg_text",
+    "ja": "ちょ、頭撫でんな！\nなんだよ、やめろっつの！",
+    "en": "Hey, quit patting my head! What the hell? I said stop!"
+  },
+  {
+    "id": "section/1042/line/41/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/41/msg_text",
+    "ja": "うまくやらなきゃいけねぇよな。\n俺にしか、できないことだ……",
+    "en": "I’ve gotta get this right. It’s something only I can do…"
+  },
+  {
+    "id": "section/1042/line/42/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/42/msg_text",
+    "ja": "わけわかんねーこと言って\n浸ってんじゃねーよ！　噛むぞ！",
+    "en": "Quit getting lost in your own gobbledygook! I’ll bite you!"
+  },
+  {
+    "id": "section/1042/line/43/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/43/msg_text",
+    "ja": "あの子のためだけじゃない。\n待ち受ける運命を、俺が変えてやる。\nそのために俺は――",
+    "en": "It isn’t just for her sake. I’m going to change the fate that’s waiting for us. And to do that, I’ll—"
+  },
+  {
+    "id": "section/1042/line/44/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/44/msg_text",
+    "ja": "いいかげんにしろっつーの！！",
+    "en": "I said knock it off already!!"
+  },
+  {
+    "id": "section/1042/line/45/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/45/msg_text",
+    "ja": "ぎゃあーーっ！！",
+    "en": "Aaaaaah!!"
+  },
+  {
+    "id": "section/1042/line/5/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/5/msg_text",
+    "ja": "残念だが、アタシの家にゃ\n盗むもんなんかねーぞ。とっととうせろ！",
+    "en": "You’re outta luck. I don’t have anything worth stealing. Get lost!"
+  },
+  {
+    "id": "section/1042/line/6/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1042/line/6/msg_text",
+    "ja": "待て待て待て！\n違う！　そうじゃない！\n話を聞いてくれ、フェルト！",
+    "en": "Wait, wait, wait! No! That’s not why I’m here! Hear me out, Felt!"
+  },
+  {
+    "id": "section/1042/line/7/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/7/msg_text",
+    "ja": "うっせー！　問答無用だ！\nとっとと消えろって言ってんだろ！",
+    "en": "Shut up! I don’t wanna hear it! I said get lost already!"
+  },
+  {
+    "id": "section/1042/line/8/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/8/msg_text",
+    "ja": "大体、なんでアタシの名前知ってんだ？\nアタシに何の用があってきたんだよ",
+    "en": "How the hell do you know my name, anyway? What’d you come here for?"
+  },
+  {
+    "id": "section/1042/line/8/option/0/msg_quote",
+    "ja": "実は折り入って、\nお前と商談がしたいんだ",
+    "en": "Actually, there’s a business deal I want to discuss with you."
+  },
+  {
+    "id": "section/1042/line/8/option/0/msg_quote_subject",
+    "ja": "商談",
+    "en": "Talk business"
+  },
+  {
+    "id": "section/1042/line/8/option/1/msg_quote",
+    "ja": "俺の用件は一つ！\nお前が盗んだ徽章を買い取りたいんだ！",
+    "en": "I’m here for one thing! I wanna buy the insignia you stole!"
+  },
+  {
+    "id": "section/1042/line/8/option/1/msg_quote_subject",
+    "ja": "買い取り",
+    "en": "Offer to buy the insignia"
+  },
+  {
+    "id": "section/1042/line/9/msg_character",
+    "ja": "フェルト",
+    "en": "Felt"
+  },
+  {
+    "id": "section/1042/line/9/msg_text",
+    "ja": "はぁ？　商談ってなんだよ？\n聞く価値のある話なんだろーな？",
+    "en": "Huh? What business deal? This better be worth hearing."
+  },
+  {
+    "id": "section/1042/scene/8/name",
+    "ja": "フェルトの家[♪]",
+    "en": "Felt’s House[♪]"
+  },
+  {
+    "id": "section/1042/scene/8/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

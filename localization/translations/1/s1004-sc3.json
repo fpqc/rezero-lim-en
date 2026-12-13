@@ -1,0 +1,232 @@
+[
+  {
+    "id": "section/1004/line/42/msg_text",
+    "ja": "――自分が『死に戻り』をしていること、自\n分以外の全てが毎回同じ展開をたどることを\n理解したスバル。悲劇を回避しようと……",
+    "en": "Subaru understands that he’s Returning by Death and that everything but his own actions plays out the same each time. Now he tries to avoid the tragedy…"
+  },
+  {
+    "id": "section/1004/line/43/msg_text",
+    "ja": "――王都の裏通り・昼",
+    "en": "Royal Capital, Back Alley — Day"
+  },
+  {
+    "id": "section/1004/line/44/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1004/line/44/msg_text",
+    "ja": "てめえ、何ブツブツ言ってんだぁ？",
+    "en": "The hell are you mumbling about?"
+  },
+  {
+    "id": "section/1004/line/44/option/0/msg_quote",
+    "ja": "違う路地入ってもこれかよ！\nそもそも、路地を避けるのが正解か……",
+    "en": "Even taking a different alley gets me this?! Maybe the trick is to stay out of alleys altogether…"
+  },
+  {
+    "id": "section/1004/line/44/option/0/msg_quote_subject",
+    "ja": "後悔する",
+    "en": "Regret your route"
+  },
+  {
+    "id": "section/1004/line/44/option/1/msg_quote",
+    "ja": "やっぱお前らかよ……\nマジで強制イベントだわ、これ",
+    "en": "Of course it’s you guys… This really is an unskippable event."
+  },
+  {
+    "id": "section/1004/line/44/option/1/msg_quote_subject",
+    "ja": "再認識する",
+    "en": "Recognize the pattern"
+  },
+  {
+    "id": "section/1004/line/45/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1004/line/45/msg_text",
+    "ja": "もう遅えよ。\nここ、通行料がかかるぜえ？",
+    "en": "Too late now. There’s a toll for coming through here, y’know?"
+  },
+  {
+    "id": "section/1004/line/46/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/46/msg_text",
+    "ja": "もういい加減、お前らの顔も\n見飽きたぜ、トン・チン・カン",
+    "en": "I’ve about had my fill of your faces, Ton, Chin, and Kan."
+  },
+  {
+    "id": "section/1004/line/47/msg_character",
+    "ja": "チン",
+    "en": "Chin"
+  },
+  {
+    "id": "section/1004/line/47/msg_text",
+    "ja": "ハッ！　何言ってやがるか知らねえが、\n痛ぇ思いしたくなきゃ、出すもん出しな！",
+    "en": "Ha! Don’t know what you’re on about, but hand it over unless you wanna get hurt!"
+  },
+  {
+    "id": "section/1004/line/47/option/0/msg_quote",
+    "ja": "ご丁寧に、\n台詞のニュアンスまで一緒なのか……",
+    "en": "How thorough. Even the way they say it’s the same…"
+  },
+  {
+    "id": "section/1004/line/47/option/0/msg_quote_subject",
+    "ja": "感心する",
+    "en": "Marvel at the repetition"
+  },
+  {
+    "id": "section/1004/line/47/option/1/msg_quote",
+    "ja": "ここは投げやりに行動しちゃダメだ。\n現に、いっぺん殺されてる……！",
+    "en": "I can’t just wing it here. They’ve already killed me once…!"
+  },
+  {
+    "id": "section/1004/line/47/option/1/msg_quote_subject",
+    "ja": "用心する",
+    "en": "Keep your guard up"
+  },
+  {
+    "id": "section/1004/line/48/msg_character",
+    "ja": "チン",
+    "en": "Chin"
+  },
+  {
+    "id": "section/1004/line/48/msg_text",
+    "ja": "はぁ？　妙なのは格好だけじゃなく、\n頭の中身もかよ",
+    "en": "Huh? It ain’t just your outfit that’s weird. Your head’s all messed up, too."
+  },
+  {
+    "id": "section/1004/line/49/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/49/msg_text",
+    "ja": "こっちも四度目となりゃ学習してんだ。\nてめぇらが前回、\n何にビビってたかも覚えてるぜ！",
+    "en": "Fourth time around, I’ve learned a thing or two. Like what scared the crap outta you last time!"
+  },
+  {
+    "id": "section/1004/line/49/option/0/msg_quote",
+    "ja": "衛兵さああぁぁぁぁーーん！！",
+    "en": "Guaaards! Guaaaards!!"
+  },
+  {
+    "id": "section/1004/line/49/option/0/msg_quote_subject",
+    "ja": "大声を出す",
+    "en": "Shout at the top of your lungs"
+  },
+  {
+    "id": "section/1004/line/49/option/1/msg_quote",
+    "ja": "誰かーっ！　男の人呼んで一っ！",
+    "en": "Somebody! Get a man over here!"
+  },
+  {
+    "id": "section/1004/line/49/option/1/msg_quote_subject",
+    "ja": "女声を出す",
+    "en": "Put on a woman’s voice"
+  },
+  {
+    "id": "section/1004/line/50/msg_character",
+    "ja": "カン",
+    "en": "Kan"
+  },
+  {
+    "id": "section/1004/line/50/msg_text",
+    "ja": "てめ……っ、ふざけんなよ！？\nここで普通、いきなり大声出すか！？",
+    "en": "You little…! What the hell?! Who just starts screaming out of nowhere?!"
+  },
+  {
+    "id": "section/1004/line/51/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/51/msg_text",
+    "ja": "そろそろ助けが……\n……あれ？　失敗？",
+    "en": "Help should be here any second… …Huh? Did that not work?"
+  },
+  {
+    "id": "section/1004/line/52/msg_character",
+    "ja": "トン",
+    "en": "Ton"
+  },
+  {
+    "id": "section/1004/line/52/msg_text",
+    "ja": "驚かせやがって……\nほんの少しばかりだが、\nビビっちまったじゃねえが",
+    "en": "You startled us, dammit… Gave us a little scare, is all."
+  },
+  {
+    "id": "section/1004/line/53/msg_character",
+    "ja": "チン",
+    "en": "Chin"
+  },
+  {
+    "id": "section/1004/line/53/msg_text",
+    "ja": "ほんの少しだけな！",
+    "en": "Just a little one!"
+  },
+  {
+    "id": "section/1004/line/54/msg_character",
+    "ja": "カン",
+    "en": "Kan"
+  },
+  {
+    "id": "section/1004/line/54/msg_text",
+    "ja": "ほんのちょびっとだけだけどな！",
+    "en": "A teeny-tiny little one!"
+  },
+  {
+    "id": "section/1004/line/73/msg_character",
+    "ja": "チン",
+    "en": "Chin"
+  },
+  {
+    "id": "section/1004/line/73/msg_text",
+    "ja": "ざけんなよ、黙れ！",
+    "en": "Quit screwing around and shut up!"
+  },
+  {
+    "id": "section/1004/line/74/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1004/line/74/msg_text",
+    "ja": "やだ、聞こえなーい！\n誠意が足りなくて聞こえなーい！\nお巡りさーんっ！",
+    "en": "Nope, can’t hear you! You don’t sound sincere enough for me to hear you! Guaaaards!"
+  },
+  {
+    "id": "section/1004/line/75/msg_character",
+    "ja": "チン",
+    "en": "Chin"
+  },
+  {
+    "id": "section/1004/line/75/msg_text",
+    "ja": "ぶつくさ言ってるとこ悪ぃが、\nテメエはここでおねんねしてろや！",
+    "en": "Hate to interrupt your mumbling, but it’s time for you to take a nap!"
+  },
+  {
+    "id": "section/1004/line/76/msg_character",
+    "ja": "小柄なチンピラ",
+    "en": "Short Thug"
+  },
+  {
+    "id": "section/1004/line/76/msg_text",
+    "ja": "はあ？\n舐めた面して舐めたこと言ってんなよ",
+    "en": "Huh? Wipe that look off your face and quit running your mouth."
+  },
+  {
+    "id": "section/1004/scene/3/name",
+    "ja": "四度目の正直",
+    "en": "Fourth Time’s the Charm"
+  },
+  {
+    "id": "section/1004/scene/3/route",
+    "ja": "本編",
+    "en": "Main Story"
+  }
+]

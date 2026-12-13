@@ -1,0 +1,522 @@
+[
+  {
+    "id": "data/home_voices.json/models/emilia_2022swimsuit01/touch/0/t",
+    "ja": "水は冷たくて気持ちいいし、風は心地いいし、海水浴ってすごーく素敵ね。せっかくだから一緒に泳ぎましょう。",
+    "en": "The water's cool and the breeze feels good. Swimming at the beach is sooo lovely. Since we're here, let's swim together."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_2022swimsuit01/touch/1/t",
+    "ja": "屋台で食べた大好き焼き、とっても美味しかったわ。お屋敷で再現したいってレムが言ってたから、今から楽しみね。",
+    "en": "Those daisukiyaki we got from the stall were delicious. Rem said she wanted to make them back at the mansion, so I'm already looking forward to it."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_2022swimsuit01/touch/2/t",
+    "ja": "大瀑布にホロウが出るの？う、ううん、へ、平気怖がってなんてないから、ちょっぴり、ちょっぴり苦手なだけ。",
+    "en": "There are Hollows at the Great Waterfall? N-No, I'm fine. I'm not afraid, just a teeny, tiny bit uncomfortable around them."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_2ndidle01/touch/0/t",
+    "ja": "わあ、すごーく盛り上がってる。観客の人たちみんな、私たちのステージを見に来たのよね。なら、私も全力で応えないと。",
+    "en": "Wow, everyone's sooo excited! They all came to see us perform, didn't they? Then I have to give it everything I've got."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_2ndidle01/touch/1/t",
+    "ja": "アイドルが何なのか、まだちゃんとわからないけど、それでも、みんなを笑顔にできたら、それが私の頑張る意味！",
+    "en": "I still don't really know what an idol is, but if I can make everyone smile, that's why I'm going to give it my all!"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_2ndidle01/touch/2/t",
+    "ja": "ベアトリス？ラム？レム？準備はいい？エイ！エイ！オー！エンジンって、これでいいのよね？",
+    "en": "Beatrice? Ram? Rem? Are you ready? Hip, hip, hooray! That's how we do the team huddle, right?"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_bunny01/touch/0/t",
+    "ja": "森で暮らしてたから、船の上で新年を祝うなんて初めて。風が気持ちいいし、波に揺られながらご飯を食べるのも、すごーく新鮮。",
+    "en": "I lived in the forest, so I've never celebrated New Year on a boat before. The breeze feels wonderful, and eating while the waves rock us is sooo new to me."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_bunny01/touch/1/t",
+    "ja": "バルーンアートを作るのってすごーく楽しい！考えてみれば風船って不思議よねこんなに伸び縮みするもの他に思いつかないものビョンビョン。",
+    "en": "Making balloon art is sooo much fun! Come to think of it, balloons are strange. I can't think of anything else that stretches and bounces this much. Boing, boing!"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_bunny01/touch/2/t",
+    "ja": "風船でいろんな形を作るなんて、スバルの故郷では面白いこと考えるのね。いろいろな風船が空に浮かんで、ほんとに素敵。",
+    "en": "Making all sorts of shapes from balloons? People back home have such interesting ideas, Subaru. All those different balloons floating up in the sky are just lovely."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/birthday/0/t",
+    "ja": "こんな場所でも、ううん。だからこそ、みんなからおめでとうってお誕生日をお祝いされるのはすごーく嬉しい。",
+    "en": "Even in a place like this… No, because we're in a place like this, it makes me sooo happy to hear everyone's birthday wishes."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/christmas/0/t",
+    "ja": "スバルが、戦争はクリスマスにはお休みになるって言っていたけど、本当に戦いが止まるなら、それっていいことよね。",
+    "en": "Subaru said wars stop for Christmas. If the fighting really does stop, that's a good thing, isn't it?"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/idle/0/t",
+    "ja": "じっとしてるだけなんて、なんだか逆に疲れてきちゃう。ヴィルヘルムさんは、待つのも仕事だって言ってたけど、みんなすごーく働き者さんなのね。",
+    "en": "Just sitting still is making me tired somehow. Wilhelm said waiting is part of the job, but everyone works sooo hard."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/idle/1/t",
+    "ja": "なんだかそわそわしてるけど、もしかしてお手洗い？もう、誰も覗いたりしないから、ゆっくり行ってきて。",
+    "en": "You're fidgeting. Do you need the restroom? Oh, come on, no one's going to peek. Go ahead and take your time."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/idle/2/t",
+    "ja": "今日はずっと静かだけど、何かあったの？もし怪我や病気なら隠しちゃダメだからね。きちんと手当てしないと危ないんだから。",
+    "en": "You've been quiet today. Did something happen? Don't hide an injury or illness, okay? It could get dangerous if you don't get it treated."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/morning/0/t",
+    "ja": "今、この世界の微精霊の子たちとお話してたのよ。力を貸してくれてありがとうって。",
+    "en": "I was just talking to the lesser spirits in this world, thanking them for lending us their strength."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/morning/1/t",
+    "ja": "朝早くから見回りに行くの？だったら……あなたに、精霊の祝福がありますように張り切りすぎて、無茶しちゃダメだからね。",
+    "en": "You're going out on patrol so early? Then… may the spirits bless you. And don't get so excited that you do something reckless."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/newyear/0/t",
+    "ja": "この一年で学んだことは、たくさんあるわ。でも、私なんてまだまだだもの。今年もすごーく頑張らなくっちゃ！",
+    "en": "I've learned so much this year, but I still have a long way to go. I'll have to work reeeally hard again this year!"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/night/0/t",
+    "ja": "どうしたの？もし寝つけないなら、少しお散歩しましょうか。こっちでも夜の星はすごーく綺麗だもの。",
+    "en": "What's the matter? If you can't get to sleep, shall we go for a little walk? The stars are sooo pretty here, too."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/night/1/t",
+    "ja": "眠れないなら子守唄…の代わりに、ケンキレンカなんてどう？わたし、実はちょっとだけ歌えるのよ。フフッ。",
+    "en": "If you can't sleep, how about a lullaby… or The Sword Devil's Love Song instead? I can actually sing a little of it. Hehe."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/noon/0/t",
+    "ja": "お腹が空いたら力が出ないはずなんだけど、こっちに来てから全然お腹が空かないのよね。どうしてかしら。",
+    "en": "You'd think I'd get weak if I were hungry, but I haven't felt hungry at all since we got here. I wonder why."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/noon/1/t",
+    "ja": "スバルが言っていたキャンプってすごく楽しそう私森で暮らしてたから外で眠るの得意なの獲った獲物の血抜きだってできるんだから。",
+    "en": "That camping Subaru talked about sounds like such fun. I lived in the forest, so I'm good at sleeping out in the open. I can even drain the blood from an animal I've caught."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/touch/0/t",
+    "ja": "ロボスコーチの戦場は、無限写本が作り出した世界なのよね。なのに、土も木も空も本物と区別できないくらい、すごーくそっくり。",
+    "en": "The battlefield in the Lobos Highlands is a world the Dream Codex made, right? Yet the ground and trees and sky look sooo real that I can't tell the difference."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/touch/1/t",
+    "ja": "すごい炎と風で、たくさんの人が……これが本で見た戦争……ううん、本当にあった戦いなのよね。",
+    "en": "All that fire and wind, and so many people… This is the war I read about… No, this battle really happened, didn't it?"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/touch/2/t",
+    "ja": "兵士の人たちがみんなでタバコを吸っていたけど、煙と匂いがすごいのね。目がシパシパしてきちゃう。",
+    "en": "All the soldiers were smoking together, and there was so much smoke and such a smell. It's making my eyes sting."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/touch/3/t",
+    "ja": "シャトランジ盤のやり方、私も覚えてみようかな。みんなが楽しそうなの。横で見ててずるいって思ってたの。",
+    "en": "Maybe I'll learn to play shatranj, too. Everyone looks like they're having fun. It hardly seems fair that I just get to watch."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/touch/4/t",
+    "ja": "危ない場所で、一人で飛び込むようなことしちゃダメよ。ううん、危なくない場所でもダメ。まったく、わんぱくなんだから。",
+    "en": "You can't run into a dangerous place alone. No, you shouldn't do that even if it isn't dangerous. Honestly, you're such a handful."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/touch/5/t",
+    "ja": "私が知らないうちに、すごーく勉強してたの？一人でこっそりなんてずるっこしないで、一緒に勉強しましょうね。",
+    "en": "You've been studying sooo hard without my knowing? It's no fair doing it all in secret. Let's study together."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/touch/6/t",
+    "ja": "亜人戦争のことは本で読んで知ってたけど、私、人と亜人の歴史のこと、もっとちゃんと知らなくちゃって、そう思うの。",
+    "en": "I read about the Demi-Human War in books, but I think I need to know much more about the history between humans and demi-humans."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/touch/7/t",
+    "ja": "王選候補者の一人としてもだけど、そうじゃなくても、私も一人のハーフエルフとして、この戦争のことを知らなくちゃ。そうじゃなきゃ、足元がフラフラしちゃう気がする。",
+    "en": "I need to understand this war as a Royal Selection candidate, and also as a half-elf. Otherwise I feel like I'll lose my footing."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_kenkibanka01/valentine/0/t",
+    "ja": "今日はバレンタインなのね。誰かに思いを伝えるのってすごーく大切だと思うの。こんな場所でもそれは変わらないかなって。",
+    "en": "It's Valentine's Day, isn't it? I think telling people how you feel is sooo important. Even in a place like this."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/birthday/0/t",
+    "ja": "ずっとパックと二人きりだったから、みんなにこうして誕生日をお祝いしてもらえるのがすごーく嬉しいの。ありがとう。",
+    "en": "It used to be just me and Puck, so it makes me sooo happy that everybody's here celebrating my birthday like this. Thank you."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/christmas/0/t",
+    "ja": "世界中の子供たちに、一晩でプレゼントを配っちゃうなんて……サンタさんは、ひょっとして魔法少女なのかしら？",
+    "en": "Handing out gifts to all the children in the world in one night… Do you suppose Santa is a magical girl?"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/idle/0/t",
+    "ja": "なんだか今日は口数が少ないみたいだけど、大丈夫？疲れてるときはちゃんと休まないと。",
+    "en": "You're not saying much today. Are you all right? You have to get proper rest when you're tired."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/idle/1/t",
+    "ja": "黙ってるけど、実はむかっ腹立てたり、メソメソしたりしてない？あ、もしかしたら、邪精霊に幸せを奪われたのかも。",
+    "en": "You're being quiet, but is it because you're cross or feeling tearful? Oh, maybe an evil spirit stole your happiness."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/idle/2/t",
+    "ja": "今日はお休みの日？それなら、レムとお出かけしようかしら。街の神屋さんに行ったべに行く約束をしてたの。",
+    "en": "Is it your day off today? In that case, I might go out with Rem. We promised to go into town for sweets."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/morning/0/t",
+    "ja": "旅をしてると、野宿が当たり前になっちゃうんだけど。昨日は久しぶりにふかふかのお布団だったから、気持ちよく寝られたわ。",
+    "en": "When you travel a lot, you get used to sleeping outside. Last night I had a soft, fluffy bed for the first time in ages, so I slept wonderfully."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/morning/1/t",
+    "ja": "今日は、邪精霊が現れないか見回りながら、キラキラ石を探すつもり。これでも私、どこに行けば落ちているか詳しいんだから！",
+    "en": "Today I'm going to keep a lookout for evil spirits while I search for shiny stones. I know all the best places to look, you know!"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/newyear/0/t",
+    "ja": "今年もみんなの幸せを守るために張り切らなくちゃ邪精霊が新年早々現れてもいいように気を引き締めなくちゃ。",
+    "en": "I have to do my best to protect everyone's happiness again this year. I'll stay alert in case an evil spirit shows up right at the start of the year."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/night/0/t",
+    "ja": "レムが作ってくれるご飯はいつも美味しいんだけど、レムの料理に慣れちゃうと、また旅の食事に戻れるかちょっぴり不安かも。",
+    "en": "Rem's cooking is always delicious, but once I get used to it, I'm a little worried I won't be able to go back to eating what I usually have on the road."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/night/1/t",
+    "ja": "今日は、レムとお泊まり会よ。お友達と眠くなるまでずっとおしゃべりするなんて初めてだから、すごーく楽しみ！",
+    "en": "I'm having a sleepover with Rem today. I've never kept chatting with a friend until we got sleepy before. I'm sooo excited!"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/noon/0/t",
+    "ja": "じゃ、精霊はどこに潜んでいるかわからないから気をつけてね。新聞紙に挟まっていたことだってあるんだから。",
+    "en": "Be careful. You never know where an evil spirit might be hiding. I found one tucked inside a newspaper once."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/noon/1/t",
+    "ja": "少し静かにしてて。今、女精霊の気配を探ってるの。ミョンミョンミョンミョン。",
+    "en": "Be quiet for a moment. I'm sensing for evil spirits. Mmmm, mmmm…"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/touch/0/t",
+    "ja": "私、魔法少女シルバーリリィ。お助け精霊のパックと一緒に旅をしているの。よろしくね。",
+    "en": "I'm Magical Girl Silver Lily. I travel with Puck, my helper spirit. Nice to meet you!"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/touch/1/t",
+    "ja": "邪精霊に幸せを食べられると、みんな喧嘩ばかりになっちゃう。だから魔法少女は、邪精霊と戦って、みんなの幸せと笑顔を取り戻してるのよ。",
+    "en": "When evil spirits eat people's happiness, everyone starts fighting. That's why magical girls fight evil spirits and bring back everyone's happiness and smiles."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/touch/2/t",
+    "ja": "邪精霊が出ないときは、瓦でキラキラ石を拾って街で売ってるの。こっちはこっちで頑張らないと、お腹ペコペコになっちゃう。",
+    "en": "When there aren't any evil spirits around, I pick up shiny stones by the river and sell them in town. If I don't work hard at that, too, I'll go hungry."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/touch/3/t",
+    "ja": "パックが言うには、私以外にも魔法少女はいるみたい。まだ会ったことないんだけど。だから今までずっと一人で戦ってきたの。",
+    "en": "Puck says there are other magical girls. I haven't met them yet, though, so I've been fighting on my own this whole time."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/touch/4/t",
+    "ja": "この街は邪精霊がすごーく多くて、てんやわんやになっちゃいそう。でも、みんなの幸せを守るために頑張らないと！",
+    "en": "There are sooo many evil spirits in this town. I feel like I'll barely be able to keep up. But I have to work hard to protect everyone's happiness!"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/touch/5/t",
+    "ja": "悲しいことが起きないように、みんなの幸せを守るために、私は魔法少女になったの。",
+    "en": "I became a magical girl to protect everyone's happiness and keep sad things from happening."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/touch/6/t",
+    "ja": "お休みの日にレムと遊園地のジェットコースターに乗りに行ったの。ひゅーってなったり、わーってなったり、すごいの。",
+    "en": "Rem and I went to the amusement park on our day off and rode a roller coaster. It went whoosh and we went waaah! It was amazing."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/touch/7/t",
+    "ja": "パックとは、もうすごーく長い付き合いになるの。いつもそばにいてくれて、頼りになる精霊よ。",
+    "en": "Puck and I go sooo far back. He's always there for me. He's a spirit I can really count on."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_magical01/valentine/0/t",
+    "ja": "料理上手のレムにチョコレートの作り方を教えてもらったら、みんながほったまげちゃうような出来よ。食べてみる？",
+    "en": "Rem's such a good cook that when she taught me to make chocolate, it came out well enough to knock everyone's socks off. Want to try some?"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/christmas/0/t",
+    "ja": "クリスマスに雪が降ってると嬉しいの？なら、私と微精霊の子たちの力でみんなに雪を届けてあげる。",
+    "en": "Would it make you happy to have snow on Christmas? Then the lesser spirits and I will bring everyone some snow."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/idle/0/t",
+    "ja": "じーっと見つめて、どうしたの？王様になっても心まで読めたりはしないんだから、ちゃんと言ってみて。",
+    "en": "Why are you staring so intently? Being queen doesn't mean I can read your mind, so go on and tell me."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/idle/1/t",
+    "ja": "何かお話したいことがあるなら、ちょっとだけ待ってて。お仕事、すぐに片付けちゃうから。",
+    "en": "If there's something you'd like to talk about, give me a little longer. I'll get my work out of the way right now."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/idle/2/t",
+    "ja": "そんなにかしこまらないで。あんまり構えられすぎると、私まで緊張してきちゃう。",
+    "en": "You don't have to be so formal. If you get that tense around me, I'll start to get nervous, too."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/morning/0/t",
+    "ja": "微精霊の子たちが集まってきたみたいみんなおはよう今日も早速お話しましょう。",
+    "en": "It looks like the lesser spirits are gathering. Good morning, everyone. Let's get right to our chat."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/morning/1/t",
+    "ja": "あ、私、寝ちゃってた？ふぅ、昨日も遅くまでお仕事してたからかしら。",
+    "en": "Oh, did I fall asleep? Phew, I was working late last night, so maybe that's why."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/newyear/0/t",
+    "ja": "明けましておめでとう。今年もまた一年、ルグニカのみんなに精霊の祝福がありますように。",
+    "en": "Happy New Year. May the spirits bless everyone in Lugunica for another year."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/night/0/t",
+    "ja": "お仕事が終わるまで、微精霊の子たちはちゃんと待っててくれたみたい。それに答えてあげなくっちゃ。",
+    "en": "It looks like the lesser spirits waited for me to finish my work. I'd better give them the attention they deserve."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/night/1/t",
+    "ja": "人がすごーくたくさん会いに来てくれるから、静かな時間は久しぶり。少しだけこのままでいていい？",
+    "en": "Sooo many people come to see me that I haven't had a quiet moment in ages. Can we stay like this a little longer?"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/noon/0/t",
+    "ja": "お昼ごはん、無駄なら一緒に食べましょう。今日は私が作らせてもらえなくて、しょんぼりんなんだけど。",
+    "en": "If you're free for lunch, let's eat together. I'm a little down because they wouldn't let me make it today."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/noon/1/t",
+    "ja": "お城のご飯も美味しいんだけど、時々お屋敷でレムが作ってくれた料理が恋しくなっちゃう。",
+    "en": "The food at the castle is good, but sometimes I miss the meals Rem made for me at the mansion."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/touch/0/t",
+    "ja": "王様のお仕事が忙しくても、微精霊の子たちとお話しする契約と日課に変わりはないの。ね、みんな。",
+    "en": "However busy my royal duties get, talking with the lesser spirits is still part of my routine and our contract. Right, everyone?"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/touch/1/t",
+    "ja": "私は、この国で起こる、辛いことや悲しいこと、ひどいことを、できるだけ減らしてあげたいの。",
+    "en": "I want to spare the people of this country as much pain, sadness, and cruelty as I can."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/touch/2/t",
+    "ja": "ええ、そう。この服もパックが選んでくれたものよ。それはいつまでだって同じなの。",
+    "en": "Yes, Puck picked out this outfit for me too. That'll never change."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/touch/3/t",
+    "ja": "王様って、みんなのお手本にならなくちゃでしょ？だから、苦手の克服に頑張ってるの…でも、まだピーマンだけは少し…",
+    "en": "A ruler has to set a good example, right? So I'm working hard to overcome my weaknesses… Green peppers are still a little hard, though…"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/touch/4/t",
+    "ja": "この国と、ここで暮らしてるみんなのことは、私が守るわ。え、一番最初に戦う以外の方法？べ、勉強中……",
+    "en": "I'll protect this country and everyone who lives in it. What, a way that doesn't involve rushing into battle first? I-I'm working on it…"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/touch/5/t",
+    "ja": "王様、じゃなくて、名前で呼んでほしいな。もちろんみんなの王様だけど、私がエミリアだってことも忘れちゃわないように。",
+    "en": "I'd like you to use my name instead of calling me your queen. I am your queen, of course, but I don't want us to forget that I'm still Emilia."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/touch/6/t",
+    "ja": "お城でじっとしてるなんてすごーく難しいだって困っている人がいたらお話を聞いてあげたいんだもの。",
+    "en": "It's sooo hard to sit still in the castle. If someone's having trouble, I want to listen to them."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/touch/7/t",
+    "ja": "この国で悪さをしようとする人がいたら、すぐ私に教えて。どこへだって飛んでいって、えいって殺しめちゃうから。",
+    "en": "If anyone tries to cause trouble for this country, tell me right away. I'll fly anywhere I need to and teach them a lesson myself."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/valentine/0/t",
+    "ja": "あなたに褒美を与えます。なんて、冗談よ。これは、スバルに。私からの個人的な、バレンタインの贈り物。はい。",
+    "en": "I hereby grant you a reward. Hehe, I'm only joking. This is for you, Subaru. A personal Valentine's gift from me. Here."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/birthday/0/t",
+    "ja": "魔王をやっつける旅は、まだ途中だけど。ううん。だからこそ、みんながこうして誕生日をお祝いしてくれるのが、すごーく幸せ。",
+    "en": "We're still on our way to defeat the Demon King. No, that's exactly why it makes me sooo happy that everyone took the time to celebrate my birthday."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/christmas/0/t",
+    "ja": "今贈り物をもらえるなら、サンタさんの空飛ぶソリがいいかも。スバルも空飛ぶ乗り物はこういう物語のお約束って言ってたし。",
+    "en": "If I could get a present now, I'd ask for Santa's flying sleigh. Subaru said flying vehicles are a tradition in stories like this."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/idle/0/t",
+    "ja": "今日はずっと黙ってるけど、大丈夫？何か不安なことでもあるの？",
+    "en": "You've been quiet all day. Are you all right? Is there something worrying you?"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/idle/1/t",
+    "ja": "疲れたら、少し休むことも大切よ。体勢を立て直して、魔王城への旅を続けましょう。",
+    "en": "When you're tired, it's important to take a little rest. Let's get our strength back and carry on to the Demon King's castle."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/idle/2/t",
+    "ja": "今、街のお店を回ってたの。つけてるだけで力持ちになる指輪とか、すごーく立派なものがいろいろあったわ。あ、値段もすごーく高かったから諦めちゃったけど。",
+    "en": "I was looking around the shops in town. They had all kinds of amazing things, like a ring that makes you strong just by wearing it. Oh, the prices were amazing, too, so I gave up."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/morning/0/t",
+    "ja": "今日も元気に出発しましょう。でも、張り切りすぎちゃダメよ。慌てて歩いてすってんころりしたら大変だもの。",
+    "en": "Let's set off today full of energy. But don't get carried away. It'd be awful if you hurried along and went head over heels."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/morning/1/t",
+    "ja": "フフッ、朝からすごーく元気ね。レムの朝ごはんを食べてもっと元気になりましょ。ちょうど取った獲物の血抜きをしてるみたい。",
+    "en": "Hehe, you're sooo lively this morning. Rem's breakfast will give you even more energy. It looks like she's draining the blood from something she just caught."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/newyear/0/t",
+    "ja": "魔王軍と戦っているうちに、気づいたらもう新しい年なのね。悪いことをしてる魔王を止めるために、今年も気持ちを引き締めましょう！",
+    "en": "We've been so busy fighting the Demon King's army that it's a new year already. Let's stay sharp this year so we can stop the Demon King from doing any more harm!"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/night/0/t",
+    "ja": "森にある村で暮らしてたから、野営の経験はあんまりないの。たき火くらいは知ってるけど、外で眠るのは初めてね。",
+    "en": "I lived in a village in the forest, so I haven't had much practice camping out. I know how to make a campfire, but this is my first time sleeping outside."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/night/1/t",
+    "ja": "今は休んで、夜が明けるのを待ちましょう。急ぎすぎてパタンキューしちゃ大変だもの。",
+    "en": "Let's rest and wait for dawn. It'd be awful to hurry so much we drop on the spot."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/noon/0/t",
+    "ja": "魔王軍が暴れているなら、それを止めるのが勇者の仕事よ。先を急ぎましょう。",
+    "en": "If the Demon King's army's causing trouble, it's the Hero's job to stop it. Let's hurry."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/noon/1/t",
+    "ja": "お昼から酒場に行くの？あんまりお小遣いは足せないけど…え？旅の仲間を集めるため？酒場ってそんなこともできるのね？",
+    "en": "You're going to the tavern at lunchtime? I can't give you much more pocket money… Huh? You're recruiting traveling companions? You can do that at a tavern?"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/touch/0/t",
+    "ja": "魔王に困らされてる人をたくさん見てきたの。みんな辛そうで、誰かの助けを待ってた。私は勇者の力で、みんなを助けたいの！",
+    "en": "I've seen lots of people suffering because of the Demon King. They all looked so unhappy, waiting for somebody to help them. I want to use my power as the Hero to help them all!"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/touch/1/t",
+    "ja": "勇者に選ばれたのは私だけじゃないのね、他にもいっぱい勇者がいるなんてすごーくびっくりしちゃった。",
+    "en": "I wasn't the only one chosen as a Hero. I was sooo surprised to find out there are lots of others!"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/touch/2/t",
+    "ja": "街に着いたら、魔王をやっつけるための情報を集めるのよね。ええ、ちゃんと勉強しないと立派な勇者になれないもの。",
+    "en": "When we reach town, we'll gather information on how to beat the Demon King, right? Yes, I need to study or I'll never be a proper Hero."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/touch/3/t",
+    "ja": "……もう。私が勇者なのは、前からでしょ？それに、細かいところを気にしちゃダメよ。そういうお話なんだから。",
+    "en": "…Oh, come on. I've always been the Hero, haven't I? And you can't get hung up on little details. That's just how the story goes."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/touch/4/t",
+    "ja": "こら！壺を壊したり、人の家の棚を勝手に開けたりしちゃいけません！RPGのお約束とか、ヘンテコなこと言わないの！",
+    "en": "Hey! You can't smash pots and go through people's shelves without permission! Don't give me that funny business about RPG rules!"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/touch/5/t",
+    "ja": "遊び人って…不思議な職業よね。やってることはしっちゃかめっちゃかなのに、そばにいてくれると安心するの。どうしてかしら。",
+    "en": "Being a Gadabout is such a strange job. You make such a mess of everything, yet I feel safer with you around. I wonder why."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/touch/6/t",
+    "ja": "魔王軍は手強いけど、負けられないわ。私は勇者なんだから。魔王をやっつけるためなら、何回だって立ち上がっちゃうんだから！",
+    "en": "The Demon King's army is tough, but I can't lose. I'm the Hero. I'll get up again as many times as it takes to defeat the Demon King!"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/touch/7/t",
+    "ja": "カジノに置いてあるっていうすごい武器は気になるけど賭け事はダメよ悪い人に騙されてスカンピンにされちゃうんだから。",
+    "en": "I'm curious about that amazing weapon at the casino, but we can't gamble. Bad people will trick you and take every last coin."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_quest01/valentine/0/t",
+    "ja": "今日のチョコレートは、みんなもびっくり仰天の出来よ。勇者の力をありったけ注ぎ込んだ、とっておきなんだから！",
+    "en": "Today's chocolate will surprise everyone. It's my special batch, made with every last drop of my power as the Hero!"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_spa01/touch/0/t",
+    "ja": "湯上がりに卓球をして、汗をかいたらまたお風呂。どうして宿で運動をするのか不思議だったけど、やってみるとすごーく楽しいわね。",
+    "en": "Play table tennis after your bath, then have another bath once you've worked up a sweat. I wondered why you'd exercise at an inn, but it's sooo much fun once you try it!"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_spa01/touch/1/t",
+    "ja": "温泉宿の建物、少し変わってるでしょ。こういうのは、からなぎ風の建築なの。どう？よその国のこともちゃんと勉強してるんだから。えへん！",
+    "en": "The inn looks a little different, doesn't it? This is Kararagi-style architecture. See? I've been studying other countries, too. Ahem!"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_spa01/touch/2/t",
+    "ja": "露天風呂って、体はあったまるし、風が気持ちいいし、すごーく素敵ねー。お屋敷の近くにも温泉が湧かないかしら。",
+    "en": "An outdoor bath warms you right up, and the breeze feels good. It's sooo lovely. I wonder if a hot spring could open up near the mansion."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_wedding01/touch/0/t",
+    "ja": "花嫁衣装をパックに見せたらね、お父さんは許しませんって叫んでどこかに飛んで行っちゃったの。",
+    "en": "I showed Puck the wedding dress, and he shouted, \"Your father won't allow it!\" Then he flew off somewhere."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_wedding01/touch/1/t",
+    "ja": "この衣装がすごーく綺麗だって、ペトラちゃんが褒めてくれたの。どこで仕立てたの？って、根掘り葉掘り聞かれちゃった。",
+    "en": "Petra said this dress was sooo pretty. Then she asked me every question she could about where it was made."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_wedding01/touch/2/t",
+    "ja": "こんな衣装を着てお嫁さんになれたら、きっと素敵でしょうね。お嫁さんは幸せいっぱいだって、スバルも教えてくれたもの。",
+    "en": "It must be lovely to wear something like this and become a bride. Subaru told me brides are just full of happiness."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_xmas01/setsubun/0/t",
+    "ja": "どうして、鬼は外…なのかしら…。ラムもレムも家の中に入れてあげたいわ。特にラムは寒がりなんだし。",
+    "en": "Why do they say, \"Oni out\"…? I'd rather have Ram and Rem inside. Ram gets cold so easily, especially."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_xmas01/touch/0/t",
+    "ja": "みんなにプレゼントを届けられるように一生懸命頑張るわまずは煙突に入る練習をするのよね。",
+    "en": "I'll work as hard as I can to get presents to everyone. First I have to practice getting down a chimney, right?"
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_xmas01/touch/1/t",
+    "ja": "プレゼントを配って、みんなが笑顔になってくれたら、すごく嬉しい。サンタさんって、素敵なお仕事なのね。",
+    "en": "It would make me so happy if handing out presents put smiles on everyone's faces. Being Santa is such a wonderful job."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_xmas01/touch/2/t",
+    "ja": "いい子のところにだけ、サンタさんは来るのです。だから、あんまり無茶したらダメよ。",
+    "en": "Santa only visits children who've been good. So you'd better not do anything too reckless."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_xmas01/whiteday/0/t",
+    "ja": "スバルからもらった、白いチョコレート。雪みたいで、すごーく素敵。",
+    "en": "Subaru gave me white chocolate. It looks like snow. It's sooo lovely."
+  },
+  {
+    "id": "data/home_voices.json/models/emilia_queen01/birthday/0/t",
+    "ja": "王様になった今も、こうしてお祝いしてくれるの、すごーく嬉しい。ありがとう。",
+    "en": "It makes me sooo happy that you still celebrate with me like this, even now that I'm queen. Thank you."
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "section/1002/line/536/msg_text",
+    "ja": "――ミミたちを見送ったスバルは、あらため\nて盗品蔵の蔵主に用件を切り出す……",
+    "en": "After seeing Mimi and Ricardo off, Subaru turns back to the loot house’s owner and explains why he came…"
+  },
+  {
+    "id": "section/1002/line/537/msg_text",
+    "ja": "――盗品蔵・昼",
+    "en": "The Loot House — Day"
+  },
+  {
+    "id": "section/1002/line/538/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/538/msg_text",
+    "ja": "さて、お前さんの話を聞こうかの。\n人の晩酌の邪魔してまで切り出すのが\nつまらん用事なら、ひどいぞい",
+    "en": "Well then, let’s hear it, lad. After interrupting an old man’s evening drink, you’d better have something worth saying."
+  },
+  {
+    "id": "section/1002/line/539/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/539/msg_text",
+    "ja": "とりあえず、順番に話すぞ。\n俺は、とある徽章を探してる。\n俺を助けてくれた銀髪美少女の持ち物だ",
+    "en": "Okay, I’ll take it from the top. I’m looking for an insignia. It belongs to a beautiful silver-haired girl who helped me."
+  },
+  {
+    "id": "section/1002/line/540/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/540/msg_text",
+    "ja": "銀髪？\nそれはまた厄介そうな相手じゃの",
+    "en": "Silver hair? Sounds like someone who’d be trouble."
+  },
+  {
+    "id": "section/1002/line/541/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/541/msg_text",
+    "ja": "厄介って、何がだ？",
+    "en": "Trouble? In what way?"
+  },
+  {
+    "id": "section/1002/line/542/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/542/msg_text",
+    "ja": "何がも何も、厄介じゃから厄介じゃと……。\nまあいい、それで？",
+    "en": "What d’you mean, in what way? Trouble’s trouble… Ah, never mind. Go on."
+  },
+  {
+    "id": "section/1002/line/543/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/543/msg_text",
+    "ja": "とにかくそれを見つけてやりたいんだ。\n徽章には、確か宝石が嵌まってるって話で",
+    "en": "Anyway, I want to find it for her. I think she said the insignia has a jewel set into it."
+  },
+  {
+    "id": "section/1002/line/544/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/544/msg_text",
+    "ja": "宝石が入った徽章？\n悪いが、そんな代物は入ってきておらんぞ。\nただし……",
+    "en": "An insignia with a jewel in it? Sorry, nothing of the kind’s come in. That said…"
+  },
+  {
+    "id": "section/1002/line/545/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/1002/line/545/msg_text",
+    "ja": "ただし？",
+    "en": "That said?"
+  },
+  {
+    "id": "section/1002/line/546/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/546/msg_text",
+    "ja": "今日はこのあと約束があってな。\n上物が持ち込まれると聞かされておる。\nそれがお前さんのお目当てかもしれんな",
+    "en": "I’m expecting a delivery later today. I’ve been told it’s something good. Could be what you’re after."
+  },
+  {
+    "id": "section/1002/line/546/option/0/msg_quote",
+    "ja": "それ、本当か！？\nやった、やったぜ！　やっと見つかった！",
+    "en": "You mean it?! Yes, yes! I finally found it!"
+  },
+  {
+    "id": "section/1002/line/546/option/0/msg_quote_subject",
+    "ja": "展開に喜ぶ",
+    "en": "Celebrate the news"
+  },
+  {
+    "id": "section/1002/line/546/option/1/msg_quote",
+    "ja": "……つまり、徽章が持ち込まれるのは\nこれからってわけか",
+    "en": "…So if the insignia’s coming here, it hasn’t been brought in yet."
+  },
+  {
+    "id": "section/1002/line/546/option/1/msg_quote_subject",
+    "ja": "展開を考える",
+    "en": "Think it through"
+  },
+  {
+    "id": "section/1002/line/547/msg_character",
+    "ja": "巨大な体躯の老人",
+    "en": "Giant Old Man"
+  },
+  {
+    "id": "section/1002/line/547/msg_text",
+    "ja": "気の早い小僧じゃな。\nまだ、確実にそうとは言えんのじゃぞ",
+    "en": "Getting ahead of yourself, lad. We don’t know for certain that’s what it is."
+  },
+  {
+    "id": "section/1002/scene/36/name",
+    "ja": "盗品蔵の主",
+    "en": "The Master of the Loot House"
+  },
+  {
+    "id": "section/1002/scene/36/route",
+    "ja": "本編：ミミVer.",
+    "en": "Main Story: Mimi Version"
+  }
+]

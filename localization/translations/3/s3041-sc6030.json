@@ -1,0 +1,472 @@
+[
+  {
+    "id": "section/3041/line/54/msg_text",
+    "ja": "――脱獄の話を持ちかけるため、スバルは\nオットーのもとへとやってくる。",
+    "en": "Subaru goes to Otto to talk about breaking out."
+  },
+  {
+    "id": "section/3041/line/55/msg_text",
+    "ja": "――ギルモア監獄の運動場・昼",
+    "en": "—Gilmore Prison yard, daytime"
+  },
+  {
+    "id": "section/3041/line/56/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/56/msg_text",
+    "ja": "オットー、ちょっといいか？\n大事な話があるんだ",
+    "en": "Otto, got a minute? There’s something important I need to tell you."
+  },
+  {
+    "id": "section/3041/line/57/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/57/msg_text",
+    "ja": "え、ナツキさん？\nいいですけど今は仕事中ですよ？",
+    "en": "Huh, Mr. Natsuki? Sure, but I’m in the middle of work."
+  },
+  {
+    "id": "section/3041/line/58/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/58/msg_text",
+    "ja": "わかってる。\nだから、作業しながら話そう",
+    "en": "I know. Let’s talk while we work."
+  },
+  {
+    "id": "section/3041/line/59/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/59/msg_text",
+    "ja": "わかりました。\nそれで、なんですか？\nあらたまって大事な話って",
+    "en": "All right. What is it? And what’s so important that you’re being this formal?"
+  },
+  {
+    "id": "section/3041/line/60/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/60/msg_text",
+    "ja": "単刀直入に言うぞ。\nオットー、脱獄しよう",
+    "en": "I’ll get right to it. Otto, let’s break out."
+  },
+  {
+    "id": "section/3041/line/61/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/61/msg_text",
+    "ja": "脱獄だ。\nここから、逃げよう",
+    "en": "A jailbreak. Let’s get out of here."
+  },
+  {
+    "id": "section/3041/line/62/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/62/msg_text",
+    "ja": "だだ、脱獄ぅう！！",
+    "en": "A j-j-jailbreak?!"
+  },
+  {
+    "id": "section/3041/line/63/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/63/msg_text",
+    "ja": "ばっ！　リアクションがでけぇ！\nもちっと声を抑えろって",
+    "en": "Idiot! Way too loud! Keep it down a little!"
+  },
+  {
+    "id": "section/3041/line/64/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/64/msg_text",
+    "ja": "す、すみません！\nですけど、いきなりそんなこと言われたら\n誰だって大きな声出ちゃいますよ",
+    "en": "S-sorry! But anyone would raise their voice if you sprang that on them!"
+  },
+  {
+    "id": "section/3041/line/65/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/65/msg_text",
+    "ja": "それにメイザース辺境伯の働きかけを\n待つって言ってたのに、どうして急に？",
+    "en": "And you said we’d wait for Margrave Mathers to do something. Why the sudden change?"
+  },
+  {
+    "id": "section/3041/line/66/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/66/msg_text",
+    "ja": "それがだな。俺たちが見つけた死体、\nケオール伯っていう貴族らしいんだが",
+    "en": "Well, apparently the body we found was a nobleman named Count Keor."
+  },
+  {
+    "id": "section/3041/line/67/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/67/msg_text",
+    "ja": "らしいって……今頃何言ってるんですか。\n被害者の名前はナツキさんも\nあのひどい審理のときに聞いてますよね",
+    "en": "Apparently? Why are you only just bringing that up? You heard the victim’s name at that sham of a hearing too, didn’t you?"
+  },
+  {
+    "id": "section/3041/line/67/option/0/msg_quote",
+    "ja": "いや、あまりのことで、そういうのを\n心に留めとく余裕がなかったからな……",
+    "en": "Well, it was all so sudden, I wasn’t in any state to remember that sort of thing…"
+  },
+  {
+    "id": "section/3041/line/67/option/0/msg_quote_subject",
+    "ja": "釈明する",
+    "en": "Explain"
+  },
+  {
+    "id": "section/3041/line/67/option/1/msg_quote",
+    "ja": "さすがオットー……\nちゃんと話を聞いてたんだな",
+    "en": "That’s Otto for you… You were actually listening."
+  },
+  {
+    "id": "section/3041/line/67/option/1/msg_quote_subject",
+    "ja": "称賛する",
+    "en": "Praise him"
+  },
+  {
+    "id": "section/3041/line/68/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/68/msg_text",
+    "ja": "まあ、気持ちはわかりますけど",
+    "en": "Well, I can understand that."
+  },
+  {
+    "id": "section/3041/line/69/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/69/msg_text",
+    "ja": "話を戻してもいいか？",
+    "en": "Can I get back to what I was saying?"
+  },
+  {
+    "id": "section/3041/line/70/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/70/msg_text",
+    "ja": "ナツキさんって、契約書とか\nよく読まないで署名してそうですよね……",
+    "en": "You look like the sort of person who signs a contract without reading it, Mr. Natsuki…"
+  },
+  {
+    "id": "section/3041/line/71/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/71/msg_text",
+    "ja": "話を戻してもいいか？",
+    "en": "Can I get back to what I was saying?"
+  },
+  {
+    "id": "section/3041/line/72/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/72/msg_text",
+    "ja": "そうでした。\nえっと、ケオール伯についてでしたっけ？",
+    "en": "Right. Ah, about Count Keor, was it?"
+  },
+  {
+    "id": "section/3041/line/73/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/73/msg_text",
+    "ja": "ケオール伯は噂される人柄に反して\n敵の多い方ですからねえ……",
+    "en": "Count Keor had a lot of enemies for a man with his reputation…"
+  },
+  {
+    "id": "section/3041/line/74/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/74/msg_text",
+    "ja": "完全に政争に\n巻き込まれちゃった形ですよね",
+    "en": "We’ve been caught right in the middle of a political fight, haven’t we?"
+  },
+  {
+    "id": "section/3041/line/75/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/75/msg_text",
+    "ja": "もうそこまでわかってたのか……。\nいや、俺が事情を知らなすぎなだけか……",
+    "en": "You already figured out that much… Or maybe I’m the only one who didn’t know anything…"
+  },
+  {
+    "id": "section/3041/line/76/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/76/msg_text",
+    "ja": "とにかくだ、相手はたぶん大物で\n俺たちは監獄にぶち込まれちまってて、\nまともに動くことすらままならねぇ！",
+    "en": "Anyway, whoever we’re up against is probably a big shot, and we’re stuck in prison where we can barely even move about!"
+  },
+  {
+    "id": "section/3041/line/77/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/77/msg_text",
+    "ja": "おまけに、どうやら相手は看守を使って\n俺たちの口封じを企んでるらしい……",
+    "en": "On top of that, it looks like they plan to use the guards to shut us up for good…"
+  },
+  {
+    "id": "section/3041/line/78/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/78/msg_text",
+    "ja": "く、口封じいい！！",
+    "en": "Sh-shut us up for good?!"
+  },
+  {
+    "id": "section/3041/line/79/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/79/msg_text",
+    "ja": "いや、だから、\nいちいちリアクションがでけぇんだよ！\nもっと声を抑えろって！",
+    "en": "What did I tell you? You’re too loud every single time! Keep your voice down!"
+  },
+  {
+    "id": "section/3041/line/80/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/80/msg_text",
+    "ja": "す、すみません。動揺が隠しきれず",
+    "en": "S-sorry. I couldn’t hide how upset I was."
+  },
+  {
+    "id": "section/3041/line/81/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/81/msg_text",
+    "ja": "でも、いくらなんでも口封じなんて……",
+    "en": "But surely they wouldn’t go that far just to silence us…"
+  },
+  {
+    "id": "section/3041/line/82/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/82/msg_text",
+    "ja": "うちのメイドからの情報だよ。\nそういう動きがあるってな",
+    "en": "I heard it from one of our maids. She said they’re making moves in that direction."
+  },
+  {
+    "id": "section/3041/line/83/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/83/msg_text",
+    "ja": "なるほど、裏はしっかり取ってあると",
+    "en": "I see. So you’ve checked that it’s true."
+  },
+  {
+    "id": "section/3041/line/84/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/84/msg_text",
+    "ja": "……だとすると\nのんびり構えてる場合じゃないですよ。\n全く笑えない話です……",
+    "en": "…If that’s the case, we can’t afford to sit around. This really is no laughing matter…"
+  },
+  {
+    "id": "section/3041/line/84070/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/84070/msg_text",
+    "ja": "…………は？",
+    "en": "………… What?"
+  },
+  {
+    "id": "section/3041/line/85/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/85/msg_text",
+    "ja": "ああ、一ミリも笑えねぇ話だよ。\n俺たちが生き延びるにはたぶん、\n脱獄しかねぇと思う……",
+    "en": "Yeah, there’s nothing funny about it. If we want to live, breaking out is probably our only chance."
+  },
+  {
+    "id": "section/3041/line/86/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/86/msg_text",
+    "ja": "それで、僕に相談を？",
+    "en": "And that’s why you wanted to talk to me?"
+  },
+  {
+    "id": "section/3041/line/87/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/87/msg_text",
+    "ja": "オットーさ、前にネズミと話してただろ？",
+    "en": "I saw you talking to a rat before, Otto."
+  },
+  {
+    "id": "section/3041/line/88/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/88/msg_text",
+    "ja": "そのネズミから、脱獄できそうな場所を\n聞き出せたりしねぇかなって思ってさ",
+    "en": "I thought maybe you could ask it where it’d be possible to get out of here."
+  },
+  {
+    "id": "section/3041/line/89/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/89/msg_text",
+    "ja": "それは……不可能では、\nないかもしれませんが",
+    "en": "That… might not be impossible."
+  },
+  {
+    "id": "section/3041/line/90/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/90/msg_text",
+    "ja": "可能性があるなら、頼まれてくれ。\n時間的にも余裕はねぇ。一刻も早く\n行動を起こさなきゃならない",
+    "en": "If there’s a chance, please do it. We’re short on time. We have to move as soon as we can."
+  },
+  {
+    "id": "section/3041/line/91/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/91/msg_text",
+    "ja": "……簡単に引き受けられる\n話でもないですが、他ならぬ\nナツキさんからの依頼",
+    "en": "…It’s not something I can lightly agree to, but you’re the one asking, Mr. Natsuki."
+  },
+  {
+    "id": "section/3041/line/92/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/92/msg_text",
+    "ja": "それに、状況が状況ですからね",
+    "en": "And given the circumstances…"
+  },
+  {
+    "id": "section/3041/line/93/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/93/msg_text",
+    "ja": "わかりました、任せてください",
+    "en": "All right. Leave it to me."
+  },
+  {
+    "id": "section/3041/line/94/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/94/msg_text",
+    "ja": "オットー……。\nそう言ってくれると思ったぜ！",
+    "en": "Otto… I knew you’d say that!"
+  },
+  {
+    "id": "section/3041/line/95/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/95/msg_text",
+    "ja": "まったく、ナツキさんと一緒に\nいると本当に退屈しませんねえ",
+    "en": "Honestly, there’s never a dull moment around you, Mr. Natsuki."
+  },
+  {
+    "id": "section/3041/line/96/msg_character",
+    "ja": "スバル",
+    "en": "Subaru"
+  },
+  {
+    "id": "section/3041/line/96/msg_text",
+    "ja": "なんか、強キャラっぽい台詞だな。\nお前がすげぇ頼りになる奴に\n思えてきたぜ",
+    "en": "That sounds like something a high-level character would say. I’m starting to think you might be really dependable."
+  },
+  {
+    "id": "section/3041/line/97/msg_character",
+    "ja": "オットー",
+    "en": "Otto"
+  },
+  {
+    "id": "section/3041/line/97/msg_text",
+    "ja": "「思えてきた」じゃなくて、せめて\n「思った」って言えないんですかねえ！？",
+    "en": "Couldn’t you at least say you already think I’m dependable?!"
+  },
+  {
+    "id": "section/3041/scene/6030/name",
+    "ja": "オットーに相談[♪]",
+    "en": "Consulting Otto[♪]"
+  },
+  {
+    "id": "section/3041/scene/6030/route",
+    "ja": "本編：オットーver.",
+    "en": "Main Story: Otto Version"
+  }
+]
