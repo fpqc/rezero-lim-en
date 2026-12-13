@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8">
+<title>ReZERO • Export browser saves</title>
+<style>body{max-width:36rem;margin:12vh auto;padding:2rem;background:#241939;color:#eee6ff;font:18px/1.6 system-ui}button{background:#f9e5b1;border:0;padding:1rem;border-radius:.6rem;font:inherit}</style>
+<h1>Export browser saves</h1>
+<p>Use the same browser, profile and address as your old game. This saves a local copy of your slots, progress, settings and language. Nothing is uploaded or removed.</p>
+<p id="info"></p><button disabled>Download backup</button>
+<script>
+const keys = ['rezelos.saves','rezelos.progress','rezelos.settings','rezelos.language']
+const values = Object.fromEntries(keys.map(k=>[k,localStorage.getItem(k)]))
+const button = document.querySelector('button')
+const count = Object.keys(JSON.parse(values['rezelos.saves'] || '{}')).length
+button.disabled = !Object.values(values).some(Boolean) || location.protocol === 'file:'
+document.querySelector('#info').textContent = button.disabled ?
+  'No game data here. Put this page in viewer/dist and open /export-saves.html on the old game server.' :
+  count + ' save slots found at ' + location.origin
+button.onclick = () => {
+  const a = document.createElement('a')
+  a.href = URL.createObjectURL(new Blob([JSON.stringify({format:'rezelos-1',values})],{type:'application/json'}))
+  a.download = 'ReZERO-saves.json'
+  a.click()
+}
+</script>

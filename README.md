@@ -2,20 +2,29 @@
 
 An English localization and offline story viewer based on [Kumiko7/rezelos-port v1.2](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2). This distribution includes English text and captions, the viewer and Android build sources. The Japanese runtime and optional HD movies are separate downloads.
 
-## Play on PC
+## Play v1.01
 
-1. Extract **ReZERO-LIM-PC.zip** from [Releases](https://github.com/fpqc/rezero-lim-en/releases) into a writable folder. Keep the folder structure.
-2. Download [rezelos.7z.001](https://github.com/Kumiko7/rezelos-port/releases/download/v1.2/rezelos.7z.001) and [rezelos.7z.002](https://github.com/Kumiko7/rezelos-port/releases/download/v1.2/rezelos.7z.002) into the same folder as each other (3.05 GB total). Open **.001** with 7-Zip. Extract only **viewer/public/** into the PC folder. Merge the folders so that both **viewer/public/data/index.json** and **viewer/public/locale-en/index.json** exist. Keep the English viewer and launchers.
-3. Optionally extract [ReZERO-LIM-HD-v1.zip](https://github.com/fpqc/rezero-lim-en/releases/download/hd-v1/ReZERO-LIM-HD-v1.zip) into **viewer/public/**. Verify **viewer/public/movie-hd/index.json** exists.
-4. On Windows double-click **run.bat** and leave the console open. On macOS or Linux run `node viewer/serve.mjs` and open http://127.0.0.1:5180/. Reload after adding movies.
+Download the package for your device from [v1.01](https://github.com/fpqc/rezero-lim-en/releases/tag/v1.01). Desktop packages include the viewer, Electron and the archive extractor. You do not need a browser, server or separate tools to play.
 
-## Android
+| Device | Package |
+| --- | --- |
+| Windows x64 | Run the EXE installer |
+| macOS on Apple Silicon | Open the arm64 DMG and drag the app into Applications |
+| macOS on Intel | Use the x64 DMG |
+| Linux x64 | Make the AppImage executable and run it on a system with AppImage support |
+| Android 9 or later | Install ReZERO-LIM-Archive.apk over your previous installation to keep saves |
 
-Install **ReZERO-LIM-Archive.apk** from Releases when available. Choose **Download original assets** on Wi-Fi. Once installed, open **Settings > Additional Options > HD movie pack** for the optional movies. Keep the app open while installing. See the [Android guide](android/README.md) for build and storage requirements.
+Windows builds are unsigned. Mac builds lack Developer ID signing and notarization. Your OS may warn or block launch. Check the SHA-256 checksums before installation.
+
+Choose **Download original assets** on first launch. Allow 7.1 GB free for the 3.05 GB Japanese download and extraction. Already have the PC files? Choose **Copy from existing game folder** on desktop, or select [rezelos.7z.001](https://github.com/Kumiko7/rezelos-port/releases/download/v1.2/rezelos.7z.001) with [rezelos.7z.002](https://github.com/Kumiko7/rezelos-port/releases/download/v1.2/rezelos.7z.002) beside it. For the optional 1.60 GB [HD movies](https://github.com/fpqc/rezero-lim-en/releases/tag/hd-v1), use Settings → Additional Options → HD movie pack. Once installed, play offline.
+
+### Moving from the v1.0 browser viewer
+
+Keep the old game and browser profile. In the desktop app choose **Game → Get browser export page**, save it in the old viewer/dist directory, then open /export-saves.html at the same address and port as your old game. Download the backup and use **Game → Import saves**. See the [desktop guide](desktop/README.md) for detailed steps, recovery and builds. The [Android guide](android/README.md) covers phone installation and storage.
 
 ## Build from source
 
-The source ZIP requires a build. Use Python 3.10+, Node 20+, npm and 7-Zip. From the extracted repository root run
+For Electron follow the [desktop build](desktop/README.md). For the legacy browser viewer and Android asset preparation, build from source as follows. Use Python 3.10+, Node 20+, npm and 7-Zip. From the extracted repository root run
 
 ```sh
 python -X utf8 localization/tools/restore.py
@@ -24,6 +33,6 @@ python -X utf8 localization/tools/localize.py build
 node viewer/serve.mjs
 ```
 
-The restore script verifies and extracts both Japanese volumes. To reuse downloads put both files in `.release/` first. For Android also extract the HD ZIP as described above before running the [Android build](android/README.md). See [localization setup](localization/SETUP.md) for details.
+The restore script verifies and extracts both Japanese volumes. To reuse downloads put both files in `.release/` first. For Android also extract the HD ZIP into viewer/public/ before running the [Android build](android/README.md). See [localization setup](localization/SETUP.md) for details.
 
 The original game and footage belong to their respective rights holders. This is an unofficial fan project.

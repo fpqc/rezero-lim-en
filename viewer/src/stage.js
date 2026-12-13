@@ -1,3 +1,4 @@
+import { playMedia, forgetMedia, fadeMedia, suspended } from './media.js';
 // Scene layers below the UI: background, Live2D character card, anime movie.
 // Plus audio: looping BGM (loop points from the .awb) and voice with lip sync.
 import { showVideo } from './movie.js';
@@ -44,6 +45,7 @@ export const family = id => (NPC.test(id) ? id.replace(/\d+$/, '') : id.match(/^
 // Tear down any Web Audio / MediaStream / live-set hooks and immediately release the element's Chromium WebMediaPlayer.
 export function releaseMedia(a) {
   if (!a) return;
+  forgetMedia(a);
   const rel = a.__release;
   a.__release = null;
   if (rel) { try { rel(); } catch {} }
@@ -777,13 +779,36 @@ export class Stage {
     if (this.fxNames?.has(name)) this.bgfxJson(name);
   }
 
+  // Android WebView stalls while probing long Ogg files through shouldInterceptRequest.
+  // Fetch one complete local track so the media decoder can seek within a blob.
+  makeAudio(url) {
+    if (!window.RezelosMobile || !url.startsWith('/bgm/')) return new Audio(url);
+    const a = new Audio();
+    const controller = new AbortController();
+    let blobURL;
+    a.__release = () => {
+      controller.abort();
+      if (blobURL) URL.revokeObjectURL(blobURL);
+    };
+    a.bgmReady = fetch(url, { signal: controller.signal }).then(r => {
+      if (!r.ok) throw Error(`Music request failed: ${r.status} ${url}`);
+      return r.blob();
+    }).then(blob => {
+      if (controller.signal.aborted) return;
+      blobURL = URL.createObjectURL(blob);
+      a.src = blobURL;
+    }).catch(error => {
+      if (!controller.signal.aborted) console.warn('Music unavailable', error);
+    });
+    return a;
+  }
+
   // an audio element buffering ahead; takeAudio hands it out once (an element plays once, and a voice's is wired to its analyser)
   preloadAudio(url) {
     const cache = this.audioCache ||= new Map();
     if (cache.has(url)) return;
-    const a = new Audio();
+    const a = this.makeAudio(url);
     a.preload = 'auto';
-    a.src = url;
     cache.set(url, a);
     while (cache.size > 20) {
       const k = cache.keys().next().value;
@@ -795,7 +820,7 @@ export class Stage {
 
   takeAudio(url) {
     const a = this.audioCache?.get(url);
-    if (!a) return new Audio(url);
+    if (!a) return this.makeAudio(url);
     this.audioCache.delete(url);
     return a;
   }
@@ -814,10 +839,20 @@ export class Stage {
     a.addEventListener('ended', () => {
       if (this.bgm !== a) return;
       a.currentTime = loop ? loop.start : 0;
-      a.play().catch(() => {});
+      this.resumeBgm();
     });
-    a.play().catch(() => {});
     this.bgm = a;
+    if (a.bgmReady) a.bgmReady.then(() => { if (this.bgm === a) this.resumeBgm(); });
+    else this.resumeBgm();
+  }
+
+  resumeBgm() {
+    const a = this.bgm;
+    // A pending Android blob load or loop callback can finish in the background.
+    if (suspended() || !a?.paused || !a.src) return;
+    playMedia(a).catch(error => {
+      if (this.bgm === a && error.name !== 'AbortError') console.warn('Music playback failed', error);
+    });
   }
 
   // ADV sound effects (se on a line, detect_sfx.py): one-shots play over each other; a
@@ -828,12 +863,12 @@ export class Stage {
     a.loop = name.endsWith('_loop');
     if (a.loop) {
       (this.seLoops ||= []).push(a);
-      a.play().catch(() => {});
+      playMedia(a).catch(() => {});
     } else {
       const cleanup = () => releaseMedia(a);
       a.addEventListener('ended', cleanup, { once: true });
       a.addEventListener('error', cleanup, { once: true });
-      a.play().catch(cleanup);
+      playMedia(a).catch(cleanup);
     }
   }
 
@@ -847,6 +882,7 @@ export class Stage {
     const a = this.bgm;
     this.bgm = null; this.bgmName = null;
     if (!a) return;
+    fadeMedia(a);
     const v0 = a.volume;
     this.tween(fade * 1000, t => { a.volume = v0 * (1 - t); }).then(() => releaseMedia(a));
   }
@@ -938,7 +974,7 @@ export class Stage {
       this.voiceFinish = done;
       a.onended = () => done(a.duration || 0);
       a.onerror = () => done(0);
-      a.play().then(() => { if (!settled && this.voice === a) anim?.startTalk(null, level); }).catch(() => done(0));
+      playMedia(a).then(() => { if (!settled && this.voice === a) anim?.startTalk(null, level); }).catch(() => done(0));
     });
   }
 
@@ -950,7 +986,7 @@ export class Stage {
     const cleanup = () => { if (this.voice === a) this.voice = null; releaseMedia(a); };
     a.onended = cleanup;
     a.onerror = cleanup;
-    a.play().catch(cleanup);
+    playMedia(a).catch(cleanup);
   }
 
   // the speed mode scales the game's clock (text, waits, motions, effects); clips, music,

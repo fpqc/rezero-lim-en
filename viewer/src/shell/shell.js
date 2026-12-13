@@ -1,3 +1,5 @@
+import { playMedia } from '../media.js';
+import { after } from '../clock.js';
 import { ui as uiLabel, display, bind, withFields, english, switchLanguage } from '../locale.js';
 // The game shell (play mode): home, story select, home-character setting, options, save / load and the in-game menu, built
 // from the client's own screens (docs/notes/launcher.md):
@@ -169,6 +171,11 @@ export class Shell {
     };
     window.addEventListener('pointerdown', unlock, true);
     window.addEventListener('keydown', unlock, true);
+    // A touch becomes a playback gesture on pointerup. Retry interrupted music
+    // without replaying the greeting or restarting an already playing track.
+    const resumeMusic = () => this.stage.resumeBgm();
+    window.addEventListener('pointerup', resumeMusic, true);
+    window.addEventListener('keydown', resumeMusic, true);
     this.app.view.addEventListener('wheel', e => {
       if (!this.active) return;
       e.preventDefault();
@@ -275,7 +282,8 @@ export class Shell {
         live.add(a);
         const prevRelease = a.__release;
         a.__release = () => { live.delete(a); prevRelease?.(); };
-        a.addEventListener('ended', () => live.delete(a), { once: true });
+        // BGM can restart from its loop marker after ended. Keep it until release.
+        if (a.__kind !== 'bgm') a.addEventListener('ended', () => live.delete(a), { once: true });
         a.addEventListener('error', () => live.delete(a), { once: true });
         return a;
       };
@@ -287,7 +295,7 @@ export class Shell {
   }
 
   homeMusic() {
-    if (!this.unlocked) return;
+    if (!this.unlocked && !window.RezelosMobile && !window.RezelosDesktop) return;
     if (this.stage.bgmName !== settings.homeBgm) this.stage.playBgm(settings.homeBgm);
   }
 
@@ -742,7 +750,7 @@ export class Shell {
       const y0 = main.y;
       await tween(220, k => { main.alpha = k; banner.alpha = k; main.y = y0 + 20 * (1 - k); });
       // OnHome: arriving home (first time, or with another character), the card's cue for the time of day
-      // (before the first press the page has no sound: the greeting waits for it, and is dropped if home is left first)
+      // The greeting waits for the first press and is dropped if home is left first.
       if (!this.greeted || this.lastChara !== settings.homeChara) {
         const greet = () => {
           if (this.current !== screen) return;
@@ -785,7 +793,7 @@ export class Shell {
     };
     a.onended = done;
     a.onerror = done;
-    a.play().then(() => { if (!settled && this.homeAudio === a && level && m?.animator) m.animator.startTalk(null, level); }).catch(done);
+    playMedia(a).then(() => { if (!settled && this.homeAudio === a && level && m?.animator) m.animator.startTalk(null, level); }).catch(done);
     if (balloon) {
       if (x.t) this.say(balloon, x.t, who, true);
       else this.unsay(balloon);
@@ -2162,7 +2170,7 @@ export class Shell {
           let done = false;
           const fin = () => { if (done) return; done = true; if (audioDone === fin) audioDone = null; releaseMedia(a); r(); };
           audioDone = fin;
-          a.onended = fin; a.onerror = fin; a.play().catch(fin);
+          a.onended = fin; a.onerror = fin; playMedia(a).catch(fin);
         });
       }
       if (my === seq) { playing?.classList.remove('on'); playing = null; audio = null; }
@@ -2318,7 +2326,7 @@ export class Shell {
       d.body.addChild(b);
       if (i === 0) d.primary = () => { this.closeDialog(d); fn?.(); };
     });
-    if (autoMs) setTimeout(() => { if (this.dialogs.includes(d)) d.primary?.(); }, autoMs);
+    if (autoMs) after(autoMs, () => { if (this.dialogs.includes(d)) d.primary?.(); });
     return d;
   }
 
@@ -2454,9 +2462,10 @@ export class Shell {
       story.addChild(field);
       y += 112;
     };
-    if (window.RezelosMobile && !Object.keys(this.stage.playback.index).length) {
+    const installer = window.RezelosMobile || window.RezelosDesktop;
+    if (installer && !Object.keys(this.stage.playback.index).length) {
       labelAt(story, english ? 'Original movies' : 'オリジナル動画', -230, y + 50, { size: 32, color: '#51505a', w: 310 });
-      const packs = commonButton(english ? 'HD movie pack' : 'HD動画パック', () => window.RezelosMobile.packs(), { w: 450 });
+      const packs = commonButton(english ? 'HD movie pack' : 'HD動画パック', () => installer.packs(), { w: 450 });
       packs.position.set(165, y + 50);
       story.addChild(packs);
       y += 112;

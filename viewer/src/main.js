@@ -1,3 +1,4 @@
+import { initMedia, suspended } from './media.js';
 import { ui as uiLabel, display, bind, withFields, initLocale, loadStoryLocale } from './locale.js';
 import * as PIXI from 'pixi.js';
 import { loadUI } from './unityui.js';
@@ -106,6 +107,7 @@ async function main() {
     pump.port2.postMessage(0);
   } else {
     setInterval(() => {
+      if (suspended()) return;
       const now = performance.now();
       if (now - PIXI.Ticker.shared.lastTime >= 40) { PIXI.Ticker.shared.update(now); app.render(); }
     }, 33);
@@ -117,6 +119,7 @@ async function main() {
   const json = u => fetch(u).then(r => r.json()).then(data => bind(u.slice(1), data));
   const indexReady = json('/data/index.json');
   const stage = new Stage(app);
+  initMedia(stage);
   if (!dev) { const c = getCharacter(settings.homeChara); for (const id of c?.pair || [c?.id]) stage.model(id); }
   const ui = new PIXI.Container();
   app.stage.addChild(stage.root, ui);

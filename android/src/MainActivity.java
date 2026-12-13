@@ -32,7 +32,7 @@ public final class MainActivity extends Activity {
     private ProgressBar bar;
     private Button cancel;
     private volatile Installer job;
-    private volatile boolean busy,abandoned;
+    private volatile boolean busy,abandoned,resumed;
 
     @Override public void onCreate(Bundle saved) {
         super.onCreate(saved);
@@ -234,6 +234,7 @@ public final class MainActivity extends Activity {
     }
 
     final class Controls {
+        @JavascriptInterface public boolean isResumed() {return resumed;}
         @JavascriptInterface public void reloadGame() {
             runOnUiThread(()->{if (!abandoned && !busy && web!=null) web.reload();});
         }
@@ -274,8 +275,20 @@ public final class MainActivity extends Activity {
         if (panel!=null && web!=null) {game();return;}
         super.onBackPressed();
     }
-    @Override protected void onPause() {if(web!=null)web.onPause();super.onPause();}
-    @Override protected void onResume() {super.onResume();if(web!=null)web.onResume();}
+    // WebView.onPause() alone leaves HTML audio playing behind other apps.
+    private void notifyActivityState() {
+        web.evaluateJavascript("window.dispatchEvent(new Event('activitystatechange'))",null);
+    }
+    @Override protected void onPause() {
+        resumed=false;
+        if(web!=null) {notifyActivityState();web.onPause();}
+        super.onPause();
+    }
+    @Override protected void onResume() {
+        super.onResume();
+        resumed=true;
+        if(web!=null) {web.onResume();notifyActivityState();}
+    }
     @Override protected void onDestroy() {
         abandoned=true;
         if (job!=null)job.cancelled=true;

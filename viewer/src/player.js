@@ -1,3 +1,4 @@
+import { gameTime } from './media.js';
 import { ui, display, english } from './locale.js';
 // Scenario playback engine: walks a scenario_list (ScenarioData[]) the way
 // Stella.Scenes.ADV2.ADVPlayer does, with timings from ui/behaviour.json.
@@ -308,12 +309,12 @@ export class Player extends EventTarget {
         await this.titleCard(section, scene, token);
         if (token !== this.token) return;
       }
-      const t0 = performance.now();
+      const t0 = gameTime();
       this.dispatchEvent(new CustomEvent('line', { detail: { line, n, t: t0 } }));
       const next = await this.show(line, token);
       if (token !== this.token) return;
       last = line;
-      const detail = { line, n, t: performance.now(), elapsed: performance.now() - t0 };
+      const detail = { line, n, t: gameTime(), elapsed: gameTime() - t0 };
       // the line is still on screen here; comparison mode captures it before we move on
       if (this.afterLine) await this.afterLine(detail);
       this.dispatchEvent(new CustomEvent('lineDone', { detail }));
@@ -489,7 +490,7 @@ export class Player extends EventTarget {
     const cps = fullVoice ? T.text_speed_middle * 7
       : this.textOption === 1 ? T.text_speed_high * 10 : T.text_speed_middle * 10;
     const len = body.text.length;
-    const lineStart = performance.now();
+    const lineStart = gameTime();
     this.lineUp = true;                              // Ctrl now skips past this line (skipNow)
     // the moment the recordings date a line by (its bubble appears and typing starts)
     this.dispatchEvent(new CustomEvent('textStart', { detail: { line, t: lineStart } }));
@@ -501,7 +502,7 @@ export class Player extends EventTarget {
       this.wake = () => { skipped = true; };
       while (token === this.token && !skipped) {
         // the first character shows with the bubble's entry (client: ink 0.03-0.05 s into the entry clip)
-        const n = 1 + Math.floor((performance.now() - start) / 1000 * cps * this.timeScale);
+        const n = 1 + Math.floor((gameTime() - start) / 1000 * cps * this.timeScale);
         body.text.reveal(n);
         if (n >= len) break;
         await sleep(16);
@@ -540,7 +541,7 @@ export class Player extends EventTarget {
         const base = len * 0.1 / (this.textOption === 0 ? T.text_speed_middle : 1);
         const margin = this.B.auto.wait_talking_margin;
         const total = (base > 0 ? base + margin : 2 * margin) * 1000;
-        waitMs = Math.max(total / this.timeScale - (performance.now() - lineStart), margin * 1000 / this.timeScale);
+        waitMs = Math.max(total / this.timeScale - (gameTime() - lineStart), margin * 1000 / this.timeScale);
       }
       if (token !== this.token) return null;
       await this.waitAdvance(waitMs);
@@ -852,8 +853,8 @@ export class Player extends EventTarget {
     if ((this.auto || this.chooser) && !this.askChoices) {
       pick = this.chooser ? this.chooser(line, line.branch_list) : c.taken;
       if (isLocked(pick) && !isLocked(1 - pick)) pick = 1 - pick;
-      const shown = c.shown ?? CHOICE_DEFAULT + CHOICE_TIMES.press + (performance.now() - lineStart) / 1000;
-      const until = (shown - CHOICE_TIMES.press) * 1000 / this.timeScale - (performance.now() - lineStart);
+      const shown = c.shown ?? CHOICE_DEFAULT + CHOICE_TIMES.press + (gameTime() - lineStart) / 1000;
+      const until = (shown - CHOICE_TIMES.press) * 1000 / this.timeScale - (gameTime() - lineStart);
       await sleep(Math.max(0, until));
     } else {
       if (this.tapSkips) setSkipping(false);          // the choice waits for the player: a fast-forward ends here
@@ -1062,13 +1063,13 @@ export class Player extends EventTarget {
     if (ic.baseY == null) ic.baseY = ic.view.y;
     ic.view.y = ic.baseY;
     let on = true;
-    const t0 = performance.now();
+    const t0 = gameTime();
     everyTick(() => {
       if (!on || !arrow.view.visible || ic.view.destroyed) {
         if (!ic.view.destroyed) ic.view.y = ic.baseY;
         return false;
       }
-      const phase = ((performance.now() - t0) % 850) / 850;
+      const phase = ((gameTime() - t0) % 850) / 850;
       // crisp downward dip and bounce back (0 -> +7 -> 0 GUI units)
       ic.view.y = ic.baseY + Math.sin(phase * Math.PI) * 7;
     });
@@ -1096,9 +1097,9 @@ export class Player extends EventTarget {
     this.stage.playSe(total >= 50 || changed > 1 ? 'point_get2' : 'point_get1', 0.55);
     // Smooth real-time number roll-up / roll-down over 550 ms (click/tap snaps immediately)
     const roll = new Promise(resolve => {
-      const t0 = performance.now(), dur = 550;
+      const t0 = gameTime(), dur = 550;
       everyTick(() => {
-        const p = cancel?.stop ? 1 : Math.min(1, (performance.now() - t0) / dur);
+        const p = cancel?.stop ? 1 : Math.min(1, (gameTime() - t0) / dur);
         const e = 1 - (1 - p) ** 3;
         this.pointNodes.forEach((n, i) => {
           if (!gain[i]) return;
@@ -1168,10 +1169,10 @@ export class Player extends EventTarget {
     slot.view.addChild(cell.view);
     const rtTween = (ms, fn) => new Promise(resolve => {
       if (cancel?.stop || token !== this.token || cell.view.destroyed) { resolve(); return; }
-      const t0 = performance.now();
+      const t0 = gameTime();
       everyTick(() => {
         if (cancel?.stop || token !== this.token || cell.view.destroyed) { resolve(); return false; }
-        const p = Math.min(1, (performance.now() - t0) / ms);
+        const p = Math.min(1, (gameTime() - t0) / ms);
         fn(p);
         if (p >= 1) { resolve(); return false; }
       });
@@ -1308,7 +1309,7 @@ export class Player extends EventTarget {
     await this.cmds.run(line, 1, token);         // Movie_Init: card in, command[1], then the clip
     const video = st.playMovie(line.video, meta?.geometry, null, subs.map(display));
     if (this.holdSkip) st.stopMovie();           // Ctrl held: past the clip
-    this.dispatchEvent(new CustomEvent('textStart', { detail: { line, t: performance.now() } }));   // the clip starts
+    this.dispatchEvent(new CustomEvent('textStart', { detail: { line, t: gameTime() } }));   // the clip starts
     let i = 0;
     await new Promise(resolve => {
       let over = false;

@@ -1,3 +1,4 @@
+import { playMedia } from './media.js';
 import { ui as uiLabel } from './locale.js';
 // The talk log (backlog), as the client draws it: Stella.Scenes.ADV2.Log (View, TalkCell, ReuseScroll) with the prefabs
 // adv_talk_log_ui and adv_talk_log_cell (docs/notes/play-mode.md, "Backlog").
@@ -242,7 +243,7 @@ export class Backlog {
         const cleanup = () => { if (this.voiceAudio === a) this.voiceAudio = null; releaseMedia(a); };
         a.onended = cleanup;
         a.onerror = cleanup;
-        a.play().catch(cleanup);
+        playMedia(a).catch(cleanup);
         return;
       }
     }

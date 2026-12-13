@@ -1,3 +1,4 @@
+import { playMedia } from './media.js';
 import { english } from './locale.js';
 
 async function optional(path) {
@@ -46,6 +47,12 @@ export function showVideo(stage, name, game, { settings, index, gameCaptions, se
   setMovieLandscape?.(movieDisplay === 'auto');
   let hd = movieQuality === 'hd' && !!episode && !!video.canPlayType('video/mp4; codecs="avc1.640028"');
   let attempt = 0;
+  let request, movieURL;
+  function releaseSource() {
+    request?.abort();
+    if (movieURL) URL.revokeObjectURL(movieURL);
+    request = movieURL = null;
+  }
   let raf;
   const stop = () => { if (stage.movie === video) stage.stopMovie(); };
   const tick = () => {
@@ -61,8 +68,9 @@ export function showVideo(stage, name, game, { settings, index, gameCaptions, se
       stop();
     }
   }
-  function play() {
+  async function play() {
     const id = ++attempt;
+    releaseSource();
     const fail = () => {
       if (stage.movie !== video || id !== attempt) return;
       if (!hd) return stop();
@@ -72,13 +80,26 @@ export function showVideo(stage, name, game, { settings, index, gameCaptions, se
     video.onerror = fail;
     video.onended = stop;
     box.classList.toggle('crop', movieDisplay === 'crop');
-    video.src = hd ? '/movie-hd/' + name + '.mp4' : '/movie/' + name + '.webm';
-    video.play().catch(err => {
+    const path = hd ? '/movie-hd/' + name + '.mp4' : '/movie/' + name + '.webm';
+    if (window.RezelosMobile) {
+      // WebView can stall on a later range request through shouldInterceptRequest.
+      // Give the decoder one seekable local clip, released on skip, fallback or end.
+      request = new AbortController();
+      try {
+        const response = await fetch(path, { signal: request.signal });
+        if (!response.ok) return fail();
+        const blob = await response.blob();
+        if (id !== attempt || stage.movie !== video) return;
+        movieURL = URL.createObjectURL(blob);
+        video.src = movieURL;
+      } catch { return fail(); }
+    } else video.src = path;
+    playMedia(video).catch(err => {
       if (id !== attempt || stage.movie !== video) return;
       if (err.name !== 'NotAllowedError') return fail();
       const resume = document.createElement('button');
       resume.textContent = '▶';
-      resume.onclick = e => { e.stopPropagation(); resume.remove(); video.play().catch(fail); };
+      resume.onclick = e => { e.stopPropagation(); resume.remove(); playMedia(video).catch(fail); };
       box.append(resume);
     });
   }
@@ -91,6 +112,8 @@ export function showVideo(stage, name, game, { settings, index, gameCaptions, se
   };
   window.addEventListener('keydown', keys, true);
   video.__release = () => {
+    attempt++;
+    releaseSource();
     clearTimeout(hintTimer);
     cancelAnimationFrame(raf);
     window.removeEventListener('keydown', keys, true);

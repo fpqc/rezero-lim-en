@@ -1,0 +1,145 @@
+import { _electron, chromium } from '../viewer/node_modules/playwright-core/index.mjs'
+import assert from 'node:assert/strict'
+import path from 'node:path'
+import fs from 'node:fs'
+const log = (...args) => fs.writeSync(2,new Date().toISOString()+' '+args.join(' ')+'\n')
+const exe = process.argv[2]
+const profile = path.resolve('.release',process.argv[3] || 'desktop-test')
+assert.ok(profile.startsWith(path.resolve('.release') + path.sep))
+const clean = !fs.existsSync(path.join(profile,'packs/japanese-v1.2/data/index.json'))
+async function music(page, expected) {
+  await page.waitForFunction(name => {
+    const {bgmName,bgm} = window.viewer.stage
+    return bgmName===name && !bgm.paused && !bgm.muted && bgm.currentTime>0.3
+  },expected)
+  const peak = await page.evaluate(async () => {
+    const audio = window.viewer.stage.bgm
+    const ctx = new AudioContext()
+    const stream = audio.captureStream()
+    try {
+      const meter = ctx.createAnalyser()
+      ctx.createMediaStreamSource(stream).connect(meter)
+      const samples = new Float32Array(meter.fftSize)
+      let peak = 0
+      for (let i=0;i<12;i++) {
+        await new Promise(resolve=>setTimeout(resolve,80))
+        meter.getFloatTimeDomainData(samples)
+        peak=Math.max(peak,...samples)
+      }
+      return peak
+    } finally {
+      stream.getTracks().forEach(t=>t.stop())
+      await ctx.close()
+    }
+  })
+  assert.ok(peak>0.001,'Silent music: '+expected)
+  log('Music',expected,'peak',peak)
+}
+log('Starting Electron',profile)
+const app = await _electron.launch({
+  executablePath:exe ? path.resolve(exe) : undefined,
+  args:[...(!exe ? ['desktop'] : []),'--user-data-dir='+profile],
+  timeout:60000
+})
+try {
+  const page = await app.firstWindow()
+  page.on('pageerror', e=>log('Page error',e))
+  page.on('console', m=>{if(m.type()==='error')log(m.text().slice(0,250))})
+  page.setDefaultTimeout(45000)
+  await page.waitForLoadState()
+  log('Loaded',page.url())
+  assert.equal(await page.evaluate(()=>typeof require),'undefined')
+  if (clean) {
+    assert.equal(await page.locator('h1').innerText(),'Install game files')
+    assert.equal(await page.evaluate(async()=> (await window.setup.request('status')).hd),false)
+    log('First launch passed')
+    const volume = path.resolve('.release/rezelos.7z.001')
+    if (fs.existsSync(volume)) {
+      await app.evaluate(({dialog},volume)=>{
+        dialog.showOpenDialog=async()=>({filePaths:[volume]})
+      },volume)
+      await page.click('[data-action=archive]')
+      await page.waitForFunction(()=>document.querySelector('[role=status]').textContent.startsWith('Checking'))
+      await page.click('#cancel')
+      await page.waitForFunction(()=>document.querySelector('[role=status]').textContent.includes('cancelled'))
+      assert.ok(!fs.existsSync(path.join(profile,'packs/japanese-v1.2')))
+      log('Cancellation passed')
+    }
+  } else {
+    await page.waitForFunction(()=>window.viewer?.shell?.screen==='home')
+    log('Home ready')
+    await music(page,'bgm_sim_home')
+    for (const src of ['/movie/adv_movie_01004a.webm','/movie-hd/adv_movie_01004a.mp4']) {
+      if (src.includes('hd') && !fs.existsSync(path.join(profile,'packs/hd-v1'))) continue
+      const result = await page.evaluate(async src=>{
+        const res = await fetch(src,{headers:{Range:'bytes=20-39'}})
+        const video = document.createElement('video')
+        video.muted = true
+        video.src = src
+        await Promise.race([video.play(),new Promise((_,reject)=>setTimeout(()=>reject(Error('play timeout')),12000))])
+        await new Promise((resolve,reject)=>{
+          video.onseeked=resolve
+          video.onerror=()=>reject(Error(video.error.message))
+          setTimeout(()=>reject(Error('seek timeout')),12000)
+          video.currentTime=video.duration/2
+        })
+        video.pause()
+        return [res.status,(await res.arrayBuffer()).byteLength,video.videoWidth,video.currentTime]
+      },src)
+      log(src,...result)
+      assert.deepEqual(result.slice(0,2),[206,20])
+      assert.ok(result[2]>0 && result[3]>0)
+    }
+    await page.evaluate(async()=>{
+      const {shell,player}=window.viewer
+      await shell.startStory(shell.story.find(s=>s.id===1),1)
+      player.textOption=2
+    })
+    const expected = JSON.parse(fs.readFileSync('viewer/public/locale-en/story/0.json'))['data/scenario/ch000_s1.json'][0].msg_text[1]
+    await page.waitForFunction(text=>window.viewer.player.panels.system.find('txt_tell').text.full===text,expected)
+    log('Story',await page.evaluate(()=>window.viewer.player.panels.system.find('txt_tell').text.full))
+    await music(page,'bgm_adv_fuon02_cd2_14')
+    await page.evaluate(()=>window.viewer.shell.autosave())
+    assert.equal(await page.evaluate(()=>JSON.parse(localStorage['rezelos.saves']).auto.section),1)
+    await page.reload()
+    await page.waitForFunction(()=>window.viewer?.shell?.screen==='home')
+    assert.equal(await page.evaluate(()=>window.viewer.shell.saves.auto.section),1)
+    log('Autosave survived reload')
+    if (process.env.BROWSER_PATH) {
+      const browser = await chromium.launch({executablePath:process.env.BROWSER_PATH})
+      const file = path.join(profile,'browser-backup.json')
+      try {
+        const old = await browser.newPage()
+        await old.route('http://127.0.0.1:5180/export-saves.html',route =>
+          route.fulfill({path:'desktop/export-saves.html',contentType:'text/html'}))
+        await old.goto('http://127.0.0.1:5180/export-saves.html')
+        const values = await page.evaluate(()=>({...localStorage}))
+        values['rezelos.language']='ja'
+        values['rezelos.settings']='{"movieQuality":"original"}'
+        await old.evaluate(data=>Object.assign(localStorage,data),values)
+        await old.reload()
+        const download = old.waitForEvent('download')
+        await old.click('button')
+        await (await download).saveAs(file)
+      } finally { await browser.close() }
+      const reload = page.waitForEvent('load')
+      await app.evaluate(({Menu,dialog},file)=>{
+        dialog.showOpenDialog=async()=>({filePaths:[file]})
+        dialog.showMessageBox=async()=>({response:1})
+        dialog.showErrorBox=(_title,msg)=>{throw Error(msg)}
+        return Menu.getApplicationMenu().items.find(i=>i.label==='Game').submenu.items.find(i=>i.label.startsWith('Import')).click()
+      },file)
+      await reload
+      await page.waitForFunction(()=>window.viewer?.shell?.screen==='home')
+      assert.equal(await page.evaluate(()=>localStorage['rezelos.language']),'ja')
+      assert.equal(await page.evaluate(()=>window.viewer.shell.saves.auto.section),1)
+      assert.ok(fs.readdirSync(profile).some(name=>name.startsWith('before-import-')))
+      await page.evaluate(()=>localStorage.setItem('rezelos.language','en'))
+      await page.reload()
+      log('Browser export, desktop import and backup passed')
+    }
+    await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows()[0].setFullScreen(true))
+    assert.ok(await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows()[0].isFullScreen()))
+    log('Fullscreen passed')
+  }
+} finally { await app.close() }

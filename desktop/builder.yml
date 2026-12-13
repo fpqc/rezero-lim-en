@@ -1,0 +1,40 @@
+appId: org.rezelos.story.desktop
+productName: ReZERO Lost in Memories English
+artifactName: ReZERO-LIM-v1.01-${os}-${arch}.${ext}
+directories:
+  output: ../.release/desktop
+icon: generated/icon.png
+files:
+  - main.cjs
+  - preload.cjs
+  - assets.cjs
+  - protocol.cjs
+  - saves.cjs
+  - inventory/**
+  - setup/**
+  - generated/icon.png
+  - from: ../viewer/dist
+    to: web
+    filter: [index.html, "assets/**"]
+  - from: ../viewer/public
+    to: web
+    filter: ["locale-en/**/*.json", game-captions-en.json]
+extraResources:
+  - from: generated/tools
+    to: tools
+  - export-saves.html
+win:
+  target: nsis
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  deleteAppDataOnUninstall: false
+mac:
+  target: dmg
+  category: public.app-category.games
+  identity: "-"
+linux:
+  target: AppImage
+  category: Game
+  executableName: rezero-lim-en
+publish: null

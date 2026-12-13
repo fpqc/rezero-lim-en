@@ -1,3 +1,4 @@
+import { playMedia } from '../media.js';
 // Widgets for the game shell (home, story select, menus), drawn the way the client's uGUI prefabs draw them.
 //
 // Everything is laid out in the client's GUI design frame, 1080 x 1920 (SafeFrame / SetCanvasBounds), fitted into the
@@ -100,7 +101,7 @@ export function click(kind = 'decide') {
     const cleanup = () => releaseMedia(a);
     a.addEventListener('ended', cleanup, { once: true });
     a.addEventListener('error', cleanup, { once: true });
-    a.play().catch(cleanup);
+    playMedia(a).catch(cleanup);
   } catch { /* no audio */ }
 }
 

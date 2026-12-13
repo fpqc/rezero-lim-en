@@ -36,7 +36,7 @@ Choose **Download HD movies** over Wi-Fi (1.60 GB, allow 1.8 GB free).
 Keep the app open. Interrupted HD downloads start over. You can also select
 the [HD ZIP](https://github.com/fpqc/rezero-lim-en/releases/download/hd-v1/ReZERO-LIM-HD-v1.zip) or the full ZIP locally. Original movies continue to work. The main game uses
 the portrait story frame, with native landscape rotation for Automatic movies.
-Settings and saves are local. Install an update over the existing app to keep
+Backgrounding the app pauses music, voices, effects, movies and Auto mode. Return to the game to resume. Settings and saves are local. Install an update over the existing app to keep
 them. Uninstalling or clearing app data removes the installation and saves.
 
 ## Build from the repository root on Windows

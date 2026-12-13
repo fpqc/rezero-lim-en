@@ -1,0 +1,183 @@
+const {app,BrowserWindow,Menu,dialog,ipcMain,protocol,session,screen,shell} = require('electron')
+const fs = require('node:fs')
+const path = require('node:path')
+const {install,installed,detect} = require('./assets.cjs')
+const {handler} = require('./protocol.cjs')
+const {keys,parse,storage} = require('./saves.cjs')
+const title = 'Re:ZERO Lost in Memories English v1.01'
+const home = 'lim://game/'
+const setup = home + 'setup/index.html'
+const resources = app.isPackaged ? process.resourcesPath : __dirname
+const web = app.isPackaged ? path.join(__dirname,'web') : path.join(__dirname,'../viewer/dist')
+const binary = path.join(app.isPackaged ? resources : path.join(__dirname,'generated'),
+  'tools',process.platform === 'win32' ? '7z.exe' : '7zz')
+const profile = app.getPath('userData')
+const dir = path.join(profile,'packs')
+const bounds = path.join(profile,'window.json')
+const roots = installed(dir)
+let game, installer, operation
+
+app.enableSandbox()
+app.setAppUserModelId('org.rezelos.story.desktop')
+protocol.registerSchemesAsPrivileged([{scheme:'lim', privileges:{
+  standard:true,secure:true,supportFetchAPI:true,stream:true,corsEnabled:true
+}}])
+
+function windowFor(options) {
+  const win = new BrowserWindow({
+    title, backgroundColor:'#241939',icon:path.join(__dirname,'generated/icon.png'),
+    webPreferences:{sandbox:true,contextIsolation:true,nodeIntegration:false,
+      preload:path.join(__dirname,'preload.cjs')}, ...options
+  })
+  win.webContents.setWindowOpenHandler(() => ({action:'deny'}))
+  win.webContents.on('will-navigate', e => e.preventDefault())
+  win.on('page-title-updated', e => e.preventDefault())
+  return win
+}
+function openGame() {
+  if (game) return game.focus()
+  let state = {}
+  try { state = JSON.parse(fs.readFileSync(bounds,'utf8')) } catch {}
+  const {width,height} = screen.getPrimaryDisplay().workAreaSize
+  game = windowFor({width:Math.min(state.width || 1100,width),height:Math.min(state.height || 860,height),
+    minWidth:420,minHeight:480})
+  if (state.maximized) game.maximize()
+  game.on('close', () => {
+    const {width,height} = game.getNormalBounds()
+    fs.writeFileSync(bounds,JSON.stringify({width,height,maximized:game.isMaximized()}))
+  })
+  game.on('closed', () => { game = null })
+  game.loadURL(home)
+  menu()
+}
+
+function openSetup() {
+  if (installer) return installer.focus()
+  if (roots.hd && roots.base) return
+  installer = windowFor({width:580,height:680,minWidth:460,minHeight:560,
+    parent:game || undefined,modal:!!game})
+  installer.removeMenu()
+  installer.on('close', e => {
+    if (operation) {
+      e.preventDefault()
+      operation.abort()
+    }
+  })
+  installer.on('closed', () => { installer = null })
+  installer.loadURL(setup)
+}
+function start() {
+  if (roots.base) openGame()
+  else openSetup()
+}
+function trusted(event, win, url) {
+  return win && event.sender === win.webContents && event.senderFrame === win.webContents.mainFrame &&
+    event.senderFrame.url === url
+}
+ipcMain.on('packs', event => { if (trusted(event,game,home)) openSetup() })
+ipcMain.handle('setup', async (event, action) => {
+  if (!trusted(event,installer,setup)) return
+  if (action === 'cancel') return operation?.abort()
+  if (operation) return
+  const nearby = detect(path.dirname(app.getPath('exe')))
+  if (action === 'status') return {hd:!!roots.base, nearby:!!nearby}
+  if (!['download','folder','archive','nearby'].includes(action)) return
+  operation = new AbortController()
+  let last = 0
+  const report = (label,pct) => {
+    if (Date.now()-last < 150 && pct !== 1) return
+    last = Date.now()
+    installer.setProgressBar(pct)
+    installer.webContents.send('progress',label,pct)
+  }
+  try {
+    let source
+    if (action === 'nearby') {
+      if (!nearby) throw Error('Game folder no longer available.')
+      source = nearby
+      action = 'folder'
+    } else if (action !== 'download') {
+      const folder = action === 'folder'
+      const result = await dialog.showOpenDialog(installer, {
+        properties:[folder ? 'openDirectory' : 'openFile'],
+        filters:folder ? [] : [{name:'Game archives', extensions:['001','zip']}]
+      })
+      if (result.canceled) return {}
+      source = result.filePaths[0]
+    }
+    const kind = source ? action : roots.base ? 'hd' : 'base'
+    Object.assign(roots,await install(dir,binary,kind,source,report,operation.signal))
+    operation = null
+    if (game) {
+      menu()
+      await dialog.showMessageBox(installer,{message:'HD movies installed. Restart the game after saving to enable them.'})
+    } else openGame()
+    installer.close()
+  } catch (e) {
+    return {error:operation?.signal.aborted ? 'Installation cancelled. Retry to resume downloads.' : e.message}
+  }
+  finally {
+    operation = null
+    if (installer) installer.setProgressBar(-1)
+  }
+})
+
+async function saves(importing) {
+  const wc = game.webContents
+  const run = values => wc.executeJavaScript('(' + storage.toString() + ')(' + JSON.stringify(keys) + ',' + JSON.stringify(values) + ')')
+  try {
+    if (!importing) {
+      const out = await dialog.showSaveDialog(game,{defaultPath:'ReZERO-saves.json'})
+      if (!out.canceled) fs.writeFileSync(out.filePath,await run(null))
+      return
+    }
+    const result = await dialog.showOpenDialog(game,{filters:[{name:'Save backup',extensions:['json']}]})
+    if (result.canceled) return
+    const file = result.filePaths[0]
+    if (fs.statSync(file).size > 32 * 1024 * 1024) throw Error('Backup is too large.')
+    const values = parse(fs.readFileSync(file,'utf8'))
+    const backup = path.join(profile,'before-import-' + Date.now() + '.json')
+    const choice = await dialog.showMessageBox(game,{buttons:['Cancel','Import'],defaultId:0,cancelId:0,
+      message:'Replace all saves, progress and settings and restart?',
+      detail:'Your current data will be backed up to ' + backup})
+    if (choice.response !== 1) return
+    fs.writeFileSync(backup,await run(null),{flag:'wx'})
+    await run(values)
+    wc.reload()
+  } catch (e) { dialog.showErrorBox('Save transfer failed', e.message) }
+}
+
+function menu() {
+  Menu.setApplicationMenu(Menu.buildFromTemplate([
+    ...(process.platform === 'darwin' ? [{role:'appMenu'}] : []),
+    {label:'Game',submenu:[
+      {label:'HD movie pack…',enabled:!roots.hd,click:openSetup},
+      {label:'Import saves…',click:()=>saves(true)},
+      {label:'Export saves…',click:()=>saves(false)},
+      {label:'Get browser export page…',click:async () => {
+        const out = await dialog.showSaveDialog(game,{defaultPath:'export-saves.html',
+          title:'Save in your old game’s viewer/dist folder, then visit /export-saves.html there'})
+        if (!out.canceled) fs.copyFileSync(path.join(resources,'export-saves.html'),out.filePath)
+      }},
+      {label:'Show game data',click:()=>shell.openPath(profile)},
+      {type:'separator'},{role:'quit'}
+    ]},
+    {label:'Window',submenu:[{role:'togglefullscreen',accelerator:'F11'},{role:'minimize'},{role:'close'}]}
+  ]))
+}
+if (!app.requestSingleInstanceLock()) app.quit()
+else {
+  app.on('second-instance', () => {
+    const win = installer || game
+    if (win?.isMinimized()) win.restore()
+    win?.focus()
+  })
+  app.on('window-all-closed', () => app.quit())
+  app.whenReady().then(() => {
+    session.defaultSession.setPermissionRequestHandler((_wc,_permission,cb) => cb(false))
+    session.defaultSession.setPermissionCheckHandler(() => false)
+    protocol.handle('lim',handler(web,roots))
+    Menu.setApplicationMenu(null)
+    start()
+  })
+}

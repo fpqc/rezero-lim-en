@@ -1,3 +1,4 @@
+import { gameTime } from './media.js';
 // Timers on the shared ticker, in real milliseconds like setTimeout. A hidden page
 // throttles setTimeout to about once a second and stops animation frames, but
 // main.js keeps the ticker pumped (unattended comparison runs), so playback and
@@ -6,9 +7,9 @@ import * as PIXI from 'pixi.js';
 
 // call fn once ms have passed; returns a function that cancels it
 export function after(ms, fn) {
-  const end = performance.now() + ms;
+  const end = gameTime() + ms;
   const tick = () => {
-    if (performance.now() < end) return;
+    if (gameTime() < end) return;
     PIXI.Ticker.shared.remove(tick);
     fn();
   };
@@ -26,9 +27,9 @@ export function setSkipping(on) { fastForward = !!on; }
 
 // a sleep a fast-forward ends early
 export const sleep = ms => new Promise(r => {
-  const end = performance.now() + ms;
+  const end = gameTime() + ms;
   const tick = () => {
-    if (performance.now() < end && !fastForward) return;
+    if (gameTime() < end && !fastForward) return;
     PIXI.Ticker.shared.remove(tick);
     r();
   };
