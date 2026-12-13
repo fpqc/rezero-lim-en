@@ -19,8 +19,7 @@ import java.util.Locale;
 import java.util.concurrent.Executors;
 
 public final class MainActivity extends Activity {
-    // No public HD host yet. Only an HTTPS ZIP matching the HD inventory can be enabled.
-    private static final String HD_URL="";
+    private static final String HD_URL="https://github.com/fpqc/rezero-lim-en/releases/download/hd-v1/ReZERO-LIM-HD-v1.zip";
     private static final int PICK=10;
     private static final int WHITE=0xfff9f6ff, SOFT=0xffd5cce4, GOLD=0xfff8d69b;
     private static final java.util.concurrent.ExecutorService WORK=Executors.newSingleThreadExecutor();
@@ -117,16 +116,15 @@ public final class MainActivity extends Activity {
             button("Download original assets  ·  3.05 GB",true,v->start(null,false));
         }
         text(installed?"Original movies installed":"Offline install",18,WHITE,24).setTypeface(Typeface.DEFAULT_BOLD);
-        text(installed?"Choose the complete mobile ZIP to add the HD movies. Your story progress stays on this device.":
+        text(installed?"Download over Wi-Fi or choose the HD or full ZIP. Allow 1.8 GB free. Your story progress stays on this device.":
             "Choose the single mobile ZIP. The full archive installs the base game and HD movies together. Allow 5.7 GB free in addition to the ZIP.",14,SOFT,5);
-        button("Choose local archive",installed,v->{
+        button("Choose local archive",false,v->{
             Intent i=new Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*")
                 .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_GRANT_WRITE_URI_PERMISSION);
             startActivityForResult(i,PICK);
         });
-        if (!Installer.hd(root)) {
-            button(HD_URL.isEmpty()?"Download HD movies  ·  Unavailable":"Download HD movies",
-                false,installed && !HD_URL.isEmpty()?v->start(null,true):null);
+        if (installed && !Installer.hd(root)) {
+            button("Download HD movies  ·  1.60 GB",true,v->start(null,true));
         }
         if (installed) button("Return to game",false,v->game());
     }
@@ -158,6 +156,7 @@ public final class MainActivity extends Activity {
         add(bar,dp(18),14);
         amount=text("",14,GOLD,6);
         text(local!=null?"Keep the app open while we unpack and verify your files. You can choose whether to keep the archive when setup finishes.":
+            downloadHd?"Keep the app open while we verify the movies. Interrupted HD downloads restart from the beginning.":
             "Keep the app open. If the original download stops, choose Download again to resume.",15,SOFT,18);
         cancel=button("Cancel",false,v->cancel());
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);

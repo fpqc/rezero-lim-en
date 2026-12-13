@@ -32,16 +32,18 @@ Back and dismissal keep it. A read-only provider can refuse deletion.
 Never send the signing directory.
 
 If HD is absent, open **Settings → Additional Options → HD movie pack**.
-The full ZIP can add HD later. The separate internet download is disabled
-until there is a host. Original movies continue to work. The main game uses
+Choose **Download HD movies** over Wi-Fi (1.60 GB, allow 1.8 GB free).
+Keep the app open. Interrupted HD downloads start over. You can also select
+the [HD ZIP](https://github.com/fpqc/rezero-lim-en/releases/download/hd-v1/ReZERO-LIM-HD-v1.zip) or the full ZIP locally. Original movies continue to work. The main game uses
 the portrait story frame, with native landscape rotation for Automatic movies.
 Settings and saves are local. Install an update over the existing app to keep
 them. Uninstalling or clearing app data removes the installation and saves.
 
 ## Build from the repository root on Windows
 
-Requires a restored checkout, both cached Japanese v1.2 volumes, generated
-HD movies and English packs, Node, Python 3.10+, 7-Zip, and JDK 24. Set
+Follow the [source setup](../README.md#build-from-source) first. Keep both
+Japanese volumes in .release/ and extract the HD ZIP into viewer/public/
+so viewer/public/movie-hd/index.json exists. Requires Node, Python 3.10+, 7-Zip, and JDK 24. Set
 `JAVA_HOME` to the JDK directory if it is outside the default location.
 Keep Android System WebView current. The minimum SDK is 28 and the target is
 36. Android SDK tools and dependencies are staged locally.
@@ -74,7 +76,7 @@ under `.release/android/signing/`. Back up that directory privately before
 cleaning the build cache. Updates need this same key and a higher versionCode.
 
 The remote HD endpoint is `HD_URL` in `android/src/MainActivity.java`.
-Keep it empty until a compatible HTTPS ZIP is available. That ZIP must have
+The versioned release ZIP must have
 `movie-hd/` at the root and match the bundled HD inventory. With an existing
 base install the importer accepts the HD-only archive or the full ZIP.
 The APK opens only local viewer resources. Android's native installer handles

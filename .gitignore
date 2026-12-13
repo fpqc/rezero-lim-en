@@ -26,6 +26,7 @@ analysis/stringliteral.json
 viewer/public/*
 /animation source/
 !viewer/public/locale-en/
+!viewer/public/game-captions-en.json
 viewer/extract/
 
 # archive: source material and caches (large, or regenerated)

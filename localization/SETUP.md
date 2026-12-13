@@ -1,6 +1,6 @@
 # Reproducing the English viewer
 
-The source checkout preserves the full upstream history. The English branch starts at v1.2, commit `5810098921118e21dc15d13cf8ea0ff382316eb4`. The two release volumes total 3,046,400,350 bytes. The v1.2 archives provide the compiled, corrected scripts and runtime media absent from Git. Both volumes are required. [Upstream release](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2)
+The English viewer is based on v1.2, commit `5810098921118e21dc15d13cf8ea0ff382316eb4`. The two release volumes total 3,046,400,350 bytes. The v1.2 archives provide the compiled, corrected scripts and runtime media absent from Git. Both volumes are required. [Upstream release](https://github.com/Kumiko7/rezelos-port/releases/tag/v1.2)
 
 ## Restore, build and run
 
