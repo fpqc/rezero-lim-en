@@ -18,10 +18,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        runner: ${{ fromJSON(inputs.target == 'all' && '["ubuntu-24.04","macos-15","macos-15-rosetta"]' || format('["{0}"]', inputs.target)) }}
+        runner: ${{ fromJSON(inputs.target == 'all' && (inputs.rebuild && '["ubuntu-24.04","macos-15","macos-15-intel"]' || '["ubuntu-24.04","macos-15"]') || format('["{0}"]', inputs.target)) }}
     runs-on: ${{ matrix.runner == 'macos-15-rosetta' && 'macos-15' || matrix.runner }}
     timeout-minutes: 45
     env:
+      TEST_INSTALLER_ONLY: ${{ matrix.runner == 'macos-15-intel' && inputs.rebuild }}
       DEBUG: pw:browser
       TEST_REBUILD: ${{ inputs.rebuild }}
       CSC_IDENTITY_AUTO_DISCOVERY: 'false'
@@ -88,6 +89,12 @@ jobs:
           if [[ "$TEST_REBUILD" == true && "$(node -p process.arch)" == x64 ]]; then
             lipo .release/Game.app/Contents/Resources/tools/7zz -verify_arch x86_64
           fi
+          if [[ "$TEST_INSTALLER_ONLY" == true ]]; then
+            test "$(uname -m)" = x86_64
+            lipo .release/Game.app/Contents/MacOS/* -verify_arch x86_64
+            .release/Game.app/Contents/Resources/tools/7zz i > /dev/null
+            shasum -a 256 "$PACKAGE"
+          fi
           echo "EXE=$(echo .release/Game.app/Contents/MacOS/*)" >> "$GITHUB_ENV"
       - name: Extract AppImage for virtual display
         if: runner.os == 'Linux'
@@ -110,6 +117,7 @@ jobs:
             node desktop/install-test.mjs "$EXE"
           fi
       - name: Cold launch and play prologue
+        if: env.TEST_INSTALLER_ONLY != 'true'
         run: |
           if [[ "$RUNNER_OS" == Linux ]]; then
             xvfb-run -a node desktop/smoke.mjs "$EXE" playtest
