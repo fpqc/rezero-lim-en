@@ -38,7 +38,8 @@ async function music(page, expected) {
 log('Starting Electron',profile)
 const app = await _electron.launch({
   executablePath:exe ? path.resolve(exe) : undefined,
-  args:[...(!exe ? ['desktop'] : []),'--user-data-dir='+profile],
+  args:[...(!exe ? ['desktop'] : []),'--user-data-dir='+profile,
+    ...(process.env.GITHUB_ACTIONS ? ['--use-angle=swiftshader'] : [])],
   timeout:60000
 })
 try {
@@ -95,10 +96,35 @@ try {
       await shell.startStory(shell.story.find(s=>s.id===1),1)
       player.textOption=2
     })
-    const expected = JSON.parse(fs.readFileSync('viewer/public/locale-en/story/0.json'))['data/scenario/ch000_s1.json'][0].msg_text[1]
+    const scenario = 'data/scenario/ch000_s1.json'
+    const patches = JSON.parse(fs.readFileSync('viewer/public/locale-en/story/0.json'))[scenario]
+    const expected = patches[0].msg_text[1]
     await page.waitForFunction(text=>window.viewer.player.panels.system.find('txt_tell').text.full===text,expected)
     log('Story',await page.evaluate(()=>window.viewer.player.panels.system.find('txt_tell').text.full))
     await music(page,'bgm_adv_fuon02_cd2_14')
+    const lines = await page.evaluate(async key=>(await fetch('/'+key)).json(),scenario)
+    const reply = patches[lines.findIndex(line=>line.scenario_id===17)].branch_list[1]
+    await page.evaluate(async()=>{
+      const {shell,player}=window.viewer
+      await shell.startStory(shell.story.find(s=>s.id===1),17)
+      player.textOption=2
+    })
+    await page.waitForFunction(label=>{
+      const p=window.viewer.player
+      return p.pendingChoice && p.choose.find('root_subaru_r').find('txt_tell').text.full===label
+    },reply.msg_quote_subject[1])
+    for (let i=0;i<12;i++) {
+      await page.keyboard.press('2')
+      await page.waitForTimeout(300)
+      if (await page.evaluate(()=>window.viewer.history.some(h=>h.id===18))) break
+    }
+    await page.waitForFunction(()=>window.viewer.history.some(h=>h.id===18))
+    assert.equal(await page.evaluate(()=>window.viewer.history.find(h=>h.id===17).choice.pick),1)
+    await page.keyboard.press('l')
+    await page.waitForFunction(text=>window.viewer.backlog.isOpen &&
+      window.viewer.backlog.entries.some(e=>e.text===text),reply.msg_quote[1])
+    await page.keyboard.press('l')
+    log('Choice 2 reached line 18 and appeared in English backlog')
     await page.evaluate(()=>window.viewer.shell.autosave())
     assert.equal(await page.evaluate(()=>JSON.parse(localStorage['rezelos.saves']).auto.section),1)
     await page.reload()
@@ -139,6 +165,10 @@ try {
       log('Browser export, desktop import and backup passed')
     }
     await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows()[0].setFullScreen(true))
+    for (let i=0;i<50;i++) {
+      if (await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows()[0].isFullScreen())) break
+      await page.waitForTimeout(200)
+    }
     assert.ok(await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows()[0].isFullScreen()))
     log('Fullscreen passed')
   }

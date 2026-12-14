@@ -1,0 +1,68 @@
+name: Play published v1.01
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  play:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: ubuntu-24.04
+            file: linux-x86_64.AppImage
+            sha: a7e0fdc784242fd633efd50945473b57d063c899e47131dc69073654bda5f236
+          - runner: macos-15
+            file: mac-arm64.dmg
+            sha: 07dc0b6f049b50aa0fd2e21bdb52392e2c40219ece518d3a0a164ae967aaca67
+          - runner: macos-15-intel
+            file: mac-x64.dmg
+            sha: 69d33fd4fda0810e3c11178adf7ab4e54b976ae3c562a8e2a0398c1961139624
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 30
+    env:
+      npm_config_cache: ${{ github.workspace }}/.release/npm-cache
+      PACKAGE: ReZERO-LIM-v1.01-${{ matrix.file }}
+      SHA256: ${{ matrix.sha }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.22.3
+      - run: npm ci --prefix viewer --ignore-scripts
+      - name: Verify published package
+        run: |
+          df -h .
+          curl -fsSL --retry 3 -o "$PACKAGE" "https://github.com/fpqc/rezero-lim-en/releases/download/v1.01/$PACKAGE"
+          echo "$SHA256  $PACKAGE" | shasum -a 256 -c -
+      - name: Copy application from DMG
+        if: runner.os == 'macOS'
+        run: |
+          mkdir -p .release/mount
+          hdiutil attach "$PACKAGE" -readonly -nobrowse -mountpoint "$PWD/.release/mount"
+          ditto .release/mount/*.app .release/Game.app
+          hdiutil detach "$PWD/.release/mount"
+          echo "EXE=$(echo .release/Game.app/Contents/MacOS/*)" >> "$GITHUB_ENV"
+      - name: Extract AppImage for virtual display
+        if: runner.os == 'Linux'
+        run: |
+          chmod +x "$PACKAGE"
+          "./$PACKAGE" --appimage-extract > /dev/null
+          echo "EXE=squashfs-root/rezero-lim-en" >> "$GITHUB_ENV"
+      - name: Install Japanese assets and HD movies
+        run: |
+          file "$EXE"
+          if [[ "$RUNNER_OS" == Linux ]]; then
+            xvfb-run -a node desktop/install-test.mjs "$EXE"
+          else
+            node desktop/install-test.mjs "$EXE"
+          fi
+      - name: Cold launch and play prologue
+        run: |
+          if [[ "$RUNNER_OS" == Linux ]]; then
+            xvfb-run -a node desktop/smoke.mjs "$EXE" playtest
+          else
+            node desktop/smoke.mjs "$EXE" playtest
+          fi
