@@ -19,8 +19,14 @@ final class GameClient extends WebViewClient {
     private final boolean packedAtLaunch;
 
     boolean packed(){return pack!=null;}
-    synchronized void close(){
+    synchronized void activate(ZipFile verified) throws IOException {
+        if(closed){verified.close();throw new IOException("Reopen the game to finish conversion.");}
         checked=true;
+        pack=verified;
+    }
+    private boolean closed;
+    synchronized void close(){
+        checked=closed=true;
         if(pack!=null) try {pack.close();} catch(IOException ignored){}
         pack=null;
     }

@@ -119,11 +119,11 @@ public final class MainActivity extends Activity {
         }
         if(Installer.loose(root)){
             if(!new File(root,Pack.NAME).exists() || client!=null && !client.packed()){
-                text("Convert offline with 4 GB free. Your original files stay available for older versions.",15,SOFT,16);
+                text("Your original files stay in place until you choose to convert them. Conversion needs 4 GB free and removes verified originals automatically. HD movies stay separate.",15,SOFT,16);
                 button("Convert installed assets",true,v->start(null,false,"convert"));
             } else if(launchedFromPack){
-                text("Keep the old files to play older versions. Removing them leaves saves, settings and HD movies in place.",15,SOFT,16);
-                button("Reclaim space",false,v->new AlertDialog.Builder(this)
+                text("Some loose files remain. Finish removing verified originals without changing saves, settings or HD movies.",15,SOFT,16);
+                button("Finish cleanup",false,v->new AlertDialog.Builder(this)
                     .setTitle("Delete verified loose game files?")
                     .setMessage("Older versions need these files. Keep them if you plan to downgrade.")
                     .setNegativeButton("Keep files",null)
@@ -183,7 +183,7 @@ public final class MainActivity extends Activity {
             try {
                 job=new Installer(root,name->getAssets().open(name),this::progress);
                 if (abandoned) return;
-                if (task.equals("convert")) job.convert();
+                if (task.equals("convert")) job.convert(client::activate);
                 else if (task.equals("cleanup")) job.reclaim();
                 else if (local==null && !downloadHd) job.install(null);
                 else try (InputStream input=downloadHd?openHd():getContentResolver().openInputStream(local)) {
@@ -201,7 +201,7 @@ public final class MainActivity extends Activity {
                 busy=false;
                 getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
                 if (result!=null) setup(result);
-                else if(task.equals("convert")) setup("Conversion complete. Exit and reopen the game to use the pack.");
+                else if(task.equals("convert")) game();
                 else if (local!=null) archiveChoice(local);
                 else game();
             });

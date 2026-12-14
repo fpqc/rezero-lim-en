@@ -12,7 +12,7 @@ const web = app.isPackaged ? path.join(__dirname,'web') : path.join(__dirname,'.
 const binary = path.join(app.isPackaged ? resources : path.join(__dirname,'generated'),
   'tools',process.platform === 'win32' ? '7z.exe' : '7zz')
 const profile = app.getPath('userData')
-const {readLocation,remember,destination,moveData,reclaim,oldFiles} = require('./storage.cjs')
+const {readLocation,remember,destination,moveData,reclaim,oldFiles,finishConversion} = require('./storage.cjs')
 const application = path.dirname(app.getPath('exe'))
 const localInstall = process.platform==='win32' && app.isPackaged &&
   fs.existsSync(path.join(resources,'local-packs')) ? application : null
@@ -112,7 +112,9 @@ ipcMain.handle('setup', async (event, action) => {
     else openSetup()
     return
   }
-  if (moving ? action!==moving && !(action==='browser' && moving===true && !roots.base) && !(action==='move' && moving===true) : !['download','folder','archive','nearby'].includes(action)) return
+  if (moving===true) {
+    if(action!=='move' && !(action==='browser' && !roots.base)) return
+  } else if (moving ? action!==moving : !['download','folder','archive','nearby'].includes(action)) return
   operation = new AbortController()
   let last = 0
   const report = (label,pct) => {
@@ -126,7 +128,8 @@ ipcMain.handle('setup', async (event, action) => {
       if (moving==='convert') {
         const next=await convert(dir,report,operation.signal)
         Object.assign(roots,next)
-        await dialog.showMessageBox(installer,{message:'Conversion complete',detail:'Your original files are still available. Restart to enable Reclaim Space.'})
+        const warning=await finishConversion(profile,dir,roots.base,report)
+        await dialog.showMessageBox(installer,{message:'Conversion complete',detail:warning || 'Verified originals removed. HD movies and saves are unchanged.'})
       } else {
         const loose=roots.base.loose
         if (!loose || launchedPack!==roots.base) throw Error('Restart the game from the pack first.')
@@ -163,7 +166,7 @@ ipcMain.handle('setup', async (event, action) => {
       const result = await dialog.showMessageBox(installer,{
         buttons:['Cancel','Move Game Data'],defaultId:0,cancelId:0,
         message:'Move game data and future downloads?',
-        detail:'From '+(browser||dir)+'\nTo '+target+'\n\nLoose base files stay available until you choose Reclaim Space. Installed packs and partial downloads move after verification. Browser saves require a separate import.'
+        detail:'From '+(browser||dir)+'\nTo '+target+'\n\nLoose files will be converted. HD movies move separately. Verified originals are removed after the switch. '+(browser?'Export browser saves before moving. Older versions need loose files.':'Saves and settings stay in your profile.')
       })
       if (result.response!==1) return {}
       const warning = await moveData({profile,browser,current:dir,target,signal:operation.signal,report,
@@ -237,7 +240,7 @@ async function saves(importing) {
 function fileMenu() {
   return {label:'File',submenu:[
     {label:'Convert installed assets…',enabled:typeof roots.base==='string',click:()=>openSetup('convert')},
-    {label:'Reclaim Space…',enabled:!!roots.base?.loose && launchedPack===roots.base,click:()=>openSetup('cleanup')},
+    ...(roots.base?.loose && launchedPack===roots.base ? [{label:'Finish cleanup…',click:()=>openSetup('cleanup')}] : []),
     {label:'Move Game Data…',click:()=>openSetup(true)},
     {label:'Show Game Data',click:()=>shell.openPath(dir).then(error=>{
       if (error) dialog.showMessageBox(installer || game,{message:'Game data folder',detail:dir})

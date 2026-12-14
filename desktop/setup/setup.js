@@ -8,8 +8,8 @@ window.setup.request('status').then(({hd,nearby,moving,directory}) => {
   find('#location').textContent = 'Game data · '+directory
   if (moving==='convert' || moving==='cleanup') {
     const clean=moving==='cleanup'
-    find('h1').textContent=clean?'Reclaim Space':'Convert installed assets'
-    find('#details').textContent=clean?'Verify the pack and remove matching loose base files. Keep them if you want to run an older version.':'Create one verified game pack offline. Allow 4 GB free. The original files stay available until you choose to remove them.'
+    find('h1').textContent=clean?'Finish cleanup':'Convert installed assets'
+    find('#details').textContent=clean?'Verify the pack and remove remaining matching loose files.':'Your original files stay in place until you choose to convert them. Conversion needs 4 GB free and removes verified originals automatically. Older versions require loose files.'
     find('#hint').textContent='Your saves, settings and HD movies stay in place.'
     buttons.forEach(b=>b.hidden = ![moving,'back'].includes(b.dataset.action))
     return

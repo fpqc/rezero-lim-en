@@ -130,6 +130,7 @@ async function convert(dir,report,signal) {
   const temp=path.join(stage,pack.filename)
   try {
     await pack.write(temp,lists.base,entries.folder(source,lists.base),report,signal)
+    await pack.verify(pack.open(temp,lists.base),lists.base,report,signal)
     signal.throwIfAborted()
     await fsp.rename(temp,path.join(dir,pack.filename))
   } finally {await fsp.rm(stage,{recursive:true,force:true})}

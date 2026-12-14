@@ -55,6 +55,22 @@ async function* archive(binary,file,split,list,signal) {
   }
 }
 async function* folder(root,list) {
-  for(const key of list.keys()) yield [key,fs.createReadStream(path.join(root,key),{highWaterMark:256*1024})]
+  // Keep at most 12 small reads outstanding. Never trust a changed source's
+  // length to fit the buffer allocated from the pinned inventory.
+  const keys=[...list.keys()]
+  for(let i=0;i<keys.length;i+=12) {
+    const batch=await Promise.all(keys.slice(i,i+12).map(async key=>{
+      const file=path.join(root,key),size=list.get(key).size
+      if(size>256*1024) return [key,null]
+      const fd=await fs.promises.open(file,'r')
+      try {
+        const buf=Buffer.alloc(size+1)
+        if((await fd.read(buf)).bytesRead!==size) throw Error('Wrong size: '+key)
+        return [key,[buf.subarray(0,size)]]
+      } finally {await fd.close()}
+    }))
+    for(const [key,data] of batch)
+      yield [key,data || fs.createReadStream(path.join(root,key),{highWaterMark:256*1024})]
+  }
 }
 module.exports={archive,folder}

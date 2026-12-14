@@ -233,7 +233,9 @@ final class Installer {
             throw new IOException("Could not finish the base installation.");
     }
 
-    void convert() throws IOException {
+    interface Activate { void use(ZipFile verified) throws IOException; }
+
+    void convert(Activate activate) throws IOException {
         remove(stage);
         load("base.tsv",false);
         space(baseSize);
@@ -247,6 +249,8 @@ final class Installer {
                 }
             }
             publish();
+            activate.use(Pack.open(new File(root,Pack.NAME),base));
+            deleteLoose();
         } finally { discard(); }
     }
 
@@ -260,11 +264,28 @@ final class Installer {
                 }
             }
         }
+        deleteLoose();
+    }
+
+    private void deleteLoose() throws IOException {
         int done=0;
-        for(String key:base.keySet()){
+        // Keep the marker until the end, so interrupted cleanup is retryable.
+        List<String> keys=new ArrayList<>(base.keySet());
+        keys.remove("data/index.json");
+        keys.add("data/index.json");
+        File directory=new File(root,BASE);
+        Set<File> checked=new HashSet<>();
+        Set<File> parents=new HashSet<>();
+        for(String key:keys){
             report("Removing old game files",done++,base.size());
-            File old=new File(root,BASE+"/"+key);
-            if(!old.isFile() || !old.getCanonicalFile().equals(old.getAbsoluteFile())) continue;
+            File old=new File(directory,key);
+            if(!old.isFile()) continue;
+            for(File p=old;!p.equals(root);p=p.getParentFile()){
+                if(checked.contains(p)) break;
+                if(java.nio.file.Files.isSymbolicLink(p.toPath()))
+                    throw new IOException("Unexpected link in "+key);
+                if(p!=old){checked.add(p);parents.add(p);}
+            }
             digest.reset();
             try(InputStream in=new FileInputStream(old)){
                 int n;
@@ -273,6 +294,11 @@ final class Installer {
             if(Arrays.equals(base.get(key).sha,digest.digest()) && !old.delete())
                 throw new IOException("Could not remove "+key);
         }
+        List<File> dirs=new ArrayList<>(parents);
+        Collections.sort(dirs,(a,b)->b.getPath().length()-a.getPath().length());
+        for(File dir:dirs) if(dir.isDirectory()) dir.delete(); // empty only
+        if(new File(directory,"data/index.json").exists())
+            throw new IOException("Pack installed. Modified original files were kept.");
     }
 
     private void discard() throws IOException {

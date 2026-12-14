@@ -71,11 +71,11 @@ try {
   }
   check(target,true)
   check(original,false)
-  if(upgrade) assert.ok(fs.existsSync(path.join(original,'japanese-v1.2/data/index.json')))
+  if(upgrade) assert.ok(!fs.existsSync(path.join(original,'japanese-v1.2/data/index.json')))
   assert.equal(storage.readLocation(profile,null),target)
   if(browser) {
-    assert.ok(fs.existsSync(path.join(source,'viewer/public/data/index.json')))
-    assert.ok(fs.existsSync(path.join(source,'viewer/public/movie-hd/index.json')))
+    assert.ok(!fs.existsSync(path.join(source,'viewer/public/data/index.json')))
+    assert.ok(!fs.existsSync(path.join(source,'viewer/public/movie-hd/index.json')))
   } else if (partial) {
     assert.equal(fs.readFileSync(path.join(target,files[0]),'utf8'),'partial')
     assert.equal(await page.evaluate(async()=> (await window.setup.request('status')).directory),target)

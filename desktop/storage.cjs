@@ -79,25 +79,54 @@ async function cleanTree(root,inventory,progress,prefix='') {
 
 async function reclaim(index,root,report,signal) {
   await pack.verify(index,lists.base,report,signal)
-  const keys=[...lists.base.keys()].filter(k=>k!=='data/index.json')
-  keys.push('data/index.json')
+  return removeMatching(root,lists.base,'data/index.json',n=>report('Removing verified loose files',n),signal)
+}
+
+async function finishConversion(profile,dir,index,report) {
+  const loose=index.loose
+  if(!loose) return ''
+  // The pack has already been published and the protocol has switched.
+  // Leave a recovery path if the disk is disconnected or a file is locked.
+  try {
+    const retained=await removeMatching(loose,lists.base,'data/index.json',
+      pct=>report('Removing verified originals',pct))
+    if(retained) return 'Modified files kept at '+loose
+    await remember(profile,dir,null)
+    index.loose=undefined
+    return ''
+  } catch(e) {
+    return 'Pack installed. Some originals remain at '+loose+'. '+e.message
+  }
+}
+
+// Never remove a folder-import user's changed files. Preserve the detection
+// marker until the end so an interrupted cleanup can be resumed.
+async function removeMatching(root,list,marker,progress,signal) {
+  const keys=[...list.keys()].filter(k=>k!==marker)
   const real=await fsp.realpath(root)
+  const parents=new Set()
   let retained=0
-  for (let i=0;i<keys.length;i+=12) {
-    signal.throwIfAborted()
-    const batch=keys.slice(i,i+12)
+  const batchSize=list===lists.hd ? 3 : 12
+  for (let i=0;i<keys.length+batchSize;i+=batchSize) {
+    signal?.throwIfAborted()
+    const batch=i<keys.length ? keys.slice(i,i+batchSize) : [marker]
     const results=await Promise.allSettled(batch.map(async key=>{
       const file=path.join(real,key)
       try {
+        for(let dir=path.dirname(file);dir!==real;dir=path.dirname(dir)) parents.add(dir)
         if (await fsp.realpath(file)!==file || (await fsp.lstat(file)).isSymbolicLink() ||
-          await hash(file)!==lists.base.get(key).sha) {retained++; return}
+          await hash(file)!==list.get(key).sha) {retained++; return}
         await fsp.unlink(file)
       } catch(e) {if(e.code!=='ENOENT') throw e}
     }))
     const failed=results.find(r=>r.status==='rejected')
     if(failed) throw failed.reason
-    report('Removing verified loose files',(i+batch.length)/keys.length)
+    progress(i<keys.length ? (i+batch.length)/list.size : 1)
   }
+  for(const dir of [...parents].sort((a,b)=>b.length-a.length)) {
+    if(await fsp.realpath(dir).catch(()=>null)===dir) await fsp.rmdir(dir).catch(()=>{})
+  }
+  if(list===lists.base && path.basename(real)==='japanese-v1.2') await fsp.rmdir(real).catch(()=>{})
   return retained
 }
 
@@ -133,7 +162,11 @@ async function moveData({profile,current,target,report,signal,activate,browser})
     next = installed(target)
     for (const group of Object.keys(roots)) if (!next[group]) throw Error('Incomplete copy.')
     signal.throwIfAborted()
-    if (loose && next.base) next.base.loose=loose
+    if (loose && next.base) {
+      await pack.verify(next.base,lists.base,report,signal)
+      next.base.loose=loose
+    }
+    signal.throwIfAborted()
     await remember(profile,target,loose)
   } catch (e) {
     await fsp.rm(target,{recursive:true,force:true})
@@ -141,20 +174,28 @@ async function moveData({profile,current,target,report,signal,activate,browser})
   }
   activate(next)
   let done = 0
-  const total = (roots.hd?lists.hd.size:0)+partials.length
+  const total = (next.hd?lists.hd.size:0)+partials.length
   const progress = n=>report('Removing verified originals',total ? (done+=n)/total : 1)
   progress(0)
+  let warning=''
   try {
+    if(loose && next.base) warning=await finishConversion(profile,target,next.base,report)
+    if(browser && next.hd) {
+      const retained=await removeMatching(browser,lists.hd,'movie-hd/index.json',
+        pct=>report('Removing verified originals',pct))
+      if(retained) return 'Modified HD files kept at '+browser
+      await fsp.rmdir(path.join(browser,'movie-hd')).catch(()=>{})
+      done=lists.hd.size
+    }
     if (fs.existsSync(current) && !(await fsp.lstat(current)).isSymbolicLink()) {
       if(roots.base?.file) await fsp.unlink(roots.base.file)
       if(roots.hd) await cleanTree(roots.hd,lists.hd,progress)
       if (fs.existsSync(cache)) await cleanTree(cache,new Set(partials),progress)
-      if(loose) return 'Loose files kept for older versions. After reopening the game, choose File → Reclaim Space to remove them.'
-      await fsp.rmdir(current)
+      if(!warning) await fsp.rmdir(current)
     }
   } catch (e) {
     if (e.code!=='ENOENT') return 'Some original files remain at '+current
   }
-  return fs.existsSync(current) ? 'Some original files remain at '+current : ''
+  return warning || (fs.existsSync(current) ? 'Some original files remain at '+current : '')
 }
-module.exports = {oldFiles,reclaim,readLocation,remember,destination,moveData,folder}
+module.exports = {oldFiles,reclaim,finishConversion,readLocation,remember,destination,moveData,folder}

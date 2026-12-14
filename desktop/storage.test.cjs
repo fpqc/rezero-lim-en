@@ -60,12 +60,10 @@ test('verified base, HD and partial transfer leaves unrelated data and saves alo
     assert.equal(readLocation(f.profile,null),f.target)
     active=roots
   }})
-  assert.match(warning,/kept/)
+  assert.match(warning,/remain/)
   assert.equal(active.base.loose,oldFiles(f.profile))
   assert.ok(active.hd && active.base.entries)
   assert.equal((await pack.bytes(installed(f.target).base,'data/index.json',lists.base.get('data/index.json'))).toString(),'ok')
-  assert.ok(fs.existsSync(f.base))
-  await reclaim(active.base,active.base.loose,f.report,f.signal)
   assert.ok(!fs.existsSync(f.base))
   for(const file of [f.hd,f.partial]) {
     assert.equal(fs.existsSync(file),false)
@@ -143,4 +141,18 @@ test('reject unknown or duplicate archive entries before activation',async t=>{
     const file=path.join(f.profile,entry===source[0]?'duplicate':'unknown')
     await assert.rejects(pack.write(file,lists.base,[...source,entry],f.report,f.signal),/duplicate/)
   }
+})
+
+test('browser move packs only the base, moves HD and leaves unlisted files',async t=>{
+  const f=fixture(t)
+  const browser=path.join(f.app,'viewer/public')
+  const data=path.join(browser,'data/index.json'), hd=path.join(browser,'movie-hd/index.json')
+  const other=path.join(browser,'movie-hd/mine.txt')
+  for(const file of [data,hd,other]) f.add(file)
+  await moveData({...f,browser})
+  const roots=installed(f.target)
+  assert.equal(roots.base.entries.size,1)
+  assert.ok(!roots.base.entries.has('movie-hd/index.json'))
+  assert.ok(!fs.existsSync(data) && fs.existsSync(other) && !fs.existsSync(hd))
+  assert.equal(fs.readFileSync(path.join(roots.hd,'movie-hd/index.json'),'utf8'),'ok')
 })
