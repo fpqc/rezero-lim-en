@@ -86,6 +86,7 @@ def bundle(out):
                         z.writestr('assets/notices/'+library.stem+'/'+Path(note).name,archive.read(note))
         for path in ['base.tsv','hd.tsv']:
             z.write(ROOT/path,'assets/'+path)
+        z.write('desktop/hotfix.pem','assets/hotfix.pem')
         public=Path('viewer/public')
         for source,base in [(Path('viewer/dist'),Path('viewer/dist')),(public/'locale-en',public)]:
             for p in sorted(source.rglob('*')):

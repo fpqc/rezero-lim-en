@@ -5,6 +5,12 @@ APK includes the engine, English text and supplemental captions. Japanese
 runtime data and optional HD media stay outside the APK. No PC server, ADB
 connection, sign-in or shared storage permission is needed to play.
 
+## Automatic fixes in v1.04
+
+Install v1.04 once to enable automatic fixes. After the home screen appears, the app checks GitHub for a signed list of viewer and English files. It downloads only changed files. The check sends no saves or game progress. GitHub receives a normal web request, including your IP address.
+
+Keep playing while the download finishes. Fully exit and reopen the app to use the fix. If the new viewer fails to reach home, close and reopen once more to restore the previous viewer. Offline play still works. The displayed version stays at v1.04 for these fixes. Native changes still require a new installer.
+
 ## First launch
 
 Extract only `ReZERO-LIM-Archive.apk` from the full ZIP or use the standalone APK.
@@ -14,7 +20,7 @@ Use **Settings → General → Text language → 日本語** to switch to the or
 Choose **設定 → 基本 → テキスト言語 → English** to switch back. During a story,
 the game saves your place and returns home. Movie subtitles have their own setting.
 
-In v1.03, tap **Exit Game** below **Hide UI** on the home screen.
+Since v1.03, tap **Exit Game** below **Hide UI** on the home screen.
 Confirm to close the game and remove its task from Recents, or tap **Cancel** to stay.
 
 - **Download original assets** retrieves the two pinned Japanese v1.2 volumes
@@ -34,7 +40,7 @@ successful offline install, choose **Keep archive** for troubleshooting or
 Back and dismissal keep it. A read-only provider can refuse deletion.
 Never send the signing directory.
 
-In v1.03, new installs write the Japanese assets directly into
+Since v1.03, new installs write the Japanese assets directly into
 `japanese-v1.2.zip`. HD movies stay in a separate `movie-hd/` folder.
 An update can play the older loose files immediately. To convert offline,
 allow 4 GB free and open **Settings → Additional Options → Game data →

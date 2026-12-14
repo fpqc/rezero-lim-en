@@ -810,6 +810,10 @@ export class Stage {
 
   // an audio element buffering ahead; takeAudio hands it out once (an element plays once, and a voice's is wired to its analyser)
   preloadAudio(url) {
+    if (url.startsWith('/se/') && url.endsWith('_loop.ogg') && window.AudioContext) {
+      this.loopData(url);
+      return;
+    }
     const cache = this.audioCache ||= new Map();
     if (cache.has(url)) return;
     const a = this.makeAudio(url);
@@ -863,9 +867,18 @@ export class Stage {
   // ADV sound effects (se on a line, detect_sfx.py): one-shots play over each other; a
   // *_loop effect (ambience, a carriage) loops until the stopse command
   playSe(name, volume = 0.6) {
-    const a = this.takeAudio(`/se/${name}.ogg`);
+    const url = `/se/${name}.ogg`;
+    if (name.endsWith('_loop') && window.AudioContext) {
+      this.playSeLoop(url, volume);
+      return;
+    }
+    this.playSeElement(url, volume);
+  }
+
+  playSeElement(url, volume) {
+    const a = this.takeAudio(url);
     a.volume = volume;
-    a.loop = name.endsWith('_loop');
+    a.loop = url.endsWith('_loop.ogg');
     if (a.loop) {
       (this.seLoops ||= []).push(a);
       playMedia(a).catch(() => {});
@@ -877,7 +890,58 @@ export class Stage {
     }
   }
 
+  // Keep only the most recently requested loop compressed until playback.
+  loopData(url) {
+    if (this.nextLoop?.url !== url) {
+      const data = fetch(url).then(r => r.ok ? r.arrayBuffer() : null).catch(() => null);
+      this.nextLoop = { url, data };
+    }
+    return this.nextLoop.data;
+  }
+
+  // HTML audio seeks at every repeat. Loop the decoded samples on the audio
+  // clock instead, so short ambience like crowd01_loop has no restart gap.
+  async playSeLoop(url, volume) {
+    const loops = this.bufferedLoops ||= new Set();
+    const loop = { volume };
+    loops.add(loop);
+    try {
+      const ctx = this.audioCtx ||= new AudioContext({ latencyHint: 'playback' });
+      if (suspended()) ctx.suspend().catch(() => {});
+      else if (ctx.state === 'suspended') ctx.resume().catch(() => {});
+      const data = this.loopData(url);
+      this.nextLoop = null;
+      const bytes = await data;
+      if (!loops.has(loop)) return;
+      if (!bytes) throw Error('Loop unavailable');
+      const buffer = await ctx.decodeAudioData(bytes);
+      if (!loops.has(loop)) return; // stopse during decoding
+      const source = loop.source = ctx.createBufferSource();
+      const gain = loop.gain = ctx.createGain();
+      gain.gain.value = volume * (this.seVolume ?? 1);
+      source.buffer = buffer;
+      source.loop = true;
+      source.connect(gain).connect(ctx.destination);
+      source.start();
+    } catch {
+      if (loops.delete(loop)) this.playSeElement(url, volume);
+    }
+  }
+
+  setSeVolume(value) {
+    this.seVolume = value;
+    for (const loop of this.bufferedLoops || []) {
+      if (loop.gain) loop.gain.gain.value = loop.volume * value;
+    }
+  }
+
   stopSe() {
+    for (const { source, gain } of this.bufferedLoops || []) {
+      source?.stop();
+      source?.disconnect();
+      gain?.disconnect();
+    }
+    this.bufferedLoops?.clear();
     for (const a of this.seLoops || []) releaseMedia(a);
     this.seLoops = [];
   }
@@ -903,7 +967,7 @@ export class Stage {
     let an = null, buf = null, src = null, stream = null, released = false;
     try {
       const ctx = this.audioCtx ||= new AudioContext({ latencyHint: 'playback' });
-      if (ctx.state === 'suspended') ctx.resume().catch(() => {});
+      if (!suspended() && ctx.state === 'suspended') ctx.resume().catch(() => {});
       an = ctx.createAnalyser();
       an.fftSize = 512;
       buf = new Float32Array(an.fftSize);

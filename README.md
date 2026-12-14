@@ -4,23 +4,30 @@ An English localization and offline story viewer based on [Kumiko7/rezelos-port 
 
 ## Downloads
 
-[Download v1.03](https://github.com/fpqc/rezero-lim-en/releases/tag/v1.03) for desktop and Android. Install over the previous version to keep your saves. Desktop packages include Electron and run without a separate browser or server.
+[Download v1.04](https://github.com/fpqc/rezero-lim-en/releases/tag/v1.04) for desktop and Android. Install over the previous version to keep your saves. Desktop packages include Electron and run without a separate browser or server.
 
 | Device | Download |
 | --- | --- |
-| Windows x64 | [Windows installer](https://github.com/fpqc/rezero-lim-en/releases/download/v1.03/ReZERO-LIM-v1.03-win-x64.exe) |
-| macOS on Apple Silicon | [arm64 DMG](https://github.com/fpqc/rezero-lim-en/releases/download/v1.03/ReZERO-LIM-v1.03-mac-arm64.dmg) |
-| macOS on Intel | [x64 DMG](https://github.com/fpqc/rezero-lim-en/releases/download/v1.03/ReZERO-LIM-v1.03-mac-x64.dmg) |
-| Linux x86_64 | [AppImage](https://github.com/fpqc/rezero-lim-en/releases/download/v1.03/ReZERO-LIM-v1.03-linux-x86_64.AppImage) |
-| Android 9 or later | [Android APK](https://github.com/fpqc/rezero-lim-en/releases/download/v1.03/ReZERO-LIM-Archive.apk) |
+| Windows x64 | [Windows installer](https://github.com/fpqc/rezero-lim-en/releases/download/v1.04/ReZERO-LIM-v1.04-win-x64.exe) |
+| macOS on Apple Silicon | [arm64 DMG](https://github.com/fpqc/rezero-lim-en/releases/download/v1.04/ReZERO-LIM-v1.04-mac-arm64.dmg) |
+| macOS on Intel | [x64 DMG](https://github.com/fpqc/rezero-lim-en/releases/download/v1.04/ReZERO-LIM-v1.04-mac-x64.dmg) |
+| Linux x86_64 | [AppImage](https://github.com/fpqc/rezero-lim-en/releases/download/v1.04/ReZERO-LIM-v1.04-linux-x86_64.AppImage) |
+| Android 9 or later | [Android APK](https://github.com/fpqc/rezero-lim-en/releases/download/v1.04/ReZERO-LIM-Archive.apk) |
 
 Run the installer on Windows. On macOS drag the app into Applications. On Linux make the AppImage executable. On Android install the APK without uninstalling the previous app.
 
-Windows builds are unsigned. Mac builds lack Developer ID signing and notarization. Check the SHA-256 checksums before installation. The Intel DMG includes the native x64 extractor. Neither v1.03 Mac build was play-tested. Please [report Mac issues](https://github.com/fpqc/rezero-lim-en/issues) with your Mac model and macOS version.
+Windows builds are unsigned. Mac builds lack Developer ID signing and notarization. Check the SHA-256 checksums before installation. The Intel DMG includes the native x64 extractor. Neither v1.04 Mac build was play-tested. Please [report Mac issues](https://github.com/fpqc/rezero-lim-en/issues) with your Mac model and macOS version.
 
 **Linux** requires Chromium sandbox support. An AppImage can fail to launch on systems that restrict unprivileged user namespaces. Keep sandboxing enabled.
 
 Choose **Download original assets** on first launch. Allow 7.1 GB free for the 3.05 GB Japanese download and extraction. Already have the PC files? Choose **Copy from existing game folder** on desktop, or select [rezelos.7z.001](https://github.com/Kumiko7/rezelos-port/releases/download/v1.2/rezelos.7z.001) with [rezelos.7z.002](https://github.com/Kumiko7/rezelos-port/releases/download/v1.2/rezelos.7z.002) beside it. For the optional 1.60 GB [HD movies](https://github.com/fpqc/rezero-lim-en/releases/tag/hd-v1), use Settings → Additional Options → HD movie pack. Once installed, play offline.
+
+### New in v1.04
+
+- **Automatic fixes.** After you reach the home screen, the app checks GitHub for signed viewer and English updates. It downloads changed files in the background. Fully exit and reopen the game to apply them. If the new viewer fails to reach home, close and reopen again to restore the previous viewer. You can still play offline.
+- **Smoother sound loops.** The crowd on Chapter 1’s market street and other looping effects now repeat without the pause caused by restarting playback. The original audio files are unchanged.
+
+Install v1.04 once to enable these updates. The browser viewer and older packages cannot receive them. Native changes still require a new package.
 
 ### Game data and updates
 

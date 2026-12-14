@@ -57,6 +57,7 @@ export function initMedia(stage) {
     if (hidden === suspended()) return;
     if (hidden) {
       pausedAt = performance.now();
+      stage.audioCtx?.suspend().catch(() => {});
       for (const [element, entry] of active) {
         entry.attempt++;
         element.pause();
@@ -64,6 +65,7 @@ export function initMedia(stage) {
     } else {
       elapsed += performance.now() - pausedAt;
       pausedAt = null;
+      stage.audioCtx?.resume().catch(() => {});
       for (const [element, entry] of active) {
         if (!entry.fading && element.paused && !element.ended && element.src) start(element, entry);
       }

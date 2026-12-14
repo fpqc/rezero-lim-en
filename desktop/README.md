@@ -1,6 +1,12 @@
 # Re:ZERO Lost in Memories English desktop
 
-The current source builds v1.03 (internal version 1.0.3). Keep v1.0 installed until you have verified your saves.
+The current source builds v1.04 (internal version 1.0.4). Keep v1.0 installed until you have verified your saves.
+
+## Automatic fixes in v1.04
+
+Install v1.04 once to enable automatic fixes. After the home screen appears, the app checks GitHub for a signed list of viewer and English files. It downloads only changed files. The check sends no saves or game progress. GitHub receives a normal web request, including your IP address.
+
+Keep playing while the download finishes. Fully exit and reopen the app to use the fix. If the new viewer fails to reach home, close and reopen once more to restore the previous viewer. Offline play still works. The displayed version stays at v1.04 for these fixes. Native changes still require a new installer.
 
 ## Play and migrate
 
@@ -12,11 +18,11 @@ Launch the Windows installer or the unpacked EXE. On first launch choose one sou
 
 You can play offline after installation. Choose **Game → HD movie pack** or **Settings → Additional Options → HD movie pack** to download the optional 1.60 GB pack from hd-v1, select the released HD ZIP or copy a folder with movie-hd. Allow 3.4 GB free for the download and extraction. Save and restart after installing HD. Use F11 for fullscreen. Keep the profile when updating.
 
-In v1.03, choose **Exit Game** below **Hide UI** on the home screen, then confirm to close the app. **Cancel** leaves the game open. In a browser, close the tab manually if the browser prevents it from closing itself.
+Since v1.03, choose **Exit Game** below **Hide UI** on the home screen, then confirm to close the app. **Cancel** leaves the game open. In a browser, close the tab manually if the browser prevents it from closing itself.
 
-### Where v1.03 stores data
+### Where v1.04 stores data
 
-New installations stream the 55,526 Japanese assets into `japanese-v1.2.zip`. The desktop and Android readers share a ZIP64 format. JSON uses Deflate. Media stays seekable at its original byte offsets within each entry. The optional movies and their index stay in `hd-v1/movie-hd/`. English updates ship inside the app.
+New installations stream the 55,526 Japanese assets into `japanese-v1.2.zip`. The desktop and Android readers share a ZIP64 format. JSON uses Deflate. Media stays seekable at its original byte offsets within each entry. The optional movies and their index stay in `hd-v1/movie-hd/`. The app includes the initial English files.
 
 Existing loose installations launch immediately. **File → Convert installed assets** works offline and needs about 4 GB free. Your original files stay in place until you choose to convert them. After the new pack passes verification, the app switches to it and automatically removes matching loose base files. Older versions require loose assets. Keep your own backup if you plan to downgrade. If cleanup was interrupted, restart and use **File → Finish cleanup**.
 

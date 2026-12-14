@@ -16,7 +16,12 @@ test('Android lifecycle holds media and timers until both notifications allow pl
     document.dispatchEvent(new Event('visibilitychange'));
   };
   visibility(false);
-  initMedia({ resumeBgm() {} });
+  const audioCtx = {
+    paused: false,
+    async suspend() { this.paused = true; },
+    async resume() { this.paused = false; },
+  };
+  initMedia({ audioCtx, resumeBgm() {} });
   const track = () => ({
     src: 'blob:local', paused: true, starts: 0,
     play() { this.paused = false; this.starts++; return Promise.resolve(); },
@@ -26,16 +31,19 @@ test('Android lifecycle holds media and timers until both notifications allow pl
   await Promise.all([voice, movie, fading].map(playMedia));
   fadeMedia(fading);
   activity(false);
+  assert.ok(audioCtx.paused);
   const stopped = gameTime();
   assert.ok(voice.paused && movie.paused && fading.paused);
   visibility(true);
   const pending = playMedia(effect);
   forgetMedia(voice);
   activity(true);
+  assert.ok(audioCtx.paused);
   assert.equal(gameTime(), stopped);
   assert.equal(effect.starts, 0);
   assert.ok(movie.paused);
   visibility(false);
+  assert.ok(!audioCtx.paused);
   await pending;
   assert.equal(movie.starts, 2);
   assert.equal(effect.starts, 1);

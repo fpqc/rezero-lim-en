@@ -14,6 +14,7 @@ final class GameClient extends WebViewClient {
     static final String HOME=ORIGIN+"/?portrait=1";
     private final AssetManager assets;
     private final File root;
+    final Hotfix updates;
     private volatile ZipFile pack;
     private boolean checked;
     private final boolean packedAtLaunch;
@@ -44,6 +45,7 @@ final class GameClient extends WebViewClient {
     GameClient(AssetManager assets, File root) {
         this.assets=assets;
         this.root=root;
+        updates=new Hotfix(assets,root);
         packedAtLaunch=new File(root,Pack.NAME).isFile();
     }
 
@@ -80,7 +82,10 @@ final class GameClient extends WebViewClient {
         try {
             if (path.equals("index.html") || path.startsWith("assets/") ||
                 path.startsWith("locale-en/") || path.equals("game-captions-en.json")) {
-                return new WebResourceResponse(content,null,assets.open("app/"+path));
+                byte[] override=updates.get(path);
+                InputStream data=override==null?assets.open("app/"+path):new ByteArrayInputStream(override);
+                return new WebResourceResponse(content,null,200,"OK",
+                    Collections.singletonMap("Cache-Control","no-store"),data);
             }
             File file=new File(path.startsWith("movie-hd/")?root:new File(root,Installer.BASE),path);
             ZipFile zip=path.startsWith("movie-hd/")?null:library();

@@ -272,7 +272,11 @@ public final class MainActivity extends Activity {
         }
         @JavascriptInterface public boolean hasLooseFiles(){return Installer.loose(root);}
         @JavascriptInterface public void homeReady(){
-            runOnUiThread(()->{if(client!=null && client.packed()) launchedFromPack=true;});
+            runOnUiThread(()->{
+                if(client==null || abandoned) return;
+                if(client.packed()) launchedFromPack=true;
+                client.updates.ready();
+            });
         }
         @JavascriptInterface public void packs() {
             runOnUiThread(()->{if (!abandoned && !busy && (!Installer.hd(root) || Installer.loose(root))) setup(null);});

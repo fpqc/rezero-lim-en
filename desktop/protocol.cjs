@@ -18,10 +18,11 @@ function rangeFor(header, size) {
   return start <= end ? {start,end} : null
 }
 
-function handler(web, roots) {
+function handler(web, roots, overlay=new Map()) {
   // Only the viewer's bundled startup script can run inline. PixiJS compiles shaders at runtime.
   const index = path.join(web,'index.html')
-  const inline = fs.existsSync(index) ? fs.readFileSync(index,'utf8').match(/<script>([^<]+)<\/script>/)?.[1] : ''
+  const page = overlay.get('index.html')?.toString() ?? (fs.existsSync(index) ? fs.readFileSync(index,'utf8') : '')
+  const inline = page.match(/<script>([^<]+)<\/script>/)?.[1]
   const digest = createHash('sha256').update(inline || '').digest('base64')
   return async req => {
     try {
@@ -33,6 +34,8 @@ function handler(web, roots) {
       if (['setup/index.html','setup/style.css','setup/setup.js','generated/icon.png'].includes(key)) {
         file = path.join(__dirname,key)
       } else if (key === 'index.html' || key.startsWith('assets/') || key.startsWith('locale-en/') || key === 'game-captions-en.json') {
+        data = overlay.get(key)
+        length = data?.length
         file = path.join(web,key)
         if (!fs.existsSync(file) && path.basename(web) === 'dist') file = path.join(web,'../public',key)
       } else {

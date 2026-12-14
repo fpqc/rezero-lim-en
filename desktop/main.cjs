@@ -4,7 +4,7 @@ const path = require('node:path')
 const {install,installed,detect,convert} = require('./assets.cjs')
 const {handler} = require('./protocol.cjs')
 const {keys,parse,storage} = require('./saves.cjs')
-const title = 'Re:ZERO Lost in Memories English v1.03'
+const title = 'Re:ZERO Lost in Memories English v1.04'
 const home = 'lim://game/'
 const setup = home + 'setup/index.html'
 const resources = app.isPackaged ? process.resourcesPath : __dirname
@@ -12,6 +12,7 @@ const web = app.isPackaged ? path.join(__dirname,'web') : path.join(__dirname,'.
 const binary = path.join(app.isPackaged ? resources : path.join(__dirname,'generated'),
   'tools',process.platform === 'win32' ? '7z.exe' : '7zz')
 const profile = app.getPath('userData')
+const updates = app.isPackaged ? require('./hotfix.cjs').create(profile,web) : null
 const {readLocation,remember,destination,moveData,reclaim,oldFiles,finishConversion} = require('./storage.cjs')
 const application = path.dirname(app.getPath('exe'))
 const localInstall = process.platform==='win32' && app.isPackaged &&
@@ -93,6 +94,7 @@ function trusted(event, win, url) {
 }
 ipcMain.on('packs', event => { if (trusted(event,game,home)) openSetup() })
 ipcMain.on('home-ready',event=>{
+  if (trusted(event,game,home)) updates?.ready()
   if(trusted(event,game,home) && roots.base?.file && !operation) {
     launchedPack=roots.base
     menu()
@@ -280,7 +282,7 @@ else {
     dir = readLocation(profile,localInstall)
     Object.assign(roots,installed(dir))
     if(roots.base?.file && !roots.base.loose) roots.base.loose=oldFiles(profile)
-    protocol.handle('lim',handler(web,roots))
+    protocol.handle('lim',handler(web,roots,updates?.start()))
     Menu.setApplicationMenu(null)
     start()
   }).catch(e=>{dialog.showErrorBox('Could not open game data',e.message);app.quit()})

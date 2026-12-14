@@ -291,6 +291,7 @@ export class Shell {
       st.takeAudio = url => wrap(take(url), url);
     }
     for (const a of this.liveAudio) a.volume = a.volume;          // re-apply the gain
+    st.setSeVolume(settings.se);
     this.player.textOption = settings.textSpeed;
   }
 
@@ -321,6 +322,7 @@ export class Shell {
     next.view.alpha = 0;
     await Promise.all([tween(200, k => { next.view.alpha = k; }), next.enter?.()]);
     this.homeMusic();
+    if (name === 'home') (window.RezelosDesktop || window.RezelosMobile)?.homeReady?.();
     if (name === 'home' && this.pinned) this.warmStory();     // (the first time, warm() does it)
   }
 
@@ -729,7 +731,6 @@ export class Shell {
     // click or Esc fades the menus back (how the client left it was not read).
     const chrome = [opt, gal, zoomBtn, main, banner];
     const host = window.RezelosDesktop || window.RezelosMobile;
-    host?.homeReady?.();
     const quit = english ? 'Exit Game' : 'ゲーム終了';
     const power = new PIXI.Graphics().lineStyle(7, 0x8e889a, 1);
     power.arc(0, 3, 24, -Math.PI / 3, 4 * Math.PI / 3);
