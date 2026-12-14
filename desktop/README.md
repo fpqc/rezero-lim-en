@@ -64,6 +64,8 @@ In Actions select **Desktop gameplay v1.01** and run on main. Choose all targets
 
 Playwright launches the packaged executable with a disposable profile, default graphics on Mac and SwiftShader on Linux. It clicks through the real download UI, acknowledges the HD completion dialog automatically and restarts the app. Check the job log for home and prologue audio peaks, WebM and MP4 seeks, the second prologue choice and English backlog, autosave reload and Electron fullscreen state.
 
-The published Intel DMG has an ARM64 extractor. Its job uses the native tool from the pinned dependency to prepare both folders outside the app, then exercises folder import. Rebuild mode tests automatic setup. Keep the native execution check in prepare.cjs and check the bundled tool architecture after signing. On Ubuntu the test uses the bundled sandbox helper when the runner denies user namespaces.
+The default x64 Mac job runs under Rosetta on Apple Silicon. This host can run the published Intel DMG's ARM64 extractor, which fails on Intel hardware. Rebuild mode packages a native x64 extractor. Keep the execution check in prepare.cjs and check the bundled tool architecture after signing. On Ubuntu the test uses the bundled sandbox helper when the runner denies user namespaces.
+
+The optional macos-15-intel target checks WebGL before downloading data. Hosted Intel VMs have failed both the OpenGL and SwiftShader probes. On a WebGL-capable Intel host the published build test prepares folders with the pinned native extractor and exercises folder import. The rebuilt package uses automatic setup.
 
 These tests use a copy from the mounted DMG on macOS and the extracted AppImage under Xvfb on Linux. They do not cover Finder quarantine and Gatekeeper, FUSE mounting, hardware graphics or speaker output. Test those on physical desktops before claiming native integration coverage.
