@@ -60,9 +60,9 @@ try {
         dialog.showOpenDialog=async()=>({filePaths:[volume]})
       },volume)
       await page.click('[data-action=archive]')
-      await page.waitForFunction(()=>document.querySelector('[role=status]').textContent.startsWith('Checking'))
+      await page.getByRole('status').filter({hasText:/^Checking/}).waitFor()
       await page.click('#cancel')
-      await page.waitForFunction(()=>document.querySelector('[role=status]').textContent.includes('cancelled'))
+      await page.getByRole('status').filter({hasText:'cancelled'}).waitFor()
       assert.ok(!fs.existsSync(path.join(profile,'packs/japanese-v1.2')))
       log('Cancellation passed')
     }

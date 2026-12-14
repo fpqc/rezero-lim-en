@@ -24,14 +24,19 @@ async function download(page,heading) {
       last = key
     })
   })
-  const closed = page.waitForEvent('close',{timeout:900000})
   await page.click('.primary')
-  await Promise.race([closed, page.waitForFunction(()=>{
-    const text = document.querySelector('[role=status]').textContent
-    return !document.querySelector('.primary').disabled && text
-  },null,{timeout:900000}).then(async handle=>{throw Error(await handle.jsonValue())})
-    .catch(e=>{if (!page.isClosed()) throw e})])
-  await closed
+  // Poll from Node. The installer's strict CSP blocks waitForFunction's eval.
+  const deadline = Date.now()+900000
+  while (!page.isClosed()) {
+    if (Date.now()>deadline) throw Error('Install timed out: '+heading)
+    await new Promise(resolve=>setTimeout(resolve,500))
+    if (page.isClosed()) return
+    const failure = await page.evaluate(()=>!document.querySelector('.primary').disabled &&
+      document.querySelector('[role=status]').textContent).catch(e=>{
+      if (!page.isClosed()) throw e
+    })
+    if (failure) throw Error(failure)
+  }
 }
 try {
   assert.ok(await app.evaluate(({app})=>app.isPackaged))
@@ -47,4 +52,11 @@ try {
   for (const file of ['japanese-v1.2/data/index.json','hd-v1/movie-hd/index.json'])
     assert.ok(fs.existsSync(path.join(profile,'packs',file)),file)
   log('Both installations complete')
-} finally { await app.close() }
+} catch (error) {
+  log('Setup failed',error.stack)
+  throw error
+} finally {
+  // During installation the first close cancels extraction and keeps setup open.
+  const timer = setTimeout(()=>app.process().kill(),10000)
+  try { await app.close() } finally { clearTimeout(timer) }
+}
