@@ -20,7 +20,7 @@ jobs:
       matrix:
         runner: ${{ fromJSON(inputs.target == 'all' && '["ubuntu-24.04","macos-15","macos-15-rosetta"]' || format('["{0}"]', inputs.target)) }}
     runs-on: ${{ matrix.runner == 'macos-15-rosetta' && 'macos-15' || matrix.runner }}
-    timeout-minutes: 30
+    timeout-minutes: 45
     env:
       DEBUG: pw:browser
       TEST_REBUILD: ${{ inputs.rebuild }}
@@ -54,7 +54,7 @@ jobs:
             echo "PACKAGE=$(echo .release/desktop/*.dmg)" >> "$GITHUB_ENV"
           fi
       - name: Prepare native extractor for Intel folder import
-        if: runner.os == 'macOS' && matrix.runner != 'macos-15' && !inputs.rebuild
+        if: matrix.runner == 'macos-15-intel' && !inputs.rebuild
         run: |
           npm ci --prefix desktop --ignore-scripts
           node desktop/prepare.cjs

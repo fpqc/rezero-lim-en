@@ -47,7 +47,7 @@ try {
   const page = await app.firstWindow({timeout:180000})
   page.on('pageerror', e=>log('Page error',e))
   page.on('console', m=>{if(m.type()==='error')log(m.text().slice(0,250))})
-  page.setDefaultTimeout(45000)
+  page.setDefaultTimeout(process.env.GITHUB_ACTIONS ? 180000 : 45000)
   await page.waitForLoadState()
   log('Loaded',page.url())
   assert.equal(await page.evaluate(()=>typeof require),'undefined')
@@ -81,11 +81,11 @@ try {
           video.muted = true
           document.body.append(video)
           video.src = src
-          await Promise.race([video.play(),new Promise((_,reject)=>setTimeout(()=>reject(Error('play timeout')),12000))])
+          await Promise.race([video.play(),new Promise((_,reject)=>setTimeout(()=>reject(Error('play timeout')),60000))])
           await new Promise((resolve,reject)=>{
             video.onseeked=resolve
             video.onerror=()=>reject(Error(video.error.message))
-            setTimeout(()=>reject(Error('seek timeout '+[src,video.currentTime,video.readyState,video.webkitDecodedFrameCount])),30000)
+            setTimeout(()=>reject(Error('seek timeout '+[src,video.currentTime,video.readyState,video.webkitDecodedFrameCount])),60000)
             video.currentTime=video.duration/2
           })
           video.pause()

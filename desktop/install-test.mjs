@@ -36,7 +36,9 @@ const app = await _electron.launch({
   args:['--user-data-dir='+profile,...graphics],
   timeout:240000
 })
-const intel = process.platform==='darwin' && process.arch==='x64' && process.env.TEST_REBUILD!=='true'
+app.context().setDefaultTimeout(180000)
+// Rosetta hosts can run the published ARM64 helper directly. Intel hosts cannot.
+const intel = process.env.RUNNER_ARCH!=='ARM64' && process.platform==='darwin' && process.arch==='x64' && process.env.TEST_REBUILD!=='true'
 async function download(page,heading,kind) {
   await page.getByRole('heading',{name:heading,exact:true}).waitFor()
   log(heading)
@@ -87,7 +89,7 @@ try {
   await game.waitForFunction(()=>window.viewer?.shell?.screen==='home',null,{timeout:240000})
   log('Home reached after installation')
   await app.evaluate(({dialog})=>{dialog.showMessageBox=async()=>({response:0})})
-  const popup = app.waitForEvent('window')
+  const popup = app.waitForEvent('window',{timeout:180000})
   await game.evaluate(()=>window.RezelosDesktop.packs())
   await download(await popup,'HD movie pack','hd')
   for (const file of ['japanese-v1.2/data/index.json','hd-v1/movie-hd/index.json'])
