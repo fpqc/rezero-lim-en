@@ -8,11 +8,17 @@ Launch the Windows installer or the unpacked EXE. On first launch choose one sou
 
 * **Download original assets** fetches both Japanese v1.2 volumes from Kumiko7. Allow 7.1 GB free. Cancel and retry to resume a partial download.
 * **Choose local archive** accepts the original `rezelos.7z.001` beside `rezelos.7z.002`, or the exact Android `Rezelos-v1.2-Full.zip` used for this build. A separately repacked ZIP has a different hash. Extract it yourself and use the folder option.
-* **Copy from existing game folder** accepts an old PC game root, its viewer directory or public directory. It copies the Japanese files and any HD pack into the app profile, verifies them and leaves the original folder intact. A matching folder beside the executable gets a shortcut.
+* **Copy from existing game folder** accepts an old PC game root, its viewer directory or public directory. It copies the Japanese files and any HD pack into the displayed game data folder, verifies them and leaves the original folder intact. A matching folder beside the executable gets a shortcut.
 
-You can play offline after installation. Choose **Game → HD movie pack** or **Settings → Additional Options → HD movie pack** to download the optional 1.60 GB pack from hd-v1, select the released HD ZIP or copy a folder with movie-hd. Allow 3.4 GB free for the download and extraction. Save and restart after installing HD. Use F11 for fullscreen. **Game → Show game data** reveals the profile. Keep the profile when updating.
+You can play offline after installation. Choose **Game → HD movie pack** or **Settings → Additional Options → HD movie pack** to download the optional 1.60 GB pack from hd-v1, select the released HD ZIP or copy a folder with movie-hd. Allow 3.4 GB free for the download and extraction. Save and restart after installing HD. Use F11 for fullscreen. Keep the profile when updating.
 
 In the v1.03 preview, choose **Exit Game** below **Hide UI** on the home screen, then confirm to close the app. **Cancel** leaves the game open. In a browser, close the tab manually if the browser prevents it from closing itself.
+
+### Where the v1.03 preview stores data
+
+* A new **Windows installation for the current user** puts downloads, temporary extraction files and installed packs in `ReZERO LIM Data` beside the EXE. Choosing a folder on another drive keeps those files on that drive. The uninstaller leaves that folder in place.
+* **Updates keep the previous location.** All-users installations, unpacked builds, Mac and Linux use the per-user profile by default. **File → Show Game Data** opens the active folder. **File → Show Saves and Settings** opens the profile, which stays in place.
+* To change drives, choose **File → Move Game Data**, then choose the parent folder for a new `ReZERO LIM Data` folder. Review the paths before confirming. You need free space for a copy of the packs. The app verifies the copies before switching, retains partial downloads and removes the verified originals. Existing destination folders are never overwritten. Future downloads use the new location.
 
 ### Bring saves from v1.0
 
@@ -36,6 +42,8 @@ npm run pack --prefix desktop
 
 The Vite build uses the committed English packs and captions. No asset restore, Android SDK, Python, system 7-Zip or signing keys are required for desktop packaging. Rebuild the viewer after source changes. The desktop preparation script rasterizes the Android vector icon and stages only the host extractor and license. Build on each host with the corresponding Node architecture. Cross-compiling on a different architecture will select the wrong extractor.
 
+Run **Windows installer and data move** to check a fresh per-user install, upgrade from v1.01, in-place reinstall, relocation and launch on disposable Windows runners.
+
 The manual desktop workflow produces NSIS x64 on Windows, AppImage x64 on Linux and separate Intel and Apple Silicon DMGs. It uses lockfiles, a fixed Node version and named runner generations. The build is repeatable but timestamps and runner updates can change hashes. The workflow only uploads temporary Actions artifacts. On Linux make the AppImage executable and test FUSE and Chromium sandbox support on the target distribution. Keep Chromium sandboxing enabled.
 
 For a public release, arrange Windows Authenticode signing and replace Mac ad hoc signing with a Developer ID identity, hardened runtime, notarization and stapling. Include the native helper in signing checks. Test downloaded artifacts on clean machines. See [Electron signing](https://www.electronjs.org/docs/latest/tutorial/code-signing). No signing credentials belong in this checkout.
@@ -50,7 +58,7 @@ For a public release, arrange Windows Authenticode signing and replace Mac ad ho
 node -e "const fs=require('fs');for(const p of ['base','hd'])fs.writeFileSync('desktop/inventory/'+p+'.tsv.gz',require('zlib').gzipSync(fs.readFileSync('.release/android/'+p+'.tsv'),{level:9}))"
 ```
 
-* Downloads stay in profile/packs/downloads until successful installation. Only pinned whole archives reach 7-Zip. Folder import copies only inventoried paths. Files are verified in staging and complete groups are renamed into packs/japanese-v1.2 and packs/hd-v1. Cancelled staging is cleared on the next installation. Cold start checks index files for speed. To repair missing or damaged files, exit fully, move the affected pack directory aside and reinstall. Leave the rest of the profile alone.
+* Downloads stay in the active game data folder under downloads until successful installation. Only pinned whole archives reach 7-Zip. Folder import copies only inventoried paths. Files are verified in staging and complete groups are renamed into japanese-v1.2 and hd-v1. Cancelled staging is cleared on the next installation. Cold start checks index files for speed. To repair missing or damaged files, exit fully, move the affected pack directory aside and reinstall. Leave the rest of the profile alone.
 * Test in disposable profiles under .release. The smoke test writes autosaves and changes settings. Use the packaged executable path and a profile directory name. A fresh profile tests setup and cancellation if the volumes exist. For game checks, install assets into a disposable profile by launching the EXE with an absolute `--user-data-dir` under .release. Set BROWSER_PATH to a Playwright-compatible Chromium for the optional browser migration test.
 
 ```sh
