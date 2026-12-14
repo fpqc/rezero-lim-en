@@ -52,16 +52,20 @@ async function hash(file) {
 }
 
 // Only unlink inventoried files, never unrelated content or paths through links.
-async function cleanTree(root,inventory,prefix='',dirs=new Set()) {
-  if (!prefix) for (const name of inventory.keys()) {
-    for (let i=name.indexOf('/');i>=0;i=name.indexOf('/',i+1)) dirs.add(name.slice(0,i))
-  }
+async function cleanTree(root,inventory,progress,prefix='') {
   if ((await fsp.lstat(root)).isSymbolicLink()) return
+  const files = []
   for (const child of await fsp.readdir(root,{withFileTypes:true})) {
     const key = prefix+child.name
     const file = path.join(root,child.name)
-    if (child.isDirectory() && dirs.has(key)) await cleanTree(file,inventory,key+'/',dirs)
-    else if (child.isFile() && inventory.has(key)) await fsp.unlink(file)
+    if (child.isDirectory()) await cleanTree(file,inventory,progress,key+'/')
+    else if (child.isFile() && inventory.has(key)) files.push(file)
+  }
+  for (let i=0;i<files.length;i+=24) {
+    const results = await Promise.allSettled(files.slice(i,i+24).map(file=>fsp.unlink(file)))
+    progress(results.length)
+    const failed = results.find(r=>r.status==='rejected')
+    if (failed) throw failed.reason
   }
   await fsp.rmdir(root).catch(e=>{if(e.code!=='ENOTEMPTY') throw e})
 }
@@ -94,11 +98,14 @@ async function moveData({profile,current,target,report,signal,activate}) {
     throw e
   }
   activate(next)
-  report('Removing verified originals',1)
+  let done = 0
+  const total = Object.keys(roots).reduce((n,g)=>n+lists[g].size,partials.length)
+  const progress = n=>report('Removing verified originals',total ? (done+=n)/total : 1)
+  progress(0)
   try {
     if (fs.existsSync(current) && !(await fsp.lstat(current)).isSymbolicLink()) {
-      for (const [group,root] of Object.entries(roots)) await cleanTree(root,lists[group])
-      if (fs.existsSync(cache)) await cleanTree(cache,new Set(partials))
+      for (const [group,root] of Object.entries(roots)) await cleanTree(root,lists[group],progress)
+      if (fs.existsSync(cache)) await cleanTree(cache,new Set(partials),progress)
       await fsp.rmdir(current)
     }
   } catch (e) {

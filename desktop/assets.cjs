@@ -128,16 +128,22 @@ async function install(dir, binary, kind, source, report, signal) {
     const created = new Set()
     for (const g of groups) {
       let done = 0
-      for (const name of lists[g].keys()) {
-        const target = path.join(stage, name)
+      const files = [...lists[g].keys()]
+      for (let i=0;i<files.length;i+=12) {
         signal?.throwIfAborted()
-        const parent = path.dirname(target)
-        if (!created.has(parent)) {
+        const batch = files.slice(i,i+12)
+        for (const name of batch) {
+          const parent = path.dirname(path.join(stage,name))
+          if (created.has(parent)) continue
           await fsp.mkdir(parent, {recursive:true})
           created.add(parent)
         }
-        await fsp.copyFile(path.join(from, name), target)
-        report('Copying ' + g + ' files', ++done / lists[g].size)
+        // Drain in-flight writes before rollback on a full or disconnected drive.
+        const copies = await Promise.allSettled(batch.map(name=>
+          fsp.copyFile(path.join(from,name),path.join(stage,name))))
+        const failed = copies.find(c=>c.status==='rejected')
+        if (failed) throw failed.reason
+        report('Copying ' + g + ' files', (done+=batch.length) / files.length)
       }
     }
   } else {

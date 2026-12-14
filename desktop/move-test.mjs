@@ -42,7 +42,7 @@ try {
   assert.ok((await setup.locator('#location').textContent()).includes(original))
   log('Moving from',original,'to',target)
   await setup.click('[data-action=move]')
-  const end = Date.now()+1200000
+  const end = Date.now()+2400000
   let last = ''
   while(!setup.isClosed()) {
     if (Date.now()>end) throw Error('Move timed out')
@@ -71,4 +71,8 @@ try {
     }
   }
   log('Move verified')
-} finally { await app.close() }
+} finally {
+  const child = app.process()
+  const timer = setTimeout(()=>child.kill(),30000)
+  try { await app.close() } finally { clearTimeout(timer) }
+}

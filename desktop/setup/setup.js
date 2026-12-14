@@ -23,6 +23,7 @@ window.setup.request('status').then(({hd,nearby,moving,directory}) => {
   find('#hint').textContent = 'Choose the HD v1 ZIP, the original Android full ZIP or a folder containing movie-hd. Allow 3.4 GB free during download and setup.'
 })
 window.setup.onProgress((label,pct) => {
+  if (label==='Removing verified originals') cancel.hidden = true
   bar.value = pct
   statusLine.textContent = label + ' · ' + Math.round(pct*100) + '%'
 })
