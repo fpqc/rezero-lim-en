@@ -221,5 +221,5 @@ async function install(dir, binary, kind, source, report, signal) {
   if (!source) for (const [name] of archives) await fsp.unlink(path.join(cache, name))
   return installed(dir)
 }
-module.exports = {convert,install, installed, detect, lists, verify, download,
+module.exports = {parts,baseURL,hdURL,movies,convert,install, installed, detect, lists, verify, download,
   downloads:[...parts,movies].map(([name])=>name)}

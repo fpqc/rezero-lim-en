@@ -4,7 +4,7 @@ on:
     inputs:
       scenario:
         type: choice
-        options: [both, fresh, legacy, quick, upgrade]
+        options: [both, fresh, legacy, quick, upgrade, browser]
         default: both
 permissions:
   contents: read
@@ -49,7 +49,10 @@ jobs:
       - name: Download and verify packs or seed a partial download
         run: |
           . ./desktop/windows-test.ps1
-          if ($env:SCENARIO -eq 'upgrade') {
+          if ($env:SCENARIO -eq 'browser') {
+            node desktop/browser-fixture.mjs
+            if ($LASTEXITCODE) { exit 1 }
+          } elseif ($env:SCENARIO -eq 'upgrade') {
             $env:TEST_PACKS = $null
             $env:TEST_REBUILD = 'false'
             node desktop/install-test.mjs "$app"
@@ -72,7 +75,7 @@ jobs:
       - name: Move and verify game data
         run: |
           . ./desktop/windows-test.ps1
-          $mode = if ($env:SCENARIO -in 'fresh','upgrade') { $env:SCENARIO } else { 'legacy' }
+          $mode = if ($env:SCENARIO -in 'fresh','upgrade','browser') { $env:SCENARIO } else { 'legacy' }
           node desktop/move-test.mjs "$app" "$dest" $mode
           if ($LASTEXITCODE) { exit 1 }
       - name: Reinstall and play from the moved folder
@@ -81,7 +84,7 @@ jobs:
           Install-Preview $setup
           $env:TEST_PACKS = Join-Path $dest 'ReZERO LIM Data'
           if ((Get-Content "$dataProfile/game-data.json" -Raw | ConvertFrom-Json).directory -ne $env:TEST_PACKS) { throw 'Moved folder changed on update' }
-          if ($env:SCENARIO -in 'fresh','upgrade') {
+          if ($env:SCENARIO -in 'fresh','upgrade','browser') {
             node desktop/smoke.mjs "$app" playtest
           }
       - uses: actions/upload-artifact@v4
