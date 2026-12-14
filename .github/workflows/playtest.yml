@@ -1,29 +1,25 @@
 name: Play published v1.01
 on:
   workflow_dispatch:
+    inputs:
+      target:
+        type: choice
+        options: [all, ubuntu-24.04, macos-15, macos-15-intel]
+        default: all
 permissions:
   contents: read
 jobs:
   play:
+    name: Play on ${{ matrix.runner }}
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - runner: ubuntu-24.04
-            file: linux-x86_64.AppImage
-            sha: a7e0fdc784242fd633efd50945473b57d063c899e47131dc69073654bda5f236
-          - runner: macos-15
-            file: mac-arm64.dmg
-            sha: 07dc0b6f049b50aa0fd2e21bdb52392e2c40219ece518d3a0a164ae967aaca67
-          - runner: macos-15-intel
-            file: mac-x64.dmg
-            sha: 69d33fd4fda0810e3c11178adf7ab4e54b976ae3c562a8e2a0398c1961139624
+        runner: ${{ fromJSON(inputs.target == 'all' && '["ubuntu-24.04","macos-15","macos-15-intel"]' || format('["{0}"]', inputs.target)) }}
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 30
     env:
+      DEBUG: pw:browser
       npm_config_cache: ${{ github.workspace }}/.release/npm-cache
-      PACKAGE: ReZERO-LIM-v1.01-${{ matrix.file }}
-      SHA256: ${{ matrix.sha }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -35,6 +31,19 @@ jobs:
       - name: Verify published package
         run: |
           df -h .
+          case "$RUNNER_OS-$RUNNER_ARCH" in
+            Linux-X64)
+              PACKAGE=ReZERO-LIM-v1.01-linux-x86_64.AppImage
+              SHA256=a7e0fdc784242fd633efd50945473b57d063c899e47131dc69073654bda5f236 ;;
+            macOS-ARM64)
+              PACKAGE=ReZERO-LIM-v1.01-mac-arm64.dmg
+              SHA256=07dc0b6f049b50aa0fd2e21bdb52392e2c40219ece518d3a0a164ae967aaca67 ;;
+            macOS-X64)
+              PACKAGE=ReZERO-LIM-v1.01-mac-x64.dmg
+              SHA256=69d33fd4fda0810e3c11178adf7ab4e54b976ae3c562a8e2a0398c1961139624 ;;
+            *) exit 1 ;;
+          esac
+          echo "PACKAGE=$PACKAGE" >> "$GITHUB_ENV"
           curl -fsSL --retry 3 -o "$PACKAGE" "https://github.com/fpqc/rezero-lim-en/releases/download/v1.01/$PACKAGE"
           echo "$SHA256  $PACKAGE" | shasum -a 256 -c -
       - name: Copy application from DMG
@@ -50,6 +59,12 @@ jobs:
         run: |
           chmod +x "$PACKAGE"
           "./$PACKAGE" --appimage-extract > /dev/null
+          # Some Ubuntu images restrict unprivileged user namespaces.
+          # Use only the verified package's sandbox helper on this disposable VM.
+          if ! unshare --user --map-root-user --net true; then
+            sudo chown root:root squashfs-root/chrome-sandbox
+            sudo chmod 4755 squashfs-root/chrome-sandbox
+          fi
           echo "EXE=squashfs-root/rezero-lim-en" >> "$GITHUB_ENV"
       - name: Install Japanese assets and HD movies
         run: |
