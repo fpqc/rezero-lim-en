@@ -14,6 +14,9 @@ Use **Settings → General → Text language → 日本語** to switch to the or
 Choose **設定 → 基本 → テキスト言語 → English** to switch back. During a story,
 the game saves your place and returns home. Movie subtitles have their own setting.
 
+In the v1.03 preview, tap **Exit Game** below **Hide UI** on the home screen.
+Confirm to close the game and remove its task from Recents, or tap **Cancel** to stay.
+
 - **Download original assets** retrieves the two pinned Japanese v1.2 volumes
   from the upstream GitHub release. Use Wi-Fi. The transfer is 3.05 GB. Allow
   7.1 GB free during setup and about 3.9 GB after extraction. Retry resumes a

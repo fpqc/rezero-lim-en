@@ -1,6 +1,6 @@
-# Re:ZERO Lost in Memories English v1.01 desktop
+# Re:ZERO Lost in Memories English desktop
 
-Internal version 1.0.1. Keep v1.0 installed until you have verified your saves.
+The current source builds the v1.03 preview (internal version 1.0.3). Keep v1.0 installed until you have verified your saves.
 
 ## Play and migrate
 
@@ -11,6 +11,8 @@ Launch the Windows installer or the unpacked EXE. On first launch choose one sou
 * **Copy from existing game folder** accepts an old PC game root, its viewer directory or public directory. It copies the Japanese files and any HD pack into the app profile, verifies them and leaves the original folder intact. A matching folder beside the executable gets a shortcut.
 
 You can play offline after installation. Choose **Game → HD movie pack** or **Settings → Additional Options → HD movie pack** to download the optional 1.60 GB pack from hd-v1, select the released HD ZIP or copy a folder with movie-hd. Allow 3.4 GB free for the download and extraction. Save and restart after installing HD. Use F11 for fullscreen. **Game → Show game data** reveals the profile. Keep the profile when updating.
+
+In the v1.03 preview, choose **Exit Game** below **Hide UI** on the home screen, then confirm to close the app. **Cancel** leaves the game open. In a browser, close the tab manually if the browser prevents it from closing itself.
 
 ### Bring saves from v1.0
 
@@ -60,12 +62,14 @@ For release QA test a full fresh download, local folders, Android full ZIP, inte
 
 ## Play the published packages in Actions
 
-In Actions select **Desktop gameplay v1.01** and run on main. Choose all targets or one runner. By default each job downloads a published package and checks its pinned SHA-256. Select **rebuild** to package and test the chosen ref instead. Each job downloads about 4.65 GB of original assets and HD movies. The workflow keeps the game files on the temporary runner and uploads no artifacts. Update the filenames, hashes and tag together when changing releases.
+In Actions select **Desktop gameplay v1.01** and run on main. Choose all targets or one runner. By default each job downloads a published package and checks its pinned SHA-256. Select **rebuild** to package and test the chosen ref instead. Each job downloads about 4.65 GB of original assets and HD movies. Only a successful rebuild uploads its tested package for 14 days. Original assets and HD movies stay on the temporary runner. Update the filenames, hashes and tag together when changing releases.
 
-Playwright launches the packaged executable with a disposable profile, default graphics on Mac and SwiftShader on Linux. It clicks through the real download UI, acknowledges the HD completion dialog automatically and restarts the app. Check the job log for home and prologue audio peaks, WebM and MP4 seeks, the second prologue choice and English backlog, autosave reload and Electron fullscreen state.
+Playwright launches the packaged executable with a disposable profile, default graphics on Mac and SwiftShader on Linux. It clicks through the real download UI, acknowledges the HD completion dialog automatically and restarts the app. Check the job log for home and prologue audio peaks, WebM and MP4 seeks, the second prologue choice and English backlog, autosave reload and Electron fullscreen state. Rebuilds must also cancel and confirm Exit Game and finish with exit code zero.
 
 The default x64 Mac job runs under Rosetta on Apple Silicon. This host can run the published Intel DMG's ARM64 extractor, which fails on Intel hardware. Rebuild mode packages a native x64 extractor. Keep the execution check in prepare.cjs and check the bundled tool architecture after signing. On Ubuntu the test uses the bundled sandbox helper when the runner denies user namespaces.
 
 The optional macos-15-intel target checks WebGL before downloading data. Hosted Intel VMs have failed both the OpenGL and SwiftShader probes. On a WebGL-capable Intel host the published build test prepares folders with the pinned native extractor and exercises folder import. The rebuilt package uses automatic setup.
+
+To test the exact rebuilt x64 DMG on native Intel hardware, run **Verify tested Mac DMG on Intel** with the numeric ID of the gameplay run on main. It checks the app and extractor architectures and installs both packs through the packaged app. It can run without WebGL and does not test gameplay.
 
 These tests use a copy from the mounted DMG on macOS and the extracted AppImage under Xvfb on Linux. They do not cover Finder quarantine and Gatekeeper, FUSE mounting, hardware graphics or speaker output. Test those on physical desktops before claiming native integration coverage.
