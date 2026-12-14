@@ -39,7 +39,8 @@ log('Starting Electron',profile)
 const app = await _electron.launch({
   executablePath:exe ? path.resolve(exe) : undefined,
   args:[...(!exe ? ['desktop'] : []),'--user-data-dir='+profile,
-    ...(process.env.GITHUB_ACTIONS && process.platform==='linux' ? ['--use-angle=swiftshader'] : [])],
+    ...(process.env.GITHUB_ACTIONS && process.platform==='linux' ? ['--use-angle=swiftshader'] : []),
+    ...(process.env.PLAYTEST_GRAPHICS?.split(' ') || [])],
   timeout:240000
 })
 try {

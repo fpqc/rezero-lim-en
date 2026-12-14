@@ -7,10 +7,33 @@ import assets from './assets.cjs'
 const log = (...args) => fs.writeSync(2,new Date().toISOString()+' '+args.join(' ')+'\n')
 const profile = path.resolve('.release/playtest')
 assert.ok(!fs.existsSync(profile),'Use a fresh profile')
+const graphics = process.platform==='linux'?['--use-angle=swiftshader']:[]
+if (process.env.RUNNER_OS==='macOS' && process.env.RUNNER_ARCH==='X64') {
+  // Hosted Intel VMs may have no Metal device. Check before downloading 4.65 GB.
+  for (const angle of ['gl','swiftshader-webgl']) {
+    const args = ['--use-gl=angle','--use-angle='+angle]
+    if (angle==='swiftshader-webgl') args.push('--enable-unsafe-swiftshader')
+    const probe = await _electron.launch({
+      executablePath:path.resolve(process.argv[2]),
+      args:[...args,'--user-data-dir='+profile+'-probe-'+angle],timeout:60000
+    })
+    try {
+      const page = await probe.firstWindow()
+      const ok = await page.evaluate(()=>!!document.createElement('canvas').getContext('webgl'))
+      log('WebGL probe',angle,ok)
+      if (ok) {
+        graphics.push(...args)
+        break
+      }
+    } finally { await probe.close() }
+  }
+  assert.ok(graphics.length,'No WebGL available on hosted Intel VM')
+  fs.appendFileSync(process.env.GITHUB_ENV,'PLAYTEST_GRAPHICS='+graphics.join(' ')+'\n')
+}
 log('Starting first launch')
 const app = await _electron.launch({
   executablePath:path.resolve(process.argv[2]),
-  args:['--user-data-dir='+profile,...(process.platform==='linux'?['--use-angle=swiftshader']:[])],
+  args:['--user-data-dir='+profile,...graphics],
   timeout:240000
 })
 const intel = process.platform==='darwin' && process.arch==='x64' && process.env.TEST_REBUILD!=='true'
