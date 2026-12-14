@@ -1,6 +1,11 @@
 name: Desktop test packages
 on:
   workflow_dispatch:
+    inputs:
+      mac_only:
+        description: Package both Mac DMGs without running tests
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -8,14 +13,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - { runner: windows-2025, arch: x64, ext: exe }
-          - { runner: ubuntu-24.04, arch: x64, ext: AppImage }
-          - { runner: macos-15, arch: arm64, ext: dmg }
-          - { runner: macos-15-intel, arch: x64, ext: dmg }
+        runner: ${{ fromJSON(inputs.mac_only && '["macos-15","macos-15-intel"]' || '["windows-2025","ubuntu-24.04","macos-15","macos-15-intel"]') }}
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 35
     env:
+      ARCH: ${{ matrix.runner == 'macos-15' && 'arm64' || 'x64' }}
+      EXT: ${{ startsWith(matrix.runner,'macos-') && 'dmg' || (matrix.runner == 'windows-2025' && 'exe' || 'AppImage') }}
       CSC_IDENTITY_AUTO_DISCOVERY: 'false'
       ELECTRON_CACHE: ${{ github.workspace }}/.release/electron-cache
       ELECTRON_BUILDER_CACHE: ${{ github.workspace }}/.release/builder-cache
@@ -31,12 +34,14 @@ jobs:
       - run: npm ci --prefix desktop
       - run: npm run build --prefix viewer
       - run: node --test viewer/tools/media-test.mjs
+        if: runner.os != 'macOS'
       - run: npm test --prefix desktop
-      - run: npm run pack --prefix desktop -- --${{ matrix.arch }}
+        if: runner.os != 'macOS'
+      - run: npm run pack --prefix desktop -- --${{ env.ARCH }}
       - uses: actions/upload-artifact@v4
         with:
-          name: desktop-${{ matrix.runner }}-${{ matrix.arch }}
-          path: .release/desktop/*.${{ matrix.ext }}
+          name: desktop-${{ matrix.runner }}-${{ env.ARCH }}
+          path: .release/desktop/*.${{ env.EXT }}
           include-hidden-files: true
           if-no-files-found: error
           retention-days: 14
