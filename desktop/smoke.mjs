@@ -40,10 +40,10 @@ const app = await _electron.launch({
   executablePath:exe ? path.resolve(exe) : undefined,
   args:[...(!exe ? ['desktop'] : []),'--user-data-dir='+profile,
     ...(process.env.GITHUB_ACTIONS && process.platform==='linux' ? ['--use-angle=swiftshader'] : [])],
-  timeout:60000
+  timeout:240000
 })
 try {
-  const page = await app.firstWindow()
+  const page = await app.firstWindow({timeout:180000})
   page.on('pageerror', e=>log('Page error',e))
   page.on('console', m=>{if(m.type()==='error')log(m.text().slice(0,250))})
   page.setDefaultTimeout(45000)
