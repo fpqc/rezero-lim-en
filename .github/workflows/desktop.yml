@@ -1,24 +1,15 @@
 name: Desktop test packages
 on:
   workflow_dispatch:
-    inputs:
-      mac_only:
-        description: Package both Mac DMGs without running tests
-        type: boolean
-        default: false
 permissions:
   contents: read
 jobs:
   package:
-    strategy:
-      fail-fast: false
-      matrix:
-        runner: ${{ fromJSON(inputs.mac_only && '["macos-15","macos-15-intel"]' || '["windows-2025","ubuntu-24.04","macos-15","macos-15-intel"]') }}
-    runs-on: ${{ matrix.runner }}
+    runs-on: macos-15-intel
     timeout-minutes: 35
     env:
-      ARCH: ${{ matrix.runner == 'macos-15' && 'arm64' || 'x64' }}
-      EXT: ${{ startsWith(matrix.runner,'macos-') && 'dmg' || (matrix.runner == 'windows-2025' && 'exe' || 'AppImage') }}
+      ARCH: arm64
+      EXT: dmg
       CSC_IDENTITY_AUTO_DISCOVERY: 'false'
       ELECTRON_CACHE: ${{ github.workspace }}/.release/electron-cache
       ELECTRON_BUILDER_CACHE: ${{ github.workspace }}/.release/builder-cache
@@ -26,21 +17,30 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: 8a962b2a712638a327bfefdc8ab7f0ad90174e39
           persist-credentials: false
+      - run: test "$(uname -m)" = x86_64 && test "$(git rev-parse HEAD)" = 8a962b2a712638a327bfefdc8ab7f0ad90174e39
       - uses: actions/setup-node@v4
         with:
           node-version: 24.22.3
       - run: npm ci --prefix viewer
       - run: npm ci --prefix desktop
       - run: npm run build --prefix viewer
-      - run: node --test viewer/tools/media-test.mjs
-        if: runner.os != 'macOS'
-      - run: npm test --prefix desktop
-        if: runner.os != 'macOS'
-      - run: npm run pack --prefix desktop -- --${{ env.ARCH }}
+      - name: Package Apple Silicon DMG
+        working-directory: desktop
+        run: |
+          node prepare.cjs
+          cp node_modules/7zip-bin-full/mac/arm64/{7zz,License.txt} generated/tools/
+          chmod 755 generated/tools/7zz
+          lipo generated/tools/7zz -verify_arch arm64
+          ./node_modules/.bin/electron-builder --config builder.yml --publish never --arm64
+          app="../.release/desktop/mac-arm64/ReZERO Lost in Memories English.app"
+          lipo "$app/Contents/MacOS/ReZERO Lost in Memories English" -verify_arch arm64
+          lipo "$app/Contents/Resources/tools/7zz" -verify_arch arm64
+          lipo "$app/Contents/Frameworks/Electron Framework.framework/Electron Framework" -verify_arch arm64
       - uses: actions/upload-artifact@v4
         with:
-          name: desktop-${{ matrix.runner }}-${{ env.ARCH }}
+          name: desktop-macos-cross-arm64
           path: .release/desktop/*.${{ env.EXT }}
           include-hidden-files: true
           if-no-files-found: error
