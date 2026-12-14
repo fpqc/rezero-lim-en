@@ -1,4 +1,4 @@
-name: Play published v1.01
+name: Desktop gameplay v1.01
 on:
   workflow_dispatch:
     inputs:
@@ -6,6 +6,10 @@ on:
         type: choice
         options: [all, ubuntu-24.04, macos-15, macos-15-intel]
         default: all
+      rebuild:
+        description: Test a fresh package from this ref instead of the published binary
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -19,6 +23,10 @@ jobs:
     timeout-minutes: 30
     env:
       DEBUG: pw:browser
+      TEST_REBUILD: ${{ inputs.rebuild }}
+      CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+      ELECTRON_CACHE: ${{ github.workspace }}/.release/electron-cache
+      ELECTRON_BUILDER_CACHE: ${{ github.workspace }}/.release/builder-cache
       npm_config_cache: ${{ github.workspace }}/.release/npm-cache
     steps:
       - uses: actions/checkout@v4
@@ -27,13 +35,25 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24.22.3
-      - run: npm ci --prefix viewer --ignore-scripts
+      - run: npm ci --prefix viewer
+      - name: Package current source for testing only
+        if: inputs.rebuild
+        run: |
+          npm ci --prefix desktop
+          npm run build --prefix viewer
+          npm run pack --prefix desktop
+          if [[ "$RUNNER_OS" == Linux ]]; then
+            echo "PACKAGE=$(echo .release/desktop/*.AppImage)" >> "$GITHUB_ENV"
+          else
+            echo "PACKAGE=$(echo .release/desktop/*.dmg)" >> "$GITHUB_ENV"
+          fi
       - name: Prepare native extractor for Intel folder import
-        if: runner.os == 'macOS' && runner.arch == 'X64'
+        if: runner.os == 'macOS' && runner.arch == 'X64' && !inputs.rebuild
         run: |
           npm ci --prefix desktop --ignore-scripts
           node desktop/prepare.cjs
       - name: Verify published package
+        if: ${{ !inputs.rebuild }}
         run: |
           df -h .
           case "$RUNNER_OS-$RUNNER_ARCH" in

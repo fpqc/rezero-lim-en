@@ -13,7 +13,7 @@ const app = await _electron.launch({
   args:['--user-data-dir='+profile,...(process.platform==='linux'?['--use-angle=swiftshader']:[])],
   timeout:60000
 })
-const intel = process.platform==='darwin' && process.arch==='x64'
+const intel = process.platform==='darwin' && process.arch==='x64' && process.env.TEST_REBUILD!=='true'
 async function download(page,heading,kind) {
   await page.getByRole('heading',{name:heading,exact:true}).waitFor()
   log(heading)
