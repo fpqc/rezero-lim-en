@@ -5,5 +5,8 @@ if (location.href === 'lim://game/setup/index.html') {
     onProgress: fn => ipcRenderer.on('progress', (_event,label,pct) => fn(label,pct))
   })
 } else if (location.href === 'lim://game/') {
-  contextBridge.exposeInMainWorld('RezelosDesktop', {packs: () => ipcRenderer.send('packs')})
+  contextBridge.exposeInMainWorld('RezelosDesktop', {
+    packs: () => ipcRenderer.send('packs'),
+    exitGame: () => ipcRenderer.send('exit-game')
+  })
 }

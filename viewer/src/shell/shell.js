@@ -728,6 +728,25 @@ export class Shell {
     // balloon takes the lines; tap_collider_2 is on, so the characters still answer a tap. A tap anywhere else, right
     // click or Esc fades the menus back (how the client left it was not read).
     const chrome = [opt, gal, zoomBtn, main, banner];
+    const host = window.RezelosDesktop || window.RezelosMobile;
+    const quit = english ? 'Exit Game' : 'ゲーム終了';
+    const power = new PIXI.Graphics().lineStyle(7, 0x8e889a, 1);
+    power.arc(0, 3, 24, -Math.PI / 3, 4 * Math.PI / 3);
+    power.moveTo(0, -28).lineTo(0, 4);
+    const quitBtn = roundButton(quit, power, () => {
+      this.confirm(quit, english ? 'Exit the game?' : 'ゲームを終了しますか？', [
+        [quit, () => {
+          if (host?.exitGame) return host.exitGame();
+          window.close();
+          this.toast(english ? 'Close this tab to exit the game.' : 'このタブを閉じてください。');
+        }, 'purple', 'confirm-exit'],
+        [uiLabel('キャンセル'), null, 'white', 'cancel-exit'],
+      ]);
+    }, { size: 150, base: 'btn_common_sub_01', color: '#4a4953', font: 24, iconY: -20, titleY: 34, titleW: 118, shadow: 0.31 });
+    quitBtn.name = 'exit-game';
+    quitBtn.position.set(zoomBtn.x, zoomBtn.y + 180);
+    f.addChild(quitBtn);
+    chrome.push(quitBtn);
     screen.zoomed = false;
     const setZoom = on => {
       if (screen.zoomed === on || this.current !== screen) return;
@@ -2320,8 +2339,9 @@ export class Shell {
     const h = 190 + textH + buttons.length * 120 + 60;
     const d = this.dialog(title, { height: h });
     labelAt(d.body, text, 0, textH / 2 + 10, { size: 40, color: '#51505a', w: 760, h: textH, font: 'DB', wrap: true });
-    buttons.forEach(([txt, fn, kind], i) => {
+    buttons.forEach(([txt, fn, kind, name], i) => {
       const b = commonButton(txt, () => { this.closeDialog(d); fn?.(); }, { kind: kind || (i === 0 ? 'purple' : 'white'), w: 560 });
+      if (name) b.name = name;
       b.position.set(0, textH + 70 + i * 120);
       d.body.addChild(b);
       if (i === 0) d.primary = () => { this.closeDialog(d); fn?.(); };

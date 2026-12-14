@@ -1,6 +1,6 @@
 appId: org.rezelos.story.desktop
 productName: ReZERO Lost in Memories English
-artifactName: ReZERO-LIM-v1.01-${os}-${arch}.${ext}
+artifactName: ReZERO-LIM-v1.03-${os}-${arch}.${ext}
 directories:
   output: ../.release/desktop
 icon: generated/icon.png

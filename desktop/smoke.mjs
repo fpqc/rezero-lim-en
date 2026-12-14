@@ -7,6 +7,17 @@ const exe = process.argv[2]
 const profile = path.resolve('.release',process.argv[3] || 'desktop-test')
 assert.ok(profile.startsWith(path.resolve('.release') + path.sep))
 const clean = !fs.existsSync(path.join(profile,'packs/japanese-v1.2/data/index.json'))
+async function tap(page,name) {
+  await page.waitForFunction(key=>window.viewer.app.stage.getChildByName(key,true)?.worldVisible,name)
+  await page.waitForTimeout(500)
+  const point = await page.evaluate(key=>{
+    const {app}=window.viewer
+    const {x,y}=app.stage.getChildByName(key,true).getGlobalPosition()
+    const rect=app.view.getBoundingClientRect()
+    return [rect.left+x*rect.width/app.screen.width,rect.top+y*rect.height/app.screen.height]
+  },name)
+  await page.mouse.click(...point)
+}
 async function music(page, expected) {
   await page.waitForFunction(name => {
     const {bgmName,bgm} = window.viewer.stage
@@ -43,6 +54,8 @@ const app = await _electron.launch({
     ...(process.env.PLAYTEST_GRAPHICS?.split(' ') || [])],
   timeout:240000
 })
+let closed = false
+app.once('close',()=>{closed=true})
 try {
   const page = await app.firstWindow({timeout:180000})
   page.on('pageerror', e=>log('Page error',e))
@@ -181,6 +194,16 @@ try {
     }
     assert.ok(await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows()[0].isFullScreen()))
     log('Fullscreen passed')
+    if (process.env.TEST_REBUILD==='true' || await page.evaluate(()=>!!window.RezelosDesktop.exitGame)) {
+      await tap(page,'exit-game')
+      await tap(page,'cancel-exit')
+      await page.waitForFunction(()=>!window.viewer.app.stage.getChildByName('cancel-exit',true))
+      assert.equal(await page.evaluate(()=>window.viewer.shell.screen),'home')
+      log('Exit cancelled, still home')
+      await tap(page,'exit-game')
+      await Promise.all([app.waitForEvent('close',{timeout:120000}),tap(page,'confirm-exit')])
+      log('Exit Game closed Electron')
+    }
     if (failures.length) throw new AggregateError(failures,'Movie checks failed')
   }
-} finally { await app.close() }
+} finally { if (!closed) await app.close() }

@@ -235,6 +235,11 @@ public final class MainActivity extends Activity {
 
     final class Controls {
         @JavascriptInterface public boolean isResumed() {return resumed;}
+        @JavascriptInterface public void exitGame() {
+            runOnUiThread(()->{
+                if (resumed && !abandoned && !busy && panel==null && web!=null) finishAndRemoveTask();
+            });
+        }
         @JavascriptInterface public void reloadGame() {
             runOnUiThread(()->{if (!abandoned && !busy && web!=null) web.reload();});
         }

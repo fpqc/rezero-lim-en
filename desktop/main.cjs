@@ -4,7 +4,7 @@ const path = require('node:path')
 const {install,installed,detect} = require('./assets.cjs')
 const {handler} = require('./protocol.cjs')
 const {keys,parse,storage} = require('./saves.cjs')
-const title = 'Re:ZERO Lost in Memories English v1.01'
+const title = 'Re:ZERO Lost in Memories English v1.03'
 const home = 'lim://game/'
 const setup = home + 'setup/index.html'
 const resources = app.isPackaged ? process.resourcesPath : __dirname
@@ -75,6 +75,9 @@ function trusted(event, win, url) {
     event.senderFrame.url === url
 }
 ipcMain.on('packs', event => { if (trusted(event,game,home)) openSetup() })
+ipcMain.on('exit-game', event => {
+  if (trusted(event,game,home) && !installer) game.close()
+})
 ipcMain.handle('setup', async (event, action) => {
   if (!trusted(event,installer,setup)) return
   if (action === 'cancel') return operation?.abort()
