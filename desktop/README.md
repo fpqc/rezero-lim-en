@@ -16,9 +16,15 @@ In the v1.03 preview, choose **Exit Game** below **Hide UI** on the home screen,
 
 ### Where the v1.03 preview stores data
 
+New installations stream the 55,526 Japanese assets into `japanese-v1.2.zip`. The desktop and Android readers share a ZIP64 format. JSON uses Deflate. Media stays seekable at its original byte offsets within each entry. The optional movies and their index stay in `hd-v1/movie-hd/`. English updates ship inside the app.
+
+Existing loose installations launch immediately. **File → Convert installed assets** works offline and needs about 4 GB free. Your original files stay in place until you choose to convert them. After the new pack passes verification, the app switches to it and automatically removes matching loose base files. Older versions require loose assets. Keep your own backup if you plan to downgrade. If cleanup was interrupted, restart and use **File → Finish cleanup**.
+
 * A new **Windows installation for the current user** puts downloads, temporary extraction files and installed packs in `ReZERO LIM Data` beside the EXE. Choosing a folder on another drive keeps those files on that drive. The uninstaller leaves that folder in place.
 * **Updates keep the previous location.** All-users installations, unpacked builds, Mac and Linux use the per-user profile by default. **File → Show Game Data** opens the active folder. **File → Show Saves and Settings** opens the profile, which stays in place.
 * To change drives, choose **File → Move Game Data**, then choose the parent folder for a new `ReZERO LIM Data` folder. Review the paths before confirming. You need free space for a copy of the packs. The app verifies the copies before switching, retains partial downloads and removes the verified originals. Existing destination folders are never overwritten. Future downloads use the new location.
+* Moving loose files converts the base at the destination in the same operation. HD movies move separately. If you cancel before the switch, the source stays playable. After a forced shutdown, choose a new empty destination or move the incomplete destination aside.
+* For a v1.0 browser installation, export your saves first. From setup choose **File → Move Game Data → Move and convert a v1.0 browser installation**. Select the old PC folder and then the destination parent. This removes verified original game files after success. **Copy from existing game folder** keeps the old installation playable.
 
 ### Bring saves from v1.0
 
@@ -58,7 +64,7 @@ For a public release, arrange Windows Authenticode signing and replace Mac ad ho
 node -e "const fs=require('fs');for(const p of ['base','hd'])fs.writeFileSync('desktop/inventory/'+p+'.tsv.gz',require('zlib').gzipSync(fs.readFileSync('.release/android/'+p+'.tsv'),{level:9}))"
 ```
 
-* Downloads stay in the active game data folder under downloads until successful installation. Only pinned whole archives reach 7-Zip. Folder import copies only inventoried paths. Files are verified in staging and complete groups are renamed into japanese-v1.2 and hd-v1. Cancelled staging is cleared on the next installation. Cold start checks index files for speed. To repair missing or damaged files, exit fully, move the affected pack directory aside and reinstall. Leave the rest of the profile alone.
+* Downloads stay in the active game data folder under downloads until successful installation. Only pinned whole archives reach 7-Zip. Folder import copies only inventoried paths. Installation checks entry sizes and SHA-256 while writing, reopens the index and publishes the completed pack by same-volume rename. Retry clears incomplete staging. To repair damaged files, exit fully, move the affected ZIP or HD directory aside and reinstall. Leave the rest of the profile alone.
 * Test in disposable profiles under .release. The smoke test writes autosaves and changes settings. Use the packaged executable path and a profile directory name. A fresh profile tests setup and cancellation if the volumes exist. For game checks, install assets into a disposable profile by launching the EXE with an absolute `--user-data-dir` under .release. Set BROWSER_PATH to a Playwright-compatible Chromium for the optional browser migration test.
 
 ```sh

@@ -19,7 +19,7 @@ Confirm to close the game and remove its task from Recents, or tap **Cancel** to
 
 - **Download original assets** retrieves the two pinned Japanese v1.2 volumes
   from the upstream GitHub release. Use Wi-Fi. The transfer is 3.05 GB. Allow
-  7.1 GB free during setup and about 3.9 GB after extraction. Retry resumes a
+  7.1 GB free during setup and about 3.53 GB once packed. Retry resumes a
   partial transfer if the host supports it. Both SHA-256 checks must pass.
 - **Choose local archive** opens Android's file picker. Select the intact
   `Rezelos-v1.2-Full.zip` (5.13 GB). It includes the Japanese runtime and all
@@ -33,6 +33,17 @@ successful offline install, choose **Keep archive** for troubleshooting or
 **Delete archive** to remove the selected file from its original location.
 Back and dismissal keep it. A read-only provider can refuse deletion.
 Never send the signing directory.
+
+In the v1.03 preview, new installs write the Japanese assets directly into
+`japanese-v1.2.zip`. HD movies stay in a separate `movie-hd/` folder.
+An update can play the older loose files immediately. To convert offline,
+allow 4 GB free and open **Settings → Additional Options → Game data →
+Convert installed assets**. Your original files stay in place until you
+choose to convert them. The app verifies the pack, switches to it and
+automatically removes matching loose originals. Saves, settings and HD
+movies stay in place. Older versions require loose files. Retry interrupted
+conversion from Game data. If cleanup was interrupted after the switch,
+restart and use **Finish cleanup**.
 
 If HD is absent, open **Settings → Additional Options → HD movie pack**.
 Choose **Download HD movies** over Wi-Fi (1.60 GB, allow 1.8 GB free).
