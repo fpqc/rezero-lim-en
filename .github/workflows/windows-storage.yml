@@ -1,6 +1,11 @@
 name: Windows installer and data move
 on:
   workflow_dispatch:
+    inputs:
+      scenario:
+        type: choice
+        options: [both, fresh, legacy]
+        default: both
 permissions:
   contents: read
 jobs:
@@ -9,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        scenario: [fresh, legacy]
+        scenario: ${{ fromJSON(inputs.scenario == 'both' && '["fresh","legacy"]' || format('["{0}"]', inputs.scenario)) }}
     timeout-minutes: 55
     env:
       CSC_IDENTITY_AUTO_DISCOVERY: 'false'
@@ -43,7 +48,7 @@ jobs:
           }
           if ('${{ matrix.scenario }}' -eq 'legacy') {
             Invoke-WebRequest 'https://github.com/fpqc/rezero-lim-en/releases/download/v1.01/ReZERO-LIM-v1.01-win-x64.exe' -OutFile .release/old.exe
-            if ((Get-FileHash .release/old.exe).Hash -ne '653dae31ffeece8aa87b01de4aa5736dc44a2a9a4e9582b1ce7901f00e84de00') { throw 'Incorrect v1.01 hash' }
+            if ((Get-FileHash .release/old.exe).Hash -ne '653dae31ffeece8aa87b01de4aa5736dc44a2a9a4a9582b1ce7901f00e84de00') { throw 'Incorrect v1.01 hash' }
             Install-Preview (Resolve-Path .release/old.exe).Path
             $env:TEST_PACKS = Join-Path $profile 'packs'
             New-Item -ItemType Directory -Path "$env:TEST_PACKS/downloads" -Force | Out-Null
