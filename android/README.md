@@ -14,7 +14,7 @@ Use **Settings → General → Text language → 日本語** to switch to the or
 Choose **設定 → 基本 → テキスト言語 → English** to switch back. During a story,
 the game saves your place and returns home. Movie subtitles have their own setting.
 
-In the v1.03 preview, tap **Exit Game** below **Hide UI** on the home screen.
+In v1.03, tap **Exit Game** below **Hide UI** on the home screen.
 Confirm to close the game and remove its task from Recents, or tap **Cancel** to stay.
 
 - **Download original assets** retrieves the two pinned Japanese v1.2 volumes
@@ -34,7 +34,7 @@ successful offline install, choose **Keep archive** for troubleshooting or
 Back and dismissal keep it. A read-only provider can refuse deletion.
 Never send the signing directory.
 
-In the v1.03 preview, new installs write the Japanese assets directly into
+In v1.03, new installs write the Japanese assets directly into
 `japanese-v1.2.zip`. HD movies stay in a separate `movie-hd/` folder.
 An update can play the older loose files immediately. To convert offline,
 allow 4 GB free and open **Settings → Additional Options → Game data →

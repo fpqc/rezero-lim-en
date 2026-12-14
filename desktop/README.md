@@ -1,6 +1,6 @@
 # Re:ZERO Lost in Memories English desktop
 
-The current source builds the v1.03 preview (internal version 1.0.3). Keep v1.0 installed until you have verified your saves.
+The current source builds v1.03 (internal version 1.0.3). Keep v1.0 installed until you have verified your saves.
 
 ## Play and migrate
 
@@ -12,9 +12,9 @@ Launch the Windows installer or the unpacked EXE. On first launch choose one sou
 
 You can play offline after installation. Choose **Game → HD movie pack** or **Settings → Additional Options → HD movie pack** to download the optional 1.60 GB pack from hd-v1, select the released HD ZIP or copy a folder with movie-hd. Allow 3.4 GB free for the download and extraction. Save and restart after installing HD. Use F11 for fullscreen. Keep the profile when updating.
 
-In the v1.03 preview, choose **Exit Game** below **Hide UI** on the home screen, then confirm to close the app. **Cancel** leaves the game open. In a browser, close the tab manually if the browser prevents it from closing itself.
+In v1.03, choose **Exit Game** below **Hide UI** on the home screen, then confirm to close the app. **Cancel** leaves the game open. In a browser, close the tab manually if the browser prevents it from closing itself.
 
-### Where the v1.03 preview stores data
+### Where v1.03 stores data
 
 New installations stream the 55,526 Japanese assets into `japanese-v1.2.zip`. The desktop and Android readers share a ZIP64 format. JSON uses Deflate. Media stays seekable at its original byte offsets within each entry. The optional movies and their index stay in `hd-v1/movie-hd/`. English updates ship inside the app.
 

@@ -4,26 +4,29 @@ An English localization and offline story viewer based on [Kumiko7/rezelos-port 
 
 ## Downloads
 
-> [!WARNING]
-> **Intel Macs** — Automatic setup and archive extraction are broken in the v1.01 Intel Mac build. We’re working on a fix. If you already have the extracted files, use **Copy from existing game folder**. Apple Silicon Macs are unaffected.
+[Download v1.03](https://github.com/fpqc/rezero-lim-en/releases/tag/v1.03) for desktop and Android. Install over the previous version to keep your saves. Desktop packages include Electron and run without a separate browser or server.
 
-Download [Android v1.02](https://github.com/fpqc/rezero-lim-en/releases/tag/v1.02) or [desktop v1.01](https://github.com/fpqc/rezero-lim-en/releases/tag/v1.01). Desktop packages include the viewer and Electron. You do not need a browser or a separate server to play.
-
-| Device | Package |
+| Device | Download |
 | --- | --- |
-| Windows x64 | Run the EXE installer |
-| macOS on Apple Silicon | Open the arm64 DMG and drag the app into Applications |
-| macOS on Intel | Use the x64 DMG with already extracted game files. See the workaround below. |
-| Linux x64 | Make the AppImage executable and run it on a system with AppImage support |
-| Android 9 or later | Install [ReZERO-LIM-Archive.apk](https://github.com/fpqc/rezero-lim-en/releases/download/v1.02/ReZERO-LIM-Archive.apk) over your previous installation to keep saves |
+| Windows x64 | [Windows installer](https://github.com/fpqc/rezero-lim-en/releases/download/v1.03/ReZERO-LIM-v1.03-win-x64.exe) |
+| macOS on Apple Silicon | [arm64 DMG](https://github.com/fpqc/rezero-lim-en/releases/download/v1.03/ReZERO-LIM-v1.03-mac-arm64.dmg) |
+| macOS on Intel | [x64 DMG](https://github.com/fpqc/rezero-lim-en/releases/download/v1.03/ReZERO-LIM-v1.03-mac-x64.dmg) |
+| Linux x86_64 | [AppImage](https://github.com/fpqc/rezero-lim-en/releases/download/v1.03/ReZERO-LIM-v1.03-linux-x86_64.AppImage) |
+| Android 9 or later | [Android APK](https://github.com/fpqc/rezero-lim-en/releases/download/v1.03/ReZERO-LIM-Archive.apk) |
 
-Windows builds are unsigned. Mac builds lack Developer ID signing and notarization. Your OS may warn or block launch. Check the SHA-256 checksums before installation.
+Run the installer on Windows. On macOS drag the app into Applications. On Linux make the AppImage executable. On Android install the APK without uninstalling the previous app.
 
-**Intel Mac workaround** — Use **Copy from existing game folder** with an extracted PC game folder containing `viewer/public` or select `public` itself. For HD, import a folder containing the extracted `movie-hd` directory. Apple Silicon users can use automatic setup.
+Windows builds are unsigned. Mac builds lack Developer ID signing and notarization. Check the SHA-256 checksums before installation. The Intel DMG includes the native x64 extractor. Neither v1.03 Mac build was play-tested. Please [report Mac issues](https://github.com/fpqc/rezero-lim-en/issues) with your Mac model and macOS version.
 
 **Linux** requires Chromium sandbox support. An AppImage can fail to launch on systems that restrict unprivileged user namespaces. Keep sandboxing enabled.
 
 Choose **Download original assets** on first launch. Allow 7.1 GB free for the 3.05 GB Japanese download and extraction. Already have the PC files? Choose **Copy from existing game folder** on desktop, or select [rezelos.7z.001](https://github.com/Kumiko7/rezelos-port/releases/download/v1.2/rezelos.7z.001) with [rezelos.7z.002](https://github.com/Kumiko7/rezelos-port/releases/download/v1.2/rezelos.7z.002) beside it. For the optional 1.60 GB [HD movies](https://github.com/fpqc/rezero-lim-en/releases/tag/hd-v1), use Settings → Additional Options → HD movie pack. Once installed, play offline.
+
+### Game data and updates
+
+New Windows installations for the current user store game data beside the EXE. Updates keep your current location. On desktop **File → Move Game Data** moves the base pack and HD movies separately. Saves and settings stay in your profile.
+
+Existing loose installations can play immediately. To convert offline allow 4 GB free and choose **File → Convert installed assets** or **Settings → Additional Options → Game data → Convert installed assets** on Android. Conversion and moves of loose installations automatically remove verified originals after success. Back them up first if you plan to downgrade.
 
 ### Moving from the v1.0 browser viewer
 
