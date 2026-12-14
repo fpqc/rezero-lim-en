@@ -1,0 +1,58 @@
+name: Verify tested Mac DMG on Intel
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Desktop gameplay run with the tested Rosetta artifact
+        required: true
+        type: string
+permissions:
+  actions: read
+  contents: read
+jobs:
+  install:
+    runs-on: macos-15-intel
+    timeout-minutes: 30
+    env:
+      npm_config_cache: ${{ github.workspace }}/.release/npm-cache
+      TEST_INSTALLER_ONLY: 'true'
+      TEST_REBUILD: 'true'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.22.3
+          architecture: x64
+      - run: npm ci --prefix viewer --ignore-scripts
+      - name: Retrieve the x64 package tested on Apple Silicon
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ inputs.run_id }}
+        run: |
+          [[ "$RUN_ID" =~ ^[0-9]+$ ]] || exit 1
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN_ID" |
+            jq -e --arg repo "$GITHUB_REPOSITORY" '
+              .path == ".github/workflows/playtest.yml" and
+              .event == "workflow_dispatch" and .head_branch == "main" and
+              .head_repository.full_name == $repo'
+          gh run download "$RUN_ID" -n tested-macos-15-rosetta -D .release/download
+      - name: Verify native architecture and install both packs
+        run: |
+          test "$(uname -m)" = x86_64
+          dmg=(.release/download/*.dmg)
+          test "${#dmg[@]}" = 1
+          shasum -a 256 "${dmg[0]}"
+          mkdir -p .release/mount
+          hdiutil attach "${dmg[0]}" -readonly -nobrowse -mountpoint "$PWD/.release/mount"
+          ditto .release/mount/*.app .release/Game.app
+          hdiutil detach "$PWD/.release/mount"
+          exe=(.release/Game.app/Contents/MacOS/*)
+          tool=.release/Game.app/Contents/Resources/tools/7zz
+          for bin in "${exe[0]}" "$tool"; do
+            file "$bin"
+            lipo "$bin" -verify_arch x86_64
+          done
+          "$tool" i > /dev/null
+          node desktop/install-test.mjs "${exe[0]}"

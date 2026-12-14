@@ -86,7 +86,7 @@ jobs:
           hdiutil detach "$PWD/.release/mount"
           file .release/Game.app/Contents/Resources/tools/7zz
           if [[ "$TEST_REBUILD" == true && "$(node -p process.arch)" == x64 ]]; then
-            lipo -verify_arch x86_64 .release/Game.app/Contents/Resources/tools/7zz
+            lipo .release/Game.app/Contents/Resources/tools/7zz -verify_arch x86_64
           fi
           echo "EXE=$(echo .release/Game.app/Contents/MacOS/*)" >> "$GITHUB_ENV"
       - name: Extract AppImage for virtual display

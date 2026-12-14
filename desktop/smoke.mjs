@@ -201,7 +201,16 @@ try {
       assert.equal(await page.evaluate(()=>window.viewer.shell.screen),'home')
       log('Exit cancelled, still home')
       await tap(page,'exit-game')
-      await Promise.all([app.waitForEvent('close',{timeout:120000}),tap(page,'confirm-exit')])
+      const child = app.process()
+      // The window can close before Chromium acknowledges the final mouse-up.
+      await Promise.all([
+        app.waitForEvent('close',{timeout:120000}),
+        tap(page,'confirm-exit').catch(error=>{
+          if (!error.message.startsWith('mouse.click: Target page, context or browser has been closed')) throw error
+        })
+      ])
+      if (child.exitCode===null && !child.signalCode) await new Promise(resolve=>child.once('exit',resolve))
+      assert.equal(child.exitCode,0)
       log('Exit Game closed Electron')
     }
     if (failures.length) throw new AggregateError(failures,'Movie checks failed')

@@ -8,7 +8,8 @@ const log = (...args) => fs.writeSync(2,new Date().toISOString()+' '+args.join('
 const profile = path.resolve('.release/playtest')
 assert.ok(!fs.existsSync(profile),'Use a fresh profile')
 const graphics = process.platform==='linux'?['--use-angle=swiftshader']:[]
-if (process.env.RUNNER_OS==='macOS' && process.env.RUNNER_ARCH==='X64') {
+const installerOnly = process.env.TEST_INSTALLER_ONLY==='true'
+if (!installerOnly && process.env.RUNNER_OS==='macOS' && process.env.RUNNER_ARCH==='X64') {
   // Hosted Intel VMs may have no Metal device. Check before downloading 4.65 GB.
   for (const angle of ['gl','swiftshader-webgl']) {
     const args = ['--use-gl=angle','--use-angle='+angle]
@@ -67,6 +68,7 @@ async function download(page,heading,kind) {
   } else await page.click('.primary')
   // Poll from Node. The installer's strict CSP blocks waitForFunction's eval.
   const deadline = Date.now()+900000
+  let retries = 0
   while (!page.isClosed()) {
     if (Date.now()>deadline) throw Error('Install timed out: '+heading)
     await new Promise(resolve=>setTimeout(resolve,500))
@@ -75,7 +77,12 @@ async function download(page,heading,kind) {
       document.querySelector('[role=status]').textContent).catch(e=>{
       if (!page.isClosed()) throw e
     })
-    if (failure) throw Error(failure)
+    if (failure) {
+      if (intel || !/^(terminated|fetch failed|Incomplete download)/i.test(failure) || retries++>=2)
+        throw Error(failure)
+      log('Resuming after network error',failure)
+      await page.click('.primary')
+    }
   }
 }
 try {
@@ -86,8 +93,14 @@ try {
   const game = await app.firstWindow()
   game.on('pageerror',e=>log(e))
   game.on('console',m=>log(m.text().slice(0,240)))
-  await game.waitForFunction(()=>window.viewer?.shell?.screen==='home',null,{timeout:240000})
-  log('Home reached after installation')
+  if (installerOnly) {
+    await game.waitForURL('lim://game/')
+    await game.waitForFunction(()=>!!window.RezelosDesktop?.packs)
+    log('Game window opened. Testing installation only, without requiring WebGL.')
+  } else {
+    await game.waitForFunction(()=>window.viewer?.shell?.screen==='home',null,{timeout:240000})
+    log('Home reached after installation')
+  }
   await app.evaluate(({dialog})=>{dialog.showMessageBox=async()=>({response:0})})
   const popup = app.waitForEvent('window',{timeout:180000})
   await game.evaluate(()=>window.RezelosDesktop.packs())
