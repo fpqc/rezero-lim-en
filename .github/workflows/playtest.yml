@@ -28,6 +28,11 @@ jobs:
         with:
           node-version: 24.22.3
       - run: npm ci --prefix viewer --ignore-scripts
+      - name: Prepare native extractor for Intel folder import
+        if: runner.os == 'macOS' && runner.arch == 'X64'
+        run: |
+          npm ci --prefix desktop --ignore-scripts
+          node desktop/prepare.cjs
       - name: Verify published package
         run: |
           df -h .
@@ -53,6 +58,7 @@ jobs:
           hdiutil attach "$PACKAGE" -readonly -nobrowse -mountpoint "$PWD/.release/mount"
           ditto .release/mount/*.app .release/Game.app
           hdiutil detach "$PWD/.release/mount"
+          file .release/Game.app/Contents/Resources/tools/7zz
           echo "EXE=$(echo .release/Game.app/Contents/MacOS/*)" >> "$GITHUB_ENV"
       - name: Extract AppImage for virtual display
         if: runner.os == 'Linux'

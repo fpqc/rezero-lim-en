@@ -2,6 +2,7 @@ import { _electron } from '../viewer/node_modules/playwright-core/index.mjs'
 import assert from 'node:assert/strict'
 import path from 'node:path'
 import fs from 'node:fs'
+import assets from './assets.cjs'
 
 const log = (...args) => fs.writeSync(2,new Date().toISOString()+' '+args.join(' ')+'\n')
 const profile = path.resolve('.release/playtest')
@@ -9,10 +10,11 @@ assert.ok(!fs.existsSync(profile),'Use a fresh profile')
 log('Starting first launch')
 const app = await _electron.launch({
   executablePath:path.resolve(process.argv[2]),
-  args:['--user-data-dir='+profile,'--use-angle=swiftshader'],
+  args:['--user-data-dir='+profile,...(process.platform==='linux'?['--use-angle=swiftshader']:[])],
   timeout:60000
 })
-async function download(page,heading) {
+const intel = process.platform==='darwin' && process.arch==='x64'
+async function download(page,heading,kind) {
   await page.getByRole('heading',{name:heading,exact:true}).waitFor()
   log(heading)
   page.on('console',m=>log(m.text().slice(0,200)))
@@ -24,7 +26,20 @@ async function download(page,heading) {
       last = key
     })
   })
-  await page.click('.primary')
+  if (intel) {
+    log('Published Intel extractor is ARM64. Testing Copy from existing game folder.')
+    const dir = path.resolve('.release/import')
+    let last
+    const roots = await assets.install(dir,path.resolve('desktop/generated/tools/7zz'),kind,null,(label,pct)=>{
+      const key = label.split(' (')[0] + ' ' + Math.floor(pct*4)
+      if (key!==last) log(label,Math.round(pct*100)+'%')
+      last = key
+    },new AbortController().signal)
+    await app.evaluate(({dialog},folder)=>{
+      dialog.showOpenDialog=async()=>({filePaths:[folder]})
+    },roots[kind])
+    await page.click('[data-action=folder]')
+  } else await page.click('.primary')
   // Poll from Node. The installer's strict CSP blocks waitForFunction's eval.
   const deadline = Date.now()+900000
   while (!page.isClosed()) {
@@ -40,15 +55,18 @@ async function download(page,heading) {
 }
 try {
   assert.ok(await app.evaluate(({app})=>app.isPackaged))
-  await download(await app.firstWindow(),'Install game files')
+  const setup = await app.firstWindow()
+  log('WebGL available',await setup.evaluate(()=>!!document.createElement('canvas').getContext('webgl')))
+  await download(setup,'Install game files','base')
   const game = await app.firstWindow()
   game.on('pageerror',e=>log(e))
+  game.on('console',m=>log(m.text().slice(0,240)))
   await game.waitForFunction(()=>window.viewer?.shell?.screen==='home',null,{timeout:60000})
   log('Home reached after installation')
   await app.evaluate(({dialog})=>{dialog.showMessageBox=async()=>({response:0})})
   const popup = app.waitForEvent('window')
   await game.evaluate(()=>window.RezelosDesktop.packs())
-  await download(await popup,'HD movie pack')
+  await download(await popup,'HD movie pack','hd')
   for (const file of ['japanese-v1.2/data/index.json','hd-v1/movie-hd/index.json'])
     assert.ok(fs.existsSync(path.join(profile,'packs',file)),file)
   log('Both installations complete')
