@@ -4,7 +4,7 @@ on:
     inputs:
       scenario:
         type: choice
-        options: [both, fresh, legacy]
+        options: [both, fresh, legacy, quick]
         default: both
 permissions:
   contents: read
@@ -58,12 +58,19 @@ jobs:
           } else {
             Install-Preview $setup
             $env:TEST_PACKS = Join-Path $install 'ReZERO LIM Data'
-            node desktop/install-test.mjs "$app"
-            if ($LASTEXITCODE) { exit 1 }
+            if ('${{ matrix.scenario }}' -eq 'quick') {
+              if (!(Test-Path "$install/resources/local-packs")) { throw 'Missing per-user marker' }
+              New-Item -ItemType Directory -Path "$env:TEST_PACKS/downloads" -Force | Out-Null
+              Set-Content "$env:TEST_PACKS/downloads/rezelos.7z.001" 'partial' -NoNewline
+            } else {
+              node desktop/install-test.mjs "$app"
+              if ($LASTEXITCODE) { exit 1 }
+            }
             if (Test-Path "$profile/packs") { throw 'Downloaded into profile' }
             Install-Preview $setup
           }
-          node desktop/move-test.mjs "$app" "$dest" "${{ matrix.scenario }}"
+          $mode = if ('${{ matrix.scenario }}' -eq 'fresh') { 'fresh' } else { 'legacy' }
+          node desktop/move-test.mjs "$app" "$dest" $mode
           if ($LASTEXITCODE) { exit 1 }
           Install-Preview $setup
           $env:TEST_PACKS = Join-Path $dest 'ReZERO LIM Data'
