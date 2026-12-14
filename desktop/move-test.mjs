@@ -12,12 +12,17 @@ const parent = path.resolve(process.argv[3])
 const original = path.resolve(process.env.TEST_PACKS)
 const target = path.join(parent,storage.folder)
 const partial = process.argv[4]==='legacy'
+const upgrade=process.argv[4]==='upgrade'
 const files = partial ? ['downloads/rezelos.7z.001'] :
-  ['japanese-v1.2/data/index.json','hd-v1/movie-hd/index.json']
+  ['japanese-v1.2.zip','hd-v1/movie-hd/index.json']
 const check = (root,present)=>{
   for (const file of files) assert.equal(fs.existsSync(path.join(root,file)),present,path.join(root,file))
 }
-check(original,true)
+if (upgrade) {
+  assert.ok(fs.existsSync(path.join(original,'japanese-v1.2/data/index.json')))
+  assert.ok(fs.existsSync(path.join(original,files[1])))
+  assert.notEqual(path.parse(original).root,path.parse(target).root)
+} else check(original,true)
 check(target,false)
 fs.mkdirSync(parent,{recursive:true})
 const app = await _electron.launch({executablePath:path.resolve(process.argv[2]),
@@ -29,6 +34,7 @@ try {
     assert.equal(await page.evaluate(async()=> (await window.setup.request('status')).directory),original)
   } else {
     await page.waitForFunction(()=>window.viewer?.shell?.screen==='home',null,{timeout:120000})
+    if(upgrade) assert.equal(await page.evaluate(()=>window.viewer.shell.saves.auto.section),1)
     await page.evaluate(()=>localStorage.setItem('move-check','before'))
   }
   const opened = partial ? page.waitForEvent('load').then(()=>page) : app.waitForEvent('window')
@@ -60,6 +66,7 @@ try {
   }
   check(target,true)
   check(original,false)
+  if(upgrade) assert.ok(fs.existsSync(path.join(original,'japanese-v1.2/data/index.json')))
   assert.equal(storage.readLocation(profile,null),target)
   if (partial) {
     assert.equal(fs.readFileSync(path.join(target,files[0]),'utf8'),'partial')

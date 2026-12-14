@@ -729,6 +729,7 @@ export class Shell {
     // click or Esc fades the menus back (how the client left it was not read).
     const chrome = [opt, gal, zoomBtn, main, banner];
     const host = window.RezelosDesktop || window.RezelosMobile;
+    host?.homeReady?.();
     const quit = english ? 'Exit Game' : 'ゲーム終了';
     const power = new PIXI.Graphics().lineStyle(7, 0x8e889a, 1);
     power.arc(0, 3, 24, -Math.PI / 3, 4 * Math.PI / 3);
@@ -2483,6 +2484,12 @@ export class Shell {
       y += 112;
     };
     const installer = window.RezelosMobile || window.RezelosDesktop;
+    if (window.RezelosMobile?.hasLooseFiles?.()) {
+      const manage = commonButton(english ? 'Game data' : 'ゲームデータ', () => installer.packs(), { w: 450 });
+      manage.position.set(165, y + 50);
+      story.addChild(manage);
+      y += 112;
+    }
     if (installer && !Object.keys(this.stage.playback.index).length) {
       labelAt(story, english ? 'Original movies' : 'オリジナル動画', -230, y + 50, { size: 32, color: '#51505a', w: 310 });
       const packs = commonButton(english ? 'HD movie pack' : 'HD動画パック', () => installer.packs(), { w: 450 });

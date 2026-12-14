@@ -7,6 +7,7 @@ if (location.href === 'lim://game/setup/index.html') {
 } else if (location.href === 'lim://game/') {
   contextBridge.exposeInMainWorld('RezelosDesktop', {
     packs: () => ipcRenderer.send('packs'),
+    homeReady: () => ipcRenderer.send('home-ready'),
     exitGame: () => ipcRenderer.send('exit-game')
   })
 }

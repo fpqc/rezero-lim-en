@@ -28,6 +28,8 @@ final class Installer {
     private final byte[] buffer = new byte[131072];
     private final MessageDigest digest;
     private final Map<String, Entry> files = new HashMap<>();
+    private final Map<String,Entry> base=new HashMap<>();
+    private Pack pack;
     private long baseSize, hdSize, baseDone, hdDone, last;
     private int baseLeft, baseCount, hdLeft, hdCount;
 
@@ -49,7 +51,8 @@ final class Installer {
         }
     }
 
-    static boolean ready(File root) { return new File(root, BASE+"/data/index.json").isFile(); }
+    static boolean ready(File root) {return new File(root,Pack.NAME).isFile() || loose(root);}
+    static boolean loose(File root) { return new File(root, BASE+"/data/index.json").isFile(); }
     static boolean hd(File root) { return new File(root, HD+"/index.json").isFile(); }
 
     void check() throws IOException {
@@ -76,7 +79,7 @@ final class Installer {
                     path.startsWith(HD+"/")!=movies || files.put(path,e)!=null)
                     throw new IOException("Invalid built-in inventory.");
                 if (movies) { hdLeft++; hdSize+=e.size; }
-                else { baseLeft++; baseSize+=e.size; }
+                else { base.put(path,e); baseLeft++; baseSize+=e.size; }
             }
         }
         hdCount=hdLeft;
@@ -156,7 +159,8 @@ final class Installer {
         Entry spec=files.remove(path);
         if (spec==null) throw new IOException("Unexpected or repeated file in archive: "+path);
         boolean movie=path.startsWith(HD+"/");
-        boolean write=movie || !existing;
+        boolean write=movie;
+        if(!movie && !existing) pack.begin(path);
         if (movie && hdLeft==hdCount) space(hdSize);
         File output=new File(stage,movie?path:BASE+"/"+path);
         if (write) output.getParentFile().mkdirs();
@@ -167,6 +171,7 @@ final class Installer {
                 int n=src.read(buffer,0,(int)Math.min(buffer.length,remaining));
                 if (n<=0) throw new EOFException("Incomplete file: "+path);
                 if (write) out.write(buffer,0,n);
+                else if (!existing) pack.append(buffer,n);
                 digest.update(buffer,0,n);
                 remaining-=n;
                 if (movie) report("Installing HD movies",hdDone+=n,hdSize);
@@ -175,6 +180,7 @@ final class Installer {
         }
         if (src.read(buffer,0,1)!=-1 || !Arrays.equals(spec.sha,digest.digest()))
             throw new IOException("Asset verification failed: "+path);
+        if(!movie && !existing) pack.end();
         if (movie) hdLeft--; else baseLeft--;
     }
 
@@ -213,6 +219,67 @@ final class Installer {
         }
     }
 
+    ZipFile openPack() throws IOException {
+        load("base.tsv",false);
+        return Pack.open(new File(root,Pack.NAME),base);
+    }
+
+    private void publish() throws IOException {
+        report("Checking game pack",0,0);
+        pack.finish(base);
+        pack.close();pack=null;
+        check();
+        if(!new File(stage,Pack.NAME).renameTo(new File(root,Pack.NAME)))
+            throw new IOException("Could not finish the base installation.");
+    }
+
+    void convert() throws IOException {
+        remove(stage);
+        load("base.tsv",false);
+        space(baseSize);
+        if(!stage.mkdirs()) throw new IOException("Could not create staging folder.");
+        try {
+            pack=new Pack(new File(stage,Pack.NAME));
+            for(String key:base.keySet()) {
+                check();
+                try(InputStream in=new FileInputStream(new File(root,BASE+"/"+key))){
+                    unpack(key,in::read,false);
+                }
+            }
+            publish();
+        } finally { discard(); }
+    }
+
+    void reclaim() throws IOException {
+        try(ZipFile zip=openPack()){
+            // Recheck every packed asset before retiring any originals.
+            for(String key:base.keySet()) {
+                check();
+                try(InputStream in=zip.getInputStream(zip.getEntry(key))){
+                    unpack(key,in::read,true);
+                }
+            }
+        }
+        int done=0;
+        for(String key:base.keySet()){
+            report("Removing old game files",done++,base.size());
+            File old=new File(root,BASE+"/"+key);
+            if(!old.isFile() || !old.getCanonicalFile().equals(old.getAbsoluteFile())) continue;
+            digest.reset();
+            try(InputStream in=new FileInputStream(old)){
+                int n;
+                while((n=in.read(buffer))!=-1) digest.update(buffer,0,n);
+            }
+            if(Arrays.equals(base.get(key).sha,digest.digest()) && !old.delete())
+                throw new IOException("Could not remove "+key);
+        }
+    }
+
+    private void discard() throws IOException {
+        try { if(pack!=null) pack.close(); }
+        finally {remove(stage);}
+    }
+
     void install(InputStream zip) throws IOException {
         boolean existing=ready(root);
         report("Checking storage",0,0);
@@ -220,6 +287,10 @@ final class Installer {
         load("base.tsv",false);
         if (zip!=null) load("hd.tsv",true);
         try {
+            if(!existing) {
+                if(!stage.mkdirs()) throw new IOException("Could not create staging folder.");
+                pack=new Pack(new File(stage,Pack.NAME));
+            }
             if (zip==null) {
                 if (existing) throw new IOException("Japanese assets are installed.");
                 fromRelease();
@@ -230,12 +301,11 @@ final class Installer {
                 throw new IOException("Incomplete HD movie pack. Choose the complete mobile ZIP.");
             if (existing && hdLeft==hdCount) throw new IOException("This archive contains no HD movies.");
             check();
-            if (!existing && !new File(stage,BASE).renameTo(new File(root,BASE)))
-                throw new IOException("Could not finish the base installation.");
+            if(!existing) publish();
             if (hdLeft==0 && hdCount>0 && !new File(stage,HD).renameTo(new File(root,HD)))
                 throw new IOException("Could not finish installing HD movies.");
             archive.delete();
             ui.report("Installation complete",1,1);
-        } finally { remove(stage); }
+        } finally { discard(); }
     }
 }

@@ -7,7 +7,7 @@ const exe = process.argv[2]
 const profile = path.resolve('.release',process.argv[3] || 'desktop-test')
 assert.ok(profile.startsWith(path.resolve('.release') + path.sep))
 const data = process.env.TEST_PACKS || path.join(profile,'packs')
-const clean = !fs.existsSync(path.join(data,'japanese-v1.2/data/index.json'))
+const clean = !fs.existsSync(path.join(data,'japanese-v1.2.zip')) && !fs.existsSync(path.join(data,'japanese-v1.2/data/index.json'))
 if (process.env.TEST_PACKS) assert.ok(!clean,'Expected installed game data at '+data)
 async function tap(page,name) {
   await page.waitForFunction(key=>window.viewer.app.stage.getChildByName(key,true)?.worldVisible,name)

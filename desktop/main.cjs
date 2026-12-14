@@ -1,7 +1,7 @@
 const {app,BrowserWindow,Menu,dialog,ipcMain,protocol,session,screen,shell} = require('electron')
 const fs = require('node:fs')
 const path = require('node:path')
-const {install,installed,detect} = require('./assets.cjs')
+const {install,installed,detect,convert} = require('./assets.cjs')
 const {handler} = require('./protocol.cjs')
 const {keys,parse,storage} = require('./saves.cjs')
 const title = 'Re:ZERO Lost in Memories English v1.03'
@@ -12,11 +12,11 @@ const web = app.isPackaged ? path.join(__dirname,'web') : path.join(__dirname,'.
 const binary = path.join(app.isPackaged ? resources : path.join(__dirname,'generated'),
   'tools',process.platform === 'win32' ? '7z.exe' : '7zz')
 const profile = app.getPath('userData')
-const {readLocation,remember,destination,moveData} = require('./storage.cjs')
+const {readLocation,remember,destination,moveData,reclaim,oldFiles} = require('./storage.cjs')
 const application = path.dirname(app.getPath('exe'))
 const localInstall = process.platform==='win32' && app.isPackaged &&
   fs.existsSync(path.join(resources,'local-packs')) ? application : null
-let dir, moving = false
+let dir, moving = false, launchedPack
 const bounds = path.join(profile,'window.json')
 const roots = {}
 let game, installer, operation
@@ -73,7 +73,7 @@ function openSetup(move=false) {
   installer = windowFor({width:600,height:760,minWidth:460,minHeight:560,
     parent:game || undefined,modal:!!game})
   if (game) installer.removeMenu()
-  else Menu.setApplicationMenu(Menu.buildFromTemplate([fileMenu()]))
+  else Menu.setApplicationMenu(Menu.buildFromTemplate([...(process.platform==='darwin'?[{role:'appMenu'}]:[]),fileMenu()]))
   installer.on('close', e => {
     if (operation) {
       e.preventDefault()
@@ -92,6 +92,12 @@ function trusted(event, win, url) {
     event.senderFrame.url === url
 }
 ipcMain.on('packs', event => { if (trusted(event,game,home)) openSetup() })
+ipcMain.on('home-ready',event=>{
+  if(trusted(event,game,home) && roots.base?.file && !operation) {
+    launchedPack=roots.base
+    menu()
+  }
+})
 ipcMain.on('exit-game', event => {
   if (trusted(event,game,home) && !installer) game.close()
 })
@@ -106,7 +112,7 @@ ipcMain.handle('setup', async (event, action) => {
     else openSetup()
     return
   }
-  if (moving ? action!=='move' : !['download','folder','archive','nearby'].includes(action)) return
+  if (moving ? action!==moving && !(action==='browser' && moving===true && !roots.base) && !(action==='move' && moving===true) : !['download','folder','archive','nearby'].includes(action)) return
   operation = new AbortController()
   let last = 0
   const report = (label,pct) => {
@@ -116,24 +122,59 @@ ipcMain.handle('setup', async (event, action) => {
     installer.webContents.send('progress',label,pct)
   }
   try {
+    if (moving==='convert' || moving==='cleanup') {
+      if (moving==='convert') {
+        const next=await convert(dir,report,operation.signal)
+        Object.assign(roots,next)
+        await dialog.showMessageBox(installer,{message:'Conversion complete',detail:'Your original files are still available. Restart to enable Reclaim Space.'})
+      } else {
+        const loose=roots.base.loose
+        if (!loose || launchedPack!==roots.base) throw Error('Restart the game from the pack first.')
+        const result=await dialog.showMessageBox(installer,{
+          buttons:['Keep files','Remove loose files'],defaultId:0,cancelId:0,
+          message:'Remove the old base files from '+loose+'?',
+          detail:'Older versions need these files. Keep them if you plan to downgrade. Saves, settings, HD movies and unrelated files stay in place.'
+        })
+        if(result.response!==1) return {}
+        const retained=await reclaim(roots.base,loose,report,operation.signal)
+        roots.base.loose=undefined
+        await remember(profile,dir,null)
+        await dialog.showMessageBox(installer,{message:'Cleanup complete',detail:retained+' modified files kept.'})
+      }
+      operation=null
+      installer.close()
+      menu()
+      return {}
+    }
     if (moving) {
+      let browser
+      if(action==='browser'){
+        const source=await dialog.showOpenDialog(installer,{title:'Choose the old v1.0 game folder',properties:['openDirectory']})
+        if(source.canceled) return {}
+        browser=detect(source.filePaths[0])
+        if(!browser || !fs.existsSync(path.join(browser,'data/index.json'))) throw Error('Choose a v1.0 folder containing viewer/public.')
+      }
       const choice = await dialog.showOpenDialog(installer,{
         title:'Choose a parent folder for game data',properties:['openDirectory','createDirectory']
       })
       if (choice.canceled) return {}
       const target = await destination(dir,choice.filePaths[0],application)
+      if(browser) await destination(browser,choice.filePaths[0],application)
       const result = await dialog.showMessageBox(installer,{
         buttons:['Cancel','Move Game Data'],defaultId:0,cancelId:0,
         message:'Move game data and future downloads?',
-        detail:'From '+dir+'\nTo '+target+'\n\nFiles will be verified before the originals are removed. Saves and settings stay in your profile.'
+        detail:'From '+(browser||dir)+'\nTo '+target+'\n\nLoose base files stay available until you choose Reclaim Space. Installed packs and partial downloads move after verification. Browser saves require a separate import.'
       })
       if (result.response!==1) return {}
-      const warning = await moveData({profile,current:dir,target,signal:operation.signal,report,
+      const warning = await moveData({profile,browser,current:dir,target,signal:operation.signal,report,
         activate:next=>{dir=target; Object.assign(roots,next)}})
       await dialog.showMessageBox(installer,{message:'Game data location updated',detail:dir+(warning?'\n'+warning:'')})
       operation = null
-      if (game) installer.close()
-      else openSetup()
+      if (game || roots.base) {
+        if(!game) openGame()
+        else menu()
+        installer.close()
+      } else openSetup()
       return {}
     }
     let source
@@ -160,7 +201,7 @@ ipcMain.handle('setup', async (event, action) => {
     } else openGame()
     installer.close()
   } catch (e) {
-    return {error:operation?.signal.aborted ? (moving?'Move cancelled. Original files kept.':'Installation cancelled. Retry to resume downloads.') : e.message}
+    return {error:operation?.signal.aborted ? (moving==='cleanup'?'Cleanup stopped. The pack remains installed.':moving?'Operation cancelled. Original files kept.':'Installation cancelled. Retry to resume downloads.') : e.message}
   }
   finally {
     operation = null
@@ -195,6 +236,8 @@ async function saves(importing) {
 
 function fileMenu() {
   return {label:'File',submenu:[
+    {label:'Convert installed assets…',enabled:typeof roots.base==='string',click:()=>openSetup('convert')},
+    {label:'Reclaim Space…',enabled:!!roots.base?.loose && launchedPack===roots.base,click:()=>openSetup('cleanup')},
     {label:'Move Game Data…',click:()=>openSetup(true)},
     {label:'Show Game Data',click:()=>shell.openPath(dir).then(error=>{
       if (error) dialog.showMessageBox(installer || game,{message:'Game data folder',detail:dir})
@@ -233,6 +276,7 @@ else {
     session.defaultSession.setPermissionCheckHandler(() => false)
     dir = readLocation(profile,localInstall)
     Object.assign(roots,installed(dir))
+    if(roots.base?.file && !roots.base.loose) roots.base.loose=oldFiles(profile)
     protocol.handle('lim',handler(web,roots))
     Menu.setApplicationMenu(null)
     start()

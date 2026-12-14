@@ -6,6 +6,7 @@ import android.content.res.AssetManager;
 import java.io.*;
 import java.net.URLConnection;
 import java.util.*;
+import java.util.zip.*;
 
 /** Serve the packaged engine and verified private files without opening a socket. */
 final class GameClient extends WebViewClient {
@@ -13,10 +14,31 @@ final class GameClient extends WebViewClient {
     static final String HOME=ORIGIN+"/?portrait=1";
     private final AssetManager assets;
     private final File root;
+    private volatile ZipFile pack;
+    private boolean checked;
+    private final boolean packedAtLaunch;
+
+    boolean packed(){return pack!=null;}
+    synchronized void close(){
+        checked=true;
+        if(pack!=null) try {pack.close();} catch(IOException ignored){}
+        pack=null;
+    }
+    // WebView calls this on its resource threads. Never index on the UI thread.
+    private synchronized ZipFile library(){
+        if(!checked && packedAtLaunch){
+            checked=true;
+            try {
+                pack=new Installer(root,name->assets.open(name),(label,n,total)->{}).openPack();
+            } catch(Exception e){android.util.Log.e("Rezelos","Opening pack",e);}
+        }
+        return pack;
+    }
 
     GameClient(AssetManager assets, File root) {
         this.assets=assets;
         this.root=root;
+        packedAtLaunch=new File(root,Pack.NAME).isFile();
     }
 
     @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {
@@ -55,8 +77,10 @@ final class GameClient extends WebViewClient {
                 return new WebResourceResponse(content,null,assets.open("app/"+path));
             }
             File file=new File(path.startsWith("movie-hd/")?root:new File(root,Installer.BASE),path);
-            if (!file.isFile()) return missing();
-            long size=file.length(),start=0,end=size-1;
+            ZipFile zip=path.startsWith("movie-hd/")?null:library();
+            ZipEntry entry=zip==null?null:zip.getEntry(path);
+            if (entry==null && !file.isFile()) return missing();
+            long size=entry==null?file.length():entry.getSize(),start=0,end=size-1;
             String range=req.getRequestHeaders().get("Range");
             Map<String,String> headers=new HashMap<>();
             headers.put("Accept-Ranges","bytes");
@@ -69,8 +93,18 @@ final class GameClient extends WebViewClient {
                 headers.put("Content-Range","bytes "+start+"-"+end+"/"+size);
             }
             headers.put("Content-Length",Long.toString(end-start+1));
-            FileInputStream in=new FileInputStream(file);
-            if(start>0) in.getChannel().position(start);
+            InputStream in=entry==null?new FileInputStream(file):zip.getInputStream(entry);
+            if(start>0) {
+                if(in instanceof FileInputStream) ((FileInputStream)in).getChannel().position(start);
+                else {
+                    long left=start;
+                    while(left>0){
+                        long n=in.skip(left);
+                        if(n<=0){in.close();return missing();}
+                        left-=n;
+                    }
+                }
+            }
             InputStream stream=in;
             if(end+1<size) stream=new BufferedInputStream(in) {
                 long left=Long.parseLong(headers.get("Content-Length"));

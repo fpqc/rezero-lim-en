@@ -110,7 +110,7 @@ try {
   const popup = app.waitForEvent('window',{timeout:180000})
   await game.evaluate(()=>window.RezelosDesktop.packs())
   await download(await popup,'HD movie pack','hd')
-  for (const file of ['japanese-v1.2/data/index.json','hd-v1/movie-hd/index.json'])
+  for (const file of [process.env.TEST_REBUILD==='true'?'japanese-v1.2.zip':'japanese-v1.2/data/index.json','hd-v1/movie-hd/index.json'])
     assert.ok(fs.existsSync(path.join(data,file)),file)
   log('Both installations complete')
 } catch (error) {

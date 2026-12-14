@@ -1,3 +1,4 @@
+const pack = require('./pack.cjs')
 const fs = require('node:fs')
 const path = require('node:path')
 const { Readable } = require('node:stream')
@@ -28,7 +29,7 @@ function handler(web, roots) {
       if (url.host !== 'game' || !['GET','HEAD'].includes(req.method)) return new Response(null,{status:403})
       const key = decodeURIComponent(url.pathname.slice(1)) || 'index.html'
       if (/[\\:\0]/.test(key) || key.split('/').some(x => !x || x === '..' || x === '.')) throw Error()
-      let file
+      let file, data, length, offset=0
       if (['setup/index.html','setup/style.css','setup/setup.js','generated/icon.png'].includes(key)) {
         file = path.join(__dirname,key)
       } else if (key === 'index.html' || key.startsWith('assets/') || key.startsWith('locale-en/') || key === 'game-captions-en.json') {
@@ -38,10 +39,24 @@ function handler(web, roots) {
         const group = key.startsWith('movie-hd/') ? 'hd' : 'base'
         const info = lists[group].get(key)
         if (!info || !roots[group]) throw Error()
-        file = path.join(roots[group],key)
-        if (key.endsWith('.js')) await verify(file, info.size, info.sha)
+        const root=roots[group]
+        if(typeof root==='string') {
+          file=path.join(root,key)
+          if (key.endsWith('.js')) await verify(file, info.size, info.sha)
+        } else {
+          try {
+            length=info.size
+            file=root.file
+            if(key.endsWith('.json') || key.endsWith('.js')) data=await pack.bytes(root,key,info)
+            else offset=root.entries.get(key).offset
+          } catch(e) {
+            if (!root.loose) throw e
+            file=path.join(root.loose,key)
+            await verify(file,info.size,info.sha)
+          }
+        }
       }
-      const {size} = await fs.promises.stat(file)
+      const size = length ?? (await fs.promises.stat(file)).size
       const range = req.headers.get('range')
       const span = rangeFor(range,size)
       if (!span) return new Response(null,{status:416,headers:{'Content-Range':'bytes */'+size}})
@@ -54,7 +69,8 @@ function handler(web, roots) {
           "default-src 'self'; script-src 'self' 'sha256-" + digest + "' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self' blob: data:; worker-src 'self' blob:; object-src 'none'; frame-src 'none'; base-uri 'none'"
       }
       if (range) headers['Content-Range'] = 'bytes ' + start + '-' + end + '/' + size
-      const body = !size || req.method === 'HEAD' ? null : Readable.toWeb(fs.createReadStream(file,span))
+      const body = !size || req.method === 'HEAD' ? null : data ? data.subarray(start,end+1) :
+        Readable.toWeb(fs.createReadStream(file,{start:start+offset,end:end+offset}))
       return new Response(body, {headers,status:range ? 206 : 200})
     } catch { return new Response(null,{status:404}) }
   }

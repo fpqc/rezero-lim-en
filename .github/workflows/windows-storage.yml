@@ -4,7 +4,7 @@ on:
     inputs:
       scenario:
         type: choice
-        options: [both, fresh, legacy, quick]
+        options: [both, fresh, legacy, quick, upgrade]
         default: both
 permissions:
   contents: read
@@ -38,7 +38,7 @@ jobs:
       - name: Install the selected version
         run: |
           . ./desktop/windows-test.ps1
-          if ($env:SCENARIO -eq 'legacy') {
+          if ($env:SCENARIO -in 'legacy','upgrade') {
             Invoke-WebRequest 'https://github.com/fpqc/rezero-lim-en/releases/download/v1.01/ReZERO-LIM-v1.01-win-x64.exe' -OutFile .release/old.exe
             if ((Get-FileHash .release/old.exe).Hash -ne '653dae31ffeece8aa87b01de4aa5736dc44a2a9a4a9582b1ce7901f00e84de00') { throw 'Incorrect v1.01 hash' }
             Install-Preview (Resolve-Path .release/old.exe).Path
@@ -49,7 +49,14 @@ jobs:
       - name: Download and verify packs or seed a partial download
         run: |
           . ./desktop/windows-test.ps1
-          if ($env:SCENARIO -eq 'fresh') {
+          if ($env:SCENARIO -eq 'upgrade') {
+            $env:TEST_PACKS = $null
+            $env:TEST_REBUILD = 'false'
+            node desktop/install-test.mjs "$app"
+            if ($LASTEXITCODE) { exit 1 }
+            node desktop/smoke.mjs "$app" playtest
+            if ($LASTEXITCODE) { exit 1 }
+          } elseif ($env:SCENARIO -eq 'fresh') {
             node desktop/install-test.mjs "$app"
             if ($LASTEXITCODE) { exit 1 }
             if (Test-Path "$dataProfile/packs") { throw 'Downloaded into profile' }
@@ -61,11 +68,11 @@ jobs:
         run: |
           . ./desktop/windows-test.ps1
           Install-Preview $setup
-          if ($env:SCENARIO -eq 'legacy' -and (Test-Path "$install/resources/local-packs")) { throw 'Legacy install changed default' }
+          if ($env:SCENARIO -in 'legacy','upgrade' -and (Test-Path "$install/resources/local-packs")) { throw 'Legacy install changed default' }
       - name: Move and verify game data
         run: |
           . ./desktop/windows-test.ps1
-          $mode = if ('${{ matrix.scenario }}' -eq 'fresh') { 'fresh' } else { 'legacy' }
+          $mode = if ($env:SCENARIO -in 'fresh','upgrade') { $env:SCENARIO } else { 'legacy' }
           node desktop/move-test.mjs "$app" "$dest" $mode
           if ($LASTEXITCODE) { exit 1 }
       - name: Reinstall and play from the moved folder
@@ -74,7 +81,7 @@ jobs:
           Install-Preview $setup
           $env:TEST_PACKS = Join-Path $dest 'ReZERO LIM Data'
           if ((Get-Content "$dataProfile/game-data.json" -Raw | ConvertFrom-Json).directory -ne $env:TEST_PACKS) { throw 'Moved folder changed on update' }
-          if ('${{ matrix.scenario }}' -eq 'fresh') {
+          if ($env:SCENARIO -in 'fresh','upgrade') {
             node desktop/smoke.mjs "$app" playtest
           }
       - uses: actions/upload-artifact@v4

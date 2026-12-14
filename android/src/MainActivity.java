@@ -26,6 +26,8 @@ public final class MainActivity extends Activity {
     private File root;
     private FrameLayout container;
     private WebView web;
+    private GameClient client;
+    private boolean launchedFromPack;
     private ScrollView panel;
     private LinearLayout column;
     private TextView status,amount;
@@ -107,7 +109,7 @@ public final class MainActivity extends Activity {
 
     private void setup(String message) {
         boolean installed=Installer.ready(root);
-        page(installed?"Movie packs":"Set up your library");
+        page(installed?"Game data":"Set up your library");
         if (message!=null) text(message,15,0xffffc6bd,12);
         if (!installed) {
             text("Choose how to install the game. English translations are included in the app.",16,SOFT,12);
@@ -115,6 +117,20 @@ public final class MainActivity extends Activity {
             text("Get v1.2 from GitHub. Wi-Fi recommended. Allow 7.1 GB free during setup and 3.9 GB once installed.",14,SOFT,5);
             button("Download original assets  ·  3.05 GB",true,v->start(null,false));
         }
+        if(Installer.loose(root)){
+            if(!new File(root,Pack.NAME).exists() || client!=null && !client.packed()){
+                text("Convert offline with 4 GB free. Your original files stay available for older versions.",15,SOFT,16);
+                button("Convert installed assets",true,v->start(null,false,"convert"));
+            } else if(launchedFromPack){
+                text("Keep the old files to play older versions. Removing them leaves saves, settings and HD movies in place.",15,SOFT,16);
+                button("Reclaim space",false,v->new AlertDialog.Builder(this)
+                    .setTitle("Delete verified loose game files?")
+                    .setMessage("Older versions need these files. Keep them if you plan to downgrade.")
+                    .setNegativeButton("Keep files",null)
+                    .setPositiveButton("Remove", (d,w)->start(null,false,"cleanup")).show());
+            } else text("Restart to play from the pack before removing old files.",15,SOFT,16);
+        }
+        if (!Installer.hd(root)) {
         text(installed?"Original movies installed":"Offline install",18,WHITE,24).setTypeface(Typeface.DEFAULT_BOLD);
         text(installed?"Download over Wi-Fi or choose the HD or full ZIP. Allow 1.8 GB free. Your story progress stays on this device.":
             "Choose the single mobile ZIP. The full archive installs the base game and HD movies together. Allow 5.7 GB free in addition to the ZIP.",14,SOFT,5);
@@ -125,6 +141,7 @@ public final class MainActivity extends Activity {
         });
         if (installed && !Installer.hd(root)) {
             button("Download HD movies  ·  1.60 GB",true,v->start(null,true));
+        }
         }
         if (installed) button("Return to game",false,v->game());
     }
@@ -145,17 +162,18 @@ public final class MainActivity extends Activity {
         });
     }
 
-    private void start(Uri local,boolean downloadHd) {
+    private void start(Uri local,boolean downloadHd) {start(local,downloadHd,"");}
+    private void start(Uri local,boolean downloadHd,String task) {
         if (busy) return;
         busy=true;
-        page(local!=null?"Installing from ZIP":downloadHd?"Downloading HD movies":"Installing original assets");
+        page(!task.isEmpty()?"Game data":local!=null?"Installing from ZIP":downloadHd?"Downloading HD movies":"Installing original assets");
         status=text("Preparing installation…",18,WHITE,28);
         bar=new ProgressBar(this,null,android.R.attr.progressBarStyleHorizontal);
         bar.setMax(1000);
         bar.setProgressTintList(android.content.res.ColorStateList.valueOf(GOLD));
         add(bar,dp(18),14);
         amount=text("",14,GOLD,6);
-        text(local!=null?"Keep the app open while we unpack and verify your files. You can choose whether to keep the archive when setup finishes.":
+        text(!task.isEmpty()?"Keep the app open during verification. Your saves and settings are unchanged.":local!=null?"Keep the app open while we unpack and verify your files. You can choose whether to keep the archive when setup finishes.":
             downloadHd?"Keep the app open while we verify the movies. Interrupted HD downloads restart from the beginning.":
             "Keep the app open. If the original download stops, choose Download again to resume.",15,SOFT,18);
         cancel=button("Cancel",false,v->cancel());
@@ -165,7 +183,9 @@ public final class MainActivity extends Activity {
             try {
                 job=new Installer(root,name->getAssets().open(name),this::progress);
                 if (abandoned) return;
-                if (local==null && !downloadHd) job.install(null);
+                if (task.equals("convert")) job.convert();
+                else if (task.equals("cleanup")) job.reclaim();
+                else if (local==null && !downloadHd) job.install(null);
                 else try (InputStream input=downloadHd?openHd():getContentResolver().openInputStream(local)) {
                     if (input==null) throw new IOException("Could not open the selected file.");
                     job.install(input);
@@ -181,6 +201,7 @@ public final class MainActivity extends Activity {
                 busy=false;
                 getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
                 if (result!=null) setup(result);
+                else if(task.equals("convert")) setup("Conversion complete. Exit and reopen the game to use the pack.");
                 else if (local!=null) archiveChoice(local);
                 else game();
             });
@@ -249,8 +270,12 @@ public final class MainActivity extends Activity {
                     ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE:ActivityInfo.SCREEN_ORIENTATION_PORTRAIT);
             });
         }
+        @JavascriptInterface public boolean hasLooseFiles(){return Installer.loose(root);}
+        @JavascriptInterface public void homeReady(){
+            runOnUiThread(()->{if(client!=null && client.packed()) launchedFromPack=true;});
+        }
         @JavascriptInterface public void packs() {
-            runOnUiThread(()->{if (!abandoned && !busy && !Installer.hd(root)) setup(null);});
+            runOnUiThread(()->{if (!abandoned && !busy && (!Installer.hd(root) || Installer.loose(root))) setup(null);});
         }
     }
 
@@ -277,7 +302,8 @@ public final class MainActivity extends Activity {
                 return poster;
             }
         });
-        web.setWebViewClient(new GameClient(getAssets(),root));
+        client=new GameClient(getAssets(),root);
+        web.setWebViewClient(client);
         web.addJavascriptInterface(new Controls(),"RezelosMobile");
         container.addView(web);
         web.loadUrl(GameClient.HOME);
@@ -306,6 +332,7 @@ public final class MainActivity extends Activity {
         abandoned=true;
         if (job!=null)job.cancelled=true;
         if (web!=null) {container.removeView(web);web.destroy();}
+        if(client!=null) client.close();
         super.onDestroy();
     }
 }

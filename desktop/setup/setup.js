@@ -6,11 +6,20 @@ const statusLine = find('[role=status]')
 const bar = find('progress')
 window.setup.request('status').then(({hd,nearby,moving,directory}) => {
   find('#location').textContent = 'Game data · '+directory
+  if (moving==='convert' || moving==='cleanup') {
+    const clean=moving==='cleanup'
+    find('h1').textContent=clean?'Reclaim Space':'Convert installed assets'
+    find('#details').textContent=clean?'Verify the pack and remove matching loose base files. Keep them if you want to run an older version.':'Create one verified game pack offline. Allow 4 GB free. The original files stay available until you choose to remove them.'
+    find('#hint').textContent='Your saves, settings and HD movies stay in place.'
+    buttons.forEach(b=>b.hidden = ![moving,'back'].includes(b.dataset.action))
+    return
+  }
   if (moving) {
     find('h1').textContent = 'Move Game Data'
     find('#details').textContent = 'Choose the parent folder for ReZERO LIM Data. Allow room for a second copy of your installed packs during verification.'
     find('#hint').textContent = 'The new location will also be used for future downloads. Your saves and settings stay where they are.'
     buttons.forEach(b=>b.hidden = !['move','back'].includes(b.dataset.action))
+    find('[data-action=browser]').hidden = hd
     find('[data-action=move]').classList.add('primary')
     find('[data-action=download]').classList.remove('primary')
     return

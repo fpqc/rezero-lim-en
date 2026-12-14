@@ -9,7 +9,8 @@ function Install-Preview([string]$file) {
   $p = Start-Process -WindowStyle Hidden -FilePath $file -ArgumentList "/S /currentuser /D=$install" -PassThru -Wait
   if ($p.ExitCode -ne 0 -or !(Test-Path -LiteralPath $app)) { throw 'Installer failed' }
 }
-$env:TEST_PACKS = if ($env:SCENARIO -eq 'legacy') {
+if ($env:SCENARIO -eq 'upgrade') { $dest = Join-Path $env:LOCALAPPDATA 'Move test' }
+$env:TEST_PACKS = if ($env:SCENARIO -in 'legacy','upgrade') {
   Join-Path $dataProfile 'packs'
 } else {
   Join-Path $install 'ReZERO LIM Data'

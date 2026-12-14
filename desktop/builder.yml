@@ -8,6 +8,8 @@ files:
   - main.cjs
   - preload.cjs
   - assets.cjs
+  - entries.cjs
+  - pack.cjs
   - storage.cjs
   - protocol.cjs
   - saves.cjs

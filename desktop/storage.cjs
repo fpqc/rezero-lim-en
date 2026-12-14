@@ -3,6 +3,7 @@ const fsp = fs.promises
 const path = require('node:path')
 const {randomUUID,createHash} = require('node:crypto')
 const {install,installed,lists,downloads} = require('./assets.cjs')
+const pack = require('./pack.cjs')
 const folder = 'ReZERO LIM Data'
 const config = profile => path.join(profile,'game-data.json')
 
@@ -20,11 +21,17 @@ function readLocation(profile,localInstall) {
   return localInstall && !fs.existsSync(legacy) ? path.join(localInstall,folder) : legacy
 }
 
-async function remember(profile,directory) {
+function oldFiles(profile) {
+  try {
+    const {loose}=JSON.parse(fs.readFileSync(config(profile),'utf8'))
+    if (typeof loose==='string' && path.isAbsolute(loose) && fs.existsSync(path.join(loose,'data/index.json'))) return loose
+  } catch {}
+}
+async function remember(profile,directory,loose=oldFiles(profile)) {
   const file = config(profile)
   const tmp = file+'.'+randomUUID()
   try {
-    await fsp.writeFile(tmp,JSON.stringify({directory}),{flag:'wx',flush:true})
+    await fsp.writeFile(tmp,JSON.stringify({directory,loose}),{flag:'wx',flush:true})
     await fsp.rename(tmp,file)
   } finally { await fsp.unlink(tmp).catch(()=>{}) }
 }
@@ -70,16 +77,50 @@ async function cleanTree(root,inventory,progress,prefix='') {
   await fsp.rmdir(root).catch(e=>{if(e.code!=='ENOTEMPTY') throw e})
 }
 
-async function moveData({profile,current,target,report,signal,activate}) {
+async function reclaim(index,root,report,signal) {
+  await pack.verify(index,lists.base,report,signal)
+  const keys=[...lists.base.keys()].filter(k=>k!=='data/index.json')
+  keys.push('data/index.json')
+  const real=await fsp.realpath(root)
+  let retained=0
+  for (let i=0;i<keys.length;i+=12) {
+    signal.throwIfAborted()
+    const batch=keys.slice(i,i+12)
+    const results=await Promise.allSettled(batch.map(async key=>{
+      const file=path.join(real,key)
+      try {
+        if (await fsp.realpath(file)!==file || (await fsp.lstat(file)).isSymbolicLink() ||
+          await hash(file)!==lists.base.get(key).sha) {retained++; return}
+        await fsp.unlink(file)
+      } catch(e) {if(e.code!=='ENOENT') throw e}
+    }))
+    const failed=results.find(r=>r.status==='rejected')
+    if(failed) throw failed.reason
+    report('Removing verified loose files',(i+batch.length)/keys.length)
+  }
+  return retained
+}
+
+async function moveData({profile,current,target,report,signal,activate,browser}) {
   const roots = installed(current)
+  if (browser && roots.base) throw Error('Game files are already installed.')
+  const loose=browser || (typeof roots.base==='string'?roots.base:roots.base?.loose || oldFiles(profile))
   const cache = path.join(current,'downloads')
   const partials = downloads.filter(name=>fs.existsSync(path.join(cache,name)))
   // Exclusive creation makes rollback safe even if the picker raced another app.
   await fsp.mkdir(target)
   let next
   try {
+    if (browser) await install(target,null,'folder',browser,report,signal)
     for (const root of Object.values(roots)) {
-      await install(target,null,'folder',root,report,signal)
+      if(typeof root==='string') await install(target,null,'folder',root,report,signal)
+      else {
+        await pack.space(target,lists.base)
+        report('Copying game pack',0)
+        const to=path.join(target,pack.filename)
+        await require('node:stream/promises').pipeline(fs.createReadStream(root.file),fs.createWriteStream(to,{flags:'wx'}),{signal})
+        await pack.verify(pack.open(to,lists.base),lists.base,report,signal)
+      }
     }
     if (partials.length) await fsp.mkdir(path.join(target,'downloads'),{recursive:true})
     for (const name of partials) {
@@ -92,20 +133,23 @@ async function moveData({profile,current,target,report,signal,activate}) {
     next = installed(target)
     for (const group of Object.keys(roots)) if (!next[group]) throw Error('Incomplete copy.')
     signal.throwIfAborted()
-    await remember(profile,target)
+    if (loose && next.base) next.base.loose=loose
+    await remember(profile,target,loose)
   } catch (e) {
     await fsp.rm(target,{recursive:true,force:true})
     throw e
   }
   activate(next)
   let done = 0
-  const total = Object.keys(roots).reduce((n,g)=>n+lists[g].size,partials.length)
+  const total = (roots.hd?lists.hd.size:0)+partials.length
   const progress = n=>report('Removing verified originals',total ? (done+=n)/total : 1)
   progress(0)
   try {
     if (fs.existsSync(current) && !(await fsp.lstat(current)).isSymbolicLink()) {
-      for (const [group,root] of Object.entries(roots)) await cleanTree(root,lists[group],progress)
+      if(roots.base?.file) await fsp.unlink(roots.base.file)
+      if(roots.hd) await cleanTree(roots.hd,lists.hd,progress)
       if (fs.existsSync(cache)) await cleanTree(cache,new Set(partials),progress)
+      if(loose) return 'Loose files kept for older versions. After reopening the game, choose File → Reclaim Space to remove them.'
       await fsp.rmdir(current)
     }
   } catch (e) {
@@ -113,4 +157,4 @@ async function moveData({profile,current,target,report,signal,activate}) {
   }
   return fs.existsSync(current) ? 'Some original files remain at '+current : ''
 }
-module.exports = {readLocation,remember,destination,moveData,folder}
+module.exports = {oldFiles,reclaim,readLocation,remember,destination,moveData,folder}

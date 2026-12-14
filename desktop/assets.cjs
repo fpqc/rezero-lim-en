@@ -1,3 +1,5 @@
+const pack = require('./pack.cjs')
+const entries = require('./entries.cjs')
 const fs = require('node:fs')
 const fsp = fs.promises
 const path = require('node:path')
@@ -106,7 +108,32 @@ function installed(dir) {
     const root = path.join(dir, names[group])
     if (fs.existsSync(path.join(root, entry[group]))) roots[group] = root
   }
+  const file = path.join(dir,pack.filename)
+  if (fs.existsSync(file)) {
+    try {
+      const index=pack.open(file,lists.base)
+      index.loose=roots.base
+      roots.base=index
+    } catch(e) {
+      if (!roots.base) throw e
+    }
+  }
   return roots
+}
+
+async function convert(dir,report,signal) {
+  const source=installed(dir).base
+  if(typeof source!=='string') throw Error('No loose base installation.')
+  const stage=path.join(dir,'installing')
+  await fsp.rm(stage,{recursive:true,force:true})
+  await fsp.mkdir(stage)
+  const temp=path.join(stage,pack.filename)
+  try {
+    await pack.write(temp,lists.base,entries.folder(source,lists.base),report,signal)
+    signal.throwIfAborted()
+    await fsp.rename(temp,path.join(dir,pack.filename))
+  } finally {await fsp.rm(stage,{recursive:true,force:true})}
+  return installed(dir)
 }
 
 // All content is copied into private storage. No live dependency on a removable drive.
@@ -118,7 +145,8 @@ async function install(dir, binary, kind, source, report, signal) {
   await fsp.mkdir(cache, {recursive: true})
   await fsp.rm(stage, {recursive: true, force: true})
   await fsp.mkdir(stage)
-  let root = stage
+  const root = stage
+  const pending=path.join(stage,pack.filename)
   let groups
   let archives = []
   if (kind === 'folder') {
@@ -127,6 +155,10 @@ async function install(dir, binary, kind, source, report, signal) {
     groups = Object.keys(entry).filter(g => !current[g] && fs.existsSync(path.join(from, entry[g])))
     const created = new Set()
     for (const g of groups) {
+      if (g==='base') {
+        await pack.write(pending,lists.base,entries.folder(from,lists.base),report,signal)
+        continue
+      }
       let done = 0
       const files = [...lists[g].keys()]
       for (let i=0;i<files.length;i+=12) {
@@ -168,15 +200,16 @@ async function install(dir, binary, kind, source, report, signal) {
         throw e
       }
     }
-    report('Extracting game files', 0)
-    const filter = archives === parts ? 'viewer/public/*' : current.base ? 'movie-hd/*' : null
-    await extract(binary, archive, stage, filter, report, signal)
-    if (archives === parts) root = path.join(stage, 'viewer/public')
+    if (groups.includes('base')) {
+      report('Opening game files',0)
+      await pack.write(pending,lists.base,entries.archive(binary,archive,archives===parts,lists.base,signal),report,signal)
+    }
+    if (groups.includes('hd')) await extract(binary,archive,stage,'movie-hd/*',report,signal)
   }
   if (!groups.length || (!current.base && !groups.includes('base'))) throw Error('Required files missing.')
-  for (const g of groups) await checkFolder(root, g, report, signal)
+  if (groups.includes('hd')) await checkFolder(root,'hd',report,signal)
   signal?.throwIfAborted()
-  // A full ZIP has both groups in one directory. Move HD out first.
+  if (groups.includes('base')) await fsp.rename(pending,path.join(dir,pack.filename))
   if (groups.includes('hd')) {
     const temp = path.join(dir, 'hd-installing')
     await fsp.rm(temp, {recursive:true, force:true})
@@ -184,10 +217,9 @@ async function install(dir, binary, kind, source, report, signal) {
     await fsp.rename(path.join(root, 'movie-hd'), path.join(temp, 'movie-hd'))
     await fsp.rename(temp, path.join(dir, names.hd))
   }
-  if (groups.includes('base')) await fsp.rename(root, path.join(dir, names.base))
   await fsp.rm(stage, {recursive:true, force:true})
   if (!source) for (const [name] of archives) await fsp.unlink(path.join(cache, name))
   return installed(dir)
 }
-module.exports = {install, installed, detect, lists, verify, download,
+module.exports = {convert,install, installed, detect, lists, verify, download,
   downloads:[...parts,movies].map(([name])=>name)}
