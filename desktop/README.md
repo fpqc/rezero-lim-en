@@ -1,12 +1,14 @@
 # Re:ZERO Lost in Memories English desktop
 
-The current source builds v1.04 (internal version 1.0.4). Keep v1.0 installed until you have verified your saves.
+The current source builds v1.05 (internal version 1.0.5). Keep v1.0 installed until you have verified your saves.
 
-## Automatic fixes in v1.04
+## Automatic fixes in v1.05
 
-Install v1.04 once to enable automatic fixes. After the home screen appears, the app checks GitHub for a signed list of viewer and English files. It downloads only changed files. The check sends no saves or game progress. GitHub receives a normal web request, including your IP address.
+**HD movie updates.** Install v1.05 over your current app once. If you have older HD movies, choose **Update** at home or **Later** to keep playing. To update later, open **Settings → Additional Options → Update HD movies**. Desktop also has **Game → Update HD movie pack**. The current movies stay installed until the replacement passes verification. Future movie updates use the signed feed and require your choice before downloading.
 
-Keep playing while the download finishes. Fully exit and reopen the app to use the fix. If the new viewer fails to reach home, close and reopen once more to restore the previous viewer. Offline play still works. The displayed version stays at v1.04 for these fixes. Native changes still require a new installer.
+Install v1.05 once to enable automatic fixes. After the home screen appears, the app checks GitHub for a signed list of viewer and English files. It downloads only changed files. The check sends no saves or game progress. GitHub receives a normal web request, including your IP address.
+
+Keep playing while the download finishes. Fully exit and reopen the app to use the fix. If the new viewer fails to reach home, close and reopen once more to restore the previous viewer. Offline play still works. The displayed version stays at v1.05 for these fixes. Native changes still require a new installer.
 
 ## Play and migrate
 
@@ -16,11 +18,11 @@ Launch the Windows installer or the unpacked EXE. On first launch choose one sou
 * **Choose local archive** accepts the original `rezelos.7z.001` beside `rezelos.7z.002`, or the exact Android `Rezelos-v1.2-Full.zip` used for this build. A separately repacked ZIP has a different hash. Extract it yourself and use the folder option.
 * **Copy from existing game folder** accepts an old PC game root, its viewer directory or public directory. It copies the Japanese files and any HD pack into the displayed game data folder, verifies them and leaves the original folder intact. A matching folder beside the executable gets a shortcut.
 
-You can play offline after installation. Choose **Game → HD movie pack** or **Settings → Additional Options → HD movie pack** to download the optional 1.60 GB pack from hd-v1, select the released HD ZIP or copy a folder with movie-hd. Allow 3.4 GB free for the download and extraction. Save and restart after installing HD. Use F11 for fullscreen. Keep the profile when updating.
+You can play offline after installation. Choose **Game → HD movie pack** or **Settings → Additional Options → HD movie pack** to download the optional 1.56 GB pack from hd-v2, select the released HD ZIP or copy a folder with movie-hd. Allow 3.4 GB free for the download and extraction. Save and restart after installing HD. Use F11 for fullscreen. Keep the profile when updating.
 
 Since v1.03, choose **Exit Game** below **Hide UI** on the home screen, then confirm to close the app. **Cancel** leaves the game open. In a browser, close the tab manually if the browser prevents it from closing itself.
 
-### Where v1.04 stores data
+### Where v1.05 stores data
 
 New installations stream the 55,526 Japanese assets into `japanese-v1.2.zip`. The desktop and Android readers share a ZIP64 format. JSON uses Deflate. Media stays seekable at its original byte offsets within each entry. The optional movies and their index stay in `hd-v1/movie-hd/`. The app includes the initial English files.
 
@@ -64,11 +66,7 @@ For a public release, arrange Windows Authenticode signing and replace Mac ad ho
 
 * The main process owns native dialogs, downloads, extraction, window state and menus. The preload exposes separate installer and game operations. The renderer uses a sandbox, context isolation, no Node integration and a [private standard protocol](https://www.electronjs.org/docs/latest/api/protocol) at `lim://game/`. Keep that origin, the product name and the profile location stable across updates. The viewer needs runtime JS generation for PixiJS. The installer has a stricter policy. Navigation, popups and device permissions are denied.
 * The protocol serves packaged HTML, JS, CSS, English JSON and only inventoried game paths. It checks the external Cubism JS hash on access. Byte ranges support WebM, MP4 and Ogg seeking. There is no listening server. The browser and Android launchers remain available.
-* The two compressed inventories are Android pack.py output, containing sizes, paths and SHA-256 hashes only. When intentionally updating assets, regenerate trusted Android inventories, review changes to archive lengths and hashes in assets.cjs, then run the following from the root. Do not change the pinned v1.2 data or reuse hd-v1 for changed media.
-
-```sh
-node -e "const fs=require('fs');for(const p of ['base','hd'])fs.writeFileSync('desktop/inventory/'+p+'.tsv.gz',require('zlib').gzipSync(fs.readFileSync('.release/android/'+p+'.tsv'),{level:9}))"
-```
+* The signed `asset-packs.json` contains download locations, archive sizes, SHA-256 hashes and the HD file list. Keep the bundled Japanese inventory and legacy full ZIP inventory intact. Version each new HD archive separately. The storage directory retains its original name across updates.
 
 * Downloads stay in the active game data folder under downloads until successful installation. Only pinned whole archives reach 7-Zip. Folder import copies only inventoried paths. Installation checks entry sizes and SHA-256 while writing, reopens the index and publishes the completed pack by same-volume rename. Retry clears incomplete staging. To repair damaged files, exit fully, move the affected ZIP or HD directory aside and reinstall. Leave the rest of the profile alone.
 * Test in disposable profiles under .release. The smoke test writes autosaves and changes settings. Use the packaged executable path and a profile directory name. A fresh profile tests setup and cancellation if the volumes exist. For game checks, install assets into a disposable profile by launching the EXE with an absolute `--user-data-dir` under .release. Set BROWSER_PATH to a Playwright-compatible Chromium for the optional browser migration test.

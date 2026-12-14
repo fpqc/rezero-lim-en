@@ -16,7 +16,7 @@ function fixture(t) {
   t.after(()=>fs.rmSync(dir,{recursive:true,force:true}))
   const web = path.join(dir,'web'), out = path.join(dir,'out')
   for (const sub of ['assets','locale-en']) fs.mkdirSync(path.join(web,sub),{recursive:true})
-  for (const f of ['index.html','assets/main.js','locale-en/index.json','game-captions-en.json'])
+  for (const f of ['index.html','assets/main.js','locale-en/index.json','game-captions-en.json','asset-packs.json'])
     fs.writeFileSync(path.join(web,f),'original')
   const requests = []
   function publish(revision) {
@@ -92,4 +92,19 @@ test('even a signed manifest cannot overwrite native files or Japanese data',()=
     const bytes = Buffer.concat([Buffer.from(sign('sha256',body,privateKey).toString('base64')+'\n'),body])
     assert.throws(()=>parse(bytes,publicKey),/viewer file/)
   }
+})
+
+test('a signed catalog-only hotfix is staged and activated offline',async t=>{
+  const {web,publish,start}=fixture(t)
+  const file=path.join(web,'asset-packs.json')
+  fs.writeFileSync(file,'new pack')
+  publish(1)
+  fs.writeFileSync(file,'original')
+  const first=start()
+  await first.ready()
+  assert.equal(first.overlay.size,0)
+  const trial=start(async()=>{throw Error('offline')})
+  assert.equal(trial.overlay.get('asset-packs.json').toString(),'new pack')
+  await trial.ready()
+  assert.equal(start().overlay.get('asset-packs.json').toString(),'new pack')
 })

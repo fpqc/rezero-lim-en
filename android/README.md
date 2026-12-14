@@ -5,11 +5,13 @@ APK includes the engine, English text and supplemental captions. Japanese
 runtime data and optional HD media stay outside the APK. No PC server, ADB
 connection, sign-in or shared storage permission is needed to play.
 
-## Automatic fixes in v1.04
+## Automatic fixes in v1.05
 
-Install v1.04 once to enable automatic fixes. After the home screen appears, the app checks GitHub for a signed list of viewer and English files. It downloads only changed files. The check sends no saves or game progress. GitHub receives a normal web request, including your IP address.
+**HD movie updates.** Install v1.05 over your current app once. If you have older HD movies, choose **Update** at home or **Later** to keep playing. To update later, open **Settings → Additional Options → Update HD movies**. Desktop also has **Game → Update HD movie pack**. The current movies stay installed until the replacement passes verification. Future movie updates use the signed feed and require your choice before downloading.
 
-Keep playing while the download finishes. Fully exit and reopen the app to use the fix. If the new viewer fails to reach home, close and reopen once more to restore the previous viewer. Offline play still works. The displayed version stays at v1.04 for these fixes. Native changes still require a new installer.
+Install v1.05 once to enable automatic fixes. After the home screen appears, the app checks GitHub for a signed list of viewer and English files. It downloads only changed files. The check sends no saves or game progress. GitHub receives a normal web request, including your IP address.
+
+Keep playing while the download finishes. Fully exit and reopen the app to use the fix. If the new viewer fails to reach home, close and reopen once more to restore the previous viewer. Offline play still works. The displayed version stays at v1.05 for these fixes. Native changes still require a new installer.
 
 ## First launch
 
@@ -52,9 +54,9 @@ conversion from Game data. If cleanup was interrupted after the switch,
 restart and use **Finish cleanup**.
 
 If HD is absent, open **Settings → Additional Options → HD movie pack**.
-Choose **Download HD movies** over Wi-Fi (1.60 GB, allow 1.8 GB free).
+Choose **Download hd-v2** over Wi-Fi (1.56 GB, allow 1.8 GB free).
 Keep the app open. Interrupted HD downloads start over. You can also select
-the [HD ZIP](https://github.com/fpqc/rezero-lim-en/releases/download/hd-v1/ReZERO-LIM-HD-v1.zip) or the full ZIP locally. Original movies continue to work. The main game uses
+the [HD ZIP](https://github.com/fpqc/rezero-lim-en/releases/download/hd-v2/ReZERO-LIM-HD-v2.zip) or the full ZIP locally. Original movies continue to work. The main game uses
 the portrait story frame. Movies default to **Portrait crop** on Android.
 Updates keep your saved **Video display** choice under **Settings → Additional Options**.
 Choose **Automatic** for native landscape rotation. Background music pauses
@@ -98,9 +100,4 @@ also makes a ZIP without HD. The release key and its password are stored
 under `.release/android/signing/`. Back up that directory privately before
 cleaning the build cache. Updates need this same key and a higher versionCode.
 
-The remote HD endpoint is `HD_URL` in `android/src/MainActivity.java`.
-The versioned release ZIP must have
-`movie-hd/` at the root and match the bundled HD inventory. With an existing
-base install the importer accepts the HD-only archive or the full ZIP.
-The APK opens only local viewer resources. Android's native installer handles
-all network transfers. Development and desktop browser modes are unchanged.
+The signed `viewer/public/asset-packs.json` supplies download locations and the HD inventory. The APK bundles a default copy for offline use. Movie ZIPs must have `movie-hd/` at the root. Keep the original full ZIP inventory for offline import.

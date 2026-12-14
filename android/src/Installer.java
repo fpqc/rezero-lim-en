@@ -13,12 +13,8 @@ import org.apache.commons.compress.archivers.sevenz.SevenZFile;
 final class Installer {
     static final String BASE = "japanese-v1.2";
     static final String HD = "movie-hd";
-    static final String RELEASE = "https://github.com/Kumiko7/rezelos-port/releases/download/v1.2/rezelos.7z.";
-    static final long[] LENGTH = {1992294400L, 1054105950L};
-    static final String[] HASH = {
-        "8da77da5f8cdf86983bcc44daefbad0cec138b09d146b0e0c12bf2b58299b1f7",
-        "05a990be91ceec598a9cafb40d32a4304839dc50d222891f6480bd8ed4800aa7"
-    };
+    AssetCatalog catalog;
+    boolean legacyFull;
     interface Progress { void report(String label, long bytes, long total); }
     interface Source { InputStream open(String name) throws IOException; }
     final File root, stage, archive;
@@ -100,6 +96,8 @@ final class Installer {
 
     // The original split volumes are the two consecutive byte ranges of one 7z file.
     private void download() throws IOException {
+        long[] LENGTH=catalog.length;
+        String[] HASH=catalog.hash;
         long total=LENGTH[0]+LENGTH[1];
         if (archive.length()>total) remove(archive);
         space(baseSize+total-archive.length());
@@ -110,7 +108,7 @@ final class Installer {
                 long received=Math.min(LENGTH[part], dest.length()-start);
                 if (received<LENGTH[part]) {
                     report(label,start+received,total);
-                    HttpURLConnection conn=(HttpURLConnection)new URL(RELEASE+(part==0?"001":"002")).openConnection();
+                    HttpURLConnection conn=(HttpURLConnection)new URL(catalog.parts[part]).openConnection();
                     conn.setConnectTimeout(20000);
                     conn.setReadTimeout(30000);
                     conn.setRequestProperty("Accept-Encoding","identity");
@@ -213,6 +211,17 @@ final class Installer {
                         throw new IOException("Invalid installer attachment.");
                     zip.closeEntry();
                     continue;
+                }
+                // The original offline full ZIP puts the base first, then the
+                // legacy movies. Keep its own pinned inventory for that import.
+                if (key.startsWith(HD+"/") && hdLeft==hdCount && baseLeft==0 &&
+                    !hd(root) && entry.getSize()>0 && files.containsKey(key) &&
+                    entry.getSize()!=files.get(key).size) {
+                    files.keySet().removeIf(k->k.startsWith(HD+"/"));
+                    hdCount=hdLeft=0;
+                    hdSize=0;
+                    load("legacy-hd.tsv",true);
+                    legacyFull=true;
                 }
                 unpack(key,zip::read,existing);
             }
@@ -328,8 +337,20 @@ final class Installer {
             if (existing && hdLeft==hdCount) throw new IOException("This archive contains no HD movies.");
             check();
             if(!existing) publish();
-            if (hdLeft==0 && hdCount>0 && !new File(stage,HD).renameTo(new File(root,HD)))
-                throw new IOException("Could not finish installing HD movies.");
+            if (hdLeft==0 && hdCount>0) {
+                File next=new File(stage,HD), live=new File(root,HD), previous=new File(root,"hd-previous");
+                try (FileOutputStream marker=new FileOutputStream(new File(next,".hd-sha256"))) {
+                    marker.write((legacyFull?"legacy":catalog.sha).getBytes(StandardCharsets.US_ASCII));
+                }
+                check();
+                remove(previous);
+                if(live.exists() && !live.renameTo(previous)) throw new IOException("Could not move existing movies.");
+                if(!next.renameTo(live)) {
+                    previous.renameTo(live);
+                    throw new IOException("Could not finish installing HD movies.");
+                }
+                try {remove(previous);} catch(IOException ignored) {}
+            }
             archive.delete();
             ui.report("Installation complete",1,1);
         } finally { discard(); }

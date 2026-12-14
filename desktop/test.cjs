@@ -81,3 +81,40 @@ test('backup transfer preserves four fields and rolls back quota errors',t=>{
     assert.throws(()=>parse(JSON.stringify({format:'rezelos-1',values:{'rezelos.saves':raw}})))
   }
 })
+
+test('changed HD catalog verifies updates before switching and recovers interrupted renames',async t=>{
+  const {configure,needsUpdate,validateCatalog,replaceHD}=require('./assets.cjs')
+  const catalog=JSON.parse(fs.readFileSync(path.join(__dirname,'../viewer/public/asset-packs.json')))
+  const sha=b=>require('node:crypto').createHash('sha256').update(b).digest('hex')
+  const dir=scratch(t)
+  const put=(file,data)=>{fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,data)}
+  const hd=path.join(dir,'hd-v1')
+  const source=path.join(dir,'source')
+  const index='movie-hd/index.json', clip='movie-hd/adv_movie_01.mp4'
+  put(path.join(dir,'japanese-v1.2/data/index.json'),'{}')
+  put(path.join(hd,index),'v1')
+  put(path.join(source,index),'v2')
+  put(path.join(source,clip),'xx')
+  catalog.hd.files=[[index,2,sha('v2')],[clip,2,sha('ok')]]
+  catalog.hd.id='hd-v42'
+  catalog.hd.url='https://example.invalid/v42/'
+  catalog.hd.archive=['movies42.zip',4,sha('data')]
+  t.after(()=>configure())
+  assert.equal(configure(catalog).id,'hd-v42')
+  assert.ok(needsUpdate(hd))
+  const update=()=>install(dir,null,'folder',source,()=>{},new AbortController().signal)
+  await assert.rejects(update(),/SHA-256/)
+  assert.equal(fs.readFileSync(path.join(hd,index),'utf8'),'v1')
+  await assert.rejects(replaceHD(dir,path.join(dir,'missing')))
+  assert.equal(installed(dir).hd,hd)
+  fs.renameSync(hd,path.join(dir,'hd-previous'))
+  assert.equal(installed(dir).hd,hd)
+  put(path.join(source,clip),'ok')
+  await update()
+  assert.equal(needsUpdate(hd),false)
+  catalog.hd.archive[2]=sha('different media, same index')
+  configure(catalog)
+  assert.ok(needsUpdate(hd))
+  catalog.hd.files[1][0]='movie-hd/../main.cjs'
+  assert.throws(()=>validateCatalog(catalog),/inventory/)
+})

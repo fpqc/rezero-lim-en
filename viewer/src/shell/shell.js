@@ -2485,7 +2485,12 @@ export class Shell {
       y += 112;
     };
     const installer = window.RezelosMobile || window.RezelosDesktop;
-    if (window.RezelosMobile?.hasLooseFiles?.()) {
+    if (installer?.hdUpdate?.()) {
+      const update = commonButton(english ? 'Update HD movies' : 'HD動画を更新', () => installer.packs(), { w: 450 });
+      update.position.set(165, y + 50);
+      story.addChild(update);
+      y += 112;
+    } else if (window.RezelosMobile?.hasLooseFiles?.()) {
       const manage = commonButton(english ? 'Game data' : 'ゲームデータ', () => installer.packs(), { w: 450 });
       manage.position.set(165, y + 50);
       story.addChild(manage);

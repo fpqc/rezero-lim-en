@@ -8,14 +8,47 @@ const { gunzipSync } = require('node:zlib')
 const { spawn } = require('node:child_process')
 const { pipeline } = require('node:stream/promises')
 
-const baseURL = 'https://github.com/Kumiko7/rezelos-port/releases/download/v1.2/'
-const hdURL = 'https://github.com/fpqc/rezero-lim-en/releases/download/hd-v1/'
-const parts = [
-  ['rezelos.7z.001', 1992294400, '8da77da5f8cdf86983bcc44daefbad0cec138b09d146b0e0c12bf2b58299b1f7'],
-  ['rezelos.7z.002', 1054105950, '05a990be91ceec598a9cafb40d32a4304839dc50d222891f6480bd8ed4800aa7']
-]
-const movies = ['ReZERO-LIM-HD-v1.zip', 1598390450, '4014447f2a8438d2b526c8f48c12b0168faff6f36cddd704fad72f35b6d62a24']
-const full = ['Rezelos-v1.2-Full.zip', 5124959281, 'bd5dc7fb7a0208541fb12fbc07f6b0e59c17fc40c0339458c5d3c9191e2f13f4']
+
+// The updater verifies the overlay before handing it to the installer. The
+// physical directory names below stay stable for existing installations.
+const catalogName = 'asset-packs.json'
+const bundled = JSON.parse(fs.readFileSync(path.join(__dirname,
+  fs.existsSync(path.join(__dirname,'web',catalogName)) ? 'web' : '../viewer/public',catalogName)))
+const digest = /^[a-f0-9]{64}$/
+function validateCatalog({base,hd}) {
+  const archive = ([name,size,sha]) => /^[a-zA-Z0-9_-][a-zA-Z0-9_.-]+$/.test(name) &&
+    Number.isSafeInteger(size) && size>0 && digest.test(sha)
+  for (const group of [base,hd]) {
+    if (!/^[a-zA-Z0-9_.-]+$/.test(group.id) || !/^https:\/\/[^\s?#]+\/$/.test(group.url))
+      throw Error('Invalid asset source')
+  }
+  if (base.parts.length!==2 || !base.parts.every(archive) || !archive(base.full) ||
+      !archive(hd.archive) || hd.files.length<2 || hd.files.length>4096)
+    throw Error('Invalid asset archive')
+  const files = new Map()
+  for (const [name,size,sha] of hd.files) {
+    if (!/^movie-hd\/(index\.json|adv_movie_[A-Za-z0-9_-]+\.mp4)$/.test(name) ||
+        files.has(name) || !Number.isSafeInteger(size) || size<1 || !digest.test(sha))
+      throw Error('Invalid movie inventory')
+    files.set(name,{size,sha})
+  }
+  if (!files.has('movie-hd/index.json')) throw Error('Missing movie index')
+  return files
+}
+let {base:{parts,url:baseURL,full},hd:{archive:movies,url:hdURL}} = bundled
+const downloads = []
+function configure(catalog=bundled) {
+  const files=validateCatalog(catalog)
+  const {base,hd}=catalog
+  parts=base.parts
+  baseURL=base.url
+  full=base.full
+  movies=hd.archive
+  hdURL=hd.url
+  lists.hd=files
+  downloads.splice(0,downloads.length,...[...parts,movies].map(([name])=>name))
+  return {id:hd.id, size:movies[1], digest:movies[2]}
+}
 
 function inventory(group) {
   const raw = gunzipSync(fs.readFileSync(path.join(__dirname, 'inventory', group + '.tsv.gz')))
@@ -24,7 +57,8 @@ function inventory(group) {
     return [name, {size: Number(size), sha}]
   }))
 }
-const lists = {base: inventory('base'), hd: inventory('hd')}
+const lists = {base: inventory('base')}
+configure()
 const names = {base: 'japanese-v1.2', hd: 'hd-v1'}
 const entry = {base: 'data/index.json', hd: 'movie-hd/index.json'}
 
@@ -42,8 +76,8 @@ async function verify(file, size, sha, progress = () => {}) {
   if (hash.digest('hex') !== sha) throw Error('SHA-256 mismatch for ' + file)
 }
 
-async function checkFolder(root, group, report, signal) {
-  const files = [...lists[group]]
+async function checkFolder(root, group, report, signal, list=lists[group]) {
+  const files = [...list]
   let done = 0
   for (let i = 0; i < files.length; i += 12) {
     signal?.throwIfAborted()
@@ -102,7 +136,48 @@ function detect(dir) {
     Object.values(entry).some(name => fs.existsSync(path.join(root, name))))
 }
 
+function needsUpdate(root) {
+  if (!root) return false
+  try {
+    const data=fs.readFileSync(path.join(root,entry.hd))
+    return createHash('sha256').update(data).digest('hex')!==lists.hd.get(entry.hd).sha ||
+      (fs.existsSync(path.join(root,'.hd-sha256')) &&
+       fs.readFileSync(path.join(root,'.hd-sha256'),'utf8')!==movies[2])
+  } catch { return true }
+}
+function recover(dir) {
+  const backup=path.join(dir,'hd-previous')
+  const current=path.join(dir,names.hd)
+  if (!fs.existsSync(current) && fs.existsSync(path.join(backup,entry.hd)))
+    fs.renameSync(backup,current)
+}
+async function replaceHD(dir,temp) {
+  const target=path.join(dir,names.hd), backup=path.join(dir,'hd-previous')
+  const existing=fs.existsSync(target)
+  if (existing) {
+    // Only replace a managed pack. Never recursively remove personal files.
+    for (const root of [target,backup]) {
+      if (!fs.existsSync(root)) continue
+      const names=await fsp.readdir(root)
+      if (names.some(n=>n!=='movie-hd' && n!=='.hd-sha256') ||
+          (await fsp.lstat(root)).isSymbolicLink() ||
+          (await fsp.lstat(path.join(root,'movie-hd'))).isSymbolicLink() ||
+          (await fsp.readdir(path.join(root,'movie-hd'),{withFileTypes:true}))
+            .some(f=>!f.isFile() || !/^(index\.json|adv_movie_[A-Za-z0-9_-]+\.mp4)$/.test(f.name)))
+        throw Error('Move unrelated files out of '+root+' before updating.')
+    }
+    await fsp.rm(backup,{recursive:true,force:true})
+    await fsp.rename(target,backup)
+  }
+  try { await fsp.rename(temp,target) }
+  catch (error) {
+    if (existing) await fsp.rename(backup,target)
+    throw error
+  }
+  if (existing) await fsp.rm(backup,{recursive:true,force:true}).catch(()=>{})
+}
 function installed(dir) {
+  recover(dir)
   const roots = {}
   for (const group of Object.keys(names)) {
     const root = path.join(dir, names[group])
@@ -148,12 +223,19 @@ async function install(dir, binary, kind, source, report, signal) {
   await fsp.mkdir(stage)
   const root = stage
   const pending=path.join(stage,pack.filename)
+  let hdList=lists.hd
   let groups
   let archives = []
   if (kind === 'folder') {
     const from = detect(source)
     if (!from) throw Error('Choose a game folder containing viewer/public or the public folder itself.')
-    groups = Object.keys(entry).filter(g => !current[g] && fs.existsSync(path.join(from, entry[g])))
+    groups = Object.keys(entry).filter(g => (!current[g] || (g==='hd' && needsUpdate(current.hd))) && fs.existsSync(path.join(from, entry[g])))
+    if (groups.includes('hd') && !current.hd) {
+      const index=createHash('sha256').update(await fsp.readFile(path.join(from,entry.hd))).digest('hex')
+      for (const other of [inventory('hd'),validateCatalog(bundled)]) {
+        if (other.get(entry.hd).sha===index && index!==lists.hd.get(entry.hd).sha) hdList=other
+      }
+    }
     const created = new Set()
     for (const g of groups) {
       if (g==='base') {
@@ -161,7 +243,7 @@ async function install(dir, binary, kind, source, report, signal) {
         continue
       }
       let done = 0
-      const files = [...lists[g].keys()]
+      const files = [...hdList.keys()]
       for (let i=0;i<files.length;i+=12) {
         signal?.throwIfAborted()
         const batch = files.slice(i,i+12)
@@ -184,7 +266,8 @@ async function install(dir, binary, kind, source, report, signal) {
     else if (path.basename(source) === parts[0][0]) archives = parts
     else archives = [(await fsp.stat(source)).size === full[1] ? full : movies]
     groups = archives === parts ? ['base'] : archives[0] === full ? ['base','hd'] : ['hd']
-    groups = groups.filter(g => !current[g])
+    if (archives[0]===full) hdList=inventory('hd')
+    groups = groups.filter(g => !current[g] || (g==='hd' && hdList===lists.hd && needsUpdate(current.hd)))
     if (!current.base && !groups.includes('base')) throw Error('Install the Japanese game first.')
     if (!groups.length) throw Error('This pack is already installed.')
     const archive = source || path.join(cache, archives[0][0])
@@ -208,7 +291,7 @@ async function install(dir, binary, kind, source, report, signal) {
     if (groups.includes('hd')) await extract(binary,archive,stage,'movie-hd/*',report,signal)
   }
   if (!groups.length || (!current.base && !groups.includes('base'))) throw Error('Required files missing.')
-  if (groups.includes('hd')) await checkFolder(root,'hd',report,signal)
+  if (groups.includes('hd')) await checkFolder(root,'hd',report,signal,hdList)
   signal?.throwIfAborted()
   if (groups.includes('base')) await fsp.rename(pending,path.join(dir,pack.filename))
   if (groups.includes('hd')) {
@@ -216,11 +299,13 @@ async function install(dir, binary, kind, source, report, signal) {
     await fsp.rm(temp, {recursive:true, force:true})
     await fsp.mkdir(temp)
     await fsp.rename(path.join(root, 'movie-hd'), path.join(temp, 'movie-hd'))
-    await fsp.rename(temp, path.join(dir, names.hd))
+    if (hdList===lists.hd) await fsp.writeFile(path.join(temp,'.hd-sha256'),movies[2])
+    signal?.throwIfAborted()
+    await replaceHD(dir,temp)
   }
   await fsp.rm(stage, {recursive:true, force:true})
   if (!source) for (const [name] of archives) await fsp.unlink(path.join(cache, name))
   return installed(dir)
 }
-module.exports = {parts,baseURL,hdURL,movies,convert,install, installed, detect, lists, verify, download,
-  downloads:[...parts,movies].map(([name])=>name)}
+module.exports = {parts,baseURL,hdURL,movies,convert,install,installed,detect,lists,verify,download,
+  downloads,configure,validateCatalog,needsUpdate,replaceHD}

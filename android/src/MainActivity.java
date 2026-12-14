@@ -19,7 +19,20 @@ import java.util.Locale;
 import java.util.concurrent.Executors;
 
 public final class MainActivity extends Activity {
-    private static final String HD_URL="https://github.com/fpqc/rezero-lim-en/releases/download/hd-v1/ReZERO-LIM-HD-v1.zip";
+    private volatile AssetCatalog catalog;
+    private boolean offered;
+    private boolean updateAvailable(){return Installer.hd(root) && !catalog.current(root);}
+    private void offerMovies(){
+        if(offered || !updateAvailable() || panel!=null || isFinishing()) return;
+        offered=true;
+        android.content.SharedPreferences prefs=getSharedPreferences("packs",MODE_PRIVATE);
+        if(catalog.sha.equals(prefs.getString("later",""))) return;
+        Runnable later=()->prefs.edit().putString("later",catalog.sha).apply();
+        new AlertDialog.Builder(this).setTitle("HD movie update available")
+            .setMessage(catalog.label()+". Keep playing with your installed movies or update now. You can update later in Settings → Additional Options → Update HD movies.")
+            .setPositiveButton("Update…",(d,w)->setup(null))
+            .setNegativeButton("Later",(d,w)->later.run()).setOnCancelListener(d->later.run()).show();
+    }
     private static final int PICK=10;
     private static final int WHITE=0xfff9f6ff, SOFT=0xffd5cce4, GOLD=0xfff8d69b;
     private static final java.util.concurrent.ExecutorService WORK=Executors.newSingleThreadExecutor();
@@ -39,6 +52,10 @@ public final class MainActivity extends Activity {
     @Override public void onCreate(Bundle saved) {
         super.onCreate(saved);
         root=getFilesDir();
+        File previous=new File(root,"hd-previous");
+        if(!new File(root,Installer.HD).exists() && previous.isDirectory())
+            previous.renameTo(new File(root,Installer.HD));
+        catalog=AssetCatalog.bundled(getAssets());
         container=new FrameLayout(this);
         container.setBackgroundColor(Color.BLACK);
         setContentView(container);
@@ -130,8 +147,8 @@ public final class MainActivity extends Activity {
                     .setPositiveButton("Remove", (d,w)->start(null,false,"cleanup")).show());
             } else text("Restart to play from the pack before removing old files.",15,SOFT,16);
         }
-        if (!Installer.hd(root)) {
-        text(installed?"Original movies installed":"Offline install",18,WHITE,24).setTypeface(Typeface.DEFAULT_BOLD);
+        if (!Installer.hd(root) || updateAvailable()) {
+        text(updateAvailable()?"Update HD movies":installed?"Original movies installed":"Offline install",18,WHITE,24).setTypeface(Typeface.DEFAULT_BOLD);
         text(installed?"Download over Wi-Fi or choose the HD or full ZIP. Allow 1.8 GB free. Your story progress stays on this device.":
             "Choose the single mobile ZIP. The full archive installs the base game and HD movies together. Allow 5.7 GB free in addition to the ZIP.",14,SOFT,5);
         button("Choose local archive",false,v->{
@@ -139,8 +156,8 @@ public final class MainActivity extends Activity {
                 .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_GRANT_WRITE_URI_PERMISSION);
             startActivityForResult(i,PICK);
         });
-        if (installed && !Installer.hd(root)) {
-            button("Download HD movies  ·  1.60 GB",true,v->start(null,true));
+        if (installed) {
+            button("Download "+catalog.label(),true,v->start(null,true));
         }
         }
         if (installed) button("Return to game",false,v->game());
@@ -181,7 +198,8 @@ public final class MainActivity extends Activity {
         WORK.execute(()->{
             String error=null;
             try {
-                job=new Installer(root,name->getAssets().open(name),this::progress);
+                job=new Installer(root,name->name.equals("hd.tsv")?new ByteArrayInputStream(catalog.inventory):getAssets().open(name.equals("legacy-hd.tsv")?"hd.tsv":name),this::progress);
+                job.catalog=catalog;
                 if (abandoned) return;
                 if (task.equals("convert")) job.convert(client::activate);
                 else if (task.equals("cleanup")) job.reclaim();
@@ -241,8 +259,8 @@ public final class MainActivity extends Activity {
     }
 
     private InputStream openHd() throws IOException {
-        if (!HD_URL.startsWith("https://")) throw new IOException("HD download unavailable.");
-        URLConnection conn=new URL(HD_URL).openConnection();
+
+        URLConnection conn=new URL(catalog.url).openConnection();
         conn.setConnectTimeout(20000);
         conn.setReadTimeout(30000);
         return conn.getInputStream();
@@ -270,16 +288,18 @@ public final class MainActivity extends Activity {
                     ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE:ActivityInfo.SCREEN_ORIENTATION_PORTRAIT);
             });
         }
+        @JavascriptInterface public boolean hdUpdate(){return updateAvailable();}
         @JavascriptInterface public boolean hasLooseFiles(){return Installer.loose(root);}
         @JavascriptInterface public void homeReady(){
             runOnUiThread(()->{
                 if(client==null || abandoned) return;
                 if(client.packed()) launchedFromPack=true;
                 client.updates.ready();
+                offerMovies();
             });
         }
         @JavascriptInterface public void packs() {
-            runOnUiThread(()->{if (!abandoned && !busy && (!Installer.hd(root) || Installer.loose(root))) setup(null);});
+            runOnUiThread(()->{if (!abandoned && !busy && (!Installer.hd(root) || updateAvailable() || Installer.loose(root))) setup(null);});
         }
     }
 
@@ -307,6 +327,11 @@ public final class MainActivity extends Activity {
             }
         });
         client=new GameClient(getAssets(),root);
+        byte[] updated=client.updates.get("asset-packs.json");
+        if(updated!=null) {
+            try { catalog=new AssetCatalog(updated); }
+            catch(Exception e) { Log.w("Rezelos","Ignoring invalid pack manifest",e); }
+        }
         web.setWebViewClient(client);
         web.addJavascriptInterface(new Controls(),"RezelosMobile");
         container.addView(web);

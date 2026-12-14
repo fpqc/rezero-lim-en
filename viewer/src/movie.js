@@ -26,11 +26,21 @@ export function captionAt(ms, preference, episode, game, supplemental) {
   return c ? (c.speaker ? '（' + c.speaker + '）\n' : '') + c.serif : '';
 }
 
+// Some game edits keep only effects. An explicit empty track means silence.
+// Select on playback, since a failed MP4 can switch to WebM mid-scene.
+export function movieTracks(episode, gameCues, hd) {
+  const original = !hd && episode?.webmCues;
+  const track = original ? { cues: original } : episode;
+  const supplemental = hd ? (episode?.cues ?? gameCues) : (original || gameCues || episode?.cues);
+  return { track, supplemental };
+}
+
 export function showVideo(stage, name, game, { settings, index, gameCaptions, setMovieLandscape }) {
   const { movieQuality, movieDisplay, movieSubtitles } = settings;
   const episode = index[name];
   // A reused clip can have game commands in one section and none in another.
-  const supplemental = english && (gameCaptions[name] ?? episode?.cues);
+  const hdTracks = movieTracks(episode, gameCaptions[name], true);
+  const originalTracks = movieTracks(episode, gameCaptions[name], false);
   const box = document.createElement('div');
   box.className = 'movie-screen';
   const video = document.createElement('video');
@@ -56,7 +66,8 @@ export function showVideo(stage, name, game, { settings, index, gameCaptions, se
   let raf;
   const stop = () => { if (stage.movie === video) stage.stopMovie(); };
   const tick = () => {
-    const value = captionAt(video.currentTime * 1000, movieSubtitles, episode, game, supplemental);
+    const { track, supplemental } = hd ? hdTracks : originalTracks;
+    const value = captionAt(video.currentTime * 1000, movieSubtitles, track, game, english && supplemental);
     if (text.textContent !== value) text.textContent = value;
     raf = requestAnimationFrame(tick);
   };

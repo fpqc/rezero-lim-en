@@ -189,7 +189,7 @@ async function moveData({profile,current,target,report,signal,activate,browser})
     }
     if (fs.existsSync(current) && !(await fsp.lstat(current)).isSymbolicLink()) {
       if(roots.base?.file) await fsp.unlink(roots.base.file)
-      if(roots.hd) await cleanTree(roots.hd,lists.hd,progress)
+      if(roots.hd) await cleanTree(roots.hd,new Set([...lists.hd.keys(),'.hd-sha256']),progress)
       if (fs.existsSync(cache)) await cleanTree(cache,new Set(partials),progress)
       if(!warning) await fsp.rmdir(current)
     }

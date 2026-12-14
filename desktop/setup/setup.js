@@ -4,7 +4,7 @@ const cancel = find('#cancel')
 cancel.onclick = () => window.setup.request('cancel')
 const statusLine = find('[role=status]')
 const bar = find('progress')
-window.setup.request('status').then(({hd,nearby,moving,directory}) => {
+window.setup.request('status').then(({hd,update,catalog,nearby,moving,directory}) => {
   find('#location').textContent = 'Game data · '+directory
   if (moving==='convert' || moving==='cleanup') {
     const clean=moving==='cleanup'
@@ -26,10 +26,10 @@ window.setup.request('status').then(({hd,nearby,moving,directory}) => {
   }
   find('[data-action=nearby]').hidden = !nearby
   if (!hd) return
-  find('h1').textContent = 'HD movie pack'
-  find('#details').textContent = 'Add 153 HD clips. You can still switch back to the original movies in Settings.'
-  find('.primary').textContent = 'Download HD movies · 1.60 GB'
-  find('#hint').textContent = 'Choose the HD v1 ZIP, the original Android full ZIP or a folder containing movie-hd. Allow 3.4 GB free during download and setup.'
+  find('h1').textContent = update ? 'Update HD movie pack' : 'HD movie pack'
+  find('#details').textContent = update ? 'Your current movies stay installed until the download is verified.' : 'Switch back to the original movies at any time in Settings.'
+  find('.primary').textContent = 'Download '+catalog.id+' · '+(catalog.size/1e9).toFixed(2)+' GB'
+  find('#hint').textContent = 'Choose the matching HD ZIP or a folder containing movie-hd. Allow '+(catalog.size*2/1e9+.3).toFixed(1)+' GB free during setup.'
 })
 window.setup.onProgress((label,pct) => {
   if (label==='Removing verified originals') cancel.hidden = true

@@ -17,7 +17,7 @@ import org.json.*;
 
 /** Signed, immutable viewer snapshots. No update request runs on the UI thread. */
 final class Hotfix {
-    private static final String CHANNEL="hotfix-v104";
+    private static final String CHANNEL="hotfix-v105";
     private static final String FEED="https://raw.githubusercontent.com/fpqc/rezero-lim-en/refs/heads/"+CHANNEL+"/";
     private static final int LIMIT=8*1024*1024;
     private static final java.util.concurrent.ExecutorService WORK=Executors.newSingleThreadExecutor();
@@ -94,7 +94,7 @@ final class Hotfix {
             int total=0;
             for(int i=0;i<rows.length();i++){
                 Entry e=new Entry(rows.getJSONArray(i));
-                if(!e.name.matches("index\\.html|assets/[a-zA-Z0-9_-]+\\.(js|css)|locale-en/((meta|story)/)?[a-zA-Z0-9_-]+\\.json|game-captions-en\\.json")
+                if(!e.name.matches("index\\.html|assets/[a-zA-Z0-9_-]+\\.(js|css)|locale-en/((meta|story)/)?[a-zA-Z0-9_-]+\\.json|(game-captions-en|asset-packs)\\.json")
                     || !names.add(e.name) || !e.sha.matches("[a-f0-9]{64}") ||
                     e.size<1 || e.size>LIMIT || (total+=e.size)>64*1024*1024)
                     throw new IOException("Invalid viewer file");

@@ -1,6 +1,6 @@
 appId: org.rezelos.story.desktop
 productName: ReZERO Lost in Memories English
-artifactName: ReZERO-LIM-v1.04-${os}-${arch}.${ext}
+artifactName: ReZERO-LIM-v1.05-${os}-${arch}.${ext}
 directories:
   output: ../.release/desktop
 icon: generated/icon.png
@@ -23,7 +23,7 @@ files:
     filter: [index.html, "assets/**"]
   - from: ../viewer/public
     to: web
-    filter: ["locale-en/**/*.json", game-captions-en.json]
+    filter: ["locale-en/**/*.json", game-captions-en.json, asset-packs.json]
 extraResources:
   - from: generated/tools
     to: tools

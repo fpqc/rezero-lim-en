@@ -3,12 +3,12 @@ const fs = require('node:fs')
 const path = require('node:path')
 const {verify,createHash} = require('node:crypto')
 const {gunzipSync} = require('node:zlib')
-const channel = 'hotfix-v104'
+const channel = 'hotfix-v105'
 const feed = 'https://raw.githubusercontent.com/fpqc/rezero-lim-en/refs/heads/' + channel + '/'
 const publicKey = fs.readFileSync(path.join(__dirname,'hotfix.pem'))
 const limit = 8 * 1024 * 1024
 const hash = bytes => createHash('sha256').update(bytes).digest('hex')
-const allowed = /^(?:index\.html|assets\/[a-zA-Z0-9_-]+\.(?:js|css)|locale-en\/(?:(?:meta|story)\/)?[a-zA-Z0-9_-]+\.json|game-captions-en\.json)$/
+const allowed = /^(?:index\.html|assets\/[a-zA-Z0-9_-]+\.(?:js|css)|locale-en\/(?:(?:meta|story)\/)?[a-zA-Z0-9_-]+\.json|(?:game-captions-en|asset-packs)\.json)$/
 
 function parse(bytes,key=publicKey) {
   const end = bytes.indexOf(10)

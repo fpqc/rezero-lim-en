@@ -84,13 +84,16 @@ def bundle(out):
                 for note in ['META-INF/NOTICE.txt','META-INF/LICENSE.txt']:
                     if note in archive.namelist():
                         z.writestr('assets/notices/'+library.stem+'/'+Path(note).name,archive.read(note))
-        for path in ['base.tsv','hd.tsv']:
-            z.write(ROOT/path,'assets/'+path)
+        # Keep the original full ZIP importable even when rebuilding with later movies.
+        import gzip
+        for kind in ('base','hd'):
+            z.writestr('assets/'+kind+'.tsv',gzip.decompress(Path('desktop/inventory',kind+'.tsv.gz').read_bytes()))
         z.write('desktop/hotfix.pem','assets/hotfix.pem')
         public=Path('viewer/public')
         for source,base in [(Path('viewer/dist'),Path('viewer/dist')),(public/'locale-en',public)]:
             for p in sorted(source.rglob('*')):
                 if p.is_file(): z.write(p,'assets/app/'+p.relative_to(base).as_posix())
+        z.write(public/'asset-packs.json','assets/app/asset-packs.json')
         z.write(public/'game-captions-en.json','assets/app/game-captions-en.json')
     run(TOOLS/'zipalign.exe','-f','4',apk,ROOT/'aligned.apk')
     sign(ROOT/'aligned.apk',out)

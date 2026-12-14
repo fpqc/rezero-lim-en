@@ -1,10 +1,10 @@
 const {app,BrowserWindow,Menu,dialog,ipcMain,protocol,session,screen,shell} = require('electron')
 const fs = require('node:fs')
 const path = require('node:path')
-const {install,installed,detect,convert} = require('./assets.cjs')
+const {install,installed,detect,convert,configure,needsUpdate} = require('./assets.cjs')
 const {handler} = require('./protocol.cjs')
 const {keys,parse,storage} = require('./saves.cjs')
-const title = 'Re:ZERO Lost in Memories English v1.04'
+const title = 'Re:ZERO Lost in Memories English v1.05'
 const home = 'lim://game/'
 const setup = home + 'setup/index.html'
 const resources = app.isPackaged ? process.resourcesPath : __dirname
@@ -20,7 +20,19 @@ const localInstall = process.platform==='win32' && app.isPackaged &&
 let dir, moving = false, launchedPack
 const bounds = path.join(profile,'window.json')
 const roots = {}
-let game, installer, operation
+let game, installer, operation, catalog, offered=false
+function updateAvailable() { return needsUpdate(roots.hd) }
+async function offerMovies() {
+  if (offered || !updateAvailable() || installer || !game) return
+  offered=true
+  const file=path.join(profile,'deferred-hd')
+  if (fs.existsSync(file) && fs.readFileSync(file,'utf8')===catalog.digest) return
+  const {response}=await dialog.showMessageBox(game,{buttons:['Update…','Later'],defaultId:1,cancelId:1,
+    message:'HD movie update available',
+    detail:catalog.id+' · '+(catalog.size/1e9).toFixed(2)+' GB. Keep playing with your installed movies or update now. You can also update later from Game → Update HD movie pack.'})
+  if (response===0 && game) openSetup()
+  else fs.writeFileSync(file,catalog.digest)
+}
 
 app.enableSandbox()
 app.setAppUserModelId('org.rezelos.story.desktop')
@@ -69,7 +81,7 @@ function openSetup(move=false) {
     }
     return installer.focus()
   }
-  if (!move && roots.hd && roots.base) return
+  if (!move && roots.hd && roots.base && !updateAvailable()) return
   moving = move
   installer = windowFor({width:600,height:760,minWidth:460,minHeight:560,
     parent:game || undefined,modal:!!game})
@@ -92,9 +104,13 @@ function trusted(event, win, url) {
   return win && event.sender === win.webContents && event.senderFrame === win.webContents.mainFrame &&
     event.senderFrame.url === url
 }
+ipcMain.on('hd-update',event=>{event.returnValue=!!trusted(event,game,home) && updateAvailable()})
 ipcMain.on('packs', event => { if (trusted(event,game,home)) openSetup() })
 ipcMain.on('home-ready',event=>{
-  if (trusted(event,game,home)) updates?.ready()
+  if (trusted(event,game,home)) {
+    updates?.ready()
+    offerMovies().catch(console.warn)
+  }
   if(trusted(event,game,home) && roots.base?.file && !operation) {
     launchedPack=roots.base
     menu()
@@ -108,7 +124,7 @@ ipcMain.handle('setup', async (event, action) => {
   if (action === 'cancel') return operation?.abort()
   if (operation) return
   const nearby = detect(path.dirname(app.getPath('exe')))
-  if (action === 'status') return {hd:!!roots.base, nearby:!!nearby,moving,directory:dir}
+  if (action === 'status') return {hd:!!roots.base,update:updateAvailable(),catalog, nearby:!!nearby,moving,directory:dir}
   if (action==='back' && moving) {
     if (game) installer.close()
     else openSetup()
@@ -256,7 +272,7 @@ function menu() {
     ...(process.platform === 'darwin' ? [{role:'appMenu'}] : []),
     fileMenu(),
     {label:'Game',submenu:[
-      {label:'HD movie pack…',enabled:!roots.hd,click:()=>openSetup()},
+      {label:updateAvailable()?'Update HD movie pack…':'HD movie pack…',enabled:!roots.hd || updateAvailable(),click:()=>openSetup()},
       {label:'Import saves…',click:()=>saves(true)},
       {label:'Export saves…',click:()=>saves(false)},
       {label:'Get browser export page…',click:async () => {
@@ -280,9 +296,13 @@ else {
     session.defaultSession.setPermissionRequestHandler((_wc,_permission,cb) => cb(false))
     session.defaultSession.setPermissionCheckHandler(() => false)
     dir = readLocation(profile,localInstall)
+    const overlay=updates?.start()
+    const data=overlay?.get('asset-packs.json')
+    try { catalog=configure(data ? JSON.parse(data) : undefined) }
+    catch(e) { console.warn('Ignoring invalid pack manifest',e.message); catalog=configure() }
     Object.assign(roots,installed(dir))
     if(roots.base?.file && !roots.base.loose) roots.base.loose=oldFiles(profile)
-    protocol.handle('lim',handler(web,roots,updates?.start()))
+    protocol.handle('lim',handler(web,roots,overlay))
     Menu.setApplicationMenu(null)
     start()
   }).catch(e=>{dialog.showErrorBox('Could not open game data',e.message);app.quit()})

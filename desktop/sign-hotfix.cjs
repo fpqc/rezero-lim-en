@@ -22,6 +22,7 @@ function build(revision,dist,assets,out,key,publicKey) {
   add(dist,'index.html')
   for (const name of fs.readdirSync(path.join(dist,'assets')).sort()) add(dist,'assets/'+name)
   add(assets,'game-captions-en.json')
+  add(assets,'asset-packs.json')
   for (const name of fs.readdirSync(path.join(assets,'locale-en'),{recursive:true}).sort()) {
     if (name.endsWith('.json')) add(assets,'locale-en/'+name.replaceAll('\\','/'))
   }
