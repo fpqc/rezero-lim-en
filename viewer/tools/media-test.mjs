@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { initMedia, playMedia, forgetMedia, fadeMedia, gameTime } from '../src/media.js';
+import { initMedia, playMedia, forgetMedia, fadeMedia, pauseMovieMusic, gameTime } from '../src/media.js';
 
 test('Android lifecycle holds media and timers until both notifications allow playback', async () => {
   globalThis.window = new EventTarget();
@@ -57,4 +57,22 @@ test('Android lifecycle holds media and timers until both notifications allow pl
   assert.equal(late.paused, false);
   assert.equal(movie.starts, 3);
   [late, effect, movie, fading].forEach(forgetMedia);
+
+  // A clip interrupts both current and fading BGM. Home/return must only
+  // restart the clip, leaving the stage to restore music once it ends.
+  const music = track(), previous = track();
+  await playMedia(previous, { music: true });
+  fadeMedia(previous);
+  const pendingMusic = playMedia(music, { music: true });
+  pauseMovieMusic();
+  await pendingMusic;
+  assert.ok(music.paused && previous.paused);
+  const clip = track();
+  await playMedia(clip);
+  activity(false);
+  activity(true);
+  assert.equal(clip.starts, 2);
+  assert.equal(music.starts, 1);
+  assert.equal(previous.starts, 1);
+  forgetMedia(clip);
 });

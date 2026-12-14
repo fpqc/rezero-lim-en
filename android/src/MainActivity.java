@@ -264,6 +264,14 @@ public final class MainActivity extends Activity {
         s.setAllowFileAccess(false);
         s.setAllowContentAccess(false);
         s.setMediaPlaybackRequiresUserGesture(false);
+        // Match the movie backdrop while WebView waits for the first frame.
+        web.setWebChromeClient(new WebChromeClient() {
+            @Override public Bitmap getDefaultVideoPoster() {
+                Bitmap poster=Bitmap.createBitmap(1,1,Bitmap.Config.ARGB_8888);
+                poster.eraseColor(Color.BLACK);
+                return poster;
+            }
+        });
         web.setWebViewClient(new GameClient(getAssets(),root));
         web.addJavascriptInterface(new Controls(),"RezelosMobile");
         container.addView(web);

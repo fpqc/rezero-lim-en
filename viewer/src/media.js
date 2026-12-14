@@ -18,14 +18,24 @@ function start(element, entry) {
   });
 }
 
-export function playMedia(element) {
+export function playMedia(element, { music = false } = {}) {
   if (!window.RezelosMobile) return element.play();
   forgetMedia(element);
   return new Promise((resolve, reject) => {
-    const entry = { attempt: 0, started: false, reject, resolve() { entry.started = true; resolve(); } };
+    const entry = { music, attempt: 0, started: false, reject, resolve() { entry.started = true; resolve(); } };
     active.set(element, entry);
     if (!suspended()) start(element, entry);
   });
+}
+
+// Include tracks still fading after stopBgm. Only the stage's current track
+// should return after the movie, even if the Activity resumes mid-clip.
+export function pauseMovieMusic() {
+  for (const [element, entry] of active) {
+    if (!entry.music) continue;
+    forgetMedia(element);
+    element.pause();
+  }
 }
 
 export function fadeMedia(element) {

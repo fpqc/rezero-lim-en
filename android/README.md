@@ -35,7 +35,10 @@ If HD is absent, open **Settings → Additional Options → HD movie pack**.
 Choose **Download HD movies** over Wi-Fi (1.60 GB, allow 1.8 GB free).
 Keep the app open. Interrupted HD downloads start over. You can also select
 the [HD ZIP](https://github.com/fpqc/rezero-lim-en/releases/download/hd-v1/ReZERO-LIM-HD-v1.zip) or the full ZIP locally. Original movies continue to work. The main game uses
-the portrait story frame, with native landscape rotation for Automatic movies.
+the portrait story frame. Movies default to **Portrait crop** on Android.
+Updates keep your saved **Video display** choice under **Settings → Additional Options**.
+Choose **Automatic** for native landscape rotation. Background music pauses
+during clips and resumes when they finish or you skip them.
 Backgrounding the app pauses music, voices, effects, movies and Auto mode. Return to the game to resume. Settings and saves are local. Install an update over the existing app to keep
 them. Uninstalling or clearing app data removes the installation and saves.
 

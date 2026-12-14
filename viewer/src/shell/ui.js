@@ -338,7 +338,7 @@ export const settings = {
   // progression locks (shell/progress.js): sections and choice options as in the game; chapters off (their condition was a
   // main-quest battle, which the viewer has none of)
   storyLocks: true, chapterLocks: false,
-  movieQuality: 'hd', movieSubtitles: 'episode', movieDisplay: 'auto',
+  movieQuality: 'hd', movieSubtitles: 'episode', movieDisplay: window.RezelosMobile ? 'crop' : 'auto',
 };
 try { Object.assign(settings, JSON.parse(localStorage.getItem(SETTINGS_KEY) || '{}')); } catch { /* private window */ }
 export function saveSettings() {

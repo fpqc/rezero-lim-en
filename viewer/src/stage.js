@@ -1,4 +1,4 @@
-import { playMedia, forgetMedia, fadeMedia, suspended } from './media.js';
+import { playMedia, forgetMedia, fadeMedia, pauseMovieMusic, suspended } from './media.js';
 // Scene layers below the UI: background, Live2D character card, anime movie.
 // Plus audio: looping BGM (loop points from the .awb) and voice with lip sync.
 import { showVideo } from './movie.js';
@@ -718,7 +718,8 @@ export class Stage {
   // geometry [size, top]: the clip square's displayed size and top edge in the
   // 814x1080 recording panel (match_movies.py), scaled by REC.
   playMovie(name, geometry, onEnd, game = []) {
-    this.stopMovie();
+    this.stopMovie(false);
+    if (window.RezelosMobile) pauseMovieMusic();
     if (this.playback) return showVideo(this, name, game, this.playback);
     const video = document.createElement('video');
     video.src = `/movie/${name}.webm`;
@@ -759,8 +760,12 @@ export class Stage {
     return () => v.play().catch(() => {});
   }
 
-  stopMovie() {
-    if (this.movie) { releaseMedia(this.movie); this.movie = null; }
+  stopMovie(resumeMusic = true) {
+    if (this.movie) {
+      releaseMedia(this.movie);
+      this.movie = null;
+      if (resumeMusic && window.RezelosMobile) this.resumeBgm();
+    }
     this.movieLayer.removeChildren();
   }
 
@@ -849,8 +854,8 @@ export class Stage {
   resumeBgm() {
     const a = this.bgm;
     // A pending Android blob load or loop callback can finish in the background.
-    if (suspended() || !a?.paused || !a.src) return;
-    playMedia(a).catch(error => {
+    if (suspended() || (window.RezelosMobile && this.movie) || !a?.paused || !a.src) return;
+    playMedia(a, { music: true }).catch(error => {
       if (this.bgm === a && error.name !== 'AbortError') console.warn('Music playback failed', error);
     });
   }
