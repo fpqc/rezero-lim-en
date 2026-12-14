@@ -4,7 +4,7 @@ on:
     inputs:
       target:
         type: choice
-        options: [all, ubuntu-24.04, macos-15, macos-15-intel]
+        options: [all, ubuntu-24.04, macos-15, macos-15-intel, macos-15-rosetta]
         default: all
       rebuild:
         description: Test a fresh package from this ref instead of the published binary
@@ -18,8 +18,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        runner: ${{ fromJSON(inputs.target == 'all' && '["ubuntu-24.04","macos-15","macos-15-intel"]' || format('["{0}"]', inputs.target)) }}
-    runs-on: ${{ matrix.runner }}
+        runner: ${{ fromJSON(inputs.target == 'all' && '["ubuntu-24.04","macos-15","macos-15-rosetta"]' || format('["{0}"]', inputs.target)) }}
+    runs-on: ${{ matrix.runner == 'macos-15-rosetta' && 'macos-15' || matrix.runner }}
     timeout-minutes: 30
     env:
       DEBUG: pw:browser
@@ -35,20 +35,26 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24.22.3
+          architecture: ${{ matrix.runner == 'macos-15' && 'arm64' || 'x64' }}
+      - name: Check target architecture
+        run: |
+          uname -m
+          node -p 'process.arch'
+          test "$(node -p process.arch)" = "${{ matrix.runner == 'macos-15' && 'arm64' || 'x64' }}"
       - run: npm ci --prefix viewer
       - name: Package current source for testing only
         if: inputs.rebuild
         run: |
           npm ci --prefix desktop
           npm run build --prefix viewer
-          npm run pack --prefix desktop
+          npm run pack --prefix desktop -- "--$(node -p process.arch)"
           if [[ "$RUNNER_OS" == Linux ]]; then
             echo "PACKAGE=$(echo .release/desktop/*.AppImage)" >> "$GITHUB_ENV"
           else
             echo "PACKAGE=$(echo .release/desktop/*.dmg)" >> "$GITHUB_ENV"
           fi
       - name: Prepare native extractor for Intel folder import
-        if: runner.os == 'macOS' && runner.arch == 'X64' && !inputs.rebuild
+        if: runner.os == 'macOS' && matrix.runner != 'macos-15' && !inputs.rebuild
         run: |
           npm ci --prefix desktop --ignore-scripts
           node desktop/prepare.cjs
@@ -56,14 +62,14 @@ jobs:
         if: ${{ !inputs.rebuild }}
         run: |
           df -h .
-          case "$RUNNER_OS-$RUNNER_ARCH" in
-            Linux-X64)
+          case "$RUNNER_OS-$(node -p process.arch)" in
+            Linux-x64)
               PACKAGE=ReZERO-LIM-v1.01-linux-x86_64.AppImage
               SHA256=a7e0fdc784242fd633efd50945473b57d063c899e47131dc69073654bda5f236 ;;
-            macOS-ARM64)
+            macOS-arm64)
               PACKAGE=ReZERO-LIM-v1.01-mac-arm64.dmg
               SHA256=07dc0b6f049b50aa0fd2e21bdb52392e2c40219ece518d3a0a164ae967aaca67 ;;
-            macOS-X64)
+            macOS-x64)
               PACKAGE=ReZERO-LIM-v1.01-mac-x64.dmg
               SHA256=69d33fd4fda0810e3c11178adf7ab4e54b976ae3c562a8e2a0398c1961139624 ;;
             *) exit 1 ;;

@@ -74,26 +74,26 @@ try {
     for (const src of ['/movie/adv_movie_01004a.webm','/movie-hd/adv_movie_01004a.mp4']) {
       if (src.includes('hd') && !fs.existsSync(path.join(profile,'packs/hd-v1'))) continue
       try {
-      const result = await page.evaluate(async src=>{
-        const res = await fetch(src,{headers:{Range:'bytes=20-39'}})
-        const video = document.createElement('video')
-        video.muted = true
-        document.body.append(video)
-        video.src = src
-        await Promise.race([video.play(),new Promise((_,reject)=>setTimeout(()=>reject(Error('play timeout')),12000))])
-        await new Promise((resolve,reject)=>{
-          video.onseeked=resolve
-          video.onerror=()=>reject(Error(video.error.message))
-          setTimeout(()=>reject(Error('seek timeout '+[src,video.currentTime,video.readyState,video.webkitDecodedFrameCount])),30000)
-          video.currentTime=video.duration/2
-        })
-        video.pause()
-        video.remove()
-        return [res.status,(await res.arrayBuffer()).byteLength,video.videoWidth,video.currentTime]
-      },src)
-      log(src,...result)
-      assert.deepEqual(result.slice(0,2),[206,20])
-      assert.ok(result[2]>0 && result[3]>0)
+        const result = await page.evaluate(async src=>{
+          const res = await fetch(src,{headers:{Range:'bytes=20-39'}})
+          const video = document.createElement('video')
+          video.muted = true
+          document.body.append(video)
+          video.src = src
+          await Promise.race([video.play(),new Promise((_,reject)=>setTimeout(()=>reject(Error('play timeout')),12000))])
+          await new Promise((resolve,reject)=>{
+            video.onseeked=resolve
+            video.onerror=()=>reject(Error(video.error.message))
+            setTimeout(()=>reject(Error('seek timeout '+[src,video.currentTime,video.readyState,video.webkitDecodedFrameCount])),30000)
+            video.currentTime=video.duration/2
+          })
+          video.pause()
+          video.remove()
+          return [res.status,(await res.arrayBuffer()).byteLength,video.videoWidth,video.currentTime]
+        },src)
+        log(src,...result)
+        assert.deepEqual(result.slice(0,2),[206,20])
+        assert.ok(result[2]>0 && result[3]>0)
       } catch (e) {
         failures.push(e)
         log(src,e.message)

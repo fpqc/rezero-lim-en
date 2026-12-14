@@ -4,17 +4,21 @@ An English localization and offline story viewer based on [Kumiko7/rezelos-port 
 
 ## Play v1.01
 
-Download the package for your device from [v1.01](https://github.com/fpqc/rezero-lim-en/releases/tag/v1.01). Desktop packages include the viewer, Electron and the archive extractor. You do not need a browser, server or separate tools to play.
+Download the package for your device from [v1.01](https://github.com/fpqc/rezero-lim-en/releases/tag/v1.01). Desktop packages include the viewer and Electron. You do not need a browser or a separate server to play.
 
 | Device | Package |
 | --- | --- |
 | Windows x64 | Run the EXE installer |
 | macOS on Apple Silicon | Open the arm64 DMG and drag the app into Applications |
-| macOS on Intel | Use the x64 DMG |
+| macOS on Intel | Use the x64 DMG with already extracted game files. See the workaround below. |
 | Linux x64 | Make the AppImage executable and run it on a system with AppImage support |
 | Android 9 or later | Install ReZERO-LIM-Archive.apk over your previous installation to keep saves |
 
 Windows builds are unsigned. Mac builds lack Developer ID signing and notarization. Your OS may warn or block launch. Check the SHA-256 checksums before installation.
+
+**Intel Mac v1.01** ships with an ARM-only extractor. Automatic setup and local archive extraction fail on Intel. Use **Copy from existing game folder** with an extracted PC game folder containing `viewer/public` or select `public` itself. For HD, import a folder containing the extracted `movie-hd` directory. Apple Silicon users can use automatic setup.
+
+**Linux** requires Chromium sandbox support. An AppImage can fail to launch on systems that restrict unprivileged user namespaces. Keep sandboxing enabled.
 
 Choose **Download original assets** on first launch. Allow 7.1 GB free for the 3.05 GB Japanese download and extraction. Already have the PC files? Choose **Copy from existing game folder** on desktop, or select [rezelos.7z.001](https://github.com/Kumiko7/rezelos-port/releases/download/v1.2/rezelos.7z.001) with [rezelos.7z.002](https://github.com/Kumiko7/rezelos-port/releases/download/v1.2/rezelos.7z.002) beside it. For the optional 1.60 GB [HD movies](https://github.com/fpqc/rezero-lim-en/releases/tag/hd-v1), use Settings → Additional Options → HD movie pack. Once installed, play offline.
 

@@ -57,3 +57,13 @@ node desktop/smoke.mjs ".release/desktop/win-unpacked/ReZERO Lost in Memories En
 ```
 
 For release QA test a full fresh download, local folders, Android full ZIP, interrupted setup, cold offline starts, language switching, real saves and route unlocks, Live2D, voice and movie audio, subtitles, both movie qualities, fullscreen and updates on each supported OS.
+
+## Play the published packages in Actions
+
+In Actions select **Desktop gameplay v1.01** and run on main. Choose all targets or one runner. By default each job downloads a published package and checks its pinned SHA-256. Select **rebuild** to package and test the chosen ref instead. Each job downloads about 4.65 GB of original assets and HD movies. The workflow keeps the game files on the temporary runner and uploads no artifacts. Update the filenames, hashes and tag together when changing releases.
+
+Playwright launches the packaged executable with a disposable profile, default graphics on Mac and SwiftShader on Linux. It clicks through the real download UI, acknowledges the HD completion dialog automatically and restarts the app. Check the job log for home and prologue audio peaks, WebM and MP4 seeks, the second prologue choice and English backlog, autosave reload and Electron fullscreen state.
+
+The published Intel DMG has an ARM64 extractor. Its job uses the native tool from the pinned dependency to prepare both folders outside the app, then exercises folder import. Rebuild mode tests automatic setup. Keep the native execution check in prepare.cjs and check the bundled tool architecture after signing. On Ubuntu the test uses the bundled sandbox helper when the runner denies user namespaces.
+
+These tests use a copy from the mounted DMG on macOS and the extracted AppImage under Xvfb on Linux. They do not cover Finder quarantine and Gatekeeper, FUSE mounting, hardware graphics or speaker output. Test those on physical desktops before claiming native integration coverage.
