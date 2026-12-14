@@ -5,13 +5,13 @@ APK includes the engine, English text and supplemental captions. Japanese
 runtime data and optional HD media stay outside the APK. No PC server, ADB
 connection, sign-in or shared storage permission is needed to play.
 
-## Automatic fixes in v1.05
+## Automatic fixes in v1.06
 
-**HD movie updates.** Install v1.05 over your current app once. If you have older HD movies, choose **Update** at home or **Later** to keep playing. To update later, open **Settings → Additional Options → Update HD movies**. Desktop also has **Game → Update HD movie pack**. The current movies stay installed until the replacement passes verification. Future movie updates use the signed feed and require your choice before downloading.
+**HD movie updates.** If you have older HD movies, choose **Update** at home or **Later** to keep playing. To update later, open **Settings → Additional Options → Update HD movies**. Desktop also has **Game → Update HD movie pack**. The current movies stay installed until the replacement passes verification. Future movie updates use the signed feed and require your choice before downloading.
 
-Install v1.05 once to enable automatic fixes. After the home screen appears, the app checks GitHub for a signed list of viewer and English files. It downloads only changed files. The check sends no saves or game progress. GitHub receives a normal web request, including your IP address.
+After the home screen appears, the app checks GitHub for a signed list of viewer and English files. It downloads only changed files. The check sends no saves or game progress. GitHub receives a normal web request, including your IP address.
 
-Keep playing while the download finishes. Fully exit and reopen the app to use the fix. If the new viewer fails to reach home, close and reopen once more to restore the previous viewer. Offline play still works. The displayed version stays at v1.05 for these fixes. Native changes still require a new installer.
+When a signed update is ready, choose **Restart to apply** to reload the game and return to the home screen without closing the app. Choose **Wait until later** to keep playing and apply the update next time you open the app. If the new viewer fails to reach home, close and reopen once more to restore the previous viewer. Offline play still works. The displayed version stays at v1.06 for these fixes. Native changes still require a new installer.
 
 ## First launch
 

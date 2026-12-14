@@ -17,7 +17,7 @@ import org.json.*;
 
 /** Signed, immutable viewer snapshots. No update request runs on the UI thread. */
 final class Hotfix {
-    private static final String CHANNEL="hotfix-v105";
+    private static final String CHANNEL="hotfix-v106";
     private static final String FEED="https://raw.githubusercontent.com/fpqc/rezero-lim-en/refs/heads/"+CHANNEL+"/";
     private static final int LIMIT=8*1024*1024;
     private static final java.util.concurrent.ExecutorService WORK=Executors.newSingleThreadExecutor();
@@ -165,7 +165,7 @@ final class Hotfix {
         return overlay.get(name);
     }
 
-    synchronized void ready() {
+    synchronized void ready(Runnable onUpdate) {
         if(checked || !started) return;
         checked=true;
         WORK.execute(()->{
@@ -181,8 +181,17 @@ final class Hotfix {
                 byte[] bytes=download("manifest.bin",65536);
                 Manifest m=new Manifest(bytes);
                 if(m.revision<high || (m.revision==high && !repair)) return;
+                // Skip the prompt when the installed viewer already matches.
+                Map<String,byte[]> remaining=new HashMap<>(overlay);
+                boolean changed=false;
                 for(Entry e:m.files){
-                    try {local(e);continue;} catch(IOException missing){}
+                    byte[] current=remaining.remove(e.name);
+                    try {
+                        byte[] cached=local(e);
+                        if(current==null ? cached!=null : !e.valid(current)) changed=true;
+                        continue;
+                    } catch(IOException missing){}
+                    changed=true;
                     byte[] compressed=download(e.sha+".gz",LIMIT+65536);
                     byte[] data=read(new GZIPInputStream(new ByteArrayInputStream(compressed)),e.size);
                     if(!e.valid(data)) throw new IOException("Corrupt download");
@@ -190,6 +199,7 @@ final class Hotfix {
                 }
                 if(m.revision>high) save("pending",bytes);
                 Log.i("Rezelos",CHANNEL+" staged "+m.revision);
+                if(changed || !remaining.isEmpty()) onUpdate.run();
             } catch(Exception e){Log.i("Rezelos","Hotfix check skipped: "+e);}
         });
     }

@@ -14,7 +14,7 @@ final class GameClient extends WebViewClient {
     static final String HOME=ORIGIN+"/?portrait=1";
     private final AssetManager assets;
     private final File root;
-    final Hotfix updates;
+    volatile Hotfix updates;
     private volatile ZipFile pack;
     private boolean checked;
     private final boolean packedAtLaunch;
@@ -45,7 +45,6 @@ final class GameClient extends WebViewClient {
     GameClient(AssetManager assets, File root) {
         this.assets=assets;
         this.root=root;
-        updates=new Hotfix(assets,root);
         packedAtLaunch=new File(root,Pack.NAME).isFile();
     }
 

@@ -40,14 +40,14 @@ test('only changed bytes, next launch, offline promotion, rollback and replay pr
   const {publish,start,requests,web,out} = fixture(t)
   publish(1)
   const initial = start()
-  await initial.ready()
-  await initial.ready()
+  assert.equal(await initial.ready(),true)
+  assert.equal(await initial.ready(),undefined)
   assert.equal(initial.overlay.size,0)
   assert.deepEqual(requests,['manifest.bin',hash('page 1')+'.gz'])
   const trial = start(async()=>{throw Error('offline')})
   const response = await handler(web,{},trial.overlay)(new Request('lim://game/'))
   assert.equal(await response.text(),'page 1')
-  await trial.ready()
+  assert.equal(await trial.ready(),undefined)
   publish(2)
   const active = start()
   assert.equal(active.page,'page 1')
@@ -67,6 +67,17 @@ test('only changed bytes, next launch, offline promotion, rollback and replay pr
   assert.ok(fs.existsSync(path.join(out,'manifest.bin')))
 })
 
+test('restart prompt skips bundled and unchanged snapshots, including a fresh install',async t=>{
+  const {publish,start,web}=fixture(t)
+  publish(1)
+  fs.writeFileSync(path.join(web,'index.html'),'page 1')
+  assert.equal(await start().ready(),false)
+  assert.equal(await start().ready(),undefined)
+  publish(2)
+  assert.equal(await start().ready(),true)
+  assert.equal(await start().ready(),undefined)
+})
+
 test('tampering, partial downloads and damaged local cache never reach the viewer',async t=>{
   const {publish,start,request,dir} = fixture(t)
   publish(1)
@@ -75,7 +86,7 @@ test('tampering, partial downloads and damaged local cache never reach the viewe
   bad[bad.length-3] ^= 1
   assert.throws(()=>parse(bad,publicKey),/signature/)
   for (const blob of [Buffer.from('incomplete'),gzipSync('page 2'),gzipSync('too much data')]) {
-    await start(async name=>name==='manifest.bin'?original:blob).ready()
+    assert.equal(await start(async name=>name==='manifest.bin'?original:blob).ready(),undefined)
     assert.equal(start().overlay.size,0)
   }
   await start().ready()

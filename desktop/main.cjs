@@ -4,7 +4,7 @@ const path = require('node:path')
 const {install,installed,detect,convert,configure,needsUpdate} = require('./assets.cjs')
 const {handler} = require('./protocol.cjs')
 const {keys,parse,storage} = require('./saves.cjs')
-const title = 'Re:ZERO Lost in Memories English v1.05'
+const title = 'Re:ZERO Lost in Memories English v1.06'
 const home = 'lim://game/'
 const setup = home + 'setup/index.html'
 const resources = app.isPackaged ? process.resourcesPath : __dirname
@@ -12,7 +12,16 @@ const web = app.isPackaged ? path.join(__dirname,'web') : path.join(__dirname,'.
 const binary = path.join(app.isPackaged ? resources : path.join(__dirname,'generated'),
   'tools',process.platform === 'win32' ? '7z.exe' : '7zz')
 const profile = app.getPath('userData')
-const updates = app.isPackaged ? require('./hotfix.cjs').create(profile,web) : null
+let updates, serve
+function loadViewer() {
+  updates = app.isPackaged ? require('./hotfix.cjs').create(profile,web) : null
+  const overlay=updates?.start()
+  const data=overlay?.get('asset-packs.json')
+  try { catalog=configure(data ? JSON.parse(data) : undefined) }
+  catch(e) { console.warn('Ignoring invalid pack manifest',e.message); catalog=configure() }
+  // The protocol handler also pins the inline script hash for this snapshot.
+  serve=handler(web,roots,overlay)
+}
 const {readLocation,remember,destination,moveData,reclaim,oldFiles,finishConversion} = require('./storage.cjs')
 const application = path.dirname(app.getPath('exe'))
 const localInstall = process.platform==='win32' && app.isPackaged &&
@@ -22,6 +31,24 @@ const bounds = path.join(profile,'window.json')
 const roots = {}
 let game, installer, operation, catalog, offered=false
 function updateAvailable() { return needsUpdate(roots.hd) }
+async function offerRestart() {
+  if (!game || game.isDestroyed()) return
+  if (installer) {
+    installer.once('closed',()=>offerRestart().catch(console.warn))
+    return
+  }
+  const {response}=await dialog.showMessageBox(game,{
+    message:'Game updated.',
+    detail:'Restart the game to return to the home screen and apply the update. If you wait, it will apply next time you open the app.',
+    buttons:['Restart to apply','Wait until later'],defaultId:1,cancelId:1
+  })
+  if (response!==0 || !game || installer || operation) return
+  const oldDigest=catalog.digest
+  loadViewer()
+  if (catalog.digest!==oldDigest) offered=false
+  menu()
+  game.webContents.reloadIgnoringCache()
+}
 async function offerMovies() {
   if (offered || !updateAvailable() || installer || !game) return
   offered=true
@@ -108,8 +135,9 @@ ipcMain.on('hd-update',event=>{event.returnValue=!!trusted(event,game,home) && u
 ipcMain.on('packs', event => { if (trusted(event,game,home)) openSetup() })
 ipcMain.on('home-ready',event=>{
   if (trusted(event,game,home)) {
-    updates?.ready()
-    offerMovies().catch(console.warn)
+    // Download in parallel, but keep the two native prompts separate.
+    Promise.all([updates?.ready(),offerMovies().catch(console.warn)])
+      .then(([changed])=>changed && offerRestart()).catch(console.warn)
   }
   if(trusted(event,game,home) && roots.base?.file && !operation) {
     launchedPack=roots.base
@@ -296,13 +324,10 @@ else {
     session.defaultSession.setPermissionRequestHandler((_wc,_permission,cb) => cb(false))
     session.defaultSession.setPermissionCheckHandler(() => false)
     dir = readLocation(profile,localInstall)
-    const overlay=updates?.start()
-    const data=overlay?.get('asset-packs.json')
-    try { catalog=configure(data ? JSON.parse(data) : undefined) }
-    catch(e) { console.warn('Ignoring invalid pack manifest',e.message); catalog=configure() }
+    loadViewer()
     Object.assign(roots,installed(dir))
     if(roots.base?.file && !roots.base.loose) roots.base.loose=oldFiles(profile)
-    protocol.handle('lim',handler(web,roots,overlay))
+    protocol.handle('lim',request=>serve(request))
     Menu.setApplicationMenu(null)
     start()
   }).catch(e=>{dialog.showErrorBox('Could not open game data',e.message);app.quit()})

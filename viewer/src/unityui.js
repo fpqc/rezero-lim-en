@@ -32,7 +32,16 @@ async function loadFont(name) {
       return PIXI.Texture.from(img);
     })(),
   ]);
-  PIXI.BitmapFont.install(xml, tex, true);
+  const font = PIXI.BitmapFont.install(xml, tex, true);
+  // The Japanese atlases center … vertically. Match the period's bottom
+  // edge in English, keeping the original advance and single reveal step.
+  if (english) {
+    const period = font.chars[46];
+    const ellipsis = font.chars[0x2026];
+    if (period && ellipsis) {
+      ellipsis.yOffset = period.yOffset + period.texture.height - ellipsis.texture.height;
+    }
+  }
 }
 
 export async function loadUI() {

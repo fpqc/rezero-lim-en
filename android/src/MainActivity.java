@@ -21,6 +21,22 @@ import java.util.concurrent.Executors;
 public final class MainActivity extends Activity {
     private volatile AssetCatalog catalog;
     private boolean offered;
+    private boolean restartPending;
+    private void offerRestart(){
+        if(!restartPending || !resumed || abandoned || isFinishing() ||
+            busy || panel!=null || !hasWindowFocus()) return;
+        restartPending=false;
+        new AlertDialog.Builder(this).setTitle("Game updated.")
+            .setMessage("Restart the game to return to the home screen and apply the update. If you wait, it will apply next time you open the app.")
+            .setPositiveButton("Restart to apply",(d,w)->{
+                if(abandoned || isFinishing() || busy || panel!=null) return;
+                String oldDigest=catalog.sha;
+                loadViewer();
+                if(!catalog.sha.equals(oldDigest)) offered=false;
+                web.reload();
+            })
+            .setNegativeButton("Wait until later",null).show();
+    }
     private boolean updateAvailable(){return Installer.hd(root) && !catalog.current(root);}
     private void offerMovies(){
         if(offered || !updateAvailable() || panel!=null || isFinishing()) return;
@@ -71,7 +87,7 @@ public final class MainActivity extends Activity {
     }
     @Override public void onWindowFocusChanged(boolean focus) {
         super.onWindowFocusChanged(focus);
-        if (focus) immersive();
+        if (focus) {immersive();offerRestart();}
     }
     private int dp(int value) {return Math.round(getResources().getDisplayMetrics().density*value);}
     private void add(View child,int height,int margin) {
@@ -294,7 +310,10 @@ public final class MainActivity extends Activity {
             runOnUiThread(()->{
                 if(client==null || abandoned) return;
                 if(client.packed()) launchedFromPack=true;
-                client.updates.ready();
+                client.updates.ready(()->runOnUiThread(()->{
+                    restartPending=true;
+                    offerRestart();
+                }));
                 offerMovies();
             });
         }
@@ -308,6 +327,7 @@ public final class MainActivity extends Activity {
         if (panel!=null) {container.removeView(panel);panel=null;}
         if (web!=null) {
             if(Installer.hd(root)) web.evaluateJavascript("window.dispatchEvent(new Event('moviesinstalled'))",null);
+            offerRestart();
             return;
         }
         web=new WebView(this);
@@ -327,15 +347,23 @@ public final class MainActivity extends Activity {
             }
         });
         client=new GameClient(getAssets(),root);
-        byte[] updated=client.updates.get("asset-packs.json");
-        if(updated!=null) {
-            try { catalog=new AssetCatalog(updated); }
-            catch(Exception e) { Log.w("Rezelos","Ignoring invalid pack manifest",e); }
-        }
+        loadViewer();
         web.setWebViewClient(client);
         web.addJavascriptInterface(new Controls(),"RezelosMobile");
         container.addView(web);
         web.loadUrl(GameClient.HOME);
+    }
+
+    private void loadViewer(){
+        // Keep the open pack and WebView, but reselect the signed files before navigation.
+        Hotfix next=new Hotfix(getAssets(),root);
+        byte[] updated=next.get("asset-packs.json");
+        catalog=AssetCatalog.bundled(getAssets());
+        if(updated!=null) {
+            try { catalog=new AssetCatalog(updated); }
+            catch(Exception e) { Log.w("Rezelos","Ignoring invalid pack manifest",e); }
+        }
+        client.updates=next;
     }
 
     @Override public void onBackPressed() {
@@ -356,6 +384,7 @@ public final class MainActivity extends Activity {
         super.onResume();
         resumed=true;
         if(web!=null) {web.onResume();notifyActivityState();}
+        offerRestart();
     }
     @Override protected void onDestroy() {
         abandoned=true;

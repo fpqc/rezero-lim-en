@@ -4,31 +4,35 @@ An English localization and offline story viewer based on [Kumiko7/rezelos-port 
 
 ## Downloads
 
-[Download v1.05](https://github.com/fpqc/rezero-lim-en/releases/tag/v1.05) for desktop and Android. Install over the previous version to keep your saves. Desktop packages include Electron and run without a separate browser or server.
+[Download v1.06](https://github.com/fpqc/rezero-lim-en/releases/tag/v1.06) for desktop and Android. Install over the previous version to keep your saves. Desktop packages include Electron and run without a separate browser or server.
 
 | Device | Download |
 | --- | --- |
-| Windows x64 | [Windows installer](https://github.com/fpqc/rezero-lim-en/releases/download/v1.05/ReZERO-LIM-v1.05-win-x64.exe) |
-| macOS on Apple Silicon | [arm64 DMG](https://github.com/fpqc/rezero-lim-en/releases/download/v1.05/ReZERO-LIM-v1.05-mac-arm64.dmg) |
-| macOS on Intel | [x64 DMG](https://github.com/fpqc/rezero-lim-en/releases/download/v1.05/ReZERO-LIM-v1.05-mac-x64.dmg) |
-| Linux x86_64 | [AppImage](https://github.com/fpqc/rezero-lim-en/releases/download/v1.05/ReZERO-LIM-v1.05-linux-x86_64.AppImage) |
-| Android 9 or later | [Android APK](https://github.com/fpqc/rezero-lim-en/releases/download/v1.05/ReZERO-LIM-Archive.apk) |
+| Windows x64 | [Windows installer](https://github.com/fpqc/rezero-lim-en/releases/download/v1.06/ReZERO-LIM-v1.06-win-x64.exe) |
+| macOS on Apple Silicon | [arm64 DMG](https://github.com/fpqc/rezero-lim-en/releases/download/v1.06/ReZERO-LIM-v1.06-mac-arm64.dmg) |
+| macOS on Intel | [x64 DMG](https://github.com/fpqc/rezero-lim-en/releases/download/v1.06/ReZERO-LIM-v1.06-mac-x64.dmg) |
+| Linux x86_64 | [AppImage](https://github.com/fpqc/rezero-lim-en/releases/download/v1.06/ReZERO-LIM-v1.06-linux-x86_64.AppImage) |
+| Android 9 or later | [Android APK](https://github.com/fpqc/rezero-lim-en/releases/download/v1.06/ReZERO-LIM-Archive.apk) |
 
 Run the installer on Windows. On macOS drag the app into Applications. On Linux make the AppImage executable. On Android install the APK without uninstalling the previous app.
 
-Windows builds are unsigned. Mac builds lack Developer ID signing and notarization. Check the SHA-256 checksums before installation. The Intel DMG includes the native x64 extractor. Neither v1.05 Mac build was play-tested. Please [report Mac issues](https://github.com/fpqc/rezero-lim-en/issues) with your Mac model and macOS version.
+Windows builds are unsigned. Mac builds lack Developer ID signing and notarization. Check the SHA-256 checksums before installation. The Intel DMG includes the native x64 extractor. Neither v1.06 Mac build was play-tested. Please [report Mac issues](https://github.com/fpqc/rezero-lim-en/issues) with your Mac model and macOS version.
 
 **Linux** requires Chromium sandbox support. An AppImage can fail to launch on systems that restrict unprivileged user namespaces. Keep sandboxing enabled.
 
 Choose **Download original assets** on first launch. Allow 7.1 GB free for the 3.05 GB Japanese download and extraction. Already have the PC files? Choose **Copy from existing game folder** on desktop, or select [rezelos.7z.001](https://github.com/Kumiko7/rezelos-port/releases/download/v1.2/rezelos.7z.001) with [rezelos.7z.002](https://github.com/Kumiko7/rezelos-port/releases/download/v1.2/rezelos.7z.002) beside it. For the optional 1.56 GB [HD movies](https://github.com/fpqc/rezero-lim-en/releases/tag/hd-v2), use Settings → Additional Options → HD movie pack. Once installed, play offline.
 
-### New in v1.05
+### New in v1.06
 
-**HD movie updates.** Install v1.05 over your current app once. If you have older HD movies, choose **Update** at home or **Later** to keep playing. To update later, open **Settings → Additional Options → Update HD movies**. Desktop also has **Game → Update HD movie pack**. The current movies stay installed until the replacement passes verification. Future movie updates use the signed feed and require your choice before downloading.
+When a signed update is ready, choose **Restart to apply** to reload the game and return to the home screen without closing the app. Choose **Wait until later** to keep playing and apply the update next time you open the app.
 
-[HD v2](https://github.com/fpqc/rezero-lim-en/releases/tag/hd-v2) corrects scene boundaries and subtitle timing. The optional download is 1.56 GB. Older apps continue to use HD v1.
+English ellipses now line up with periods in all three game fonts. Japanese punctuation is unchanged.
 
-The app checks GitHub for signed viewer, English and pack updates after reaching home. Fully exit and reopen to apply a downloaded manifest. Offline play still works. No saves or progress are sent. GitHub receives a normal web request including your IP address. Native code changes still require an installer.
+**HD movie updates.** If you have older HD movies, choose **Update** at home or **Later** to keep playing. To update later, open **Settings → Additional Options → Update HD movies**. Desktop also has **Game → Update HD movie pack**. The current movies stay installed until the replacement passes verification. Future movie updates use the signed feed and require your choice before downloading.
+
+[HD v2](https://github.com/fpqc/rezero-lim-en/releases/tag/hd-v2) corrects scene boundaries and subtitle timing. The optional download is 1.56 GB. Versions before v1.05 use HD v1.
+
+The app checks GitHub for signed viewer, English and pack updates after reaching home. Offline play still works. No saves or progress are sent. GitHub receives a normal web request including your IP address. Native code changes still require an installer.
 
 ### Game data and updates
 
