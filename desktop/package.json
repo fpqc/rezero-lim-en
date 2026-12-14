@@ -14,7 +14,7 @@
   "scripts": {
     "prepareApp": "node prepare.cjs",
     "start": "node prepare.cjs && electron .",
-    "test": "node --test test.cjs",
+    "test": "node --test test.cjs storage.test.cjs",
     "pack": "node prepare.cjs && electron-builder --config builder.yml --publish never"
   }
 }

@@ -4,7 +4,17 @@ const cancel = find('#cancel')
 cancel.onclick = () => window.setup.request('cancel')
 const statusLine = find('[role=status]')
 const bar = find('progress')
-window.setup.request('status').then(({hd,nearby}) => {
+window.setup.request('status').then(({hd,nearby,moving,directory}) => {
+  find('#location').textContent = 'Game data · '+directory
+  if (moving) {
+    find('h1').textContent = 'Move Game Data'
+    find('#details').textContent = 'Choose the parent folder for ReZERO LIM Data. Allow room for a second copy of your installed packs during verification.'
+    find('#hint').textContent = 'The new location will also be used for future downloads. Your saves and settings stay where they are.'
+    buttons.forEach(b=>b.hidden = !['move','back'].includes(b.dataset.action))
+    find('[data-action=move]').classList.add('primary')
+    find('[data-action=download]').classList.remove('primary')
+    return
+  }
   find('[data-action=nearby]').hidden = !nearby
   if (!hd) return
   find('h1').textContent = 'HD movie pack'
@@ -21,7 +31,7 @@ for (const button of buttons) button.onclick = async () => {
   cancel.hidden = false
   bar.hidden = false
   bar.removeAttribute('value')
-  statusLine.textContent = 'Preparing installation…'
+  statusLine.textContent = button.dataset.action==='move' ? 'Preparing move…' : 'Preparing installation…'
   try {
     const result = await window.setup.request(button.dataset.action)
     statusLine.textContent = result?.error || ''

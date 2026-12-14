@@ -15,3 +15,4 @@ button:disabled { opacity:.55; cursor:wait }
 #hint { font-size:14px; margin:5px 0 14px; color:#cdc1df }
 progress { width:100%; accent-color:#f9e5b1 }
 [role=status] { color:#ffe3ad; font-size:14px; overflow-wrap:anywhere; min-height:42px }
+#location { font-size:13px; overflow-wrap:anywhere; margin:8px 0 16px; color:#f9e5b1 }

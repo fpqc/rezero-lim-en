@@ -8,6 +8,7 @@ files:
   - main.cjs
   - preload.cjs
   - assets.cjs
+  - storage.cjs
   - protocol.cjs
   - saves.cjs
   - inventory/**
@@ -26,6 +27,7 @@ extraResources:
 win:
   target: nsis
 nsis:
+  include: installer.nsh
   oneClick: false
   allowToChangeInstallationDirectory: true
   deleteAppDataOnUninstall: false

@@ -12,9 +12,13 @@ const web = app.isPackaged ? path.join(__dirname,'web') : path.join(__dirname,'.
 const binary = path.join(app.isPackaged ? resources : path.join(__dirname,'generated'),
   'tools',process.platform === 'win32' ? '7z.exe' : '7zz')
 const profile = app.getPath('userData')
-const dir = path.join(profile,'packs')
+const {readLocation,remember,destination,moveData} = require('./storage.cjs')
+const application = path.dirname(app.getPath('exe'))
+const localInstall = process.platform==='win32' && app.isPackaged &&
+  fs.existsSync(path.join(resources,'local-packs')) ? application : null
+let dir, moving = false
 const bounds = path.join(profile,'window.json')
-const roots = installed(dir)
+const roots = {}
 let game, installer, operation
 
 app.enableSandbox()
@@ -42,7 +46,12 @@ function openGame() {
   game = windowFor({width:Math.min(state.width || 1100,width),height:Math.min(state.height || 860,height),
     minWidth:420,minHeight:480})
   if (state.maximized) game.maximize()
-  game.on('close', () => {
+  game.on('close', event => {
+    if (operation) {
+      event.preventDefault()
+      installer.focus()
+      return
+    }
     const {width,height} = game.getNormalBounds()
     fs.writeFileSync(bounds,JSON.stringify({width,height,maximized:game.isMaximized()}))
   })
@@ -51,19 +60,27 @@ function openGame() {
   menu()
 }
 
-function openSetup() {
-  if (installer) return installer.focus()
-  if (roots.hd && roots.base) return
-  installer = windowFor({width:580,height:680,minWidth:460,minHeight:560,
+function openSetup(move=false) {
+  if (installer) {
+    if (!operation && moving!==move) {
+      moving = move
+      installer.reload()
+    }
+    return installer.focus()
+  }
+  if (!move && roots.hd && roots.base) return
+  moving = move
+  installer = windowFor({width:600,height:760,minWidth:460,minHeight:560,
     parent:game || undefined,modal:!!game})
-  installer.removeMenu()
+  if (game) installer.removeMenu()
+  else Menu.setApplicationMenu(Menu.buildFromTemplate([fileMenu()]))
   installer.on('close', e => {
     if (operation) {
       e.preventDefault()
       operation.abort()
     }
   })
-  installer.on('closed', () => { installer = null })
+  installer.on('closed', () => { installer = null; moving = false })
   installer.loadURL(setup)
 }
 function start() {
@@ -83,8 +100,13 @@ ipcMain.handle('setup', async (event, action) => {
   if (action === 'cancel') return operation?.abort()
   if (operation) return
   const nearby = detect(path.dirname(app.getPath('exe')))
-  if (action === 'status') return {hd:!!roots.base, nearby:!!nearby}
-  if (!['download','folder','archive','nearby'].includes(action)) return
+  if (action === 'status') return {hd:!!roots.base, nearby:!!nearby,moving,directory:dir}
+  if (action==='back' && moving) {
+    if (game) installer.close()
+    else openSetup()
+    return
+  }
+  if (moving ? action!=='move' : !['download','folder','archive','nearby'].includes(action)) return
   operation = new AbortController()
   let last = 0
   const report = (label,pct) => {
@@ -94,6 +116,26 @@ ipcMain.handle('setup', async (event, action) => {
     installer.webContents.send('progress',label,pct)
   }
   try {
+    if (moving) {
+      const choice = await dialog.showOpenDialog(installer,{
+        title:'Choose a parent folder for game data',properties:['openDirectory','createDirectory']
+      })
+      if (choice.canceled) return {}
+      const target = await destination(dir,choice.filePaths[0],application)
+      const result = await dialog.showMessageBox(installer,{
+        buttons:['Cancel','Move Game Data'],defaultId:0,cancelId:0,
+        message:'Move game data and future downloads?',
+        detail:'From '+dir+'\nTo '+target+'\n\nFiles will be verified before the originals are removed. Saves and settings stay in your profile.'
+      })
+      if (result.response!==1) return {}
+      const warning = await moveData({profile,current:dir,target,signal:operation.signal,report,
+        activate:next=>{dir=target; Object.assign(roots,next)}})
+      await dialog.showMessageBox(installer,{message:'Game data location updated',detail:dir+(warning?'\n'+warning:'')})
+      operation = null
+      if (game) installer.close()
+      else openSetup()
+      return {}
+    }
     let source
     if (action === 'nearby') {
       if (!nearby) throw Error('Game folder no longer available.')
@@ -109,6 +151,7 @@ ipcMain.handle('setup', async (event, action) => {
       source = result.filePaths[0]
     }
     const kind = source ? action : roots.base ? 'hd' : 'base'
+    await remember(profile,dir)
     Object.assign(roots,await install(dir,binary,kind,source,report,operation.signal))
     operation = null
     if (game) {
@@ -117,7 +160,7 @@ ipcMain.handle('setup', async (event, action) => {
     } else openGame()
     installer.close()
   } catch (e) {
-    return {error:operation?.signal.aborted ? 'Installation cancelled. Retry to resume downloads.' : e.message}
+    return {error:operation?.signal.aborted ? (moving?'Move cancelled. Original files kept.':'Installation cancelled. Retry to resume downloads.') : e.message}
   }
   finally {
     operation = null
@@ -150,20 +193,29 @@ async function saves(importing) {
   } catch (e) { dialog.showErrorBox('Save transfer failed', e.message) }
 }
 
+function fileMenu() {
+  return {label:'File',submenu:[
+    {label:'Move Game Data…',click:()=>openSetup(true)},
+    {label:'Show Game Data',click:()=>shell.openPath(dir).then(error=>{
+      if (error) dialog.showMessageBox(installer || game,{message:'Game data folder',detail:dir})
+    })},
+    {label:'Show Saves and Settings',click:()=>shell.openPath(profile)},
+    {type:'separator'},{role:'quit'}
+  ]}
+}
 function menu() {
   Menu.setApplicationMenu(Menu.buildFromTemplate([
     ...(process.platform === 'darwin' ? [{role:'appMenu'}] : []),
+    fileMenu(),
     {label:'Game',submenu:[
-      {label:'HD movie pack…',enabled:!roots.hd,click:openSetup},
+      {label:'HD movie pack…',enabled:!roots.hd,click:()=>openSetup()},
       {label:'Import saves…',click:()=>saves(true)},
       {label:'Export saves…',click:()=>saves(false)},
       {label:'Get browser export page…',click:async () => {
         const out = await dialog.showSaveDialog(game,{defaultPath:'export-saves.html',
           title:'Save in your old game’s viewer/dist folder, then visit /export-saves.html there'})
         if (!out.canceled) fs.copyFileSync(path.join(resources,'export-saves.html'),out.filePath)
-      }},
-      {label:'Show game data',click:()=>shell.openPath(profile)},
-      {type:'separator'},{role:'quit'}
+      }}
     ]},
     {label:'Window',submenu:[{role:'togglefullscreen',accelerator:'F11'},{role:'minimize'},{role:'close'}]}
   ]))
@@ -179,8 +231,10 @@ else {
   app.whenReady().then(() => {
     session.defaultSession.setPermissionRequestHandler((_wc,_permission,cb) => cb(false))
     session.defaultSession.setPermissionCheckHandler(() => false)
+    dir = readLocation(profile,localInstall)
+    Object.assign(roots,installed(dir))
     protocol.handle('lim',handler(web,roots))
     Menu.setApplicationMenu(null)
     start()
-  })
+  }).catch(e=>{dialog.showErrorBox('Could not open game data',e.message);app.quit()})
 }

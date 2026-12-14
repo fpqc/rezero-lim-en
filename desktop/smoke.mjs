@@ -6,7 +6,9 @@ const log = (...args) => fs.writeSync(2,new Date().toISOString()+' '+args.join('
 const exe = process.argv[2]
 const profile = path.resolve('.release',process.argv[3] || 'desktop-test')
 assert.ok(profile.startsWith(path.resolve('.release') + path.sep))
-const clean = !fs.existsSync(path.join(profile,'packs/japanese-v1.2/data/index.json'))
+const data = process.env.TEST_PACKS || path.join(profile,'packs')
+const clean = !fs.existsSync(path.join(data,'japanese-v1.2/data/index.json'))
+if (process.env.TEST_PACKS) assert.ok(!clean,'Expected installed game data at '+data)
 async function tap(page,name) {
   await page.waitForFunction(key=>window.viewer.app.stage.getChildByName(key,true)?.worldVisible,name)
   await page.waitForTimeout(500)
@@ -86,7 +88,7 @@ try {
     await music(page,'bgm_sim_home')
     const failures = []
     for (const src of ['/movie/adv_movie_01004a.webm','/movie-hd/adv_movie_01004a.mp4']) {
-      if (src.includes('hd') && !fs.existsSync(path.join(profile,'packs/hd-v1'))) continue
+      if (src.includes('hd') && !fs.existsSync(path.join(data,'hd-v1'))) continue
       try {
         const result = await page.evaluate(async src=>{
           const res = await fetch(src,{headers:{Range:'bytes=20-39'}})

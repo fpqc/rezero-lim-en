@@ -88,6 +88,11 @@ async function download(page,heading,kind) {
 try {
   assert.ok(await app.evaluate(({app})=>app.isPackaged))
   const setup = await app.firstWindow({timeout:180000})
+  const data = process.env.TEST_PACKS || path.join(profile,'packs')
+  if (process.env.TEST_PACKS) {
+    await setup.waitForSelector('h1')
+    assert.equal(await setup.evaluate(async()=> (await window.setup.request('status')).directory),data)
+  }
   log('WebGL available',await setup.evaluate(()=>!!document.createElement('canvas').getContext('webgl')))
   await download(setup,'Install game files','base')
   const game = await app.firstWindow()
@@ -106,7 +111,7 @@ try {
   await game.evaluate(()=>window.RezelosDesktop.packs())
   await download(await popup,'HD movie pack','hd')
   for (const file of ['japanese-v1.2/data/index.json','hd-v1/movie-hd/index.json'])
-    assert.ok(fs.existsSync(path.join(profile,'packs',file)),file)
+    assert.ok(fs.existsSync(path.join(data,file)),file)
   log('Both installations complete')
 } catch (error) {
   log('Setup failed',error.stack)
